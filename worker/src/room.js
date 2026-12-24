@@ -849,6 +849,9 @@ export class Room {
     }
     if (this.phase === PHASE.SCOREBOARD) {
       payload.entries = this.scoreEntries();
+      payload.remaining = this.game && this.questions
+        ? Math.max(0, this.questions.length - (this.game.questionIndex + 1))
+        : 0;
     }
     if (this.phase === PHASE.GAME_OVER) {
       payload.finalStandings = this.scoreEntries();
@@ -883,7 +886,13 @@ export class Room {
       }
     }
     if (this.phase === PHASE.SCOREBOARD) {
-      send({ type: 'scoreboard', entries: this.scoreEntries() });
+      send({
+        type: 'scoreboard',
+        entries: this.scoreEntries(),
+        remaining: this.game && this.questions
+          ? Math.max(0, this.questions.length - (this.game.questionIndex + 1))
+          : 0,
+      });
     }
     if (this.phase === PHASE.GAME_OVER) {
       send({ type: 'game_over', finalStandings: this.scoreEntries() });
@@ -1395,9 +1404,18 @@ export class Room {
 
   async enterScoreboard() {
     await this.cancelTimersOfType('reveal_end');
-    this.broadcast({ type: 'scoreboard', entries: this.scoreEntries() });
+    // Include remaining so the host button can say "Final standings" when last.
+    const remaining = this.game && this.questions
+      ? Math.max(0, this.questions.length - (this.game.questionIndex + 1))
+      : 0;
+    this.broadcast({
+      type: 'scoreboard',
+      entries: this.scoreEntries(),
+      remaining,
+    });
     await this.setPhase(PHASE.SCOREBOARD);
-    await this.scheduleTimer(Date.now() + TIMING.SCOREBOARD_MS, 'scoreboard_end');
+    // No auto-advance: host clicks Next question (host_skip_question) so the
+    // table can sit and talk. Host disconnect transfers the seat.
   }
 
   async advanceAfterScoreboard() {

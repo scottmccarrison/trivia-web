@@ -450,6 +450,12 @@ function handleMessage(data) {
         const btnPlayAgain = document.getElementById('btn-play-again');
         if (btnPlayAgain) btnPlayAgain.classList.toggle('hidden', !app.state.isHost);
       }
+      if (app.activeOverlay() === 'scoreboard') {
+        const nextBtn = document.getElementById('btn-next-question');
+        const waitEl = document.getElementById('sb-waiting');
+        if (nextBtn) nextBtn.classList.toggle('hidden', !app.state.isHost);
+        if (waitEl) waitEl.classList.toggle('hidden', !!app.state.isHost);
+      }
       break;
     }
 

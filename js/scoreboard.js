@@ -135,6 +135,25 @@ export function initScoreboard(app) {
       answerEl.hidden = true;
     }
     renderList(sbList, msg.entries, { animate: true });
+
+    const nextBtn = document.getElementById('btn-next-question');
+    const waitEl = document.getElementById('sb-waiting');
+    const remaining = Number(msg.remaining);
+    if (nextBtn) {
+      const isHost = !!app.state.isHost;
+      nextBtn.classList.toggle('hidden', !isHost);
+      nextBtn.textContent =
+        Number.isFinite(remaining) && remaining <= 0
+          ? 'Final standings'
+          : 'Next question';
+      nextBtn.onclick = () => {
+        if (app.net) app.net.sendHostSkipQuestion();
+      };
+    }
+    if (waitEl) {
+      waitEl.classList.toggle('hidden', !!app.state.isHost);
+    }
+
     app.showOverlay('scoreboard');
   }
 
