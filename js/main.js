@@ -74,23 +74,26 @@ function cachedName(room) {
     return '';
   }
 }
+// Resume tokens must be per-tab (sessionStorage). localStorage is shared
+// across tabs on the same origin, so a second tab would resume (steal) the
+// first tab's seat — including the host role and kick controls.
 function cacheResume(room, token) {
   try {
-    if (token) localStorage.setItem(resumeKey(room), token);
+    if (token) sessionStorage.setItem(resumeKey(room), token);
   } catch {
     /* ignore */
   }
 }
 function cachedResume(room) {
   try {
-    return localStorage.getItem(resumeKey(room)) || '';
+    return sessionStorage.getItem(resumeKey(room)) || '';
   } catch {
     return '';
   }
 }
 function clearResume(room) {
   try {
-    localStorage.removeItem(resumeKey(room));
+    sessionStorage.removeItem(resumeKey(room));
   } catch {
     /* ignore */
   }
