@@ -1,0 +1,31 @@
+{
+  "id": "pop-culture",
+  "name": "Pop Culture",
+  "questions": [
+    {"id": "pop-001", "q": "Who is the plumber mascot of Nintendo?", "choices": ["Luigi", "Mario", "Toad", "Yoshi"], "correct": 1},
+    {"id": "pop-002", "q": "Which block-building video game lets players mine resources and craft tools?", "choices": ["Fortnite", "Terraria", "Roblox", "Minecraft"], "correct": 3},
+    {"id": "pop-003", "q": "Which app, owned by ByteDance, is known for short vertical videos?", "choices": ["TikTok", "Snapchat", "Pinterest", "Instagram"], "correct": 0},
+    {"id": "pop-004", "q": "Pikachu is an Electric-type Pokemon. What type is it?", "choices": ["Fire", "Water", "Electric", "Grass"], "correct": 2},
+    {"id": "pop-005", "q": "Which wizard guides the Fellowship in The Lord of the Rings?", "choices": ["Saruman", "Elrond", "Gandalf", "Aragorn"], "correct": 2},
+    {"id": "pop-006", "q": "Which company created the video game mascot Sonic the Hedgehog?", "choices": ["Sega", "Nintendo", "Atari", "Sony"], "correct": 0},
+    {"id": "pop-007", "q": "Which novel by J.D. Salinger follows the teenager Holden Caulfield?", "choices": ["Of Mice and Men", "The Great Gatsby", "To Kill a Mockingbird", "The Catcher in the Rye"], "correct": 3},
+    {"id": "pop-008", "q": "Lara Croft is the heroine of which video game series?", "choices": ["Metroid", "Tomb Raider", "Resident Evil", "Hitman"], "correct": 1},
+    {"id": "pop-009", "q": "Which grunge band released the album Nevermind in 1991?", "choices": ["Pearl Jam", "Soundgarden", "Stone Temple Pilots", "Nirvana"], "correct": 3},
+    {"id": "pop-010", "q": "Who is Mario's younger brother in the Nintendo franchise?", "choices": ["Wario", "Waluigi", "Luigi", "Toad"], "correct": 2},
+    {"id": "pop-011", "q": "Which studio developed the Halo video game series?", "choices": ["Epic Games", "Bungie", "Valve", "Naughty Dog"], "correct": 1},
+    {"id": "pop-012", "q": "Which animated sitcom follows the Homer, Marge, Bart, Lisa, and Maggie family?", "choices": ["The Simpsons", "Family Guy", "King of the Hill", "Bob's Burgers"], "correct": 0},
+    {"id": "pop-013", "q": "What is the name of Harry Potter's snowy owl?", "choices": ["Hedwig", "Errol", "Pigwidgeon", "Crookshanks"], "correct": 0},
+    {"id": "pop-014", "q": "Which DC hero is known as the Man of Steel?", "choices": ["Batman", "Superman", "Green Lantern", "The Flash"], "correct": 1},
+    {"id": "pop-015", "q": "Which Pixar film follows a trash-compacting robot on an abandoned Earth?", "choices": ["Up", "Cars", "WALL-E", "Inside Out"], "correct": 2},
+    {"id": "pop-016", "q": "Which augmented reality mobile game from 2016 had players catching creatures in real-world locations?", "choices": ["Ingress", "Fortnite", "Among Us", "Pokemon GO"], "correct": 3},
+    {"id": "pop-017", "q": "What does the internet abbreviation LOL stand for?", "choices": ["Lots of love", "Laughing out loud", "Lost on land", "Literally on line"], "correct": 1},
+    {"id": "pop-018", "q": "Which company makes the Xbox video game console?", "choices": ["Microsoft", "Sony", "Nintendo", "Sega"], "correct": 0},
+    {"id": "pop-019", "q": "Which 2010 film by Christopher Nolan follows a team that enters people's dreams?", "choices": ["Interstellar", "The Prestige", "Memento", "Inception"], "correct": 3},
+    {"id": "pop-020", "q": "Which Roald Dahl novel features the eccentric chocolatier Willy Wonka?", "choices": ["James and the Giant Peach", "Matilda", "Charlie and the Chocolate Factory", "The BFG"], "correct": 2},
+    {"id": "pop-021", "q": "Which fictional detective lives at 221B Baker Street?", "choices": ["Hercule Poirot", "Philip Marlowe", "Sherlock Holmes", "Miss Marple"], "correct": 2},
+    {"id": "pop-022", "q": "Which social network was founded by Mark Zuckerberg and classmates at Harvard?", "choices": ["Twitter", "Instagram", "Snapchat", "Facebook"], "correct": 3},
+    {"id": "pop-023", "q": "Which classic board game involves buying properties and building hotels?", "choices": ["Scrabble", "Monopoly", "Clue", "Risk"], "correct": 1},
+    {"id": "pop-024", "q": "Which ghost in the arcade game Pac-Man is red?", "choices": ["Blinky", "Pinky", "Inky", "Clyde"], "correct": 0},
+    {"id": "pop-025", "q": "Which 2016 Disney animated film features the song How Far I'll Go?", "choices": ["Frozen", "Moana", "Tangled", "Raya and the Last Dragon"], "correct": 1}
+  ]
+}

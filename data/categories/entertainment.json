@@ -1,0 +1,31 @@
+{
+  "id": "entertainment",
+  "name": "Entertainment",
+  "questions": [
+    {"id": "ent-001", "q": "Who directed the 1982 film E.T. the Extra-Terrestrial?", "choices": ["Ridley Scott", "James Cameron", "Steven Spielberg", "George Lucas"], "correct": 2},
+    {"id": "ent-002", "q": "Which 1939 film includes the line about Toto and Kansas?", "choices": ["The Wizard of Oz", "Casablanca", "Gone with the Wind", "Citizen Kane"], "correct": 0},
+    {"id": "ent-003", "q": "In which Pixar film does a cowboy doll named Woody appear?", "choices": ["Cars", "Toy Story", "Up", "Shrek"], "correct": 1},
+    {"id": "ent-004", "q": "Which actor played Jack Dawson in the 1997 film Titanic?", "choices": ["Brad Pitt", "Matt Damon", "Tom Cruise", "Leonardo DiCaprio"], "correct": 3},
+    {"id": "ent-005", "q": "Which sitcom is set in the fictional town of Stars Hollow?", "choices": ["Dawson's Creek", "Everwood", "Parks and Recreation", "Gilmore Girls"], "correct": 3},
+    {"id": "ent-006", "q": "What is the name of the coffee shop where the characters hang out in Friends?", "choices": ["Monk's Cafe", "Central Perk", "MacLaren's", "The Peach Pit"], "correct": 1},
+    {"id": "ent-007", "q": "Which silent-era film won the first Academy Award for Outstanding Picture?", "choices": ["Wings", "Sunrise", "The Jazz Singer", "Broadway Melody"], "correct": 0},
+    {"id": "ent-008", "q": "Which 1994 film stars Tom Hanks as a man who says life is like a box of chocolates?", "choices": ["Cast Away", "Philadelphia", "Apollo 13", "Forrest Gump"], "correct": 2},
+    {"id": "ent-009", "q": "Which actor provided the voice of Darth Vader in the original Star Wars trilogy?", "choices": ["James Earl Jones", "Samuel L. Jackson", "Morgan Freeman", "Lance Reddick"], "correct": 0},
+    {"id": "ent-010", "q": "In which sitcom does the fictional paper company Dunder Mifflin appear?", "choices": ["Parks and Recreation", "Brooklyn Nine-Nine", "Scrubs", "The Office"], "correct": 3},
+    {"id": "ent-011", "q": "What is the name of the wizarding school in the Harry Potter series?", "choices": ["Durmstrang", "Beauxbatons", "Hogwarts", "Ilvermorny"], "correct": 2},
+    {"id": "ent-012", "q": "Which film franchise features the character Ellen Ripley?", "choices": ["Predator", "Alien", "The Thing", "Event Horizon"], "correct": 1},
+    {"id": "ent-013", "q": "Which animation studio produced the film Spirited Away?", "choices": ["Pixar", "Studio Ghibli", "DreamWorks", "Aardman"], "correct": 1},
+    {"id": "ent-014", "q": "In which series does Tony Soprano lead a New Jersey crime family?", "choices": ["Narcos", "Boardwalk Empire", "The Sopranos", "Ozark"], "correct": 2},
+    {"id": "ent-015", "q": "Which Pixar film is about a rat who dreams of becoming a chef in Paris?", "choices": ["Up", "Cars", "WALL-E", "Ratatouille"], "correct": 3},
+    {"id": "ent-016", "q": "Who directed the 1972 crime film The Godfather?", "choices": ["Francis Ford Coppola", "Martin Scorsese", "Stanley Kubrick", "Sergio Leone"], "correct": 0},
+    {"id": "ent-017", "q": "Which 2019 South Korean film became the first non-English-language film to win Best Picture?", "choices": ["Oldboy", "Shoplifters", "Parasite", "Burning"], "correct": 2},
+    {"id": "ent-018", "q": "On which American network did the sitcom Seinfeld originally air?", "choices": ["ABC", "NBC", "CBS", "FOX"], "correct": 1},
+    {"id": "ent-019", "q": "What is the name of the fictional beach town terrorized by a great white shark in Jaws?", "choices": ["Amity Island", "Stars Hollow", "Twin Peaks", "Cabot Cove"], "correct": 0},
+    {"id": "ent-020", "q": "Which actress won Best Actress for playing Clarice Starling in The Silence of the Lambs?", "choices": ["Meryl Streep", "Julia Roberts", "Glenn Close", "Jodie Foster"], "correct": 3},
+    {"id": "ent-021", "q": "What is the name of the lion cub who becomes king in Disney's The Lion King?", "choices": ["Nala", "Mufasa", "Scar", "Simba"], "correct": 3},
+    {"id": "ent-022", "q": "Which actor played the title archaeologist in the Indiana Jones films?", "choices": ["Harrison Ford", "Sean Connery", "Tom Selleck", "Nathan Fillion"], "correct": 0},
+    {"id": "ent-023", "q": "Which Stephen King novel was adapted into a 1976 film about a telekinetic high school prom queen?", "choices": ["Misery", "It", "Carrie", "The Shining"], "correct": 2},
+    {"id": "ent-024", "q": "Who wrote the Harry Potter book series?", "choices": ["Stephenie Meyer", "J.K. Rowling", "Suzanne Collins", "Rick Riordan"], "correct": 1},
+    {"id": "ent-025", "q": "Which Disney musical film features the song Let It Go?", "choices": ["Tangled", "Moana", "Frozen", "Encanto"], "correct": 2}
+  ]
+}

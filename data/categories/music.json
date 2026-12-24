@@ -1,0 +1,31 @@
+{
+  "id": "music",
+  "name": "Music",
+  "questions": [
+    {"id": "mus-001", "q": "How many strings does a standard violin have?", "choices": ["2", "6", "5", "4"], "correct": 3},
+    {"id": "mus-002", "q": "Which band released the 1969 album Abbey Road?", "choices": ["The Rolling Stones", "The Beatles", "The Who", "The Kinks"], "correct": 1},
+    {"id": "mus-003", "q": "Which genre originated in New Orleans and grew out of blues and ragtime?", "choices": ["Blues", "Ragtime", "Jazz", "Bluegrass"], "correct": 2},
+    {"id": "mus-004", "q": "Which large plucked instrument is typically strung with 47 strings?", "choices": ["Harp", "Lute", "Zither", "Mandolin"], "correct": 0},
+    {"id": "mus-005", "q": "Which singer is known as the King of Pop?", "choices": ["Michael Jackson", "Elvis Presley", "Prince", "Little Richard"], "correct": 0},
+    {"id": "mus-006", "q": "What does the musical term forte tell a performer to do?", "choices": ["Play quietly", "Play slowly", "Play loudly", "Play quickly"], "correct": 2},
+    {"id": "mus-007", "q": "Which British progressive rock band released The Dark Side of the Moon in 1973?", "choices": ["Led Zeppelin", "Pink Floyd", "Genesis", "Yes"], "correct": 1},
+    {"id": "mus-008", "q": "Who was the lead singer of the rock band Queen?", "choices": ["Brian May", "Roger Taylor", "John Deacon", "Freddie Mercury"], "correct": 3},
+    {"id": "mus-009", "q": "How many lines does a standard musical staff have?", "choices": ["4", "5", "6", "3"], "correct": 1},
+    {"id": "mus-010", "q": "Which Brazilian style of music is central to the parades of Rio de Janeiro's Carnival?", "choices": ["Samba", "Tango", "Bossa nova", "Flamenco"], "correct": 0},
+    {"id": "mus-011", "q": "Which Italian Baroque composer wrote The Four Seasons?", "choices": ["Bach", "Handel", "Haydn", "Vivaldi"], "correct": 3},
+    {"id": "mus-012", "q": "Which composer wrote the Moonlight Sonata?", "choices": ["Mozart", "Chopin", "Beethoven", "Liszt"], "correct": 2},
+    {"id": "mus-013", "q": "What does the abbreviation DJ stand for?", "choices": ["Digital Jam", "Dance Jockey", "Disc Jockey", "Dual Jukebox"], "correct": 2},
+    {"id": "mus-014", "q": "Which Swedish group performed the hit Dancing Queen?", "choices": ["Roxy Music", "Bee Gees", "Europe", "ABBA"], "correct": 3},
+    {"id": "mus-015", "q": "Which instrument has a neck with frets and typically six strings?", "choices": ["Guitar", "Trombone", "Oboe", "Cello"], "correct": 0},
+    {"id": "mus-016", "q": "Which genre is most closely associated with Bob Marley?", "choices": ["Ska", "Reggae", "Calypso", "Soca"], "correct": 1},
+    {"id": "mus-017", "q": "Which composer wrote the opera The Magic Flute?", "choices": ["Verdi", "Puccini", "Wagner", "Mozart"], "correct": 3},
+    {"id": "mus-018", "q": "Which band recorded Bohemian Rhapsody in 1975?", "choices": ["Oasis", "Radiohead", "Queen", "Pink Floyd"], "correct": 2},
+    {"id": "mus-019", "q": "Which instrument did Jimi Hendrix famously play?", "choices": ["Saxophone", "Electric guitar", "Harmonica", "Drum kit"], "correct": 1},
+    {"id": "mus-020", "q": "John Bonham, one of the most celebrated rock drummers, played in which band?", "choices": ["Led Zeppelin", "The Who", "Cream", "Deep Purple"], "correct": 0},
+    {"id": "mus-021", "q": "What is the name for a group of three musicians performing together?", "choices": ["Trio", "Duet", "Quartet", "Septet"], "correct": 0},
+    {"id": "mus-022", "q": "Which Canadian singer-songwriter wrote and recorded the song Hallelujah, released in 1984?", "choices": ["Bob Dylan", "Leonard Cohen", "Joni Mitchell", "Van Morrison"], "correct": 1},
+    {"id": "mus-023", "q": "Which jazz trumpeter was nicknamed Satchmo?", "choices": ["Dizzy Gillespie", "Miles Davis", "Chet Baker", "Louis Armstrong"], "correct": 3},
+    {"id": "mus-024", "q": "What does the musical term a cappella mean?", "choices": ["With instruments", "Played on a cello", "Sung without instrumental accompaniment", "Performed in a choir loft"], "correct": 2},
+    {"id": "mus-025", "q": "Which instrument's keys are nicknamed the ivories?", "choices": ["Harp", "Organ", "Violin", "Piano"], "correct": 3}
+  ]
+}
