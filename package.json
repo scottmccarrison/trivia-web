@@ -1,0 +1,9 @@
+{
+  "name": "trivia-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "bash deploy.sh",
+    "validate": "node scripts/validate-packs.js"
+  }
+}
