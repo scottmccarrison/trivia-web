@@ -1,0 +1,829 @@
+/**
+ * Trivia client bootstrap: overlay router, shared app state, and the
+ * full server→client protocol switch. Overlay-only navigation — no
+ * full-page menu routes. Game surface (ambient canvas) stays live under
+ * every modal.
+ */
+
+import { createNet } from './net.js';
+import { initLobby } from './lobby.js';
+import { initCategory } from './category.js';
+import { initGame } from './game.js';
+import { initScoreboard } from './scoreboard.js';
+import {
+  initConfetti,
+  burstConfetti,
+  getMuted,
+  toggleMute,
+  playWin,
+} from './audio.js';
+import { FALLBACK_CATEGORIES } from './packs.js';
+
+// ---------------------------------------------------------------------------
+// Overlay ids in DOM order
+// ---------------------------------------------------------------------------
+
+const OVERLAYS = [
+  'home',
+  'nickname',
+  'lobby',
+  'category',
+  'vote',
+  'question',
+  'reveal',
+  'scoreboard',
+  'final',
+];
+
+/** Player color palette (index into welcome/player color). */
+const COLORS = [
+  '#4f8cff',
+  '#7c5cff',
+  '#5dffa0',
+  '#ffb020',
+  '#ff6b8a',
+  '#2dd4bf',
+  '#f472b6',
+  '#94a3b8',
+  '#a3e635',
+  '#fb923c',
+];
+
+// ---------------------------------------------------------------------------
+// Storage helpers (per-room nickname + resumeToken; global mute)
+// ---------------------------------------------------------------------------
+
+function nickKey(room) {
+  return `trivia:nick:${room}`;
+}
+function resumeKey(room) {
+  return `trivia:resume:${room}`;
+}
+
+function cacheName(room, name) {
+  try {
+    localStorage.setItem(nickKey(room), name);
+  } catch {
+    /* ignore */
+  }
+}
+function cachedName(room) {
+  try {
+    return localStorage.getItem(nickKey(room)) || '';
+  } catch {
+    return '';
+  }
+}
+function cacheResume(room, token) {
+  try {
+    if (token) localStorage.setItem(resumeKey(room), token);
+  } catch {
+    /* ignore */
+  }
+}
+function cachedResume(room) {
+  try {
+    return localStorage.getItem(resumeKey(room)) || '';
+  } catch {
+    return '';
+  }
+}
+function clearResume(room) {
+  try {
+    localStorage.removeItem(resumeKey(room));
+  } catch {
+    /* ignore */
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Ambient background (live under overlays)
+// ---------------------------------------------------------------------------
+
+function startBackground() {
+  const canvas = /** @type {HTMLCanvasElement} */ (document.getElementById('bg'));
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  if (!ctx) return;
+
+  const dpr = Math.min(2, window.devicePixelRatio || 1);
+  function resize() {
+    canvas.width = Math.floor(window.innerWidth * dpr);
+    canvas.height = Math.floor(window.innerHeight * dpr);
+    canvas.style.width = `${window.innerWidth}px`;
+    canvas.style.height = `${window.innerHeight}px`;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  resize();
+  window.addEventListener('resize', resize);
+
+  const stars = Array.from({ length: 40 }, () => ({
+    x: Math.random() * window.innerWidth,
+    y: Math.random() * window.innerHeight,
+    r: 0.6 + Math.random() * 1.8,
+    v: 0.05 + Math.random() * 0.2,
+  }));
+
+  function frame() {
+    const w = window.innerWidth;
+    const h = window.innerHeight;
+    ctx.clearRect(0, 0, w, h);
+    // Subtle vignette gradient
+    const g = ctx.createRadialGradient(w / 2, h * 0.3, 10, w / 2, h * 0.5, h);
+    g.addColorStop(0, '#141422');
+    g.addColorStop(1, '#0b0b0f');
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, w, h);
+    ctx.fillStyle = 'rgba(255,255,255,0.35)';
+    for (const s of stars) {
+      s.y += s.v;
+      if (s.y > h + 4) {
+        s.y = -4;
+        s.x = Math.random() * w;
+      }
+      ctx.beginPath();
+      ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+}
+
+// ---------------------------------------------------------------------------
+// App context shared with screen modules
+// ---------------------------------------------------------------------------
+
+/** @type {any} */
+const app = {
+  net: null,
+  state: {
+    roomCode: '',
+    phase: 'home',
+    playerId: null,
+    sessionId: null,
+    isHost: false,
+    color: 0,
+    roster: [],
+    you: { score: 0, streak: 0, ready: false },
+    inProgress: false,
+    voteTally: {},
+    myVote: null,
+    voteEndsAt: 0,
+    selectedCategory: null,
+    prevScores: {},
+    lastResult: null,
+    /** Question id we already answered (resume lock) (H3). */
+    answeredQuestionId: null,
+    /** Choice index for answeredQuestionId, if known (H3). */
+    myChoiceIndex: null,
+  },
+
+  /**
+   * Map a color index / hex to CSS.
+   * @param {number | string} c
+   */
+  colorToCss(c) {
+    if (typeof c === 'string' && c.startsWith('#')) return c;
+    const idx = typeof c === 'number' ? c : 0;
+    return COLORS[Math.abs(idx) % COLORS.length];
+  },
+
+  /** Current share URL with ?room=CODE. */
+  shareUrl() {
+    const url = new URL(location.href);
+    url.searchParams.set('room', app.state.roomCode);
+    return url.toString();
+  },
+
+  cachedName() {
+    return cachedName(app.state.roomCode);
+  },
+
+  /**
+   * @param {string} name
+   */
+  cacheName(name) {
+    cacheName(app.state.roomCode, name);
+  },
+
+  /**
+   * Show exactly one overlay; hide the rest.
+   * @param {string} name
+   */
+  showOverlay(name) {
+    app.state.phase = name;
+    for (const id of OVERLAYS) {
+      const el = document.getElementById(`overlay-${id}`);
+      if (!el) continue;
+      const show = id === name;
+      if (show) {
+        el.hidden = false;
+        el.classList.remove('hidden');
+      } else {
+        el.hidden = true;
+        el.classList.add('hidden');
+      }
+    }
+    const chrome = document.getElementById('chrome');
+    if (chrome) {
+      chrome.classList.toggle('hidden', name === 'home' || name === 'nickname');
+    }
+    const roomPill = document.getElementById('chrome-room');
+    if (roomPill) {
+      if (app.state.roomCode) {
+        roomPill.hidden = false;
+        roomPill.textContent = app.state.roomCode;
+      } else {
+        roomPill.hidden = true;
+      }
+    }
+  },
+
+  /** @returns {string} */
+  activeOverlay() {
+    return app.state.phase;
+  },
+
+  /**
+   * Sticky timer bar.
+   * @param {number} frac 0..1 remaining
+   * @param {string} label
+   */
+  setTimerFraction(frac, label) {
+    const fill = document.getElementById('timer-bar-fill');
+    const lab = document.getElementById('timer-label');
+    if (fill) {
+      const pct = Math.max(0, Math.min(1, frac)) * 100;
+      fill.style.width = `${pct}%`;
+      fill.classList.toggle('warn', pct <= 40 && pct > 15);
+      fill.classList.toggle('danger', pct <= 15);
+    }
+    if (lab) lab.textContent = label || '';
+  },
+
+  /**
+   * @param {string} msg
+   */
+  toast(msg) {
+    const el = document.getElementById('toast');
+    if (!el) return;
+    el.textContent = msg;
+    el.hidden = false;
+    clearTimeout(app._toastTimer);
+    app._toastTimer = setTimeout(() => {
+      el.hidden = true;
+    }, 2200);
+  },
+};
+
+// Screen modules (wired after DOM ready)
+const lobby = initLobby(app);
+const category = initCategory(app);
+const game = initGame(app);
+const scoreboard = initScoreboard(app);
+
+// ---------------------------------------------------------------------------
+// Protocol: server → client
+// ---------------------------------------------------------------------------
+
+/**
+ * @param {any} data
+ */
+function handleMessage(data) {
+  switch (data.type) {
+    case 'welcome': {
+      app.state.sessionId = data.sessionId;
+      app.state.playerId = data.playerId;
+      app.state.isHost = !!data.isHost;
+      if (typeof data.color !== 'undefined') app.state.color = data.color;
+      app.state.phase = data.phase || 'lobby';
+      app.state.roster = Array.isArray(data.roster) ? data.roster.slice() : [];
+      app.state.inProgress = !!data.inProgress;
+      if (data.you) {
+        app.state.you = {
+          score: Number(data.you.score) || 0,
+          streak: Number(data.you.streak) || 0,
+          ready: !!data.you.ready,
+          name: data.you.name || app.cachedName(),
+        };
+      }
+      if (data.resumeToken) {
+        cacheResume(app.state.roomCode, data.resumeToken);
+      }
+      if (data.category) app.state.selectedCategory = data.category;
+
+      // Rebuild UI from any resume snapshot fields, else route by phase.
+      // During reveal, prefer reveal UX — do not race to question/scoreboard (C1/M4).
+      if (data.phase === 'reveal') {
+        if (data.question) game.setQuestionContext(data.question);
+        game.showReveal(data.question_result || data);
+      } else if (data.question) {
+        game.showQuestion(data.question);
+      } else if (data.entries || data.scoreboard) {
+        scoreboard.showScoreboard({ entries: data.entries || data.scoreboard });
+      } else if (data.finalStandings) {
+        scoreboard.showFinal({ finalStandings: data.finalStandings });
+      } else {
+        routePhase(app.state.phase, data);
+      }
+      lobby.render();
+      break;
+    }
+
+    case 'state': {
+      // Phase-specific snapshot; merge common fields then route.
+      if (data.phase) app.state.phase = data.phase;
+      if (Array.isArray(data.roster)) {
+        app.state.roster = data.roster.slice();
+        lobby.renderRoster();
+      }
+      if (data.you) {
+        app.state.you = {
+          score: Number(data.you.score) || 0,
+          streak: Number(data.you.streak) || 0,
+          ready: !!data.you.ready,
+          name: data.you.name || app.state.you?.name,
+        };
+      }
+      if (typeof data.isHost !== 'undefined') app.state.isHost = !!data.isHost;
+      if (data.category) app.state.selectedCategory = data.category;
+      if (data.tally) app.state.voteTally = data.tally;
+      if (data.endsAt) app.state.voteEndsAt = data.endsAt;
+      if (Array.isArray(data.categoryIds)) {
+        app.state.voteCategoryIds = data.categoryIds;
+      }
+      if (data.question) {
+        // Full question snapshot on state resume — unless we are in reveal (C1).
+        if (data.phase !== 'reveal') game.showQuestion(data.question);
+        else game.setQuestionContext(data.question);
+      }
+      const sbEntries = data.entries || data.scoreboard;
+      // Do not auto-advance to scoreboard from a combined snapshot during reveal (C1).
+      if (sbEntries && data.phase !== 'reveal') {
+        scoreboard.showScoreboard({ entries: sbEntries });
+      }
+      if (data.finalStandings) {
+        scoreboard.showFinal({ finalStandings: data.finalStandings });
+      }
+      if (data.phase === 'reveal') {
+        // Prefer reveal UX; placeholder if question_result is not present (M4).
+        game.showReveal(data.question_result || data);
+      } else if (!data.question && !sbEntries && !data.finalStandings) {
+        routePhase(app.state.phase, data);
+      } else if (data.phase === 'countdown' && data.endsAt && !data.question) {
+        // Countdown without a question payload still needs a timer.
+        game.startTimer(data.endsAt);
+      }
+      lobby.render();
+      break;
+    }
+
+    case 'player_joined': {
+      const p = data.player;
+      if (p && p.id != null) {
+        const idx = app.state.roster.findIndex((r) => r.id === p.id);
+        if (idx >= 0) app.state.roster[idx] = { ...app.state.roster[idx], ...p };
+        else app.state.roster.push(p);
+      }
+      lobby.render();
+      app.toast(p?.name ? `${p.name} joined` : 'Player joined');
+      break;
+    }
+
+    case 'player_left': {
+      const p = data.player;
+      const id = p ? p.id : data.playerId;
+      if (id != null) {
+        app.state.roster = app.state.roster.filter((r) => r.id !== id);
+      }
+      lobby.render();
+      break;
+    }
+
+    case 'player_updated': {
+      const p = data.player;
+      if (p && p.id != null) {
+        const idx = app.state.roster.findIndex((r) => r.id === p.id);
+        if (idx >= 0) app.state.roster[idx] = { ...app.state.roster[idx], ...p };
+        else app.state.roster.push(p);
+        if (p.id === app.state.playerId) {
+          app.state.you = {
+            ...app.state.you,
+            ready: !!p.ready,
+            name: p.name || app.state.you?.name,
+            score: Number(p.score ?? app.state.you?.score) || 0,
+          };
+          // Host transfer: keep local isHost in sync (H1).
+          if (typeof p.isHost !== 'undefined') {
+            app.state.isHost = !!p.isHost;
+          }
+        } else if (p.isHost) {
+          // Another player is host — we are not (H1).
+          app.state.isHost = false;
+        }
+      }
+      lobby.render();
+      // Re-render final host controls when standings are visible (H1).
+      if (app.activeOverlay() === 'final') {
+        const btnPlayAgain = document.getElementById('btn-play-again');
+        if (btnPlayAgain) btnPlayAgain.classList.toggle('hidden', !app.state.isHost);
+      }
+      break;
+    }
+
+    case 'vote_started': {
+      app.state.voteTally = {};
+      app.state.myVote = null;
+      category.startVoteUi(data.endsAt, data.categoryIds);
+      app.showOverlay('vote');
+      break;
+    }
+
+    case 'vote_update': {
+      if (data.tally) app.state.voteTally = data.tally;
+      if (data.endsAt) {
+        category.startVoteUi(data.endsAt, app.state.voteCategoryIds);
+      } else {
+        category.renderVote(app.state.voteCategoryIds);
+      }
+      break;
+    }
+
+    case 'category_selected': {
+      app.state.selectedCategory = data.categoryId;
+      category.refresh();
+      app.toast(`Category: ${category.displayName(data.categoryId)}`);
+      break;
+    }
+
+    case 'game_started': {
+      app.state.selectedCategory = data.categoryId;
+      app.state.questionCount = data.questionCount || 10;
+      app.state.seed = data.seed;
+      app.state.prevScores = {};
+      break;
+    }
+
+    case 'question': {
+      // Payload must NOT include correctIndex; game.js only uses question_result.
+      game.showQuestion(data);
+      break;
+    }
+
+    case 'answer_locked': {
+      game.onAnswerLocked(data);
+      break;
+    }
+
+    case 'question_result': {
+      // ONLY place correctIndex / distribution are read.
+      game.showReveal(data);
+      break;
+    }
+
+    case 'scoreboard': {
+      scoreboard.showScoreboard(data);
+      break;
+    }
+
+    case 'game_over': {
+      scoreboard.showFinal(data);
+      // Confetti for anyone in top 3.
+      const standings = data.finalStandings || [];
+      const me = standings.find((e) => e.playerId === app.state.playerId);
+      const myRank = me ? me.rank || standings.indexOf(me) + 1 : 99;
+      if (myRank <= 3) {
+        burstConfetti(myRank === 1 ? 120 : 80);
+        playWin();
+      }
+      break;
+    }
+
+    case 'kicked': {
+      app.toast(data.reason || 'You were kicked');
+      app.net?.close();
+      app.state.roomCode = '';
+      app.showOverlay('home');
+      const status = document.getElementById('home-status');
+      if (status) status.textContent = data.reason || 'Kicked from room';
+      break;
+    }
+
+    case 'error': {
+      app.toast(data.message || data.code || 'Error');
+      const status = document.getElementById('home-status');
+      if (status && app.activeOverlay() === 'home') {
+        status.textContent = data.message || data.code || 'Error';
+      }
+      break;
+    }
+
+    case 'pong': {
+      // Keep-alive ack; no UI.
+      break;
+    }
+
+    default: {
+      // Unknown types ignored for forward compatibility.
+      break;
+    }
+  }
+}
+
+/**
+ * Map a protocol phase string onto an overlay.
+ * Phases: lobby, category, voting, ready, countdown, question, reveal,
+ *         scoreboard, game_over.
+ * @param {string} phase
+ * @param {any} [data]
+ */
+function routePhase(phase, data) {
+  switch (phase) {
+    case 'lobby':
+    case 'ready':
+      lobby.render();
+      app.showOverlay('lobby');
+      break;
+    case 'category':
+      category.refresh();
+      app.showOverlay('category');
+      break;
+    case 'voting':
+      category.startVoteUi(data?.endsAt || app.state.voteEndsAt, data?.categoryIds);
+      app.showOverlay('vote');
+      break;
+    case 'countdown':
+      // Fall through to question UI; timer will come with the question payload.
+      if (data?.question) game.showQuestion(data.question);
+      else {
+        if (data?.endsAt) game.startTimer(data.endsAt);
+        app.showOverlay('question');
+      }
+      break;
+    case 'question':
+      if (data?.question) game.showQuestion(data.question);
+      else {
+        if (data?.endsAt) game.startTimer(data.endsAt);
+        app.showOverlay('question');
+      }
+      break;
+    case 'reveal': {
+      // Full result if present; keep a prior reveal; else placeholder.
+      const hasResult =
+        data && (data.correctIndex != null || Array.isArray(data.distribution));
+      const revealEl = document.getElementById('reveal-choices');
+      const hasPainted = !!(revealEl && revealEl.querySelector('.answer-tile'));
+      if (hasResult) {
+        game.showReveal(data);
+      } else if (hasPainted) {
+        app.showOverlay('reveal');
+      } else {
+        game.showRevealingPlaceholder();
+      }
+      break;
+    }
+    case 'scoreboard': {
+      const entries = data?.entries || data?.scoreboard;
+      if (entries) scoreboard.showScoreboard({ entries });
+      else app.showOverlay('scoreboard');
+      break;
+    }
+    case 'game_over':
+      if (data?.finalStandings) scoreboard.showFinal(data);
+      else app.showOverlay('final');
+      break;
+    default:
+      app.showOverlay('lobby');
+      break;
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Connection lifecycle
+// ---------------------------------------------------------------------------
+
+/**
+ * Open the WebSocket for an existing room code.
+ * @param {string} room
+ * @param {string} [name]
+ */
+function startConnection(room, name) {
+  const resumeToken = cachedResume(room);
+  if (app.net) app.net.close();
+  app.net = createNet({
+    roomCode: room,
+    name: name || undefined,
+    resumeToken: resumeToken || undefined,
+    onMessage: handleMessage,
+    onOpen: () => {
+      const status = document.getElementById('home-status');
+      if (status) status.textContent = '';
+    },
+    onClose: () => {
+      if (app.state.roomCode) {
+        app.toast('Reconnecting…');
+      }
+    },
+    onError: () => {
+      /* toast via close/reconnect */
+    },
+    onFatal: (message) => {
+      // Bad/unknown room or reconnect gave up (H2): back to home/join.
+      app.state.roomCode = '';
+      if (app.net) {
+        app.net.close();
+        app.net = null;
+      }
+      game.stopTimer();
+      app.toast(message || 'Room not found');
+      const status = document.getElementById('home-status');
+      if (status) status.textContent = message || 'Room not found';
+      app.state.isHost = false;
+      app.showOverlay('home');
+    },
+  });
+  // Identity is sent in hello; also cache the name.
+  if (name) cacheName(room, name);
+}
+
+/**
+ * Join (or host) a room by code. Optionally prompt for nickname first.
+ * @param {string} code
+ * @param {{skipNickPrompt?: boolean}} [opts]
+ */
+function joinRoom(code, opts = {}) {
+  const room = String(code || '').toUpperCase().replace(/[^A-Z]/g, '').slice(0, 4);
+  if (room.length !== 4) {
+    const status = document.getElementById('home-status');
+    if (status) status.textContent = 'Enter a 4-letter code';
+    return;
+  }
+  app.state.roomCode = room;
+  // Pending join target for the shared nickname Continue handler.
+  app.pendingJoin = { room };
+
+  const stored = cachedName(room);
+  if (stored && opts.skipNickPrompt !== false) {
+    startConnection(room, stored);
+    // Stay on current overlay until welcome arrives (lobby).
+    return;
+  }
+
+  // Nickname prompt for this join attempt (parameterized; no captured go).
+  app.showOverlay('nickname');
+  const input = /** @type {HTMLInputElement} */ (document.getElementById('nick-input'));
+  const status = document.getElementById('nick-status');
+  if (status) status.textContent = `Joining ${room}`;
+  if (input) {
+    input.value = '';
+    input.focus();
+  }
+}
+
+/**
+ * Wire nickname Continue once; each click uses the current pending room
+ * and the live input value (safe across multiple join attempts).
+ */
+function wireNickname() {
+  const btn = document.getElementById('btn-nick-go');
+  const input = /** @type {HTMLInputElement} */ (document.getElementById('nick-input'));
+  const status = document.getElementById('nick-status');
+
+  const go = () => {
+    const room = app.pendingJoin?.room || app.state.roomCode;
+    const name = (input?.value || '').trim().slice(0, 16);
+    if (!name) {
+      if (status) status.textContent = 'Name required (1–16 chars)';
+      return;
+    }
+    if (!room) return;
+    cacheName(room, name);
+    startConnection(room, name);
+  };
+
+  if (btn) btn.addEventListener('click', go);
+  if (input) {
+    input.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') go();
+    });
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Home + chrome wiring
+// ---------------------------------------------------------------------------
+
+function wireHome() {
+  const btnHost = document.getElementById('btn-host');
+  const btnJoin = document.getElementById('btn-join');
+  const codeInput = /** @type {HTMLInputElement} */ (document.getElementById('join-code'));
+  const status = document.getElementById('home-status');
+
+  // Pre-fill from ?room=CODE
+  const params = new URLSearchParams(location.search);
+  const roomParam = (params.get('room') || '').toUpperCase().replace(/[^A-Z]/g, '').slice(0, 4);
+  if (codeInput && roomParam) codeInput.value = roomParam;
+
+  if (btnHost) {
+    btnHost.addEventListener('click', async () => {
+      // Worker requires POST /api/room first, then WS GET /api/room/{CODE}.
+      const prefix = location.pathname.match(/^\/[^/]+/)?.[0] || '';
+      if (status) status.textContent = 'Creating room…';
+      try {
+        const res = await fetch(`${prefix}/api/room`, { method: 'POST' });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const { code } = await res.json();
+        if (!code) throw new Error('missing code');
+        joinRoom(String(code));
+      } catch {
+        if (status) status.textContent = 'Could not create room';
+      }
+    });
+  }
+
+  if (btnJoin && codeInput) {
+    const goJoin = () => joinRoom(codeInput.value);
+    btnJoin.addEventListener('click', goJoin);
+    codeInput.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') goJoin();
+    });
+  }
+
+  // If a room code is in the URL, offer auto-join via the form default.
+  if (roomParam && status) {
+    status.textContent = `Room ${roomParam} — enter your name to join`;
+  }
+}
+
+function wireChrome() {
+  const muteBtn = document.getElementById('mute-btn');
+  const applyMuteUi = () => {
+    const muted = getMuted();
+    if (muteBtn) {
+      muteBtn.setAttribute('aria-pressed', muted ? 'true' : 'false');
+      muteBtn.title = muted ? 'Unmute' : 'Mute';
+    }
+  };
+  applyMuteUi();
+  if (muteBtn) {
+    muteBtn.addEventListener('click', () => {
+      toggleMute();
+      applyMuteUi();
+    });
+  }
+
+  // Always-available Leave: closes WS and clears room state (M3).
+  const leaveBtns = [
+    document.getElementById('btn-leave'),
+    document.getElementById('btn-leave-final'),
+  ].filter(Boolean);
+  for (const btn of leaveBtns) {
+    btn.addEventListener('click', () => leaveRoom());
+  }
+}
+
+/**
+ * Leave the current room: close WS, clear room state, return home (M3).
+ */
+function leaveRoom() {
+  const room = app.state.roomCode;
+  // Clear roomCode first so onClose does not toast "Reconnecting…".
+  app.state.roomCode = '';
+  if (app.net) {
+    app.net.close();
+    app.net = null;
+  }
+  game.stopTimer();
+  if (room) clearResume(room);
+  app.state.phase = 'home';
+  app.state.isHost = false;
+  app.state.roster = [];
+  app.state.myVote = null;
+  app.state.answeredQuestionId = null;
+  app.state.myChoiceIndex = null;
+  app.showOverlay('home');
+}
+
+// ---------------------------------------------------------------------------
+// Boot
+// ---------------------------------------------------------------------------
+
+function boot() {
+  startBackground();
+  initConfetti(/** @type {HTMLCanvasElement} */ (document.getElementById('confetti')));
+  wireHome();
+  wireNickname();
+  wireChrome();
+  category.load();
+  app.showOverlay('home');
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', boot);
+} else {
+  boot();
+}
+
+// Export for debugging in console (not used by other modules).
+export { app, handleMessage, joinRoom, FALLBACK_CATEGORIES };

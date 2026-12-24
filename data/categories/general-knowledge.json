@@ -1,0 +1,31 @@
+{
+  "id": "general-knowledge",
+  "name": "General Knowledge",
+  "questions": [
+    {"id": "gk-001", "q": "What is the capital of Australia?", "choices": ["Sydney", "Canberra", "Melbourne", "Perth"], "correct": 1},
+    {"id": "gk-002", "q": "Which planet is closest to the Sun?", "choices": ["Venus", "Mars", "Earth", "Mercury"], "correct": 3},
+    {"id": "gk-003", "q": "Plants take in which gas from the air for photosynthesis?", "choices": ["Carbon dioxide", "Oxygen", "Nitrogen", "Helium"], "correct": 0},
+    {"id": "gk-004", "q": "How many sides does a hexagon have?", "choices": ["5", "8", "6", "4"], "correct": 2},
+    {"id": "gk-005", "q": "Which is the largest ocean on Earth?", "choices": ["Atlantic", "Indian", "Pacific", "Arctic"], "correct": 2},
+    {"id": "gk-006", "q": "Which element has the chemical symbol Fe?", "choices": ["Iron", "Fluorine", "Lead", "Tin"], "correct": 0},
+    {"id": "gk-007", "q": "In what year did the RMS Titanic sink on its maiden voyage?", "choices": ["1905", "1898", "1920", "1912"], "correct": 3},
+    {"id": "gk-008", "q": "Which natural substance is the hardest on the Mohs scale?", "choices": ["Quartz", "Diamond", "Topaz", "Corundum"], "correct": 1},
+    {"id": "gk-009", "q": "Who wrote the play Romeo and Juliet?", "choices": ["Charles Dickens", "Jane Austen", "Christopher Marlowe", "William Shakespeare"], "correct": 3},
+    {"id": "gk-010", "q": "What is the currency of Japan?", "choices": ["Won", "Ringgit", "Yen", "Baht"], "correct": 2},
+    {"id": "gk-011", "q": "How many bones does a typical adult human skeleton have?", "choices": ["198", "206", "212", "224"], "correct": 1},
+    {"id": "gk-012", "q": "What is the smallest prime number?", "choices": ["2", "1", "3", "5"], "correct": 0},
+    {"id": "gk-013", "q": "Which language has the most native speakers in the world?", "choices": ["Mandarin Chinese", "English", "Spanish", "Hindi"], "correct": 0},
+    {"id": "gk-014", "q": "What does the acronym HTTP stand for?", "choices": ["High Transfer Text Protocol", "HyperText Transfer Protocol", "Hyperlink Terminal Transport Program", "Host Transfer Terminal Path"], "correct": 1},
+    {"id": "gk-015", "q": "Which instrument has 88 keys on a standard full-size model?", "choices": ["Organ", "Harp", "Piano", "Accordion"], "correct": 2},
+    {"id": "gk-016", "q": "What is the scientific study of fungi called?", "choices": ["Entomology", "Ornithology", "Botany", "Mycology"], "correct": 3},
+    {"id": "gk-017", "q": "Which Grand Slam tennis tournament is played on grass in London?", "choices": ["Roland Garros", "Wimbledon", "US Open", "Australian Open"], "correct": 1},
+    {"id": "gk-018", "q": "Which chess piece can only move diagonally?", "choices": ["Bishop", "Rook", "Knight", "Pawn"], "correct": 0},
+    {"id": "gk-019", "q": "At sea level, water boils at how many degrees Celsius?", "choices": ["90", "95", "110", "100"], "correct": 3},
+    {"id": "gk-020", "q": "Who painted the Mona Lisa?", "choices": ["Michelangelo", "Raphael", "Leonardo da Vinci", "Donatello"], "correct": 2},
+    {"id": "gk-021", "q": "What is the longest bone in the human body?", "choices": ["Humerus", "Tibia", "Femur", "Radius"], "correct": 2},
+    {"id": "gk-022", "q": "Which country gave the Statue of Liberty to the United States?", "choices": ["United Kingdom", "Spain", "Italy", "France"], "correct": 3},
+    {"id": "gk-023", "q": "How many players from one team are on the field in a standard soccer match?", "choices": ["10", "11", "12", "9"], "correct": 1},
+    {"id": "gk-024", "q": "What is the Roman numeral for 50?", "choices": ["L", "C", "D", "M"], "correct": 0},
+    {"id": "gk-025", "q": "What is the sum of the interior angles of a triangle, in degrees?", "choices": ["90", "180", "270", "360"], "correct": 1}
+  ]
+}
