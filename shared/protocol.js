@@ -165,9 +165,9 @@ export const CATEGORY_IDS = [
  * Phase snapshot fields (welcome/state only; NEVER `correct`/`correctIndex`):
  * - voting: `{categoryIds, tally, endsAt}`
  * - countdown: `{endsAt, questionCount}`
- * - question/reveal: `{question}` (question payload, no answers)
+ * - question: `{question}` (question payload, no answers)
+ * - reveal: no extra fields (resume uses `question` then `question_result` follow-ups)
  * - scoreboard: `{entries}`
- * - reveal (extra): `{entries}` from the reveal scoreboard
  * - game_over: `{finalStandings}`
  * After `welcome`, the server also re-emits live-phase S2C for resume:
  * `question`, then `question_result` (reveal only), `scoreboard`, or `game_over`.
@@ -175,7 +175,7 @@ export const CATEGORY_IDS = [
  * - vote_started: `{categoryIds, endsAt}`
  * - vote_update: `{tally: Object<string,number>, endsAt}`
  * - category_selected: `{categoryId, by: 'host'|'vote'}`
- * - game_started: `{categoryId, questionCount: 10, seed}`
+ * - game_started: `{categoryId, questionCount: 10}` (shuffle `seed` is server-side only)
  * - question: `{questionId, n, total, q, choices: string[4], endsAt, answeredCount}` (NO correct)
  * - answer_locked: `{playerId}`
  * - question_result: `{questionId, correctIndex, distribution: number[4], pointsDelta: Object<string,number>, scoreboard: ScoreEntry[]}`

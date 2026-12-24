@@ -134,9 +134,6 @@ export class Room {
     }
 
     const livePlayers = this.playerList();
-    if (livePlayers.length >= MAX_CLIENTS) {
-      return jsonErr('room full', 409);
-    }
 
     // Resume path: ?resumeToken=
     const resumeToken = url.searchParams.get('resumeToken') || '';
@@ -153,6 +150,18 @@ export class Room {
     if (resumed) {
       playerId = resumed.id;
       color = resumed.color;
+      // H2: close every other socket for this player before marking connected,
+      // so their close handlers see a remaining socket and do not purge them.
+      for (const other of this.state.getWebSockets()) {
+        const m = other.deserializeAttachment() || {};
+        if (m.playerId === playerId) {
+          try {
+            other.close(1000, 'resumed');
+          } catch {
+            /* ignore */
+          }
+        }
+      }
       // Rotate resume token.
       delete this.resumeTokens[resumeToken];
       const newToken = crypto.randomUUID();
@@ -420,6 +429,14 @@ export class Room {
       await this.maybeArmEmptyTimer();
       return;
     }
+    // H2: if the player still has another live socket (e.g. this one was a
+    // stale duplicate closed by resume), do not mark them disconnected.
+    const hasRemainingSocket = this.state.getWebSockets().some((w) => {
+      if (w === ws) return false;
+      const m = w.deserializeAttachment() || {};
+      return m.playerId === playerId;
+    });
+    if (hasRemainingSocket) return;
     const player = this.players[playerId];
     player.connected = false;
     player.disconnectedAt = Date.now();
@@ -523,7 +540,13 @@ export class Room {
         break;
       }
       case 'empty': {
-        if (this.state.getWebSockets().length === 0 && !this.hasLivePlayers()) {
+        // H4: never wipe an in-progress game (timers will advance it to
+        // game_over; only then may GC reclaim the room).
+        if (
+          this.state.getWebSockets().length === 0 &&
+          !this.hasLivePlayers() &&
+          !this.inProgress
+        ) {
           await this.state.storage.deleteAll();
           this.resetCaches();
         }
@@ -643,7 +666,15 @@ export class Room {
   }
 
   hasLivePlayers() {
-    return this.playerList().some((p) => p.connected || p.disconnectedAt == null);
+    const now = Date.now();
+    // Count disconnected-but-still-in-hold players as live so empty GC
+    // cannot wipe a room whose players are mid-reconnect (H4).
+    return this.playerList().some(
+      (p) =>
+        p.connected ||
+        p.disconnectedAt == null ||
+        now - p.disconnectedAt < TIMING.DISCONNECT_HOLD_MS
+    );
   }
 
   connectedPlayers() {
@@ -729,11 +760,13 @@ export class Room {
       payload.endsAt = this.game.countdownEndsAt;
       payload.questionCount = this.game.questionCount;
     }
-    if (
-      (this.phase === PHASE.QUESTION || this.phase === PHASE.REVEAL) &&
-      this.game &&
-      this.questions
-    ) {
+    // C1: REVEAL must attach neither `question` nor `entries` to the
+    // state/welcome snapshot. `question_result` (broadcast in enterReveal and
+    // re-emitted by sendResumeFollowUps) drives the reveal UI; nesting a
+    // question/entries here makes the client run showQuestion/showScoreboard
+    // and skip the reveal overlay. Resume follow-ups still send
+    // `question` then `question_result` as separate messages.
+    if (this.phase === PHASE.QUESTION && this.game && this.questions) {
       const q = this.questions[this.game.questionIndex];
       // Nested `question` is what client routePhase/state handlers expect.
       if (q) payload.question = this.buildQuestionMessage(q, this.game.questionIndex);
@@ -743,11 +776,6 @@ export class Room {
     }
     if (this.phase === PHASE.GAME_OVER) {
       payload.finalStandings = this.scoreEntries();
-    }
-    if (this.phase === PHASE.REVEAL && this.lastReveal) {
-      // Scoreboard after the reveal is useful on resume; correctIndex is not
-      // included here (protocol: only question_result may carry it).
-      payload.entries = this.lastReveal.scoreboard;
     }
   }
 
@@ -935,7 +963,8 @@ export class Room {
       type: 'game_started',
       categoryId,
       questionCount: questions.length,
-      seed,
+      // H5: never send `seed` to clients — it would allow precomputing the
+      // shuffled answer order. Seed stays server-side in `this.game.seed`.
     });
     await this.setPhase(PHASE.COUNTDOWN);
     await this.scheduleTimer(this.game.countdownEndsAt, 'countdown_end');
@@ -961,7 +990,17 @@ export class Room {
         const pack = await res.json();
         const list = Array.isArray(pack) ? pack : pack.questions || [];
         for (const q of list) {
-          if (q && typeof q.q === 'string' && Array.isArray(q.choices) && q.choices.length === 4) {
+          // M: `correct` must be an integer 0..3 or the question is unanswerable
+          // after shuffle remap (order.indexOf → -1).
+          if (
+            q &&
+            typeof q.q === 'string' &&
+            Array.isArray(q.choices) &&
+            q.choices.length === 4 &&
+            Number.isInteger(q.correct) &&
+            q.correct >= 0 &&
+            q.correct <= 3
+          ) {
             pool.push(q);
           }
         }
@@ -1130,6 +1169,7 @@ export class Room {
   }
 
   async advanceAfterScoreboard() {
+    if (this.phase !== PHASE.SCOREBOARD) return;
     await this.cancelTimersOfType('scoreboard_end');
     if (!this.game || !this.questions) {
       await this.enterGameOver();
@@ -1221,7 +1261,10 @@ export class Room {
     });
 
     if (this.hostId === playerId) {
-      const next = this.playerList().sort((a, b) => a.id - b.id)[0];
+      // Only connected players may inherit host (match webSocketClose).
+      const next = this.playerList()
+        .filter((p) => p.connected)
+        .sort((a, b) => a.id - b.id)[0];
       this.hostId = next ? next.id : null;
       await this.state.storage.put('hostId', this.hostId);
       if (next) {
