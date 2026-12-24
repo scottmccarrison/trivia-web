@@ -71,8 +71,16 @@
         <button id="btn-save-nick" type="button" class="btn btn-ghost">Save</button>
       </div>
       <div id="lobby-roster" class="roster" aria-live="polite"></div>
+      <div id="lobby-nominees" class="lobby-nominees">
+        <h3 class="nominees-title">Nominees</h3>
+        <div id="nominees-list" class="nominees-list"></div>
+        <p id="nominees-hint" class="nominees-hint">Open Categories to nominate 1–2</p>
+      </div>
       <div class="actions">
         <button id="btn-ready" type="button" class="btn btn-primary">Ready</button>
+        <button id="btn-categories" type="button" class="btn btn-ghost">Categories</button>
+        <button id="btn-start-final-vote" type="button" class="btn btn-accent hidden" disabled>Start final vote</button>
+        <button id="btn-lock-vote" type="button" class="btn btn-accent hidden">Lock in</button>
         <button id="btn-start-game" type="button" class="btn btn-accent hidden" disabled>Start</button>
         <button id="btn-force-start" type="button" class="btn btn-ghost hidden">Force start</button>
       </div>
@@ -83,10 +91,12 @@
   <div id="overlay-category" class="overlay" role="dialog" aria-modal="true" aria-labelledby="cat-title" hidden>
     <div class="card">
       <h2 id="cat-title" class="title">Categories</h2>
-      <p class="subtitle" id="cat-hint">pick a category or start a vote</p>
+      <p class="subtitle" id="cat-hint">tap to nominate (up to 2)</p>
+      <p id="nom-counter" class="nom-counter" aria-live="polite">0/2 nominated</p>
       <div id="category-grid" class="category-grid"></div>
       <div class="actions">
         <button id="btn-start-vote" type="button" class="btn btn-primary hidden">Start vote</button>
+        <button id="btn-close-category" type="button" class="btn btn-ghost">Done</button>
       </div>
       <p id="category-status" class="status" aria-live="polite"></p>
     </div>

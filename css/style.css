@@ -515,6 +515,123 @@ input#join-code {
   opacity: 0.65;
 }
 
+/* ---------- lobby nominees ---------- */
+
+.lobby-nominees {
+  margin-top: 12px;
+  text-align: left;
+}
+
+.nominees-title {
+  margin: 0 0 8px;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  opacity: 0.75;
+}
+
+.nominees-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 28vh;
+  overflow-y: auto;
+}
+
+.nominee-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #1a1a24;
+  color: inherit;
+  cursor: default;
+  text-align: left;
+  font-size: 15px;
+}
+
+.nominee-row.is-votable {
+  cursor: pointer;
+}
+
+.nominee-row.is-votable:hover {
+  background: #22222e;
+}
+
+.nominee-row.is-mine {
+  border-color: #7c5cff;
+  box-shadow: 0 0 0 1px #7c5cff;
+  background: rgba(124, 92, 255, 0.12);
+}
+
+.nominee-name {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.nom-count {
+  flex: 0 0 auto;
+  font-size: 12px;
+  opacity: 0.7;
+  white-space: nowrap;
+}
+
+.nominees-hint {
+  margin: 8px 0 0;
+  font-size: 13px;
+  opacity: 0.65;
+}
+
+.nom-counter {
+  margin: 0 0 10px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  opacity: 0.85;
+  text-align: left;
+}
+
+.cat-card-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.cat-card.is-nominated {
+  border-color: #7c5cff;
+  box-shadow: 0 0 0 1px #7c5cff;
+}
+
+.cat-use {
+  align-self: flex-start;
+  margin-top: 4px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.08);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  user-select: none;
+}
+
+.cat-use:hover {
+  background: rgba(124, 92, 255, 0.35);
+  border-color: #7c5cff;
+}
+
 /* ---------- vote ---------- */
 
 .vote-list {

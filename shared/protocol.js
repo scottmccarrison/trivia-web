@@ -16,6 +16,9 @@ export const C2S = {
   SET_NICKNAME: 'set_nickname',
   SET_READY: 'set_ready',
   HOST_PICK_CATEGORY: 'host_pick_category',
+  NOMINATE_CATEGORY: 'nominate_category',
+  HOST_START_FINAL_VOTE: 'host_start_final_vote',
+  HOST_LOCK_VOTE: 'host_lock_vote',
   HOST_START_VOTE: 'host_start_vote',
   CAST_VOTE: 'cast_vote',
   HOST_START_GAME: 'host_start_game',
@@ -39,6 +42,7 @@ export const S2C = {
   PLAYER_UPDATED: 'player_updated',
   VOTE_STARTED: 'vote_started',
   VOTE_UPDATE: 'vote_update',
+  NOMINEES: 'nominees',
   CATEGORY_SELECTED: 'category_selected',
   GAME_STARTED: 'game_started',
   QUESTION: 'question',
@@ -149,8 +153,11 @@ export const CATEGORY_IDS = [
  * - set_nickname: `{name}`
  * - set_ready: `{ready: boolean}`
  * - host_pick_category: `{categoryId}`
- * - host_start_vote: `{categoryIds?}`
- * - cast_vote: `{categoryId}`
+ * - nominate_category: `{categoryId}` toggle on/off, max 2 per player (mixed allowed)
+ * - host_start_final_vote: `{}` host only; votable set = unique current nominees
+ * - host_lock_vote: `{}` host only; end final vote early
+ * - host_start_vote: `{categoryIds?}` legacy full-catalog vote
+ * - cast_vote: `{categoryId}` one vote per player (recast replaces)
  * - host_start_game: `{}`
  * - submit_answer: `{questionId, choiceIndex}`
  * - host_skip_question: `{}`
@@ -163,7 +170,8 @@ export const CATEGORY_IDS = [
  * - welcome: `{sessionId, resumeToken, playerId, isHost, color, phase, roster, category?, you: {id, playerId, name, score, streak, ready}, inProgress}` plus phase snapshot fields (see below)
  * - state: phase-specific snapshot (same phase fields as welcome)
  * Phase snapshot fields (welcome/state only; NEVER `correct`/`correctIndex`):
- * - voting: `{categoryIds, tally, endsAt}`
+ * - lobby/ready (and every snapshot): `{nominations, myNominations, votable}`
+ * - voting: `{categoryIds, tally, endsAt, voteKind, myVote}`
  * - countdown: `{endsAt, questionCount}`
  * - question: `{question}` (question payload, no answers)
  * - reveal: no extra fields (resume uses `question` then `question_result` follow-ups)
@@ -172,8 +180,9 @@ export const CATEGORY_IDS = [
  * After `welcome`, the server also re-emits live-phase S2C for resume:
  * `question`, then `question_result` (reveal only), `scoreboard`, or `game_over`.
  * - player_joined / player_left / player_updated: `{player: PublicPlayer}`
- * - vote_started: `{categoryIds, endsAt}`
+ * - vote_started: `{categoryIds, endsAt, kind: 'final'|'catalog'}`
  * - vote_update: `{tally: Object<string,number>, endsAt}`
+ * - nominees: `{nominations: {categoryId, count}[], myNominations: string[], votable: boolean}`
  * - category_selected: `{categoryId, by: 'host'|'vote'}`
  * - game_started: `{categoryId, questionCount: 10}` (shuffle `seed` is server-side only)
  * - question: `{questionId, n, total, q, choices: string[4], endsAt, answeredCount, myChoice: number|null}` (NO correct; myChoice is this player's locked answer 0..3, or null)
