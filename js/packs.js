@@ -24,14 +24,26 @@ export const FALLBACK_CATEGORIES = [
 let cache = null;
 
 /**
+ * Path prefix when served under a subpath (e.g. /trivia).
+ * Same pattern as net.js urlPrefix().
+ * @returns {string}
+ */
+function urlPrefix() {
+  const m = location.pathname.match(/^\/[^/]+/);
+  return m ? m[0] : '';
+}
+
+/**
  * Load categories, preferring the remote pack.
  * @param {string} [url]
  * @returns {Promise<{id: string, name: string, questionCount: number}[]>}
  */
-export async function loadCategories(url = '/data/categories.json') {
+export async function loadCategories(url) {
   if (cache) return cache;
+  // Honour PATH_PREFIX so /data resolves under /trivia (etc).
+  const fetchUrl = url || `${urlPrefix()}/data/categories.json`;
   try {
-    const resp = await fetch(url, { cache: 'no-cache' });
+    const resp = await fetch(fetchUrl, { cache: 'no-cache' });
     if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
     const body = await resp.json();
     if (!Array.isArray(body) || body.length === 0) throw new Error('empty pack');

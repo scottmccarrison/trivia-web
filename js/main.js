@@ -88,6 +88,13 @@ function cachedResume(room) {
     return '';
   }
 }
+function clearResume(room) {
+  try {
+    localStorage.removeItem(resumeKey(room));
+  } catch {
+    /* ignore */
+  }
+}
 
 // ---------------------------------------------------------------------------
 // Ambient background (live under overlays)
@@ -166,6 +173,10 @@ const app = {
     selectedCategory: null,
     prevScores: {},
     lastResult: null,
+    /** Question id we already answered (resume lock) (H3). */
+    answeredQuestionId: null,
+    /** Choice index for answeredQuestionId, if known (H3). */
+    myChoiceIndex: null,
   },
 
   /**
@@ -303,7 +314,11 @@ function handleMessage(data) {
       if (data.category) app.state.selectedCategory = data.category;
 
       // Rebuild UI from any resume snapshot fields, else route by phase.
-      if (data.question) {
+      // During reveal, prefer reveal UX — do not race to question/scoreboard (C1/M4).
+      if (data.phase === 'reveal') {
+        if (data.question) game.setQuestionContext(data.question);
+        game.showReveal(data.question_result || data);
+      } else if (data.question) {
         game.showQuestion(data.question);
       } else if (data.entries || data.scoreboard) {
         scoreboard.showScoreboard({ entries: data.entries || data.scoreboard });
@@ -339,17 +354,22 @@ function handleMessage(data) {
         app.state.voteCategoryIds = data.categoryIds;
       }
       if (data.question) {
-        // Full question snapshot on state resume.
-        game.showQuestion(data.question);
+        // Full question snapshot on state resume — unless we are in reveal (C1).
+        if (data.phase !== 'reveal') game.showQuestion(data.question);
+        else game.setQuestionContext(data.question);
       }
       const sbEntries = data.entries || data.scoreboard;
-      if (sbEntries) {
+      // Do not auto-advance to scoreboard from a combined snapshot during reveal (C1).
+      if (sbEntries && data.phase !== 'reveal') {
         scoreboard.showScoreboard({ entries: sbEntries });
       }
       if (data.finalStandings) {
         scoreboard.showFinal({ finalStandings: data.finalStandings });
       }
-      if (!data.question && !sbEntries && !data.finalStandings) {
+      if (data.phase === 'reveal') {
+        // Prefer reveal UX; placeholder if question_result is not present (M4).
+        game.showReveal(data.question_result || data);
+      } else if (!data.question && !sbEntries && !data.finalStandings) {
         routePhase(app.state.phase, data);
       } else if (data.phase === 'countdown' && data.endsAt && !data.question) {
         // Countdown without a question payload still needs a timer.
@@ -394,9 +414,21 @@ function handleMessage(data) {
             name: p.name || app.state.you?.name,
             score: Number(p.score ?? app.state.you?.score) || 0,
           };
+          // Host transfer: keep local isHost in sync (H1).
+          if (typeof p.isHost !== 'undefined') {
+            app.state.isHost = !!p.isHost;
+          }
+        } else if (p.isHost) {
+          // Another player is host — we are not (H1).
+          app.state.isHost = false;
         }
       }
       lobby.render();
+      // Re-render final host controls when standings are visible (H1).
+      if (app.activeOverlay() === 'final') {
+        const btnPlayAgain = document.getElementById('btn-play-again');
+        if (btnPlayAgain) btnPlayAgain.classList.toggle('hidden', !app.state.isHost);
+      }
       break;
     }
 
@@ -596,6 +628,20 @@ function startConnection(room, name) {
     onError: () => {
       /* toast via close/reconnect */
     },
+    onFatal: (message) => {
+      // Bad/unknown room or reconnect gave up (H2): back to home/join.
+      app.state.roomCode = '';
+      if (app.net) {
+        app.net.close();
+        app.net = null;
+      }
+      game.stopTimer();
+      app.toast(message || 'Room not found');
+      const status = document.getElementById('home-status');
+      if (status) status.textContent = message || 'Room not found';
+      app.state.isHost = false;
+      app.showOverlay('home');
+    },
   });
   // Identity is sent in hello; also cache the name.
   if (name) cacheName(room, name);
@@ -726,6 +772,37 @@ function wireChrome() {
       applyMuteUi();
     });
   }
+
+  // Always-available Leave: closes WS and clears room state (M3).
+  const leaveBtns = [
+    document.getElementById('btn-leave'),
+    document.getElementById('btn-leave-final'),
+  ].filter(Boolean);
+  for (const btn of leaveBtns) {
+    btn.addEventListener('click', () => leaveRoom());
+  }
+}
+
+/**
+ * Leave the current room: close WS, clear room state, return home (M3).
+ */
+function leaveRoom() {
+  const room = app.state.roomCode;
+  // Clear roomCode first so onClose does not toast "Reconnecting…".
+  app.state.roomCode = '';
+  if (app.net) {
+    app.net.close();
+    app.net = null;
+  }
+  game.stopTimer();
+  if (room) clearResume(room);
+  app.state.phase = 'home';
+  app.state.isHost = false;
+  app.state.roster = [];
+  app.state.myVote = null;
+  app.state.answeredQuestionId = null;
+  app.state.myChoiceIndex = null;
+  app.showOverlay('home');
 }
 
 // ---------------------------------------------------------------------------

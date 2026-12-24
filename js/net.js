@@ -35,9 +35,12 @@ export function generateRoomCode() {
  * @param {() => void} [opts.onOpen]
  * @param {(ev: CloseEvent) => void} [opts.onClose]
  * @param {(err: unknown) => void} [opts.onError]
+ * @param {(message: string) => void} [opts.onFatal] give-up (no more reconnect)
  */
 export function createNet(opts) {
   const listeners = Object.create(null);
+  /** Max reconnect tries when we have never received `welcome` (H2). */
+  const MAX_RECONNECT_NO_WELCOME = 3;
   let ws = null;
   let closedByUser = false;
   let reconnectAttempts = 0;
@@ -46,6 +49,8 @@ export function createNet(opts) {
   let roomCode = String(opts.roomCode || '').toUpperCase();
   let name = opts.name || '';
   let resumeToken = opts.resumeToken || '';
+  /** True once the server has sent `welcome` (session is real). */
+  let gotWelcome = false;
 
   function emit(event, payload) {
     const fns = listeners[event];
@@ -125,8 +130,19 @@ export function createNet(opts) {
 
       // Track identity / resumeToken from welcome.
       if (data.type === 'welcome') {
+        gotWelcome = true;
         if (typeof data.resumeToken === 'string' && data.resumeToken) {
           resumeToken = data.resumeToken;
+        }
+      }
+
+      // 404-class room errors before welcome: stop, do not reconnect (H2).
+      if (data.type === 'error' && !gotWelcome) {
+        const code = String(data.code || '');
+        const msg = String(data.message || '');
+        if (/not[_ ]?found|not[_ ]?initialized|unknown|no[_ ]?room|404/i.test(`${code} ${msg}`)) {
+          giveUp('Room not found');
+          return;
         }
       }
 
@@ -147,14 +163,49 @@ export function createNet(opts) {
 
     ws.addEventListener('close', (e) => {
       clearTimers();
+      if (closedByUser) {
+        opts.onClose && opts.onClose(e);
+        emit('close', e);
+        return;
+      }
+      // Never welcomed = bad/unknown room or rejected join. Do not spin (H2).
+      if (!gotWelcome) {
+        giveUp('Room not found');
+        return;
+      }
       opts.onClose && opts.onClose(e);
       emit('close', e);
-      if (!closedByUser) scheduleReconnect();
+      scheduleReconnect();
     });
+  }
+
+  /**
+   * Stop all reconnect activity and notify the caller (H2).
+   * @param {string} message
+   */
+  function giveUp(message) {
+    closedByUser = true;
+    clearTimers();
+    // Notify before socket close so the caller can clear room state first
+    // (avoids a spurious "Reconnecting…" toast from onClose).
+    opts.onFatal && opts.onFatal(message);
+    emit('fatal', message);
+    if (ws) {
+      try {
+        ws.close();
+      } catch {
+        /* ignore */
+      }
+    }
   }
 
   function scheduleReconnect() {
     if (closedByUser || reconnectTimer) return;
+    // Cap attempts when never welcomed so we cannot retry forever (H2).
+    if (!gotWelcome && reconnectAttempts >= MAX_RECONNECT_NO_WELCOME) {
+      giveUp('Room not found');
+      return;
+    }
     reconnectAttempts += 1;
     const delay = Math.min(10000, 400 * Math.pow(1.6, reconnectAttempts));
     reconnectTimer = setTimeout(() => {
