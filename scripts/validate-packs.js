@@ -1,11 +1,11 @@
 #!/usr/bin/env node
 // Validates bundled trivia question packs under data/.
-// Self-contained CommonJS (no package.json required). Run: node scripts/validate-packs.js
-'use strict';
+// ES module (root package.json has "type": "module"). Run: node scripts/validate-packs.js
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const fs = require('fs');
-const path = require('path');
-
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 const DATA_DIR = path.join(ROOT, 'data');
 const INDEX_FILE = path.join(DATA_DIR, 'categories.json');
