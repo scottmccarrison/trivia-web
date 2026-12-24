@@ -119,6 +119,21 @@ export function initScoreboard(app) {
    * @param {{entries: Array}} msg
    */
   function showScoreboard(msg) {
+    const answerEl = document.getElementById('sb-answer');
+    const qEl = document.getElementById('sb-question');
+    const correctEl = document.getElementById('sb-correct');
+    const last = app.state.lastResult || {};
+    const qText = last.q || '';
+    const correctText = last.correctText || '';
+    if (answerEl && qEl && correctEl && (qText || correctText)) {
+      qEl.textContent = qText;
+      correctEl.textContent = correctText
+        ? `Answer: ${correctText}`
+        : 'Answer revealed';
+      answerEl.hidden = false;
+    } else if (answerEl) {
+      answerEl.hidden = true;
+    }
     renderList(sbList, msg.entries, { animate: true });
     app.showOverlay('scoreboard');
   }
