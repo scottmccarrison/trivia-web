@@ -739,7 +739,7 @@ export class Room {
       inProgress: !!this.inProgress,
     };
     if (this.category) payload.category = this.category;
-    this.applyPhaseSnapshot(payload);
+    this.applyPhaseSnapshot(payload, playerId);
     return payload;
   }
 
@@ -749,8 +749,11 @@ export class Room {
    *
    * Anti-cheat: never puts `correct`/`correctIndex` here. Those travel only
    * on `question_result` (see sendResumeFollowUps).
+   *
+   * @param {object} payload - mutated in place
+   * @param {number|null} playerId - receiver, so `myChoice` is per-socket
    */
-  applyPhaseSnapshot(payload) {
+  applyPhaseSnapshot(payload, playerId = null) {
     if (this.phase === PHASE.VOTING && this.vote) {
       payload.categoryIds = this.vote.categoryIds;
       payload.tally = { ...this.vote.tally };
@@ -769,7 +772,7 @@ export class Room {
     if (this.phase === PHASE.QUESTION && this.game && this.questions) {
       const q = this.questions[this.game.questionIndex];
       // Nested `question` is what client routePhase/state handlers expect.
-      if (q) payload.question = this.buildQuestionMessage(q, this.game.questionIndex);
+      if (q) payload.question = this.buildQuestionMessage(q, this.game.questionIndex, playerId);
     }
     if (this.phase === PHASE.SCOREBOARD) {
       payload.entries = this.scoreEntries();
@@ -784,7 +787,7 @@ export class Room {
    * handlers (question / question_result / scoreboard / game_over) rebuild
    * the full UI. correctIndex is only sent via `question_result`.
    */
-  sendResumeFollowUps(ws) {
+  sendResumeFollowUps(ws, playerId) {
     const send = (obj) => {
       try {
         ws.send(JSON.stringify(obj));
@@ -794,13 +797,13 @@ export class Room {
     };
     if (this.phase === PHASE.QUESTION && this.game && this.questions) {
       const q = this.questions[this.game.questionIndex];
-      if (q) send(this.buildQuestionMessage(q, this.game.questionIndex));
+      if (q) send(this.buildQuestionMessage(q, this.game.questionIndex, playerId));
     }
     if (this.phase === PHASE.REVEAL) {
       // Choice labels first (no answers), then the reveal (only correctIndex carrier).
       if (this.game && this.questions) {
         const q = this.questions[this.game.questionIndex];
-        if (q) send(this.buildQuestionMessage(q, this.game.questionIndex));
+        if (q) send(this.buildQuestionMessage(q, this.game.questionIndex, playerId));
       }
       if (this.lastReveal) {
         send({ type: 'question_result', ...this.lastReveal });
@@ -821,19 +824,27 @@ export class Room {
     } catch {
       /* ignore */
     }
-    this.sendResumeFollowUps(ws);
+    this.sendResumeFollowUps(ws, playerId);
   }
 
   broadcastState() {
-    const snapshot = {
-      type: 'state',
-      phase: this.phase,
-      roster: this.roster(),
-      inProgress: !!this.inProgress,
-    };
-    if (this.category) snapshot.category = this.category;
-    this.applyPhaseSnapshot(snapshot);
-    this.broadcast(snapshot);
+    // Per-socket so `question.myChoice` reflects only the receiving player.
+    for (const ws of this.state.getWebSockets()) {
+      const m = ws.deserializeAttachment() || {};
+      const snapshot = {
+        type: 'state',
+        phase: this.phase,
+        roster: this.roster(),
+        inProgress: !!this.inProgress,
+      };
+      if (this.category) snapshot.category = this.category;
+      this.applyPhaseSnapshot(snapshot, m.playerId ?? null);
+      try {
+        ws.send(JSON.stringify(snapshot));
+      } catch {
+        /* ignore */
+      }
+    }
   }
 
   broadcast(obj) {
@@ -1051,10 +1062,15 @@ export class Room {
   }
 
   /**
-   * Client-safe question payload. NEVER includes correct/correctIndex.
+   * Client-safe question payload. NEVER includes correct/correctIndex
+   * or other players' choices. `myChoice` is the receiving player's locked
+   * answer (0..3), or null if they have not answered yet (H3b).
    */
-  buildQuestionMessage(q, index) {
-    const answeredCount = Object.keys(this.answers[q.id] || {}).length;
+  buildQuestionMessage(q, index, playerId = null) {
+    const bucket = this.answers[q.id] || {};
+    const answeredCount = Object.keys(bucket).length;
+    const myChoice =
+      playerId != null && bucket[playerId] != null ? bucket[playerId] : null;
     return {
       type: 'question',
       questionId: q.id,
@@ -1064,6 +1080,7 @@ export class Room {
       choices: q.choices.slice(),
       endsAt: this.game.questionEndsAt,
       answeredCount,
+      myChoice,
     };
   }
 

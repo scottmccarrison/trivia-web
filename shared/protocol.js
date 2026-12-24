@@ -176,7 +176,7 @@ export const CATEGORY_IDS = [
  * - vote_update: `{tally: Object<string,number>, endsAt}`
  * - category_selected: `{categoryId, by: 'host'|'vote'}`
  * - game_started: `{categoryId, questionCount: 10}` (shuffle `seed` is server-side only)
- * - question: `{questionId, n, total, q, choices: string[4], endsAt, answeredCount}` (NO correct)
+ * - question: `{questionId, n, total, q, choices: string[4], endsAt, answeredCount, myChoice: number|null}` (NO correct; myChoice is this player's locked answer 0..3, or null)
  * - answer_locked: `{playerId}`
  * - question_result: `{questionId, correctIndex, distribution: number[4], pointsDelta: Object<string,number>, scoreboard: ScoreEntry[]}`
  * - scoreboard: `{entries: ScoreEntry[]}`
