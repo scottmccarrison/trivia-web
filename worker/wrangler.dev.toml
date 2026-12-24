@@ -1,0 +1,36 @@
+# Dev worker for trivia-web. Completely isolated from prod.
+#
+# Deploy with:
+#   cd ~/projects/trivia-web/worker
+#   npx wrangler deploy --config wrangler.dev.toml
+#
+# Named trivia-api-dev and bound to mccarrison.me/trividev. Own Durable
+# Object namespace (worker name differs from prod) so room codes do not
+# collide with mccarrison.me/trivia.
+
+name = "trivia-api-dev"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+routes = [
+  { pattern = "mccarrison.me/trividev", zone_name = "mccarrison.me" },
+  { pattern = "mccarrison.me/trividev/*", zone_name = "mccarrison.me" },
+]
+
+[vars]
+PATH_PREFIX = "/trividev"
+
+# Static asset binding: serves the parent trivia-web directory at the
+# worker root. The bundle is whatever is checked out at deploy time.
+[assets]
+directory = "../"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+[[durable_objects.bindings]]
+name = "ROOMS"
+class_name = "Room"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Room"]
