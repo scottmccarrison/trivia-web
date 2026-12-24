@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0b0f" />
+  <title>Trivia</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Live ambient surface underneath all overlay modals -->
+  <canvas id="bg" aria-hidden="true"></canvas>
+
+  <!-- Sticky chrome: room, mute, timer -->
+  <header id="chrome" class="hidden">
+    <div id="chrome-left">
+      <span id="chrome-room" class="room-pill" hidden></span>
+    </div>
+    <div id="chrome-center">
+      <div id="timer-bar-wrap" aria-live="polite" aria-atomic="true">
+        <div id="timer-bar"><div id="timer-bar-fill"></div></div>
+        <div id="timer-label"></div>
+      </div>
+    </div>
+    <div id="chrome-right">
+      <button id="mute-btn" type="button" aria-pressed="false" title="Mute">♪</button>
+    </div>
+  </header>
+
+  <!-- ===== Overlay screens (only one visible at a time) ===== -->
+
+  <div id="overlay-home" class="overlay" role="dialog" aria-modal="true" aria-labelledby="home-title">
+    <div class="card">
+      <h1 id="home-title" class="title">Trivia</h1>
+      <p class="subtitle">host a room or jump in with a code</p>
+      <button id="btn-host" type="button" class="btn btn-primary">Host game</button>
+      <div class="divider"><span>or</span></div>
+      <div class="join-row">
+        <label class="sr-only" for="join-code">Room code</label>
+        <input id="join-code" type="text" maxlength="4" placeholder="CODE"
+               autocomplete="off" autocapitalize="characters" spellcheck="false" />
+        <button id="btn-join" type="button" class="btn btn-primary">Join</button>
+      </div>
+      <p id="home-status" class="status" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <div id="overlay-nickname" class="overlay" role="dialog" aria-modal="true" aria-labelledby="nick-title" hidden>
+    <div class="card">
+      <h2 id="nick-title" class="title">Pick a name</h2>
+      <p class="subtitle">1–16 characters</p>
+      <label class="sr-only" for="nick-input">Nickname</label>
+      <input id="nick-input" type="text" maxlength="16" placeholder="nickname" autocomplete="off" />
+      <button id="btn-nick-go" type="button" class="btn btn-primary">Continue</button>
+      <p id="nick-status" class="status" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <div id="overlay-lobby" class="overlay" role="dialog" aria-modal="true" aria-labelledby="lobby-title" hidden>
+    <div class="card">
+      <h2 id="lobby-title" class="title">Lobby</h2>
+      <div class="code-row">
+        <div class="code-display">CODE: <span id="lobby-code">----</span></div>
+        <button id="btn-copy-link" type="button" class="btn btn-ghost">Copy link</button>
+      </div>
+      <div class="nick-row">
+        <label class="sr-only" for="lobby-nick">Your nickname</label>
+        <input id="lobby-nick" type="text" maxlength="16" autocomplete="off" />
+        <button id="btn-save-nick" type="button" class="btn btn-ghost">Save</button>
+      </div>
+      <div id="lobby-roster" class="roster" aria-live="polite"></div>
+      <div class="actions">
+        <button id="btn-ready" type="button" class="btn btn-primary">Ready</button>
+        <button id="btn-start-game" type="button" class="btn btn-accent hidden" disabled>Start</button>
+        <button id="btn-force-start" type="button" class="btn btn-ghost hidden">Force start</button>
+      </div>
+      <p id="lobby-status" class="status" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <div id="overlay-category" class="overlay" role="dialog" aria-modal="true" aria-labelledby="cat-title" hidden>
+    <div class="card">
+      <h2 id="cat-title" class="title">Categories</h2>
+      <p class="subtitle" id="cat-hint">pick a category or start a vote</p>
+      <div id="category-grid" class="category-grid"></div>
+      <div class="actions">
+        <button id="btn-start-vote" type="button" class="btn btn-primary hidden">Start vote</button>
+      </div>
+      <p id="category-status" class="status" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <div id="overlay-vote" class="overlay" role="dialog" aria-modal="true" aria-labelledby="vote-title" hidden>
+    <div class="card">
+      <h2 id="vote-title" class="title">Vote</h2>
+      <p class="subtitle" id="vote-countdown" aria-live="polite">—</p>
+      <div id="vote-list" class="vote-list"></div>
+      <p id="vote-status" class="status" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <div id="overlay-question" class="overlay overlay-game" role="dialog" aria-modal="true" aria-labelledby="q-prompt" hidden>
+    <div class="game-panel">
+      <div class="q-meta">
+        <span id="q-counter">Q 1/10</span>
+        <span id="q-answered-dots" class="answered-dots" title="players locked in"></span>
+      </div>
+      <h2 id="q-prompt" class="q-prompt">…</h2>
+      <div id="answer-tiles" class="answer-tiles" role="group" aria-label="Answers"></div>
+      <p id="q-status" class="status" aria-live="polite"></p>
+      <div class="host-tools hidden" id="q-host-tools">
+        <button id="btn-skip-q" type="button" class="btn btn-ghost btn-sm">Skip</button>
+        <button id="btn-end-game" type="button" class="btn btn-ghost btn-sm">End</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="overlay-reveal" class="overlay overlay-game" role="dialog" aria-modal="true" aria-labelledby="reveal-title" hidden>
+    <div class="game-panel">
+      <h2 id="reveal-title" class="title">Results</h2>
+      <div id="reveal-choices" class="answer-tiles reveal-choices"></div>
+      <div id="reveal-delta" class="reveal-delta"></div>
+      <div id="reveal-dist" class="dist-bars" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <div id="overlay-scoreboard" class="overlay" role="dialog" aria-modal="true" aria-labelledby="sb-title" hidden>
+    <div class="card">
+      <h2 id="sb-title" class="title">Scoreboard</h2>
+      <ol id="sb-list" class="sb-list" aria-live="polite"></ol>
+    </div>
+  </div>
+
+  <div id="overlay-final" class="overlay" role="dialog" aria-modal="true" aria-labelledby="final-title" hidden>
+    <div class="card">
+      <h2 id="final-title" class="title">Final standings</h2>
+      <div id="podium" class="podium"></div>
+      <ol id="final-list" class="sb-list" aria-live="polite"></ol>
+      <div class="actions">
+        <button id="btn-play-again" type="button" class="btn btn-primary hidden">Play again</button>
+      </div>
+    </div>
+  </div>
+
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <div id="toast" class="toast" hidden></div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

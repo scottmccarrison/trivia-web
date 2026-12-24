@@ -1,0 +1,283 @@
+/**
+ * WebSocket client for the trivia room protocol.
+ *
+ * Connects to: GET /api/room/{CODE}?name=&resumeToken= (WebSocket)
+ * Room codes: 4 chars from ABCDEFGHJKLMNPQRSTUVWXYZ (no I/O).
+ *
+ * Session object exposes typed send helpers for every client→server
+ * message and re-emits every server→client type as an event of the
+ * same name. Reconnect uses a resumeToken cached by the caller.
+ */
+
+/** Alphabet for room codes — no I/O. */
+export const ROOM_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ';
+
+/**
+ * Generate a 4-char room code from the no-I/O alphabet.
+ * @returns {string}
+ */
+export function generateRoomCode() {
+  let out = '';
+  const bytes = new Uint8Array(4);
+  crypto.getRandomValues(bytes);
+  for (let i = 0; i < 4; i++) {
+    out += ROOM_ALPHABET[bytes[i] % ROOM_ALPHABET.length];
+  }
+  return out;
+}
+
+/**
+ * @param {object} opts
+ * @param {string} opts.roomCode
+ * @param {string} [opts.name]
+ * @param {string} [opts.resumeToken]
+ * @param {(msg: object) => void} opts.onMessage
+ * @param {() => void} [opts.onOpen]
+ * @param {(ev: CloseEvent) => void} [opts.onClose]
+ * @param {(err: unknown) => void} [opts.onError]
+ */
+export function createNet(opts) {
+  const listeners = Object.create(null);
+  let ws = null;
+  let closedByUser = false;
+  let reconnectAttempts = 0;
+  let reconnectTimer = null;
+  let pingTimer = null;
+  let roomCode = String(opts.roomCode || '').toUpperCase();
+  let name = opts.name || '';
+  let resumeToken = opts.resumeToken || '';
+
+  function emit(event, payload) {
+    const fns = listeners[event];
+    if (!fns) return;
+    for (const fn of fns) {
+      try {
+        fn(payload);
+      } catch (e) {
+        console.error(e);
+      }
+    }
+  }
+
+  function urlPrefix() {
+    const m = location.pathname.match(/^\/[^/]+/);
+    return m ? m[0] : '';
+  }
+
+  function buildWsUrl(code) {
+    const proto = location.protocol === 'https:' ? 'wss:' : 'ws:';
+    const params = new URLSearchParams();
+    if (name) params.set('name', name);
+    if (resumeToken) params.set('resumeToken', resumeToken);
+    const qs = params.toString();
+    return `${proto}//${location.host}${urlPrefix()}/api/room/${code}${qs ? `?${qs}` : ''}`;
+  }
+
+  function sendRaw(obj) {
+    if (ws && ws.readyState === WebSocket.OPEN) {
+      ws.send(JSON.stringify(obj));
+      return true;
+    }
+    return false;
+  }
+
+  function clearTimers() {
+    if (reconnectTimer) {
+      clearTimeout(reconnectTimer);
+      reconnectTimer = null;
+    }
+    if (pingTimer) {
+      clearInterval(pingTimer);
+      pingTimer = null;
+    }
+  }
+
+  function attach() {
+    clearTimers();
+    try {
+      ws = new WebSocket(buildWsUrl(roomCode));
+    } catch (e) {
+      opts.onError && opts.onError(e);
+      scheduleReconnect();
+      return;
+    }
+
+    ws.addEventListener('open', () => {
+      reconnectAttempts = 0;
+      // Identify ourselves; server replies with `welcome`.
+      sendRaw({ type: 'hello', name: name || undefined });
+      // Keep-alive; server replies with `pong`.
+      pingTimer = setInterval(() => {
+        sendRaw({ type: 'ping' });
+      }, 25000);
+      opts.onOpen && opts.onOpen();
+      emit('open', {});
+    });
+
+    ws.addEventListener('message', (e) => {
+      let data;
+      try {
+        data = JSON.parse(e.data);
+      } catch {
+        return;
+      }
+      if (!data || typeof data.type !== 'string') return;
+
+      // Track identity / resumeToken from welcome.
+      if (data.type === 'welcome') {
+        if (typeof data.resumeToken === 'string' && data.resumeToken) {
+          resumeToken = data.resumeToken;
+        }
+      }
+
+      if (opts.onMessage) {
+        try {
+          opts.onMessage(data);
+        } catch (err) {
+          console.error(err);
+        }
+      }
+      emit(data.type, data);
+    });
+
+    ws.addEventListener('error', (e) => {
+      opts.onError && opts.onError(e);
+      emit('error', e);
+    });
+
+    ws.addEventListener('close', (e) => {
+      clearTimers();
+      opts.onClose && opts.onClose(e);
+      emit('close', e);
+      if (!closedByUser) scheduleReconnect();
+    });
+  }
+
+  function scheduleReconnect() {
+    if (closedByUser || reconnectTimer) return;
+    reconnectAttempts += 1;
+    const delay = Math.min(10000, 400 * Math.pow(1.6, reconnectAttempts));
+    reconnectTimer = setTimeout(() => {
+      reconnectTimer = null;
+      attach();
+    }, delay);
+  }
+
+  attach();
+
+  return {
+    /**
+     * Register a listener. Also supports the `onMessage` constructor hook.
+     * @param {string} event
+     * @param {(payload: any) => void} fn
+     */
+    on(event, fn) {
+      (listeners[event] = listeners[event] || []).push(fn);
+    },
+
+    /** @param {string} [newName] */
+    setName(newName) {
+      name = (newName || '').slice(0, 16);
+    },
+
+    /** @returns {string} */
+    get name() {
+      return name;
+    },
+
+    get roomCode() {
+      return roomCode;
+    },
+
+    get resumeToken() {
+      return resumeToken;
+    },
+
+    get isOpen() {
+      return !!(ws && ws.readyState === WebSocket.OPEN);
+    },
+
+    // ---- client → server helpers (exact protocol) ----
+
+    /** {{name?}} */
+    sendHello(n) {
+      return sendRaw({ type: 'hello', name: n || name || undefined });
+    },
+
+    /** {name} */
+    sendSetNickname(n) {
+      name = (n || '').slice(0, 16);
+      return sendRaw({ type: 'set_nickname', name });
+    },
+
+    /** {ready: boolean} */
+    sendSetReady(ready) {
+      return sendRaw({ type: 'set_ready', ready: !!ready });
+    },
+
+    /** {categoryId} */
+    sendHostPickCategory(categoryId) {
+      return sendRaw({ type: 'host_pick_category', categoryId });
+    },
+
+    /** {categoryIds?} */
+    sendHostStartVote(categoryIds) {
+      return sendRaw({
+        type: 'host_start_vote',
+        categoryIds: Array.isArray(categoryIds) ? categoryIds : undefined,
+      });
+    },
+
+    /** {categoryId} */
+    sendCastVote(categoryId) {
+      return sendRaw({ type: 'cast_vote', categoryId });
+    },
+
+    /** {} */
+    sendHostStartGame() {
+      return sendRaw({ type: 'host_start_game' });
+    },
+
+    /** {questionId, choiceIndex} */
+    sendSubmitAnswer(questionId, choiceIndex) {
+      return sendRaw({ type: 'submit_answer', questionId, choiceIndex });
+    },
+
+    /** {} */
+    sendHostSkipQuestion() {
+      return sendRaw({ type: 'host_skip_question' });
+    },
+
+    /** {targetId} */
+    sendHostKick(targetId) {
+      return sendRaw({ type: 'host_kick', targetId });
+    },
+
+    /** {} */
+    sendHostEndGame() {
+      return sendRaw({ type: 'host_end_game' });
+    },
+
+    /** {} */
+    sendPlayAgain() {
+      return sendRaw({ type: 'play_again' });
+    },
+
+    /** {} */
+    sendPing() {
+      return sendRaw({ type: 'ping' });
+    },
+
+    close() {
+      closedByUser = true;
+      clearTimers();
+      if (ws) {
+        try {
+          ws.close();
+        } catch {
+          /* ignore */
+        }
+      }
+    },
+  };
+}
