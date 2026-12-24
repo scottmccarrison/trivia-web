@@ -35,6 +35,24 @@ function mulberry32(a) {
   };
 }
 
+/**
+ * Normalize a nominations payload from storage (JSON keys are strings).
+ * @param {unknown} raw
+ * @returns {Object<string, string[]>}
+ */
+function normalizeNominations(raw) {
+  const out = {};
+  if (!raw || typeof raw !== 'object') return out;
+  for (const [k, v] of Object.entries(raw)) {
+    if (!Array.isArray(v)) continue;
+    const ids = v
+      .filter((x) => typeof x === 'string' && CATEGORY_IDS.includes(x))
+      .slice(0, 2);
+    if (ids.length) out[String(k)] = ids;
+  }
+  return out;
+}
+
 /** Fisher-Yates shuffle copy using rng(). */
 function shuffle(arr, rng) {
   const a = arr.slice();
@@ -74,6 +92,8 @@ export class Room {
     this.resumeTokens = null;
     this.category = null;
     this.vote = null;
+    /** @type {Object<string, string[]>|null} playerId -> up to 2 category ids */
+    this.nominations = null;
     this.game = null;
     this.questions = null;
     this.answers = null;
@@ -310,11 +330,47 @@ export class Room {
           this.sendErr(ws, 'bad_category', 'unknown category');
           break;
         }
-        if (this.phase !== PHASE.LOBBY && this.phase !== PHASE.CATEGORY && this.phase !== PHASE.READY) {
+        // Host pick is allowed in lobby/category/ready and also during a
+        // vote (it cancels the vote and locks the category).
+        if (
+          this.phase !== PHASE.LOBBY &&
+          this.phase !== PHASE.CATEGORY &&
+          this.phase !== PHASE.READY &&
+          this.phase !== PHASE.VOTING
+        ) {
           break;
         }
         if (this.phase === PHASE.LOBBY) await this.setPhase(PHASE.CATEGORY);
         await this.selectCategory(categoryId, 'host');
+        break;
+      }
+      case 'nominate_category': {
+        await this.handleNominateCategory(ws, playerId, data);
+        break;
+      }
+      case 'host_start_final_vote': {
+        if (player.id !== this.hostId) break;
+        if (
+          this.phase !== PHASE.LOBBY &&
+          this.phase !== PHASE.CATEGORY &&
+          this.phase !== PHASE.READY
+        ) {
+          break;
+        }
+        // Ignore while a final vote is already running.
+        if (this.vote && this.vote.kind === 'final') break;
+        const ids = this.uniqueNomineeIds();
+        if (!ids.length) {
+          this.sendErr(ws, 'no_nominees', 'nominate at least one category first');
+          break;
+        }
+        await this.startVote(ids, 'final');
+        break;
+      }
+      case 'host_lock_vote': {
+        if (player.id !== this.hostId) break;
+        if (this.phase !== PHASE.VOTING || !this.vote) break;
+        await this.endVote();
         break;
       }
       case 'host_start_vote': {
@@ -322,6 +378,7 @@ export class Room {
         if (this.phase !== PHASE.LOBBY && this.phase !== PHASE.CATEGORY && this.phase !== PHASE.READY) {
           break;
         }
+        if (this.vote) break;
         let categoryIds;
         if (Array.isArray(data.categoryIds) && data.categoryIds.length) {
           categoryIds = data.categoryIds
@@ -355,6 +412,10 @@ export class Room {
           tally: { ...this.vote.tally },
           endsAt: this.vote.endsAt,
         });
+        // Auto-resolve once every connected player has cast a vote.
+        if (this.allConnectedVoted()) {
+          await this.endVote();
+        }
         break;
       }
       case 'host_start_game': {
@@ -618,6 +679,8 @@ export class Room {
     this.resumeTokens = null;
     this.category = null;
     this.vote = null;
+    /** @type {Object<string, string[]>|null} playerId -> up to 2 category ids */
+    this.nominations = null;
     this.game = null;
     this.questions = null;
     this.answers = null;
@@ -637,6 +700,9 @@ export class Room {
     }
     if (this.category === null) this.category = (await this.state.storage.get('category')) ?? null;
     if (this.vote === null) this.vote = (await this.state.storage.get('vote')) ?? null;
+    if (this.nominations === null) {
+      this.nominations = normalizeNominations(await this.state.storage.get('nominations'));
+    }
     if (this.game === null) this.game = (await this.state.storage.get('game')) ?? null;
     if (this.questions === null) this.questions = (await this.state.storage.get('questions')) ?? null;
     if (this.answers === null) this.answers = (await this.state.storage.get('answers')) ?? {};
@@ -754,10 +820,17 @@ export class Room {
    * @param {number|null} playerId - receiver, so `myChoice` is per-socket
    */
   applyPhaseSnapshot(payload, playerId = null) {
+    // Nomination state is always attached so the lobby can render/resume.
+    payload.nominations = this.nomineeCounts();
+    payload.myNominations = this.nominationsFor(playerId);
+    payload.votable = !!(this.vote && this.vote.kind === 'final');
     if (this.phase === PHASE.VOTING && this.vote) {
       payload.categoryIds = this.vote.categoryIds;
       payload.tally = { ...this.vote.tally };
       payload.endsAt = this.vote.endsAt;
+      payload.voteKind = this.vote.kind || 'catalog';
+      payload.myVote =
+        playerId != null ? this.vote.votes[String(playerId)] ?? this.vote.votes[playerId] ?? null : null;
     }
     if (this.phase === PHASE.COUNTDOWN && this.game) {
       payload.endsAt = this.game.countdownEndsAt;
@@ -881,27 +954,155 @@ export class Room {
   }
 
   // -------------------------------------------------------------------------
+  // Category nominations (lobby)
+  // -------------------------------------------------------------------------
+
+  /**
+   * Toggle a category nomination for one player (max 2).
+   * Third nomination is rejected (client also blocks with a toast).
+   */
+  async handleNominateCategory(ws, playerId, data) {
+    // Nominations are a lobby/ready concern; block once a final vote is live.
+    if (this.vote && this.vote.kind === 'final') {
+      this.sendErr(ws, 'vote_locked', 'voting already started');
+      return;
+    }
+    if (
+      this.phase !== PHASE.LOBBY &&
+      this.phase !== PHASE.CATEGORY &&
+      this.phase !== PHASE.READY
+    ) {
+      return;
+    }
+    const categoryId = String(data.categoryId || '');
+    // `mixed` is allowed as a nominee (same as CATEGORY_IDS).
+    if (!CATEGORY_IDS.includes(categoryId)) {
+      this.sendErr(ws, 'bad_category', 'unknown category');
+      return;
+    }
+    if (!this.nominations) this.nominations = {};
+    const key = String(playerId);
+    const current = (this.nominations[key] || []).slice();
+    const idx = current.indexOf(categoryId);
+    if (idx >= 0) {
+      current.splice(idx, 1); // toggle off
+    } else if (current.length < 2) {
+      current.push(categoryId);
+    } else {
+      this.sendErr(ws, 'nominate_limit', 'You can nominate up to 2');
+      return;
+    }
+    if (current.length) this.nominations[key] = current;
+    else delete this.nominations[key];
+    await this.state.storage.put('nominations', this.nominations);
+    this.broadcastNominees();
+  }
+
+  /** @returns {string[]} unique nominee category ids, sorted */
+  uniqueNomineeIds() {
+    const set = new Set();
+    for (const list of Object.values(this.nominations || {})) {
+      for (const cid of list || []) {
+        if (CATEGORY_IDS.includes(cid)) set.add(cid);
+      }
+    }
+    return [...set].sort();
+  }
+
+  /**
+   * @param {number|string|null} playerId
+   * @returns {string[]}
+   */
+  nominationsFor(playerId) {
+    if (playerId == null || !this.nominations) return [];
+    return (
+      this.nominations[String(playerId)] || this.nominations[playerId] || []
+    ).slice();
+  }
+
+  /** @returns {{categoryId: string, count: number}[]} */
+  nomineeCounts() {
+    const counts = new Map();
+    for (const list of Object.values(this.nominations || {})) {
+      for (const cid of list || []) {
+        if (!CATEGORY_IDS.includes(cid)) continue;
+        counts.set(cid, (counts.get(cid) || 0) + 1);
+      }
+    }
+    return [...counts.entries()]
+      .map(([categoryId, count]) => ({ categoryId, count }))
+      .sort((a, b) => a.categoryId.localeCompare(b.categoryId));
+  }
+
+  /** True when every connected player has a ballot in the current vote. */
+  allConnectedVoted() {
+    if (!this.vote) return false;
+    const connected = this.playerList().filter((p) => p.connected);
+    if (!connected.length) return true;
+    return connected.every((p) => {
+      const v = this.vote.votes;
+      return v[String(p.id)] != null || v[p.id] != null;
+    });
+  }
+
+  /** Per-socket `nominees` broadcast (myNominations is player-specific). */
+  broadcastNominees() {
+    const nominations = this.nomineeCounts();
+    const votable = !!(this.vote && this.vote.kind === 'final');
+    for (const ws of this.state.getWebSockets()) {
+      const m = ws.deserializeAttachment() || {};
+      const myNominations = this.nominationsFor(m.playerId);
+      try {
+        ws.send(
+          JSON.stringify({
+            type: 'nominees',
+            nominations,
+            myNominations,
+            votable,
+          })
+        );
+      } catch {
+        /* ignore */
+      }
+    }
+  }
+
+  // -------------------------------------------------------------------------
   // Game flow
   // -------------------------------------------------------------------------
 
   async selectCategory(categoryId, by) {
     this.category = categoryId;
     await this.state.storage.put('category', categoryId);
+    // Category is locked: drop nominations and any in-flight vote.
+    this.nominations = {};
+    await this.state.storage.put('nominations', this.nominations);
+    this.vote = null;
+    await this.state.storage.put('vote', null);
+    await this.cancelTimersOfType('vote_end');
     this.broadcast({ type: 'category_selected', categoryId, by });
+    this.broadcastNominees();
     await this.setPhase(PHASE.READY);
   }
 
-  async startVote(categoryIds) {
+  /**
+   * Open a category vote.
+   * @param {string[]} categoryIds
+   * @param {'final'|'catalog'} [kind] final = nominee ballot on the lobby
+   */
+  async startVote(categoryIds, kind = 'catalog') {
     const endsAt = Date.now() + TIMING.VOTE_MS;
     this.vote = {
+      kind,
       categoryIds,
       tally: Object.fromEntries(categoryIds.map((id) => [id, 0])),
       votes: {},
       endsAt,
     };
     await this.state.storage.put('vote', this.vote);
-    this.broadcast({ type: 'vote_started', categoryIds, endsAt });
+    this.broadcast({ type: 'vote_started', categoryIds, endsAt, kind });
     await this.setPhase(PHASE.VOTING);
+    this.broadcastNominees();
     await this.cancelTimersOfType('vote_end');
     await this.scheduleTimer(endsAt, 'vote_end');
   }
@@ -914,6 +1115,12 @@ export class Room {
     await this.selectCategory(winner, 'vote');
   }
 
+  /**
+   * Highest tally wins. Tie-break (documented):
+   *   1. host's nomination among the tied set
+   *   2. host's ballot among the tied set
+   *   3. first by category id (stable)
+   */
   resolveVoteWinner() {
     const vote = this.vote;
     let max = -1;
@@ -929,17 +1136,25 @@ export class Room {
     }
     if (best.length === 0) return vote.categoryIds[0];
     if (best.length === 1) return best[0];
-    // Host breaks ties: prefer host's vote if among the leaders.
+    const tied = best.slice().sort();
+    // Host's nomination among the leaders.
+    const hostNoms = this.nominationsFor(this.hostId);
+    const hostTied = tied.filter((cid) => hostNoms.includes(cid));
+    if (hostTied.length) return hostTied[0];
+    // Host's ballot among the leaders (legacy catalog votes).
     const hostVote = vote.votes[this.hostId];
-    if (hostVote && best.includes(hostVote)) return hostVote;
-    for (const cid of vote.categoryIds) {
-      if (best.includes(cid)) return cid;
-    }
-    return best[0];
+    if (hostVote && tied.includes(hostVote)) return hostVote;
+    return tied[0];
   }
 
   async startGame(ws) {
     const categoryId = this.category;
+    // New game: drop any leftover nominations / vote.
+    this.nominations = {};
+    await this.state.storage.put('nominations', this.nominations);
+    this.vote = null;
+    await this.state.storage.put('vote', null);
+    await this.cancelTimersOfType('vote_end');
     const seed = crypto.getRandomValues(new Uint32Array(1))[0] >>> 0;
     const questions = await this.loadQuestions(categoryId, seed);
     if (!questions || !questions.length) {
@@ -1215,6 +1430,8 @@ export class Room {
   async resetToLobby() {
     this.category = null;
     this.vote = null;
+    /** @type {Object<string, string[]>|null} playerId -> up to 2 category ids */
+    this.nominations = null;
     this.game = null;
     this.questions = null;
     this.answers = {};
@@ -1222,6 +1439,7 @@ export class Room {
     this.lastReveal = null;
     await this.state.storage.put('category', null);
     await this.state.storage.put('vote', null);
+    await this.state.storage.put('nominations', {});
     await this.state.storage.put('game', null);
     await this.state.storage.put('questions', null);
     await this.state.storage.put('answers', {});
@@ -1263,6 +1481,12 @@ export class Room {
     if (!p) return;
     if (p.resumeToken) delete this.resumeTokens[p.resumeToken];
     delete this.players[playerId];
+    if (this.nominations) {
+      delete this.nominations[String(playerId)];
+      delete this.nominations[playerId];
+      await this.state.storage.put('nominations', this.nominations);
+      this.broadcastNominees();
+    }
     await this.persistPlayers();
     this.broadcast({
       type: 'player_left',

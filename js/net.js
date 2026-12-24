@@ -271,6 +271,21 @@ export function createNet(opts) {
       return sendRaw({ type: 'host_pick_category', categoryId });
     },
 
+    /** {categoryId} — toggle nomination on/off (max 2) */
+    sendNominateCategory(categoryId) {
+      return sendRaw({ type: 'nominate_category', categoryId });
+    },
+
+    /** {} — host: open final vote over current nominees */
+    sendHostStartFinalVote() {
+      return sendRaw({ type: 'host_start_final_vote' });
+    },
+
+    /** {} — host: end final vote early */
+    sendHostLockVote() {
+      return sendRaw({ type: 'host_lock_vote' });
+    },
+
     /** {categoryIds?} */
     sendHostStartVote(categoryIds) {
       return sendRaw({
