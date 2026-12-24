@@ -29,6 +29,10 @@ export function initGame(app) {
   let currentQuestion = null;
   /** Index we submitted, or null. */
   let myChoice = null;
+  /** True once this question is answered/timed out (tiles locked). */
+  let answered = false;
+  /** True once the question timer hit zero (M2). */
+  let expired = false;
   /** Timer interval. */
   let timerId = null;
   /** Track peer locked-in ids for the dots indicator. */
@@ -67,12 +71,18 @@ export function initGame(app) {
    * @param {number} index
    */
   function submitChoice(index) {
-    if (!currentQuestion || myChoice !== null) return;
+    if (!currentQuestion || answered || expired) return;
     if (index < 0 || index > 3) return;
     myChoice = index;
+    answered = true;
     // Record self now so later answer_locked(self) is a no-op on the set.
     if (app.state.playerId != null) {
       lockedPeers.add(String(app.state.playerId));
+    }
+    // Remember which question we answered so resume keeps us locked (H3).
+    if (currentQuestion.questionId != null) {
+      app.state.answeredQuestionId = currentQuestion.questionId;
+      app.state.myChoiceIndex = index;
     }
     playSelect();
     app.net.sendSubmitAnswer(currentQuestion.questionId, index);
@@ -85,12 +95,16 @@ export function initGame(app) {
     if (!tilesEl) return;
     const tiles = tilesEl.querySelectorAll('.answer-tile');
     tiles.forEach((el, i) => {
-      el.disabled = myChoice !== null;
+      el.disabled = answered || expired;
       el.classList.toggle('is-mine', myChoice === i);
     });
     if (statusEl) {
       statusEl.textContent =
-        myChoice !== null ? 'Locked in' : 'Tap an answer (or press 1–4 / A–D)';
+        answered || expired
+          ? expired && !answered
+            ? 'Time!'
+            : 'Locked in'
+          : 'Tap an answer (or press 1–4 / A–D)';
     }
     renderAnsweredDots();
   }
@@ -142,24 +156,71 @@ export function initGame(app) {
         lastTickSec = sec;
         playTick();
       }
-      if (left <= 0) {
+      // Only expire when a real deadline was provided (M2).
+      if (end > 0 && left <= 0) {
         // Leave the bar empty; server will send reveal/scoreboard.
         app.setTimerFraction(0, 'Time!');
+        // Lock tiles and ignore further submits once time is up (M2).
+        if (!expired) {
+          expired = true;
+          paintLockedState();
+        }
+        clearInterval(timerId);
+        timerId = null;
       }
     };
     tick();
-    timerId = setInterval(tick, 200);
+    if (!expired) {
+      timerId = setInterval(tick, 200);
+    }
   }
 
   /**
    * Show a question overlay. Payload shape:
    * {questionId, n, total, q, choices: string[4], endsAt, answeredCount}
    * NOTE: never contains correctIndex — only question_result does.
+   * Resume-aware: keeps tiles locked when we already answered this
+   * questionId (or the snapshot reports an answered flag) (H3).
    * @param {object} msg
    */
   function showQuestion(msg) {
     currentQuestion = msg;
-    myChoice = null;
+    expired = false;
+
+    const qid = msg?.questionId;
+    const sameAnsweredQuestion =
+      qid != null &&
+      app.state.answeredQuestionId != null &&
+      qid === app.state.answeredQuestionId;
+    // Snapshot may carry an explicit answered/choice flag on resume.
+    const snapChoice =
+      typeof msg.myChoice === 'number'
+        ? msg.myChoice
+        : typeof msg.choiceIndex === 'number'
+          ? msg.choiceIndex
+          : null;
+    const snapAnswered =
+      msg.answered === true || msg.locked === true || snapChoice != null;
+
+    if (snapAnswered) {
+      answered = true;
+      myChoice =
+        snapChoice != null
+          ? snapChoice
+          : sameAnsweredQuestion && typeof app.state.myChoiceIndex === 'number'
+            ? app.state.myChoiceIndex
+            : myChoice;
+    } else if (sameAnsweredQuestion) {
+      // Same question we already answered: do not re-enable tiles (H3).
+      answered = true;
+      if (myChoice == null && typeof app.state.myChoiceIndex === 'number') {
+        myChoice = app.state.myChoiceIndex;
+      }
+    } else {
+      answered = false;
+      myChoice = null;
+    }
+
     lockedPeers.clear();
     if (typeof msg.answeredCount === 'number') {
       // Approximate peer locks from answeredCount if provided (includes us later).
@@ -184,6 +245,15 @@ export function initGame(app) {
     app.showOverlay('question');
     paintLockedState();
     startTimer(msg.endsAt);
+  }
+
+  /**
+   * Store question payload for reveal choice labels without unlocking
+   * answer tiles (used on reveal-phase resume snapshots).
+   * @param {object} msg
+   */
+  function setQuestionContext(msg) {
+    if (msg && typeof msg === 'object') currentQuestion = msg;
   }
 
   /**
@@ -268,10 +338,11 @@ export function initGame(app) {
       }
     }
 
-    // SFX
-    if (myChoice === correctIndex) playCorrect();
-    else if (myChoice !== null) playWrong();
-    else playWrong();
+    // SFX — only when we actually chose (no wrong blip on unanswered resume).
+    if (myChoice != null) {
+      if (myChoice === correctIndex) playCorrect();
+      else playWrong();
+    }
 
     if (qid != null) {
       // Keep currentQuestion for choice labels; do not stash correctIndex.
@@ -316,6 +387,14 @@ export function initGame(app) {
   function onAnswerLocked(msg) {
     if (msg && msg.playerId != null) {
       lockedPeers.add(String(msg.playerId));
+      // Self lock (including resume/echo): keep tiles locked (H3).
+      if (String(msg.playerId) === String(app.state.playerId)) {
+        answered = true;
+        if (currentQuestion?.questionId != null) {
+          app.state.answeredQuestionId = currentQuestion.questionId;
+        }
+        paintLockedState();
+      }
       renderAnsweredDots();
     }
     playTick();
@@ -348,6 +427,7 @@ export function initGame(app) {
     showQuestion,
     showReveal,
     showRevealingPlaceholder,
+    setQuestionContext,
     onAnswerLocked,
     stopTimer,
     startTimer,
