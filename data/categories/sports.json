@@ -1,0 +1,31 @@
+{
+  "id": "sports",
+  "name": "Sports",
+  "questions": [
+    {"id": "spo-001", "q": "How many players from one team are on the court at once in basketball?", "choices": ["3", "4", "6", "5"], "correct": 3},
+    {"id": "spo-002", "q": "Which sport is played with a shuttlecock over a net?", "choices": ["Tennis", "Badminton", "Squash", "Table tennis"], "correct": 1},
+    {"id": "spo-003", "q": "How many points is a touchdown worth in American football?", "choices": ["5", "3", "6", "7"], "correct": 2},
+    {"id": "spo-004", "q": "In golf, what is the name for completing a hole in one stroke under par?", "choices": ["Birdie", "Bogey", "Albatross", "Eagle"], "correct": 0},
+    {"id": "spo-005", "q": "How many interlocking rings appear on the Olympic flag?", "choices": ["5", "4", "6", "7"], "correct": 0},
+    {"id": "spo-006", "q": "Which country won the first FIFA World Cup, held in 1930?", "choices": ["Brazil", "Italy", "Uruguay", "Argentina"], "correct": 2},
+    {"id": "spo-007", "q": "In tennis, what is the term for a tied score at forty points each?", "choices": ["Advantage", "Deuce", "Love", "Tiebreak"], "correct": 1},
+    {"id": "spo-008", "q": "What is the highest possible score in a single game of ten-pin bowling?", "choices": ["200", "250", "275", "300"], "correct": 3},
+    {"id": "spo-009", "q": "A slam dunk is a scoring move in which sport?", "choices": ["Volleyball", "Basketball", "Handball", "Netball"], "correct": 1},
+    {"id": "spo-010", "q": "Which heavyweight boxer was known as The Greatest?", "choices": ["Muhammad Ali", "Joe Frazier", "Mike Tyson", "George Foreman"], "correct": 0},
+    {"id": "spo-011", "q": "What is the official length of a marathon?", "choices": ["24.2 miles", "25.5 miles", "26 miles", "26.2 miles"], "correct": 3},
+    {"id": "spo-012", "q": "In cricket, what is the term for a dismissal where the ball hits the stumps directly from the bowler?", "choices": ["Caught", "LBW", "Bowled", "Stumped"], "correct": 2},
+    {"id": "spo-013", "q": "How many holes are played on a standard golf course?", "choices": ["9", "12", "18", "36"], "correct": 2},
+    {"id": "spo-014", "q": "Which sport is played at the Wimbledon Championships?", "choices": ["Cricket", "Squash", "Baseball", "Tennis"], "correct": 3},
+    {"id": "spo-015", "q": "What is the name of the trophy awarded to the winners of the NBA Finals?", "choices": ["Larry O'Brien Trophy", "Vince Lombardi Trophy", "Stanley Cup", "Commissioner's Trophy"], "correct": 0},
+    {"id": "spo-016", "q": "How many players from one team are on the field at once in baseball?", "choices": ["8", "9", "10", "11"], "correct": 1},
+    {"id": "spo-017", "q": "The Stanley Cup is awarded to the champions of which sport?", "choices": ["Basketball", "Baseball", "Football", "Ice hockey"], "correct": 3},
+    {"id": "spo-018", "q": "How many quarters are there in a standard NFL game?", "choices": ["2", "3", "4", "6"], "correct": 2},
+    {"id": "spo-019", "q": "The 1980 Winter Olympics Miracle on Ice was a famous upset in which sport?", "choices": ["Figure skating", "Ice hockey", "Curling", "Bobsleigh"], "correct": 1},
+    {"id": "spo-020", "q": "Which country hosted the 2016 Summer Olympic Games?", "choices": ["Brazil", "China", "Greece", "Japan"], "correct": 0},
+    {"id": "spo-021", "q": "How many players per side are on the field in a rugby union match?", "choices": ["15", "11", "13", "7"], "correct": 0},
+    {"id": "spo-022", "q": "What is the term for a score of two strokes under par on a single hole?", "choices": ["Birdie", "Eagle", "Albatross", "Bogey"], "correct": 1},
+    {"id": "spo-023", "q": "Which Brazilian footballer is nicknamed O Rei, meaning The King?", "choices": ["Ronaldo", "Maradona", "Zidane", "Pele"], "correct": 3},
+    {"id": "spo-024", "q": "Which Formula One race is run on the streets of Monte Carlo?", "choices": ["Spanish Grand Prix", "Italian Grand Prix", "Monaco Grand Prix", "Belgian Grand Prix"], "correct": 2},
+    {"id": "spo-025", "q": "The Ryder Cup is a biennial team competition in which sport?", "choices": ["Tennis", "Cricket", "Rugby", "Golf"], "correct": 3}
+  ]
+}
