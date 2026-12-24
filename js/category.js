@@ -173,6 +173,14 @@ export function initCategory(app) {
     }
   }
 
+  /**
+   * Display label for a category id (packs list, else raw id).
+   * @param {string} id
+   */
+  function displayName(id) {
+    return categoryName(id, categories);
+  }
+
   return {
     load,
     renderGrid,
@@ -180,6 +188,7 @@ export function initCategory(app) {
     startVoteUi,
     stopVoteTimer,
     refresh,
+    displayName,
     get categories() {
       return categories.slice();
     },

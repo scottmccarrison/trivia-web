@@ -70,6 +70,10 @@ export function initGame(app) {
     if (!currentQuestion || myChoice !== null) return;
     if (index < 0 || index > 3) return;
     myChoice = index;
+    // Record self now so later answer_locked(self) is a no-op on the set.
+    if (app.state.playerId != null) {
+      lockedPeers.add(String(app.state.playerId));
+    }
     playSelect();
     app.net.sendSubmitAnswer(currentQuestion.questionId, index);
     paintLockedState();
@@ -94,7 +98,9 @@ export function initGame(app) {
   function renderAnsweredDots() {
     if (!answeredDots) return;
     answeredDots.innerHTML = '';
-    const count = lockedPeers.size + (myChoice !== null ? 1 : 0);
+    // answer_locked is broadcast to the submitter too; count via the set
+    // only (submitChoice records self) so we never double-count.
+    const count = lockedPeers.size;
     for (let i = 0; i < Math.min(count, 12); i++) {
       const d = document.createElement('span');
       d.className = 'answered-dot';
@@ -187,6 +193,12 @@ export function initGame(app) {
    * @param {object} msg
    */
   function showReveal(msg) {
+    // State/routePhase may hit reveal before question_result arrives.
+    // Require correctIndex; distribution defaults below if omitted.
+    if (!msg || msg.correctIndex == null) {
+      showRevealingPlaceholder();
+      return;
+    }
     stopTimer();
     const correctIndex = Number(msg.correctIndex);
     const dist = Array.isArray(msg.distribution) ? msg.distribution : [0, 0, 0, 0];
@@ -209,7 +221,9 @@ export function initGame(app) {
     const youId = app.state.playerId;
     const deltaMap = msg.pointsDelta || {};
     const myDelta = youId != null ? Number(deltaMap[youId]) || 0 : 0;
-    const meEntry = (msg.scoreboard || []).find((e) => e.playerId === youId);
+    const meEntry = (msg.scoreboard || []).find(
+      (e) => String(e.playerId) === String(youId),
+    );
     const streak = meEntry?.streak ?? app.state.you?.streak ?? 0;
 
     if (revealDelta) {
@@ -270,10 +284,29 @@ export function initGame(app) {
       scoreboard: msg.scoreboard,
     };
     app.state.you = app.state.you || {};
-    if (typeof myDelta === 'number') {
+    // Prefer the authoritative scoreboard entry over local delta add-up.
+    if (meEntry && meEntry.score != null && !Number.isNaN(Number(meEntry.score))) {
+      app.state.you.score = Number(meEntry.score);
+    } else if (typeof myDelta === 'number') {
       app.state.you.score = (Number(app.state.you.score) || 0) + myDelta;
     }
     if (typeof streak === 'number') app.state.you.streak = streak;
+  }
+
+  /**
+   * Placeholder reveal when phase=race/reveal has no result payload yet.
+   * Avoids an empty overlay box on state/resume.
+   */
+  function showRevealingPlaceholder() {
+    stopTimer();
+    if (revealChoices) revealChoices.innerHTML = '';
+    if (revealDelta) {
+      revealDelta.innerHTML = '<p class="status">Revealing…</p>';
+    }
+    if (revealDist) {
+      revealDist.innerHTML = '';
+    }
+    app.showOverlay('reveal');
   }
 
   /**
@@ -314,6 +347,7 @@ export function initGame(app) {
   return {
     showQuestion,
     showReveal,
+    showRevealingPlaceholder,
     onAnswerLocked,
     stopTimer,
     startTimer,

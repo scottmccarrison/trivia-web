@@ -5,7 +5,7 @@
  * every modal.
  */
 
-import { createNet, generateRoomCode } from './net.js';
+import { createNet } from './net.js';
 import { initLobby } from './lobby.js';
 import { initCategory } from './category.js';
 import { initGame } from './game.js';
@@ -302,8 +302,16 @@ function handleMessage(data) {
       }
       if (data.category) app.state.selectedCategory = data.category;
 
-      // Restore the right overlay for the live phase.
-      routePhase(app.state.phase, data);
+      // Rebuild UI from any resume snapshot fields, else route by phase.
+      if (data.question) {
+        game.showQuestion(data.question);
+      } else if (data.entries || data.scoreboard) {
+        scoreboard.showScoreboard({ entries: data.entries || data.scoreboard });
+      } else if (data.finalStandings) {
+        scoreboard.showFinal({ finalStandings: data.finalStandings });
+      } else {
+        routePhase(app.state.phase, data);
+      }
       lobby.render();
       break;
     }
@@ -334,14 +342,18 @@ function handleMessage(data) {
         // Full question snapshot on state resume.
         game.showQuestion(data.question);
       }
-      if (data.entries) {
-        scoreboard.showScoreboard({ entries: data.entries });
+      const sbEntries = data.entries || data.scoreboard;
+      if (sbEntries) {
+        scoreboard.showScoreboard({ entries: sbEntries });
       }
       if (data.finalStandings) {
         scoreboard.showFinal({ finalStandings: data.finalStandings });
       }
-      if (!data.question && !data.entries && !data.finalStandings) {
+      if (!data.question && !sbEntries && !data.finalStandings) {
         routePhase(app.state.phase, data);
+      } else if (data.phase === 'countdown' && data.endsAt && !data.question) {
+        // Countdown without a question payload still needs a timer.
+        game.startTimer(data.endsAt);
       }
       lobby.render();
       break;
@@ -409,7 +421,7 @@ function handleMessage(data) {
     case 'category_selected': {
       app.state.selectedCategory = data.categoryId;
       category.refresh();
-      app.toast(`Category: ${data.categoryId}`);
+      app.toast(`Category: ${category.displayName(data.categoryId)}`);
       break;
     }
 
@@ -512,19 +524,39 @@ function routePhase(phase, data) {
     case 'countdown':
       // Fall through to question UI; timer will come with the question payload.
       if (data?.question) game.showQuestion(data.question);
-      else app.showOverlay('question');
+      else {
+        if (data?.endsAt) game.startTimer(data.endsAt);
+        app.showOverlay('question');
+      }
       break;
     case 'question':
       if (data?.question) game.showQuestion(data.question);
-      else app.showOverlay('question');
+      else {
+        if (data?.endsAt) game.startTimer(data.endsAt);
+        app.showOverlay('question');
+      }
       break;
-    case 'reveal':
-      app.showOverlay('reveal');
+    case 'reveal': {
+      // Full result if present; keep a prior reveal; else placeholder.
+      const hasResult =
+        data && (data.correctIndex != null || Array.isArray(data.distribution));
+      const revealEl = document.getElementById('reveal-choices');
+      const hasPainted = !!(revealEl && revealEl.querySelector('.answer-tile'));
+      if (hasResult) {
+        game.showReveal(data);
+      } else if (hasPainted) {
+        app.showOverlay('reveal');
+      } else {
+        game.showRevealingPlaceholder();
+      }
       break;
-    case 'scoreboard':
-      if (data?.entries) scoreboard.showScoreboard({ entries: data.entries });
+    }
+    case 'scoreboard': {
+      const entries = data?.entries || data?.scoreboard;
+      if (entries) scoreboard.showScoreboard({ entries });
       else app.showOverlay('scoreboard');
       break;
+    }
     case 'game_over':
       if (data?.finalStandings) scoreboard.showFinal(data);
       else app.showOverlay('final');
@@ -540,6 +572,36 @@ function routePhase(phase, data) {
 // ---------------------------------------------------------------------------
 
 /**
+ * Open the WebSocket for an existing room code.
+ * @param {string} room
+ * @param {string} [name]
+ */
+function startConnection(room, name) {
+  const resumeToken = cachedResume(room);
+  if (app.net) app.net.close();
+  app.net = createNet({
+    roomCode: room,
+    name: name || undefined,
+    resumeToken: resumeToken || undefined,
+    onMessage: handleMessage,
+    onOpen: () => {
+      const status = document.getElementById('home-status');
+      if (status) status.textContent = '';
+    },
+    onClose: () => {
+      if (app.state.roomCode) {
+        app.toast('Reconnecting…');
+      }
+    },
+    onError: () => {
+      /* toast via close/reconnect */
+    },
+  });
+  // Identity is sent in hello; also cache the name.
+  if (name) cacheName(room, name);
+}
+
+/**
  * Join (or host) a room by code. Optionally prompt for nickname first.
  * @param {string} code
  * @param {{skipNickPrompt?: boolean}} [opts]
@@ -552,40 +614,17 @@ function joinRoom(code, opts = {}) {
     return;
   }
   app.state.roomCode = room;
+  // Pending join target for the shared nickname Continue handler.
+  app.pendingJoin = { room };
 
   const stored = cachedName(room);
-  const start = (name) => {
-    const resumeToken = cachedResume(room);
-    if (app.net) app.net.close();
-    app.net = createNet({
-      roomCode: room,
-      name: name || undefined,
-      resumeToken: resumeToken || undefined,
-      onMessage: handleMessage,
-      onOpen: () => {
-        const status = document.getElementById('home-status');
-        if (status) status.textContent = '';
-      },
-      onClose: () => {
-        if (app.state.roomCode) {
-          app.toast('Reconnecting…');
-        }
-      },
-      onError: () => {
-        /* toast via close/reconnect */
-      },
-    });
-    // Identity is sent in hello; also cache the name.
-    if (name) cacheName(room, name);
-  };
-
   if (stored && opts.skipNickPrompt !== false) {
-    start(stored);
+    startConnection(room, stored);
     // Stay on current overlay until welcome arrives (lobby).
     return;
   }
 
-  // Nickname prompt on first join.
+  // Nickname prompt for this join attempt (parameterized; no captured go).
   app.showOverlay('nickname');
   const input = /** @type {HTMLInputElement} */ (document.getElementById('nick-input'));
   const status = document.getElementById('nick-status');
@@ -594,27 +633,34 @@ function joinRoom(code, opts = {}) {
     input.value = '';
     input.focus();
   }
+}
+
+/**
+ * Wire nickname Continue once; each click uses the current pending room
+ * and the live input value (safe across multiple join attempts).
+ */
+function wireNickname() {
+  const btn = document.getElementById('btn-nick-go');
+  const input = /** @type {HTMLInputElement} */ (document.getElementById('nick-input'));
+  const status = document.getElementById('nick-status');
 
   const go = () => {
+    const room = app.pendingJoin?.room || app.state.roomCode;
     const name = (input?.value || '').trim().slice(0, 16);
     if (!name) {
       if (status) status.textContent = 'Name required (1–16 chars)';
       return;
     }
+    if (!room) return;
     cacheName(room, name);
-    start(name);
+    startConnection(room, name);
   };
-  const btn = document.getElementById('btn-nick-go');
-  // Avoid stacking listeners across joins.
-  if (btn && !btn.dataset.wired) {
-    btn.dataset.wired = '1';
-    btn.addEventListener('click', go);
-    input?.addEventListener('keydown', (e) => {
+
+  if (btn) btn.addEventListener('click', go);
+  if (input) {
+    input.addEventListener('keydown', (e) => {
       if (e.key === 'Enter') go();
     });
-  } else {
-    // Re-run go with current handler by temporarily setting input.
-    go();
   }
 }
 
@@ -634,12 +680,19 @@ function wireHome() {
   if (codeInput && roomParam) codeInput.value = roomParam;
 
   if (btnHost) {
-    btnHost.addEventListener('click', () => {
-      // Host generates a code and connects; the worker creates the room
-      // on first WS attach (protocol has no separate create endpoint).
-      const code = generateRoomCode();
-      if (status) status.textContent = `Creating room ${code}…`;
-      joinRoom(code);
+    btnHost.addEventListener('click', async () => {
+      // Worker requires POST /api/room first, then WS GET /api/room/{CODE}.
+      const prefix = location.pathname.match(/^\/[^/]+/)?.[0] || '';
+      if (status) status.textContent = 'Creating room…';
+      try {
+        const res = await fetch(`${prefix}/api/room`, { method: 'POST' });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const { code } = await res.json();
+        if (!code) throw new Error('missing code');
+        joinRoom(String(code));
+      } catch {
+        if (status) status.textContent = 'Could not create room';
+      }
     });
   }
 
@@ -683,6 +736,7 @@ function boot() {
   startBackground();
   initConfetti(/** @type {HTMLCanvasElement} */ (document.getElementById('confetti')));
   wireHome();
+  wireNickname();
   wireChrome();
   category.load();
   app.showOverlay('home');

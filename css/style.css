@@ -39,6 +39,11 @@ input {
 
 /* ---------- chrome / sticky timer ---------- */
 
+:root {
+  /* Sticky chrome bar height (mute btn 40px + vertical padding). */
+  --chrome-h: 60px;
+}
+
 #chrome {
   position: sticky;
   top: 0;
@@ -46,6 +51,7 @@ input {
   display: flex;
   align-items: center;
   gap: 8px;
+  min-height: var(--chrome-h);
   padding: 10px 12px calc(10px + env(safe-area-inset-top, 0)) 12px;
   padding-top: calc(10px + env(safe-area-inset-top, 0));
   background: rgba(11, 11, 15, 0.92);
@@ -138,7 +144,8 @@ input {
   align-items: center;
   justify-content: center;
   padding: 16px;
-  padding-top: calc(16px + env(safe-area-inset-top, 0));
+  /* Keep content clear of sticky #chrome (z-index 40). */
+  padding-top: calc(var(--chrome-h) + 12px + env(safe-area-inset-top, 0));
   padding-bottom: calc(16px + env(safe-area-inset-bottom, 0));
   background: rgba(11, 11, 15, 0.72);
   overflow-y: auto;
@@ -153,6 +160,8 @@ input {
 .overlay-game {
   align-items: flex-start;
   background: rgba(11, 11, 15, 0.55);
+  /* Explicit top offset so Q n/m + dots sit below chrome at 390x844. */
+  padding-top: calc(var(--chrome-h) + 12px + env(safe-area-inset-top, 0));
 }
 
 .card,
@@ -512,6 +521,10 @@ input#join-code {
   display: flex;
   flex-direction: column;
   gap: 10px;
+  /* 11 category rows must scroll internally (match roster 38vh). */
+  max-height: 38vh;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
 }
 
 .vote-row {

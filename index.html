@@ -17,7 +17,8 @@
       <span id="chrome-room" class="room-pill" hidden></span>
     </div>
     <div id="chrome-center">
-      <div id="timer-bar-wrap" aria-live="polite" aria-atomic="true">
+      <!-- No aria-live on the 200ms ticking label; screen readers would re-announce constantly. -->
+      <div id="timer-bar-wrap">
         <div id="timer-bar"><div id="timer-bar-fill"></div></div>
         <div id="timer-label"></div>
       </div>
@@ -143,7 +144,7 @@
   </div>
 
   <canvas id="confetti" aria-hidden="true"></canvas>
-  <div id="toast" class="toast" hidden></div>
+  <div id="toast" class="toast" role="status" hidden></div>
 
   <script type="module" src="js/main.js"></script>
 </body>
