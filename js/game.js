@@ -351,6 +351,9 @@ export function initGame(app) {
     app.showOverlay('reveal');
     app.state.lastResult = {
       correctIndex,
+      q: currentQuestion?.q || '',
+      choices,
+      correctText: choices[correctIndex] || '',
       pointsDelta: msg.pointsDelta,
       scoreboard: msg.scoreboard,
     };

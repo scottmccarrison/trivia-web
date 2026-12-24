@@ -856,6 +856,28 @@ input#join-code {
 
 /* ---------- scoreboard / final ---------- */
 
+.sb-answer {
+  margin: 0 0 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.sb-question {
+  margin: 0 0 6px;
+  font-size: 15px;
+  line-height: 1.35;
+  color: #e8e8ef;
+}
+
+.sb-correct {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: #6ddea8;
+}
+
 .sb-list {
   list-style: none;
   margin: 0;
