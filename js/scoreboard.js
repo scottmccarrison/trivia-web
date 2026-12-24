@@ -1,0 +1,182 @@
+/**
+ * Between-question scoreboard + final standings / podium.
+ * Animates score tick-up on the top 5 and always shows a "you" row.
+ */
+
+/**
+ * @param {object} app shared app context from main.js
+ */
+export function initScoreboard(app) {
+  const sbList = document.getElementById('sb-list');
+  const finalList = document.getElementById('final-list');
+  const podium = document.getElementById('podium');
+  const btnPlayAgain = document.getElementById('btn-play-again');
+
+  /**
+   * Sort standings by rank then score desc.
+   * @param {Array<{playerId:any,name:string,score:number,rank?:number,streak?:number}>} entries
+   */
+  function normalize(entries) {
+    const list = (entries || []).map((e) => ({
+      playerId: e.playerId,
+      name: e.name || 'player',
+      score: Number(e.score) || 0,
+      rank: Number(e.rank) || 0,
+      streak: Number(e.streak) || 0,
+    }));
+    list.sort((a, b) => (a.rank - b.rank) || (b.score - a.score));
+    return list;
+  }
+
+  /**
+   * Animate a numeric element from `from` to `to`.
+   * @param {HTMLElement} el
+   * @param {number} from
+   * @param {number} to
+   * @param {number} [ms]
+   */
+  function animateScore(el, from, to, ms = 600) {
+    const start = performance.now();
+    const delta = to - from;
+    if (delta === 0) {
+      el.textContent = String(to);
+      return;
+    }
+    function frame(now) {
+      const t = Math.min(1, (now - start) / ms);
+      const eased = 1 - Math.pow(1 - t, 3);
+      el.textContent = String(Math.round(from + delta * eased));
+      if (t < 1) requestAnimationFrame(frame);
+      else el.textContent = String(to);
+    }
+    requestAnimationFrame(frame);
+  }
+
+  /**
+   * Render a score list. Shows top 5 plus your row when outside top 5.
+   * @param {HTMLElement} container
+   * @param {Array} entries
+   * @param {object} [opts]
+   * @param {boolean} [opts.animate]
+   */
+  function renderList(container, entries, opts = {}) {
+    if (!container) return;
+    const list = normalize(entries);
+    const youId = app.state.playerId;
+    const top = list.slice(0, 5);
+    const me = list.find((e) => String(e.playerId) === String(youId));
+    const includeMe = me && !top.some((e) => String(e.playerId) === String(youId));
+    const rows = includeMe ? top.concat([me]) : top;
+
+    container.innerHTML = '';
+    const prevScores = app.state.prevScores || {};
+
+    for (const e of rows) {
+      const li = document.createElement('li');
+      li.className = 'sb-row' + (String(e.playerId) === String(youId) ? ' is-you' : '');
+
+      const rank = document.createElement('span');
+      rank.className = 'sb-rank';
+      rank.textContent = String(e.rank || list.indexOf(e) + 1);
+
+      const sw = document.createElement('span');
+      sw.className = 'swatch';
+      const player = (app.state.roster || []).find((p) => p.id === e.playerId);
+      sw.style.background = app.colorToCss(player?.color ?? e.color);
+
+      const name = document.createElement('span');
+      name.className = 'sb-name';
+      name.textContent = e.name + (String(e.playerId) === String(youId) ? ' (you)' : '');
+
+      const score = document.createElement('span');
+      score.className = 'sb-score';
+      const prev = Number(prevScores[e.playerId]) || 0;
+      if (opts.animate) {
+        score.textContent = String(prev);
+        animateScore(score, prev, e.score, 700);
+      } else {
+        score.textContent = String(e.score);
+      }
+
+      const streak = document.createElement('span');
+      streak.className = 'sb-streak';
+      streak.textContent = e.streak ? `🔥${e.streak}` : '';
+
+      li.appendChild(rank);
+      li.appendChild(sw);
+      li.appendChild(name);
+      li.appendChild(score);
+      li.appendChild(streak);
+      container.appendChild(li);
+
+      prevScores[e.playerId] = e.score;
+    }
+    app.state.prevScores = prevScores;
+  }
+
+  /**
+   * Between-question scoreboard overlay.
+   * @param {{entries: Array}} msg
+   */
+  function showScoreboard(msg) {
+    renderList(sbList, msg.entries, { animate: true });
+    app.showOverlay('scoreboard');
+  }
+
+  /**
+   * Final standings + podium for top 3.
+   * @param {{finalStandings: Array}} msg
+   */
+  function showFinal(msg) {
+    const standings = normalize(msg.finalStandings);
+    renderList(finalList, standings, { animate: true });
+
+    if (podium) {
+      podium.innerHTML = '';
+      const top3 = standings.slice(0, 3);
+      // Display 2nd, 1st, 3rd left-to-right.
+      const order = [top3[1], top3[0], top3[2]];
+      order.forEach((e) => {
+        if (!e) {
+          const spacer = document.createElement('div');
+          spacer.className = 'podium-col';
+          podium.appendChild(spacer);
+          return;
+        }
+        const place = e.rank || standings.indexOf(e) + 1;
+        const col = document.createElement('div');
+        col.className = `podium-col place-${place}`;
+        const bar = document.createElement('div');
+        bar.className = 'podium-bar';
+        const name = document.createElement('div');
+        name.className = 'podium-name';
+        name.textContent = e.name;
+        const score = document.createElement('div');
+        score.className = 'podium-score';
+        score.textContent = `${e.score} pts`;
+        col.appendChild(bar);
+        col.appendChild(name);
+        col.appendChild(score);
+        podium.appendChild(col);
+      });
+    }
+
+    if (btnPlayAgain) {
+      btnPlayAgain.classList.toggle('hidden', !app.state.isHost);
+    }
+
+    app.showOverlay('final');
+  }
+
+  if (btnPlayAgain) {
+    btnPlayAgain.addEventListener('click', () => {
+      app.net.sendPlayAgain();
+    });
+  }
+
+  return {
+    showScoreboard,
+    showFinal,
+    renderList,
+  };
+}
