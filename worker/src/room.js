@@ -79,6 +79,9 @@ export class Room {
     this.answers = null;
     this.inProgress = null;
     this.timers = null;
+    // Last reveal payload (question_result fields only). Survives hibernation
+    // so mid-reveal reconnects can rebuild the reveal UI.
+    this.lastReveal = null;
   }
 
   // -------------------------------------------------------------------------
@@ -224,7 +227,7 @@ export class Room {
     // Send welcome after accept so the socket is live.
     queueMicrotask(() => {
       try {
-        server.send(JSON.stringify(this.buildWelcome(playerId, sessionId)));
+        this.sendWelcomeWithResume(server, playerId, sessionId);
       } catch {
         /* ignore */
       }
@@ -265,7 +268,7 @@ export class Room {
           });
         }
         try {
-          ws.send(JSON.stringify(this.buildWelcome(playerId, player.sessionId)));
+          this.sendWelcomeWithResume(ws, playerId, player.sessionId);
         } catch {
           /* ignore */
         }
@@ -597,6 +600,7 @@ export class Room {
     this.answers = null;
     this.inProgress = null;
     this.timers = null;
+    this.lastReveal = null;
   }
 
   async ensureLoaded() {
@@ -617,6 +621,9 @@ export class Room {
       this.inProgress = (await this.state.storage.get('inProgress')) ?? false;
     }
     if (this.timers === null) this.timers = (await this.state.storage.get('timers')) ?? [];
+    if (this.lastReveal === null) {
+      this.lastReveal = (await this.state.storage.get('lastReveal')) ?? null;
+    }
   }
 
   async persistPlayers() {
@@ -690,11 +697,103 @@ export class Room {
       color: p.color,
       phase: this.phase,
       roster: this.roster(),
-      you: { score: p.score, streak: p.streak, ready: !!p.ready },
+      you: {
+        id: playerId,
+        playerId,
+        name: p.name,
+        score: p.score,
+        streak: p.streak,
+        ready: !!p.ready,
+      },
       inProgress: !!this.inProgress,
     };
     if (this.category) payload.category = this.category;
+    this.applyPhaseSnapshot(payload);
     return payload;
+  }
+
+  /**
+   * Attach live-phase fields to a welcome/state snapshot so a single
+   * reconnecting socket can rebuild its UI.
+   *
+   * Anti-cheat: never puts `correct`/`correctIndex` here. Those travel only
+   * on `question_result` (see sendResumeFollowUps).
+   */
+  applyPhaseSnapshot(payload) {
+    if (this.phase === PHASE.VOTING && this.vote) {
+      payload.categoryIds = this.vote.categoryIds;
+      payload.tally = { ...this.vote.tally };
+      payload.endsAt = this.vote.endsAt;
+    }
+    if (this.phase === PHASE.COUNTDOWN && this.game) {
+      payload.endsAt = this.game.countdownEndsAt;
+      payload.questionCount = this.game.questionCount;
+    }
+    if (
+      (this.phase === PHASE.QUESTION || this.phase === PHASE.REVEAL) &&
+      this.game &&
+      this.questions
+    ) {
+      const q = this.questions[this.game.questionIndex];
+      // Nested `question` is what client routePhase/state handlers expect.
+      if (q) payload.question = this.buildQuestionMessage(q, this.game.questionIndex);
+    }
+    if (this.phase === PHASE.SCOREBOARD) {
+      payload.entries = this.scoreEntries();
+    }
+    if (this.phase === PHASE.GAME_OVER) {
+      payload.finalStandings = this.scoreEntries();
+    }
+    if (this.phase === PHASE.REVEAL && this.lastReveal) {
+      // Scoreboard after the reveal is useful on resume; correctIndex is not
+      // included here (protocol: only question_result may carry it).
+      payload.entries = this.lastReveal.scoreboard;
+    }
+  }
+
+  /**
+   * Re-emit the live-phase S2C right after `welcome` so existing client
+   * handlers (question / question_result / scoreboard / game_over) rebuild
+   * the full UI. correctIndex is only sent via `question_result`.
+   */
+  sendResumeFollowUps(ws) {
+    const send = (obj) => {
+      try {
+        ws.send(JSON.stringify(obj));
+      } catch {
+        /* ignore */
+      }
+    };
+    if (this.phase === PHASE.QUESTION && this.game && this.questions) {
+      const q = this.questions[this.game.questionIndex];
+      if (q) send(this.buildQuestionMessage(q, this.game.questionIndex));
+    }
+    if (this.phase === PHASE.REVEAL) {
+      // Choice labels first (no answers), then the reveal (only correctIndex carrier).
+      if (this.game && this.questions) {
+        const q = this.questions[this.game.questionIndex];
+        if (q) send(this.buildQuestionMessage(q, this.game.questionIndex));
+      }
+      if (this.lastReveal) {
+        send({ type: 'question_result', ...this.lastReveal });
+      }
+    }
+    if (this.phase === PHASE.SCOREBOARD) {
+      send({ type: 'scoreboard', entries: this.scoreEntries() });
+    }
+    if (this.phase === PHASE.GAME_OVER) {
+      send({ type: 'game_over', finalStandings: this.scoreEntries() });
+    }
+  }
+
+  /** Welcome then phase resume follow-ups, in order, on one socket. */
+  sendWelcomeWithResume(ws, playerId, sessionId) {
+    try {
+      ws.send(JSON.stringify(this.buildWelcome(playerId, sessionId)));
+    } catch {
+      /* ignore */
+    }
+    this.sendResumeFollowUps(ws);
   }
 
   broadcastState() {
@@ -705,15 +804,7 @@ export class Room {
       inProgress: !!this.inProgress,
     };
     if (this.category) snapshot.category = this.category;
-    if (this.phase === PHASE.VOTING && this.vote) {
-      snapshot.categoryIds = this.vote.categoryIds;
-      snapshot.tally = { ...this.vote.tally };
-      snapshot.endsAt = this.vote.endsAt;
-    }
-    if (this.phase === PHASE.COUNTDOWN && this.game) {
-      snapshot.endsAt = this.game.countdownEndsAt;
-      snapshot.questionCount = this.game.questionCount;
-    }
+    this.applyPhaseSnapshot(snapshot);
     this.broadcast(snapshot);
   }
 
@@ -906,6 +997,9 @@ export class Room {
     this.game.questionIndex = nextIndex;
     this.game.questionEndsAt = Date.now() + TIMING.QUESTION_MS;
     await this.state.storage.put('game', this.game);
+    // New question: drop the previous reveal payload.
+    this.lastReveal = null;
+    await this.state.storage.put('lastReveal', null);
 
     const q = this.questions[nextIndex];
     this.answers[q.id] = this.answers[q.id] || {};
@@ -1013,14 +1107,16 @@ export class Room {
     await this.persistPlayers();
 
     // question_result is the ONLY outbound message that may carry correctIndex.
-    this.broadcast({
-      type: 'question_result',
+    const result = {
       questionId: q.id,
       correctIndex: q.correct,
       distribution,
       pointsDelta,
       scoreboard: this.scoreEntries(),
-    });
+    };
+    this.lastReveal = result;
+    await this.state.storage.put('lastReveal', this.lastReveal);
+    this.broadcast({ type: 'question_result', ...result });
 
     await this.setPhase(PHASE.REVEAL);
     await this.scheduleTimer(Date.now() + TIMING.REVEAL_MS, 'reveal_end');
@@ -1066,12 +1162,14 @@ export class Room {
     this.questions = null;
     this.answers = {};
     this.inProgress = false;
+    this.lastReveal = null;
     await this.state.storage.put('category', null);
     await this.state.storage.put('vote', null);
     await this.state.storage.put('game', null);
     await this.state.storage.put('questions', null);
     await this.state.storage.put('answers', {});
     await this.state.storage.put('inProgress', false);
+    await this.state.storage.put('lastReveal', null);
     for (const p of this.playerList()) {
       p.score = 0;
       p.streak = 0;

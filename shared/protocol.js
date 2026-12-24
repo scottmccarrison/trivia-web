@@ -160,8 +160,17 @@ export const CATEGORY_IDS = [
  * - ping: `{}`
  *
  * Server → Client payloads (after `{type}`):
- * - welcome: `{sessionId, resumeToken, playerId, isHost, color, phase, roster, category?, you: {score, streak, ready}, inProgress}`
- * - state: phase-specific snapshot
+ * - welcome: `{sessionId, resumeToken, playerId, isHost, color, phase, roster, category?, you: {id, playerId, name, score, streak, ready}, inProgress}` plus phase snapshot fields (see below)
+ * - state: phase-specific snapshot (same phase fields as welcome)
+ * Phase snapshot fields (welcome/state only; NEVER `correct`/`correctIndex`):
+ * - voting: `{categoryIds, tally, endsAt}`
+ * - countdown: `{endsAt, questionCount}`
+ * - question/reveal: `{question}` (question payload, no answers)
+ * - scoreboard: `{entries}`
+ * - reveal (extra): `{entries}` from the reveal scoreboard
+ * - game_over: `{finalStandings}`
+ * After `welcome`, the server also re-emits live-phase S2C for resume:
+ * `question`, then `question_result` (reveal only), `scoreboard`, or `game_over`.
  * - player_joined / player_left / player_updated: `{player: PublicPlayer}`
  * - vote_started: `{categoryIds, endsAt}`
  * - vote_update: `{tally: Object<string,number>, endsAt}`
