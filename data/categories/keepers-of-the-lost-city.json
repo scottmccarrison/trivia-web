@@ -1,0 +1,281 @@
+{
+  "id": "keepers-of-the-lost-city",
+  "name": "Keepers of the Lost City",
+  "questions": [
+    {
+      "id": "kot-001",
+      "q": "Who is the author of Keepers of the Lost City?",
+      "choices": [
+        "Shannon Messenger",
+        "Rick Riordan",
+        "Erin Hunter",
+        "Tui T. Sutherland"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kot-002",
+      "q": "What is the heroine's first name?",
+      "choices": [
+        "Luna",
+        "Sophie",
+        "Kira",
+        "Emma"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kot-003",
+      "q": "What last name does Sophie use in the human world?",
+      "choices": [
+        "Everly",
+        "Blackwood",
+        "Foster",
+        "Rowan"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kot-004",
+      "q": "What is the magical elven city called?",
+      "choices": [
+        "Avalon",
+        "Elvendar",
+        "Keeper City",
+        "The Lost Cities"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "kot-005",
+      "q": "What is special about Sophie in the elf world?",
+      "choices": [
+        "She is a powerful telepath",
+        "She is a dragon rider",
+        "She cannot do magic",
+        "She is a baker only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kot-006",
+      "q": "What is the school in the elven world called?",
+      "choices": [
+        "Hogwarts",
+        "Foxfire",
+        "Camp Half-Blood",
+        "Ravenhold"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kot-007",
+      "q": "What is the matchmaking / family emphasis often about in elven culture?",
+      "choices": [
+        "Sports teams",
+        "Cooking contests",
+        "Matchings and family status",
+        "Space travel only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kot-008",
+      "q": "What is Sophie's best friend / close ally among the elves early on?",
+      "choices": [
+        "No friends ever",
+        "Only humans",
+        "Only animals",
+        "Keefe / Fitz / Biana as close friends"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "kot-009",
+      "q": "What group is often a threat to the Lost Cities?",
+      "choices": [
+        "The Neverseen",
+        "The Neverland",
+        "The Shadow Squad",
+        "The Order of the Fox"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kot-010",
+      "q": "What is an ability that elves in this world often have?",
+      "choices": [
+        "Flying with wings",
+        "Special talents (like telepathy)",
+        "Becoming animals",
+        "Breathing underwater only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kot-011",
+      "q": "What is the name of the elven world home city area Sophie discovers?",
+      "choices": [
+        "New York",
+        "Paris",
+        "The Lost Cities (like Havenfield, Eternalia)",
+        "Tokyo"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kot-012",
+      "q": "What animal companion is important to Sophie early in the series?",
+      "choices": [
+        "A dragon always",
+        "A robot dog",
+        "A tiger",
+        "A special pet / Silveny is a later alicorn friend"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "kot-013",
+      "q": "What does Sophie discover she is not in the human world as she grows up?",
+      "choices": [
+        "An ordinary girl",
+        "A famous actress",
+        "A chef",
+        "A pilot"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kot-014",
+      "q": "What kind of school subjects do students learn at Foxfire?",
+      "choices": [
+        "Only baseball",
+        "Elven powers and culture",
+        "Only gardening",
+        "Only driving"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kot-015",
+      "q": "What is a famous elven sport/mode of travel involving leaps?",
+      "choices": [
+        "Teleport rings",
+        "Broomsticks",
+        "Leaplocks / leaping between places",
+        "Skateboards"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kot-016",
+      "q": "Who is a prank-loving friend known for jokes?",
+      "choices": [
+        "Mr. Forkle",
+        "Lord Cassius",
+        "Prentice",
+        "Keefe Sencen"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "kot-017",
+      "q": "What is the secret group trying to change the elven world?",
+      "choices": [
+        "The Neverseen",
+        "The Matchmakers",
+        "The Council only",
+        "The Cull"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kot-018",
+      "q": "What is a Matchmaker's job?",
+      "choices": [
+        "Coach sports",
+        "Arrange elf matches/marriages for families",
+        "Grow food",
+        "Fly ships"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kot-019",
+      "q": "Where do elves often live in fancy homes?",
+      "choices": [
+        "In caves of ice",
+        "On the moon",
+        "In the Lost Cities (glittering cities)",
+        "Under the sea only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kot-020",
+      "q": "What is a special crystal technology elves use?",
+      "choices": [
+        "iPhones only",
+        "Smoke signals",
+        "Stone tablets",
+        "Pathfinders / caches (magical devices)"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "kot-021",
+      "q": "What is one of Sophie's strong talents besides telepathy?",
+      "choices": [
+        "Other powerful abilities like enhancing / elemental related gifts",
+        "None",
+        "Cooking only",
+        "Singing only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kot-022",
+      "q": "What is the name of the first book?",
+      "choices": [
+        "The Neverseen",
+        "Keeper of the Lost Cities",
+        "Lodestar",
+        "Everblaze"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kot-023",
+      "q": "What grade/school age is Sophie when the story starts?",
+      "choices": [
+        "About five",
+        "About eighteen",
+        "About twelve",
+        "About thirty"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kot-024",
+      "q": "What must Sophie handle while learning elven life?",
+      "choices": [
+        "Only chores",
+        "Only sports",
+        "Only shopping",
+        "School, friends, and big secrets"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "kot-025",
+      "q": "What theme is big in the series?",
+      "choices": [
+        "Finding where you belong / friendship",
+        "Space racing",
+        "Car repair",
+        "Farm life"
+      ],
+      "correct": 0
+    }
+  ]
+}

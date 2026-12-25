@@ -1,0 +1,281 @@
+{
+  "id": "disney-classics",
+  "name": "Disney Classics",
+  "questions": [
+    {
+      "id": "dsn-001",
+      "q": "In The Lion King, what is Simba's father's name?",
+      "choices": [
+        "Mufasa",
+        "Scar",
+        "Timon",
+        "Zazu"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dsn-002",
+      "q": "What kind of animal is Simba?",
+      "choices": [
+        "Tiger",
+        "Lion",
+        "Bear",
+        "Wolf"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dsn-003",
+      "q": "In Aladdin, what is the name of the magic lamp spirit?",
+      "choices": [
+        "The Ghost",
+        "The Wizard",
+        "The Genie",
+        "The Sprite"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dsn-004",
+      "q": "What is Jasmine's kingdom called?",
+      "choices": [
+        "Atlantis",
+        "Arendelle",
+        "Motunui",
+        "Agrabah"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dsn-005",
+      "q": "In The Little Mermaid, what does Ariel want on land?",
+      "choices": [
+        "To be human / walk on land",
+        "To be a shark",
+        "To fly",
+        "To sleep forever"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dsn-006",
+      "q": "What is Ariel's fish friend's name?",
+      "choices": [
+        "Sebastian",
+        "Flounder",
+        "Scuttle",
+        "Nemo"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dsn-007",
+      "q": "Who is the crab advisor in The Little Mermaid?",
+      "choices": [
+        "Francis",
+        "Jafar",
+        "Sebastian",
+        "Rafiki"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dsn-008",
+      "q": "In Mulan, who does Mulan take the place of?",
+      "choices": [
+        "Her brother",
+        "Her friend",
+        "The emperor",
+        "Her father"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dsn-009",
+      "q": "In Beauty and the Beast, what is Belle's favorite activity?",
+      "choices": [
+        "Reading books",
+        "Singing only",
+        "Racing",
+        "Cooking"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dsn-010",
+      "q": "Who is the teapot in Beauty and the Beast?",
+      "choices": [
+        "Chip",
+        "Mrs. Potts",
+        "Lumiere",
+        "Cogsworth"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dsn-011",
+      "q": "In Cinderella, what does the Fairy Godmother turn into a coach?",
+      "choices": [
+        "A watermelon",
+        "A rock",
+        "A pumpkin",
+        "A shoe"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dsn-012",
+      "q": "What glass item does Cinderella lose?",
+      "choices": [
+        "A glass hat",
+        "A glass ring",
+        "A glass spoon",
+        "A glass slipper"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dsn-013",
+      "q": "In The Princess and the Frog, what turns Tiana into a frog?",
+      "choices": [
+        "A frog prince kiss/spell",
+        "A magic hat",
+        "A red shoe",
+        "A golden apple"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dsn-014",
+      "q": "What is the name of Rapunzel's chameleon friend?",
+      "choices": [
+        "Max",
+        "Pascal",
+        "Flit",
+        "Rajah"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dsn-015",
+      "q": "In Tangled, how long is Rapunzel's hair magical in the story setup?",
+      "choices": [
+        "Short and brown",
+        "Blue and tiny",
+        "Very long and magical",
+        "Missing"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dsn-016",
+      "q": "Who tries to lock Rapunzel in the tower?",
+      "choices": [
+        "Elsa",
+        "Ursula",
+        "Nana",
+        "Mother Gothel"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dsn-017",
+      "q": "In Sleeping Beauty, who is the princess?",
+      "choices": [
+        "Aurora",
+        "Ariel",
+        "Ariel 2",
+        "Tiana"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dsn-018",
+      "q": "What animal friends help Cinderella?",
+      "choices": [
+        "Dogs",
+        "Mice (like Jaq and Gus)",
+        "Horses",
+        "Parrots"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dsn-019",
+      "q": "In Peter Pan, what is the name of Neverland's pirate captain?",
+      "choices": [
+        "Captain Jack",
+        "Captain Pan",
+        "Captain Hook",
+        "Captain Hook Jr."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dsn-020",
+      "q": "What do lost boys live with Peter Pan as?",
+      "choices": [
+        "Fish",
+        "Birds",
+        "Cars",
+        "Friends/children who don't grow up"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dsn-021",
+      "q": "In 101 Dalmatians, what villain wants the puppies?",
+      "choices": [
+        "Cruella de Vil",
+        "Ursula",
+        "Gothel",
+        "Maleficent"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dsn-022",
+      "q": "What is Maleficent's famous story with?",
+      "choices": [
+        "Cinderella",
+        "Sleeping Beauty",
+        "Moana",
+        "Bambi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dsn-023",
+      "q": "In Bambi, what kind of animal is Bambi?",
+      "choices": [
+        "Rabbit",
+        "Bear",
+        "Deer",
+        "Fox"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dsn-024",
+      "q": "What sea witch is in The Little Mermaid?",
+      "choices": [
+        "Gothel",
+        "Yzma",
+        "Cruella",
+        "Ursula"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dsn-025",
+      "q": "What is one classic Disney movie theme?",
+      "choices": [
+        "Courage, kindness, and believing in yourself",
+        "Taxes",
+        "Traffic",
+        "Laundry"
+      ],
+      "correct": 0
+    }
+  ]
+}

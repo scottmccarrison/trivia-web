@@ -1,0 +1,281 @@
+{
+  "id": "the-office-us",
+  "name": "The Office (US)",
+  "questions": [
+    {
+      "id": "ofc-001",
+      "q": "What paper company does most of the cast work for?",
+      "choices": [
+        "Dunder Mifflin",
+        "Staples",
+        "Michael Scott Paper Company only",
+        "Office Max"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ofc-002",
+      "q": "What city is the Dunder Mifflin branch located in?",
+      "choices": [
+        "Albany, New York",
+        "Scranton, Pennsylvania",
+        "Hartford, Connecticut",
+        "Philadelphia, Pennsylvania"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ofc-003",
+      "q": "Who is the regional manager for most of the series?",
+      "choices": [
+        "Dwight Schrute",
+        "Jim Halpert",
+        "Michael Scott",
+        "Robert California"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ofc-004",
+      "q": "What is Dwight Schrute's last name?",
+      "choices": [
+        "Schrader",
+        "Schrutee",
+        "Scott",
+        "Schrute"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ofc-005",
+      "q": "Who is Jim Halpert's desk neighbor and prank target?",
+      "choices": [
+        "Dwight Schrute",
+        "Kevin Malone",
+        "Oscar Martinez",
+        "Stanley Hudson"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ofc-006",
+      "q": "What is the name of the receptionist at the office?",
+      "choices": [
+        "Angela Martin",
+        "Pam Beesly",
+        "Kelly Kapoor",
+        "Jan Levinson"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ofc-007",
+      "q": "What kind of farm does Dwight's family run?",
+      "choices": [
+        "A dairy farm",
+        "A corn farm",
+        "A beet farm",
+        "A horse ranch"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ofc-008",
+      "q": "What is the name of the party planning committee head who loves cats?",
+      "choices": [
+        "Phyllis Vance",
+        "Meredith Palmer",
+        "Pam Beesly",
+        "Angela Martin"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ofc-009",
+      "q": "What does Michael Scott love to declare almost every day?",
+      "choices": [
+        "\"That's what she said.\"",
+        "\"Bears. Beets. Battlestar Galactica.\"",
+        "\"I am Beyonce, always.\"",
+        "\"Parkour!\""
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ofc-010",
+      "q": "What TV show does Dwight claim to be the best at quoting about?",
+      "choices": [
+        "Star Trek",
+        "Battlestar Galactica",
+        "The Simpsons",
+        "Lost"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ofc-011",
+      "q": "What is Kevin Malone's favorite topic besides work?",
+      "choices": [
+        "Marathon running",
+        "Opera singing",
+        "Chili and accounting jokes",
+        "Gardening"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ofc-012",
+      "q": "What is Oscar Martinez known for being very good at?",
+      "choices": [
+        "Sales calls",
+        "Party planning",
+        "Warehouse work",
+        "Accounting and knowing lots of facts"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ofc-013",
+      "q": "What is Stanley Hudson often waiting for at the office?",
+      "choices": [
+        "The weekend / Pretzel Day",
+        "A promotion",
+        "A new copier",
+        "Lunch with clients"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ofc-014",
+      "q": "What kind of business is Jim's wife's family background connected to in office jokes about paper?",
+      "choices": [
+        "Restaurant ownership",
+        "Paper sales",
+        "Car sales",
+        "Real estate"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ofc-015",
+      "q": "What does Michael Scott call his scary workplace nickname for himself?",
+      "choices": [
+        "Date Mike",
+        "Michael Klump",
+        "Prison Mike",
+        "Santa Michael"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ofc-016",
+      "q": "What holiday does the office celebrate with a popular pretzel day mention?",
+      "choices": [
+        "Halloween only",
+        "Fourth of July",
+        "Valentine's Day",
+        "Pretzel Day (part of a work event)"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ofc-017",
+      "q": "Who starts the show as a temp at Dunder Mifflin?",
+      "choices": [
+        "Ryan Howard",
+        "Andy Bernard",
+        "Robert California",
+        "Holly Flax"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ofc-018",
+      "q": "What instrument does Andy Bernard like to play and sing with?",
+      "choices": [
+        "Drums",
+        "Banjo and song (a cappella club)",
+        "Violin",
+        "Trumpet"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ofc-019",
+      "q": "What nickname does Andy Bernard use for himself often?",
+      "choices": [
+        "Big Tuna",
+        "Ace",
+        "The Nard Dog",
+        "Buzz"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ofc-020",
+      "q": "What nickname does Jim get at one point related to a sandwich?",
+      "choices": [
+        "Big Gulp",
+        "Ham",
+        "Sub Man",
+        "Big Tuna"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ofc-021",
+      "q": "What is the name of the warehouse in the same building as the office?",
+      "choices": [
+        "Dunder Mifflin warehouse",
+        "The Paper Room",
+        "Scranton Storage",
+        "Mifflin Yard"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ofc-022",
+      "q": "What game do coworkers often play involving a stapler and Jell-O?",
+      "choices": [
+        "A sales contest",
+        "Jim pranks Dwight",
+        "Office trivia night",
+        "Dundies only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ofc-023",
+      "q": "What annual office award show does Michael host?",
+      "choices": [
+        "The Officeys",
+        "The Mifflins",
+        "The Dundies",
+        "The Scranties"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ofc-024",
+      "q": "What company product does the branch sell?",
+      "choices": [
+        "Printers only",
+        "Furniture",
+        "Office snacks",
+        "Paper"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ofc-025",
+      "q": "What is Creed Bratton's job at the office supposed to be?",
+      "choices": [
+        "Quality assurance (often mysterious)",
+        "Regional manager",
+        "HR only",
+        "Warehouse foreman"
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "id": "land-of-stories",
+  "name": "The Land of Stories",
+  "questions": [
+    {
+      "id": "los-001",
+      "q": "Who wrote The Land of Stories?",
+      "choices": [
+        "Chris Colfer",
+        "Jeff Kinney",
+        "Dr. Seuss",
+        "Mo Willems"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "los-002",
+      "q": "Who are the twin siblings in the series?",
+      "choices": [
+        "Katniss and Prim",
+        "Alex and Conner",
+        "Phineas and Ferb",
+        "Dora and Diego"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "los-003",
+      "q": "What is special about the book they find?",
+      "choices": [
+        "It cooks food",
+        "It drives cars",
+        "It pulls them into fairy-tale world",
+        "It grows plants"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "los-004",
+      "q": "What kind of world do they enter?",
+      "choices": [
+        "Space",
+        "The ocean floor",
+        "A desert only",
+        "A fairy-tale story world"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "los-005",
+      "q": "What classic characters do they meet?",
+      "choices": [
+        "Fairy-tale kings/queens and heroes",
+        "Only robots",
+        "Only sharks",
+        "Only trains"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "los-006",
+      "q": "What is one big theme?",
+      "choices": [
+        "Taxes",
+        "Family and courage",
+        "Traffic",
+        "Cooking"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "los-007",
+      "q": "What do Alex and Conner learn?",
+      "choices": [
+        "To quit",
+        "To cheat",
+        "To use their wits and heart",
+        "To hide"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "los-008",
+      "q": "What is a key object in the story?",
+      "choices": [
+        "A car",
+        "A phone",
+        "A cake",
+        "A magical storybook"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "los-009",
+      "q": "What genre is The Land of Stories?",
+      "choices": [
+        "Fantasy adventure",
+        "Sports",
+        "Memoir",
+        "Cooking"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "los-010",
+      "q": "What do they find in fairy-tale land?",
+      "choices": [
+        "Aliens",
+        "Characters from known tales",
+        "Cars",
+        "Only fish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "los-011",
+      "q": "What is one of the fun parts?",
+      "choices": [
+        "Homework",
+        "Laundry",
+        "Meeting classic story characters",
+        "Taxes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "los-012",
+      "q": "What must the twins face?",
+      "choices": [
+        "Lunch menus",
+        "Traffic",
+        "Weather only",
+        "Challenges that test bravery"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "los-013",
+      "q": "What is one message?",
+      "choices": [
+        "Stories and family matter",
+        "Money only",
+        "Fame only",
+        "Silence"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "los-014",
+      "q": "What does Conner often do?",
+      "choices": [
+        "Quit",
+        "Jokes and heart while learning",
+        "Sleep only",
+        "Cry only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "los-015",
+      "q": "What does Alex often do?",
+      "choices": [
+        "Cheat",
+        "Ignore",
+        "Smarts and bravery",
+        "Run away"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "los-016",
+      "q": "What is the enchanted world like?",
+      "choices": [
+        "Empty gray",
+        "Only snow",
+        "Only sand",
+        "Full of kingdoms and magic"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "los-017",
+      "q": "Who would love these books?",
+      "choices": [
+        "Kids who love fairy tales and adventure",
+        "Only adults",
+        "Only babies",
+        "Only robots"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "los-018",
+      "q": "What is one quest type?",
+      "choices": [
+        "Filing taxes",
+        "Helping fairy-tale folks and finding a way home",
+        "Fixing a sink",
+        "Driving a truck"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "los-019",
+      "q": "What is one thing that is fun for readers?",
+      "choices": [
+        "Dates",
+        "Golf rules",
+        "Twists on famous tales",
+        "Laundry"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "los-020",
+      "q": "What role do kings and queens play?",
+      "choices": [
+        "None",
+        "Only cooks",
+        "Only pilots",
+        "Important fairy-tale rulers"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "los-021",
+      "q": "What do the twins rely on?",
+      "choices": [
+        "Each other",
+        "Only magic",
+        "Only gadgets",
+        "Only luck"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "los-022",
+      "q": "What is a kind theme?",
+      "choices": [
+        "Greed",
+        "Goodness and helping others",
+        "Meanness",
+        "Cheating"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "los-023",
+      "q": "What is the series format?",
+      "choices": [
+        "Only comics",
+        "Only pictures",
+        "Novels with chapter adventures",
+        "Only songs"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "los-024",
+      "q": "What do the kids learn about their own world?",
+      "choices": [
+        "To quit school",
+        "To move away",
+        "To ignore friends",
+        "To appreciate home and courage"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "los-025",
+      "q": "Would this work for family trivia?",
+      "choices": [
+        "Yes, many kids know it",
+        "No, unknown",
+        "No, too adult",
+        "No, too scary"
+      ],
+      "correct": 0
+    }
+  ]
+}

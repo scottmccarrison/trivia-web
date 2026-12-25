@@ -1,0 +1,281 @@
+{
+  "id": "dog-man",
+  "name": "Dog Man",
+  "questions": [
+    {
+      "id": "dgn-001",
+      "q": "Who created Dog Man?",
+      "choices": [
+        "Dav Pilkey",
+        "Jeff Kinney",
+        "Rick Riordan",
+        "Dr. Seuss"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dgn-002",
+      "q": "What is Dog Man?",
+      "choices": [
+        "A cat cop",
+        "A hero who is part dog, part man",
+        "A robot",
+        "A horse"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dgn-003",
+      "q": "What series does Dog Man spin off from?",
+      "choices": [
+        "Diary of a Wimpy Kid",
+        "Wings of Fire",
+        "Captain Underpants",
+        "Percy Jackson"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dgn-004",
+      "q": "Who is Dog Man's friend/ally often?",
+      "choices": [
+        "Only villains",
+        "Only sharks",
+        "Only robots",
+        "Chief / Li'l Petey and others"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dgn-005",
+      "q": "What is Li'l Petey?",
+      "choices": [
+        "A cat kid / young cat character",
+        "A dog",
+        "A horse",
+        "A bird"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dgn-006",
+      "q": "What do the books mix together?",
+      "choices": [
+        "Only poems",
+        "Comics, drawings, and funny chapters",
+        "Only maps",
+        "Only recipes"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dgn-007",
+      "q": "What is one of Dog Man's jobs?",
+      "choices": [
+        "Baking",
+        "Farming",
+        "Fighting crime / being a hero",
+        "Flying only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dgn-008",
+      "q": "Who is a common villain?",
+      "choices": [
+        "Li'l Petey",
+        "Chief",
+        "A fish",
+        "Petey the Cat (sometimes)"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dgn-009",
+      "q": "What is the tone of Dog Man?",
+      "choices": [
+        "Silly and good-hearted",
+        "Scary",
+        "Romance",
+        "Textbook"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dgn-010",
+      "q": "What is Captain Underpants known for?",
+      "choices": [
+        "Space",
+        "Underpants and silly heroics",
+        "Cooking",
+        "Golf"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dgn-011",
+      "q": "What do kids love in Dog Man?",
+      "choices": [
+        "Bills",
+        "Traffic",
+        "Wordplay and action",
+        "Laundry"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dgn-012",
+      "q": "What is one theme?",
+      "choices": [
+        "Cheating",
+        "Quitting",
+        "Ignoring friends",
+        "Being a hero and kindness"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dgn-013",
+      "q": "What format are Dog Man books?",
+      "choices": [
+        "Graphic novel / comic style",
+        "Poetry",
+        "Diary only",
+        "Atlas"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dgn-014",
+      "q": "What is Petey's usual role?",
+      "choices": [
+        "Dog cop",
+        "Cat villain/antihero",
+        "Teacher",
+        "Pilot"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dgn-015",
+      "q": "Who is the Chief?",
+      "choices": [
+        "A baker",
+        "A fish",
+        "Police chief / boss figure",
+        "A plant"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dgn-016",
+      "q": "What does Li'l Petey learn about?",
+      "choices": [
+        "Taxes",
+        "Driving",
+        "Stocks",
+        "Family and goodness"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dgn-017",
+      "q": "What is a fun plot type?",
+      "choices": [
+        "Crime-fighting with jokes",
+        "Boring homework",
+        "Silent walks",
+        "Laundry day"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dgn-018",
+      "q": "What does Dog Man look like?",
+      "choices": [
+        "All cat",
+        "Dog head with a man's body",
+        "All robot",
+        "All fish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dgn-019",
+      "q": "Who writes the stories in the book world sometimes?",
+      "choices": [
+        "Only adults",
+        "Only robots",
+        "Harold and George style kid creators (Captain Underpants tie)",
+        "Only dogs"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dgn-020",
+      "q": "What is one positive lesson?",
+      "choices": [
+        "Be sneaky",
+        "Quit early",
+        "Ignore help",
+        "Do the right thing"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dgn-021",
+      "q": "What kind of jokes do the books have?",
+      "choices": [
+        "Kid-friendly puns and slapstick",
+        "Adult only",
+        "True crime",
+        "Horror"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dgn-022",
+      "q": "What is the series great for?",
+      "choices": [
+        "College essays",
+        "Kids who love comics and laughs",
+        "Taxes",
+        "Traffic"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dgn-023",
+      "q": "What sport is NOT a Dog Man focus?",
+      "choices": [
+        "Chasing bad guys",
+        "Funny battles",
+        "Ice hockey finals",
+        "Hero work"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dgn-024",
+      "q": "What is a common friendship in the books?",
+      "choices": [
+        "Rivals forever",
+        "None",
+        "Sharks",
+        "Dog Man with the kids/cats he helps"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dgn-025",
+      "q": "Would Dog Man work for a family game night?",
+      "choices": [
+        "Yes, funny and clean",
+        "No, too scary",
+        "No, too old",
+        "No, romance only"
+      ],
+      "correct": 0
+    }
+  ]
+}

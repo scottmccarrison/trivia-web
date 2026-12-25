@@ -1,0 +1,281 @@
+{
+  "id": "wings-of-fire",
+  "name": "Wings of Fire",
+  "questions": [
+    {
+      "id": "wof-001",
+      "q": "Who wrote the Wings of Fire series?",
+      "choices": [
+        "Tui T. Sutherland",
+        "Erin Hunter",
+        "Rick Riordan",
+        "Shannon Messenger"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wof-002",
+      "q": "What kind of creatures star in the books?",
+      "choices": [
+        "Cats",
+        "Dragons",
+        "Horses",
+        "Owls"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wof-003",
+      "q": "What is the dragon homeland often called?",
+      "choices": [
+        "Narnia",
+        "Hogwarts",
+        "Pyrrhia (and later Pantala)",
+        "Mordor"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wof-004",
+      "q": "What do the dragon groups live as?",
+      "choices": [
+        "Packs",
+        "Clans",
+        "Flocks",
+        "Tribes (like MudWings, SeaWings)"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wof-005",
+      "q": "What is the prophecy focus in the first arc?",
+      "choices": [
+        "The Dragonet Prophecy",
+        "The Cat Prophecy",
+        "The Human Treaty",
+        "The Fish Map"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wof-006",
+      "q": "What element is a SeaWing tied to?",
+      "choices": [
+        "Fire only",
+        "Water/ocean",
+        "Ice only",
+        "Sand only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wof-007",
+      "q": "What is a RainWing known for?",
+      "choices": [
+        "Snow",
+        "Desert caves",
+        "Color-changing scales / rainforest life",
+        "City streets"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wof-008",
+      "q": "What is a NightWing associated with?",
+      "choices": [
+        "Daytime beaches",
+        "Farming",
+        "Baking",
+        "Night / mind-reading or future hints in lore"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wof-009",
+      "q": "What is a SandWing home like?",
+      "choices": [
+        "Desert",
+        "Swamp",
+        "Tundra",
+        "Reef"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wof-010",
+      "q": "What is a MudWing home like?",
+      "choices": [
+        "Cloud city",
+        "Swamp/mud",
+        "Ice palace",
+        "Volcano glass"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wof-011",
+      "q": "What is an IceWing home like?",
+      "choices": [
+        "Jungle",
+        "Canyon",
+        "Ice kingdoms",
+        "Prairie"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wof-012",
+      "q": "What is a SkyWing home like?",
+      "choices": [
+        "Deep sea",
+        "Cave mud",
+        "Farm barn",
+        "Mountains / sky"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wof-013",
+      "q": "What is a SilkWing / Pantalan tribe tied to?",
+      "choices": [
+        "Silk and metamorphosis (later arc)",
+        "Metal",
+        "Stone",
+        "Smoke"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wof-014",
+      "q": "What do young dragons care about besides prophecy?",
+      "choices": [
+        "Taxes",
+        "Friendship and finding where they fit",
+        "Driving",
+        "Golf"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wof-015",
+      "q": "What is the first book title?",
+      "choices": [
+        "The Lost Heir",
+        "The Hidden Kingdom",
+        "The Dragonet Prophecy",
+        "The Dark Secret"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wof-016",
+      "q": "How many dragonets are in the prophecy?",
+      "choices": [
+        "Two",
+        "Ten",
+        "One",
+        "Five"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wof-017",
+      "q": "What is a common danger in dragon stories?",
+      "choices": [
+        "War between tribes",
+        "Homework",
+        "Traffic",
+        "Snow days"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wof-018",
+      "q": "What is one of the fun things about the books?",
+      "choices": [
+        "Recipes",
+        "Different dragon tribes with powers",
+        "Car maps",
+        "History dates"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wof-019",
+      "q": "What is a RainWing's special look?",
+      "choices": [
+        "Feathers",
+        "Fur",
+        "Scales change color",
+        "Shells"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wof-020",
+      "q": "What is scavenger in dragon slang often?",
+      "choices": [
+        "A fish",
+        "A rock",
+        "A tree",
+        "A human"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wof-021",
+      "q": "What do dragons treasure sometimes?",
+      "choices": [
+        "Gold / shiny things / territory",
+        "Homework",
+        "Milk",
+        "Socks"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wof-022",
+      "q": "What is Pantala?",
+      "choices": [
+        "A city school",
+        "A second continent in later books",
+        "A dessert",
+        "A boat"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wof-023",
+      "q": "What theme runs through the books?",
+      "choices": [
+        "Cheating",
+        "Never trying",
+        "Chosen family and peace",
+        "Only war"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wof-024",
+      "q": "What is an animus dragon in lore?",
+      "choices": [
+        "A baker dragon",
+        "A racing dragon",
+        "A sleepy dragon",
+        "A dragon with powerful magic"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wof-025",
+      "q": "Who would love Wings of Fire?",
+      "choices": [
+        "Kids who love dragons and adventure",
+        "Only adults",
+        "Only babies",
+        "Only robots"
+      ],
+      "correct": 0
+    }
+  ]
+}

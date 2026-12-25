@@ -1,0 +1,336 @@
+{
+  "id": "percy-jackson",
+  "name": "Percy Jackson",
+  "questions": [
+    {
+      "id": "pjo-001",
+      "q": "Who is the author of the Percy Jackson book series?",
+      "choices": [
+        "Rick Riordan",
+        "J.K. Rowling",
+        "Suzanne Collins",
+        "Jeff Kinney"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pjo-002",
+      "q": "What is Percy Jackson's full first name?",
+      "choices": [
+        "Patrick",
+        "Perseus",
+        "Percival",
+        "Peter"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pjo-003",
+      "q": "What Greek god is Percy's father?",
+      "choices": [
+        "Zeus",
+        "Ares",
+        "Poseidon",
+        "Apollo"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pjo-004",
+      "q": "What is the name of the camp for demigods?",
+      "choices": [
+        "Camp Jupiter",
+        "Camp Apollo",
+        "Camp Olympian",
+        "Camp Half-Blood"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pjo-005",
+      "q": "Who is Percy's best friend who is a satyr?",
+      "choices": [
+        "Grover Underwood",
+        "Luke Castellan",
+        "Charles Beckendorf",
+        "Chris Rodriguez"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pjo-006",
+      "q": "Who is Percy's demigod friend and daughter of Athena?",
+      "choices": [
+        "Thalia Grace",
+        "Annabeth Chase",
+        "Bianca di Angelo",
+        "Clarisse La Rue"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pjo-007",
+      "q": "What is the name of Percy's sword that can turn into a pen?",
+      "choices": [
+        "Backbiter",
+        "Master Bolt",
+        "Riptide (Anaklusmos)",
+        "Celestial bronze only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pjo-008",
+      "q": "What item do the gods want Percy to find in the first book?",
+      "choices": [
+        "Poseidon's trident",
+        "Hades' helm",
+        "Ares' shield",
+        "Zeus's master bolt"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pjo-009",
+      "q": "Who is the head counselor of the Hermes cabin for a while?",
+      "choices": [
+        "Luke Castellan",
+        "Travis Stoll",
+        "Connor Stoll",
+        "Lee Fletcher"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pjo-010",
+      "q": "What is the name of the Greek underworld realm ruled by Hades?",
+      "choices": [
+        "Tartarus only",
+        "The Underworld",
+        "Elysium",
+        "Asphodel"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pjo-011",
+      "q": "What sport/competition is dangerous at Camp Half-Blood involving chariots?",
+      "choices": [
+        "Dodgeball",
+        "Capture the flag only",
+        "Chariot racing",
+        "Horse polo"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pjo-012",
+      "q": "What creature is Grover?",
+      "choices": [
+        "Cyclops",
+        "Minotaur",
+        "Centaur",
+        "Satyr"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pjo-013",
+      "q": "What is Annabeth's fatal flaw often discussed?",
+      "choices": [
+        "Hubris / fatal pride",
+        "Loyalty only",
+        "Greed",
+        "Fear of water"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pjo-014",
+      "q": "What Roman name for the demigod camp appears later in the series?",
+      "choices": [
+        "Camp Mars",
+        "Camp Jupiter",
+        "Camp Romulus",
+        "New Rome Camp"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pjo-015",
+      "q": "Who is Percy's mom?",
+      "choices": [
+        "Annabeth Jackson",
+        "Maria di Angelo",
+        "Sally Jackson",
+        "May Castellan"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pjo-016",
+      "q": "What kind of school does Percy often get kicked out of before camp?",
+      "choices": [
+        "A music school",
+        "A military academy",
+        "A cooking school",
+        "A boarding school / Yancy Academy"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pjo-017",
+      "q": "What mythical creature is half man, half horse?",
+      "choices": [
+        "Centaur",
+        "Satyr",
+        "Cyclops",
+        "Harpy"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pjo-018",
+      "q": "What god is known as the god of war and is often an antagonist?",
+      "choices": [
+        "Hermes",
+        "Ares",
+        "Dionysus",
+        "Hephaestus"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pjo-019",
+      "q": "What do demigods call mortal humans who do not know about the gods?",
+      "choices": [
+        "Mist walkers",
+        "Olympians",
+        "Mortals / regular humans",
+        "Oracles"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pjo-020",
+      "q": "What is the magical veil that hides monsters from mortals called?",
+      "choices": [
+        "The Fog of Zeus",
+        "The Veil of Athena",
+        "The Cloud of Hermes",
+        "The Mist"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pjo-021",
+      "q": "Who is the activities director at Camp Half-Blood who is a centaur?",
+      "choices": [
+        "Chiron",
+        "Grover",
+        "Quintus",
+        "Argus"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pjo-022",
+      "q": "What is the name of the Oracle at Camp Half-Blood who speaks prophecies?",
+      "choices": [
+        "The Sphinx only",
+        "The Oracle of Delphi spirit in the attic",
+        "Pythia the robot",
+        "Athena's owl"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pjo-023",
+      "q": "What element does Percy often control when he is upset?",
+      "choices": [
+        "Fire",
+        "Wind only",
+        "Water",
+        "Earth only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pjo-024",
+      "q": "What is the name of the titan who is a major villain in the series?",
+      "choices": [
+        "Typhon",
+        "Ouranos",
+        "Hyperion",
+        "Kronos"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pjo-025",
+      "q": "What do campers wear as shirts that show their cabin god?",
+      "choices": [
+        "Camp Half-Blood orange T-shirts",
+        "Blue togas",
+        "Green cloaks",
+        "Red uniforms"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pjo-026",
+      "q": "How many main books are in the original Percy Jackson & The Olympians series?",
+      "choices": [
+        "3",
+        "5",
+        "7",
+        "12"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pjo-027",
+      "q": "What is the first book's title?",
+      "choices": [
+        "The Sea of Monsters",
+        "The Titan's Curse",
+        "The Lightning Thief",
+        "The Last Olympian"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pjo-028",
+      "q": "Which god is the king of the gods?",
+      "choices": [
+        "Poseidon",
+        "Hades",
+        "Apollo",
+        "Zeus"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pjo-029",
+      "q": "What is a demigod?",
+      "choices": [
+        "A half-human, half-god",
+        "A full god",
+        "A satyr",
+        "A mortal hero only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pjo-030",
+      "q": "What animal is Athena often associated with?",
+      "choices": [
+        "Eagle",
+        "Owl",
+        "Wolf",
+        "Lion"
+      ],
+      "correct": 1
+    }
+  ]
+}
