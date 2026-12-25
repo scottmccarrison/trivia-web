@@ -218,7 +218,12 @@ export function initFunnel(app) {
         fill.classList.toggle('warn', pct <= 40 && pct > 15);
         fill.classList.toggle('danger', pct <= 15);
       }
-      if (lab) lab.textContent = left <= 0 ? 'Wrapping up…' : `Picks close in ${secs}s`;
+      if (lab) {
+        lab.textContent =
+          left <= 0
+            ? 'Wrapping up…'
+            : `Round closes in ${secs}s — pick ${max} or wait for the timer`;
+      }
       if (left <= 0) {
         clearInterval(tickTimer);
         tickTimer = null;
