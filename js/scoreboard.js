@@ -163,12 +163,7 @@ export function initScoreboard(app) {
    * True when this client is the room host (roster wins over a stale flag).
    */
   function isSelfHost() {
-    const id = app.state.playerId;
-    const me = (app.state.roster || []).find(
-      (r) => r && (r.id === id || String(r.id) === String(id)),
-    );
-    if (me && typeof me.isHost === 'boolean') return me.isHost;
-    return !!app.state.isHost;
+    return app.isSelfHost();
   }
 
   /**
@@ -379,11 +374,11 @@ export function initScoreboard(app) {
     }
 
     if (btnPlayAgain) {
-      btnPlayAgain.classList.toggle('hidden', !app.state.isHost);
+      btnPlayAgain.classList.toggle('hidden', !app.isSelfHost());
     }
     if (btnRematch) {
       // Host-only: skip lobby + funnel, same category.
-      btnRematch.classList.toggle('hidden', !app.state.isHost);
+      btnRematch.classList.toggle('hidden', !app.isSelfHost());
     }
 
     app.showOverlay('final');

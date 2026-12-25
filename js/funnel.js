@@ -173,34 +173,40 @@ export function initFunnel(app) {
         : `${mine.length}/${max} selected`;
     }
 
-    // Waiting dots: one per connected player; filled when they locked picks.
+    // Waiting dots: one per connected player; filled only when maxed.
     if (progressEl) {
       progressEl.innerHTML = '';
       const roster = (app.state.roster || []).filter((p) => p && p.connected !== false);
-      const submitted = (id) =>
-        f.picks && Array.isArray(f.picks[String(id)]);
+      const picksFor = (id) => {
+        const picks = f.picks && (f.picks[String(id)] || f.picks[id]);
+        return Array.isArray(picks) ? picks : null;
+      };
+      const isMaxed = (id) => {
+        const picks = picksFor(id);
+        return !!picks && picks.length >= max;
+      };
       for (const p of roster) {
         const dot = document.createElement('span');
         dot.className = 'funnel-dot';
-        const locked = submitted(p.id);
-        if (locked) dot.classList.add('is-locked');
+        if (isMaxed(p.id)) dot.classList.add('is-locked');
         if (p.id === app.state.playerId) dot.classList.add('is-you');
-        const n = f.picks && f.picks[String(p.id) ];
-        const detail = Array.isArray(n) ? `${n.length}/${max} picks` : 'waiting';
+        const n = picksFor(p.id);
+        const detail = n
+          ? `${n.length}/${max} picks${n.length >= max ? ' (done)' : ''}`
+          : 'waiting';
         dot.title = `${p.name} · ${detail}`;
         progressEl.appendChild(dot);
       }
 
-      // Prefer server counters (survives roster/`id` quirks); fall back to local.
-      let waiting = Number(f.waitingFor);
-      let lockedN = Number(f.lockedCount);
-      if (!Number.isFinite(waiting) || !Number.isFinite(lockedN)) {
-        waiting = roster.filter((p) => !submitted(p.id)).length;
-        lockedN = roster.length - waiting;
+      // "Everyone picked" = every connected player MAXED this round (host Next).
+      let maxedN = Number(f.maxedCount);
+      if (!Number.isFinite(maxedN)) {
+        maxedN = roster.filter((p) => isMaxed(p.id)).length;
       }
       const total = Number.isFinite(Number(f.connectedCount))
         ? Number(f.connectedCount)
         : roster.length;
+      const stillPicking = Math.max(0, total - maxedN);
 
       if (statusEl) {
         if (f.done) {
@@ -209,10 +215,10 @@ export function initFunnel(app) {
             : 'Done';
         } else if (total === 0) {
           statusEl.textContent = 'Waiting for players…';
-        } else if (waiting > 0) {
-          statusEl.textContent = `Waiting for ${waiting} to pick (${lockedN}/${total})`;
+        } else if (stillPicking > 0) {
+          statusEl.textContent = `Waiting for ${stillPicking} to finish picks (${maxedN}/${total} maxed)`;
         } else {
-          statusEl.textContent = `Everyone picked (${lockedN}/${total}) — host can Next`;
+          statusEl.textContent = `Everyone picked (${maxedN}/${total}) — host can Next`;
         }
       }
     }
@@ -364,7 +370,7 @@ export function initFunnel(app) {
     // Host controls: same pattern as scoreboard "Next".
     // Enabled (blue) only when every connected player has maxed this round.
     if (btnContinue) {
-      const show = !!app.state.isHost && !f.done;
+      const show = app.isSelfHost() && !f.done;
       btnContinue.classList.toggle('hidden', !show);
       const roster = app.state.roster || [];
       const connected = roster.filter((p) => p && p.connected !== false);
@@ -384,7 +390,7 @@ export function initFunnel(app) {
         : 'Available when every player has used all their picks (or the timer ends)';
     }
     if (btnSkip) {
-      btnSkip.classList.toggle('hidden', !(app.state.isHost && !f.done));
+      btnSkip.classList.toggle('hidden', !(app.isSelfHost() && !f.done));
     }
 
     startTick(f.endsAt);
@@ -471,14 +477,14 @@ export function initFunnel(app) {
 
   if (btnContinue) {
     btnContinue.addEventListener('click', () => {
-      if (!app.state.isHost) return;
+      if (!app.isSelfHost()) return;
       if (!app.net.sendHostFunnelContinue()) app.toast('Not connected');
     });
   }
 
   if (btnSkip) {
     btnSkip.addEventListener('click', () => {
-      if (!app.state.isHost) return;
+      if (!app.isSelfHost()) return;
       if (!app.net.sendHostSkipFunnel()) app.toast('Not connected');
     });
   }
