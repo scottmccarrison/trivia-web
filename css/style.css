@@ -796,12 +796,109 @@ input#join-code {
   max-width: 100%;
 }
 
+/* Card + pin star share a wrap so the star is not nested in the pick button. */
+.funnel-card-wrap {
+  position: relative;
+  min-width: 0;
+}
+
+.funnel-card-wrap .funnel-card {
+  width: 100%;
+  /* Keep text clear of the top-right star hit area. */
+  padding-right: 40px;
+}
+
 .funnel-card .cat-name {
   overflow: hidden;
   text-overflow: ellipsis;
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
+}
+
+/* 44px hit target; glyph is smaller. */
+.funnel-star {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.35);
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  z-index: 2;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+.funnel-star.is-on {
+  color: #ffd76a;
+  text-shadow: 0 0 10px rgba(255, 215, 106, 0.35);
+}
+
+.funnel-star:focus-visible {
+  outline: 2px solid #8eb0ff;
+  outline-offset: 2px;
+}
+
+.funnel-topic-favorites {
+  color: #ffd76a;
+}
+
+.funnel-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  margin: 0 0 10px;
+}
+
+.funnel-search input {
+  flex: 1 1 auto;
+  min-width: 0;
+  width: 100%;
+  height: 44px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: #1a1a24;
+  color: inherit;
+  font-size: 16px;
+  outline: none;
+}
+
+.funnel-search input:focus-visible {
+  border-color: #8eb0ff;
+  box-shadow: 0 0 0 1px #8eb0ff;
+}
+
+.funnel-search-clear {
+  flex: 0 0 auto;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: #1a1a24;
+  color: inherit;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+.funnel-search-clear:focus-visible {
+  outline: 2px solid #8eb0ff;
+  outline-offset: 2px;
 }
 
 .funnel-card.is-radio.is-nominated {
@@ -1357,6 +1454,11 @@ input#join-code {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 8px;
     max-height: min(50vh, 380px);
+  }
+
+  /* Search is full-width on narrow phones (390px target). */
+  .funnel-search {
+    width: 100%;
   }
 
   .funnel-progress {

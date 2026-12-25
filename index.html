@@ -84,6 +84,13 @@
       <p class="subtitle" id="funnel-hint">pick up to 3 categories</p>
       <p id="funnel-counter" class="funnel-counter" aria-live="polite">0/3 selected</p>
       <div id="funnel-progress" class="funnel-progress" aria-label="player pick status"></div>
+      <div class="funnel-search" role="search">
+        <label class="sr-only" for="funnel-search">Search categories</label>
+        <input id="funnel-search" type="text" placeholder="Search categories…"
+          autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" />
+        <button id="funnel-search-clear" type="button" class="funnel-search-clear hidden"
+          aria-label="Clear search">×</button>
+      </div>
       <div id="funnel-grid" class="category-grid funnel-grid"></div>
       <div class="actions">
         <button id="btn-funnel-continue" type="button" class="btn btn-primary hidden" disabled>Next</button>
