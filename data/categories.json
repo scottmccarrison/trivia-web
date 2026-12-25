@@ -322,7 +322,6 @@
     "name": "Olympics",
     "questionCount": 40,
     "topic": "sports",
-    "blurb": "Games, medals, and traditions",
     "difficulty": "easy",
     "audience": "family"
   },
@@ -343,7 +342,6 @@
     "name": "Baseball",
     "questionCount": 40,
     "topic": "sports",
-    "blurb": "America pastime",
     "difficulty": "medium",
     "audience": "family"
   },
@@ -352,7 +350,6 @@
     "name": "Soccer",
     "questionCount": 40,
     "topic": "sports",
-    "blurb": "The beautiful game",
     "difficulty": "medium",
     "audience": "family"
   },
@@ -517,7 +514,6 @@
     "name": "Harry Potter",
     "questionCount": 30,
     "topic": "entertainment",
-    "blurb": "Wizarding world classics",
     "difficulty": "medium",
     "audience": "family"
   },
@@ -544,7 +540,6 @@
     "name": "The Office (US)",
     "questionCount": 40,
     "topic": "tv-movies",
-    "blurb": "Office comedy quotes",
     "difficulty": "medium",
     "audience": "family"
   },
@@ -553,7 +548,6 @@
     "name": "Bluey",
     "questionCount": 40,
     "topic": "tv-movies",
-    "blurb": "Great for little kids and parents",
     "difficulty": "easy",
     "audience": "kids"
   },
@@ -562,7 +556,6 @@
     "name": "Gravity Falls",
     "questionCount": 25,
     "topic": "tv-movies",
-    "blurb": "Weird mystery comedy",
     "difficulty": "medium",
     "audience": "family"
   },
@@ -571,7 +564,6 @@
     "name": "Avatar: The Last Airbender",
     "questionCount": 40,
     "topic": "tv-movies",
-    "blurb": "Bending adventure with heart",
     "difficulty": "medium",
     "audience": "family"
   },
@@ -580,7 +572,6 @@
     "name": "Disney Classics",
     "questionCount": 40,
     "topic": "tv-movies",
-    "blurb": "Disney movies everyone knows",
     "difficulty": "easy",
     "audience": "family"
   },
@@ -589,7 +580,6 @@
     "name": "Pixar",
     "questionCount": 40,
     "topic": "tv-movies",
-    "blurb": "Pixar movie favorites",
     "difficulty": "easy",
     "audience": "family"
   },
@@ -598,7 +588,6 @@
     "name": "Frozen",
     "questionCount": 40,
     "topic": "tv-movies",
-    "blurb": "Arendelle favorites for kids",
     "difficulty": "easy",
     "audience": "kids"
   },
@@ -607,7 +596,6 @@
     "name": "Moana",
     "questionCount": 25,
     "topic": "tv-movies",
-    "blurb": "Ocean adventure for the whole family",
     "difficulty": "easy",
     "audience": "kids"
   },
@@ -616,7 +604,6 @@
     "name": "Encanto",
     "questionCount": 25,
     "topic": "tv-movies",
-    "blurb": "Family magic and songs",
     "difficulty": "easy",
     "audience": "kids"
   },
@@ -625,7 +612,6 @@
     "name": "Toy Story",
     "questionCount": 40,
     "topic": "tv-movies",
-    "blurb": "Woody and Buzz for all ages",
     "difficulty": "easy",
     "audience": "family"
   },
@@ -634,7 +620,6 @@
     "name": "Percy Jackson",
     "questionCount": 45,
     "topic": "book-worlds",
-    "blurb": "Demigod adventures",
     "difficulty": "medium",
     "audience": "teens"
   },
@@ -643,7 +628,6 @@
     "name": "Warrior Cats",
     "questionCount": 40,
     "topic": "book-worlds",
-    "blurb": "Clan cat epics",
     "difficulty": "medium",
     "audience": "teens"
   },
@@ -652,7 +636,6 @@
     "name": "Keepers of the Lost City",
     "questionCount": 40,
     "topic": "book-worlds",
-    "blurb": "Lost Cities fan favorite",
     "difficulty": "medium",
     "audience": "teens"
   },
@@ -661,7 +644,6 @@
     "name": "Wings of Fire",
     "questionCount": 40,
     "topic": "book-worlds",
-    "blurb": "Dragon tribe sagas",
     "difficulty": "medium",
     "audience": "teens"
   },
@@ -676,7 +658,6 @@
     "name": "Diary of a Wimpy Kid",
     "questionCount": 25,
     "topic": "book-worlds",
-    "blurb": "School life humor",
     "difficulty": "easy",
     "audience": "kids"
   },
@@ -685,7 +666,6 @@
     "name": "Dog Man",
     "questionCount": 25,
     "topic": "book-worlds",
-    "blurb": "Graphic novel laughs",
     "difficulty": "easy",
     "audience": "kids"
   },
@@ -700,7 +680,6 @@
     "name": "Friends (TV)",
     "questionCount": 25,
     "topic": "tv-movies",
-    "blurb": "Central Perk crew",
     "difficulty": "medium",
     "audience": "family"
   },
@@ -811,7 +790,6 @@
     "name": "Phineas and Ferb",
     "questionCount": 25,
     "topic": "tv-movies",
-    "blurb": "Summer invention fun",
     "difficulty": "medium",
     "audience": "kids"
   },
@@ -820,7 +798,6 @@
     "name": "Scooby-Doo",
     "questionCount": 40,
     "topic": "tv-movies",
-    "blurb": "Mystery Inc. laughs",
     "difficulty": "easy",
     "audience": "kids"
   },
@@ -847,7 +824,6 @@
     "name": "Lego Ninjago",
     "questionCount": 25,
     "topic": "tv-movies",
-    "blurb": "LEGO ninja action",
     "difficulty": "medium",
     "audience": "kids"
   },
@@ -856,7 +832,6 @@
     "name": "Miraculous Ladybug",
     "questionCount": 39,
     "topic": "tv-movies",
-    "blurb": "Paris heroes, kid favorite",
     "difficulty": "easy",
     "audience": "kids"
   },
@@ -865,7 +840,6 @@
     "name": "Shrek",
     "questionCount": 38,
     "topic": "tv-movies",
-    "blurb": "Fairy tale comedy",
     "difficulty": "medium",
     "audience": "family"
   },
@@ -880,7 +854,6 @@
     "name": "Kung Fu Panda",
     "questionCount": 25,
     "topic": "tv-movies",
-    "blurb": "Po and the Furious Five",
     "difficulty": "medium",
     "audience": "kids"
   },
@@ -889,7 +862,6 @@
     "name": "How to Train Your Dragon",
     "questionCount": 25,
     "topic": "tv-movies",
-    "blurb": "Viking dragon friendship",
     "difficulty": "medium",
     "audience": "family"
   },
@@ -898,7 +870,6 @@
     "name": "Pokemon",
     "questionCount": 38,
     "topic": "tv-movies",
-    "blurb": "Catchy creatures and battles",
     "difficulty": "medium",
     "audience": "kids"
   },
@@ -907,7 +878,6 @@
     "name": "The Chronicles of Narnia",
     "questionCount": 39,
     "topic": "book-worlds",
-    "blurb": "Classic fantasy wardrobe world",
     "difficulty": "medium",
     "audience": "family"
   },
@@ -922,7 +892,6 @@
     "name": "Magic Tree House",
     "questionCount": 25,
     "topic": "book-worlds",
-    "blurb": "Time-travel chapter books",
     "difficulty": "easy",
     "audience": "kids"
   },
@@ -937,7 +906,6 @@
     "name": "Goosebumps",
     "questionCount": 25,
     "topic": "book-worlds",
-    "blurb": "Mild spooky fun",
     "difficulty": "medium",
     "audience": "kids"
   },
@@ -946,7 +914,6 @@
     "name": "SpongeBob SquarePants",
     "questionCount": 39,
     "topic": "tv-movies",
-    "blurb": "Silly Bikini Bottom fun",
     "difficulty": "easy",
     "audience": "kids"
   },
@@ -955,7 +922,6 @@
     "name": "Tom and Jerry",
     "questionCount": 25,
     "topic": "tv-movies",
-    "blurb": "Classic cartoon chases",
     "difficulty": "easy",
     "audience": "kids"
   },
@@ -964,7 +930,6 @@
     "name": "My Little Pony",
     "questionCount": 25,
     "topic": "tv-movies",
-    "blurb": "Friendship magic",
     "difficulty": "easy",
     "audience": "kids"
   },
@@ -973,7 +938,6 @@
     "name": "Studio Ghibli",
     "questionCount": 25,
     "topic": "tv-movies",
-    "blurb": "Beautiful family animation",
     "difficulty": "medium",
     "audience": "family"
   },
@@ -982,7 +946,6 @@
     "name": "Paddington",
     "questionCount": 25,
     "topic": "tv-movies",
-    "blurb": "Very kind bear energy",
     "difficulty": "easy",
     "audience": "kids"
   },
@@ -991,7 +954,6 @@
     "name": "Matilda",
     "questionCount": 25,
     "topic": "tv-movies",
-    "blurb": "Smart kid heroine",
     "difficulty": "easy",
     "audience": "kids"
   },
@@ -1000,7 +962,6 @@
     "name": "Willy Wonka",
     "questionCount": 25,
     "topic": "tv-movies",
-    "blurb": "Chocolate factory wonder",
     "difficulty": "easy",
     "audience": "kids"
   },
@@ -1027,7 +988,6 @@
     "name": "Stranger Things",
     "questionCount": 25,
     "topic": "tv-movies",
-    "blurb": "Mild sci-fi thrills for older kids",
     "difficulty": "medium",
     "audience": "teens"
   },
@@ -1042,7 +1002,6 @@
     "name": "Harry Potter (Movies)",
     "questionCount": 25,
     "topic": "tv-movies",
-    "blurb": "Hogwarts on screen",
     "difficulty": "medium",
     "audience": "family"
   },
@@ -1051,7 +1010,6 @@
     "name": "The Hunger Games",
     "questionCount": 25,
     "topic": "book-worlds",
-    "blurb": "YA survival saga",
     "difficulty": "medium",
     "audience": "teens"
   },
@@ -1060,7 +1018,6 @@
     "name": "80s Hits",
     "questionCount": 25,
     "topic": "music",
-    "blurb": "Big hair, big hooks",
     "difficulty": "medium",
     "audience": "family"
   },
@@ -1069,7 +1026,6 @@
     "name": "90s Pop",
     "questionCount": 25,
     "topic": "music",
-    "blurb": "Pop, grunge, and boy bands",
     "difficulty": "medium",
     "audience": "teens"
   },
@@ -1078,7 +1034,6 @@
     "name": "2000s Pop",
     "questionCount": 25,
     "topic": "music",
-    "blurb": "Y2K pop and pop-punk",
     "difficulty": "medium",
     "audience": "teens"
   },
@@ -1087,7 +1042,6 @@
     "name": "Movie Musicals",
     "questionCount": 25,
     "topic": "music",
-    "blurb": "Songs from the movies",
     "difficulty": "easy",
     "audience": "family"
   },
@@ -1096,7 +1050,6 @@
     "name": "NFL",
     "questionCount": 25,
     "topic": "sports",
-    "blurb": "Pro football basics and legends",
     "difficulty": "medium",
     "audience": "family"
   },
@@ -1105,7 +1058,6 @@
     "name": "NBA",
     "questionCount": 25,
     "topic": "sports",
-    "blurb": "Pro hoops knowledge",
     "difficulty": "medium",
     "audience": "family"
   },
@@ -1114,7 +1066,6 @@
     "name": "Hamilton (Musical)",
     "questionCount": 40,
     "topic": "music",
-    "blurb": "Hip-hop history musical",
     "difficulty": "medium",
     "audience": "family"
   }

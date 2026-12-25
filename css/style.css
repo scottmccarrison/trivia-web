@@ -919,16 +919,6 @@ input#join-code {
   line-height: 1.25;
 }
 
-.cat-blurb {
-  display: block;
-  font-size: 11px;
-  line-height: 1.25;
-  opacity: 0.65;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
 /* 44px hit target; glyph is smaller. */
 .funnel-star {
   position: absolute;
