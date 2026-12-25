@@ -276,6 +276,171 @@
         "Scooby-Blue"
       ],
       "correct": 0
+    },
+    {
+      "id": "scb-026",
+      "q": "What color is the Mystery Machine mostly?",
+      "choices": [
+        "All black",
+        "Blue and green / flower power",
+        "All red",
+        "All yellow"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "scb-027",
+      "q": "Who often says Jinkies!?",
+      "choices": [
+        "Daphne",
+        "Shaggy",
+        "Velma",
+        "Fred"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "scb-028",
+      "q": "What does Fred love to build?",
+      "choices": [
+        "Cakes",
+        "Boats",
+        "Planes",
+        "Traps"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "scb-029",
+      "q": "What is one of the gang's snacks?",
+      "choices": [
+        "Scooby Snacks",
+        "Broccoli",
+        "Soap",
+        "Rocks"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "scb-030",
+      "q": "What is one of the classic unmask lines?",
+      "choices": [
+        "Pivot!",
+        "And I would have gotten away with it...",
+        "Bazinga",
+        "Ew David"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "scb-031",
+      "q": "Would this work for young kids?",
+      "choices": [
+        "No",
+        "Only adults",
+        "Yes, very kid friendly",
+        "Only silence"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "scb-032",
+      "q": "What is one of the chase song vibes?",
+      "choices": [
+        "Opera",
+        "Silence",
+        "Traffic",
+        "Silly chase music"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "scb-033",
+      "q": "What is one of the spooky settings?",
+      "choices": [
+        "An old mansion / haunted place",
+        "A mall",
+        "A farm always",
+        "A boat always"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "scb-034",
+      "q": "What is one of the best lessons?",
+      "choices": [
+        "Be mean",
+        "Looks can be deceiving",
+        "Quit early",
+        "Ignore friends"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "scb-035",
+      "q": "What is one of the silly fear moments?",
+      "choices": [
+        "Fred sleeping",
+        "Velma quitting",
+        "Shaggy and Scooby getting scared",
+        "Daphne farming"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "scb-036",
+      "q": "Would this be good for a kids round?",
+      "choices": [
+        "No",
+        "Only adults",
+        "Only silence",
+        "Yes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "scb-037",
+      "q": "What is one of the famous pairings?",
+      "choices": [
+        "Shaggy and Scooby",
+        "Tom and Jerry only",
+        "Bugs and Daffy only",
+        "Po and Tigress"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "scb-038",
+      "q": "What is one of the best parts?",
+      "choices": [
+        "Gore",
+        "Funny mysteries",
+        "Silence",
+        "Taxes"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "scb-039",
+      "q": "What is one of the gadget jokes?",
+      "choices": [
+        "Only phones",
+        "Only cars",
+        "Traps that almost work",
+        "Only cakes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "scb-040",
+      "q": "What is one of the best family notes?",
+      "choices": [
+        "Greed",
+        "Fear",
+        "Meanness",
+        "Teamwork solves the mystery"
+      ],
+      "correct": 3
     }
   ]
 }

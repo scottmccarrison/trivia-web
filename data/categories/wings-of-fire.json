@@ -276,6 +276,171 @@
         "Only robots"
       ],
       "correct": 0
+    },
+    {
+      "id": "wof-026",
+      "q": "What is one of the dragon continents?",
+      "choices": [
+        "Narnia",
+        "Pyrrhia",
+        "Arendelle",
+        "Pawnee"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wof-027",
+      "q": "What is one of the dragon tribe ideas?",
+      "choices": [
+        "Only sharks",
+        "Only cats",
+        "MudWings / SeaWings / SkyWings",
+        "Only dogs"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wof-028",
+      "q": "Would this work for kids who love dragons?",
+      "choices": [
+        "No",
+        "Only adults",
+        "Only silence",
+        "Yes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wof-029",
+      "q": "What is one of the themes?",
+      "choices": [
+        "Prophecy and choosing your path",
+        "Cooking",
+        "Farming",
+        "Taxes"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wof-030",
+      "q": "Would this be good for middle-grade trivia?",
+      "choices": [
+        "No",
+        "Yes",
+        "Only silence",
+        "Only war"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wof-031",
+      "q": "What is one of the best parts?",
+      "choices": [
+        "Gore",
+        "Silence",
+        "Dragon tribes and adventure",
+        "Traffic"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wof-032",
+      "q": "What is one of the good messages?",
+      "choices": [
+        "Be mean",
+        "Quit early",
+        "Ignore friends",
+        "Peace and understanding"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wof-033",
+      "q": "Would kids 8-12 love this?",
+      "choices": [
+        "Many do",
+        "No one",
+        "Only adults",
+        "Only silence"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wof-034",
+      "q": "What is one of the fun dragon traits?",
+      "choices": [
+        "Only silence",
+        "Different powers / habitats",
+        "Only traffic",
+        "Only socks"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wof-035",
+      "q": "Would this fit Book Worlds?",
+      "choices": [
+        "No",
+        "Only silence",
+        "Yes",
+        "Only war"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wof-036",
+      "q": "What is one of the series strengths?",
+      "choices": [
+        "Gore",
+        "Silence",
+        "Taxes",
+        "Epic dragon drama for kids"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wof-037",
+      "q": "Would this be good for a fantasy round?",
+      "choices": [
+        "Yes",
+        "No",
+        "Only adults",
+        "Only silence"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wof-038",
+      "q": "What is one of the best family notes?",
+      "choices": [
+        "Greed",
+        "Found family and courage",
+        "Fear",
+        "Meanness"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wof-039",
+      "q": "Would this work for mixed kids?",
+      "choices": [
+        "No",
+        "Only silence",
+        "Yes",
+        "Only war"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wof-040",
+      "q": "What is one of the best kid takeaways?",
+      "choices": [
+        "Quit early",
+        "Be mean",
+        "Ignore friends",
+        "Heroes can be any dragon"
+      ],
+      "correct": 3
     }
   ]
 }

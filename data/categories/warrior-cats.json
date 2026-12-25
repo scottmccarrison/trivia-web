@@ -276,6 +276,171 @@
         "A horse"
       ],
       "correct": 0
+    },
+    {
+      "id": "wrc-026",
+      "q": "What do cats use to name their young warriors?",
+      "choices": [
+        "Only nicknames",
+        "Warrior names after training",
+        "Numbers",
+        "Colors only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wrc-027",
+      "q": "What is one of the special powers cats sometimes have?",
+      "choices": [
+        "Flying",
+        "Invisibility",
+        "Prophecy / special connections to StarClan",
+        "Fire"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wrc-028",
+      "q": "What is one of the forest dangers?",
+      "choices": [
+        "Only rain",
+        "Only snow",
+        "Only sun",
+        "Twoleg machines / foxes / dogs"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wrc-029",
+      "q": "What is one of the best themes?",
+      "choices": [
+        "Loyalty and bravery",
+        "Greed",
+        "Fear",
+        "Meanness"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wrc-030",
+      "q": "Would this work for family trivia?",
+      "choices": [
+        "No",
+        "Yes for kids who know the books",
+        "Only adults",
+        "Only silence"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wrc-031",
+      "q": "What is one of the medicine cat's tasks?",
+      "choices": [
+        "Hunting only",
+        "Fighting only",
+        "Healing and talking to StarClan",
+        "Sleeping"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wrc-032",
+      "q": "What is one of the code ideas?",
+      "choices": [
+        "The chef code",
+        "The pilot code",
+        "The driver code",
+        "The warrior code"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wrc-033",
+      "q": "Would kids 8-12 know Warrior Cats?",
+      "choices": [
+        "Many do",
+        "No one",
+        "Only adults",
+        "Only silence"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wrc-034",
+      "q": "What is one of the best parts?",
+      "choices": [
+        "Gore",
+        "Cat clans and adventure",
+        "Silence",
+        "Taxes"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wrc-035",
+      "q": "What is one of the naming examples?",
+      "choices": [
+        "Only Bob",
+        "Only 123",
+        "Fireheart style warrior names",
+        "Only red"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wrc-036",
+      "q": "What is one of the good messages?",
+      "choices": [
+        "Be mean",
+        "Quit early",
+        "Ignore friends",
+        "Honor and helping your Clan"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wrc-037",
+      "q": "What is one of the series' strengths?",
+      "choices": [
+        "Long dramatic cat sagas",
+        "Silence",
+        "Traffic",
+        "Laundry"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wrc-038",
+      "q": "What is one of the territory ideas?",
+      "choices": [
+        "One cat owns all",
+        "Different clans own land",
+        "Dogs rule",
+        "Humans rule"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wrc-039",
+      "q": "Would this be good for a kids book round?",
+      "choices": [
+        "No",
+        "Only adults",
+        "Yes",
+        "Only silence"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wrc-040",
+      "q": "What is one of the best family notes?",
+      "choices": [
+        "Greed",
+        "Fear",
+        "Meanness",
+        "Friendship and duty"
+      ],
+      "correct": 3
     }
   ]
 }

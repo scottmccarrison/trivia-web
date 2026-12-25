@@ -1,0 +1,281 @@
+{
+  "id": "bad-guys",
+  "name": "The Bad Guys",
+  "questions": [
+    {
+      "id": "bdg-001",
+      "q": "What kind of characters are the Bad Guys?",
+      "choices": [
+        "Animal criminals who try to be good",
+        "Aliens",
+        "Robots",
+        "Ghosts"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bdg-002",
+      "q": "Who is the leader / smooth fox-like character?",
+      "choices": [
+        "Mr. Snake",
+        "Mr. Wolf",
+        "Ms. Tarantula",
+        "Mr. Shark"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bdg-003",
+      "q": "Who is the master hacker of the group?",
+      "choices": [
+        "Mr. Wolf",
+        "Mr. Piranha",
+        "Ms. Tarantula (Webs)",
+        "Mr. Shark"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bdg-004",
+      "q": "What is one theme?",
+      "choices": [
+        "War",
+        "Taxes",
+        "Silence",
+        "People can change / friendship"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bdg-005",
+      "q": "Would this work for family trivia?",
+      "choices": [
+        "Yes, kid popular",
+        "No",
+        "Only adults",
+        "Only silence"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bdg-006",
+      "q": "What is one of the heist vibes?",
+      "choices": [
+        "Horror",
+        "Caper comedy with heart",
+        "War",
+        "Cooking"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bdg-007",
+      "q": "Who is the tough guy shark energy?",
+      "choices": [
+        "Mr. Wolf",
+        "Mr. Snake",
+        "Mr. Shark",
+        "Mr. Piranha"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bdg-008",
+      "q": "What is one of the best messages?",
+      "choices": [
+        "Be mean",
+        "Quit early",
+        "Ignore friends",
+        "You can choose to be good"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bdg-009",
+      "q": "Would kids love this movie/books?",
+      "choices": [
+        "Yes",
+        "No",
+        "Only silence",
+        "Only war"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bdg-010",
+      "q": "What is one of the funny bits?",
+      "choices": [
+        "Gore",
+        "Bad guys trying to be good",
+        "Silence",
+        "Taxes"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bdg-011",
+      "q": "What is one of the good parts?",
+      "choices": [
+        "Greed",
+        "Fear",
+        "Team comedy",
+        "Meanness"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bdg-012",
+      "q": "Would this fit kids movies category?",
+      "choices": [
+        "No",
+        "Only adults",
+        "Only silence",
+        "Yes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bdg-013",
+      "q": "What is one of the adventure style?",
+      "choices": [
+        "Fun action comedy",
+        "Only cooking",
+        "Only farming",
+        "Only traffic"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bdg-014",
+      "q": "What is one of the best parts for families?",
+      "choices": [
+        "Gore",
+        "Laughs plus redemption",
+        "Silence",
+        "Taxes"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bdg-015",
+      "q": "Would this be good for a kids round?",
+      "choices": [
+        "No",
+        "Only silence",
+        "Yes",
+        "Only war"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bdg-016",
+      "q": "Who is Mr. Snake often with?",
+      "choices": [
+        "A coach",
+        "A pilot",
+        "A judge",
+        "The crew"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bdg-017",
+      "q": "What is one of the good messages?",
+      "choices": [
+        "Second chances",
+        "Be mean",
+        "Quit early",
+        "Ignore friends"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bdg-018",
+      "q": "Would this work for mixed ages?",
+      "choices": [
+        "No",
+        "Yes",
+        "Only silence",
+        "Only war"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bdg-019",
+      "q": "What is one of the series strengths?",
+      "choices": [
+        "Gore",
+        "Silence",
+        "Silly cool characters",
+        "Taxes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bdg-020",
+      "q": "Would this be a fun category?",
+      "choices": [
+        "No",
+        "Only silence",
+        "Only war",
+        "Yes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bdg-021",
+      "q": "What is one of the best parts?",
+      "choices": [
+        "Friend team energy",
+        "Greed",
+        "Fear",
+        "Meanness"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bdg-022",
+      "q": "Would kids quote this?",
+      "choices": [
+        "No one",
+        "Many do",
+        "Only adults",
+        "Only silence"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bdg-023",
+      "q": "What is one of the movie vibes?",
+      "choices": [
+        "Horror",
+        "War",
+        "Animated crime comedy for kids",
+        "Cooking"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bdg-024",
+      "q": "Would this be good for the girls' game night?",
+      "choices": [
+        "No",
+        "Only silence",
+        "Only war",
+        "Yes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bdg-025",
+      "q": "What is one of the takeaways?",
+      "choices": [
+        "Labels are not destiny",
+        "Quit early",
+        "Be mean",
+        "Ignore friends"
+      ],
+      "correct": 0
+    }
+  ]
+}
