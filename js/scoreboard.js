@@ -157,14 +157,61 @@ export function initScoreboard(app) {
     const answerEl = document.getElementById('sb-answer');
     const qEl = document.getElementById('sb-question');
     const correctEl = document.getElementById('sb-correct');
+    const choicesEl = document.getElementById('sb-choices');
     const last = app.state.lastResult || {};
     const qText = last.q || '';
     const correctText = last.correctText || '';
-    if (answerEl && qEl && correctEl && (qText || correctText)) {
+    const choices = Array.isArray(last.choices) ? last.choices : [];
+    const correctIndex =
+      last.correctIndex == null ? -1 : Number(last.correctIndex);
+    const myChoice = last.myChoice == null ? -1 : Number(last.myChoice);
+    const gotIt = myChoice >= 0 && myChoice === correctIndex;
+
+    if (answerEl && qEl && (qText || correctText || choices.length)) {
       qEl.textContent = qText;
-      correctEl.textContent = correctText
-        ? `Answer: ${correctText}`
-        : 'Answer revealed';
+
+      if (choicesEl) {
+        choicesEl.innerHTML = '';
+        choices.forEach((text, i) => {
+          const li = document.createElement('li');
+          li.className = 'sb-choice';
+          if (i === correctIndex) {
+            li.classList.add('is-correct');
+            if (gotIt) {
+              const cheer = document.createElement('span');
+              cheer.className = 'sb-cheer';
+              cheer.textContent = '🎉';
+              cheer.setAttribute('aria-label', 'You got it');
+              li.appendChild(cheer);
+            }
+          }
+          if (i === myChoice && i !== correctIndex) {
+            li.classList.add('is-wrong');
+          }
+          if (i === myChoice) {
+            li.classList.add('is-mine');
+          }
+          const label = document.createElement('span');
+          label.className = 'sb-choice-label';
+          label.textContent = text;
+          li.appendChild(label);
+          if (i === myChoice && i !== correctIndex) {
+            const tag = document.createElement('span');
+            tag.className = 'sb-choice-tag';
+            tag.textContent = 'you';
+            li.appendChild(tag);
+          }
+          choicesEl.appendChild(li);
+        });
+      }
+
+      if (correctEl) {
+        correctEl.textContent = gotIt
+          ? 'You got it!'
+          : correctText
+            ? `Answer: ${correctText}`
+            : 'Answer revealed';
+      }
       answerEl.hidden = false;
     } else if (answerEl) {
       answerEl.hidden = true;

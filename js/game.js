@@ -368,6 +368,7 @@ export function initGame(app) {
       q: currentQuestion?.q || '',
       choices,
       correctText: choices[correctIndex] || '',
+      myChoice: myChoice == null ? null : Number(myChoice),
       pointsDelta: msg.pointsDelta,
       scoreboard: msg.scoreboard,
     };
