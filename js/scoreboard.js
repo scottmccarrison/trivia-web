@@ -13,18 +13,26 @@ export function initScoreboard(app) {
   const btnPlayAgain = document.getElementById('btn-play-again');
 
   /**
-   * Sort standings by rank then score desc.
-   * @param {Array<{playerId:any,name:string,score:number,rank?:number,streak?:number}>} entries
+   * Sort standings by rank then score desc. Spectators keep null scores
+   * and sort after scored players.
+   * @param {Array<{playerId:any,name:string,score:number|null,rank?:number,streak?:number,isSpectator?:boolean}>} entries
    */
   function normalize(entries) {
-    const list = (entries || []).map((e) => ({
-      playerId: e.playerId,
-      name: e.name || 'player',
-      score: Number(e.score) || 0,
-      rank: Number(e.rank) || 0,
-      streak: Number(e.streak) || 0,
-    }));
-    list.sort((a, b) => (a.rank - b.rank) || (b.score - a.score));
+    const list = (entries || []).map((e) => {
+      const isSpectator = !!e.isSpectator || e.score == null;
+      return {
+        playerId: e.playerId,
+        name: e.name || 'player',
+        score: isSpectator ? null : Number(e.score) || 0,
+        rank: Number(e.rank) || 0,
+        streak: isSpectator ? 0 : Number(e.streak) || 0,
+        isSpectator,
+      };
+    });
+    list.sort((a, b) => {
+      if (a.isSpectator !== b.isSpectator) return a.isSpectator ? 1 : -1;
+      return (a.rank - b.rank) || ((b.score || 0) - (a.score || 0));
+    });
     return list;
   }
 
@@ -89,11 +97,19 @@ export function initScoreboard(app) {
       const name = document.createElement('span');
       name.className = 'sb-name';
       name.textContent = e.name + (String(e.playerId) === String(youId) ? ' (you)' : '');
+      if (e.isSpectator) {
+        const spec = document.createElement('span');
+        spec.className = 'badge badge-spectator';
+        spec.textContent = 'Spectator';
+        name.appendChild(spec);
+      }
 
       const mark = document.createElement('span');
       mark.className = 'sb-mark';
       const r = results[String(e.playerId)] || results[e.playerId];
-      if (r) {
+      if (e.isSpectator) {
+        mark.hidden = true;
+      } else if (r) {
         mark.textContent = r.correct ? '✓' : '✗';
         mark.classList.add(r.correct ? 'is-right' : 'is-wrong');
         mark.title = r.correct ? 'Correct' : 'Wrong or no answer';
@@ -103,25 +119,30 @@ export function initScoreboard(app) {
 
       const score = document.createElement('span');
       score.className = 'sb-score';
-      const prev = Number(prevScores[e.playerId]) || 0;
-      if (opts.animate) {
-        score.textContent = String(prev);
-        animateScore(score, prev, e.score, 700);
+      if (e.isSpectator) {
+        score.textContent = '—';
+        score.classList.add('is-spectator');
       } else {
-        score.textContent = String(e.score);
+        const prev = Number(prevScores[e.playerId]) || 0;
+        if (opts.animate) {
+          score.textContent = String(prev);
+          animateScore(score, prev, e.score || 0, 700);
+        } else {
+          score.textContent = String(e.score || 0);
+        }
       }
 
       const delta = document.createElement('span');
       delta.className = 'sb-delta';
-      const pts = r ? Number(r.points) || 0 : 0;
-      if (r) {
+      const pts = r && !e.isSpectator ? Number(r.points) || 0 : 0;
+      if (r && !e.isSpectator) {
         delta.textContent = pts > 0 ? `+${pts}` : '0';
         delta.classList.add(pts > 0 ? 'is-right' : 'is-wrong');
       }
 
       const streak = document.createElement('span');
       streak.className = 'sb-streak';
-      streak.textContent = e.streak ? `🔥${e.streak}` : '';
+      streak.textContent = !e.isSpectator && e.streak ? `🔥${e.streak}` : '';
 
       li.appendChild(rank);
       li.appendChild(sw);
@@ -132,7 +153,7 @@ export function initScoreboard(app) {
       li.appendChild(streak);
       container.appendChild(li);
 
-      prevScores[e.playerId] = e.score;
+      if (!e.isSpectator) prevScores[e.playerId] = e.score;
     }
     app.state.prevScores = prevScores;
   }
@@ -251,12 +272,80 @@ export function initScoreboard(app) {
   }
 
   /**
+   * Fetch and render the previous finished game for this room (D1 history).
+   * Best-effort: empty strip if the endpoint is missing or the table is cold.
+   */
+  async function loadLastGames() {
+    const wrap = document.getElementById('last-games');
+    const listEl = document.getElementById('last-games-list');
+    if (!wrap || !listEl) return;
+    const code = app.state.roomCode;
+    if (!code) {
+      wrap.classList.add('hidden');
+      return;
+    }
+    const m = location.pathname.match(/^\/[^/]+/);
+    const prefix = m ? m[0] : '';
+    try {
+      const res = await fetch(
+        `${prefix}/api/history/${encodeURIComponent(code)}?limit=1`,
+        { cache: 'no-store' },
+      );
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const body = await res.json();
+      const games = Array.isArray(body?.games) ? body.games : [];
+      const game = games[0];
+      if (!game) {
+        wrap.classList.add('hidden');
+        return;
+      }
+      listEl.innerHTML = '';
+      const li = document.createElement('li');
+      li.className = 'last-game';
+      const title = document.createElement('div');
+      title.className = 'last-game-title';
+      const cat =
+        (app.categoryDisplayName && app.categoryDisplayName(game.categoryId)) ||
+        game.categoryId ||
+        'Mixed';
+      title.textContent = cat;
+      const when = document.createElement('div');
+      when.className = 'last-game-when';
+      const t = Number(game.finishedAt);
+      when.textContent = Number.isFinite(t)
+        ? new Date(t).toLocaleString(undefined, {
+            month: 'short',
+            day: 'numeric',
+            hour: 'numeric',
+            minute: '2-digit',
+          })
+        : '';
+      const top = document.createElement('div');
+      top.className = 'last-game-top';
+      const top3 = Array.isArray(game.top3) ? game.top3 : [];
+      top.textContent = top3.length
+        ? top3
+            .map((e, i) => `${i + 1}. ${e.name} (${e.score})`)
+            .join(' · ')
+        : '';
+      li.appendChild(title);
+      li.appendChild(when);
+      li.appendChild(top);
+      listEl.appendChild(li);
+      wrap.classList.remove('hidden');
+    } catch {
+      wrap.classList.add('hidden');
+    }
+  }
+
+  /**
    * Final standings + podium for top 3.
    * @param {{finalStandings: Array}} msg
    */
   function showFinal(msg) {
     const standings = normalize(msg.finalStandings);
     renderList(finalList, standings, { animate: true });
+    loadLastGames();
 
     if (podium) {
       podium.innerHTML = '';

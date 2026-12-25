@@ -303,14 +303,19 @@ export function initGame(app) {
     const meEntry = (msg.scoreboard || []).find(
       (e) => String(e.playerId) === String(youId),
     );
+    const meSpectator = !!(meEntry && meEntry.isSpectator) || !!app.state.isSpectator;
     const streak = meEntry?.streak ?? app.state.you?.streak ?? 0;
 
     if (revealDelta) {
-      const cls = myDelta >= 0 ? 'pos' : 'neg';
-      const sign = myDelta >= 0 ? '+' : '';
-      revealDelta.innerHTML =
-        `<span class="${cls}">${sign}${myDelta} pts</span>` +
-        (streak ? ` · streak ${streak}` : '');
+      if (meSpectator) {
+        revealDelta.innerHTML = '<span class="status">Spectating</span>';
+      } else {
+        const cls = myDelta >= 0 ? 'pos' : 'neg';
+        const sign = myDelta >= 0 ? '+' : '';
+        revealDelta.innerHTML =
+          `<span class="${cls}">${sign}${myDelta} pts</span>` +
+          (streak ? ` · streak ${streak}` : '');
+      }
     }
 
     if (revealDist) {
@@ -373,13 +378,15 @@ export function initGame(app) {
       scoreboard: msg.scoreboard,
     };
     app.state.you = app.state.you || {};
-    // Prefer the authoritative scoreboard entry over local delta add-up.
-    if (meEntry && meEntry.score != null && !Number.isNaN(Number(meEntry.score))) {
+    if (meSpectator) {
+      app.state.you.score = null;
+    } else if (meEntry && meEntry.score != null && !Number.isNaN(Number(meEntry.score))) {
+      // Prefer the authoritative scoreboard entry over local delta add-up.
       app.state.you.score = Number(meEntry.score);
     } else if (typeof myDelta === 'number') {
       app.state.you.score = (Number(app.state.you.score) || 0) + myDelta;
     }
-    if (typeof streak === 'number') app.state.you.streak = streak;
+    if (typeof streak === 'number' && !meSpectator) app.state.you.streak = streak;
   }
 
   /**

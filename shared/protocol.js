@@ -88,6 +88,8 @@ export const TIMING = {
 };
 
 export const MAX_CLIENTS = 10;
+/** Extra spectator seats beyond the 10 player seats (20 sockets total). */
+export const MAX_SPECTATORS = 10;
 export const QUESTION_COUNT = 10;
 
 /** Max picks per funnel round (index 0 unused; round is 1-based). */
@@ -250,22 +252,25 @@ export async function loadCategoryIds(env) {
  * @property {boolean} connected
  * @property {boolean} isHost
  * @property {number} [score]
+ * @property {boolean} [isSpectator]
  */
 
 /**
  * @typedef {Object} ScoreEntry
  * @property {number} playerId
  * @property {string} name
- * @property {number} score
- * @property {number} rank
+ * @property {number|null} score  null for spectators (display "—")
+ * @property {number|null} rank   null for spectators
  * @property {number} streak
+ * @property {boolean} [isSpectator]
  */
 
 /**
  * Client → Server payloads (after `{type}`):
- * - hello: `{name?}`
+ * - hello: `{name?, joinMode?: 'play'|'spectate'}` (joinMode preferred via
+ *   WS query `?spectate=1`; hello can switch mode until the first question)
  * - set_nickname: `{name}`
- * - set_ready: `{ready: boolean}` (lobby only)
+ * - set_ready: `{ready: boolean}` (lobby only; spectators ignored)
  * - host_pick_category: `{categoryId}` debug/override; locks category and skips funnel
  * - funnel_pick: `{categoryIds: string[]}` replaces this round's picks (max by round)
  * - host_funnel_continue: `{}` host: force next round / resolve R3
@@ -279,7 +284,7 @@ export async function loadCategoryIds(env) {
  * - ping: `{}`
  *
  * Server → Client payloads (after `{type}`):
- * - welcome: `{sessionId, resumeToken, playerId, isHost, color, phase, roster, category?, you: {id, playerId, name, score, streak, ready}, inProgress}` plus phase snapshot fields (see below)
+ * - welcome: `{sessionId, resumeToken, playerId, isHost, isSpectator, color, phase, roster, category?, you: {id, playerId, name, score, streak, ready, isSpectator}, inProgress}` plus phase snapshot fields (see below)
  * - state: phase-specific snapshot (same phase fields as welcome)
  * Phase snapshot fields (welcome/state only; NEVER `correct`/`correctIndex`):
  * - funnel: `{funnel: FunnelState}` (also sent as standalone `funnel_state`)
@@ -303,6 +308,18 @@ export async function loadCategoryIds(env) {
  * - kicked: `{reason}`
  * - error: `{code, message}`
  * - pong: `{}`
+ *
+ * Spectator mode (`?spectate=1` or hello `join_mode`):
+ * - May submit answers (private, no score/streak). Shown in roster/scoreboard
+ *   with `isSpectator` and score/rank null ("—").
+ * - Cap: MAX_CLIENTS players + MAX_SPECTATORS spectators. Host can kick
+ *   spectators. Spectators do not block funnel maxed / ready-up / early-lock
+ *   and do not vote in the funnel.
+ *
+ * History (D1, room-code scoped, no auth):
+ * - `GET /api/history/{CODE}?limit=3` → `{games: [{id, categoryId, finishedAt,
+ *   winner, top3, standings}]}`
+ * - Inserted once on `game_over` (best-effort; never blocks game over).
  *
  * Funnel rounds: R1 all categories (max 3), R2 = R1 shortlist (max 2),
  * R3 = top clamp(players+1,3,6) by R2 count (max 1). Winner → category_selected
