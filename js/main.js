@@ -334,13 +334,20 @@ function handleMessage(data) {
       if (data.funnel) app.state.funnel = data.funnel;
 
       // Rebuild UI from any resume snapshot fields, else route by phase.
-      if (data.phase === 'reveal') {
+      // Lobby after play-again must win over stale question/score fields.
+      if (data.phase === 'lobby' || data.phase === 'ready') {
+        routePhase('lobby', data);
+      } else if (data.phase === 'reveal') {
         if (data.question) game.setQuestionContext(data.question);
         game.showReveal(data.question_result || data);
       } else if (data.question) {
         game.showQuestion(data.question);
       } else if (data.entries || data.scoreboard) {
-        scoreboard.showScoreboard({ entries: data.entries || data.scoreboard });
+        scoreboard.showScoreboard({
+          entries: data.entries || data.scoreboard,
+          results: data.results || {},
+          remaining: data.remaining,
+        });
       } else if (data.finalStandings) {
         scoreboard.showFinal({ finalStandings: data.finalStandings });
       } else if (data.funnel || data.phase === 'funnel') {
@@ -383,7 +390,11 @@ function handleMessage(data) {
       const sbEntries = data.entries || data.scoreboard;
       // Do not auto-advance to scoreboard from a combined snapshot during reveal (C1).
       if (sbEntries && data.phase !== 'reveal') {
-        scoreboard.showScoreboard({ entries: sbEntries });
+        scoreboard.showScoreboard({
+          entries: sbEntries,
+          results: data.results || {},
+          remaining: data.remaining,
+        });
       }
       if (data.finalStandings) {
         scoreboard.showFinal({ finalStandings: data.finalStandings });
@@ -652,7 +663,13 @@ function routePhase(phase, data) {
     }
     case 'scoreboard': {
       const entries = data?.entries || data?.scoreboard;
-      if (entries) scoreboard.showScoreboard({ entries });
+      if (entries) {
+        scoreboard.showScoreboard({
+          entries,
+          results: data.results || {},
+          remaining: data.remaining,
+        });
+      }
       else app.showOverlay('scoreboard');
       break;
     }
