@@ -115,8 +115,20 @@ export function initScoreboard(app) {
   }
 
   /**
+   * True when this client is the room host (roster wins over a stale flag).
+   */
+  function isSelfHost() {
+    const id = app.state.playerId;
+    const me = (app.state.roster || []).find(
+      (r) => r && (r.id === id || String(r.id) === String(id)),
+    );
+    if (me && typeof me.isHost === 'boolean') return me.isHost;
+    return !!app.state.isHost;
+  }
+
+  /**
    * Between-question scoreboard overlay.
-   * @param {{entries: Array}} msg
+   * @param {{entries: Array, remaining?: number}} msg
    */
   function showScoreboard(msg) {
     const answerEl = document.getElementById('sb-answer');
@@ -136,22 +148,30 @@ export function initScoreboard(app) {
     }
     renderList(sbList, msg.entries, { animate: true });
 
+    const host = isSelfHost();
+    const remainingRaw = Number(msg.remaining);
+    const remaining = Number.isFinite(remainingRaw) ? remainingRaw : 1;
+    const label = remaining <= 0 ? 'Final standings' : 'Next question';
+
     const nextBtn = document.getElementById('btn-next-question');
+    const chromeNext = document.getElementById('btn-next-question-chrome');
     const waitEl = document.getElementById('sb-waiting');
-    const remaining = Number(msg.remaining);
+
+    const advance = () => {
+      if (app.net) app.net.sendHostSkipQuestion();
+    };
     if (nextBtn) {
-      const isHost = !!app.state.isHost;
-      nextBtn.classList.toggle('hidden', !isHost);
-      nextBtn.textContent =
-        Number.isFinite(remaining) && remaining <= 0
-          ? 'Final standings'
-          : 'Next question';
-      nextBtn.onclick = () => {
-        if (app.net) app.net.sendHostSkipQuestion();
-      };
+      nextBtn.classList.toggle('hidden', !host);
+      nextBtn.textContent = label;
+      nextBtn.onclick = advance;
+    }
+    if (chromeNext) {
+      chromeNext.classList.toggle('hidden', !host);
+      chromeNext.textContent = remaining <= 0 ? 'Final' : 'Next';
+      chromeNext.onclick = advance;
     }
     if (waitEl) {
-      waitEl.classList.toggle('hidden', !!app.state.isHost);
+      waitEl.classList.toggle('hidden', host);
     }
 
     app.showOverlay('scoreboard');

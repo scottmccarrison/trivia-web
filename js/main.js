@@ -307,6 +307,13 @@ function handleMessage(data) {
       app.state.phase = data.phase || 'lobby';
       app.state.roster = Array.isArray(data.roster) ? data.roster.slice() : [];
       app.state.inProgress = !!data.inProgress;
+      // Prefer roster flag for our seat (more reliable than a stale boolean).
+      {
+        const me = app.state.roster.find(
+          (r) => r && String(r.id) === String(data.playerId),
+        );
+        if (me && typeof me.isHost === 'boolean') app.state.isHost = me.isHost;
+      }
       if (data.you) {
         app.state.you = {
           score: Number(data.you.score) || 0,
@@ -428,7 +435,7 @@ function handleMessage(data) {
         const idx = app.state.roster.findIndex((r) => r.id === p.id);
         if (idx >= 0) app.state.roster[idx] = { ...app.state.roster[idx], ...p };
         else app.state.roster.push(p);
-        if (p.id === app.state.playerId) {
+        if (String(p.id) === String(app.state.playerId)) {
           app.state.you = {
             ...app.state.you,
             ready: !!p.ready,
@@ -443,6 +450,13 @@ function handleMessage(data) {
           // Another player is host — we are not (H1).
           app.state.isHost = false;
         }
+        // Roster is source of truth if it already has our flag.
+        const me = app.state.roster.find(
+          (r) => r && String(r.id) === String(app.state.playerId),
+        );
+        if (me && typeof me.isHost === 'boolean') {
+          app.state.isHost = me.isHost;
+        }
       }
       lobby.render();
       // Re-render final host controls when standings are visible (H1).
@@ -451,10 +465,13 @@ function handleMessage(data) {
         if (btnPlayAgain) btnPlayAgain.classList.toggle('hidden', !app.state.isHost);
       }
       if (app.activeOverlay() === 'scoreboard') {
+        const host = !!app.state.isHost;
         const nextBtn = document.getElementById('btn-next-question');
+        const chromeNext = document.getElementById('btn-next-question-chrome');
         const waitEl = document.getElementById('sb-waiting');
-        if (nextBtn) nextBtn.classList.toggle('hidden', !app.state.isHost);
-        if (waitEl) waitEl.classList.toggle('hidden', !!app.state.isHost);
+        if (nextBtn) nextBtn.classList.toggle('hidden', !host);
+        if (chromeNext) chromeNext.classList.toggle('hidden', !host);
+        if (waitEl) waitEl.classList.toggle('hidden', host);
       }
       break;
     }
