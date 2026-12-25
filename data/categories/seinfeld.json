@@ -1,0 +1,281 @@
+{
+  "id": "seinfeld",
+  "name": "Seinfeld",
+  "questions": [
+    {
+      "id": "sei-001",
+      "q": "What is Seinfeld often called about nothing?",
+      "choices": [
+        "A show about nothing",
+        "A cooking show",
+        "A war drama",
+        "A space show"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "sei-002",
+      "q": "Who is the main character based on a comedian?",
+      "choices": [
+        "George Costanza",
+        "Jerry Seinfeld",
+        "Cosmo Kramer",
+        "Newman"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "sei-003",
+      "q": "Who is Jerry's short, stressed best friend?",
+      "choices": [
+        "Kramer",
+        "Newman",
+        "George Costanza",
+        "Bania"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "sei-004",
+      "q": "Who is the wild neighbor who bursts in?",
+      "choices": [
+        "George",
+        "Newman",
+        "Morty",
+        "Cosmo Kramer"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "sei-005",
+      "q": "What is Kramer's first name?",
+      "choices": [
+        "Cosmo",
+        "Carl",
+        "Clark",
+        "Curtis"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "sei-006",
+      "q": "What diner do they often visit?",
+      "choices": [
+        "Central Perk",
+        "Monk's Cafe",
+        "Luke's",
+        "The Peach Pit"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "sei-007",
+      "q": "Who is Jerry's nemesis mailman?",
+      "choices": [
+        "Kramer",
+        "George",
+        "Newman",
+        "Puddy"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "sei-008",
+      "q": "What is George's job situation often?",
+      "choices": [
+        "Doctor",
+        "Firefighter",
+        "Pilot",
+        "Unemployed / schemes / pretend jobs"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "sei-009",
+      "q": "What is Elaine's role?",
+      "choices": [
+        "Jerry's friend / coworker adventures",
+        "Jerry's sister",
+        "A coach",
+        "A judge"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "sei-010",
+      "q": "What is a famous catchphrase from the show?",
+      "choices": [
+        "To infinity",
+        "Yada yada / no soup for you",
+        "Let it go",
+        "Just keep swimming"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "sei-011",
+      "q": "Who says No soup for you?",
+      "choices": [
+        "Kramer",
+        "Jerry",
+        "The Soup Nazi",
+        "George"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "sei-012",
+      "q": "What is a famous Festivus tradition?",
+      "choices": [
+        "Gifts only",
+        "Pumpkins",
+        "Candy",
+        "The airing of grievances"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "sei-013",
+      "q": "What is Elaine's last name?",
+      "choices": [
+        "Benes",
+        "Costanza",
+        "Kramer",
+        "Seinfeld"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "sei-014",
+      "q": "What is one of the show's styles?",
+      "choices": [
+        "Space quests",
+        "Four friends' everyday awkward problems",
+        "War stories",
+        "Cooking"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "sei-015",
+      "q": "Who are George's parents?",
+      "choices": [
+        "The Soup Nazis",
+        "The Rosses",
+        "Estelle and Frank Costanza",
+        "The Kramers"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "sei-016",
+      "q": "What is a famous Kramer entrance?",
+      "choices": [
+        "Jumping out a plane",
+        "Swimming",
+        "Skiing",
+        "Sliding in the door"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "sei-017",
+      "q": "What do they often do together?",
+      "choices": [
+        "Talk about tiny problems / eat / scheme",
+        "Build rockets",
+        "Farm",
+        "Fight wars"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "sei-018",
+      "q": "What is Jerry's job?",
+      "choices": [
+        "Baker",
+        "Stand-up comedian",
+        "Doctor",
+        "Pilot"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "sei-019",
+      "q": "What is a classic topic of their debates?",
+      "choices": [
+        "Taxes only",
+        "Chemistry",
+        "Social rules and small annoyances",
+        "Astronomy"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "sei-020",
+      "q": "Who is Puddy?",
+      "choices": [
+        "Jerry's dad",
+        "A teacher",
+        "A chef",
+        "Elaine's on-and-off boyfriend"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "sei-021",
+      "q": "What is a famous holiday episode idea?",
+      "choices": [
+        "Festivus",
+        "Christmas only",
+        "Easter only",
+        "Halloween only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "sei-022",
+      "q": "What is the show's city?",
+      "choices": [
+        "Miami",
+        "New York City",
+        "Dallas",
+        "Denver"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "sei-023",
+      "q": "What is one reason Seinfeld is famous?",
+      "choices": [
+        "Gore",
+        "Silence",
+        "Classic sitcom quotes and oddballs",
+        "Cooking"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "sei-024",
+      "q": "What does George often do?",
+      "choices": [
+        "Tell the truth always",
+        "Sleep all day",
+        "Fly jets",
+        "Make up lies that backfire"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "sei-025",
+      "q": "Would family trivia work with clean Seinfeld questions?",
+      "choices": [
+        "Yes, setup and character questions",
+        "No, impossible",
+        "No, silent",
+        "No, space"
+      ],
+      "correct": 0
+    }
+  ]
+}

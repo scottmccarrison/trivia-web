@@ -1,0 +1,281 @@
+{
+  "id": "parks-and-recreation",
+  "name": "Parks and Recreation",
+  "questions": [
+    {
+      "id": "pnr-001",
+      "q": "What department does Leslie Knope work for?",
+      "choices": [
+        "Parks and Recreation",
+        "Police",
+        "Fire",
+        "Health"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pnr-002",
+      "q": "What town is the show set in?",
+      "choices": [
+        "Scranton",
+        "Pawnee, Indiana",
+        "Springfield",
+        "Stars Hollow"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pnr-003",
+      "q": "Who is Leslie's cheerful assistant / friend?",
+      "choices": [
+        "Tom Haverford",
+        "Ann Perkins",
+        "April Ludgate",
+        "Donna"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pnr-004",
+      "q": "Who is the outdoorsy libertarian man?",
+      "choices": [
+        "Jerry",
+        "Ben",
+        "Chris",
+        "Ron Swanson"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pnr-005",
+      "q": "What does Ron Swanson love?",
+      "choices": [
+        "Breakfast food and woodworking",
+        "Salads",
+        "Twitter",
+        "Traffic"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pnr-006",
+      "q": "Who is the nurse who becomes Leslie's best friend?",
+      "choices": [
+        "April",
+        "Ann Perkins",
+        "Donna",
+        "Ethel"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pnr-007",
+      "q": "Who is the fun entrepreneur with catchphrases?",
+      "choices": [
+        "Ron",
+        "Jerry",
+        "Tom Haverford",
+        "Andy"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pnr-008",
+      "q": "Who is the sweet, goofy entertainer?",
+      "choices": [
+        "Ben",
+        "Chris",
+        "Craig",
+        "Andy Dwyer"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pnr-009",
+      "q": "Who is the awkward man often teased?",
+      "choices": [
+        "Jerry / Garry / Terry",
+        "Ron",
+        "Tom",
+        "Leslie"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pnr-010",
+      "q": "What is Ben Wyatt's role later in the show?",
+      "choices": [
+        "Pawnee mascot",
+        "City auditor / Leslie's husband",
+        "Chef",
+        "Doctor"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pnr-011",
+      "q": "What is Chris Traeger known for?",
+      "choices": [
+        "Sleeping",
+        "Cooking",
+        "Extreme positivity and fitness",
+        "Farming"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pnr-012",
+      "q": "What does Leslie want to do with her career?",
+      "choices": [
+        "Quit",
+        "Hide",
+        "Race cars",
+        "Make Pawnee better / public service"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pnr-013",
+      "q": "What is one of Leslie's favorite things?",
+      "choices": [
+        "Waffles / Galentine's Day / parks",
+        "Traffic",
+        "Taxes only",
+        "Laundry"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pnr-014",
+      "q": "What is Galentine's Day?",
+      "choices": [
+        "A sports final",
+        "A girls' friendship celebration Leslie loves",
+        "A tax day",
+        "A car race"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pnr-015",
+      "q": "What is the name of the rival town often mentioned?",
+      "choices": [
+        "Shelbyville",
+        "Rivertown",
+        "Eagleton",
+        "Mapleton"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pnr-016",
+      "q": "What business does Tom often dream up?",
+      "choices": [
+        "A farm",
+        "A bank",
+        "A ferry",
+        "Entrepreneur ideas / brands"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pnr-017",
+      "q": "Who is April's husband?",
+      "choices": [
+        "Andy Dwyer",
+        "Ben",
+        "Ron",
+        "Tom"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pnr-018",
+      "q": "What is Ron's first name?",
+      "choices": [
+        "Robert",
+        "Ron",
+        "Richard",
+        "Ray"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pnr-019",
+      "q": "What does Leslie often give friends?",
+      "choices": [
+        "Fines",
+        "Tickets",
+        "Binders and thoughtful gifts / pep talks",
+        "Detention"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pnr-020",
+      "q": "What kind of show is Parks and Rec?",
+      "choices": [
+        "Horror",
+        "Space opera",
+        "Cooking",
+        "Workplace comedy / mockumentary"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pnr-021",
+      "q": "Who is a city manager / boss figure at times?",
+      "choices": [
+        "Chris / various bosses",
+        "A pirate",
+        "A wizard",
+        "A shark"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pnr-022",
+      "q": "What is Pawnee's vibe?",
+      "choices": [
+        "Beach resort",
+        "Small-town Indiana government life",
+        "Space station",
+        "Desert camp"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pnr-023",
+      "q": "What is one reason people love the show?",
+      "choices": [
+        "Gore",
+        "Romance only",
+        "Kind humor and friendship",
+        "Silence"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pnr-024",
+      "q": "What is Ben's nerdy love often?",
+      "choices": [
+        "Only sports",
+        "Only cooking",
+        "Only cars",
+        "Nerdy games like Cones of Dunshire"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pnr-025",
+      "q": "What does Leslie care about deeply?",
+      "choices": [
+        "Community and parks work",
+        "Quitting",
+        "Ignoring friends",
+        "Hiding"
+      ],
+      "correct": 0
+    }
+  ]
+}

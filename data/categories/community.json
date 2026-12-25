@@ -1,0 +1,281 @@
+{
+  "id": "community",
+  "name": "Community",
+  "questions": [
+    {
+      "id": "cmu-001",
+      "q": "Where does the show take place?",
+      "choices": [
+        "Greendale Community College",
+        "Hogwarts",
+        "A police precinct",
+        "A paper office"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cmu-002",
+      "q": "Who is the former lawyer going back to school?",
+      "choices": [
+        "Abed Nadir",
+        "Jeff Winger",
+        "Troy Barnes",
+        "Annie Edison"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cmu-003",
+      "q": "Who is the pop-culture-loving student filmmaker type?",
+      "choices": [
+        "Jeff",
+        "Pierce",
+        "Abed Nadir",
+        "Shirley"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cmu-004",
+      "q": "Who is the football player / gentle friend?",
+      "choices": [
+        "Jeff",
+        "Ben",
+        "Mike",
+        "Troy Barnes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cmu-005",
+      "q": "Who is the sweet, anxious young student?",
+      "choices": [
+        "Annie Edison",
+        "Britta",
+        "Shirley",
+        "Troy"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cmu-006",
+      "q": "Who is the idealistic activist student?",
+      "choices": [
+        "Annie",
+        "Britta Perry",
+        "Shirley",
+        "Pierce"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cmu-007",
+      "q": "Who is the older student / foil to the group?",
+      "choices": [
+        "Jeff",
+        "Abed",
+        "Pierce Hawthorne",
+        "Troy"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cmu-008",
+      "q": "Who is the kind mom-student?",
+      "choices": [
+        "Annie",
+        "Britta",
+        "Elroy",
+        "Shirley Bennett"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cmu-009",
+      "q": "What is the study group about?",
+      "choices": [
+        "A Spanish study group that becomes friends",
+        "A band",
+        "A sports team",
+        "A farm"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cmu-010",
+      "q": "What is Abed known for?",
+      "choices": [
+        "Cooking",
+        "TV and film references",
+        "Boxing",
+        "Farming"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cmu-011",
+      "q": "What is one fun tradition?",
+      "choices": [
+        "Boring lectures only",
+        "Traffic",
+        "Epic themed episodes / paintball",
+        "Laundry"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cmu-012",
+      "q": "What is Greendale like?",
+      "choices": [
+        "A space station",
+        "A castle",
+        "A beach",
+        "A quirky community college"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cmu-013",
+      "q": "What is one theme?",
+      "choices": [
+        "Friendship and found family",
+        "Only war",
+        "Only cars",
+        "Only silence"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cmu-014",
+      "q": "Who is Dean Pelton?",
+      "choices": [
+        "A student",
+        "The enthusiastic dean of Greendale",
+        "A chef",
+        "A pilot"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cmu-015",
+      "q": "What is a famous Jeff skill?",
+      "choices": [
+        "Cooking",
+        "Singing",
+        "Talking / charm / lawyer skills",
+        "Farming"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cmu-016",
+      "q": "What do they do in the study room?",
+      "choices": [
+        "Sleep",
+        "Hide",
+        "Race",
+        "Study and get into adventures"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cmu-017",
+      "q": "What is one of the best parts of the show?",
+      "choices": [
+        "Genre-bending comedy episodes",
+        "Gore",
+        "Taxes",
+        "Laundry"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cmu-018",
+      "q": "What is Annie's ambition often?",
+      "choices": [
+        "To quit",
+        "To succeed in school and life",
+        "To hide",
+        "To cheat"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cmu-019",
+      "q": "What is Shirley's business dream?",
+      "choices": [
+        "Space",
+        "Cars",
+        "Sandwiches and baking",
+        "Farming"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cmu-020",
+      "q": "What is a famous concept from the show?",
+      "choices": [
+        "The golden apple",
+        "The red shoe",
+        "The green hat",
+        "The darkest timeline"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cmu-021",
+      "q": "Who is Troy's close best friend?",
+      "choices": [
+        "Abed",
+        "Jeff only",
+        "Pierce only",
+        "Annie only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cmu-022",
+      "q": "What kind of school is Greendale?",
+      "choices": [
+        "Law school",
+        "Community college",
+        "Med school",
+        "Boot camp"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cmu-023",
+      "q": "What is one reason people love Community?",
+      "choices": [
+        "Gore",
+        "Silence",
+        "Creative humor and loyalty",
+        "Traffic"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cmu-024",
+      "q": "What does Britta try to do often?",
+      "choices": [
+        "Quit always",
+        "Sleep",
+        "Hide",
+        "Help / protest / be idealistic"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cmu-025",
+      "q": "Would clean Community questions work for family trivia?",
+      "choices": [
+        "Yes for setup and characters",
+        "No, impossible",
+        "No, silent",
+        "No, war only"
+      ],
+      "correct": 0
+    }
+  ]
+}

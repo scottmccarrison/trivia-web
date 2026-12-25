@@ -1,0 +1,281 @@
+{
+  "id": "brooklyn-nine-nine",
+  "name": "Brooklyn Nine-Nine",
+  "questions": [
+    {
+      "id": "b99-001",
+      "q": "Where does the show take place?",
+      "choices": [
+        "A Brooklyn police precinct",
+        "A hospital",
+        "A school",
+        "A farm"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "b99-002",
+      "q": "Who is the talented detective captain?",
+      "choices": [
+        "Jake Peralta",
+        "Raymond Holt",
+        "Terry Jeffords",
+        "Charles Boyle"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "b99-003",
+      "q": "Who is the goofy star detective?",
+      "choices": [
+        "Rosa Diaz",
+        "Amy Santiago",
+        "Jake Peralta",
+        "Gina"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "b99-004",
+      "q": "What kind of detective is Jake?",
+      "choices": [
+        "Mean",
+        "Lazy robot",
+        "Silent",
+        "Funny and clever"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "b99-005",
+      "q": "Who is the by-the-book detective Jake loves?",
+      "choices": [
+        "Amy Santiago",
+        "Rosa",
+        "Gina",
+        "Terry"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "b99-006",
+      "q": "Who is the tough detective with a mysterious vibe?",
+      "choices": [
+        "Amy",
+        "Rosa Diaz",
+        "Gina",
+        "Scully"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "b99-007",
+      "q": "Who is the sergeant / strong dad figure?",
+      "choices": [
+        "Holt",
+        "Boyle",
+        "Terry Jeffords",
+        "Pimento"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "b99-008",
+      "q": "Who is Jake's food-loving best friend?",
+      "choices": [
+        "Terry",
+        "Holt",
+        "Scully",
+        "Charles Boyle"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "b99-009",
+      "q": "Who is the sassy admin / friend?",
+      "choices": [
+        "Gina Linetti",
+        "Rosa",
+        "Amy",
+        "Kevin"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "b99-010",
+      "q": "What does Holt often show in a deadpan way?",
+      "choices": [
+        "Silliness",
+        "Stoic discipline and honor",
+        "Fear",
+        "Laziness"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "b99-011",
+      "q": "What is a famous episode tradition?",
+      "choices": [
+        "Tax day",
+        "Car wash",
+        "Halloween heist",
+        "Farm day"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "b99-012",
+      "q": "What is Terry known for loving besides police work?",
+      "choices": [
+        "Traffic",
+        "Laundry",
+        "Golf",
+        "Yogurt / fitness / family"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "b99-013",
+      "q": "What is one of the show's values?",
+      "choices": [
+        "Friendship and doing the right thing",
+        "Cheating",
+        "Quitting",
+        "Greed"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "b99-014",
+      "q": "What is Rosa's secret soft side?",
+      "choices": [
+        "Mean forever",
+        "Loyal friend",
+        "A robot",
+        "A shark"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "b99-015",
+      "q": "What is Boyle's role in the squad?",
+      "choices": [
+        "Captain",
+        "Mayor",
+        "Detective / foodie friend",
+        "Chef only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "b99-016",
+      "q": "What is Jake and Amy's relationship arc?",
+      "choices": [
+        "They never meet",
+        "They are twins",
+        "They are rivals only",
+        "They fall in love / get married"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "b99-017",
+      "q": "What is the precinct's name often?",
+      "choices": [
+        "99th precinct",
+        "1st precinct",
+        "12th",
+        "100th"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "b99-018",
+      "q": "Who is Kevin?",
+      "choices": [
+        "A rookie",
+        "Holt's husband",
+        "A criminal",
+        "A mayor"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "b99-019",
+      "q": "What kind of show is it?",
+      "choices": [
+        "Horror",
+        "Documentary",
+        "Cop workplace comedy",
+        "Cooking"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "b99-020",
+      "q": "What is one reason families like it?",
+      "choices": [
+        "Gore",
+        "Adult only",
+        "Silence",
+        "Found-family team with heart"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "b99-021",
+      "q": "What does Holt treat his squad with?",
+      "choices": [
+        "Respect",
+        "Scorn",
+        "Fear",
+        "Silence"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "b99-022",
+      "q": "What is a fun recurring bit?",
+      "choices": [
+        "Boring meetings only",
+        "Halloween heist competition",
+        "Traffic reports",
+        "Laundry day"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "b99-023",
+      "q": "What does Jake love as a hobby?",
+      "choices": [
+        "Knitting",
+        "Farming",
+        "Pop culture and fun",
+        "Fishing only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "b99-024",
+      "q": "What is Scully/Hitchcock's vibe?",
+      "choices": [
+        "Superheroes",
+        "Aliens",
+        "Athletes",
+        "Older detectives who are lazy/silly"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "b99-025",
+      "q": "Would this work for family trivia?",
+      "choices": [
+        "Yes, clean jokes and character facts",
+        "No, too scary",
+        "No, romance only",
+        "No, silent"
+      ],
+      "correct": 0
+    }
+  ]
+}
