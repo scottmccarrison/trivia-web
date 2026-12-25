@@ -7,275 +7,440 @@
       "q": "What town is Stranger Things set in?",
       "choices": [
         "Hawkins, Indiana",
+        "Hawkins, Ohio",
         "Derry, Maine",
-        "Sunnydale",
-        "Mystic Falls"
+        "Sunnydale, California"
       ],
       "correct": 0
     },
     {
       "id": "stg-002",
-      "q": "Who is the girl with special powers?",
+      "q": "What is the name of the alternate dimension?",
       "choices": [
-        "Max",
-        "Eleven",
-        "Nancy",
-        "Robin"
+        "The Nether",
+        "The Shadow Realm",
+        "The Dark World",
+        "The Upside Down"
       ],
       "correct": 1
     },
     {
       "id": "stg-003",
-      "q": "What is the name of the alternate dimension / shadow realm?",
+      "q": "What is the name of the girl with special powers?",
       "choices": [
-        "Narnia",
-        "The Good Place",
-        "The Upside Down",
-        "The Never Zone"
+        "Max",
+        "Robin",
+        "Eleven",
+        "Eight"
       ],
       "correct": 2
     },
     {
       "id": "stg-004",
-      "q": "Who are the main group of friends / kids?",
+      "q": "What is Eleven's favorite food?",
       "choices": [
-        "Only Mike",
-        "Only the teens",
-        "Only the adults",
-        "Mike, Dustin, Lucas, and Will"
+        "Peanut butter sandwiches",
+        "Eggo waffles",
+        "Pizza",
+        "Chocolate pudding"
       ],
       "correct": 3
     },
     {
       "id": "stg-005",
-      "q": "What is one theme?",
+      "q": "Who are the four original friends in the party?",
       "choices": [
-        "Friendship and courage against scary things",
-        "Cooking",
-        "Farming",
-        "Taxes"
+        "Mike, Dustin, Lucas, and Will",
+        "Steve, Robin, Nancy, and Jonathan",
+        "Hopper, Joyce, Bob, and Murray",
+        "Erica, Suzie, Max, and Billy"
       ],
       "correct": 0
     },
     {
       "id": "stg-006",
-      "q": "Would this work for family trivia with mild questions?",
+      "q": "Who is the police chief who helps the kids?",
       "choices": [
-        "No, for toddlers",
-        "Yes for older kids who watch it",
-        "Only adults",
-        "Only silence"
+        "Owen Owens",
+        "Powell",
+        "Callahan",
+        "Jim Hopper"
       ],
       "correct": 1
     },
     {
       "id": "stg-007",
-      "q": "What is Eleven's favorite food sometimes?",
+      "q": "Who is Will's mom?",
       "choices": [
-        "Salad",
-        "Pizza only",
-        "Eggo waffles",
-        "Sushi"
+        "Tina",
+        "Nancy",
+        "Joyce Byers",
+        "Karen Wheeler"
       ],
       "correct": 2
     },
     {
       "id": "stg-008",
-      "q": "What is one of the sci-fi vibes?",
+      "q": "What game do the boys love to play?",
       "choices": [
-        "Only cooking",
-        "Only farming",
-        "Only laundry",
-        "Government labs and monsters"
+        "Risk",
+        "Dungeons & Dragons",
+        "Clue",
+        "Monopoly"
       ],
       "correct": 3
     },
     {
       "id": "stg-009",
-      "q": "Who is the grumpy-but-kind police chief?",
+      "q": "What is the name of the monster from the first season?",
       "choices": [
-        "Jim Hopper",
-        "Dr. Brenner",
-        "Murray",
-        "Steve"
+        "The Demogorgon",
+        "Vecna",
+        "The Mind Flayer",
+        "The Blob"
       ],
       "correct": 0
     },
     {
       "id": "stg-010",
-      "q": "What is one of the best parts?",
+      "q": "What does Dustin often wear?",
       "choices": [
-        "Gore",
-        "Kids vs monsters with heart",
-        "Silence",
-        "Taxes"
+        "A baseball cap",
+        "A bandana",
+        "A helmet",
+        "A trucker hat"
       ],
       "correct": 1
     },
     {
       "id": "stg-011",
-      "q": "What is one of the 80s details?",
+      "q": "What is the name of the mall in season three?",
       "choices": [
-        "Only phones",
-        "Only tablets",
-        "Bikes, walkie-talkies, and arcade vibes",
-        "Only scooters"
+        "The Commons",
+        "Starcourt Center",
+        "Starcourt Mall",
+        "Hawkins Plaza"
       ],
       "correct": 2
     },
     {
       "id": "stg-012",
-      "q": "Would teens love a Stranger Things category?",
+      "q": "What is Steve's job at the mall?",
       "choices": [
-        "No",
-        "Only silence",
-        "Only war",
-        "Yes"
+        "Movie usher",
+        "Ice cream scooper at Scoops Ahoy",
+        "Lifeguard",
+        "Arcade manager"
       ],
       "correct": 3
     },
     {
       "id": "stg-013",
-      "q": "What is one of the good messages?",
+      "q": "What is the name of Robin's ice cream shop?",
       "choices": [
-        "Protect your friends",
-        "Be mean",
-        "Quit early",
-        "Ignore friends"
+        "Scoops Ahoy",
+        "Starcourt Sweets",
+        "The Ice Cream Shack",
+        "Ahoy Afters"
       ],
       "correct": 0
     },
     {
       "id": "stg-014",
-      "q": "What is one of the monster ideas?",
+      "q": "What song becomes a huge hit after season four?",
       "choices": [
-        "Only puppies",
-        "Demogorgon / shadowy creatures",
-        "Only flowers",
-        "Only cakes"
+        "Master of Puppets by Metallica",
+        "Heroes by David Bowie",
+        "Every Breath You Take by The Police",
+        "Running Up That Hill by Kate Bush"
       ],
       "correct": 1
     },
     {
       "id": "stg-015",
-      "q": "Would this be good for a mixed-age party?",
+      "q": "What is the name of the game store club in season four?",
       "choices": [
-        "No",
-        "Only babies",
-        "Yes for older kids/up",
-        "Only silence"
+        "The Rift",
+        "The D&D Club",
+        "The Hellfire Club",
+        "The Party"
       ],
       "correct": 2
     },
     {
       "id": "stg-016",
-      "q": "Who is the babysitter-turned-hero teen?",
+      "q": "Who is the girl who joins the party in season two?",
       "choices": [
-        "Hopper",
-        "Brenner",
-        "Murray",
-        "Steve Harrington"
+        "Kali",
+        "Max",
+        "Robin",
+        "Erica"
       ],
       "correct": 3
     },
     {
       "id": "stg-017",
-      "q": "What is one of the fun friendship bits?",
+      "q": "What is Eleven's real first name in the lab?",
       "choices": [
-        "The party of friends / D&D vibes",
-        "Only silence",
-        "Only traffic",
-        "Only laundry"
+        "Jane",
+        "El",
+        "Alice",
+        "Sara"
       ],
       "correct": 0
     },
     {
       "id": "stg-018",
-      "q": "What is one of the family themes?",
+      "q": "What is the name of the scientist / papa figure?",
       "choices": [
-        "Greed",
-        "Siblings and found family",
-        "Fear",
-        "Meanness"
+        "Dr. Owens",
+        "Dr. Clarke",
+        "Dr. Lin",
+        "Dr. Brenner"
       ],
       "correct": 1
     },
     {
       "id": "stg-019",
-      "q": "Would this work for Halloween-ish trivia?",
+      "q": "What does Eleven call Dr. Brenner?",
       "choices": [
-        "No",
-        "Only adults",
-        "Yes, mild scary-fun",
-        "Only silence"
+        "Sir",
+        "Doctor",
+        "Papa",
+        "Daddy"
       ],
       "correct": 2
     },
     {
       "id": "stg-020",
-      "q": "What is one of the best parts for fans?",
+      "q": "What is the name of the shadow monster in later seasons?",
       "choices": [
-        "Gore",
-        "Silence",
-        "Taxes",
-        "Big mysteries and cliffhangers"
+        "The Dark One",
+        "The Mind Flayer",
+        "The Shadow King",
+        "The Upside Beast"
       ],
       "correct": 3
     },
     {
       "id": "stg-021",
-      "q": "What is one of the show's strengths?",
+      "q": "What is the name of the season four villain?",
       "choices": [
-        "Heart under the horror",
-        "Quit early",
-        "Be mean",
-        "Ignore friends"
+        "Vecna",
+        "The Demogorgon",
+        "The Mind Flayer",
+        "The Blob"
       ],
       "correct": 0
     },
     {
       "id": "stg-022",
-      "q": "Would parents often watch with older kids?",
+      "q": "What is the name of Dustin's girlfriend in Utah?",
       "choices": [
-        "Never",
-        "Some do",
-        "Only babies",
-        "Only silence"
+        "Susie",
+        "Samantha",
+        "Sarah",
+        "Suzie"
       ],
       "correct": 1
     },
     {
       "id": "stg-023",
-      "q": "What is one of the magical girl/guy powers vibe?",
+      "q": "What is the name of the older bully who gets a redemption arc?",
       "choices": [
-        "Only cooking",
-        "Only farming",
-        "Telekinesis / special abilities",
-        "Only traffic"
+        "James",
+        "Neil",
+        "Billy",
+        "Troy"
       ],
       "correct": 2
     },
     {
       "id": "stg-024",
-      "q": "Would this be a cult classic category?",
+      "q": "What is Nancy's job interest?",
       "choices": [
-        "No",
-        "Only silence",
-        "Only war",
-        "Yes"
+        "Engineering",
+        "Journalism",
+        "Nursing",
+        "Teaching"
       ],
       "correct": 3
     },
     {
       "id": "stg-025",
-      "q": "What is one of the best friend-group notes?",
+      "q": "What is Jonathan's hobby?",
       "choices": [
-        "They show up for each other",
-        "Greed",
-        "Fear",
-        "Meanness"
+        "Photography",
+        "Painting",
+        "Music",
+        "Gaming"
       ],
       "correct": 0
+    },
+    {
+      "id": "stg-026",
+      "q": "What kind of store does Robin and Steve work at?",
+      "choices": [
+        "A bookstore",
+        "A pet store",
+        "A diner",
+        "An ice cream shop"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "stg-027",
+      "q": "What is the name of the school the kids attend?",
+      "choices": [
+        "Hawkins Prep",
+        "Starcourt High",
+        "Hawkins Middle / Hawkins High",
+        "Hawkins Academy"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "stg-028",
+      "q": "What is the name of the organization running the lab?",
+      "choices": [
+        "The Order",
+        "The Hawkins Lab / DOE project",
+        "The FBI",
+        "The SCP Foundation"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "stg-029",
+      "q": "What is the name of the game Will is especially good at?",
+      "choices": [
+        "Dungeons & Dragons",
+        "Chess",
+        "Checkers",
+        "Magic: The Gathering"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "stg-030",
+      "q": "What is the name of the rock song from the Running Up That Hill scene?",
+      "choices": [
+        "Under Pressure",
+        "Heroes",
+        "Master of Puppets",
+        "Running Up That Hill"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "stg-031",
+      "q": "What is the name of the arcade hangout?",
+      "choices": [
+        "Hawkins Arcade",
+        "The Rift",
+        "The Palace Arcade",
+        "Starcourt Arcade"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "stg-032",
+      "q": "What is the name of the Hawkins newspaper?",
+      "choices": [
+        "The Hawkins Sun",
+        "The Hawkins Post",
+        "The Hawkins Herald",
+        "The Hawkins Times"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "stg-033",
+      "q": "What is the name of Eleven's powers style?",
+      "choices": [
+        "Telekinesis / mental powers",
+        "Super speed",
+        "Invisibility",
+        "Fire magic"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "stg-034",
+      "q": "What is the name of the Christmas lights scene message?",
+      "choices": [
+        "H-E-L-P",
+        "S-A-V-E",
+        "G-O",
+        "R-U-N"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "stg-035",
+      "q": "What is the name of the friend group's name for themselves?",
+      "choices": [
+        "The Squad",
+        "The Crew",
+        "The Party",
+        "The Club"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "stg-036",
+      "q": "What is the name of the sandwich shop Jonathan and Argyle work at?",
+      "choices": [
+        "Boy Pizza",
+        "Surfer Boy Pizza",
+        "Hawkins Pizza",
+        "Starcourt Slices"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "stg-037",
+      "q": "What is the name of the band Eddie loves?",
+      "choices": [
+        "Metallica",
+        "Nirvana",
+        "Queen",
+        "The Beatles"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "stg-038",
+      "q": "What is the name of the season one title font style vibe?",
+      "choices": [
+        "1950s western",
+        "Modern minimalist",
+        "Cartoon brights",
+        "80s neon / retro thriller"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "stg-039",
+      "q": "What is the name of the girl with powers from season two named after a number?",
+      "choices": [
+        "Nine",
+        "Six",
+        "Eight (Kali)",
+        "Seven"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "stg-040",
+      "q": "What is the name of the boy who goes missing in season one?",
+      "choices": [
+        "Lucas Sinclair",
+        "Will Byers",
+        "Mike Wheeler",
+        "Dustin Henderson"
+      ],
+      "correct": 3
     }
   ]
 }

@@ -4,278 +4,443 @@
   "questions": [
     {
       "id": "bbc-001",
-      "q": "Who wrote The Baby-Sitters Club books?",
+      "q": "Who wrote The Baby-Sitters Club series?",
       "choices": [
         "Ann M. Martin",
-        "R.L. Stine",
-        "Jeff Kinney",
-        "J.K. Rowling"
+        "Judy Blume",
+        "Beverly Cleary",
+        "Paula Danziger"
       ],
       "correct": 0
     },
     {
       "id": "bbc-002",
-      "q": "What is the club's main idea?",
+      "q": "What town do the club members live in?",
       "choices": [
-        "A band",
-        "Friends run a babysitting business",
-        "A sports team",
-        "A detective agency"
+        "Palo Alto, California",
+        "Stoneybrook, New York",
+        "Pikeville, Ohio",
+        "Stoneybrook, Connecticut"
       ],
       "correct": 1
     },
     {
       "id": "bbc-003",
-      "q": "Who is the club president / organizer?",
+      "q": "Who founds the Baby-Sitters Club?",
       "choices": [
-        "Claudia",
-        "Stacey",
+        "Stacey McGill",
+        "Mary Anne Spier",
         "Kristy Thomas",
-        "Mary Anne"
+        "Claudia Kishi"
       ],
       "correct": 2
     },
     {
       "id": "bbc-004",
-      "q": "Who is the artsy member?",
+      "q": "Who is the club president?",
       "choices": [
-        "Kristy",
-        "Stacey",
-        "Dawn",
-        "Claudia Kishi"
+        "Dawn Schafer",
+        "Kristy Thomas",
+        "Claudia Kishi",
+        "Stacey McGill"
       ],
       "correct": 3
     },
     {
       "id": "bbc-005",
-      "q": "Who is the fashion / city friend?",
+      "q": "Who is the artsy vice-president who keeps snacks in her room?",
       "choices": [
+        "Claudia Kishi",
         "Stacey McGill",
-        "Mary Anne",
-        "Kristy",
-        "Claudia"
+        "Mary Anne Spier",
+        "Dawn Schafer"
       ],
       "correct": 0
     },
     {
       "id": "bbc-006",
-      "q": "What is one theme?",
+      "q": "Who is the treasurer who used to live in New York City?",
       "choices": [
-        "War",
-        "Friendship, responsibility, and growing up",
-        "Taxes",
-        "Silence"
+        "Claudia Kishi",
+        "Kristy Thomas",
+        "Mallory Pike",
+        "Stacey McGill"
       ],
       "correct": 1
     },
     {
       "id": "bbc-007",
-      "q": "Would this work for family trivia?",
+      "q": "Who is the shy secretary who takes club notes?",
       "choices": [
-        "No, too adult",
-        "No, silent",
-        "Yes for kid readers",
-        "No, war"
+        "Kristy Thomas",
+        "Jessi Ramsey",
+        "Mary Anne Spier",
+        "Dawn Schafer"
       ],
       "correct": 2
     },
     {
       "id": "bbc-008",
-      "q": "What is one reason girls love the series?",
+      "q": "Who is the California member who loves health food?",
       "choices": [
-        "Gore",
-        "Silence",
-        "Homework",
-        "Friend group and kid-life stories"
+        "Mallory Pike",
+        "Dawn Schafer",
+        "Stacey McGill",
+        "Claudia Kishi"
       ],
       "correct": 3
     },
     {
       "id": "bbc-009",
-      "q": "What is one good message?",
+      "q": "Why does the club meet in Claudia's room?",
       "choices": [
-        "Be responsible and kind to kids and friends",
-        "Be mean",
-        "Quit early",
-        "Ignore friends"
+        "She has her own phone and snacks",
+        "She is the president",
+        "Her parents are away",
+        "She lives closest to the school"
       ],
       "correct": 0
     },
     {
       "id": "bbc-010",
-      "q": "What is one of the club rules?",
+      "q": "What makes their babysitting business easy for parents?",
       "choices": [
-        "Only cooking",
-        "Meetings and duties for babysitting jobs",
-        "Only farming",
-        "Only traffic"
+        "They only babysit on weekends",
+        "They work for free",
+        "They only babysit at the school",
+        "Parents call one number and reach a sitter"
       ],
       "correct": 1
     },
     {
       "id": "bbc-011",
-      "q": "What is one of the book strengths?",
+      "q": "What is the name of Kristy's younger brother?",
       "choices": [
-        "Gore",
-        "Silence",
-        "Relatable friendships",
-        "Taxes"
+        "Charlie",
+        "Watson",
+        "David Michael",
+        "Sam"
       ],
       "correct": 2
     },
     {
       "id": "bbc-012",
-      "q": "Would this be good for middle-grade trivia?",
+      "q": "What is Kristy's last name?",
       "choices": [
-        "No",
-        "Only adults",
-        "Only silence",
-        "Yes"
+        "Kishi",
+        "Thomas",
+        "Spier",
+        "McGill"
       ],
       "correct": 3
     },
     {
       "id": "bbc-013",
-      "q": "What is one of the babysitting adventures?",
+      "q": "What sport does Kristy love and coach?",
       "choices": [
-        "Kids' mishaps solved with heart",
-        "Only war",
-        "Only space",
-        "Only sleep"
+        "Softball / baseball",
+        "Soccer",
+        "Basketball",
+        "Swimming"
       ],
       "correct": 0
     },
     {
       "id": "bbc-014",
-      "q": "What is one of the best parts?",
+      "q": "What is the name of the little-kids softball team Kristy coaches?",
       "choices": [
-        "Greed",
-        "Each friend has a personality / gift",
-        "Fear",
-        "Meanness"
+        "Stoneybrook Sluggers",
+        "The Baby-Sitter Slammers",
+        "SMS Strikers",
+        "Kristy's Krushers"
       ],
       "correct": 1
     },
     {
       "id": "bbc-015",
-      "q": "Would this fit Book Worlds?",
+      "q": "Who is Mary Anne's boyfriend from Kentucky?",
       "choices": [
-        "No",
-        "Only silence",
-        "Yes",
-        "Only war"
+        "Ben Hobart",
+        "Seth Engle",
+        "Logan Bruno",
+        "Alan Gray"
       ],
       "correct": 2
     },
     {
       "id": "bbc-016",
-      "q": "What is one of the Mary Anne vibes?",
+      "q": "What health condition does Stacey have?",
       "choices": [
-        "Mean",
-        "Sleepy",
-        "Scary",
-        "Shy and caring"
+        "Migraines",
+        "Diabetes",
+        "Asthma",
+        "Allergies"
       ],
       "correct": 3
     },
     {
       "id": "bbc-017",
-      "q": "What is one of the Dawn vibes?",
+      "q": "What does Claudia love besides art?",
       "choices": [
-        "California / health-food energy sometimes",
-        "Only desert",
-        "Only fort",
-        "Only boat"
+        "Mystery novels and junk food",
+        "Science and labs",
+        "Track and field",
+        "Ballet"
       ],
       "correct": 0
     },
     {
       "id": "bbc-018",
-      "q": "What is one of the best kid lessons?",
+      "q": "What is the name of the club notebook used for job notes?",
       "choices": [
-        "Quit early",
-        "Teamwork and care",
-        "Be mean",
-        "Ignore friends"
+        "The job journal",
+        "The Stoneybrook log",
+        "The club scrapbook",
+        "The Baby-Sitters Club notebook"
       ],
       "correct": 1
     },
     {
       "id": "bbc-019",
-      "q": "Would this work for mixed kids trivia?",
+      "q": "Who is Kristy's mother later married to?",
       "choices": [
-        "No",
-        "Only adults",
-        "Yes",
-        "Only silence"
+        "John McGill",
+        "Pike Sr.",
+        "Watson Brewer",
+        "Richard Spier"
       ],
       "correct": 2
     },
     {
       "id": "bbc-020",
-      "q": "What is one of the series' strengths?",
+      "q": "What is the name of Watson's daughter from Little Sister?",
       "choices": [
-        "Gore",
-        "Silence",
-        "Taxes",
-        "Long friendship stories kids love"
+        "Claire Pike",
+        "Karen Brewer",
+        "Karen Thomas",
+        "Emily Michelle"
       ],
       "correct": 3
     },
     {
       "id": "bbc-021",
-      "q": "What is one of the fun details?",
+      "q": "What is the name of the younger Baby-Sitters Little Sister star?",
       "choices": [
-        "Club notebooks and job stories",
-        "Only recipes",
-        "Only maps",
-        "Only socks"
+        "Karen Brewer",
+        "Mallory Pike",
+        "Jessi Ramsey",
+        "Dawn Schafer"
       ],
       "correct": 0
     },
     {
       "id": "bbc-022",
-      "q": "Would parents know these books?",
+      "q": "Who is the ballet-loving member who joins the club?",
       "choices": [
-        "No one",
-        "Many do",
-        "Only kids",
-        "Only silence"
+        "Dawn Schafer",
+        "Stacey McGill",
+        "Claudia Kishi",
+        "Jessi Ramsey"
       ],
       "correct": 1
     },
     {
       "id": "bbc-023",
-      "q": "What is one of the sweetest themes?",
+      "q": "Who is the book-loving member with a big family of siblings?",
       "choices": [
-        "Greed",
-        "Fear",
-        "Growing up with friends",
-        "Meanness"
+        "Dawn Schafer",
+        "Jessi Ramsey",
+        "Mallory Pike",
+        "Mary Anne Spier"
       ],
       "correct": 2
     },
     {
       "id": "bbc-024",
-      "q": "Would this be a strong book franchise category?",
+      "q": "How many kids are in the Pike family?",
       "choices": [
-        "No",
-        "Only silence",
-        "Only war",
-        "Yes"
+        "Six",
+        "Eight",
+        "Five",
+        "Ten"
       ],
       "correct": 3
     },
     {
       "id": "bbc-025",
-      "q": "What is one of the best takeaways?",
+      "q": "What is the name of the middle school the girls attend?",
       "choices": [
-        "Friends can build something together",
-        "Be mean",
-        "Quit early",
-        "Ignore friends"
+        "Stoneybrook Middle School",
+        "SMS Prep",
+        "Stoneybrook Academy",
+        "Stoneybrook High"
       ],
       "correct": 0
+    },
+    {
+      "id": "bbc-026",
+      "q": "What is Claudia's grandmother's name?",
+      "choices": [
+        "Nana",
+        "Grammy",
+        "Grandma Kishi",
+        "Mimi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bbc-027",
+      "q": "What are Kristy's two older brothers named?",
+      "choices": [
+        "Sam and Watson",
+        "Ben and Logan",
+        "Sam and Charlie",
+        "Charlie and David"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bbc-028",
+      "q": "Which brother drives the club to babysitting jobs?",
+      "choices": [
+        "Watson",
+        "Charlie",
+        "Sam",
+        "David Michael"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bbc-029",
+      "q": "Who is the associate member who is also a neighbor?",
+      "choices": [
+        "Shannon Kilbourne",
+        "Cokie Mason",
+        "Alan Gray",
+        "Karen Brewer"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bbc-030",
+      "q": "Who is the rival who sometimes competes with the club?",
+      "choices": [
+        "Shannon Kilbourne",
+        "Logan Bruno",
+        "Alan Gray",
+        "Cokie Mason"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bbc-031",
+      "q": "What city did Stacey live in before Stoneybrook?",
+      "choices": [
+        "Chicago",
+        "Los Angeles",
+        "New York City",
+        "Boston"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bbc-032",
+      "q": "What is the name of Dawn's younger brother?",
+      "choices": [
+        "Charlie",
+        "Jeff",
+        "Sam",
+        "David Michael"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bbc-033",
+      "q": "What is Mary Anne's dad's name?",
+      "choices": [
+        "Richard Spier",
+        "Watson Brewer",
+        "Frank Thomas",
+        "John McGill"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bbc-034",
+      "q": "What is Kristy's big idea in the first book?",
+      "choices": [
+        "Move to California",
+        "Write a book",
+        "Try out for a travel team",
+        "Start a babysitting club with her friends"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bbc-035",
+      "q": "What is the first book in the series called?",
+      "choices": [
+        "Mary Anne Saves the Day",
+        "The Truth About Stacey",
+        "Kristy's Great Idea",
+        "Claudia and Mean Janine"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bbc-036",
+      "q": "What is a common theme of the books?",
+      "choices": [
+        "Horse racing",
+        "Friendship and responsibility",
+        "Space travel",
+        "Mystery novels only"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bbc-037",
+      "q": "Who has a stepbrother and stepsister after the family changes?",
+      "choices": [
+        "Kristy (Karen and Andrew Brewer)",
+        "Mary Anne",
+        "Claudia",
+        "Jessi"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bbc-038",
+      "q": "What kind of drawings often appear in the books?",
+      "choices": [
+        "Paintings",
+        "Photographs",
+        "Maps only",
+        "Sketchy cartoon-style illustrations"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bbc-039",
+      "q": "Who is the shyest main club member?",
+      "choices": [
+        "Stacey McGill",
+        "Dawn Schafer",
+        "Mary Anne Spier",
+        "Kristy Thomas"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bbc-040",
+      "q": "What is the name of the Netflix show based on the books?",
+      "choices": [
+        "The Sitting Club",
+        "The Baby-Sitters Club",
+        "Baby-Sitters Inc.",
+        "Stoneybrook Club"
+      ],
+      "correct": 3
     }
   ]
 }

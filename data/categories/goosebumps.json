@@ -4,278 +4,443 @@
   "questions": [
     {
       "id": "gsb-001",
-      "q": "Who writes Goosebumps?",
+      "q": "Who writes the Goosebumps series?",
       "choices": [
         "R.L. Stine",
         "Stephen King",
-        "Rick Riordan",
-        "Dr. Seuss"
+        "Alvin Schwartz",
+        "Gary Paulsen"
       ],
       "correct": 0
     },
     {
       "id": "gsb-002",
-      "q": "What kind of books are Goosebumps?",
+      "q": "What is the first Goosebumps book published?",
       "choices": [
-        "Cookbooks",
-        "Spooky but kid-friendly thrills",
-        "Bibles",
-        "Textbooks"
+        "Say Cheese and Die!",
+        "Monster Blood",
+        "The Haunted Mask",
+        "Welcome to Dead House"
       ],
       "correct": 1
     },
     {
       "id": "gsb-003",
-      "q": "What is one famous Goosebumps dummy / puppet villain?",
+      "q": "What is the name of the famous evil dummy?",
       "choices": [
-        "Pennywise",
-        "Chucky",
-        "Slappy the Dummy",
-        "Puppet Master"
+        "Captain Cutler",
+        "Eddie",
+        "Slappy",
+        "Mr. Wood"
       ],
       "correct": 2
     },
     {
       "id": "gsb-004",
-      "q": "What is one theme?",
+      "q": "Which book introduces Slappy the Dummy?",
       "choices": [
-        "War",
-        "Taxes",
-        "Silence",
-        "Facing fears with a twist"
+        "Ghost Beach",
+        "Night of the Living Dummy",
+        "The Haunted Mask",
+        "Monster Blood"
       ],
       "correct": 3
     },
     {
       "id": "gsb-005",
-      "q": "Would this work for family trivia?",
+      "q": "What grows out of a can and causes trouble in a famous book?",
       "choices": [
-        "Yes for kids who like mild spooky",
-        "No, too adult",
-        "No, silent",
-        "No, war"
+        "Monster Blood",
+        "Slug Slime",
+        "Creepy Crawlers",
+        "Night Light Gel"
       ],
       "correct": 0
     },
     {
       "id": "gsb-006",
-      "q": "What is one of the famous titles?",
+      "q": "What does Carly Beth wear that she cannot easily remove?",
       "choices": [
-        "Harry Potter",
-        "Welcome to Dead House / Say Cheese and Die",
-        "Percy Jackson",
-        "Narnia"
+        "A dummy face",
+        "A werewolf costume",
+        "A vampire cape",
+        "A haunted mask"
       ],
       "correct": 1
     },
     {
       "id": "gsb-007",
-      "q": "What is one reason kids love them?",
+      "q": "What is the name of the camera book where photos predict trouble?",
       "choices": [
-        "Gore",
-        "Silence",
-        "Short scary stories with twist endings",
-        "Homework"
+        "Flash Frame",
+        "Picture This",
+        "Say Cheese and Die!",
+        "Click"
       ],
       "correct": 2
     },
     {
       "id": "gsb-008",
-      "q": "What is one good message?",
+      "q": "Where is the scary carnival that pops up in one book?",
       "choices": [
-        "Be mean",
-        "Quit early",
-        "Ignore friends",
-        "Courage in weird situations"
+        "A ghost train station",
+        "A carnival of horrors",
+        "A haunted hotel",
+        "A monster zoo"
       ],
       "correct": 3
     },
     {
       "id": "gsb-009",
-      "q": "What is one of the book's styles?",
+      "q": "What kind of ending are Goosebumps books famous for?",
       "choices": [
-        "Twist endings and monsters",
-        "Only cooking",
-        "Only farming",
-        "Only traffic"
+        "A twist",
+        "A musical number",
+        "A wedding",
+        "A long epilogue"
       ],
       "correct": 0
     },
     {
       "id": "gsb-010",
-      "q": "Is Goosebumps too scary for most kids?",
+      "q": "What is the name of the series where readers make choices?",
       "choices": [
-        "Adults only",
-        "Usually mild / age-appropriate scares",
-        "Babies only",
-        "Silent only"
+        "Choose Your Goosebumps",
+        "Goosebumps Interactive",
+        "Pick Your Fright",
+        "Give Yourself Goosebumps"
       ],
       "correct": 1
     },
     {
       "id": "gsb-011",
-      "q": "What is one famous monster type?",
+      "q": "What is the name of the later Goosebumps spinoff with a scary park?",
       "choices": [
-        "Only puppies",
-        "Only flowers",
-        "Vampires / dummies / blobs / ghosts",
-        "Only cakes"
+        "Goosebumps Land",
+        "Stine World",
+        "Goosebumps HorrorLand",
+        "Goosebumps World"
       ],
       "correct": 2
     },
     {
       "id": "gsb-012",
-      "q": "Would this fit a kids night?",
+      "q": "What TV series brought Goosebumps to the screen in the 1990s?",
       "choices": [
-        "No",
-        "Only silence",
-        "Only war",
-        "Yes with mild-scare fans"
+        "Round the Twist",
+        "Goosebumps (1995 TV series)",
+        "Are You Afraid of the Dark?",
+        "Eerie, Indiana"
       ],
       "correct": 3
     },
     {
       "id": "gsb-013",
-      "q": "What is one of the TV show vibes?",
+      "q": "Who plays R.L. Stine in the Goosebumps movie?",
       "choices": [
-        "Spooky family adventure",
-        "Cooking show",
-        "Sports",
-        "News"
+        "Jack Black",
+        "Steve Carell",
+        "Jim Carrey",
+        "Adam Sandler"
       ],
       "correct": 0
     },
     {
       "id": "gsb-014",
-      "q": "What is one of the fun things?",
+      "q": "What is the name of the mask book's main character?",
       "choices": [
-        "Taxes",
-        "Creepy what-if adventures",
-        "Traffic",
-        "Laundry"
+        "Sarah",
+        "Amanda",
+        "Lizzy",
+        "Carly Beth"
       ],
       "correct": 1
     },
     {
       "id": "gsb-015",
-      "q": "What is one of the best parts?",
+      "q": "What happens to the kids who play with the monster blood?",
       "choices": [
-        "Gore",
-        "Fear only",
-        "Kids beating scary problems with brains",
-        "Greed"
+        "It turns them invisible",
+        "It disappears",
+        "It grows out of control",
+        "It makes them fly"
       ],
       "correct": 2
     },
     {
       "id": "gsb-016",
-      "q": "Who is R.L. Stine?",
+      "q": "What is the name of the book set in a haunted tower in London?",
       "choices": [
-        "A coach",
-        "A pilot",
-        "A chef",
-        "The author"
+        "Phantom of the Auditorium",
+        "A Night in Terror Tower",
+        "Ghost Beach",
+        "The Scarecrow Walks at Midnight"
       ],
       "correct": 3
     },
     {
       "id": "gsb-017",
-      "q": "What is one of the series' strengths?",
+      "q": "What is the name of the swamp werewolf book?",
       "choices": [
-        "Safe scares for kids",
-        "Adult only",
-        "Silence",
-        "Taxes"
+        "The Werewolf of Fever Swamp",
+        "The Werewolf of Fever Creek",
+        "How I Met My Werewolf",
+        "Werewolf Skin"
       ],
       "correct": 0
     },
     {
       "id": "gsb-018",
-      "q": "Would parents allow it?",
+      "q": "What is the name of the boy who finds a camera that shows disasters?",
       "choices": [
-        "Never",
-        "Many do for mild horror",
-        "Only adults",
-        "Only silence"
+        "Slappy",
+        "Carly Beth",
+        "Steve",
+        "Greg / the photographer kid"
       ],
       "correct": 1
     },
     {
       "id": "gsb-019",
-      "q": "What is one of the famous twists?",
+      "q": "What is the name of the book where kids visit a ghost beach?",
       "choices": [
-        "Always happy",
-        "Always boring",
-        "Things are not what they seem",
-        "Always quiet"
+        "Camp Nightmare",
+        "Terror Tower",
+        "Ghost Beach",
+        "Dead House"
       ],
       "correct": 2
     },
     {
       "id": "gsb-020",
-      "q": "What is one of the book details?",
+      "q": "What is the name of the book with a carnival of horrors?",
       "choices": [
-        "Only recipes",
-        "Only maps",
-        "Only socks",
-        "Creepy covers and cliffhangers"
+        "Night of the Carnival",
+        "One Day at HorrorLand",
+        "Escape from the Carnival of Horrors",
+        "Carnival of the Creeps"
       ],
       "correct": 3
     },
     {
       "id": "gsb-021",
-      "q": "What is one of the famous Goosebumps ideas?",
+      "q": "What is the name of the book where a boy gets a shrunken head?",
       "choices": [
-        "Things are not what they seem",
-        "Always happy",
-        "Always boring",
-        "Always quiet"
+        "How I Got My Shrunken Head",
+        "Headless",
+        "The Head",
+        "Monster Head"
       ],
       "correct": 0
     },
     {
       "id": "gsb-022",
-      "q": "Would this be good for fans of spooky-but-safe?",
+      "q": "What is the name of the book where kids stay out of a basement lab?",
       "choices": [
-        "No",
-        "Yes",
-        "Only adults",
-        "Only silence"
+        "Monster Blood",
+        "The Werewolf of Fever Swamp",
+        "Ghost Beach",
+        "Stay Out of the Basement"
       ],
       "correct": 1
     },
     {
       "id": "gsb-023",
-      "q": "What is one of the most famous baddies?",
+      "q": "What is the name of the book with a cuckoo clock that controls time?",
       "choices": [
-        "Gru",
-        "Shrek",
-        "Slappy",
-        "Buzz"
+        "Clock of Fear",
+        "The Ticking",
+        "The Cuckoo Clock of Doom",
+        "Time Twister"
       ],
       "correct": 2
     },
     {
       "id": "gsb-024",
-      "q": "What is one of the best parts for trivia?",
+      "q": "What is the name of the book where a boy turns invisible?",
       "choices": [
-        "None",
-        "Only silence",
-        "Only war",
-        "Many iconic titles and villains"
+        "See-Through",
+        "Let's Get Invisible",
+        "Invisible Boy",
+        "The Invisible"
       ],
       "correct": 3
     },
     {
       "id": "gsb-025",
-      "q": "What is one of the vibes?",
+      "q": "What is the name of the book with egg monsters from space?",
       "choices": [
-        "Campfire story energy",
-        "Beach party",
-        "Farm day",
-        "Traffic"
+        "Egg Monsters from Mars",
+        "Attack of the Jack-O'-Lanterns",
+        "Deep Trouble",
+        "Be Careful What You Wish For"
       ],
       "correct": 0
+    },
+    {
+      "id": "gsb-026",
+      "q": "What is the name of the book where a boy gets piano lessons from a ghost?",
+      "choices": [
+        "Music of the Dead",
+        "The Ghost Musician",
+        "Keys of Terror",
+        "Piano Lessons Can Be Murder"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gsb-027",
+      "q": "What is the name of the book with a mummy at a museum?",
+      "choices": [
+        "The Mummy's Tomb",
+        "Curse of the Mummy",
+        "Return of the Mummy",
+        "Mummy Dearest"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gsb-028",
+      "q": "What is the name of the book set at a scary summer camp?",
+      "choices": [
+        "Camp Firewood",
+        "Camp Nightmare",
+        "Fright Camp",
+        "Monster Camp"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gsb-029",
+      "q": "What is the name of the book where a girl finds a magic camera?",
+      "choices": [
+        "Say Cheese and Die!",
+        "Click",
+        "Photo Finish",
+        "The Snapshot"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gsb-030",
+      "q": "What is the name of the book where a boy becomes a dog?",
+      "choices": [
+        "Dog Days",
+        "Werewolf Skin",
+        "The Dog",
+        "My Hairiest Adventure"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gsb-031",
+      "q": "What is the name of the book where kids find a blob that eats everything?",
+      "choices": [
+        "Slime",
+        "The Blob",
+        "The Blob That Ate Everyone",
+        "Monster Blood"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gsb-032",
+      "q": "What is the name of the book where a boy is afraid of bees?",
+      "choices": [
+        "Buzz Kill",
+        "Why I'm Afraid of Bees",
+        "Bee Day",
+        "The Hive"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gsb-033",
+      "q": "What is the name of the book with a scarecrow that walks at midnight?",
+      "choices": [
+        "The Scarecrow Walks at Midnight",
+        "Field of Fear",
+        "Harvest of Horror",
+        "Corn Maze"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gsb-034",
+      "q": "What is the name of the book where a girl gets a cursed wish?",
+      "choices": [
+        "The Wish",
+        "Wishful Thinking",
+        "Three Wishes",
+        "Be Careful What You Wish For"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gsb-035",
+      "q": "What is the name of the book where a boy finds a dog collar that changes him?",
+      "choices": [
+        "My Hairiest Adventure",
+        "Werewolf Skin",
+        "The Barking Ghost",
+        "Dog Days"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gsb-036",
+      "q": "What is the name of the book where kids call all creeps?",
+      "choices": [
+        "The Creeps",
+        "Calling All Creeps!",
+        "Creep Call",
+        "Night of the Creeps"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gsb-037",
+      "q": "What is the name of the book where a boy and chick get mixed up?",
+      "choices": [
+        "Chicken Chicken",
+        "Cluck Cluck",
+        "Fowl Play",
+        "The Chicken"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gsb-038",
+      "q": "What is Goosebumps known for?",
+      "choices": [
+        "Romance novels",
+        "Sports stories",
+        "Space operas",
+        "Kid-friendly scares with twist endings"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gsb-039",
+      "q": "What is the name of the book where a girl becomes a mummy's helper?",
+      "choices": [
+        "Tomb of Terror",
+        "The Mummy's Curse",
+        "Return of the Mummy",
+        "Mummy Dearest"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gsb-040",
+      "q": "What is the name of the book where a girl finds a weird camera?",
+      "choices": [
+        "Click",
+        "Say Cheese and Die!",
+        "Flash",
+        "Picture Perfect"
+      ],
+      "correct": 3
     }
   ]
 }
