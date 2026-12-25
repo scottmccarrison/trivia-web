@@ -4,278 +4,443 @@
   "questions": [
     {
       "id": "hgd-001",
-      "q": "Who is the main heroine from District 12?",
+      "q": "What is the name of Katniss Everdeen's home district?",
       "choices": [
-        "Katniss Everdeen",
-        "Peeta Mellark",
-        "Gale Hawthorne",
-        "Effie Trinket"
+        "District 12",
+        "District 1",
+        "District 4",
+        "District 13"
       ],
       "correct": 0
     },
     {
       "id": "hgd-002",
-      "q": "What is the name of the televised survival event?",
+      "q": "Who volunteers to take her sister's place at the reaping?",
       "choices": [
-        "The Bake Off",
-        "The Hunger Games",
-        "The Race",
-        "The Quiz"
+        "Peeta Mellark",
+        "Madge Undersee",
+        "Gale Hawthorne",
+        "Katniss Everdeen"
       ],
       "correct": 1
     },
     {
       "id": "hgd-003",
-      "q": "Who is Katniss's friend / baker from District 12?",
+      "q": "What is Katniss's little sister's first name?",
       "choices": [
-        "Gale",
-        "Haymitch",
-        "Peeta Mellark",
-        "Cinna"
+        "Pansy",
+        "Pearl",
+        "Primrose",
+        "Posy"
       ],
       "correct": 2
     },
     {
       "id": "hgd-004",
-      "q": "What is the capital city?",
+      "q": "What is the name of the televised survival event?",
       "choices": [
-        "Hogwarts",
-        "Narnia",
-        "Pawnee",
-        "The Capitol"
+        "The Training",
+        "The Hunger Games",
+        "The Quarter Quell",
+        "The Reaping"
       ],
       "correct": 3
     },
     {
       "id": "hgd-005",
-      "q": "What is one theme?",
+      "q": "Who is the baker's son and Katniss's fellow tribute?",
       "choices": [
-        "Courage and standing up to unfair power",
-        "Cooking",
-        "Farming",
-        "Taxes"
+        "Peeta Mellark",
+        "Gale Hawthorne",
+        "Haymitch Abernathy",
+        "Finnick Odair"
       ],
       "correct": 0
     },
     {
       "id": "hgd-006",
-      "q": "Would this work for older kids / teens?",
+      "q": "What is the capital city of Panem called?",
       "choices": [
-        "For toddlers",
-        "Yes for 10+ with care",
-        "Only silence",
-        "Only war"
+        "The Arena",
+        "The Hob",
+        "District 1",
+        "The Capitol"
       ],
       "correct": 1
     },
     {
       "id": "hgd-007",
-      "q": "What is Katniss's signature skill?",
+      "q": "What weapon is Katniss best with?",
       "choices": [
-        "Cooking",
-        "Singing only",
-        "Archery",
-        "Dancing"
+        "An axe",
+        "A slingshot",
+        "A bow and arrow",
+        "A spear"
       ],
       "correct": 2
     },
     {
       "id": "hgd-008",
-      "q": "What is one of the good messages?",
+      "q": "Who is Katniss's stylist in the first book?",
       "choices": [
-        "Be mean",
-        "Quit early",
-        "Ignore friends",
-        "Protect people you love / question injustice"
+        "Venelia",
+        "Cinna",
+        "Portia",
+        "Flavius"
       ],
       "correct": 3
     },
     {
       "id": "hgd-009",
-      "q": "Who is the stylist who helps Katniss?",
+      "q": "Who is Katniss's hunting partner back home?",
       "choices": [
-        "Cinna",
-        "Haymitch",
-        "Effie",
-        "President Snow"
+        "Gale Hawthorne",
+        "Peeta Mellark",
+        "Thresh",
+        "Cato"
       ],
       "correct": 0
     },
     {
       "id": "hgd-010",
-      "q": "Would this be good for YA trivia?",
+      "q": "What bird becomes the symbol of the rebellion?",
       "choices": [
-        "No",
-        "Yes",
-        "Only babies",
-        "Only silence"
+        "A jabberjay",
+        "A crow",
+        "An eagle",
+        "A mockingjay"
       ],
       "correct": 1
     },
     {
       "id": "hgd-011",
-      "q": "What is one of the arena dangers?",
+      "q": "What are the genetically engineered wasps called?",
       "choices": [
-        "Only cooking",
-        "Only laundry",
-        "Other tributes / environment traps",
-        "Only traffic"
+        "Nightlock wasps",
+        "Capitol hornets",
+        "Tracker jackers",
+        "Fire wasps"
       ],
       "correct": 2
     },
     {
       "id": "hgd-012",
-      "q": "What is one of the famous symbol ideas?",
+      "q": "Who is the mentor assigned to District 12?",
       "choices": [
-        "The eagle",
-        "The shark",
-        "The train",
-        "The mockingjay"
+        "Coriolanus Snow",
+        "Haymitch Abernathy",
+        "Caesar Flickerman",
+        "Seneca Crane"
       ],
       "correct": 3
     },
     {
       "id": "hgd-013",
-      "q": "Would parents approve for middle schoolers?",
+      "q": "How many tributes enter each Hunger Games?",
       "choices": [
-        "Many do with discussion",
-        "Never",
-        "Only babies",
-        "Only silence"
+        "24",
+        "12",
+        "20",
+        "32"
       ],
       "correct": 0
     },
     {
       "id": "hgd-014",
-      "q": "What is one of the book strengths?",
+      "q": "Who is the famous TV interviewer of the tributes?",
       "choices": [
-        "Gore only",
-        "Strong heroine and moral choices",
-        "Silence",
-        "Taxes"
+        "Claudius Templesmith",
+        "Seneca Crane",
+        "Plutarch Heavensbee",
+        "Caesar Flickerman"
       ],
       "correct": 1
     },
     {
       "id": "hgd-015",
-      "q": "Would this fit Book Worlds?",
+      "q": "What does the three-fingered salute mean in District 12?",
       "choices": [
-        "No",
-        "Only silence",
-        "Yes",
-        "Only war"
+        "A Capitol greeting",
+        "A warning about Snow",
+        "Love, admiration, and goodbye",
+        "A call to battle"
       ],
       "correct": 2
     },
     {
       "id": "hgd-016",
-      "q": "Who is Gale?",
+      "q": "What is the poorest neighborhood of District 12 called?",
       "choices": [
-        "A coach",
-        "A pilot",
-        "A chef",
-        "Katniss's hunting friend"
+        "The Meadow",
+        "The Seam",
+        "The Hob",
+        "The Victor's Village"
       ],
       "correct": 3
     },
     {
       "id": "hgd-017",
-      "q": "What is one of the Capitol vibes?",
+      "q": "Who gives Katniss the gold mockingjay pin?",
       "choices": [
-        "Fancy unfair government city",
-        "A farm",
-        "A fort",
-        "A mall"
+        "Madge Undersee",
+        "Cinna",
+        "Gale",
+        "Prim"
       ],
       "correct": 0
     },
     {
       "id": "hgd-018",
-      "q": "Would this work for a teens round?",
+      "q": "What is the name of the black market in District 12?",
       "choices": [
-        "No",
-        "Yes",
-        "Only silence",
-        "Only war"
+        "The Market",
+        "The Square",
+        "The Bakery",
+        "The Hob"
       ],
       "correct": 1
     },
     {
       "id": "hgd-019",
-      "q": "What is one of the best parts?",
+      "q": "What hidden skill helps Peeta survive the arena besides strength?",
       "choices": [
-        "Greed",
-        "Fear",
-        "Survival with heart",
-        "Meanness"
+        "Tracking",
+        "Climbing",
+        "Camouflage and painting",
+        "Sword fighting"
       ],
       "correct": 2
     },
     {
       "id": "hgd-020",
-      "q": "What is one of the famous titles?",
+      "q": "Who is the head game maker in the first book?",
       "choices": [
-        "Catching Fish",
-        "Catching Balls",
-        "Catching Cats",
-        "Catching Fire"
+        "Claudius Templesmith",
+        "Seneca Crane",
+        "Plutarch Heavensbee",
+        "Coriolanus Snow"
       ],
       "correct": 3
     },
     {
       "id": "hgd-021",
-      "q": "Would this be a strong YA category?",
+      "q": "What is the name of the girl from District 11 who befriends Katniss?",
       "choices": [
-        "Yes",
-        "No",
-        "Only silence",
-        "Only war"
+        "Rue",
+        "Foxface",
+        "Clove",
+        "Glimmer"
       ],
       "correct": 0
     },
     {
       "id": "hgd-022",
-      "q": "What is one of the famous book titles in the series?",
+      "q": "Who is the president of Panem?",
       "choices": [
-        "Mockingjay",
-        "Hunting Day",
-        "Cooking Fire",
-        "Last Race"
+        "Alma Coin",
+        "Seneca Crane",
+        "Plutarch Heavensbee",
+        "Coriolanus Snow"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "hgd-023",
-      "q": "What is one of the arena games vibe?",
+      "q": "What district is known for fishing and is a career district?",
       "choices": [
-        "Only sports",
-        "Only cooking",
-        "Designed deadly competition in a story",
-        "Only farming"
+        "District 11",
+        "District 12",
+        "District 4",
+        "District 2"
       ],
       "correct": 2
     },
     {
       "id": "hgd-024",
-      "q": "Would this be good for older kids who love the movies?",
+      "q": "What are tributes who train from childhood to win called?",
       "choices": [
-        "No",
-        "Only silence",
-        "Only war",
-        "Yes"
+        "Mentors",
+        "Careers",
+        "Volunteers",
+        "Victors"
       ],
       "correct": 3
     },
     {
       "id": "hgd-025",
-      "q": "What is one of the franchise strengths?",
+      "q": "What is the second book in the original trilogy?",
       "choices": [
-        "Drama and courage",
-        "Gore only",
-        "Silence",
-        "Taxes"
+        "Catching Fire",
+        "Mockingjay",
+        "The Ballad of Songbirds and Snakes",
+        "Sunrise on the Reaping"
       ],
       "correct": 0
+    },
+    {
+      "id": "hgd-026",
+      "q": "What is the last book in the original trilogy?",
+      "choices": [
+        "Catching Fire",
+        "The Hunger Games",
+        "The Ballad of Songbirds and Snakes",
+        "Mockingjay"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hgd-027",
+      "q": "What is the 75th Hunger Games also called?",
+      "choices": [
+        "The Dark Days",
+        "The Victory Tour",
+        "The Third Quarter Quell",
+        "The First Quarter Quell"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hgd-028",
+      "q": "Who plays Katniss in the movie series?",
+      "choices": [
+        "Saoirse Ronan",
+        "Jennifer Lawrence",
+        "Emma Watson",
+        "Shailene Woodley"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hgd-029",
+      "q": "What is Gale's last name?",
+      "choices": [
+        "Hawthorne",
+        "Mellark",
+        "Everdeen",
+        "Odair"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hgd-030",
+      "q": "Who is the charming victor from District 4?",
+      "choices": [
+        "Beetee",
+        "Gloss",
+        "Brutus",
+        "Finnick Odair"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hgd-031",
+      "q": "What song does Katniss sing for Rue as she dies?",
+      "choices": [
+        "Rue's Lullaby",
+        "The Valley Song",
+        "Deep in the Meadow",
+        "The Hanging Tree"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hgd-032",
+      "q": "Who leads the survivors in underground District 13?",
+      "choices": [
+        "Paylor",
+        "President Coin",
+        "President Snow",
+        "Plutarch Heavensbee"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hgd-033",
+      "q": "What is the name of the prequel novel about young Snow?",
+      "choices": [
+        "The Ballad of Songbirds and Snakes",
+        "Sunrise on the Reaping",
+        "Mockingjay",
+        "Catching Fire"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hgd-034",
+      "q": "What job did Katniss's father do before he died?",
+      "choices": [
+        "Baker",
+        "Peacekeeper",
+        "Mayor",
+        "Coal miner"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hgd-035",
+      "q": "What is the fancy ride into the Capitol called?",
+      "choices": [
+        "The reaping wagon",
+        "The tribute train",
+        "The chariot parade",
+        "The Victory Tour"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hgd-036",
+      "q": "Who wrote The Hunger Games?",
+      "choices": [
+        "J.K. Rowling",
+        "Suzanne Collins",
+        "Veronica Roth",
+        "Stephenie Meyer"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hgd-037",
+      "q": "What nation is the story set in?",
+      "choices": [
+        "Panem",
+        "Narnia",
+        "Erudite",
+        "Eldin"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hgd-038",
+      "q": "What event sends the two tributes from each district to the Capitol?",
+      "choices": [
+        "The Victory Tour",
+        "The training center",
+        "The parade",
+        "The reaping"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hgd-039",
+      "q": "What do Katniss and Peeta threaten so the Capitol cannot have a single winner?",
+      "choices": [
+        "To free the other tributes",
+        "To call in District 13",
+        "A double suicide with nightlock berries",
+        "To burn the arena"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hgd-040",
+      "q": "Who is the tough career tribute from District 2 that Katniss faces?",
+      "choices": [
+        "Marvel",
+        "Cato",
+        "Clove",
+        "Glimmer"
+      ],
+      "correct": 3
     }
   ]
 }

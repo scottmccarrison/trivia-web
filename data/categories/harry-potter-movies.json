@@ -4,12 +4,12 @@
   "questions": [
     {
       "id": "hpm-001",
-      "q": "What is the name of the wizard school?",
+      "q": "What is the name of the wizard school Harry attends?",
       "choices": [
         "Hogwarts",
-        "Ilvermorny",
         "Beauxbatons",
-        "Durmstrang"
+        "Durmstrang",
+        "Ilvermorny"
       ],
       "correct": 0
     },
@@ -18,264 +18,429 @@
       "q": "What house is Harry sorted into?",
       "choices": [
         "Slytherin",
-        "Gryffindor",
+        "Ravenclaw",
         "Hufflepuff",
-        "Ravenclaw"
+        "Gryffindor"
       ],
       "correct": 1
     },
     {
       "id": "hpm-003",
-      "q": "Who are Harry's two best friends?",
+      "q": "What are Harry's two best friends' names?",
       "choices": [
-        "Draco and Ron",
-        "Hermione and Draco",
+        "Fred and George",
+        "Hagrid and Luna",
         "Ron and Hermione",
-        "Neville and Luna"
+        "Draco and Neville"
       ],
       "correct": 2
     },
     {
       "id": "hpm-004",
-      "q": "What is the sport played on broomsticks?",
+      "q": "What sport is played on broomsticks?",
       "choices": [
-        "Basketball",
-        "Soccer",
-        "Baseball",
-        "Quidditch"
+        "Snitch Chase",
+        "Quidditch",
+        "Quadball",
+        "Bludgerball"
       ],
       "correct": 3
     },
     {
       "id": "hpm-005",
-      "q": "Who is the wise headmaster?",
+      "q": "Who is the wise headmaster of Hogwarts?",
       "choices": [
         "Albus Dumbledore",
         "Severus Snape",
         "Minerva McGonagall",
-        "Rubeus Hagrid"
+        "Remus Lupin"
       ],
       "correct": 0
     },
     {
       "id": "hpm-006",
-      "q": "What platform at the train station is famous?",
+      "q": "What platform at King's Cross is famous for the Hogwarts train?",
       "choices": [
-        "Platform 1",
-        "Platform 9¾",
+        "Platform 4",
         "Platform 7",
-        "Platform 12"
+        "Platform 11",
+        "Platform 9\u00be"
       ],
       "correct": 1
     },
     {
       "id": "hpm-007",
-      "q": "What is the three-headed dog's name?",
+      "q": "What is Harry's pet owl called?",
       "choices": [
-        "Fang",
-        "Crookshanks",
-        "Fluffy",
-        "Hedwig"
+        "Pigwidgeon",
+        "Fawkes",
+        "Hedwig",
+        "Errol"
       ],
       "correct": 2
     },
     {
       "id": "hpm-008",
-      "q": "Who is Harry's pet owl?",
+      "q": "What is the magical game ball that ends a Quidditch match called?",
       "choices": [
-        "Errol",
-        "Pigwidgeon",
-        "Crookshanks",
-        "Hedwig"
+        "The Golden Snidget",
+        "The Golden Snitch",
+        "The Bludger",
+        "The Quaffle"
       ],
       "correct": 3
     },
     {
       "id": "hpm-009",
-      "q": "What is the magical game ball called?",
+      "q": "Who is the dark wizard Harry must face?",
       "choices": [
-        "The Golden Snitch",
-        "The Bludger",
-        "The Quaffle only",
-        "The Nimbus"
+        "Voldemort",
+        "Grindelwald",
+        "Bellatrix",
+        "Draco Malfoy"
       ],
       "correct": 0
     },
     {
       "id": "hpm-010",
-      "q": "What is one theme?",
+      "q": "What is Hagrid's job at Hogwarts?",
       "choices": [
-        "War only",
-        "Love, courage, and choice",
-        "Taxes",
-        "Silence"
+        "Head of Slytherin",
+        "Potions master",
+        "Gamekeeper only, not keys",
+        "Keeper of Keys and Grounds"
       ],
       "correct": 1
     },
     {
       "id": "hpm-011",
-      "q": "Would this work for family trivia?",
+      "q": "Which house values hard work and loyalty?",
       "choices": [
-        "No",
-        "Only adults",
-        "Yes, huge for kids and families",
-        "Only silence"
+        "Ravenclaw",
+        "Slytherin",
+        "Hufflepuff",
+        "Gryffindor"
       ],
       "correct": 2
     },
     {
       "id": "hpm-012",
-      "q": "What is the dark wizard's name?",
+      "q": "Who are the red-haired Weasley twins famous for jokes?",
       "choices": [
-        "Grindelwald only",
-        "Snape",
-        "Draco",
-        "Voldemort"
+        "Ginny and Molly",
+        "Fred and George",
+        "Bill and Charlie",
+        "Percy and Ron"
       ],
       "correct": 3
     },
     {
       "id": "hpm-013",
-      "q": "What is Hagrid's role?",
+      "q": "What cloak lets Harry move around unseen?",
       "choices": [
-        "Keeper of Keys and Grounds / friend",
-        "Headmaster",
-        "Potions master",
-        "Quidditch coach"
+        "The Invisibility Cloak",
+        "The Cloak of Shadows",
+        "The Sorting Cloak",
+        "The Death Cloak"
       ],
       "correct": 0
     },
     {
       "id": "hpm-014",
-      "q": "What is one of the four houses?",
+      "q": "Who is the Potions master who seems to hate Harry?",
       "choices": [
-        "Platypus",
-        "Hufflepuff",
-        "Thunder",
-        "Shadow"
+        "Horace Slughorn",
+        "Filius Flitwick",
+        "Remus Lupin",
+        "Severus Snape"
       ],
       "correct": 1
     },
     {
       "id": "hpm-015",
-      "q": "Would this be good for a kids movie round?",
+      "q": "What is the three-headed dog's name?",
       "choices": [
-        "No",
-        "Only silence",
-        "Yes",
-        "Only war"
+        "Norbert",
+        "Buckbeak",
+        "Fluffy",
+        "Fang"
       ],
       "correct": 2
     },
     {
       "id": "hpm-016",
-      "q": "What is the Weasley family known for?",
+      "q": "What is the name of the dark object that is one of the Deathly Hallows?",
       "choices": [
-        "Blond hair",
-        "Green hair",
-        "Blue hair",
-        "Red hair and big warm family"
+        "The Horcrux Diary",
+        "The Elder Wand",
+        "The Philosopher's Stone",
+        "The Time-Turner"
       ],
       "correct": 3
     },
     {
       "id": "hpm-017",
-      "q": "What is one of the good messages?",
+      "q": "What sweet drink does Hagrid offer Harry when they first meet?",
       "choices": [
-        "It is our choices who we are",
-        "Be mean",
-        "Quit early",
-        "Ignore friends"
+        "Tea",
+        "Butterbeer",
+        "Pumpkin juice",
+        "Firewhisky"
       ],
       "correct": 0
     },
     {
       "id": "hpm-018",
-      "q": "What is one of the magical objects?",
+      "q": "What is the name of the bank run by goblins?",
       "choices": [
-        "A frying pan",
-        "The Invisibility Cloak",
-        "A bat",
-        "A shoe"
+        "Diagon Exchange",
+        "Goblin Trust",
+        "Ironbark Bank",
+        "Gringotts"
       ],
       "correct": 1
     },
     {
       "id": "hpm-019",
-      "q": "Would parents love this too?",
+      "q": "What is the street of shops wizards visit before school?",
       "choices": [
-        "No",
-        "Only kids",
-        "Yes",
-        "Only silence"
+        "Knockturn Row",
+        "Hogsmeade High Street",
+        "Diagon Alley",
+        "Nocturne Alley"
       ],
       "correct": 2
     },
     {
       "id": "hpm-020",
-      "q": "What is one of the castle vibes?",
+      "q": "What is the dark alley for dark arts called?",
       "choices": [
-        "A mall",
-        "A farm",
-        "A fort",
-        "Hogwarts moving staircases and ghosts"
+        "Slytherin Row",
+        "Knockturn Alley",
+        "Diagon Alley",
+        "Borgin Alley"
       ],
       "correct": 3
     },
     {
       "id": "hpm-021",
-      "q": "Would this be a strong movie category?",
+      "q": "Who teaches Care of Magical Creatures?",
       "choices": [
-        "Yes",
-        "No",
-        "Only silence",
-        "Only war"
+        "Hagrid",
+        "Professor Sprout",
+        "Professor Grubbly-Plank only",
+        "Professor Trelawney"
       ],
       "correct": 0
     },
     {
       "id": "hpm-022",
-      "q": "What is one of the best friendships?",
+      "q": "What is Harry's lightning-bolt scar a mark of?",
       "choices": [
-        "Only rivals",
-        "Harry, Ron, and Hermione",
-        "Only strangers",
-        "Only villains"
+        "His Quidditch injury",
+        "A birthmark from his parents",
+        "The Sorting Hat",
+        "Voldemort's curse / a piece of that night"
       ],
       "correct": 1
     },
     {
       "id": "hpm-023",
-      "q": "What is one of the famous titles?",
+      "q": "What is the name of the Weasley family home?",
       "choices": [
-        "The Soup Stone",
-        "The Rock Stone",
-        "The Sorcerer's Stone / The Philosopher's Stone",
-        "The Cake Stone"
+        "Grimmauld Place",
+        "The Rookery",
+        "The Burrow",
+        "Shell Cottage"
       ],
       "correct": 2
     },
     {
       "id": "hpm-024",
-      "q": "Would this work for mixed ages?",
+      "q": "What does the Marauder's Map show?",
       "choices": [
-        "No",
-        "Only silence",
-        "Only war",
-        "Yes"
+        "Only secret passages",
+        "Everyone's footsteps at Hogwarts",
+        "The future",
+        "The contents of Gringotts"
       ],
       "correct": 3
     },
     {
       "id": "hpm-025",
-      "q": "What is one of the best parts?",
+      "q": "Who gave Harry the Marauder's Map?",
       "choices": [
-        "Wonder and heroism",
-        "Gore",
-        "Silence",
-        "Taxes"
+        "Fred and George Weasley",
+        "Remus Lupin",
+        "Hermione",
+        "Dumbledore"
       ],
       "correct": 0
+    },
+    {
+      "id": "hpm-026",
+      "q": "What is the name of the house-elf who serves the Malfoys?",
+      "choices": [
+        "Kreacher",
+        "Winky",
+        "Hokey",
+        "Dobby"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hpm-027",
+      "q": "What is the magical newspaper Harry reads in the wizarding world?",
+      "choices": [
+        "The Hogwarts Herald",
+        "The Witch Weekly",
+        "The Daily Prophet",
+        "The Quibbler"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hpm-028",
+      "q": "What is Luna Lovegood's father's magazine called?",
+      "choices": [
+        "Transfiguration Today",
+        "The Quibbler",
+        "The Daily Prophet",
+        "Witch Weekly"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hpm-029",
+      "q": "What creature pulls the Hogwarts carriages (once Harry can see them)?",
+      "choices": [
+        "Thestrals",
+        "Hippogriffs",
+        "Unicorns",
+        "Winged horses"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hpm-030",
+      "q": "What is the name of the three-headed dog's trap door treasure in the first book?",
+      "choices": [
+        "A Horcrux",
+        "The Elder Wand",
+        "A Time-Turner",
+        "The Philosopher's Stone"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hpm-031",
+      "q": "What subject does Professor McGonagall teach?",
+      "choices": [
+        "Potions",
+        "Defense Against the Dark Arts",
+        "Transfiguration",
+        "Charms"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hpm-032",
+      "q": "What is the name of Harry's owl species type is snowy owl; what color is Hedwig?",
+      "choices": [
+        "Black",
+        "White",
+        "Brown",
+        "Gray"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hpm-033",
+      "q": "What is the name of the Potions book Harry uses with the scribbled notes?",
+      "choices": [
+        "The Half-Blood Prince's book",
+        "Snape's First Year Guide",
+        "The Standard Book of Spells",
+        "Advanced Potion-Making clean copy"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hpm-034",
+      "q": "Who is the Half-Blood Prince?",
+      "choices": [
+        "Tom Riddle",
+        "Harry Potter",
+        "Horace Slughorn",
+        "Severus Snape"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hpm-035",
+      "q": "What is the name of the vault key Harry needs at Gringotts?",
+      "choices": [
+        "A dragon scale",
+        "A letter from Dumbledore",
+        "A key from Hagrid / his parents' vault key",
+        "A password"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hpm-036",
+      "q": "What is the name of the gamekeeper's dog?",
+      "choices": [
+        "Buckbeak",
+        "Fang",
+        "Fluffy",
+        "Norbert"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hpm-037",
+      "q": "What does the Sorting Hat consider besides bravery and smarts?",
+      "choices": [
+        "Your choices and values",
+        "Your blood status only",
+        "Your broom skills",
+        "Your family's vault"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hpm-038",
+      "q": "What is the name of the dark wizard's followers?",
+      "choices": [
+        "The Order",
+        "The Knights of Walpurgis only",
+        "The Inquisitorial Squad",
+        "Death Eaters"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hpm-039",
+      "q": "What is the protective charm around Hogwarts called in later books?",
+      "choices": [
+        "The Trace",
+        "Priori Incantatem",
+        "The castle's protective enchantments / the Hogwarts shield",
+        "The Fidelius Charm"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hpm-040",
+      "q": "Who is Harry's godfather?",
+      "choices": [
+        "Rubeus Hagrid",
+        "Sirius Black",
+        "Remus Lupin",
+        "James Potter"
+      ],
+      "correct": 3
     }
   ]
 }
