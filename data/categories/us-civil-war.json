@@ -3,17 +3,6 @@
   "name": "US Civil War",
   "questions": [
     {
-      "id": "ucw-001",
-      "q": "Which Roman general crossed the Rubicon in 49 BC, starting a civil war?",
-      "choices": [
-        "Pompey",
-        "Marcus Antonius",
-        "Julius Caesar",
-        "Augustus"
-      ],
-      "correct": 2
-    },
-    {
       "id": "ucw-002",
       "q": "In what year did the American Civil War begin?",
       "choices": [
@@ -212,59 +201,92 @@
       "correct": 1
     },
     {
-      "id": "ucw-036",
-      "q": "Which Apollo mission was the last one in NASA's Apollo program?",
+      "id": "ucw-020",
+      "q": "What was the Confederate national flag nickname after the 'Stars and Bars' was replaced?",
       "choices": [
-        "Apollo 13",
-        "Apollo 11",
-        "Apollo 15",
-        "Apollo 17"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "ucw-037",
-      "q": "Which of the following battles is often considered as marking the beginning of the fall of the Western Roman Empire?",
-      "choices": [
-        "Battle of Adrianople",
-        "Battle of Thessalonica",
-        "Battle of Pollentia",
-        "Battle of Constantinople"
+        "Stainless Banner",
+        "Old Glory",
+        "Copperhead Flag",
+        "Green Mountain Flag"
       ],
       "correct": 0
     },
     {
-      "id": "ucw-038",
-      "q": "All of the following are names of the Seven Warring States EXCEPT:",
+      "id": "ucw-021",
+      "q": "Which battle, fought in July 1863 at the same time as Gettysburg, gave the Union control of the Mississippi?",
       "choices": [
-        "Zhao ()",
-        "Zhai ()",
-        "Qin ()",
-        "Qi ()"
+        "Antietam",
+        "Vicksburg",
+        "Shiloh",
+        "Fredericksburg"
       ],
       "correct": 1
     },
     {
-      "id": "ucw-039",
-      "q": "What year is considered to be the year that the British Empire ended?",
+      "id": "ucw-022",
+      "q": "Who was the Vice President of the Confederate States?",
       "choices": [
-        "1986",
-        "1981",
-        "1971",
-        "1997"
+        "John Breckinridge",
+        "Jefferson Davis",
+        "Alexander Stephens",
+        "Judah Benjamin"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ucw-023",
+      "q": "What was the name of the Union military strategy to blockade Southern ports?",
+      "choices": [
+        "Scott's Circle",
+        "Peninsula Plan",
+        "Sherman's March",
+        "Anaconda Plan"
       ],
       "correct": 3
     },
     {
-      "id": "ucw-040",
-      "q": "Which day did World War I begin?",
+      "id": "ucw-024",
+      "q": "Which amendment formally abolished slavery throughout the United States in 1865?",
       "choices": [
-        "January 28",
-        "July 28",
-        "June 28",
-        "April 28"
+        "13th Amendment",
+        "14th Amendment",
+        "15th Amendment",
+        "12th Amendment"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ucw-025",
+      "q": "What nickname was given to soldiers who fought for the Union?",
+      "choices": [
+        "Johnny Rebs",
+        "Billy Yanks",
+        "Blue Bellies only",
+        "Copperheads"
       ],
       "correct": 1
+    },
+    {
+      "id": "ucw-026",
+      "q": "Who succeeded Abraham Lincoln as president after his assassination?",
+      "choices": [
+        "William Seward",
+        "Ulysses Grant",
+        "Andrew Johnson",
+        "Horatio Seymour"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ucw-027",
+      "q": "In which state did the Battle of Chickamauga take place?",
+      "choices": [
+        "Pennsylvania",
+        "Virginia",
+        "Tennessee",
+        "Georgia"
+      ],
+      "correct": 3
     }
   ]
 }
