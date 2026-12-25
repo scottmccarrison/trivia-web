@@ -101,6 +101,37 @@ function clearResume(room) {
   }
 }
 
+/** room -> timeout id for delayed resume expiry after Leave */
+const resumeExpireTimers = new Map();
+
+/**
+ * Keep the resume token for a short grace window after Leave so the
+ * player can rejoin the same seat from the same tab.
+ * @param {string} room
+ * @param {number} ms
+ */
+function scheduleResumeExpire(room, ms = 120000) {
+  if (resumeExpireTimers.has(room)) {
+    clearTimeout(resumeExpireTimers.get(room));
+  }
+  resumeExpireTimers.set(
+    room,
+    setTimeout(() => {
+      resumeExpireTimers.delete(room);
+      clearResume(room);
+    }, ms),
+  );
+}
+
+/** Cancel a pending resume expiry (player rejoined). */
+function cancelResumeExpire(room) {
+  const t = resumeExpireTimers.get(room);
+  if (t) {
+    clearTimeout(t);
+    resumeExpireTimers.delete(room);
+  }
+}
+
 // ---------------------------------------------------------------------------
 // Ambient background (live under overlays)
 // ---------------------------------------------------------------------------
@@ -769,6 +800,7 @@ function joinRoom(code, opts = {}) {
   app.state.roomCode = room;
   // Pending join target for the shared nickname Continue handler.
   app.pendingJoin = { room };
+  cancelResumeExpire(room);
 
   const stored = cachedName(room);
   if (stored && opts.skipNickPrompt !== false) {
@@ -895,6 +927,14 @@ function wireChrome() {
  */
 function leaveRoom() {
   const room = app.state.roomCode;
+  if (
+    room &&
+    !window.confirm(
+      'Leave the room? You can rejoin this seat from this tab within 2 minutes.',
+    )
+  ) {
+    return;
+  }
   // Clear roomCode first so onClose does not toast "Reconnecting…".
   app.state.roomCode = '';
   setConnBadge(null);
@@ -904,7 +944,8 @@ function leaveRoom() {
   }
   game.stopTimer();
   funnel.stopTick();
-  if (room) clearResume(room);
+  // Grace: keep resumeToken for 2 minutes so Join + same code restores the seat.
+  if (room) scheduleResumeExpire(room, 120000);
   app.state.phase = 'home';
   app.state.isHost = false;
   app.state.roster = [];
