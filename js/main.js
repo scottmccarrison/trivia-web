@@ -20,6 +20,7 @@ import {
 } from './audio.js';
 import { FALLBACK_CATEGORIES } from './packs.js';
 import { urlPrefix as sharedUrlPrefix, sameId } from '../shared/util.js';
+import { REACTION_EMOJI } from '../shared/protocol.js';
 
 // ---------------------------------------------------------------------------
 // Overlay ids in DOM order
@@ -656,11 +657,13 @@ function handleMessage(data) {
 
     case 'scoreboard': {
       scoreboard.showScoreboard(data);
+      burstScorecardEmoji();
       break;
     }
 
     case 'game_over': {
       scoreboard.showFinal(data);
+      burstScorecardEmoji();
       // Confetti for anyone in top 3.
       const standings = data.finalStandings || [];
       const me = standings.find((e) => e.playerId === app.state.playerId);
@@ -869,13 +872,16 @@ function showWager(msg) {
 }
 
 /**
- * Float-up reaction bubble on the active overlay.
+ * Float-up reaction bubble + sticky feed on the active overlay.
+ * Reactions stay visible while answering (question feed) and on the scorecard.
  * @param {{name?: string, emoji: string}} msg
  */
 function spawnReaction(msg) {
   const emoji = String(msg?.emoji || '');
   if (!emoji) return;
-  const overlay = document.querySelector('.overlay:not([hidden]) .card, .overlay:not([hidden]) .game-panel');
+  const overlay = document.querySelector(
+    '.overlay:not([hidden]) .card, .overlay:not([hidden]) .game-panel',
+  );
   if (!overlay) return;
   const host = /** @type {HTMLElement} */ (overlay);
   if (getComputedStyle(host).position === 'static') host.style.position = 'relative';
@@ -884,17 +890,79 @@ function spawnReaction(msg) {
   span.className = 'react-float';
   span.textContent = emoji;
   if (msg?.name) span.title = msg.name;
-  span.style.left = `${20 + Math.random() * 60}%`;
-  span.style.bottom = '12%';
+  span.style.left = `${16 + Math.random() * 68}%`;
+  span.style.bottom = `${18 + Math.random() * 22}%`;
   host.appendChild(span);
-  // Cap live bubbles.
   const live = host.querySelectorAll('.react-float');
-  if (live.length > 12) live[0].remove();
-  setTimeout(() => span.remove(), 1600);
+  if (live.length > 16) live[0].remove();
+  // Longer so people see them mid-question.
+  setTimeout(() => span.remove(), 2800);
+
+  appendReactionFeed(emoji, msg?.name);
+}
+
+/** @type {{emoji:string,name?:string}[]} */
+const reactionFeed = [];
+
+/**
+ * Keep a short sticky trail so reactions persist during the question.
+ * @param {string} emoji
+ * @param {string} [name]
+ */
+function appendReactionFeed(emoji, name) {
+  reactionFeed.push({ emoji, name });
+  if (reactionFeed.length > 12) reactionFeed.shift();
+  paintReactionFeeds();
+}
+
+function paintReactionFeeds() {
+  document.querySelectorAll('[data-reaction-feed]').forEach((el) => {
+    el.innerHTML = '';
+    for (const r of reactionFeed) {
+      const s = document.createElement('span');
+      s.className = 'reaction-feed-item';
+      s.textContent = r.emoji;
+      if (r.name) s.title = r.name;
+      el.appendChild(s);
+    }
+  });
+}
+
+/** Decorative floaters on the scorecard (no protocol, just vibes). */
+function burstScorecardEmoji() {
+  const overlay = document.querySelector(
+    '#overlay-scoreboard .card, #overlay-final .card',
+  );
+  if (!overlay) return;
+  const host = /** @type {HTMLElement} */ (overlay);
+  if (getComputedStyle(host).position === 'static') host.style.position = 'relative';
+  const pool = REACTION_EMOJI.filter((e) => e !== '💀');
+  const n = 3 + Math.floor(Math.random() * 3);
+  for (let i = 0; i < n; i++) {
+    const span = document.createElement('span');
+    span.className = 'react-float react-float-decor';
+    span.textContent = pool[Math.floor(Math.random() * pool.length)];
+    span.style.left = `${10 + Math.random() * 80}%`;
+    span.style.bottom = `${20 + Math.random() * 50}%`;
+    host.appendChild(span);
+    setTimeout(() => span.remove(), 3200);
+  }
 }
 
 function wireReactionBars() {
   document.querySelectorAll('[data-react-bar]').forEach((bar) => {
+    if (bar.childElementCount === 0) {
+      for (const emoji of REACTION_EMOJI) {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'react-btn';
+        btn.dataset.emoji = emoji;
+        btn.textContent = emoji;
+        btn.title = `Send ${emoji}`;
+        bar.appendChild(btn);
+      }
+      bar.classList.add('is-scroll');
+    }
     bar.addEventListener('click', (ev) => {
       const t = /** @type {HTMLElement} */ (ev.target);
       const btn = t.closest('.react-btn');

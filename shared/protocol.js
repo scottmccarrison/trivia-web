@@ -109,7 +109,11 @@ export const QUESTION_COUNT_OPTIONS = [5, 10, 15];
 export const DEFAULT_QUESTION_COUNT = 10;
 /** Wager floor when a player has no score yet (keeps the final interesting). */
 export const WAGER_MIN_FLOOR = 500;
-export const REACTION_EMOJI = ['👍', '😂', '🔥', '😮', '🎉'];
+export const REACTION_EMOJI = [
+  '👍', '😂', '🔥', '😮', '🎉',
+  '😱', '🤯', '💀', '🙌', '😭',
+  '✨', '🎲', '👀', '🍕', '❤️', '🏆',
+];
 
 /** Max picks per funnel round (index 0 unused; round is 1-based). */
 export const FUNNEL_MAX_PICKS = [0, 3, 2, 1];
