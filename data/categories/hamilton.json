@@ -1,0 +1,526 @@
+{
+  "id": "hamilton",
+  "name": "Hamilton (Musical)",
+  "questions": [
+    {
+      "id": "ham-001",
+      "q": "Who wrote the music and lyrics for Hamilton?",
+      "choices": [
+        "Lin-Manuel Miranda",
+        "Andrew Lloyd Webber",
+        "Stephen Sondheim",
+        "Jonathan Larson"
+      ],
+      "correct": 0,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-002",
+      "q": "What historical figure is Hamilton about?",
+      "choices": [
+        "Thomas Jefferson",
+        "Alexander Hamilton",
+        "George Washington",
+        "Aaron Burr"
+      ],
+      "correct": 1,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-003",
+      "q": "What is the name of the opening number style that sets up the show?",
+      "choices": [
+        "My Shot",
+        "Wait for It",
+        "Alexander Hamilton (title number)",
+        "The Room Where It Happens"
+      ],
+      "correct": 2,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-004",
+      "q": "Who is Hamilton's main rival throughout the show?",
+      "choices": [
+        "Thomas Jefferson",
+        "King George III",
+        "John Laurens",
+        "Aaron Burr"
+      ],
+      "correct": 3,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-005",
+      "q": "What is Aaron Burr's famous refrain about acting?",
+      "choices": [
+        "Talk less, smile more / Wait for it",
+        "I am not throwing away my shot",
+        "The room where it happens",
+        "Guns and ships"
+      ],
+      "correct": 0,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-006",
+      "q": "What is Hamilton's big anthem about seizing opportunity?",
+      "choices": [
+        "Satisfied",
+        "My Shot",
+        "It's Quiet Uptown",
+        "Who Lives, Who Dies, Who Tells Your Story"
+      ],
+      "correct": 1,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-007",
+      "q": "Who is Hamilton's wife?",
+      "choices": [
+        "Angelica Schuyler",
+        "Peggy Schuyler",
+        "Eliza Hamilton (Schuyler)",
+        "Maria Reynolds"
+      ],
+      "correct": 2,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-008",
+      "q": "What are the names of the Schuyler sisters?",
+      "choices": [
+        "Martha, Abigail, and Dolley",
+        "Eliza, Peggy, and Martha",
+        "Angelica, Eliza, and Sally",
+        "Angelica, Eliza, and Peggy"
+      ],
+      "correct": 3,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-009",
+      "q": "What song introduces the Schuyler sisters in New York?",
+      "choices": [
+        "The Schuyler Sisters",
+        "Satisfied",
+        "A Winter's Ball",
+        "Take a Break"
+      ],
+      "correct": 0,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-010",
+      "q": "Who plays the humorous King George in the musical?",
+      "choices": [
+        "George Washington",
+        "King George III",
+        "Thomas Jefferson",
+        "Aaron Burr"
+      ],
+      "correct": 1,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-011",
+      "q": "What is King George's song about holding on to the colonies?",
+      "choices": [
+        "What Comes Next?",
+        "I Know Him",
+        "You'll Be Back",
+        "The Room Where It Happens"
+      ],
+      "correct": 2,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-012",
+      "q": "What war is a major setting for the first act?",
+      "choices": [
+        "The Civil War",
+        "World War I",
+        "The War of 1812",
+        "The American Revolution"
+      ],
+      "correct": 3,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-013",
+      "q": "Who is Hamilton's close friend and fellow soldier in the war?",
+      "choices": [
+        "John Laurens",
+        "Marquis de Lafayette",
+        "Hercules Mulligan",
+        "Thomas Jefferson"
+      ],
+      "correct": 0,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-014",
+      "q": "What French hero helps in the war and is Hamilton's friend?",
+      "choices": [
+        "Napoleon Bonaparte",
+        "Marquis de Lafayette",
+        "Louis XVI",
+        "Charlemagne"
+      ],
+      "correct": 1,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-015",
+      "q": "What is the name of the battle where Hamilton's friend Laurens is involved in war storylines?",
+      "choices": [
+        "Gettysburg",
+        "Bunker Hill only",
+        "Revolutionary War battles (Yorktown era)",
+        "Thermopylae"
+      ],
+      "correct": 2,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-016",
+      "q": "What song celebrates winning a decisive battle in the war?",
+      "choices": [
+        "My Shot",
+        "Cabinet Battle #1",
+        "Burn",
+        "Yorktown (The World Turned Upside Down)"
+      ],
+      "correct": 3,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-017",
+      "q": "Who becomes the first Secretary of the Treasury in the show?",
+      "choices": [
+        "Alexander Hamilton",
+        "Aaron Burr",
+        "Thomas Jefferson",
+        "James Madison"
+      ],
+      "correct": 0,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-018",
+      "q": "What is the rap-battle style cabinet argument called?",
+      "choices": [
+        "Senate Showdown",
+        "Cabinet Battle",
+        "Floor Fight",
+        "Debate Club"
+      ],
+      "correct": 1,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-019",
+      "q": "What musical style runs through much of Hamilton?",
+      "choices": [
+        "Only opera",
+        "Only country",
+        "Hip-hop, R&B, and show tunes",
+        "Only jazz"
+      ],
+      "correct": 2,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-020",
+      "q": "What is Eliza's heartbreaking song about letters and betrayal?",
+      "choices": [
+        "It's Quiet Uptown",
+        "That Would Be Enough",
+        "Who Lives, Who Dies, Who Tells Your Story",
+        "Burn"
+      ],
+      "correct": 3,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-021",
+      "q": "What is the tender song about grief and forgiveness after tragedy?",
+      "choices": [
+        "It's Quiet Uptown",
+        "My Shot",
+        "Guns and Ships",
+        "Non-Stop"
+      ],
+      "correct": 0,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-022",
+      "q": "What is the finale about legacy and storytelling?",
+      "choices": [
+        "Wait for It",
+        "Who Lives, Who Dies, Who Tells Your Story",
+        "The Room Where It Happens",
+        "You'll Be Back"
+      ],
+      "correct": 1,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-023",
+      "q": "Who shoots Alexander Hamilton in the famous duel?",
+      "choices": [
+        "Thomas Jefferson",
+        "James Madison",
+        "Aaron Burr",
+        "John Laurens"
+      ],
+      "correct": 2,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-024",
+      "q": "What is the name of Hamilton's son who is also in the story?",
+      "choices": [
+        "William Hamilton",
+        "Alexander Hamilton Jr.",
+        "George Hamilton",
+        "Philip Hamilton"
+      ],
+      "correct": 3,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-025",
+      "q": "What is the Reynolds Pamphlet story about in the show?",
+      "choices": [
+        "A scandal involving Maria Reynolds / personal letters",
+        "A bank crash",
+        "A war treaty",
+        "A real-estate deal"
+      ],
+      "correct": 0,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-026",
+      "q": "What song has the famous refrain I am not throwing away my shot?",
+      "choices": [
+        "Satisfied",
+        "My Shot",
+        "Non-Stop",
+        "Guns and Ships"
+      ],
+      "correct": 1,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-027",
+      "q": "What song has Helpless / romantic duet vibes with Eliza?",
+      "choices": [
+        "Satisfied",
+        "Burn",
+        "Helpless",
+        "Stay Alive"
+      ],
+      "correct": 2,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-028",
+      "q": "What song is Angelica's showstopper about love and sacrifice?",
+      "choices": [
+        "Helpless",
+        "Quiet Uptown",
+        "Take a Break",
+        "Satisfied"
+      ],
+      "correct": 3,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-029",
+      "q": "What is the show's big idea about history?",
+      "choices": [
+        "Who tells the story matters",
+        "Only money wins",
+        "Never compromise",
+        "Kings always win"
+      ],
+      "correct": 0,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-030",
+      "q": "Where does much of Hamilton's story start in America?",
+      "choices": [
+        "Boston",
+        "New York",
+        "Philadelphia",
+        "Richmond"
+      ],
+      "correct": 1,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-031",
+      "q": "What office does Hamilton never achieve but Burr seeks?",
+      "choices": [
+        "King",
+        "General of the Navy",
+        "President (Burr runs; Hamilton is statesman/Secretary)",
+        "Mayor of Boston"
+      ],
+      "correct": 2,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-032",
+      "q": "What is a famous Hamilton quote/vibe about writing?",
+      "choices": [
+        "Talk less",
+        "Wait for it",
+        "One last time",
+        "I write like I am running out of time"
+      ],
+      "correct": 3,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-033",
+      "q": "What is the show's mix of styles known for?",
+      "choices": [
+        "History told through hip-hop and theater",
+        "Silent film",
+        "Documentary only",
+        "Opera only"
+      ],
+      "correct": 0,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-034",
+      "q": "What song deals with Hamilton stepping away from politics?",
+      "choices": [
+        "My Shot",
+        "One Last Time",
+        "Cabinet Battle",
+        "Guns and Ships"
+      ],
+      "correct": 1,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-035",
+      "q": "Who succeeds Washington as president in history and the show's context?",
+      "choices": [
+        "Thomas Jefferson",
+        "Aaron Burr",
+        "John Adams",
+        "Alexander Hamilton"
+      ],
+      "correct": 2,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-036",
+      "q": "What is a duel in the musical about?",
+      "choices": [
+        "A dance battle",
+        "A horse race",
+        "A bake-off",
+        "An honor conflict with pistols"
+      ],
+      "correct": 3,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-037",
+      "q": "What is the famous last-line theme of the show?",
+      "choices": [
+        "Who lives, who dies, who tells your story",
+        "Talk less, smile more",
+        "Wait for it",
+        "The room where it happens"
+      ],
+      "correct": 0,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-038",
+      "q": "What Broadway milestone is Hamilton famous for?",
+      "choices": [
+        "First silent show",
+        "Massive hit / cultural phenomenon in the 2010s",
+        "Longest-running disaster epic",
+        "Only a jazz club piece"
+      ],
+      "correct": 1,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-039",
+      "q": "Would this work for family trivia?",
+      "choices": [
+        "No",
+        "Only silence",
+        "Yes for fans of the musical and history",
+        "Only war"
+      ],
+      "correct": 2,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    },
+    {
+      "id": "ham-040",
+      "q": "What is one reason Hamilton is great for trivia?",
+      "choices": [
+        "Gore",
+        "Silence",
+        "Taxes",
+        "Memorable songs and history mash-up"
+      ],
+      "correct": 3,
+      "confidence": "high",
+      "source": "musical canon / public performance"
+    }
+  ]
+}
