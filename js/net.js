@@ -123,8 +123,19 @@ export function createNet(opts) {
     }, 10000);
   }
 
+  function detachSocket() {
+    if (!ws) return;
+    try {
+      ws.close();
+    } catch {
+      /* ignore */
+    }
+    ws = null;
+  }
+
   function attach() {
     clearTimers();
+    detachSocket();
     try {
       ws = new WebSocket(buildWsUrl(roomCode));
     } catch (e) {
@@ -253,22 +264,37 @@ export function createNet(opts) {
   function onWake() {
     if (closedByUser) return;
     if (ws && ws.readyState === WebSocket.OPEN) return;
+    if (ws && ws.readyState === WebSocket.CONNECTING) return;
     if (reconnectTimer) {
       clearTimeout(reconnectTimer);
       reconnectTimer = null;
     }
-    reconnectAttempts = 0;
+    // Only reset the never-welcomed cap after a real session exists.
+    if (gotWelcome) reconnectAttempts = 0;
     attach();
   }
 
+  const onVisibility = () => {
+    if (typeof document !== 'undefined' && document.visibilityState === 'visible') {
+      onWake();
+    }
+  };
   if (typeof document !== 'undefined') {
-    document.addEventListener('visibilitychange', () => {
-      if (document.visibilityState === 'visible') onWake();
-    });
+    document.addEventListener('visibilitychange', onVisibility);
   }
   if (typeof window !== 'undefined') {
     window.addEventListener('online', onWake);
     window.addEventListener('focus', onWake);
+  }
+
+  function removeWakeListeners() {
+    if (typeof document !== 'undefined') {
+      document.removeEventListener('visibilitychange', onVisibility);
+    }
+    if (typeof window !== 'undefined') {
+      window.removeEventListener('online', onWake);
+      window.removeEventListener('focus', onWake);
+    }
   }
 
   attach();
@@ -384,6 +410,7 @@ export function createNet(opts) {
     close() {
       closedByUser = true;
       clearTimers();
+      removeWakeListeners();
       if (ws) {
         try {
           ws.close();
@@ -391,6 +418,7 @@ export function createNet(opts) {
           /* ignore */
         }
       }
+      ws = null;
     },
   };
 }

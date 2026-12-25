@@ -53,7 +53,8 @@ function normalizePicks(raw, maxPicks, isAllowed) {
     const ids = v
       .filter((x) => typeof x === 'string' && isAllowed(x))
       .slice(0, maxPicks);
-    if (ids.length) out[String(k)] = ids;
+    // Keep empty arrays too — they are an explicit "pass" lock.
+    out[String(k)] = ids;
   }
   return out;
 }
@@ -436,7 +437,7 @@ export class Room {
         if (player.id !== this.hostId) break;
         if (!this.throttleHost(player)) break;
         if (this.phase !== PHASE.FUNNEL || !this.funnel) break;
-        await this.advanceFunnel();
+        await this.advanceFunnel(ws, this.funnel.round);
         break;
       }
       case 'host_skip_funnel': {
@@ -665,7 +666,8 @@ export class Room {
       }
       case 'funnel_end': {
         if (this.phase === PHASE.FUNNEL) {
-          await this.advanceFunnel();
+          const expected = t.data && t.data.round != null ? t.data.round : null;
+          await this.advanceFunnel(null, expected);
         }
         break;
       }
@@ -1075,7 +1077,9 @@ export class Room {
     await this.state.storage.put('funnel', this.funnel);
     await this.setPhase(PHASE.FUNNEL);
     await this.cancelTimersOfType('funnel_end');
-    await this.scheduleTimer(this.funnel.endsAt, 'funnel_end');
+    await this.scheduleTimer(this.funnel.endsAt, 'funnel_end', {
+      round: this.funnel.round,
+    });
     this.broadcastFunnelState();
   }
 
@@ -1108,7 +1112,11 @@ export class Room {
     const player = this.players[playerId];
     if (!player) return;
     const now = Date.now();
-    if (now - (player.lastFunnelPickAt || 0) < TIMING.FUNNEL_PICK_RATE_LIMIT_MS) return;
+    if (now - (player.lastFunnelPickAt || 0) < TIMING.FUNNEL_PICK_RATE_LIMIT_MS) {
+      // Resync so optimistic client state cannot drift.
+      this.broadcastFunnelState();
+      return;
+    }
     player.lastFunnelPickAt = now;
     const allowed = new Set(this.funnel.categoryIds);
     const max = this.funnel.maxPicks;
@@ -1134,7 +1142,7 @@ export class Room {
     await this.state.storage.put('funnel', this.funnel);
     this.broadcastFunnelState();
     if (this.allConnectedFunnelMaxed()) {
-      await this.advanceFunnel();
+      await this.advanceFunnel(ws, this.funnel.round);
     }
   }
 
@@ -1214,9 +1222,15 @@ export class Room {
    * Advance to the next funnel round, or resolve R3 into a game.
    * @param {WebSocket|null} [ws] for error reporting on pack failure
    */
-  async advanceFunnel(ws = null) {
+  /**
+   * Advance to the next funnel round, or resolve R3 into a game.
+   * @param {WebSocket|null} [ws] for error reporting on pack failure
+   * @param {number|null} [expectedRound] ignore if funnel already moved on
+   */
+  async advanceFunnel(ws = null, expectedRound = null) {
     if (!this.funnel || this.funnel.done || this.phase !== PHASE.FUNNEL) return;
     const f = this.funnel;
+    if (expectedRound != null && f.round !== expectedRound) return;
     await this.cancelTimersOfType('funnel_end');
 
     if (f.round === 1) {
@@ -1231,7 +1245,7 @@ export class Room {
       f.picks = {};
       f.endsAt = Date.now() + TIMING.FUNNEL_ROUND_MS;
       await this.state.storage.put('funnel', f);
-      await this.scheduleTimer(f.endsAt, 'funnel_end');
+      await this.scheduleTimer(f.endsAt, 'funnel_end', { round: f.round });
       this.broadcastFunnelState();
       return;
     }
@@ -1246,7 +1260,7 @@ export class Room {
       f.picks = {};
       f.endsAt = Date.now() + TIMING.FUNNEL_ROUND_MS;
       await this.state.storage.put('funnel', f);
-      await this.scheduleTimer(f.endsAt, 'funnel_end');
+      await this.scheduleTimer(f.endsAt, 'funnel_end', { round: f.round });
       this.broadcastFunnelState();
       return;
     }
@@ -1343,16 +1357,16 @@ export class Room {
     }
     let pool = [];
     const fetches = packIds.map(async (id) => {
+      /** @type {any[]} */
+      const out = [];
       try {
         const res = await this.env.ASSETS.fetch(
           new Request(`https://assets.trivia/data/categories/${id}.json`)
         );
-        if (!res.ok) return;
+        if (!res.ok) return out;
         const pack = await res.json();
         const list = Array.isArray(pack) ? pack : pack.questions || [];
         for (const q of list) {
-          // M: `correct` must be an integer 0..3 or the question is unanswerable
-          // after shuffle remap (order.indexOf → -1).
           if (
             q &&
             typeof q.q === 'string' &&
@@ -1362,14 +1376,46 @@ export class Room {
             q.correct >= 0 &&
             q.correct <= 3
           ) {
-            pool.push(q);
+            out.push(q);
           }
         }
       } catch {
         /* skip missing pack */
       }
+      return out;
     });
-    await Promise.all(fetches);
+    const chunks = await Promise.all(fetches);
+    // Deterministic order: packIds order, not fetch completion order.
+    for (const chunk of chunks) pool.push(...chunk);
+    if (!pool.length) {
+      // Resample the remaining packs before giving up on mixed.
+      const rest = shuffle(this.realCategoryIds(), rng).slice(0, 20);
+      const more = await Promise.all(
+        rest.map(async (id) => {
+          try {
+            const res = await this.env.ASSETS.fetch(
+              new Request(`https://assets.trivia/data/categories/${id}.json`)
+            );
+            if (!res.ok) return [];
+            const pack = await res.json();
+            const list = Array.isArray(pack) ? pack : pack.questions || [];
+            return list.filter(
+              (q) =>
+                q &&
+                typeof q.q === 'string' &&
+                Array.isArray(q.choices) &&
+                q.choices.length === 4 &&
+                Number.isInteger(q.correct) &&
+                q.correct >= 0 &&
+                q.correct <= 3,
+            );
+          } catch {
+            return [];
+          }
+        }),
+      );
+      pool = more.flat();
+    }
     if (!pool.length) return null;
 
     const picked = shuffle(pool, rng).slice(0, QUESTION_COUNT);
