@@ -1331,17 +1331,23 @@ export class Room {
    * Shuffles choice order once per question and remaps `correct`.
    */
   async loadQuestions(categoryId, seed) {
-    const packIds =
+    const rng = mulberry32(seed || 1);
+    let packIds =
       categoryId === 'mixed'
         ? this.realCategoryIds()
         : [categoryId];
+    if (categoryId === 'mixed') {
+      // Sample a handful of packs instead of fetching all 80+ sequentially
+      // (that stalls startGame / host_skip_funnel).
+      packIds = shuffle(packIds, rng).slice(0, 10);
+    }
     let pool = [];
-    for (const id of packIds) {
+    const fetches = packIds.map(async (id) => {
       try {
         const res = await this.env.ASSETS.fetch(
           new Request(`https://assets.trivia/data/categories/${id}.json`)
         );
-        if (!res.ok) continue;
+        if (!res.ok) return;
         const pack = await res.json();
         const list = Array.isArray(pack) ? pack : pack.questions || [];
         for (const q of list) {
@@ -1362,10 +1368,10 @@ export class Room {
       } catch {
         /* skip missing pack */
       }
-    }
+    });
+    await Promise.all(fetches);
     if (!pool.length) return null;
 
-    const rng = mulberry32(seed || 1);
     const picked = shuffle(pool, rng).slice(0, QUESTION_COUNT);
     return picked.map((raw, i) => {
       // One shuffle per question; remap correct into shuffled order.

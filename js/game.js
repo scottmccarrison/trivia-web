@@ -137,6 +137,8 @@ export function initGame(app) {
 
   /**
    * Drive the sticky timer bar from a server `endsAt` (epoch ms).
+   * Clamps to [0, totalMs] so a skewed local clock cannot make the bar
+   * jump past 100% or freeze at a huge remaining time.
    * @param {number} endsAt
    * @param {number} [totalMs] fallback span when endsAt is close
    */
@@ -144,9 +146,15 @@ export function initGame(app) {
     stopTimer();
     const end = Number(endsAt) || 0;
     const total = Math.max(1000, totalMs || Math.max(1000, end - Date.now()));
+    const clampLeft = () => {
+      let left = end - Date.now();
+      if (left > total) left = total;
+      if (left < 0) left = 0;
+      return left;
+    };
     const tick = () => {
-      const left = Math.max(0, end - Date.now());
-      const frac = Math.min(1, Math.max(0, left / total));
+      const left = clampLeft();
+      const frac = total > 0 ? Math.min(1, Math.max(0, left / total)) : 0;
       app.setTimerFraction(frac, left <= 0 ? 'Time!' : `${Math.ceil(left / 1000)}s`);
       const sec = Math.ceil(left / 1000);
       if (sec <= 5 && sec > 0 && sec !== lastTickSec) {
@@ -244,7 +252,7 @@ export function initGame(app) {
 
     app.showOverlay('question');
     paintLockedState();
-    startTimer(msg.endsAt);
+    startTimer(msg.endsAt, 20000);
   }
 
   /**
