@@ -4,7 +4,7 @@
  * `correct` / `correctIndex` except from `question_result`.
  */
 
-import { playSelect, playCorrect, playWrong, playCountdown, playTick } from './audio.js';
+import { playSelect, playCorrect, playWrong, playCountdown, playTick, buzz, pressFeedback } from './audio.js';
 
 const KEYS = ['A', 'B', 'C', 'D'];
 
@@ -85,6 +85,7 @@ export function initGame(app) {
       app.state.myChoiceIndex = index;
     }
     playSelect();
+    buzz([12, 30, 12]);
     app.net.sendSubmitAnswer(currentQuestion.questionId, index);
     paintLockedState();
     if (statusEl) statusEl.textContent = 'Locked in';
@@ -348,8 +349,13 @@ export function initGame(app) {
 
     // SFX — only when we actually chose (no wrong blip on unanswered resume).
     if (myChoice != null) {
-      if (myChoice === correctIndex) playCorrect();
-      else playWrong();
+      if (myChoice === correctIndex) {
+        playCorrect();
+        buzz([18, 40, 18]);
+      } else {
+        playWrong();
+        buzz([40, 50, 40]);
+      }
     }
 
     if (qid != null) {
