@@ -1,0 +1,281 @@
+{
+  "id": "moana",
+  "name": "Moana",
+  "questions": [
+    {
+      "id": "mna-001",
+      "q": "What ocean is Moana's home near?",
+      "choices": [
+        "The Pacific Ocean",
+        "The Arctic Ocean",
+        "The Dead Sea",
+        "The Black Sea"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mna-002",
+      "q": "What is Moana's island called?",
+      "choices": [
+        "Agrabah",
+        "Motunui",
+        "Arendelle",
+        "Neverland"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mna-003",
+      "q": "What is the name of the demigod she teams up with?",
+      "choices": [
+        "Tom",
+        "Heihei",
+        "Maui",
+        "Tamatoa"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mna-004",
+      "q": "What does Maui use as a weapon/tool?",
+      "choices": [
+        "A hammer",
+        "A bow",
+        "A paintbrush",
+        "A magical fish hook"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mna-005",
+      "q": "What is Moana's pet chicken named?",
+      "choices": [
+        "Heihei",
+        "Pua",
+        "Manu",
+        "Kala"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mna-006",
+      "q": "What kind of pet is Pua?",
+      "choices": [
+        "A dog",
+        "A pig",
+        "A cat",
+        "A horse"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mna-007",
+      "q": "What does Moana sail to save her island?",
+      "choices": [
+        "A train",
+        "A rocket",
+        "The ocean / wayfinding voyage",
+        "A horse"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mna-008",
+      "q": "What restores the heart of Te Fiti?",
+      "choices": [
+        "A magic hat",
+        "A golden apple",
+        "A red shoe",
+        "The heart stone returned"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mna-009",
+      "q": "What is Te Kā's connection to the story?",
+      "choices": [
+        "A lava / fiery antagonist tied to Te Fiti",
+        "A bakery",
+        "A school",
+        "A ship"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mna-010",
+      "q": "What do the people of Motunui love at the start?",
+      "choices": [
+        "Space travel",
+        "Their island life (and not voyaging at first)",
+        "City clubs",
+        "Skiing"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mna-011",
+      "q": "Who helps Moana learn wayfinding?",
+      "choices": [
+        "A robot",
+        "A dragon",
+        "Maui and her ancestors' voyaging spirit",
+        "A snowman"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mna-012",
+      "q": "What is a theme of Moana?",
+      "choices": [
+        "Winning a race",
+        "Fixing cars",
+        "Homework",
+        "Finding who you are and being brave"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mna-013",
+      "q": "What does Maui sing about?",
+      "choices": [
+        "You're Welcome",
+        "Let It Go",
+        "Just Keep Swimming",
+        "A Whole New World"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mna-014",
+      "q": "What is the ocean like toward Moana?",
+      "choices": [
+        "It is frozen",
+        "It seems alive / helps her",
+        "It is dry",
+        "It is invisible"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mna-015",
+      "q": "What is Moana's role in her village?",
+      "choices": [
+        "Jester",
+        "Cook only",
+        "Chief's daughter / future leader",
+        "Farmer only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mna-016",
+      "q": "What voyage tradition is important?",
+      "choices": [
+        "Train hopping",
+        "Desert caravans",
+        "Space jumping",
+        "Polynesian wayfinding / voyaging"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mna-017",
+      "q": "Who is Gramma Tala?",
+      "choices": [
+        "Moana's wise grandmother",
+        "A pet",
+        "A teacher at school",
+        "A pirate"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mna-018",
+      "q": "What does Moana want to do beyond the reef?",
+      "choices": [
+        "Stay inside forever",
+        "Sail / explore to save her home",
+        "Move to ice",
+        "Build a mall"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mna-019",
+      "q": "What is Te Fiti's connection?",
+      "choices": [
+        "A car",
+        "A phone",
+        "A life-giving island goddess / heart",
+        "A cake"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mna-020",
+      "q": "What animal often provides comic relief?",
+      "choices": [
+        "A shark",
+        "A bear",
+        "A wolf",
+        "Heihei the chicken"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mna-021",
+      "q": "What is Maui's famous line when he helps?",
+      "choices": [
+        "You're Welcome",
+        "Thank U Next",
+        "See ya",
+        "My bad"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mna-022",
+      "q": "What must Moana restore?",
+      "choices": [
+        "A toy",
+        "The heart of Te Fiti",
+        "A book",
+        "A shoe"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mna-023",
+      "q": "What culture inspires Moana's world?",
+      "choices": [
+        "Viking only",
+        "Cowboy",
+        "Polynesian Pacific Islander culture",
+        "Medieval knight"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mna-024",
+      "q": "What is a fun part of Moana for kids?",
+      "choices": [
+        "Scary monsters only",
+        "Homework",
+        "Taxes",
+        "Brave adventure and songs"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mna-025",
+      "q": "What does Moana learn about leadership?",
+      "choices": [
+        "To trust herself and her people",
+        "To hide",
+        "To cheat",
+        "To quit"
+      ],
+      "correct": 0
+    }
+  ]
+}

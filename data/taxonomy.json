@@ -86,6 +86,36 @@
       ]
     },
     {
+      "id": "tv-movies",
+      "name": "TV & Movies",
+      "packs": [
+        "the-office-us",
+        "bluey",
+        "gravity-falls",
+        "avatar-last-airbender",
+        "disney-classics",
+        "pixar",
+        "frozen",
+        "moana",
+        "encanto",
+        "toy-story"
+      ]
+    },
+    {
+      "id": "book-worlds",
+      "name": "Book Worlds",
+      "packs": [
+        "percy-jackson",
+        "warrior-cats",
+        "keepers-of-the-lost-city",
+        "wings-of-fire",
+        "caraval",
+        "diary-of-a-wimpy-kid",
+        "dog-man",
+        "land-of-stories"
+      ]
+    },
+    {
       "id": "sports",
       "name": "Sports",
       "packs": [

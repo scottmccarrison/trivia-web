@@ -1,0 +1,281 @@
+{
+  "id": "gravity-falls",
+  "name": "Gravity Falls",
+  "questions": [
+    {
+      "id": "grv-001",
+      "q": "What town is Gravity Falls set in?",
+      "choices": [
+        "Gravity Falls, Oregon",
+        "Springfield",
+        "Hill Valley",
+        "Bedrock"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "grv-002",
+      "q": "Who are the twin siblings?",
+      "choices": [
+        "Phineas and Ferb",
+        "Dipper and Mabel",
+        "Anna and Elsa",
+        "Sofia and Amber"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "grv-003",
+      "q": "What do Dipper and Mabel find?",
+      "choices": [
+        "A car",
+        "A treasure map of gold",
+        "A mystery journal",
+        "A pizza"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "grv-004",
+      "q": "What is Grunkle Stan's role?",
+      "choices": [
+        "A teacher",
+        "A pilot",
+        "A chef",
+        "Great-uncle / owner of the Mystery Shack"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "grv-005",
+      "q": "What is the Mystery Shack?",
+      "choices": [
+        "A tourist trap full of oddities",
+        "A school",
+        "A hospital",
+        "A stadium"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "grv-006",
+      "q": "What kind of show is Gravity Falls?",
+      "choices": [
+        "Cooking",
+        "Mystery/comedy adventure",
+        "Sports",
+        "News"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "grv-007",
+      "q": "What is one of Dipper's goals?",
+      "choices": [
+        "Win a race",
+        "Bake bread",
+        "Solve the town's mysteries",
+        "Build cars"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "grv-008",
+      "q": "What is Mabel known for?",
+      "choices": [
+        "Silence",
+        "Grouchiness",
+        "Laziness",
+        "Enthusiasm, glitter, and kindness"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "grv-009",
+      "q": "What is a common oddity theme?",
+      "choices": [
+        "Weird creatures and codes",
+        "Taxes",
+        "Traffic",
+        "Laundry"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "grv-010",
+      "q": "Who is a goofy friend/creature around?",
+      "choices": [
+        "A shark",
+        "Waddles the pig",
+        "A robot",
+        "A dragon"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "grv-011",
+      "q": "What is Soos's role?",
+      "choices": [
+        "Principal",
+        "Mayor",
+        "Handyman/friend at the Shack",
+        "Coach"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "grv-012",
+      "q": "What does Wendy work as in the show?",
+      "choices": [
+        "Doctor",
+        "Judge",
+        "Pilot",
+        "Cashier / teen friend"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "grv-013",
+      "q": "What is the journal for?",
+      "choices": [
+        "Recording supernatural secrets",
+        "Homework",
+        "Recipes only",
+        "Car logs"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "grv-014",
+      "q": "What is a fun element for kids?",
+      "choices": [
+        "Gore",
+        "Puzzles and weird humor",
+        "Romance",
+        "Taxes"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "grv-015",
+      "q": "What is Stan's business?",
+      "choices": [
+        "A bank",
+        "A farm",
+        "The Mystery Shack",
+        "A factory"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "grv-016",
+      "q": "What kind of codes appear?",
+      "choices": [
+        "Dress codes",
+        "Tax codes",
+        "Zip codes",
+        "Ciphers/codes to solve"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "grv-017",
+      "q": "What is one of the best themes?",
+      "choices": [
+        "Curiosity and sibling bonds",
+        "Cheating",
+        "Quitting",
+        "Greed"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "grv-018",
+      "q": "Where is Oregon?",
+      "choices": [
+        "In Australia",
+        "In the Pacific Northwest USA",
+        "In Egypt",
+        "In Mars"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "grv-019",
+      "q": "What do Dipper and Mabel learn?",
+      "choices": [
+        "To ignore everyone",
+        "To cheat",
+        "To trust each other",
+        "To hide"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "grv-020",
+      "q": "What is a nice summer vibe?",
+      "choices": [
+        "Winter school",
+        "Night shift",
+        "Snow days",
+        "Summer vacation adventures"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "grv-021",
+      "q": "What is a fun creature vibe?",
+      "choices": [
+        "Strange beings around the town",
+        "Boring office",
+        "Traffic",
+        "Laundry"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "grv-022",
+      "q": "What is one mystery type?",
+      "choices": [
+        "Math only",
+        "Hidden secrets in the woods/town",
+        "Cooking only",
+        "Sports only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "grv-023",
+      "q": "What does Grunkle Stan sell?",
+      "choices": [
+        "Cars",
+        "Houses",
+        "Odd souvenirs and attractions",
+        "Airplanes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "grv-024",
+      "q": "What would make Gravity Falls great for trivia?",
+      "choices": [
+        "It is obscure",
+        "It is adult",
+        "It is silent",
+        "Many memorable details"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "grv-025",
+      "q": "What is the tone?",
+      "choices": [
+        "Funny mystery for families",
+        "Scary horror",
+        "True crime",
+        "Documentary"
+      ],
+      "correct": 0
+    }
+  ]
+}

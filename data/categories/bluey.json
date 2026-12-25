@@ -1,0 +1,281 @@
+{
+  "id": "bluey",
+  "name": "Bluey",
+  "questions": [
+    {
+      "id": "blu-001",
+      "q": "What kind of animal is Bluey?",
+      "choices": [
+        "A Blue Heeler dog",
+        "A cat",
+        "A horse",
+        "A kangaroo"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "blu-002",
+      "q": "What country is Bluey from?",
+      "choices": [
+        "Canada",
+        "Australia",
+        "Ireland",
+        "Japan"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "blu-003",
+      "q": "Who is Bluey's younger sister?",
+      "choices": [
+        "Muffin",
+        "Coco",
+        "Bingo",
+        "Chloe"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "blu-004",
+      "q": "What are Bluey and Bingo's mom's name?",
+      "choices": [
+        "Stripe",
+        "Wendy",
+        "Aunt Trixie",
+        "Chilli"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "blu-005",
+      "q": "What is Bluey and Bingo's dad's name?",
+      "choices": [
+        "Bandit",
+        "Bandito",
+        "Bob",
+        "Jack"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "blu-006",
+      "q": "What game do the kids often invent at home?",
+      "choices": [
+        "Only video games",
+        "Imaginative pretend games",
+        "Only chores",
+        "Only homework"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "blu-007",
+      "q": "What is the show mostly about?",
+      "choices": [
+        "Car racing",
+        "Space wars",
+        "Family, play, and imagination",
+        "Cooking contests"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "blu-008",
+      "q": "What breed is Bandit often said to be?",
+      "choices": [
+        "Poodle",
+        "Beagle",
+        "Dalmatian",
+        "Blue Heeler"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "blu-009",
+      "q": "Where do Bluey and Bingo live?",
+      "choices": [
+        "Brisbane, Australia (their house/home)",
+        "Paris",
+        "New York",
+        "Cairo"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "blu-010",
+      "q": "What do the kids love to do with their parents?",
+      "choices": [
+        "Work at an office",
+        "Play games together",
+        "Fly planes",
+        "Farm cattle"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "blu-011",
+      "q": "What is Muffin's personality like?",
+      "choices": [
+        "She is silent",
+        "She is a teacher",
+        "She can be intense / little cousin energy",
+        "She is a robot"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "blu-012",
+      "q": "What is the name of Bluey's school/early learning place often shown?",
+      "choices": [
+        "A university",
+        "A hospital",
+        "A castle",
+        "Kindergarten / school with friends"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "blu-013",
+      "q": "What do the Heeler parents do when kids argue?",
+      "choices": [
+        "Help them learn and play kindly",
+        "Send them to the moon",
+        "Ignore them",
+        "Move houses daily"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "blu-014",
+      "q": "What is one of the best things about the show for kids?",
+      "choices": [
+        "Learning tax codes",
+        "Learning feelings and friendship through play",
+        "Learning to drive",
+        "Learning surgery"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "blu-015",
+      "q": "Who is Stripe?",
+      "choices": [
+        "A teacher",
+        "A dog catcher",
+        "Bandit's brother / uncle figure",
+        "A pilot"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "blu-016",
+      "q": "What do Bluey and Bingo often turn ordinary things into?",
+      "choices": [
+        "Homework",
+        "Bills",
+        "Taxes",
+        "Toys and adventures"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "blu-017",
+      "q": "What sound is famous from the show's music?",
+      "choices": [
+        "Playful xylophone/happy theme",
+        "Heavy metal",
+        "Opera",
+        "Silence"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "blu-018",
+      "q": "What do the kids learn in many episodes?",
+      "choices": [
+        "How to build rockets",
+        "How to be kind, fair, and brave",
+        "How to invest",
+        "How to cook steak"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "blu-019",
+      "q": "Who is Coco?",
+      "choices": [
+        "A robot",
+        "A teacher",
+        "A friend of Bluey",
+        "A chef"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "blu-020",
+      "q": "What do families watch the show to feel?",
+      "choices": [
+        "Fear",
+        "Gross-out",
+        "Silence",
+        "Warmth and fun"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "blu-021",
+      "q": "What is Bingo known for?",
+      "choices": [
+        "Being sweet and thoughtful",
+        "Being a car",
+        "Being a storm",
+        "Being a book"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "blu-022",
+      "q": "What are some games they play at home?",
+      "choices": [
+        "Only chess",
+        "Keepy uppy, hospital, shops (pretend)",
+        "Only cards",
+        "Only knitting"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "blu-023",
+      "q": "What is Bandit's job sometimes hinted at?",
+      "choices": [
+        "Fire plane pilot",
+        "Prince",
+        "Archaeologist (dad work in episodes)",
+        "Racer"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "blu-024",
+      "q": "What does Chilli show the kids often?",
+      "choices": [
+        "How to mow the lawn only",
+        "How to fix TVs",
+        "How to vote",
+        "Love and patience"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "blu-025",
+      "q": "Why is Bluey great for family play?",
+      "choices": [
+        "It inspires real-world play and kindness",
+        "It teaches secrets",
+        "It is scary",
+        "It is homework only"
+      ],
+      "correct": 0
+    }
+  ]
+}

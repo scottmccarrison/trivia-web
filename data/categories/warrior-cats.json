@@ -1,0 +1,281 @@
+{
+  "id": "warrior-cats",
+  "name": "Warrior Cats",
+  "questions": [
+    {
+      "id": "wrc-001",
+      "q": "What is the author name for the Warrior Cats series?",
+      "choices": [
+        "Erin Hunter",
+        "Tui T. Sutherland",
+        "Shannon Messenger",
+        "Jeff Kinney"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wrc-002",
+      "q": "What are the groups of wild cats called?",
+      "choices": [
+        "Packs",
+        "Clans",
+        "Prides",
+        "Tribes"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wrc-003",
+      "q": "What is the first book in the main series?",
+      "choices": [
+        "Fire and Ice",
+        "Forest of Secrets",
+        "Into the Wild",
+        "Rising Storm"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wrc-004",
+      "q": "What is the name of the forest territory where many early books take place?",
+      "choices": [
+        "The city of Twolegplace only",
+        "The mountains only",
+        "The ocean cliffs",
+        "The forest territories / lake is later"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wrc-005",
+      "q": "What is a young cat before becoming an apprentice called?",
+      "choices": [
+        "A kit",
+        "A kitten lord",
+        "A cub",
+        "A whelp"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wrc-006",
+      "q": "What is a cat training to be a warrior called?",
+      "choices": [
+        "A squire",
+        "An apprentice",
+        "A novice",
+        "A scout"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wrc-007",
+      "q": "What is the leader of a Clan called?",
+      "choices": [
+        "Alpha",
+        "Chief cat",
+        "Leader",
+        "King"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wrc-008",
+      "q": "What is the medicine cat's job?",
+      "choices": [
+        "Hunting only",
+        "Fighting only",
+        "Building dens",
+        "Healing and speaking with ancestors"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wrc-009",
+      "q": "What are the warrior ancestors / spirit cats called?",
+      "choices": [
+        "StarClan",
+        "The Dark Forest only",
+        "The Tribe",
+        "SkyClan spirits only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wrc-010",
+      "q": "What name ending do apprentices get when they become warriors?",
+      "choices": [
+        "-kit",
+        "-paw becomes a warrior name like Fireheart",
+        "-star only",
+        "-fur always"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wrc-011",
+      "q": "What two cats are central to the first book's forest adventure?",
+      "choices": [
+        "Scourge and Blood",
+        "Tigerstar and Bluestar only",
+        "Rusty/Fireheart and Graystripe",
+        "Bramblestar and Squirrelflight only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wrc-012",
+      "q": "What is Fireheart's original kitty name before Clan life?",
+      "choices": [
+        "Flame",
+        "Orange",
+        "Ember",
+        "Rusty"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wrc-013",
+      "q": "What color is Fireheart's fur?",
+      "choices": [
+        "Ginger/orange",
+        "Black",
+        "Gray",
+        "White"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wrc-014",
+      "q": "What is a Twoleg?",
+      "choices": [
+        "A dog",
+        "A human",
+        "A horse",
+        "A fox"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wrc-015",
+      "q": "What predator is often a danger in the forest besides other Clans?",
+      "choices": [
+        "Lions",
+        "Bears",
+        "Dogs and foxes",
+        "Sharks"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wrc-016",
+      "q": "What place do medicine cats visit to speak with StarClan?",
+      "choices": [
+        "The barn",
+        "The Twoleg nest",
+        "The quarry only",
+        "The Moonstone / Moonpool"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wrc-017",
+      "q": "How many original forest Clans are often featured?",
+      "choices": [
+        "Four",
+        "Two",
+        "Seven",
+        "One"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wrc-018",
+      "q": "What is the WindClan home terrain like in early books?",
+      "choices": [
+        "Deep swamp",
+        "Moorland / hills",
+        "Desert",
+        "Ice floes"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wrc-019",
+      "q": "What is RiverClan known for?",
+      "choices": [
+        "Desert hunting",
+        "Mountain climbing",
+        "Swimming and fish",
+        "City life"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wrc-020",
+      "q": "What is ShadowClan often associated with?",
+      "choices": [
+        "Bright beaches",
+        "Snow camps only",
+        "Farms only",
+        "Pine forest / darker reputation"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wrc-021",
+      "q": "What is a Gathering?",
+      "choices": [
+        "A peaceful meeting of the Clans",
+        "A battle",
+        "A hunt only",
+        "A Twoleg party"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wrc-022",
+      "q": "What happens when a Clan leader loses all nine lives?",
+      "choices": [
+        "They become a kit",
+        "They lose leadership / die",
+        "They join StarClan instantly as leader",
+        "They move to another Clan forever"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wrc-023",
+      "q": "What is a deputy?",
+      "choices": [
+        "A medicine cat helper",
+        "A kit mentor only",
+        "A warrior second-in-command who may become leader",
+        "A messenger bird"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wrc-024",
+      "q": "What is one of the special series that follows cats after the original forest arc?",
+      "choices": [
+        "Warrior Cats in Space",
+        "The Ocean Patrol",
+        "The Farm Cats",
+        "The New Prophecy / other arcs"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wrc-025",
+      "q": "What animal is Fireheart's sidekick Graystripe?",
+      "choices": [
+        "A cat (gray warrior)",
+        "A dog",
+        "A fox",
+        "A horse"
+      ],
+      "correct": 0
+    }
+  ]
+}

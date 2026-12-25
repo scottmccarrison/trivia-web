@@ -1,0 +1,281 @@
+{
+  "id": "caraval",
+  "name": "Caraval",
+  "questions": [
+    {
+      "id": "cvl-001",
+      "q": "Who wrote the Caraval series?",
+      "choices": [
+        "Stephanie Garber",
+        "Rick Riordan",
+        "Suzanne Collins",
+        "Erin Hunter"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cvl-002",
+      "q": "What is the name of the magical game/competition in the series?",
+      "choices": [
+        "The Hunger Games",
+        "Caraval",
+        "The Reaping",
+        "The Carnival of Masks"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cvl-003",
+      "q": "Who are the sisters at the heart of the story?",
+      "choices": [
+        "Katniss and Prim",
+        "Hazel and Annabeth",
+        "Scarlett and Tella",
+        "Elsa and Anna"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cvl-004",
+      "q": "What role does Legend play?",
+      "choices": [
+        "A librarian",
+        "A baker",
+        "A sailor",
+        "The master of Caraval"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cvl-005",
+      "q": "What is one rule contestants hear about Caraval?",
+      "choices": [
+        "It is only a game / not everything is real",
+        "Always bring a map",
+        "Never speak",
+        "Sleep outside"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cvl-006",
+      "q": "Where does Caraval often begin for the sisters?",
+      "choices": [
+        "A high school",
+        "A mysterious island / invitation setting",
+        "A farm",
+        "A space station"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cvl-007",
+      "q": "What skill does Scarlett care about at the start?",
+      "choices": [
+        "Sword fighting",
+        "Football",
+        "Letters / dressmaking and a quiet life",
+        "Race cars"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cvl-008",
+      "q": "What do players often search for during the game?",
+      "choices": [
+        "Gold coins only",
+        "Lost animals",
+        "Homework",
+        "Clues in a magical performance world"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cvl-009",
+      "q": "What color is strongly tied to the game's aesthetic?",
+      "choices": [
+        "Rich red / carnival colors",
+        "Neon green only",
+        "Gray only",
+        "Brown only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cvl-010",
+      "q": "What theme is central besides the game?",
+      "choices": [
+        "Space travel",
+        "Family (the sisters) and choice",
+        "Detective police work",
+        "Cooking shows"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cvl-011",
+      "q": "What kind of story is Caraval?",
+      "choices": [
+        "History textbook",
+        "Cooking memoir",
+        "Fantasy adventure",
+        "Sports biography"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cvl-012",
+      "q": "What do participants receive to join Caraval?",
+      "choices": [
+        "A lottery ticket",
+        "A job form",
+        "A school pass",
+        "An invitation"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cvl-013",
+      "q": "What happens to reality in Caraval?",
+      "choices": [
+        "It blurs with illusion",
+        "It freezes",
+        "It vanishes forever",
+        "It turns black and white"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cvl-014",
+      "q": "Who is a mysterious charming figure connected to the game?",
+      "choices": [
+        "A simple shopkeeper",
+        "Legend / other masked figures",
+        "A coach",
+        "A mayor"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cvl-015",
+      "q": "What is Tella's role relative to Scarlett?",
+      "choices": [
+        "Her teacher",
+        "Her grandmother",
+        "Her younger sister",
+        "Her cousin only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cvl-016",
+      "q": "What danger is warned about in the game?",
+      "choices": [
+        "Sunburn",
+        "Missing dinner",
+        "Homework",
+        "Forgetting it is a game / getting hurt by the magic"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cvl-017",
+      "q": "What is one thing players try to find as a prize/quest element?",
+      "choices": [
+        "A hidden truth / winning the game's end",
+        "A new car",
+        "A pet",
+        "A cookie"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cvl-018",
+      "q": "What genre audience is Caraval most popular with?",
+      "choices": [
+        "College textbooks",
+        "Young adult fantasy readers",
+        "Sports fans",
+        "History scholars"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cvl-019",
+      "q": "What do letters and communication mean to Scarlett early on?",
+      "choices": [
+        "She hates letters",
+        "She only texts",
+        "She writes to someone she cares about finding",
+        "She codes computers"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cvl-020",
+      "q": "What does the island / setting feel like?",
+      "choices": [
+        "A normal suburb",
+        "An ice cave",
+        "A desert gas station",
+        "A magical carnival city"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cvl-021",
+      "q": "What must characters question throughout the story?",
+      "choices": [
+        "What is real and what is trick",
+        "What to eat for breakfast",
+        "Who won a race",
+        "How to fix a car"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cvl-022",
+      "q": "Who organizes Caraval?",
+      "choices": [
+        "Poseidon",
+        "Legend",
+        "Zeus",
+        "Athena"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cvl-023",
+      "q": "What do the red dresses / costumes symbolize?",
+      "choices": [
+        "School uniforms",
+        "Beach clothes",
+        "Entering the game's world",
+        "Pajamas"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cvl-024",
+      "q": "How do the sisters show loyalty?",
+      "choices": [
+        "They ignore each other",
+        "They never meet",
+        "They fight over candy only",
+        "They try to protect each other"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cvl-025",
+      "q": "What is the tone of the book?",
+      "choices": [
+        "Romantic fantasy adventure kept as quest/story",
+        "True crime",
+        "Cooking guide",
+        "Sports rules"
+      ],
+      "correct": 0
+    }
+  ]
+}

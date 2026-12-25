@@ -1,0 +1,281 @@
+{
+  "id": "encanto",
+  "name": "Encanto",
+  "questions": [
+    {
+      "id": "enc-001",
+      "q": "What is the name of the magical family's home?",
+      "choices": [
+        "Casita",
+        "Narnia",
+        "Hogwarts",
+        "The Pearl"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "enc-002",
+      "q": "What family is Encanto about?",
+      "choices": [
+        "The Parrs",
+        "The Madrigal family",
+        "The Rivieras",
+        "The Flynns"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "enc-003",
+      "q": "What gift does Mirabel seem to have?",
+      "choices": [
+        "Super speed",
+        "Flying",
+        "None at first / she is special another way",
+        "Fire"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "enc-004",
+      "q": "What is the miracle connected to?",
+      "choices": [
+        "A ring",
+        "A car",
+        "A cake",
+        "A candle / the family magic"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "enc-005",
+      "q": "What powers does Luisa have?",
+      "choices": [
+        "Super strength",
+        "Invisibility",
+        "Flying",
+        "Fire"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "enc-006",
+      "q": "What power does Isabela often show?",
+      "choices": [
+        "Ice",
+        "Making flowers / plants",
+        "Thunder",
+        "Shapeshifting into animals"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "enc-007",
+      "q": "What is Abuela's role?",
+      "choices": [
+        "A dancer",
+        "A pilot",
+        "The family matriarch",
+        "A baker"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "enc-008",
+      "q": "What is the town near the family?",
+      "choices": [
+        "Radiator Springs",
+        "Arendelle",
+        "Corona",
+        "Encanto (the protected place)"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "enc-009",
+      "q": "What does Mirabel try to do?",
+      "choices": [
+        "Save the family magic",
+        "Win a race",
+        "Build a car",
+        "Leave forever"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "enc-010",
+      "q": "What instrument does Mirabel love?",
+      "choices": [
+        "Violin only",
+        "Arepa and family music / accordion vibes in songs",
+        "Trumpet",
+        "Harp"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "enc-011",
+      "q": "What song is about surface beauty pressure?",
+      "choices": [
+        "Let It Go",
+        "We Don't Talk About Bruno is different",
+        "What Else Can I Do?",
+        "You're Welcome"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "enc-012",
+      "q": "Which song says not to talk about Bruno?",
+      "choices": [
+        "Let It Go",
+        "Try Everything",
+        "How Far I'll Go",
+        "We Don't Talk About Bruno"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "enc-013",
+      "q": "Who is Bruno?",
+      "choices": [
+        "A uncle with visions",
+        "A chef",
+        "A dog",
+        "A coach"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "enc-014",
+      "q": "What is a theme of Encanto?",
+      "choices": [
+        "Space races",
+        "Family pressure and being enough",
+        "Car repair",
+        "Sports drafts"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "enc-015",
+      "q": "What can Dolores hear?",
+      "choices": [
+        "Colors",
+        "Nothing",
+        "Everything / super hearing",
+        "Only music"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "enc-016",
+      "q": "What is Camilo's gift?",
+      "choices": [
+        "Ice",
+        "Strength",
+        "Flowers",
+        "Shapeshifting"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "enc-017",
+      "q": "What happens when the magic fades?",
+      "choices": [
+        "The family must figure it out together",
+        "The house flies",
+        "Everyone sleeps",
+        "The town disappears"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "enc-018",
+      "q": "What is Mirabel's main job in the family early on?",
+      "choices": [
+        "Fighting dragons",
+        "Helping everyone / being caring",
+        "Piloting",
+        "Doctor only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "enc-019",
+      "q": "What do the magical gifts represent?",
+      "choices": [
+        "Money only",
+        "Sports",
+        "Family roles and expectations",
+        "Cars"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "enc-020",
+      "q": "What does the house do?",
+      "choices": [
+        "It is a boat",
+        "It is a school bus",
+        "It is a tent",
+        "It is alive and helps the family (Casita)"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "enc-021",
+      "q": "What is one of the best messages?",
+      "choices": [
+        "Every person matters even without a flashy gift",
+        "Cheating wins",
+        "Leave family",
+        "Ignore friends"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "enc-022",
+      "q": "What culture inspires Encanto?",
+      "choices": [
+        "Norwegian",
+        "Colombian culture",
+        "Kenyan",
+        "Japanese"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "enc-023",
+      "q": "What do the kids love about Encanto?",
+      "choices": [
+        "Gore",
+        "Silence",
+        "Songs, color, and family story",
+        "Homework"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "enc-024",
+      "q": "What is Pepa's gift?",
+      "choices": [
+        "Strength",
+        "Flowers",
+        "Shape shifting",
+        "Weather tied to emotions"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "enc-025",
+      "q": "What must Mirabel learn?",
+      "choices": [
+        "Her worth is not only a gift",
+        "To be invisible",
+        "To never help",
+        "To quit"
+      ],
+      "correct": 0
+    }
+  ]
+}

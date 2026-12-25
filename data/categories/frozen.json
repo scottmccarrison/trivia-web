@@ -1,0 +1,281 @@
+{
+  "id": "frozen",
+  "name": "Frozen",
+  "questions": [
+    {
+      "id": "frz-001",
+      "q": "Who is the queen with ice powers?",
+      "choices": [
+        "Elsa",
+        "Anna",
+        "Rapunzel",
+        "Aurora"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "frz-002",
+      "q": "What is Elsa's younger sister's name?",
+      "choices": [
+        "Elsa",
+        "Anna",
+        "Belle",
+        "Moana"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "frz-003",
+      "q": "What is the kingdom called?",
+      "choices": [
+        "Atlantis",
+        "Motunui",
+        "Arendelle",
+        "Corona"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "frz-004",
+      "q": "What is Anna's adventure goal early on?",
+      "choices": [
+        "To win a race",
+        "To bake a cake",
+        "To find a car",
+        "To bring Elsa back / find Elsa"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "frz-005",
+      "q": "What is Kristoff's job?",
+      "choices": [
+        "Ice harvester",
+        "Baker",
+        "Doctor",
+        "Pilot"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "frz-006",
+      "q": "What is the name of Kristoff's reindeer?",
+      "choices": [
+        "Olaf",
+        "Sven",
+        "Hans",
+        "Kai"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "frz-007",
+      "q": "Who is the happy snowman?",
+      "choices": [
+        "Sven",
+        "Hans",
+        "Olaf",
+        "Marshmallow"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "frz-008",
+      "q": "What does Olaf love?",
+      "choices": [
+        "Snowstorms",
+        "Silence",
+        "Math",
+        "Warm hugs / summer"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "frz-009",
+      "q": "What power does Elsa have?",
+      "choices": [
+        "Ice and snow magic",
+        "Fire magic",
+        "Flying",
+        "Invisibility"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "frz-010",
+      "q": "What song is Elsa famous for singing?",
+      "choices": [
+        "Just Keep Swimming",
+        "Let It Go",
+        "Hakuna Matata",
+        "How Far I'll Go"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "frz-011",
+      "q": "Who is the villain with a sneaky plan?",
+      "choices": [
+        "Kristoff",
+        "Olaf",
+        "Hans",
+        "Sven"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "frz-012",
+      "q": "What does Anna often show?",
+      "choices": [
+        "Greed",
+        "Laziness",
+        "Jealousy of snow",
+        "Loyalty and love for Elsa"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "frz-013",
+      "q": "What is the name of the snow monster Elsa creates?",
+      "choices": [
+        "Marshmallow",
+        "Frosty",
+        "Yeti",
+        "Glacier"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "frz-014",
+      "q": "What is the main sister theme?",
+      "choices": [
+        "Car racing",
+        "Family love and fear vs trust",
+        "Space war",
+        "Sports"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "frz-015",
+      "q": "What do the trolls help with?",
+      "choices": [
+        "Cooking",
+        "Farming",
+        "Magic / healing and advice",
+        "Building houses"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "frz-016",
+      "q": "What does Elsa build out of ice?",
+      "choices": [
+        "A sandcastle",
+        "A treehouse",
+        "A boat",
+        "A palace / ice structures"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "frz-017",
+      "q": "What season is dangerous in Arendelle's story?",
+      "choices": [
+        "A magical winter",
+        "Summer beach",
+        "Spring picnic",
+        "Fall festival"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "frz-018",
+      "q": "Who does Anna think she can marry quickly at first?",
+      "choices": [
+        "Kristoff",
+        "Hans",
+        "Olaf",
+        "Sven"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "frz-019",
+      "q": "What is Kristoff's relationship to Sven?",
+      "choices": [
+        "Enemy",
+        "Teacher",
+        "Best friend / reindeer companion",
+        "Boss"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "frz-020",
+      "q": "What does Elsa try to protect people from at first?",
+      "choices": [
+        "A dragon",
+        "A shark",
+        "A tornado",
+        "Her own powers"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "frz-021",
+      "q": "What is one of the film's big messages?",
+      "choices": [
+        "True love can be between sisters",
+        "Money is everything",
+        "Never help others",
+        "Always hide"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "frz-022",
+      "q": "What is the name of the second film?",
+      "choices": [
+        "Frozen Forever",
+        "Frozen II",
+        "Ice Cold",
+        "Snow Day"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "frz-023",
+      "q": "What does Olaf dream about?",
+      "choices": [
+        "School",
+        "Driving",
+        "Summer",
+        "Taxes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "frz-024",
+      "q": "Where do the sisters grow up?",
+      "choices": [
+        "Narnia",
+        "Oz",
+        "Camelot",
+        "Arendelle"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "frz-025",
+      "q": "What kind of adventure is Frozen?",
+      "choices": [
+        "Fantasy family adventure",
+        "Space documentary",
+        "Cooking show",
+        "Sports recap"
+      ],
+      "correct": 0
+    }
+  ]
+}
