@@ -11,13 +11,17 @@
 
 import {
   CATEGORY_IDS,
+  DEFAULT_QUESTION_COUNT,
   FUNNEL_MAX_PICKS,
   MAX_CLIENTS,
   MAX_SPECTATORS,
   MIXED_ID,
   PHASE,
   QUESTION_COUNT,
+  QUESTION_COUNT_OPTIONS,
+  REACTION_EMOJI,
   TIMING,
+  WAGER_MIN_FLOOR,
   loadCategoryIds,
 } from '../../shared/protocol.js';
 import { sanitizeNickname, sanitizeChoiceIndex } from './sanitize.js';
@@ -127,6 +131,8 @@ export class Room {
     this.players = null;
     this.resumeTokens = null;
     this.category = null;
+    /** Host-selected game length (5 | 10 | 15). */
+    this.questionCount = null;
     /** @type {object|null} 3-round category funnel state */
     this.funnel = null;
     this.game = null;
@@ -217,6 +223,7 @@ export class Room {
       await this.state.storage.put('players', {});
       await this.state.storage.put('resumeTokens', {});
       await this.state.storage.put('timers', []);
+      await this.state.storage.put('questionCount', DEFAULT_QUESTION_COUNT);
       this.code = code;
       this.phase = PHASE.LOBBY;
       this.nextId = 1;
@@ -224,6 +231,7 @@ export class Room {
       this.resumeTokens = {};
       this.inProgress = false;
       this.timers = [];
+      this.questionCount = DEFAULT_QUESTION_COUNT;
       await this.scheduleTimer(Date.now() + TIMING.IDLE_TTL_MS, 'idle');
       return new Response(JSON.stringify({ ok: true }), {
         headers: { 'content-type': 'application/json' },
@@ -415,6 +423,7 @@ export class Room {
         const locked =
           this.inProgress &&
           (this.phase === PHASE.COUNTDOWN ||
+            this.phase === PHASE.WAGER ||
             this.phase === PHASE.QUESTION ||
             this.phase === PHASE.REVEAL ||
             this.phase === PHASE.SCOREBOARD ||
@@ -442,6 +451,49 @@ export class Room {
           type: 'player_updated',
           player: this.publicPlayer(player),
         });
+        break;
+      }
+      case 'set_question_count': {
+        if (player.id !== this.hostId) break;
+        if (this.phase !== PHASE.LOBBY && this.phase !== PHASE.READY) break;
+        const n = Number(data.n);
+        if (!QUESTION_COUNT_OPTIONS.includes(n)) break;
+        this.questionCount = n;
+        await this.state.storage.put('questionCount', n);
+        this.broadcast({ type: 'question_count', n });
+        this.broadcastState();
+        break;
+      }
+      case 'reaction': {
+        const emoji = String(data.emoji || '');
+        if (!REACTION_EMOJI.includes(emoji)) break;
+        const now = Date.now();
+        if (now - (player.lastReactionAt || 0) < TIMING.REACTION_RATE_LIMIT_MS) break;
+        player.lastReactionAt = now;
+        this.broadcast({
+          type: 'reaction',
+          playerId: player.id,
+          name: player.name,
+          emoji,
+        });
+        break;
+      }
+      case 'submit_wager': {
+        await this.handleSubmitWager(ws, player, data);
+        break;
+      }
+      case 'host_wager_continue': {
+        if (player.id !== this.hostId) break;
+        if (!this.throttleHost(player, 'wager_continue')) break;
+        if (this.phase !== PHASE.WAGER) break;
+        await this.leaveWagerPhase();
+        break;
+      }
+      case 'host_rematch': {
+        if (player.id !== this.hostId) break;
+        if (this.phase !== PHASE.GAME_OVER) break;
+        if (!this.throttleHost(player, 'rematch')) break;
+        await this.rematch();
         break;
       }
       case 'host_pick_category': {
@@ -509,6 +561,8 @@ export class Room {
           await this.enterReveal();
         } else if (this.phase === PHASE.REVEAL) {
           await this.enterScoreboard();
+        } else if (this.phase === PHASE.WAGER) {
+          await this.leaveWagerPhase();
         } else if (this.phase === PHASE.SCOREBOARD) {
           await this.advanceAfterScoreboard();
         }
@@ -730,6 +784,12 @@ export class Room {
         }
         break;
       }
+      case 'wager_end': {
+        if (this.phase === PHASE.WAGER) {
+          await this.leaveWagerPhase();
+        }
+        break;
+      }
       default:
         break;
     }
@@ -757,6 +817,7 @@ export class Room {
     this.players = null;
     this.resumeTokens = null;
     this.category = null;
+    this.questionCount = null;
     this.funnel = null;
     this.game = null;
     this.questions = null;
@@ -783,6 +844,12 @@ export class Room {
       this.resumeTokens = (await this.state.storage.get('resumeTokens')) ?? {};
     }
     if (this.category === null) this.category = (await this.state.storage.get('category')) ?? null;
+    if (this.questionCount === null) {
+      const qc = await this.state.storage.get('questionCount');
+      this.questionCount = QUESTION_COUNT_OPTIONS.includes(qc)
+        ? qc
+        : DEFAULT_QUESTION_COUNT;
+    }
     if (this.funnel === null) {
       const raw = await this.state.storage.get('funnel');
       this.funnel = raw ? this.normalizeFunnel(raw) : null;
@@ -964,6 +1031,7 @@ export class Room {
         isSpectator: !!p.isSpectator,
       },
       inProgress: !!this.inProgress,
+      questionCount: this.effectiveQuestionCount(),
     };
     if (this.category) payload.category = this.category;
     this.applyPhaseSnapshot(payload, playerId);
@@ -987,6 +1055,12 @@ export class Room {
     if (this.phase === PHASE.COUNTDOWN && this.game) {
       payload.endsAt = this.game.countdownEndsAt;
       payload.questionCount = this.game.questionCount;
+    }
+    if (this.phase === PHASE.WAGER) {
+      payload.wager = {
+        endsAt: this.game ? this.game.wagerEndsAt || null : null,
+        maxWager: 500,
+      };
     }
     // C1: REVEAL must attach neither `question` nor `entries` to the
     // state/welcome snapshot. `question_result` (broadcast in enterReveal and
@@ -1040,6 +1114,21 @@ export class Room {
         send({ type: 'question_result', ...this.lastReveal });
       }
     }
+    if (this.phase === PHASE.WAGER) {
+      const wagers = (this.game && this.game.wagers) || {};
+      const myWager =
+        wagers[playerId] != null ? Number(wagers[playerId]) : null;
+      send({
+        type: 'wager_state',
+        endsAt: this.game ? this.game.wagerEndsAt || null : null,
+        maxWager: 500,
+        locked: Object.keys(wagers)
+          .map(Number)
+          .filter((id) => id !== playerId),
+        myWager,
+        done: false,
+      });
+    }
     if (this.phase === PHASE.SCOREBOARD) {
       send({
         type: 'scoreboard',
@@ -1075,6 +1164,7 @@ export class Room {
         phase: this.phase,
         roster: this.roster(),
         inProgress: !!this.inProgress,
+        questionCount: this.effectiveQuestionCount(),
       };
       if (this.category) snapshot.category = this.category;
       this.applyPhaseSnapshot(snapshot, m.playerId ?? null);
@@ -1564,7 +1654,7 @@ export class Room {
     }
     if (!pool.length) return null;
 
-    const picked = shuffle(pool, rng).slice(0, QUESTION_COUNT);
+    const picked = shuffle(pool, rng).slice(0, this.effectiveQuestionCount());
     return picked.map((raw, i) => {
       // One shuffle per question; remap correct into shuffled order.
       const order = shuffle([0, 1, 2, 3], rng);
@@ -1579,11 +1669,24 @@ export class Room {
     });
   }
 
+  /** @returns {number} questions per game (host setting, clamped to options) */
+  effectiveQuestionCount() {
+    return QUESTION_COUNT_OPTIONS.includes(this.questionCount)
+      ? this.questionCount
+      : DEFAULT_QUESTION_COUNT;
+  }
+
   async askQuestion() {
     if (!this.game || !this.questions) return;
     const nextIndex = this.game.questionIndex + 1;
     if (nextIndex >= this.questions.length) {
       await this.enterGameOver();
+      return;
+    }
+    // Safety: never open the last question without a wager pass.
+    const isLast = nextIndex === this.questions.length - 1;
+    if (isLast && !this.game.wagerResolved) {
+      await this.enterWager();
       return;
     }
     this.game.questionIndex = nextIndex;
@@ -1690,16 +1793,39 @@ export class Room {
       const choice = bucket[p.id];
       const streakBefore = p.streak || 0;
       const isSpectator = !!p.isSpectator;
+      const isLast =
+        this.game &&
+        this.questions &&
+        this.game.questionIndex === this.questions.length - 1;
+      const wagers = (this.game && this.game.wagers) || {};
+      const wager =
+        isLast && !isSpectator && wagers[p.id] != null
+          ? Number(wagers[p.id]) || 0
+          : 0;
       if (choice == null || choice !== q.correct) {
         // Spectators never score; still record right/wrong for the card.
-        pointsDelta[p.id] = 0;
-        if (!isSpectator) p.streak = 0;
-        results[p.id] = {
-          correct: false,
-          choiceIndex: choice == null ? null : Number(choice),
-          points: 0,
-          isSpectator,
-        };
+        if (isSpectator) {
+          pointsDelta[p.id] = 0;
+          results[p.id] = {
+            correct: false,
+            choiceIndex: choice == null ? null : Number(choice),
+            points: 0,
+            isSpectator,
+          };
+        } else {
+          // Final question: lose the stake (floored at 0).
+          const loss = wager;
+          p.score = Math.max(0, (p.score || 0) - loss);
+          p.streak = 0;
+          pointsDelta[p.id] = -loss;
+          results[p.id] = {
+            correct: false,
+            choiceIndex: choice == null ? null : Number(choice),
+            points: -loss,
+            isSpectator: false,
+            wager,
+          };
+        }
       } else {
         if (isSpectator) {
           // Private practice answer: no score, no streak.
@@ -1714,14 +1840,16 @@ export class Room {
           // Speed bonus uses remainingMs at submit time.
           const remainingMs = Math.max(0, p.lastAnswerRemainingMs || 0);
           const pts = scoreForAnswer(remainingMs, TIMING.QUESTION_MS, streakBefore);
-          pointsDelta[p.id] = pts;
-          p.score += pts;
+          const total = pts + wager;
+          pointsDelta[p.id] = total;
+          p.score += total;
           p.streak = streakBefore + 1;
           results[p.id] = {
             correct: true,
             choiceIndex: Number(choice),
-            points: pts,
+            points: total,
             isSpectator: false,
+            wager,
           };
         }
       }
@@ -1774,11 +1902,124 @@ export class Room {
       await this.enterGameOver();
       return;
     }
-    if (this.game.questionIndex + 1 >= this.questions.length) {
+    const nextIndex = this.game.questionIndex + 1;
+    if (nextIndex >= this.questions.length) {
       await this.enterGameOver();
-    } else {
-      await this.askQuestion();
+      return;
     }
+    // Final question: custom wager first (once per game).
+    const isLast = nextIndex === this.questions.length - 1;
+    if (isLast && !this.game.wagerResolved) {
+      await this.enterWager();
+      return;
+    }
+    await this.askQuestion();
+  }
+
+  /**
+   * Final-question wager phase. Each player locks 0..max(score, 500).
+   * Amounts stay private until reveal; only lock state is broadcast.
+   */
+  async enterWager() {
+    if (!this.game) return;
+    this.game.wagers = {};
+    this.game.wagerResolved = false;
+    this.game.wagerEndsAt = Date.now() + TIMING.WAGER_MS;
+    await this.state.storage.put('game', this.game);
+    await this.setPhase(PHASE.WAGER);
+    await this.broadcastWagerState();
+    await this.scheduleTimer(Date.now() + TIMING.WAGER_MS, 'wager_end');
+  }
+
+  broadcastWagerState() {
+    const wagers = (this.game && this.game.wagers) || {};
+    const locked = Object.keys(wagers).map(Number);
+    for (const ws of this.state.getWebSockets()) {
+      const m = ws.deserializeAttachment() || {};
+      const pid = m.playerId;
+      const me = pid != null ? this.players[pid] : null;
+      const myWager = pid != null && wagers[pid] != null ? Number(wagers[pid]) : null;
+      try {
+        ws.send(
+          JSON.stringify({
+            type: 'wager_state',
+            endsAt: this.game ? this.game.wagerEndsAt || null : null,
+            maxWager: me ? Math.max(me.score || 0, WAGER_MIN_FLOOR) : WAGER_MIN_FLOOR,
+            locked: locked.filter((id) => id !== pid),
+            myWager,
+            done: this.phase !== PHASE.WAGER,
+          }),
+        );
+      } catch {
+        /* ignore */
+      }
+    }
+  }
+
+  /**
+   * @param {WebSocket} ws
+   * @param {any} player
+   * @param {any} data
+   */
+  async handleSubmitWager(ws, player, data) {
+    if (this.phase !== PHASE.WAGER || !this.game) return;
+    if (player.isSpectator) return;
+    const now = Date.now();
+    if (now - (player.lastWagerAt || 0) < TIMING.ANSWER_RATE_LIMIT_MS) return;
+    player.lastWagerAt = now;
+    // Lock once per wager round.
+    if (this.game.wagers && this.game.wagers[player.id] != null) return;
+    const max = Math.max(player.score || 0, WAGER_MIN_FLOOR);
+    let amount = Math.floor(Number(data.amount));
+    if (!Number.isFinite(amount)) amount = 0;
+    amount = Math.max(0, Math.min(amount, max));
+    if (!this.game.wagers) this.game.wagers = {};
+    this.game.wagers[player.id] = amount;
+    await this.state.storage.put('game', this.game);
+    await this.persistPlayers();
+    this.broadcastWagerState();
+    if (this.allConnectedWagered()) {
+      await this.leaveWagerPhase();
+    }
+  }
+
+  allConnectedWagered() {
+    const wagers = (this.game && this.game.wagers) || {};
+    const connected = this.connectedActivePlayers();
+    if (!connected.length) return false;
+    return connected.every((p) => wagers[p.id] != null);
+  }
+
+  async leaveWagerPhase() {
+    if (this.phase !== PHASE.WAGER || !this.game) return;
+    await this.cancelTimersOfType('wager_end');
+    this.game.wagerResolved = true;
+    if (!this.game.wagers) this.game.wagers = {};
+    // Anyone who never locked gets 0.
+    for (const p of this.playerList()) {
+      if (p.isSpectator) continue;
+      if (this.game.wagers[p.id] == null) this.game.wagers[p.id] = 0;
+    }
+    this.game.wagerEndsAt = null;
+    await this.state.storage.put('game', this.game);
+    this.broadcastWagerState();
+    await this.askQuestion();
+  }
+
+  /**
+   * Rematch: new game, same category + questionCount + seats, no lobby/funnel.
+   */
+  async rematch() {
+    if (!this.category) {
+      // Should not happen; fall back to lobby rather than crash.
+      await this.resetToLobby();
+      return;
+    }
+    // Keep category + questionCount; clear funnel/wagers/last reveal.
+    await this.clearFunnel();
+    this.lastReveal = null;
+    await this.state.storage.put('lastReveal', null);
+    await this.startGame(null);
   }
 
   async enterGameOver() {

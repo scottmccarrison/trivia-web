@@ -15,16 +15,21 @@ export const C2S = {
   HELLO: 'hello',
   SET_NICKNAME: 'set_nickname',
   SET_READY: 'set_ready',
+  SET_QUESTION_COUNT: 'set_question_count',
   HOST_PICK_CATEGORY: 'host_pick_category',
   FUNNEL_PICK: 'funnel_pick',
   HOST_FUNNEL_CONTINUE: 'host_funnel_continue',
   HOST_SKIP_FUNNEL: 'host_skip_funnel',
   HOST_START_GAME: 'host_start_game',
   SUBMIT_ANSWER: 'submit_answer',
+  SUBMIT_WAGER: 'submit_wager',
+  HOST_WAGER_CONTINUE: 'host_wager_continue',
   HOST_SKIP_QUESTION: 'host_skip_question',
   HOST_KICK: 'host_kick',
   HOST_END_GAME: 'host_end_game',
   PLAY_AGAIN: 'play_again',
+  HOST_REMATCH: 'host_rematch',
+  REACTION: 'reaction',
   PING: 'ping',
 };
 
@@ -41,10 +46,13 @@ export const S2C = {
   FUNNEL_STATE: 'funnel_state',
   CATEGORY_SELECTED: 'category_selected',
   GAME_STARTED: 'game_started',
+  QUESTION_COUNT: 'question_count',
   QUESTION: 'question',
   ANSWER_LOCKED: 'answer_locked',
   QUESTION_RESULT: 'question_result',
   SCOREBOARD: 'scoreboard',
+  WAGER_STATE: 'wager_state',
+  REACTION: 'reaction',
   GAME_OVER: 'game_over',
   KICKED: 'kicked',
   ERROR: 'error',
@@ -60,6 +68,7 @@ export const PHASE = {
   FUNNEL: 'funnel',
   READY: 'ready',
   COUNTDOWN: 'countdown',
+  WAGER: 'wager',
   QUESTION: 'question',
   REVEAL: 'reveal',
   SCOREBOARD: 'scoreboard',
@@ -85,12 +94,20 @@ export const TIMING = {
   PING_INTERVAL_MS: 15000,
   PONG_TIMEOUT_MS: 10000,
   RECONNECT_MAX_DELAY_MS: 3000,
+  WAGER_MS: 30000,
+  REACTION_RATE_LIMIT_MS: 1500,
 };
 
 export const MAX_CLIENTS = 10;
 /** Extra spectator seats beyond the 10 player seats (20 sockets total). */
 export const MAX_SPECTATORS = 10;
 export const QUESTION_COUNT = 10;
+/** Host-selectable game length (questions per game). */
+export const QUESTION_COUNT_OPTIONS = [5, 10, 15];
+export const DEFAULT_QUESTION_COUNT = 10;
+/** Wager floor when a player has no score yet (keeps the final interesting). */
+export const WAGER_MIN_FLOOR = 500;
+export const REACTION_EMOJI = ['👍', '😂', '🔥', '😮', '🎉'];
 
 /** Max picks per funnel round (index 0 unused; round is 1-based). */
 export const FUNNEL_MAX_PICKS = [0, 3, 2, 1];

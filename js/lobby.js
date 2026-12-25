@@ -19,6 +19,11 @@ export function initLobby(app) {
   const btnStart = document.getElementById('btn-start-game');
   const btnForce = document.getElementById('btn-force-start');
   const btnCopy = document.getElementById('btn-copy-link');
+  const qcountRow = document.getElementById('qcount-row');
+  const qcountNote = document.getElementById('qcount-note');
+  const qcountBtns = /** @type {NodeListOf<HTMLButtonElement>} */ (
+    document.querySelectorAll('.qcount-btn')
+  );
 
   /**
    * Render the live roster with colors, host badge, ready checks, kick.
@@ -135,6 +140,19 @@ export function initLobby(app) {
       btnForce.classList.toggle('hidden', !isHost);
       btnForce.disabled = !isHost;
     }
+
+    // Game length: host can pick 5 / 10 / 15 before Start.
+    const n = Number(app.state.questionCount) || 10;
+    if (qcountRow) qcountRow.classList.remove('hidden');
+    if (qcountNote) {
+      qcountNote.textContent = isHost ? `${n} questions` : `${n} questions`;
+    }
+    for (const btn of qcountBtns) {
+      const val = Number(btn.dataset.n);
+      btn.classList.toggle('is-on', val === n);
+      btn.disabled = !isHost;
+      btn.classList.toggle('hidden', !isHost);
+    }
   }
 
   /** Full lobby re-render. */
@@ -182,6 +200,17 @@ export function initLobby(app) {
       } catch {
         prompt('Copy this link:', url);
       }
+    });
+  }
+
+  for (const btn of qcountBtns) {
+    btn.addEventListener('click', () => {
+      const n = Number(btn.dataset.n);
+      if (!app.state.isHost || !app.net) return;
+      pressFeedback();
+      app.net.sendSetQuestionCount(n);
+      if (app.state) app.state.questionCount = n;
+      refreshControls();
     });
   }
 

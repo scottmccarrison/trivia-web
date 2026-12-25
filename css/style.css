@@ -1554,3 +1554,120 @@ input#join-code {
     grid-template-columns: 1fr 1fr;
   }
 }
+
+/* ---------- game length + reactions + wager ---------- */
+
+.qcount-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+  flex-wrap: wrap;
+}
+
+.qcount-label {
+  font-size: 13px;
+  opacity: 0.75;
+}
+
+.qcount-options {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.qcount-btn {
+  min-width: 40px;
+  min-height: 36px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: #1a1a24;
+  color: #c8c8d4;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.qcount-btn.is-on {
+  background: #3b6dff;
+  border-color: transparent;
+  color: #fff;
+}
+
+.qcount-note {
+  font-size: 13px;
+  opacity: 0.7;
+  margin-left: auto;
+}
+
+.react-bar {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin: 10px 0 4px;
+}
+
+.react-btn {
+  min-width: 42px;
+  min-height: 40px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: #1a1a24;
+  cursor: pointer;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.react-btn:active {
+  transform: translateY(1px);
+}
+
+.react-float {
+  position: absolute;
+  font-size: 28px;
+  pointer-events: none;
+  z-index: 30;
+  animation: react-float 1.5s ease-out forwards;
+}
+
+@keyframes react-float {
+  0% {
+    opacity: 0;
+    transform: translateY(12px) scale(0.8);
+  }
+  15% {
+    opacity: 1;
+    transform: translateY(0) scale(1.05);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-90px) scale(1);
+  }
+}
+
+.wager-input {
+  width: 100%;
+  max-width: 220px;
+  margin: 12px auto;
+  display: block;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: #1a1a24;
+  color: #f0f0f5;
+  font-size: 22px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.wager-presets {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+/* Same box as funnel Next: only color flips when enabled. */
+.btn-primary:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
