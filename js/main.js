@@ -201,6 +201,8 @@ const app = {
     playerId: null,
     sessionId: null,
     isHost: false,
+    /** Server-authoritative current host player id. */
+    hostId: null,
     isSpectator: false,
     color: 0,
     roster: [],
@@ -229,16 +231,19 @@ const app = {
   },
 
   /**
-   * True when this client's roster seat is the host. Never trust a sticky
-   * boolean or another player's `isHost` field (participants used to inherit
-   * host controls that way).
+   * True when this client's seat is the room host.
+   * Authoritative source: `state.hostId` from the server. Roster `isHost` is a
+   * fallback only (and can go stale after a host transfer if only one
+   * player_updated fires).
    */
   isSelfHost() {
     const id = this.state.playerId;
     if (id == null) return false;
+    if (this.state.hostId != null) {
+      return sameId(id, this.state.hostId);
+    }
     const me = (this.state.roster || []).find((r) => r && sameId(r.id, id));
-    if (me && typeof me.isHost === 'boolean') return !!me.isHost;
-    return false;
+    return !!(me && me.isHost);
   },
 
   /**
@@ -358,6 +363,7 @@ function handleMessage(data) {
     case 'welcome': {
       app.state.sessionId = data.sessionId;
       app.state.playerId = data.playerId;
+      app.state.hostId = data.hostId != null ? data.hostId : null;
       app.state.isSpectator = !!data.isSpectator;
       if (typeof data.color !== 'undefined') app.state.color = data.color;
       app.state.phase = data.phase || 'lobby';
@@ -445,6 +451,7 @@ function handleMessage(data) {
           app.state.isSpectator = data.you.isSpectator;
         }
       }
+      if (data.hostId !== undefined) app.state.hostId = data.hostId;
       app.state.isHost = app.isSelfHost();
       if (data.category) app.state.selectedCategory = data.category;
       if (data.funnel) app.state.funnel = data.funnel;
@@ -1185,6 +1192,8 @@ function leaveRoom() {
   if (room) scheduleResumeExpire(room, 120000);
   app.state.phase = 'home';
   app.state.isHost = false;
+  app.state.hostId = null;
+  app.state.playerId = null;
   app.state.roster = [];
   app.state.funnel = null;
   app.state.myVote = null;

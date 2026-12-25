@@ -605,21 +605,19 @@ export class Room {
     });
 
     // Host transfer to next connected *player* by id order (never spectators).
-    if (this.hostId === playerId) {
+    if (this.hostId === playerId || sameId(this.hostId, playerId)) {
       const next = this.activePlayerList()
-        .filter((p) => p.connected && p.id !== playerId)
+        .filter((p) => p.connected && !sameId(p.id, playerId))
         .sort((a, b) => a.id - b.id)[0];
       if (next) {
         this.hostId = next.id;
         await this.state.storage.put('hostId', this.hostId);
-        this.broadcast({
-          type: 'player_updated',
-          player: this.publicPlayer(next),
-        });
       } else {
         this.hostId = null;
         await this.state.storage.put('hostId', null);
       }
+      // Full roster so every client drops stale isHost flags.
+      this.broadcastState();
     }
 
     // DISCONNECT_HOLD_MS slot hold, then purge.
@@ -901,9 +899,9 @@ export class Room {
       player.isSpectator = true;
       player.ready = false;
       // Host never sits as a spectator — transfer first.
-      if (this.hostId === player.id) {
+      if (this.hostId === player.id || sameId(this.hostId, player.id)) {
         const next = this.activePlayerList()
-          .filter((p) => p.connected && p.id !== player.id)
+          .filter((p) => p.connected && !sameId(p.id, player.id))
           .sort((a, b) => a.id - b.id)[0];
         this.hostId = next ? next.id : null;
         await this.state.storage.put('hostId', this.hostId);
@@ -918,6 +916,7 @@ export class Room {
       type: 'player_updated',
       player: this.publicPlayer(player),
     });
+    this.broadcastState();
     this.broadcastState();
   }
 
@@ -986,6 +985,7 @@ export class Room {
       resumeToken: p.resumeToken,
       playerId,
       isHost: sameId(playerId, this.hostId),
+      hostId: this.hostId,
       isSpectator: !!p.isSpectator,
       color: p.color,
       phase: this.phase,
@@ -1143,6 +1143,7 @@ export class Room {
         roster: this.roster(),
         inProgress: !!this.inProgress,
         questionCount: this.effectiveQuestionCount(),
+        hostId: this.hostId,
       };
       if (this.category) snapshot.category = this.category;
       this.applyPhaseSnapshot(snapshot, m.playerId ?? null);
@@ -2159,19 +2160,15 @@ export class Room {
       },
     });
 
-    if (this.hostId === playerId) {
+    if (this.hostId === playerId || sameId(this.hostId, playerId)) {
       // Only connected player seats may inherit host (match webSocketClose).
       const next = this.activePlayerList()
         .filter((pp) => pp.connected)
         .sort((a, b) => a.id - b.id)[0];
       this.hostId = next ? next.id : null;
       await this.state.storage.put('hostId', this.hostId);
-      if (next) {
-        this.broadcast({
-          type: 'player_updated',
-          player: this.publicPlayer(next),
-        });
-      }
+      // Full roster so every client drops stale isHost flags.
+      this.broadcastState();
     }
 
     if (this.phase === PHASE.QUESTION) {

@@ -344,18 +344,17 @@ export function initFunnel(app) {
       name.className = 'cat-name';
       name.textContent = displayName(id);
 
-      const meta = document.createElement('span');
-      meta.className = 'cat-count';
+      // R3 only: show vote counts. Pack size is noise in R1/R2.
       if (isFinal) {
+        const meta = document.createElement('span');
+        meta.className = 'cat-count';
         const n = Number(counts[id]) || 0;
         meta.textContent = `${n} vote${n === 1 ? '' : 's'}`;
+        btn.appendChild(name);
+        btn.appendChild(meta);
       } else {
-        const cat = categories.find((c) => c.id === id);
-        meta.textContent = cat ? `${cat.questionCount || 40} questions` : id;
+        btn.appendChild(name);
       }
-
-      btn.appendChild(name);
-      btn.appendChild(meta);
       btn.addEventListener('click', () => togglePick(id));
 
       // Star / pin toggle — sibling of the pick button so it never counts as a pick.
@@ -426,13 +425,32 @@ export function initFunnel(app) {
 
       const recentIds = recents.filter((id) => restIds.includes(id) || favIds.includes(id));
       if (recentIds.length) {
+        const tid = 'recent';
+        const isCollapsed = collapsed.has(tid);
         const section = document.createElement('div');
-        section.className = 'funnel-topic-section funnel-favorites-section';
+        section.className =
+          'funnel-topic-section funnel-favorites-section' +
+          (isCollapsed ? ' is-collapsed' : '');
+
+        const head = document.createElement('div');
+        head.className = 'funnel-topic-head';
+        const chev = document.createElement('button');
+        chev.type = 'button';
+        chev.className = 'funnel-topic-chev' + (isCollapsed ? ' is-collapsed' : '');
+        chev.setAttribute('aria-expanded', isCollapsed ? 'false' : 'true');
+        chev.setAttribute('aria-label', isCollapsed ? 'Expand Recent' : 'Collapse Recent');
+        chev.textContent = isCollapsed ? '▸' : '▾';
+        chev.addEventListener('click', () => toggleCollapsed(tid));
+
         const h = document.createElement('h3');
         h.className = 'funnel-topic funnel-topic-favorites';
         h.textContent = 'Recent';
-        section.appendChild(h);
-        appendCards(section, recentIds);
+        h.addEventListener('click', () => toggleCollapsed(tid));
+
+        head.appendChild(chev);
+        head.appendChild(h);
+        section.appendChild(head);
+        if (!isCollapsed) appendCards(section, recentIds);
         gridEl.appendChild(section);
       }
 
@@ -601,23 +619,16 @@ export function initFunnel(app) {
    */
   function startTick(endsAt) {
     if (tickTimer) clearInterval(tickTimer);
-    const fill = document.getElementById('timer-bar-fill');
     const lab = document.getElementById('timer-label');
     const total = TIMING.FUNNEL_ROUND_MS || 45000;
     const tick = () => {
       let left = (Number(endsAt) || 0) - Date.now();
       if (left > total) left = total;
       if (left < 0) left = 0;
-      const secs = Math.ceil(left / 1000);
       const frac = total > 0 ? left / total : 0;
       app.setTimerFraction(frac);
-      if (lab) {
-        const max = maxPicks();
-        lab.textContent =
-          left <= 0
-            ? 'Wrapping up…'
-            : `Safety timer ${secs}s — host Next when everyone has picked ${max}`;
-      }
+      // Backup timer only - bar is enough, no countdown copy.
+      if (lab) lab.textContent = '';
       if (left <= 0) {
         clearInterval(tickTimer);
         tickTimer = null;
