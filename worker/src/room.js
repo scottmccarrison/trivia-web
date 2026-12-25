@@ -26,23 +26,14 @@ import {
 } from '../../shared/protocol.js';
 import { sanitizeNickname, sanitizeChoiceIndex } from './sanitize.js';
 import { log, logCaught } from '../../shared/log.js';
+import { scoreForAnswer, mulberry32, shuffle } from '../../shared/scoring.js';
+import { sameId } from '../../shared/util.js';
 
 const COLOR_PALETTE_SIZE = 10;
 
 // ---------------------------------------------------------------------------
 // Seeded RNG + shuffle (deterministic from game seed)
 // ---------------------------------------------------------------------------
-
-/** mulberry32 PRNG */
-function mulberry32(a) {
-  return function rng() {
-    a |= 0;
-    a = (a + 0x6d2b79f5) | 0;
-    let t = Math.imul(a ^ (a >>> 15), 1 | a);
-    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-  };
-}
 
 /**
  * Normalize a funnel picks map from storage (JSON keys are strings).
@@ -95,30 +86,7 @@ function uniquePickedIds(picks) {
 }
 
 /** Fisher-Yates shuffle copy using rng(). */
-function shuffle(arr, rng) {
-  const a = arr.slice();
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(rng() * (i + 1));
-    const tmp = a[i];
-    a[i] = a[j];
-    a[j] = tmp;
-  }
-  return a;
-}
 
-/**
- * Scoring (exact):
- *   speed = 1000 * (0.5 + 0.5 * (remainingMs / questionMs))
- *   streakBonus = min(200, 50 * streak)   // streak BEFORE this question
- *   points = round(speed) + streakBonus
- * wrong/timeout: 0
- */
-function scoreForAnswer(remainingMs, questionMs, streakBefore) {
-  const clamped = Math.max(0, Math.min(remainingMs, questionMs));
-  const speed = 1000 * (0.5 + 0.5 * (clamped / questionMs));
-  const streakBonus = Math.min(200, 50 * Math.max(0, streakBefore));
-  return Math.round(speed) + streakBonus;
-}
 
 export class Room {
   constructor(state, env) {
@@ -965,7 +933,7 @@ export class Room {
       ready: !!p.ready,
       connected: !!p.connected,
       // String-safe: JSON restore can flip id/hostId types and strand host UI.
-      isHost: String(p.id) === String(this.hostId),
+      isHost: sameId(p.id, this.hostId),
       isSpectator: !!p.isSpectator,
       score: p.isSpectator ? null : p.score,
     };
@@ -1017,7 +985,7 @@ export class Room {
       sessionId,
       resumeToken: p.resumeToken,
       playerId,
-      isHost: String(playerId) === String(this.hostId),
+      isHost: sameId(playerId, this.hostId),
       isSpectator: !!p.isSpectator,
       color: p.color,
       phase: this.phase,
@@ -1541,11 +1509,18 @@ export class Room {
     await this.setPhase(PHASE.READY);
   }
 
-  async startGame(ws) {
+  /**
+   * @param {WebSocket|null} ws
+   * @param {{seed?: number}} [opts] seed override for reproducible tests
+   */
+  async startGame(ws, opts = {}) {
     const categoryId = this.category;
     // New game: drop any leftover funnel state.
     await this.clearFunnel();
-    const seed = crypto.getRandomValues(new Uint32Array(1))[0] >>> 0;
+    const seed =
+      Number.isFinite(opts.seed) && opts.seed != null
+        ? opts.seed >>> 0
+        : crypto.getRandomValues(new Uint32Array(1))[0] >>> 0;
     const questions = await this.loadQuestions(categoryId, seed);
     if (!questions || !questions.length) {
       log('pack_unavailable', { categoryId, code: this.code });
