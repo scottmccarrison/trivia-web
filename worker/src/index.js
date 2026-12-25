@@ -29,6 +29,11 @@ export default {
       return createRoom(env);
     }
 
+    // POST /api/report-question → file a GitHub issue (in-game, no browser nav).
+    if (path === '/api/report-question' && request.method === 'POST') {
+      return reportQuestion(env, request);
+    }
+
     // GET /api/history/{CODE}?limit=3 → recent finished games (public, room-scoped)
     const historyMatch = path.match(/^\/api\/history\/([^/]+)$/);
     if (historyMatch && request.method === 'GET') {
@@ -154,5 +159,79 @@ async function getHistory(env, code, url) {
     // Missing table / D1 down: empty history rather than a hard error.
     logCaught('history_read_fail', err, { code });
     return json({ games: [] });
+  }
+}
+
+/**
+ * File a GitHub issue for a bad question without leaving the game.
+ * Expects JSON: {kind:'question'|'answer', categoryId, questionId, question,
+ * choices[], correctIndex, myChoice, room, n, total}
+ * @param {any} env
+ * @param {Request} request
+ */
+async function reportQuestion(env, request) {
+  const token = env.GITHUB_TOKEN;
+  if (!token) {
+    return json({ error: 'reporting disabled' }, 503);
+  }
+  let body;
+  try {
+    body = await request.json();
+  } catch {
+    return json({ error: 'bad json' }, 400);
+  }
+  const kind = body && body.kind === 'answer' ? 'answer' : 'question';
+  const s = (v, n = 200) => String(v ?? '').slice(0, n);
+  const choices = Array.isArray(body?.choices)
+    ? body.choices.slice(0, 4).map((c) => s(c, 120))
+    : [];
+  const lines = [
+    `**Type:** ${kind === 'question' ? 'Question wording/content is wrong' : 'Correct answer is wrong'}`,
+    '',
+    `**Room:** ${s(body?.room, 8)}`,
+    `**Category:** ${s(body?.categoryId, 64)}`,
+    `**Question id:** ${s(body?.questionId, 32)}`,
+    `**Position:** ${s(body?.n, 4)}/${s(body?.total, 4)}`,
+    '',
+    `**Question:** ${s(body?.question, 500)}`,
+    '',
+    '**Choices:**',
+    ...choices.map((c, i) => {
+      const mark = i === body?.correctIndex ? ' (marked correct)' : '';
+      const mine = i === body?.myChoice ? ' (player pick)' : '';
+      return `${i}. ${c}${mark}${mine}`;
+    }),
+    '',
+    `_Filed from the in-game report button._`,
+  ];
+  const title =
+    kind === 'question'
+      ? `Bad question: ${s(body?.questionId, 40)}`
+      : `Wrong answer key: ${s(body?.questionId, 40)}`;
+
+  try {
+    const res = await fetch('https://api.github.com/repos/scottmccarrison/trivia-web/issues', {
+      method: 'POST',
+      headers: {
+        accept: 'application/vnd.github+json',
+        authorization: `Bearer ${token}`,
+        'user-agent': 'trivia-web-report',
+        'x-github-api-version': '2022-11-28',
+      },
+      body: JSON.stringify({
+        title: title.slice(0, 100),
+        body: lines.join('\n'),
+        labels: ['bug'],
+      }),
+    });
+    if (!res.ok) {
+      logCaught('report_issue_fail', `HTTP ${res.status}`, { kind });
+      return json({ error: 'issue failed' }, 502);
+    }
+    const created = await res.json().catch(() => ({}));
+    return json({ ok: true, number: created.number ?? null });
+  } catch (err) {
+    logCaught('report_issue_fail', err, { kind });
+    return json({ error: 'issue failed' }, 502);
   }
 }

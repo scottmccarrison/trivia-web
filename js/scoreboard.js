@@ -17,43 +17,38 @@ export function initScoreboard(app) {
   const reportMenu = document.getElementById('q-report-menu');
 
   /**
-   * Open a prefilled GitHub issue (user submits while signed in).
+   * Report a bad question server-side (stays in the game).
    * @param {'question'|'answer'} kind
    */
-  function openQuestionReport(kind) {
+  async function openQuestionReport(kind) {
     const last = app.state.lastResult || {};
-    const lines = [
-      `**Type:** ${kind === 'question' ? 'Question wording/content is wrong' : 'Correct answer is wrong'}`,
-      '',
-      `**Room:** ${app.state.roomCode || 'n/a'}`,
-      `**Category:** ${last.categoryId || app.state.selectedCategory || 'n/a'}`,
-      `**Question id:** ${last.questionId ?? 'n/a'}`,
-      `**Position:** ${last.n ?? '?'}/${last.total ?? '?'}`,
-      '',
-      `**Question:** ${last.q || '(missing)'}`,
-      '',
-      '**Choices:**',
-      ...(Array.isArray(last.choices) ? last.choices.map((c, i) => {
-        const mark = i === last.correctIndex ? ' (marked correct)' : '';
-        const mine = i === last.myChoice ? ' (your pick)' : '';
-        return `${i}. ${c}${mark}${mine}`;
-      }) : []),
-      '',
-      '**What is wrong:**',
-      'Explain briefly here.',
-    ];
-    const title =
-      kind === 'question'
-        ? `Bad question: ${String(last.questionId ?? 'unknown')}`
-        : `Wrong answer key: ${String(last.questionId ?? 'unknown')}`;
-    const url =
-      'https://github.com/scottmccarrison/trivia-web/issues/new' +
-      `?labels=bug&title=${encodeURIComponent(title)}` +
-      `&body=${encodeURIComponent(lines.join('\n'))}`;
-    window.open(url, '_blank', 'noopener,noreferrer');
+    const payload = {
+      kind,
+      room: app.state.roomCode || '',
+      categoryId: last.categoryId || app.state.selectedCategory || '',
+      questionId: last.questionId ?? '',
+      n: last.n,
+      total: last.total,
+      question: last.q || '',
+      choices: Array.isArray(last.choices) ? last.choices : [],
+      correctIndex: last.correctIndex,
+      myChoice: last.myChoice,
+    };
     if (reportMenu) reportMenu.classList.add('hidden');
     if (btnReport) btnReport.setAttribute('aria-expanded', 'false');
-    app.toast('Opened GitHub issue draft');
+    try {
+      const m = location.pathname.match(/^\/[^/]+/);
+      const prefix = m ? m[0] : '';
+      const res = await fetch(`${prefix}/api/report-question`, {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify(payload),
+      });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      app.toast(kind === 'answer' ? 'Answer issue submitted' : 'Question issue submitted');
+    } catch {
+      app.toast('Could not submit report');
+    }
   }
 
   if (btnReport) {
