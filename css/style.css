@@ -612,6 +612,82 @@ input#join-code {
   box-shadow: 0 0 0 1px #7c5cff;
 }
 
+/* ---------- category funnel (3 rounds) ---------- */
+
+.funnel-card-panel {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.funnel-counter {
+  margin: 0 0 8px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  opacity: 0.85;
+  text-align: center;
+}
+
+.funnel-progress {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+  margin: 0 0 12px;
+  min-height: 12px;
+}
+
+.funnel-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(255, 255, 255, 0.28);
+  background: transparent;
+}
+
+.funnel-dot.is-locked {
+  background: #5dffa0;
+  border-color: #5dffa0;
+}
+
+.funnel-dot.is-you {
+  box-shadow: 0 0 0 2px rgba(79, 140, 255, 0.55);
+}
+
+.funnel-grid {
+  max-height: min(48vh, 420px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  min-width: 0;
+}
+
+/* Keep 2 columns even when .category-grid collapses on narrow screens. */
+.category-grid.funnel-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.funnel-card {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.funnel-card .cat-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.funnel-card.is-radio.is-nominated {
+  border-color: #5dffa0;
+  box-shadow: 0 0 0 1px #5dffa0;
+  background: rgba(93, 255, 160, 0.1);
+}
+
+/* ---------- lobby nominees (legacy; unused by funnel) ---------- */
+
 .cat-use {
   align-self: flex-start;
   margin-top: 4px;
@@ -1025,6 +1101,16 @@ input#join-code {
 
   .category-grid {
     grid-template-columns: 1fr;
+  }
+
+  .category-grid.funnel-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    max-height: min(50vh, 380px);
+  }
+
+  .funnel-progress {
+    gap: 5px;
   }
 }
 

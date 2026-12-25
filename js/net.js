@@ -271,32 +271,22 @@ export function createNet(opts) {
       return sendRaw({ type: 'host_pick_category', categoryId });
     },
 
-    /** {categoryId} — toggle nomination on/off (max 2) */
-    sendNominateCategory(categoryId) {
-      return sendRaw({ type: 'nominate_category', categoryId });
-    },
-
-    /** {} — host: open final vote over current nominees */
-    sendHostStartFinalVote() {
-      return sendRaw({ type: 'host_start_final_vote' });
-    },
-
-    /** {} — host: end final vote early */
-    sendHostLockVote() {
-      return sendRaw({ type: 'host_lock_vote' });
-    },
-
-    /** {categoryIds?} */
-    sendHostStartVote(categoryIds) {
+    /** {categoryIds: string[]} replace this funnel round's picks */
+    sendFunnelPick(categoryIds) {
       return sendRaw({
-        type: 'host_start_vote',
-        categoryIds: Array.isArray(categoryIds) ? categoryIds : undefined,
+        type: 'funnel_pick',
+        categoryIds: Array.isArray(categoryIds) ? categoryIds.slice() : [],
       });
     },
 
-    /** {categoryId} */
-    sendCastVote(categoryId) {
-      return sendRaw({ type: 'cast_vote', categoryId });
+    /** {} host: force next funnel round / resolve R3 */
+    sendHostFunnelContinue() {
+      return sendRaw({ type: 'host_funnel_continue' });
+    },
+
+    /** {} host: abort funnel, use mixed, start game */
+    sendHostSkipFunnel() {
+      return sendRaw({ type: 'host_skip_funnel' });
     },
 
     /** {} */

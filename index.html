@@ -72,20 +72,28 @@
         <button id="btn-save-nick" type="button" class="btn btn-ghost">Save</button>
       </div>
       <div id="lobby-roster" class="roster" aria-live="polite"></div>
-      <div id="lobby-nominees" class="lobby-nominees">
-        <h3 class="nominees-title">Nominees</h3>
-        <div id="nominees-list" class="nominees-list"></div>
-        <p id="nominees-hint" class="nominees-hint">Open Categories to nominate 1–2</p>
-      </div>
       <div class="actions">
         <button id="btn-ready" type="button" class="btn btn-primary">Ready</button>
-        <button id="btn-categories" type="button" class="btn btn-ghost">Categories</button>
-        <button id="btn-start-final-vote" type="button" class="btn btn-accent hidden" disabled>Start final vote</button>
-        <button id="btn-lock-vote" type="button" class="btn btn-accent hidden">Lock in</button>
         <button id="btn-start-game" type="button" class="btn btn-accent hidden" disabled>Start</button>
         <button id="btn-force-start" type="button" class="btn btn-ghost hidden">Force start</button>
       </div>
       <p id="lobby-status" class="status" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <!-- 3-round category funnel (replaces lobby category nominations) -->
+  <div id="overlay-funnel" class="overlay" role="dialog" aria-modal="true" aria-labelledby="funnel-title" hidden>
+    <div class="card funnel-card-panel">
+      <h2 id="funnel-title" class="title">Category · Round 1/3</h2>
+      <p class="subtitle" id="funnel-hint">pick up to 3 categories</p>
+      <p id="funnel-counter" class="funnel-counter" aria-live="polite">0/3 selected</p>
+      <div id="funnel-progress" class="funnel-progress" aria-label="player pick status"></div>
+      <div id="funnel-grid" class="category-grid funnel-grid"></div>
+      <div class="actions">
+        <button id="btn-funnel-continue" type="button" class="btn btn-primary hidden">Continue</button>
+        <button id="btn-funnel-skip" type="button" class="btn btn-ghost hidden">Skip</button>
+      </div>
+      <p id="funnel-status" class="status" aria-live="polite"></p>
     </div>
   </div>
 
