@@ -805,6 +805,69 @@ input#join-code {
   position: sticky;
   top: 0;
   z-index: 1;
+  flex: 1 1 auto;
+  min-width: 0;
+  cursor: pointer;
+}
+
+.funnel-topic-head {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: #12141c;
+  padding: 6px 0 4px;
+  margin: 14px 0 6px;
+}
+
+.funnel-topic-head .funnel-topic {
+  margin: 0;
+  padding: 0;
+  position: static;
+  background: transparent;
+}
+
+.funnel-topic-chev,
+.funnel-topic-hide {
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #9aa3b5;
+  font-size: 14px;
+  line-height: 1;
+  cursor: pointer;
+  flex: 0 0 auto;
+}
+
+.funnel-topic-hide {
+  font-size: 18px;
+  opacity: 0.55;
+}
+
+.funnel-topic-hide:hover {
+  opacity: 1;
+  color: #ff8e8e;
+}
+
+.funnel-topic-section.is-collapsed {
+  margin-bottom: 4px;
+}
+
+.funnel-topic-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 8px;
+}
+
+.funnel-topic-tools .btn-sm {
+  min-height: 32px;
+  padding: 4px 10px;
+  font-size: 12px;
 }
 
 .funnel-topic-section {
