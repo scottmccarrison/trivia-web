@@ -250,6 +250,14 @@ input {
   background: #4b7aff;
 }
 
+/* Locked primary keeps the same footprint — color/opacity only. */
+.btn-primary:disabled {
+  background: #4a4d5c;
+  border-color: transparent;
+  color: #c5c8d4;
+  opacity: 1;
+}
+
 .btn-accent {
   background: #7c5cff;
   border-color: transparent;
@@ -257,6 +265,16 @@ input {
 
 .btn-accent:hover:not(:disabled) {
   background: #8b6dff;
+}
+
+.btn-success {
+  background: #2f9e68;
+  border-color: transparent;
+  color: #f3fff8;
+}
+
+.btn-success:hover:not(:disabled) {
+  background: #38b578;
 }
 
 .btn-ghost {
