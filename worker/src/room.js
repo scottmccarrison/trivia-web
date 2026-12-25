@@ -434,12 +434,14 @@ export class Room {
       }
       case 'host_funnel_continue': {
         if (player.id !== this.hostId) break;
+        if (!this.throttleHost(player)) break;
         if (this.phase !== PHASE.FUNNEL || !this.funnel) break;
         await this.advanceFunnel();
         break;
       }
       case 'host_skip_funnel': {
         if (player.id !== this.hostId) break;
+        if (!this.throttleHost(player)) break;
         if (this.phase !== PHASE.FUNNEL) break;
         // Skip to mixed and start immediately (debug / "just play").
         await this.clearFunnel();
@@ -449,6 +451,7 @@ export class Room {
       }
       case 'host_start_game': {
         if (player.id !== this.hostId) break;
+        if (!this.throttleHost(player)) break;
         if (this.phase !== PHASE.READY && this.phase !== PHASE.LOBBY) break;
         // Category already locked (host override / resume): start now.
         // Otherwise enter the 3-round category funnel.
@@ -465,6 +468,7 @@ export class Room {
       }
       case 'host_skip_question': {
         if (player.id !== this.hostId) break;
+        if (!this.throttleHost(player)) break;
         if (this.phase === PHASE.QUESTION) {
           await this.enterReveal();
         } else if (this.phase === PHASE.REVEAL) {
@@ -476,6 +480,7 @@ export class Room {
       }
       case 'host_kick': {
         if (player.id !== this.hostId) break;
+        if (!this.throttleHost(player)) break;
         const targetId = Number(data.targetId);
         if (!Number.isInteger(targetId) || targetId === player.id) break;
         await this.kickPlayer(targetId, 'host');
@@ -497,8 +502,9 @@ export class Room {
       }
       case 'play_again': {
         if (this.phase !== PHASE.GAME_OVER) break;
-        // Host drives replay; guests can also press it and we still reset
-        // for the whole room (same lobby, same seats).
+        // Host drives replay so a guest spam cannot reset the room.
+        if (player.id !== this.hostId) break;
+        if (!this.throttleHost(player)) break;
         await this.resetToLobby();
         break;
       }
@@ -1086,8 +1092,24 @@ export class Room {
    * @param {number} playerId
    * @param {any} data
    */
+  /**
+   * 250ms debounce for host control messages (start/skip/continue/play again).
+   * @param {{id:number, lastHostAt?:number}} player
+   */
+  throttleHost(player) {
+    const now = Date.now();
+    if (now - (player.lastHostAt || 0) < TIMING.HOST_ACTION_RATE_LIMIT_MS) return false;
+    player.lastHostAt = now;
+    return true;
+  }
+
   async handleFunnelPick(ws, playerId, data) {
     if (this.phase !== PHASE.FUNNEL || !this.funnel || this.funnel.done) return;
+    const player = this.players[playerId];
+    if (!player) return;
+    const now = Date.now();
+    if (now - (player.lastFunnelPickAt || 0) < TIMING.FUNNEL_PICK_RATE_LIMIT_MS) return;
+    player.lastFunnelPickAt = now;
     const allowed = new Set(this.funnel.categoryIds);
     const max = this.funnel.maxPicks;
     const raw = Array.isArray(data.categoryIds) ? data.categoryIds : [];
@@ -1101,6 +1123,12 @@ export class Room {
       if (ids.length >= max) break;
     }
     // Empty array = pass (locked with 0 picks). Non-empty replaces prior picks.
+    const prev = this.funnel.picks[String(playerId)];
+    const same =
+      Array.isArray(prev) &&
+      prev.length === ids.length &&
+      prev.every((v, i) => v === ids[i]);
+    if (same) return;
     if (ids.length) this.funnel.picks[String(playerId)] = ids;
     else this.funnel.picks[String(playerId)] = [];
     await this.state.storage.put('funnel', this.funnel);
