@@ -227,6 +227,21 @@ const app = {
   },
 
   /**
+   * True when this client's roster seat is the host. Never trust a sticky
+   * boolean or another player's `isHost` field (participants used to inherit
+   * host controls that way).
+   */
+  isSelfHost() {
+    const id = this.state.playerId;
+    if (id == null) return false;
+    const me = (this.state.roster || []).find(
+      (r) => r && String(r.id) === String(id),
+    );
+    if (me && typeof me.isHost === 'boolean') return !!me.isHost;
+    return false;
+  },
+
+  /**
    * Map a color index / hex to CSS.
    * @param {number | string} c
    */
@@ -343,18 +358,17 @@ function handleMessage(data) {
     case 'welcome': {
       app.state.sessionId = data.sessionId;
       app.state.playerId = data.playerId;
-      app.state.isHost = !!data.isHost;
       app.state.isSpectator = !!data.isSpectator;
       if (typeof data.color !== 'undefined') app.state.color = data.color;
       app.state.phase = data.phase || 'lobby';
       app.state.roster = Array.isArray(data.roster) ? data.roster.slice() : [];
       app.state.inProgress = !!data.inProgress;
-      // Prefer roster flag for our seat (more reliable than a stale boolean).
+      // Host flag comes from OUR roster seat only (never data.isHost alone).
+      app.state.isHost = app.isSelfHost();
       {
         const me = app.state.roster.find(
           (r) => r && String(r.id) === String(data.playerId),
         );
-        if (me && typeof me.isHost === 'boolean') app.state.isHost = me.isHost;
         if (me && typeof me.isSpectator === 'boolean') {
           app.state.isSpectator = me.isSpectator;
         }
@@ -432,7 +446,7 @@ function handleMessage(data) {
           app.state.isSpectator = data.you.isSpectator;
         }
       }
-      if (typeof data.isHost !== 'undefined') app.state.isHost = !!data.isHost;
+      app.state.isHost = app.isSelfHost();
       if (data.category) app.state.selectedCategory = data.category;
       if (data.funnel) app.state.funnel = data.funnel;
       if (Number.isFinite(Number(data.questionCount))) {
@@ -477,9 +491,13 @@ function handleMessage(data) {
     case 'player_joined': {
       const p = data.player;
       if (p && p.id != null) {
-        const idx = app.state.roster.findIndex((r) => r.id === p.id);
+        const idx = app.state.roster.findIndex(
+          (r) => r && String(r.id) === String(p.id),
+        );
         if (idx >= 0) app.state.roster[idx] = { ...app.state.roster[idx], ...p };
         else app.state.roster.push(p);
+        // Host flag is the roster seat — never inherit from a join notice.
+        app.state.isHost = app.isSelfHost();
       }
       lobby.render();
       app.toast(p?.name ? `${p.name} joined` : 'Player joined');
@@ -490,8 +508,11 @@ function handleMessage(data) {
       const p = data.player;
       const id = p ? p.id : data.playerId;
       if (id != null) {
-        app.state.roster = app.state.roster.filter((r) => r.id !== id);
+        app.state.roster = app.state.roster.filter(
+          (r) => !r || String(r.id) !== String(id),
+        );
       }
+      app.state.isHost = app.isSelfHost();
       lobby.render();
       break;
     }
@@ -499,10 +520,13 @@ function handleMessage(data) {
     case 'player_updated': {
       const p = data.player;
       if (p && p.id != null) {
-        const idx = app.state.roster.findIndex((r) => r.id === p.id);
+        const idx = app.state.roster.findIndex(
+          (r) => r && String(r.id) === String(p.id),
+        );
         if (idx >= 0) app.state.roster[idx] = { ...app.state.roster[idx], ...p };
         else app.state.roster.push(p);
-        if (String(p.id) === String(app.state.playerId)) {
+        const isSelf = String(p.id) === String(app.state.playerId);
+        if (isSelf) {
           app.state.you = {
             ...app.state.you,
             ready: !!p.ready,
@@ -513,30 +537,20 @@ function handleMessage(data) {
           if (typeof p.isSpectator === 'boolean') {
             app.state.isSpectator = p.isSpectator;
           }
-          // Host transfer: keep local isHost in sync (H1).
-          if (typeof p.isHost !== 'undefined') {
-            app.state.isHost = !!p.isHost;
-          }
-        } else if (p.isHost) {
-          // Another player is host — we are not (H1).
-          app.state.isHost = false;
         }
-        // Roster is source of truth if it already has our flag.
-        const me = app.state.roster.find(
-          (r) => r && String(r.id) === String(app.state.playerId),
-        );
-        if (me && typeof me.isHost === 'boolean') {
-          app.state.isHost = me.isHost;
-        }
+        // ONLY our roster seat decides host controls.
+        app.state.isHost = app.isSelfHost();
       }
       lobby.render();
       // Re-render final host controls when standings are visible (H1).
       if (app.activeOverlay() === 'final') {
         const btnPlayAgain = document.getElementById('btn-play-again');
-        if (btnPlayAgain) btnPlayAgain.classList.toggle('hidden', !app.state.isHost);
+        if (btnPlayAgain) btnPlayAgain.classList.toggle('hidden', !app.isSelfHost());
+        const btnRematch = document.getElementById('btn-rematch');
+        if (btnRematch) btnRematch.classList.toggle('hidden', !app.isSelfHost());
       }
       if (app.activeOverlay() === 'scoreboard') {
-        const host = !!app.state.isHost;
+        const host = app.isSelfHost();
         const nextBtn = document.getElementById('btn-next-question');
         const chromeNext = document.getElementById('btn-next-question-chrome');
         const waitEl = document.getElementById('sb-waiting');
@@ -774,7 +788,7 @@ function showWager(msg) {
   const max = Number(msg?.maxWager) || 500;
   const myWager = msg?.myWager == null ? null : Number(msg.myWager);
   const locked = Array.isArray(msg?.locked) ? msg.locked : [];
-  const isHost = !!app.state.isHost;
+  const isHost = app.isSelfHost();
   const youSpec = !!app.state.isSpectator || !!app.state.you?.isSpectator;
 
   app.state.wagerMax = max;

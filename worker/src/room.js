@@ -964,7 +964,8 @@ export class Room {
       color: p.color,
       ready: !!p.ready,
       connected: !!p.connected,
-      isHost: p.id === this.hostId,
+      // String-safe: JSON restore can flip id/hostId types and strand host UI.
+      isHost: String(p.id) === String(this.hostId),
       isSpectator: !!p.isSpectator,
       score: p.isSpectator ? null : p.score,
     };
@@ -1016,7 +1017,7 @@ export class Room {
       sessionId,
       resumeToken: p.resumeToken,
       playerId,
-      isHost: playerId === this.hostId,
+      isHost: String(playerId) === String(this.hostId),
       isSpectator: !!p.isSpectator,
       color: p.color,
       phase: this.phase,

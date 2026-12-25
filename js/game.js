@@ -248,7 +248,7 @@ export function initGame(app) {
     }
 
     if (hostTools) {
-      hostTools.classList.toggle('hidden', !app.state.isHost);
+      hostTools.classList.toggle('hidden', !app.isSelfHost());
     }
 
     app.showOverlay('question');

@@ -84,7 +84,7 @@ export function initLobby(app) {
       row.appendChild(check);
 
       // Host can kick others (not self).
-      if (app.state.isHost && p.id !== app.state.playerId) {
+      if (app.isSelfHost() && String(p.id) !== String(app.state.playerId)) {
         const kick = document.createElement('button');
         kick.type = 'button';
         kick.className = 'kick-btn';
@@ -118,7 +118,7 @@ export function initLobby(app) {
       btnReady.classList.remove('btn-accent');
     }
 
-    const isHost = !!app.state.isHost;
+    const isHost = app.isSelfHost();
     const hasCategory = !!app.state.selectedCategory;
 
     if (btnStart) {
@@ -206,7 +206,7 @@ export function initLobby(app) {
   for (const btn of qcountBtns) {
     btn.addEventListener('click', () => {
       const n = Number(btn.dataset.n);
-      if (!app.state.isHost || !app.net) return;
+      if (!app.isSelfHost() || !app.net) return;
       pressFeedback();
       app.net.sendSetQuestionCount(n);
       if (app.state) app.state.questionCount = n;

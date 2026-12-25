@@ -74,7 +74,7 @@ export function initCategory(app) {
       wrap.appendChild(btn);
 
       // Host-only "Use this category" override (skips the vote).
-      if (app.state.isHost) {
+      if (app.isSelfHost()) {
         const use = document.createElement('button');
         use.type = 'button';
         use.className = 'cat-use';
@@ -211,7 +211,7 @@ export function initCategory(app) {
 
   if (btnStartVote) {
     btnStartVote.addEventListener('click', () => {
-      if (!app.state.isHost) return;
+      if (!app.isSelfHost()) return;
       // Ask the server to open voting over the loaded pack (or server default).
       app.net.sendHostStartVote(categories.map((c) => c.id));
     });
@@ -234,7 +234,7 @@ export function initCategory(app) {
       btnStartVote.classList.toggle('hidden', true);
     }
     if (catHint) {
-      catHint.textContent = app.state.isHost
+      catHint.textContent = app.isSelfHost()
         ? 'tap to nominate (up to 2) · Use locks a category without a vote'
         : 'tap to nominate (up to 2) · only the host can lock a category without a vote';
     }
