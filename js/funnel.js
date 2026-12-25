@@ -5,7 +5,8 @@
  * R2: shortlist from R1 picks, up to 2.
  * R3: top X from R2 counts, exactly 1 (radio). Winner starts the game.
  *
- * Client-only extras: per-device category favorites (pins) and funnel search.
+ * Client-only extras: favorites (pins), recents, funnel search, collapsible
+ * topic sections (hide/collapse stays on this device).
  */
 
 import { loadCategories, loadTopics, categoryName } from './packs.js';
@@ -14,8 +15,15 @@ import { pressFeedback, buzz } from './audio.js';
 
 /** localStorage key for pinned category ids (JSON string array). */
 const FAVORITES_KEY = 'trivia:favorites';
+/** Collapsed topic ids (session-long hide of a section body). */
+const COLLAPSED_KEY = 'trivia:collapsedTopics';
+/** Fully hidden topic ids (section removed from the grid). */
+const HIDDEN_KEY = 'trivia:hiddenTopics';
+/** Recently picked category ids (most recent first). */
+const RECENTS_KEY = 'trivia:recentCats';
 /** Hard cap on pins; extras are ignored with a toast. */
 const MAX_FAVORITES = 24;
+const MAX_RECENTS = 8;
 
 /**
  * @param {object} app shared app context from main.js
@@ -31,6 +39,9 @@ export function initFunnel(app) {
   const btnSkip = document.getElementById('btn-funnel-skip');
   const searchEl = document.getElementById('funnel-search');
   const searchClearEl = document.getElementById('funnel-search-clear');
+  const btnCollapseAll = document.getElementById('btn-funnel-collapse');
+  const btnExpandAll = document.getElementById('btn-funnel-expand');
+  const btnUnhide = document.getElementById('btn-funnel-unhide');
 
   /** @type {{id:string,name:string,questionCount:number,topic?:string}[]} */
   let categories = [];
@@ -40,6 +51,46 @@ export function initFunnel(app) {
   let tickTimer = null;
   /** Pinned category ids (persisted in localStorage). */
   let favorites = loadFavorites();
+  /** Collapsed topic ids. */
+  let collapsed = loadIdSet(COLLAPSED_KEY);
+  /** Hidden topic ids. */
+  let hidden = loadIdSet(HIDDEN_KEY);
+  /** Recently picked category ids (most recent first). */
+  let recents = loadIdList(RECENTS_KEY);
+
+  /**
+   * @param {string} key
+   * @returns {string[]}
+   */
+  function loadIdList(key) {
+    try {
+      const raw = localStorage.getItem(key);
+      const list = raw ? JSON.parse(raw) : [];
+      return Array.isArray(list) ? list.filter((x) => typeof x === 'string') : [];
+    } catch {
+      return [];
+    }
+  }
+
+  /**
+   * @param {string} key
+   * @returns {Set<string>}
+   */
+  function loadIdSet(key) {
+    return new Set(loadIdList(key));
+  }
+
+  /**
+   * @param {string} key
+   * @param {string[] | Set<string>} ids
+   */
+  function saveIds(key, ids) {
+    try {
+      localStorage.setItem(key, JSON.stringify([...ids]));
+    } catch {
+      /* private mode */
+    }
+  }
 
   /**
    * Read pins from localStorage. Safe when storage is unavailable.
@@ -91,6 +142,48 @@ export function initFunnel(app) {
       favorites.push(id);
     }
     saveFavorites(favorites);
+  }
+
+  /** @param {string} id */
+  function pushRecent(id) {
+    recents = [id, ...recents.filter((x) => x !== id)].slice(0, MAX_RECENTS);
+    saveIds(RECENTS_KEY, recents);
+  }
+
+  /** @param {string} tid */
+  function toggleCollapsed(tid) {
+    if (collapsed.has(tid)) collapsed.delete(tid);
+    else collapsed.add(tid);
+    saveIds(COLLAPSED_KEY, collapsed);
+    render();
+  }
+
+  /** @param {string} tid */
+  function hideTopic(tid) {
+    hidden.add(tid);
+    saveIds(HIDDEN_KEY, hidden);
+    app.toast('Topic hidden (this device)');
+    render();
+  }
+
+  function unhideAll() {
+    if (!hidden.size) return;
+    hidden = new Set();
+    saveIds(HIDDEN_KEY, hidden);
+    render();
+  }
+
+  function collapseAllTopics() {
+    for (const t of topics) collapsed.add(t.id);
+    collapsed.add('other');
+    saveIds(COLLAPSED_KEY, collapsed);
+    render();
+  }
+
+  function expandAllTopics() {
+    collapsed = new Set();
+    saveIds(COLLAPSED_KEY, collapsed);
+    render();
   }
 
   /**
@@ -315,7 +408,7 @@ export function initFunnel(app) {
       // R3 is a short finalist list — keep it flat and easy to tap.
       appendCards(gridEl, ids);
     } else {
-      // Group R1/R2: ★ Favorites first (intersection with this round), then topics.
+      // Group R1/R2: ★ Favorites + recents first, then collapsible topics.
       const favSet = new Set(favorites);
       const favIds = ids.filter((id) => favSet.has(id));
       const restIds = ids.filter((id) => !favSet.has(id));
@@ -328,6 +421,18 @@ export function initFunnel(app) {
         h.textContent = '★ Favorites';
         section.appendChild(h);
         appendCards(section, favIds);
+        gridEl.appendChild(section);
+      }
+
+      const recentIds = recents.filter((id) => restIds.includes(id) || favIds.includes(id));
+      if (recentIds.length) {
+        const section = document.createElement('div');
+        section.className = 'funnel-topic-section funnel-favorites-section';
+        const h = document.createElement('h3');
+        h.className = 'funnel-topic funnel-topic-favorites';
+        h.textContent = 'Recent';
+        section.appendChild(h);
+        appendCards(section, recentIds);
         gridEl.appendChild(section);
       }
 
@@ -355,17 +460,58 @@ export function initFunnel(app) {
         ...(groups.has('other') ? ['other'] : []),
       ];
 
-      for (const tid of orderedTopics) {
-        const list = groups.get(tid) || [];
-        if (!list.length) continue;
+      /**
+       * Collapsible topic header + body. Hidden topics are omitted entirely.
+       * @param {string} tid
+       * @param {string[]} list
+       */
+      const appendTopicSection = (tid, list) => {
+        if (hidden.has(tid)) return;
         const section = document.createElement('div');
-        section.className = 'funnel-topic-section';
+        section.className =
+          'funnel-topic-section' +
+          (collapsed.has(tid) ? ' is-collapsed' : '');
+        section.dataset.topicId = tid;
+
+        const head = document.createElement('div');
+        head.className = 'funnel-topic-head';
+
+        const chev = document.createElement('button');
+        chev.type = 'button';
+        chev.className = 'funnel-topic-chev' + (collapsed.has(tid) ? ' is-collapsed' : '');
+        chev.setAttribute('aria-expanded', collapsed.has(tid) ? 'false' : 'true');
+        chev.setAttribute('aria-label', collapsed.has(tid) ? `Expand ${tid}` : `Collapse ${tid}`);
+        chev.textContent = collapsed.has(tid) ? '▸' : '▾';
+        chev.addEventListener('click', () => toggleCollapsed(tid));
+
         const h = document.createElement('h3');
         h.className = 'funnel-topic';
         h.textContent = topicName.get(tid) || (tid === 'other' ? 'More' : tid);
-        section.appendChild(h);
-        appendCards(section, list);
+        h.addEventListener('click', () => toggleCollapsed(tid));
+
+        const hide = document.createElement('button');
+        hide.type = 'button';
+        hide.className = 'funnel-topic-hide';
+        hide.title = 'Hide this topic (this device)';
+        hide.setAttribute('aria-label', `Hide ${h.textContent}`);
+        hide.textContent = '×';
+        hide.addEventListener('click', (e) => {
+          e.stopPropagation();
+          hideTopic(tid);
+        });
+
+        head.appendChild(chev);
+        head.appendChild(h);
+        head.appendChild(hide);
+        section.appendChild(head);
+        if (!collapsed.has(tid)) appendCards(section, list);
         gridEl.appendChild(section);
+      };
+
+      for (const tid of orderedTopics) {
+        const list = groups.get(tid) || [];
+        if (!list.length) continue;
+        appendTopicSection(tid, list);
       }
     }
 
@@ -391,10 +537,22 @@ export function initFunnel(app) {
       btnContinue.classList.remove('btn-ghost', 'btn-success', 'btn-accent');
       btnContinue.title = allMaxed
         ? 'Everyone has picked — go to the next round'
-        : 'Available when every player has used all their picks (or the timer ends)';
+        : 'Available when every player has used all their picks (host can also Skip)';
     }
     if (btnSkip) {
       btnSkip.classList.toggle('hidden', !(app.isSelfHost() && !f.done));
+    }
+    if (btnCollapseAll) {
+      btnCollapseAll.classList.toggle('hidden', !!q || isFinal);
+    }
+    if (btnExpandAll) {
+      btnExpandAll.classList.toggle('hidden', !!q || isFinal);
+    }
+    if (btnUnhide) {
+      btnUnhide.classList.toggle('hidden', hidden.size === 0);
+      btnUnhide.textContent = hidden.size
+        ? `Show ${hidden.size} hidden`
+        : 'Show hidden';
     }
 
     startTick(f.endsAt);
@@ -429,6 +587,8 @@ export function initFunnel(app) {
       app.toast('Not connected');
       return;
     }
+    // Remember last picks for the "Recent" strip (device-local).
+    if (mine.length) pushRecent(mine[mine.length - 1]);
     // Optimistic; funnel_state will confirm.
     if (!app.state.funnel.picks) app.state.funnel.picks = {};
     app.state.funnel.picks[String(app.state.playerId)] = mine.slice();
@@ -456,7 +616,7 @@ export function initFunnel(app) {
         lab.textContent =
           left <= 0
             ? 'Wrapping up…'
-            : `Round closes in ${secs}s — pick ${max} or wait for the timer`;
+            : `Safety timer ${secs}s — host Next when everyone has picked ${max}`;
       }
       if (left <= 0) {
         clearInterval(tickTimer);
@@ -485,6 +645,25 @@ export function initFunnel(app) {
     btnSkip.addEventListener('click', () => {
       if (!app.isSelfHost()) return;
       if (!app.net.sendHostSkipFunnel()) app.toast('Not connected');
+    });
+  }
+
+  if (btnCollapseAll) {
+    btnCollapseAll.addEventListener('click', () => {
+      pressFeedback();
+      collapseAllTopics();
+    });
+  }
+  if (btnExpandAll) {
+    btnExpandAll.addEventListener('click', () => {
+      pressFeedback();
+      expandAllTopics();
+    });
+  }
+  if (btnUnhide) {
+    btnUnhide.addEventListener('click', () => {
+      pressFeedback();
+      unhideAll();
     });
   }
 

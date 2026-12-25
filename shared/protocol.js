@@ -84,7 +84,9 @@ export const TIMING = {
   REVEAL_MS: 2500,
   SCOREBOARD_MS: 2500,
   COUNTDOWN_MS: 3000,
-  FUNNEL_ROUND_MS: 45000,
+  // Safety timer only: host Next (or all maxed) is the real advance. Long
+  // enough that typing a search on a phone is not a countdown race.
+  FUNNEL_ROUND_MS: 120000,
   DISCONNECT_HOLD_MS: 120000,
   EMPTY_TTL_MS: 60000,
   IDLE_TTL_MS: 10 * 60 * 1000,
