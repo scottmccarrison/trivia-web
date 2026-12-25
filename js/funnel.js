@@ -7,6 +7,7 @@
  */
 
 import { loadCategories, loadTopics, categoryName } from './packs.js';
+import { TIMING } from '../shared/protocol.js';
 
 /**
  * @param {object} app shared app context from main.js
@@ -260,10 +261,12 @@ export function initFunnel(app) {
     if (tickTimer) clearInterval(tickTimer);
     const fill = document.getElementById('timer-bar-fill');
     const lab = document.getElementById('timer-label');
+    const total = TIMING.FUNNEL_ROUND_MS || 45000;
     const tick = () => {
-      const left = Math.max(0, (Number(endsAt) || 0) - Date.now());
+      let left = (Number(endsAt) || 0) - Date.now();
+      if (left > total) left = total;
+      if (left < 0) left = 0;
       const secs = Math.ceil(left / 1000);
-      const total = 45000;
       const frac = total > 0 ? left / total : 0;
       if (fill) {
         const pct = Math.max(0, Math.min(1, frac)) * 100;
@@ -272,6 +275,7 @@ export function initFunnel(app) {
         fill.classList.toggle('danger', pct <= 15);
       }
       if (lab) {
+        const max = maxPicks();
         lab.textContent =
           left <= 0
             ? 'Wrapping up…'
