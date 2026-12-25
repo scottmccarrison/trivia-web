@@ -1,0 +1,446 @@
+{
+  "id": "modern-history",
+  "name": "Modern History",
+  "questions": [
+    {
+      "id": "mdh-001",
+      "q": "In what year did the Soviet Union dissolve?",
+      "choices": [
+        "1993",
+        "1989",
+        "1985",
+        "1991"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mdh-002",
+      "q": "What 1989 event symbolized the end of the Cold War in Europe?",
+      "choices": [
+        "Dissolution of the USSR",
+        "Velvet Revolution",
+        "Fall of the Berlin Wall",
+        "Tiananmen protests"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mdh-003",
+      "q": "What 1994 event marked the end of apartheid elections in South Africa?",
+      "choices": [
+        "Dayton Accords",
+        "Fall of the Berlin Wall",
+        "Rwandan genocide",
+        "South African multiracial elections"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mdh-004",
+      "q": "What 2001 attacks led to the U.S. War on Terror?",
+      "choices": [
+        "Boston Marathon bombing",
+        "Pearl Harbor",
+        "September 11 attacks",
+        "Oklahoma City bombing"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mdh-005",
+      "q": "What 1969 event saw humans first walk on the Moon?",
+      "choices": [
+        "Apollo 13",
+        "Sputnik launch",
+        "Gemini 4",
+        "Apollo 11 landing"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mdh-006",
+      "q": "What 1994 peace agreement ended much of the fighting in Northern Ireland?",
+      "choices": [
+        "Camp David Accords",
+        "Oslo Accords",
+        "Dayton Accords",
+        "Good Friday Agreement"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mdh-007",
+      "q": "What 2008 global event began with a financial crisis?",
+      "choices": [
+        "COVID-19 pandemic",
+        "Oil crisis of 1973",
+        "Dot-com bust",
+        "Great Recession"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mdh-008",
+      "q": "What pandemic began spreading globally in 2020?",
+      "choices": [
+        "COVID-19 pandemic",
+        "H1N1 influenza",
+        "Ebola outbreak",
+        "SARS"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mdh-009",
+      "q": "What 1989 event ended communist rule in Poland through elections?",
+      "choices": [
+        "Velvet Divorce",
+        "Fall of the Berlin Wall",
+        "Polish Round Table Agreement",
+        "Tiananmen protests"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mdh-010",
+      "q": "What international organization was founded in 1945 after World War II?",
+      "choices": [
+        "United Nations",
+        "NATO",
+        "European Union",
+        "League of Nations"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mdh-011",
+      "q": "What 2011 movement used social media to organize protests in the Middle East?",
+      "choices": [
+        "Tea Party movement",
+        "Occupy movement",
+        "Orange Revolution",
+        "Arab Spring"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mdh-012",
+      "q": "What 1991 conflict was the first Gulf War?",
+      "choices": [
+        "Yom Kippur War",
+        "Six-Day War",
+        "Iran-Iraq War",
+        "Persian Gulf War"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mdh-013",
+      "q": "What 1993 treaty created the European Union framework?",
+      "choices": [
+        "Lisbon Treaty",
+        "Treaty of Versailles",
+        "Treaty of Rome",
+        "Maastricht Treaty"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mdh-014",
+      "q": "What 1962 event was a close call between nuclear superpowers?",
+      "choices": [
+        "Bay of Pigs",
+        "Cuban Missile Crisis",
+        "Berlin Airlift",
+        "Suez Crisis"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mdh-015",
+      "q": "What 2020 agreement left the European Union?",
+      "choices": [
+        "Grexit",
+        "Nordic exit",
+        "Swiss withdrawal",
+        "Brexit"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mdh-016",
+      "q": "What is the name of the stuffed lion in Bleach?",
+      "choices": [
+        "Jo",
+        "Kon",
+        "Urdiu",
+        "Chad"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mdh-017",
+      "q": "In the anime \"Mr. Osomatsu\", how many brothers does Osomatsu-san have?",
+      "choices": [
+        "5",
+        "6",
+        "7",
+        "4"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mdh-018",
+      "q": "In \"JoJo's Bizarre Adventure: Stardust Crusaders\", what is the last name of the protagonist Jotaro?",
+      "choices": [
+        "Cujoh",
+        "Kujo",
+        "Joestar",
+        "Higashikata"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mdh-019",
+      "q": "In \"A Certain Scientific Railgun\", how many \"sisters\" did Accelerator have to kill to achieve the rumored level 6?",
+      "choices": [
+        "128",
+        "10,000",
+        "20,000",
+        "5,000"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mdh-020",
+      "q": "In Pokmon Chronicles, why was Misty afraid of Gyarados?",
+      "choices": [
+        "She found it scary.",
+        "She was badly injured from it.",
+        "She crawled into it's mouth as a baby.",
+        "It is part Bug."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mdh-021",
+      "q": "In \"Hunter x Hunter\", what are members in Killua's family known for being?",
+      "choices": [
+        "Bandits",
+        "Hunters",
+        "Assassins",
+        "Ninjas"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mdh-022",
+      "q": "In the \"Re:Zero\" manga series, which of the following Sin Archbishops eats Rem's existence?",
+      "choices": [
+        "Roy Alphard",
+        "Ley Batenkaitos",
+        "Petelgeuse Romanee-Conti",
+        "Louis Arneb"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mdh-023",
+      "q": "What year does Part 7 of \"JoJo's Bizarre Adventure\" take place in?",
+      "choices": [
+        "1890",
+        "1888",
+        "1999",
+        "2003"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mdh-024",
+      "q": "In \"Toriko\", which of the following foods is knowingly compatible with Toriko?",
+      "choices": [
+        "Mors Oil",
+        "Poison Potato",
+        "Alpacookie",
+        "Parmesansho Fruit"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mdh-025",
+      "q": "My Hero Academia's main character Midoriya goes by what superhero name?",
+      "choices": [
+        "All Might",
+        "Deku",
+        "Saitama",
+        "Kona"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mdh-026",
+      "q": "Which studio animated Afro Samurai?",
+      "choices": [
+        "Gonzo",
+        "Kyoto Animation",
+        "xebec",
+        "Production I.G"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mdh-027",
+      "q": "In \"Love Live: School Idol Project\" what pseudonym does Kotori Minami use in her job as a maid?",
+      "choices": [
+        "Stanoytchev",
+        "Minalinsky",
+        "Kuznetsov",
+        "Aqours"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mdh-028",
+      "q": "Who is the main character with yellow hair in the anime Naruto?",
+      "choices": [
+        "Naruto",
+        "Ten Ten",
+        "Sasuke",
+        "Kakashi"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mdh-029",
+      "q": "What is the name of JoJo's Bizarre Adventure Part 5?",
+      "choices": [
+        "Vento Aureo",
+        "Vento Oreo",
+        "Vanto Aureo",
+        "Vento Eureo"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mdh-030",
+      "q": "Who is the author of the manga series \"Astro Boy\"?",
+      "choices": [
+        "Mitsuteri Yokoyama",
+        "Osamu Tezuka",
+        "Takao Saito",
+        "Yoshihiro Tatsumi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mdh-031",
+      "q": "What song plays in the ending credits of the anime \"Ergo Proxy\"?",
+      "choices": [
+        "Sadistic Summer",
+        "Bittersweet Symphony",
+        "Paranoid Android",
+        "Mad World"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mdh-032",
+      "q": "Krusty is the guild master of which guild in \"Log Horizon\"?",
+      "choices": [
+        "D. D. D",
+        "Silver Sword",
+        "West Wind Brigade",
+        "Oceanic Systems (Marine Agency)"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mdh-033",
+      "q": "Who is the main character in One Piece?",
+      "choices": [
+        "Shanks",
+        "Zoro",
+        "Smoker",
+        "Luffy"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mdh-034",
+      "q": "What sport is being played in the Anime Eyeshield 21?",
+      "choices": [
+        "Baseball",
+        "Football",
+        "American Football",
+        "Basketball"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mdh-035",
+      "q": "Which studio made Cowboy Bebop?",
+      "choices": [
+        "Bones",
+        "Madhouse",
+        "Pierriot",
+        "Sunrise"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mdh-036",
+      "q": "Which animation studio animated \"Hidamari Sketch\"?",
+      "choices": [
+        "Trigger",
+        "Kyoto Animation",
+        "Production I.G",
+        "Shaft"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mdh-037",
+      "q": "In \"One Piece\", who is the girl who overcame her enslaved past and became an agent of an army to fight the corrupt government?",
+      "choices": [
+        "Koala",
+        "Boa Hancock",
+        "Nico Robin",
+        "Emporio Ivankov"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mdh-038",
+      "q": "In Ms. Kobayashi's Dragon Maid, who is Kobayashi's maid?",
+      "choices": [
+        "Lucoa",
+        "Kanna",
+        "Tohru",
+        "Elma"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mdh-039",
+      "q": "Which Japanese music group was formed to produce theme music for the anime \"Guilty Crown\"?",
+      "choices": [
+        "Goose house",
+        "Egoist",
+        "Babymetal",
+        "Garnidelia"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mdh-040",
+      "q": "Who was given the title \"Full Metal\" in the anime series \"Full Metal Alchemist\"?",
+      "choices": [
+        "Edward Elric",
+        "Alphonse Elric",
+        "Van Hohenheim",
+        "Izumi Curtis"
+      ],
+      "correct": 0
+    }
+  ]
+}

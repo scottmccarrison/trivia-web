@@ -1,0 +1,446 @@
+{
+  "id": "technology",
+  "name": "Technology",
+  "questions": [
+    {
+      "id": "tec-001",
+      "q": "What does CPU stand for?",
+      "choices": [
+        "Central Processing Unit",
+        "Core Processing Unit",
+        "Central Program Utility",
+        "Computer Personal Unit"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tec-002",
+      "q": "What does LTS stand for in the software market?",
+      "choices": [
+        "Long Taco Service",
+        "Long Term Support",
+        "Ludicrous Transfer Speed",
+        "Ludicrous Turbo Speed"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tec-003",
+      "q": "What does HTML stand for?",
+      "choices": [
+        "Home Tool Markup Language",
+        "HighText Machine Language",
+        "HyperText Markup Language",
+        "Hyperlink Text Markup"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tec-004",
+      "q": "On which computer hardware device is the BIOS chip located?",
+      "choices": [
+        "Hard Disk Drive",
+        "Motherboard",
+        "Central Processing Unit",
+        "Graphics Processing Unit"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tec-005",
+      "q": "What company developed the Windows operating system?",
+      "choices": [
+        "Apple",
+        "Google",
+        "IBM",
+        "Microsoft"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tec-006",
+      "q": "What is the code name for the mobile operating system Android 7.0?",
+      "choices": [
+        "Ice Cream Sandwich",
+        "Jelly Bean",
+        "Nougat",
+        "Marshmallow"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tec-007",
+      "q": "What does Wi-Fi allow devices to do?",
+      "choices": [
+        "Connect to a network wirelessly",
+        "Print documents",
+        "Charge batteries",
+        "Compress files"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tec-008",
+      "q": "Which kind of algorithm is Ron Rivest not famous for creating?",
+      "choices": [
+        "Hashing algorithm",
+        "Secret sharing scheme",
+        "Asymmetric encryption",
+        "Stream cipher"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tec-009",
+      "q": "What is the binary number system based on?",
+      "choices": [
+        "Base 16",
+        "Base 2",
+        "Base 8",
+        "Base 10"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tec-010",
+      "q": "What does the 'S' in the RSA encryption algorithm stand for?",
+      "choices": [
+        "Secure",
+        "Schottky",
+        "Shamir",
+        "Stable"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tec-011",
+      "q": "Who co-founded Apple Computer with Steve Wozniak?",
+      "choices": [
+        "Elon Musk",
+        "Steve Jobs",
+        "Bill Gates",
+        "Jeff Bezos"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tec-012",
+      "q": "Whistler was the codename of this Microsoft Operating System.",
+      "choices": [
+        "Windows 2000",
+        "Windows 7",
+        "Windows XP",
+        "Windows 95"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tec-013",
+      "q": "What search engine was founded in 1998?",
+      "choices": [
+        "Google",
+        "AltaVista",
+        "Bing",
+        "Yahoo"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tec-014",
+      "q": "Which SQL keyword is used to fetch data from a database?",
+      "choices": [
+        "INDEX",
+        "VALUES",
+        "SELECT",
+        "EXEC"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tec-015",
+      "q": "What technology is Bitcoin based on?",
+      "choices": [
+        "NFC",
+        "Blockchain",
+        "Cloud computing",
+        "Bluetooth"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tec-016",
+      "q": "CMOS is tech used for constructing integrated circuits. What does CMOS stand for?",
+      "choices": [
+        "Complementary magnetic-ohms-semiconductor",
+        "Computer-made operating system",
+        "Computer-made oscillating static",
+        "Complementary metal-oxide-semiconductor"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tec-017",
+      "q": "What does URL stand for?",
+      "choices": [
+        "Universal Resource Link",
+        "Uniform Resource Locator",
+        "Uniform Reference Language",
+        "Universal Routing Link"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tec-018",
+      "q": "What is a common open-source operating system kernel?",
+      "choices": [
+        "DOS",
+        "macOS",
+        "Linux",
+        "Windows NT"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tec-019",
+      "q": "What type of memory is volatile and used for temporary data?",
+      "choices": [
+        "RAM",
+        "HDD",
+        "SSD",
+        "ROM"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tec-020",
+      "q": "What does AI stand for in technology?",
+      "choices": [
+        "Automated Interface",
+        "Advanced Internet",
+        "Applied Integration",
+        "Artificial Intelligence"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tec-021",
+      "q": "What device converts digital data into electrical signals for transmission?",
+      "choices": [
+        "Repeater",
+        "Switch",
+        "Router only",
+        "Modem"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tec-022",
+      "q": "What is a common file extension for JavaScript files?",
+      "choices": [
+        ".html",
+        ".js",
+        ".python",
+        ".java"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tec-023",
+      "q": "What company created the Android mobile operating system?",
+      "choices": [
+        "Apple",
+        "Google",
+        "Microsoft",
+        "Samsung"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tec-024",
+      "q": "Which of these was the name of a bug found in April 2014 in the publicly available OpenSSL cryptography library?",
+      "choices": [
+        "Shellshock",
+        "Heartbleed",
+        "Corrupted Blood",
+        "Shellscript"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tec-025",
+      "q": "Which of these is not a layer in the OSI model for data communications?",
+      "choices": [
+        "Connection Layer",
+        "Application Layer",
+        "Transport Layer",
+        "Physical Layer"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tec-026",
+      "q": "The Harvard architecture for micro-controllers added which additional bus?",
+      "choices": [
+        "Instruction",
+        "Address",
+        "Data",
+        "Control"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tec-027",
+      "q": "What does the term USB stand for?",
+      "choices": [
+        "Universal Simtex Blot",
+        "Unified Signal Bus",
+        "Universal Serial Bus",
+        "Unityped Semtex Backer"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tec-028",
+      "q": "Nvidia's headquarters are based in which Silicon Valley city?",
+      "choices": [
+        "Palo Alto",
+        "Santa Clara",
+        "Cupertino",
+        "Mountain View"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tec-029",
+      "q": "Australia, Japan, and Southeast Asia are in which ITU Region?",
+      "choices": [
+        "Region 1",
+        "Region 3",
+        "Region 2",
+        "Region 4"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tec-030",
+      "q": "Lenovo acquired IBM's personal computer division, including the ThinkPad line of laptops and tablets, in what year?",
+      "choices": [
+        "2005",
+        "1999",
+        "2002",
+        "2008"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tec-031",
+      "q": "Linus Torvalds created which of these?",
+      "choices": [
+        "Linux",
+        "Microsoft Windows",
+        "Python",
+        "Wikipedia"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tec-032",
+      "q": "What is the name of the process that sends one qubit of information using two bits of classical information?",
+      "choices": [
+        "Quantum Teleportation",
+        "Super Dense Coding",
+        "Quantum Entanglement",
+        "Quantum Programming"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tec-033",
+      "q": "The C programming language was created by this American computer scientist.",
+      "choices": [
+        "Tim Berners Lee",
+        "al-Khwrizm",
+        "Willis Ware",
+        "Dennis Ritchie"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tec-034",
+      "q": "Who is the founder of Palantir?",
+      "choices": [
+        "Peter Thiel",
+        "Mark Zuckerberg",
+        "Marc Benioff",
+        "Jack Dorsey"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tec-035",
+      "q": ".rs is the top-level domain for what country?",
+      "choices": [
+        "Romania",
+        "Russia",
+        "Serbia",
+        "Rwanda"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tec-036",
+      "q": "In web design, what does CSS stand for?",
+      "choices": [
+        "Counter Strike: Source",
+        "Cascading Style Sheet",
+        "Corrective Style Sheet",
+        "Computer Style Sheet"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tec-037",
+      "q": "In HTML, which non-standard tag used to be be used to make elements scroll across the viewport?",
+      "choices": [
+        "<scroll></scroll>",
+        "<move></move>",
+        "<marquee></marquee>",
+        "<slide></slide>"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tec-038",
+      "q": "The computer OEM manufacturer Clevo, known for its Sager notebook line, is based in which country?",
+      "choices": [
+        "United States",
+        "Taiwan",
+        "Germany",
+        "China (People's Republic of)"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tec-039",
+      "q": "What is the main CPU is the Sega Mega Drive / Sega Genesis?",
+      "choices": [
+        "Zilog Z80",
+        "Yamaha YM2612",
+        "Intel 8088",
+        "Motorola 68000"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tec-040",
+      "q": "The Windows OS was delevoped by which company?",
+      "choices": [
+        "Apple",
+        "Nokia",
+        "IBM",
+        "Microsoft"
+      ],
+      "correct": 3
+    }
+  ]
+}

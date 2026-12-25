@@ -1,0 +1,1098 @@
+{
+  "id": "geography",
+  "name": "Geography",
+  "source": "opentdb",
+  "opentdbCategoryId": 22,
+  "pulledAt": "2026-12-24T23:36:22.196Z",
+  "questions": [
+    {
+      "q": "On which continent does the Andes mountain range lie?",
+      "choices": [
+        "South America",
+        "Europe",
+        "Asia",
+        "Africa"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which European city is known as the \"City of Light\"?",
+      "choices": [
+        "Paris",
+        "Rome",
+        "London",
+        "Madrid"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which is the only US state located entirely within the Appalachia region?",
+      "choices": [
+        "West Virginia",
+        "Pennsylvania",
+        "Alabama",
+        "Kentucky"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "How many countries does the United States share a land border with?",
+      "choices": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the capital of India?",
+      "choices": [
+        "Beijing",
+        "Montreal",
+        "Tithi",
+        "New Delhi"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the longest river in Europe?",
+      "choices": [
+        "Danube",
+        "Volga",
+        "Rhine",
+        "Thames"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Colchester Overpass, otherwise known as \"Bunny Man Bridge\", is located where?",
+      "choices": [
+        "Medford, Oregon",
+        "Fairfax County, Virginia",
+        "Braxton County, Virgina",
+        "Lemon Grove, California"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Harvard University is located in which city?",
+      "choices": [
+        "Providence",
+        "New York",
+        "Washington D.C.",
+        "Cambridge"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the Polish city known to Germans as Danzig?",
+      "choices": [
+        "Warsaw",
+        "Zakopane",
+        "Gdask",
+        "Pozna"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "How many countries border Kyrgyzstan?",
+      "choices": [
+        "3",
+        "4",
+        "1",
+        "6"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "How many countries share a land border with Russia? (Not including disputed territories)",
+      "choices": [
+        "12",
+        "10",
+        "14",
+        "8"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which of the following countries is an island?",
+      "choices": [
+        "Azerbaijan",
+        "Cyprus",
+        "El Salvador",
+        "Djibouti"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What continent is the country Lesotho in?",
+      "choices": [
+        "Asia",
+        "South America",
+        "Africa",
+        "Europe"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which river was dammed to create Gatun Lake and the Panama Canal?",
+      "choices": [
+        "Tuira River",
+        "Chagres River",
+        "Chucunaque River",
+        "Chepo River"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What is the world's smallest country by population?",
+      "choices": [
+        "Vatican City",
+        "Nauru",
+        "Marshall Islands",
+        "Lichtenstein"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "How many countries are inside the United Kingdom?",
+      "choices": [
+        "Four",
+        "Two",
+        "Three",
+        "One"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the capital of Scotland?",
+      "choices": [
+        "Glasgow",
+        "Dundee",
+        "London",
+        "Edinburgh"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the name of the ocean that Hawaii is located in?",
+      "choices": [
+        "Atlantic",
+        "Pacific",
+        "Indian",
+        "Arctic"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Where is Fort Marlborough located?",
+      "choices": [
+        "Singapore",
+        "London",
+        "Bengkulu",
+        "Dover"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which of these countries is NOT a part of the Asian continent?",
+      "choices": [
+        "Georgia",
+        "Russia",
+        "Singapore",
+        "Suriname"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which nation claims ownership of Antarctica?",
+      "choices": [
+        "No one, but there are claims.",
+        "United States of America",
+        "United Nations",
+        "Australia"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Santorini is an island belonging to what European Country?",
+      "choices": [
+        "Italy",
+        "Spain",
+        "Turkey",
+        "Greece"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Where would you find the \"Spanish Steps\"?",
+      "choices": [
+        "Barcelona, Spain",
+        "Berlin, Germany",
+        "London, England",
+        "Rome, Italy"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "In what part of Wales will you find the village Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch?",
+      "choices": [
+        "Pembrokeshire",
+        "Anglesey",
+        "Wrexham",
+        "Bridgend"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "All of the following countries have official claims to territory in Antartica EXCEPT:",
+      "choices": [
+        "Australia",
+        "Chile",
+        "United States",
+        "Norway"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which is not a country in Africa?",
+      "choices": [
+        "Senegal",
+        "Liberia",
+        "Somalia",
+        "Guyana"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "The Svalbard Archipelago is a dependency of which country?",
+      "choices": [
+        "Norway",
+        "Denmark",
+        "Iceland",
+        "Russia"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What is the region conjoining Pakistan, India, and China with unknown leadership called?",
+      "choices": [
+        "Andorra",
+        "Kashmir",
+        "Gibraltar",
+        "Quin"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What event led to Liechenstein adding a crown to its flag?",
+      "choices": [
+        "Coronation of Prince Johann I Joseph in 1805",
+        "The 1936 Olympics",
+        "Charles VI's decree in 1719",
+        "Signing of the 1862 Constitution of Liechtenstein"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the name of rocky region that spans most of eastern Canada?",
+      "choices": [
+        "Canadian Shield",
+        "Rocky Mountains",
+        "Appalachian Mountains",
+        "Himalayas"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "With which country does France share its largest land border",
+      "choices": [
+        "Brazil",
+        "Germany",
+        "Spain",
+        "Canada"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What is the capital of the State of Washington, United States?",
+      "choices": [
+        "Washington D.C.",
+        "Seattle",
+        "Olympia",
+        "Yukon"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the only nation that borders both Uruguay and Venezuela?",
+      "choices": [
+        "Mexico",
+        "Brazil",
+        "Chile",
+        "Panama"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the capital of Estonia?",
+      "choices": [
+        "Tallinn",
+        "Helsinki",
+        "Tartu",
+        "Riga"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the largest country in the world?",
+      "choices": [
+        "Canada",
+        "China",
+        "Russia",
+        "United States"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the name of the Canadian national anthem?",
+      "choices": [
+        "O Red Maple",
+        "Leaf-Spangled Banner",
+        "March of the Puck Drop",
+        "O Canada"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which of these countries is the smallest by population?",
+      "choices": [
+        "Slovakia",
+        "Finland",
+        "Norway",
+        "Hong Kong"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "In which ocean is the Runion island?",
+      "choices": [
+        "Atlantic Ocean",
+        "South Pacific Ocean",
+        "North Pacific Ocean",
+        "Indian Ocean"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which of these countries is \"doubly landlocked\" (surrounded entirely by one or more landlocked countries)?",
+      "choices": [
+        "Uzbekistan",
+        "Switzerland",
+        "Bolivia",
+        "Ethiopia"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch is located on which Welsh island?",
+      "choices": [
+        "Barry",
+        "Anglesey",
+        "Bardsey",
+        "Caldey"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which ocean borders the west coast of the United States?",
+      "choices": [
+        "Atlantic",
+        "Indian",
+        "Arctic",
+        "Pacific"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "The derisive acronym \"PIIGS\" refers to which of the following European countries and their economic statuses?",
+      "choices": [
+        "Poland, Iceland, Italy, Greece, Serbia",
+        "Poland, Iceland, Italy, Greenland, Spain",
+        "Portugal, Iceland, Ireland, Greece, Serbia",
+        "Portugal, Ireland, Italy, Greece, Spain"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which of the following countries has a flag featuring a yellow lion wielding a sword on a dark red background?",
+      "choices": [
+        "Kiribati",
+        "Scotland",
+        "Bhutan",
+        "Sri Lanka"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the busiest port in Europe?",
+      "choices": [
+        "Port of Antwerp",
+        "Port of Rotterdam",
+        "Port of Hamburg",
+        "Port of Amsterdam"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What city is known as the Rose Capital of the World?",
+      "choices": [
+        "San Diego, California",
+        "Miami, Florida",
+        "Anaheim, California",
+        "Tyler, Texas"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "When does Finland celebrate their independence day?",
+      "choices": [
+        "January 2nd",
+        "November 12th",
+        "February 8th",
+        "December 6th"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What European country is not a part of the EU?",
+      "choices": [
+        "Lithuania",
+        "Ireland",
+        "Czechia",
+        "Norway"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the official language of Costa Rica?",
+      "choices": [
+        "Spanish",
+        "English",
+        "Portuguese",
+        "Creole"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What country is not a part of Scandinavia?",
+      "choices": [
+        "Norway",
+        "Finland",
+        "Sweden",
+        "Denmark"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What is the name of one of the Neo-Aramaic languages spoken by the Jewish population from Northwestern Iraq?",
+      "choices": [
+        "Hulaul",
+        "Lishana Deni",
+        "Lishan Didan",
+        "Chaldean Neo-Aramaic"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What island in the Canary Islands was the scene of one of the worst air disasters in history with the collision of two jumbo jets?",
+      "choices": [
+        "Tenerife",
+        "Fuerteventura",
+        "Gran Canaria",
+        "Maui"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What North American tourist attraction is served by the \"Maid of the Mist\" tour company?",
+      "choices": [
+        "Niagara Falls",
+        "Whistler, British Columbia",
+        "Disney World",
+        "Yosemite National Park"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "The towns of Brugelette, Arlon and Ath are located in which country?",
+      "choices": [
+        "Belgium",
+        "Andorra",
+        "France",
+        "Luxembourg"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Where is the city of Haarlem located?",
+      "choices": [
+        "Germany",
+        "United States",
+        "Switzerland",
+        "The Netherlands"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "How many federal states does Germany have?",
+      "choices": [
+        "13",
+        "32",
+        "16",
+        "25"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which country was NOT formerly part of Yugoslavia?",
+      "choices": [
+        "Croatia",
+        "Serbia",
+        "Albania",
+        "Macedonia"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What is the capital of Ecuador?",
+      "choices": [
+        "Quito",
+        "Bogota",
+        "Santiago",
+        "Santa F"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "The land mass of modern day Turkey is called what?",
+      "choices": [
+        "Ismuth of Ottoma",
+        "Ottoma",
+        "Anatolia",
+        "Ismuth of Anatolia"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "How many timezones does Russia have?",
+      "choices": [
+        "11",
+        "6",
+        "24",
+        "16"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the official national language of Pakistan?",
+      "choices": [
+        "Indian",
+        "Punjabi",
+        "Urdu",
+        "Pashto"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "How many stars are featured on New Zealand's flag?",
+      "choices": [
+        "5",
+        "4",
+        "2",
+        "0"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the capital of Lithuania?",
+      "choices": [
+        "Vilnius",
+        "Tallinn",
+        "Helsinki",
+        "Riga"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Bir Tawil, an uninhabited track of land claimed by no country, is located along the border of which two countries?",
+      "choices": [
+        "Israel and Jordan",
+        "Chad and Libya",
+        "Iraq and Saudi Arabia",
+        "Egypt and Sudan"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which of these countries is not written in its native language?",
+      "choices": [
+        "Slovako",
+        "Suomi",
+        "Schweiz",
+        "Ellda"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Greenland is a part of which kingdom?",
+      "choices": [
+        "Denmark",
+        "Sweden",
+        "Norway",
+        "United Kingdom"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the name of New Zealand's indigenous people?",
+      "choices": [
+        "Maori",
+        "Vikings",
+        "Polynesians",
+        "Samoans"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What mountain range lines the border between Spain and France?",
+      "choices": [
+        "Pyrenees",
+        "Alps",
+        "Carpathians",
+        "Urals"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the capital city of New Zealand?",
+      "choices": [
+        "Wellington",
+        "Auckland",
+        "Christchurch",
+        "Melbourne"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the official language of Bhutan?",
+      "choices": [
+        "Dzongkha",
+        "Ladakhi",
+        "Karen",
+        "Groma"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the name of the capital of Turkey?",
+      "choices": [
+        "Ankara",
+        "Istanbul",
+        "Izmir",
+        "Bursa"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the smallest country in South America by area?",
+      "choices": [
+        "Brazil",
+        "Uruguay",
+        "Chile",
+        "Suriname"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which is the world's longest river?",
+      "choices": [
+        "Missouri",
+        "Amazon",
+        "Yangtze",
+        "Nile"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "The Suez Canal is located in which African country?",
+      "choices": [
+        "Egypt",
+        "Libya",
+        "Ghana",
+        "Nigeria"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "The following Spanish provinces are located in the northern area of Spain except:",
+      "choices": [
+        "Asturias",
+        "Navarre",
+        "Len",
+        "Murcia"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which UK country features a dragon on their flag?",
+      "choices": [
+        "England",
+        "Wales",
+        "North Ireland",
+        "Scotland"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which of these countries is not a United Nations member state?",
+      "choices": [
+        "Tuvalu",
+        "South Sudan",
+        "Montenegro",
+        "Niue"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which of the following countries is within the Eurozone but outside of the Schengen Area?",
+      "choices": [
+        "Malta",
+        "Greece",
+        "Portugal",
+        "Cyprus"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the capital of Jamaica?",
+      "choices": [
+        "San Juan",
+        "Kingston",
+        "Port-au-Prince",
+        "Bridgetown"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "The Gambia is a nation found on which continent?",
+      "choices": [
+        "Asia",
+        "South America",
+        "Europe",
+        "Africa"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Where is Timbuktu located?",
+      "choices": [
+        "Azerbaijan, Asia",
+        "Mali, Africa",
+        "Bangladesh, Asia",
+        "Mauritania, Africa"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What is the capital of Romania?",
+      "choices": [
+        "Bratislava",
+        "Bucharest",
+        "Belgrade",
+        "Budapest"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which is the largest freshwater lake in the world?",
+      "choices": [
+        "Caspian Sea",
+        "Lake Superior",
+        "Lake Michigan",
+        "Lake Huron"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What is the largest lake in the African continent?",
+      "choices": [
+        "Lake Tanganyika",
+        "Lake Malawi",
+        "Lake Turkana",
+        "Lake Victoria"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the official German name of the Swiss Federal Railways?",
+      "choices": [
+        "Schweizerische Nationalbahnen",
+        "Bundesbahnen der Schweiz",
+        "Schweizerische Staatsbahnen",
+        "Schweizerische Bundesbahnen"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What is the capital of Bangladesh?",
+      "choices": [
+        "Dhaka",
+        "Khulna",
+        "London",
+        "Lahore"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "The Space Needle is located in which city?",
+      "choices": [
+        "Los Angles",
+        "Toronto",
+        "Seattle",
+        "Vancouver"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the capital of British Columbia, Canada?",
+      "choices": [
+        "Vancouver",
+        "Hope",
+        "Kelowna",
+        "Victoria"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is Canada's largest island?",
+      "choices": [
+        "Prince Edward Island",
+        "Baffin Island",
+        "Vancouver Island",
+        "Newfoundland"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which of the following is the longest river in Europe?",
+      "choices": [
+        "Volga",
+        "Danube",
+        "Ural",
+        "Dnieper"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which of these cities is NOT in England?",
+      "choices": [
+        "Edinburgh",
+        "Oxford",
+        "Manchester",
+        "Southampton"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Guyana is in which continent?",
+      "choices": [
+        "Africa",
+        "North America",
+        "Asia",
+        "South America"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which English county will you find the University of East Anglia?",
+      "choices": [
+        "Norfolk",
+        "Suffolk",
+        "Essex",
+        "Cambridgeshire"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the Capital of the United States?",
+      "choices": [
+        "Los Angelas, CA",
+        "Washington, D.C.",
+        "New York City, NY",
+        "Houston, TX"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which of these is NOT a province in China?",
+      "choices": [
+        "Yangtze",
+        "Fujian",
+        "Sichuan",
+        "Guangdong"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which German city is located on the River Isar?",
+      "choices": [
+        "Berlin",
+        "Munich",
+        "Hamburg",
+        "Dortmund"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "In which Indian city can the Taj Mahal be found?",
+      "choices": [
+        "Mumbai",
+        "Faridabad",
+        "Agra",
+        "Thane"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What was the most populous city in the Americas in 2015?",
+      "choices": [
+        "New York",
+        "So Paulo",
+        "Mexico City",
+        "Los Angeles"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "The White Cliffs of Dover is located in which country?",
+      "choices": [
+        "United States",
+        "Netherlands",
+        "United Kingdom",
+        "Sweden"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Where are the Nazca Lines located?",
+      "choices": [
+        "Brazil",
+        "Colombia",
+        "Ecuador",
+        "Peru"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    }
+  ]
+}

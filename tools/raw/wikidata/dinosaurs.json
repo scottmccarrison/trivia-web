@@ -1,0 +1,173 @@
+{
+  "id": "dinosaurs",
+  "name": "Dinosaurs",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:59:09.836Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "What does \"dinosaur\" mean in Greek?",
+      "choices": [
+        "Giant bird",
+        "Stone beast",
+        "Terrible lizard",
+        "Ancient dragon"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What period is known as the \"Age of Dinosaurs\"?",
+      "choices": [
+        "Cenozoic Era",
+        "Mesozoic Era",
+        "Jurassic only",
+        "Paleozoic Era"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What dinosaur is famous for its tiny arms and massive jaws?",
+      "choices": [
+        "Triceratops",
+        "Velociraptor",
+        "Stegosaurus",
+        "Tyrannosaurus rex"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What dinosaur had three horns and a large frill?",
+      "choices": [
+        "Stegosaurus",
+        "Parasaurolophus",
+        "Ankylosaurus",
+        "Triceratops"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What dinosaur had two rows of bony plates along its back?",
+      "choices": [
+        "Brachiosaurus",
+        "Triceratops",
+        "Stegosaurus",
+        "Allosaurus"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What flying reptile lived alongside dinosaurs but was not one?",
+      "choices": [
+        "Archaeopteryx",
+        "Dimetrodon",
+        "Plesiosaur",
+        "Pterosaur"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What mass extinction event ended the age of non-avian dinosaurs?",
+      "choices": [
+        "Permian-Triassic extinction",
+        "Cretaceous-Paleogene extinction",
+        "Triassic-Jurassic extinction",
+        "Late Devonian extinction"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What dinosaur is known for its long neck and enormous size?",
+      "choices": [
+        "Brachiosaurus",
+        "Velociraptor",
+        "T. rex",
+        "Stegosaurus"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What bird-like dinosaur had feathers and lived in the Cretaceous?",
+      "choices": [
+        "Triceratops",
+        "Apatosaurus",
+        "Velociraptor",
+        "Stegosaurus"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What prehistoric marine reptile is not a dinosaur?",
+      "choices": [
+        "Velociraptor",
+        "Triceratops",
+        "Stegosaurus",
+        "Plesiosaur"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What fossil evidence includes bones, teeth, and footprints?",
+      "choices": [
+        "Amber only",
+        "Trace fossils and body fossils",
+        "Petrified wood only",
+        "Meteorites"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What scientist studies dinosaurs?",
+      "choices": [
+        "Paleontologist",
+        "Archaeologist",
+        "Geologist only",
+        "Biologist"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What early bird-like dinosaur had feathers and wings?",
+      "choices": [
+        "Spinosaurus",
+        "Compsognathus",
+        "Archaeopteryx",
+        "Dilophosaurus"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What dinosaur name means \"fast thief\"?",
+      "choices": [
+        "Brontosaurus",
+        "Diplodocus",
+        "Tyrannosaurus",
+        "Velociraptor"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What era came after the dinosaurs became extinct?",
+      "choices": [
+        "Mesozoic Era",
+        "Precambrian",
+        "Cenozoic Era",
+        "Paleozoic Era"
+      ],
+      "correct": 2
+    }
+  ]
+}

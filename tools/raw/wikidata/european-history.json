@@ -1,0 +1,173 @@
+{
+  "id": "european-history",
+  "name": "European History",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:59:09.841Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "Who was the first Roman emperor?",
+      "choices": [
+        "Julius Caesar",
+        "Augustus",
+        "Claudius",
+        "Nero"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What 1066 battle saw William the Conqueror defeat Harold?",
+      "choices": [
+        "Battle of Bosworth Field",
+        "Battle of Crecy",
+        "Battle of Agincourt",
+        "Battle of Hastings"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What English king had six wives?",
+      "choices": [
+        "Richard III",
+        "Edward VI",
+        "Henry VIII",
+        "Henry V"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What 1789 event marked the start of the French Revolution?",
+      "choices": [
+        "Execution of Louis XVI",
+        "Storming of the Bastille",
+        "Reign of Terror",
+        "Tennis Court Oath"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What French emperor was exiled to Elba and later Saint Helena?",
+      "choices": [
+        "Napoleon Bonaparte",
+        "Louis XIV",
+        "Charles de Gaulle",
+        "Robespierre"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What medieval period followed the fall of the Western Roman Empire?",
+      "choices": [
+        "Enlightenment",
+        "Renaissance",
+        "Middle Ages",
+        "Reformation"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What 16th-century religious movement divided Western Christianity?",
+      "choices": [
+        "Great Schism",
+        "Crusades",
+        "Protestant Reformation",
+        "Counter-Reformation only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What ship defeated the Spanish Armada in 1588?",
+      "choices": [
+        "Dutch fleet",
+        "Portuguese navy",
+        "English fleet under Elizabeth I",
+        "French Armada"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What 1347-1351 pandemic killed a large part of Europe's population?",
+      "choices": [
+        "Cholera pandemic",
+        "Black Death",
+        "Spanish Flu",
+        "Plague of Justinian"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What 1215 document limited the English king's power?",
+      "choices": [
+        "Bill of Rights",
+        "Magna Carta",
+        "Petition of Right",
+        "Domesday Book"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Who was the Virgin Queen of England?",
+      "choices": [
+        "Elizabeth I",
+        "Victoria",
+        "Anne Boleyn",
+        "Mary I"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What 1815 battle ended Napoleon's rule?",
+      "choices": [
+        "Battle of Austerlitz",
+        "Battle of Leipzig",
+        "Battle of Trafalgar",
+        "Battle of Waterloo"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What Italian city was a center of Renaissance art?",
+      "choices": [
+        "Florence",
+        "Venice",
+        "Naples",
+        "Milan"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What 1914 assassination helped trigger World War I?",
+      "choices": [
+        "Bosnian crisis",
+        "Zimmermann Telegram",
+        "Assassination of Archduke Franz Ferdinand",
+        "Sinking of the Lusitania"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What wall divided Berlin during the Cold War?",
+      "choices": [
+        "Berlin Wall",
+        "Hadrian's Wall",
+        "Maginot Line",
+        "Iron Curtain border only"
+      ],
+      "correct": 0
+    }
+  ]
+}

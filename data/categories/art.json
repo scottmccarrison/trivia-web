@@ -1,0 +1,281 @@
+{
+  "id": "art",
+  "name": "Art",
+  "questions": [
+    {
+      "id": "art-001",
+      "q": "Which art movement is Claude Monet associated with?",
+      "choices": [
+        "Impressionism",
+        "Cubism",
+        "Surrealism",
+        "Baroque"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "art-002",
+      "q": "What is the primary medium of fresco painting?",
+      "choices": [
+        "Oil on canvas only",
+        "Pigment on wet plaster",
+        "Charcoal on paper",
+        "Watercolor on silk"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "art-003",
+      "q": "Which artist is known for cutting off part of his ear?",
+      "choices": [
+        "Salvador Dalí",
+        "Henri Matisse",
+        "Vincent van Gogh",
+        "Auguste Rodin"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "art-004",
+      "q": "What is chiaroscuro?",
+      "choices": [
+        "A type of sculpture",
+        "A paint brand",
+        "A sculpture tool",
+        "Strong contrast between light and dark"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "art-005",
+      "q": "Which famous sculpture by Michelangelo depicts David?",
+      "choices": [
+        "David",
+        "The Thinker",
+        "Venus de Milo",
+        "Winged Victory"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "art-006",
+      "q": "What material is traditional oil paint bound with?",
+      "choices": [
+        "Water only",
+        "Drying oil such as linseed",
+        "Wax only",
+        "Vinegar"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "art-007",
+      "q": "Which Spanish artist co-founded Cubism with Braque?",
+      "choices": [
+        "Francisco Goya",
+        "Joan Miró",
+        "Pablo Picasso",
+        "Diego Rivera"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "art-008",
+      "q": "What is the name of the museum in Paris that houses the Mona Lisa?",
+      "choices": [
+        "The Prado",
+        "The Met",
+        "Tate Modern",
+        "The Louvre"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "art-009",
+      "q": "Which art style uses dream imagery and unexpected juxtapositions?",
+      "choices": [
+        "Surrealism",
+        "Realism",
+        "Minimalism",
+        "Renaissance"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "art-010",
+      "q": "Who sculpted The Thinker?",
+      "choices": [
+        "Donatello",
+        "Auguste Rodin",
+        "Constantin Brâncuși",
+        "Jeff Koons"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "art-011",
+      "q": "What is a lithograph?",
+      "choices": [
+        "An oil painting",
+        "A bronze cast",
+        "A print made from a flat stone or plate",
+        "A glass mosaic"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "art-012",
+      "q": "Which Japanese woodblock print series includes The Great Wave?",
+      "choices": [
+        "The Garden of Earthly Delights",
+        "Guernica",
+        "American Gothic",
+        "Thirty-Six Views of Mount Fuji"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "art-013",
+      "q": "What is negative space in art?",
+      "choices": [
+        "The empty space around and between subjects",
+        "The darkest paint",
+        "The frame",
+        "The signature"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "art-014",
+      "q": "Which artist painted The Starry Night?",
+      "choices": [
+        "Edvard Munch",
+        "Vincent van Gogh",
+        "Paul Cézanne",
+        "Gustav Klimt"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "art-015",
+      "q": "What is gouache?",
+      "choices": [
+        "Oil stick",
+        "Spray enamel",
+        "Opaque watercolor paint",
+        "Clay glaze"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "art-016",
+      "q": "Which movement is Piet Mondrian known for, with grids and primary colors?",
+      "choices": [
+        "Rococo",
+        "Gothic",
+        "Abstract Expressionism",
+        "De Stijl"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "art-017",
+      "q": "Who painted Guernica?",
+      "choices": [
+        "Pablo Picasso",
+        "Salvador Dalí",
+        "Frida Kahlo",
+        "Rembrandt"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "art-018",
+      "q": "What is a triptych?",
+      "choices": [
+        "A single sketch",
+        "A three-paneled artwork",
+        "A sculpture in the round",
+        "A photographic series of ten"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "art-019",
+      "q": "Which artist is famous for Campbell’s Soup Cans?",
+      "choices": [
+        "Roy Lichtenstein",
+        "Jackson Pollock",
+        "Andy Warhol",
+        "Mark Rothko"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "art-020",
+      "q": "What is tempera paint traditionally mixed with?",
+      "choices": [
+        "Milk only",
+        "Honey only",
+        "Water glass",
+        "Egg yolk binder"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "art-021",
+      "q": "Which prehistoric cave paintings are famous in France?",
+      "choices": [
+        "Lascaux",
+        "Pompeii",
+        "Versailles",
+        "Notre-Dame"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "art-022",
+      "q": "What is plein air painting?",
+      "choices": [
+        "Painting only at night",
+        "Painting outdoors on location",
+        "Painting in a darkroom",
+        "Digital painting"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "art-023",
+      "q": "Which color is complementary to blue in traditional color theory?",
+      "choices": [
+        "Green",
+        "Purple",
+        "Orange",
+        "Brown"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "art-024",
+      "q": "Who created the ceiling of the Sistine Chapel?",
+      "choices": [
+        "Raphael",
+        "Donatello",
+        "Caravaggio",
+        "Michelangelo"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "art-025",
+      "q": "Who sculpted the Pieta in St. Peter’s Basilica?",
+      "choices": [
+        "Michelangelo",
+        "Bernini",
+        "Donatello",
+        "Cellini"
+      ],
+      "correct": 0
+    }
+  ]
+}

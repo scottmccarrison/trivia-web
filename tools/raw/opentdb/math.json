@@ -1,0 +1,603 @@
+{
+  "id": "math",
+  "name": "Math",
+  "source": "opentdb",
+  "opentdbCategoryId": 19,
+  "pulledAt": "2026-12-24T23:35:29.216Z",
+  "questions": [
+    {
+      "q": "How many zeros are there in a googol?",
+      "choices": [
+        "100",
+        "10",
+        "1,000",
+        "1,000,000"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which of these did mathematician Leonhard Euler NOT develop?",
+      "choices": [
+        "A method of solving first-order differential equations",
+        "An identity linking the numbers e, pi and i",
+        "A formula linking vertices, edges and faces on a graph",
+        "An improvement to the Fast Fourier Transform"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "How many sides does a Mbius strip have?",
+      "choices": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the approximate value of mathematical constant e?",
+      "choices": [
+        "3.14",
+        "2.72",
+        "1.62",
+        "1.41"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which of these numbers is closest to the total number of possible states for an army standard Enigma Machine?",
+      "choices": [
+        "1.58 x 10^22",
+        "1.58 x 10^18",
+        "1.58 x 10^24",
+        "1.58 x 10^20"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which greek mathematician ran through the streets of Syracuse naked while shouting \"Eureka\" after discovering the principle of displacement?",
+      "choices": [
+        "Euclid",
+        "Archimedes",
+        "Homer",
+        "Eratosthenes"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "How many degrees make a full circle?",
+      "choices": [
+        "360",
+        "180",
+        "90",
+        "720"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "How many sides does a trapezium have?",
+      "choices": [
+        "4",
+        "3",
+        "5",
+        "6"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "A mathematical constant, known as \"The Golden Ratio\", is most commonly represented by which greek letter?",
+      "choices": [
+        "(pi)",
+        "(psi)",
+        "(phi)",
+        "(tau)"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which of the following famous mathematicians died in a duel at the age of 20?",
+      "choices": [
+        "Galois",
+        "Abel",
+        "Euler",
+        "Gauss"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What is the fourth digit of ?",
+      "choices": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which of the following dice is not a platonic solid?",
+      "choices": [
+        "12-sided die",
+        "20-sided die",
+        "10-sided die",
+        "8-sided die"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which of the following is not one of the seven Millennium Prize Problems?",
+      "choices": [
+        "Navir conjecture",
+        "Birch and Swinnerton-Dyer Conjecture",
+        "Riemann hypothesis",
+        "Poincar conjecture"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the mathematician Euler's first name?",
+      "choices": [
+        "Lionel",
+        "Leonhard",
+        "Andrin",
+        "Ajan"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the first Mersenne prime exponent over 1000?",
+      "choices": [
+        "2203",
+        "1279",
+        "1009",
+        "1069"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What comes after a Million, a Billion, and a Trillion?",
+      "choices": [
+        "Quadrillion",
+        "Sextillion",
+        "Quintillion",
+        "Septillion"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What type of angle is greater than 90?",
+      "choices": [
+        "Obtuse",
+        "Acute",
+        "Right",
+        "Straight"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the least number of sides a polygon can have?",
+      "choices": [
+        "1",
+        "2",
+        "7",
+        "3"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which of these probability distributions is NOT discrete?",
+      "choices": [
+        "Normal",
+        "Binomial",
+        "Poisson",
+        "Hyper-geometric"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is a polygon with eight sides called?",
+      "choices": [
+        "Hexagon",
+        "Nanagon",
+        "Heptagon",
+        "Octagon"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the derivative of Acceleration with respect to time?",
+      "choices": [
+        "Shift",
+        "Bump",
+        "Jerk",
+        "Slide"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Integration is the reverse of what mathematical operation?",
+      "choices": [
+        "Division",
+        "Standard Deviation",
+        "Multiplication",
+        "Derivation"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What is the smallest number that can be expressed as the sum of two positive cubes in two different ways?",
+      "choices": [
+        "91",
+        "561",
+        "4104",
+        "1729"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What is the Roman numeral for 500?",
+      "choices": [
+        "L",
+        "C",
+        "D",
+        "X"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which of the following mathematicians made major contributions to game theory?",
+      "choices": [
+        "Carl Friedrich Gauss",
+        "Leonhard Euler",
+        "Stefan Banach",
+        "John Von Neumann"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "The metric prefix \"atto-\" makes a measurement how much smaller than the base unit?",
+      "choices": [
+        "One Quintillionth",
+        "One Billionth",
+        "One Quadrillionth",
+        "One Septillionth"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the plane curve proposed by Descartes to challenge Fermat's extremum-finding techniques called?",
+      "choices": [
+        "Elliptic Paraboloid of Descartes",
+        "Cartesian Coordinates",
+        "Folium of Descartes",
+        "Descarte's Helicoid"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "How many sides does a pentagon have?",
+      "choices": [
+        "9",
+        "5",
+        "6",
+        "4"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What are the first 6 digits of the number \"Pi\"?",
+      "choices": [
+        "3.14169",
+        "3.12423",
+        "3.14159",
+        "3.25812"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "How many zeptometres are inside one femtometre?",
+      "choices": [
+        "10",
+        "1,000,000",
+        "1,000,000,000",
+        "1000"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "How many square faces does a cube have?",
+      "choices": [
+        "6",
+        "4",
+        "8",
+        "10"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "How many books are in Euclid's Elements of Geometry?",
+      "choices": [
+        "13",
+        "8",
+        "10",
+        "17"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "How many Millibars (mbar) to 1 Inch of Mercury (inHg)",
+      "choices": [
+        "30.0",
+        "33.9",
+        "27.4",
+        "10.6"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What Greek letter is used to signify summation?",
+      "choices": [
+        "Delta",
+        "Sigma",
+        "Alpha",
+        "Omega"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "How many sides does a heptagon have?",
+      "choices": [
+        "8",
+        "6",
+        "7",
+        "5"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "The decimal number 31 in hexadecimal would be what?",
+      "choices": [
+        "3D",
+        "2E",
+        "1B",
+        "1F"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "The notion of a \"set that contains all sets which do not contain themselves\" is a paradoxical idea attributed to which English philosopher?",
+      "choices": [
+        "Francis Bacon",
+        "Bertrand Russel",
+        "John Locke",
+        "Alfred North Whitehead"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "In the complex plane, multiplying a given function by i rotates it anti-clockwise by how many degrees?",
+      "choices": [
+        "180",
+        "270",
+        "90",
+        "0"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "In a normal distribution, 95% of the data lies within how many standard deviations of the mean?",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "In the hexadecimal system, what number comes after 9?",
+      "choices": [
+        "10",
+        "The Number 0",
+        "The Letter A",
+        "16"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which mathematician refused the Fields Medal?",
+      "choices": [
+        "Andrew Wiles",
+        "Terence Tao",
+        "Grigori Perelman",
+        "Edward Witten"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "The French mathematician variste Galois is primarily known for his work in which?",
+      "choices": [
+        "Galois Theory",
+        "Galois' Continued Fractions",
+        "Galois' Method for PDE's",
+        "Abelian Integration"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Who proved Fermat's Last Theorem?",
+      "choices": [
+        "Andrew Wiles",
+        "Leonhard Euler",
+        "Carl Friedrich Gauss",
+        "Srinivasa Ramanujan"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the alphanumeric representation of the imaginary number?",
+      "choices": [
+        "e",
+        "i",
+        "n",
+        "x"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "To the nearest whole number, how many radians are in a whole circle?",
+      "choices": [
+        "3",
+        "6",
+        "4",
+        "5"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the equation for the area of a sphere?",
+      "choices": [
+        "4r^2",
+        "(1/3)hr^2",
+        "r^4",
+        "(4/3)r^3"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What's the square root of 49?",
+      "choices": [
+        "4",
+        "12",
+        "7",
+        "9"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What prime number comes next after 19?",
+      "choices": [
+        "25",
+        "23",
+        "21",
+        "27"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What type of function is x+2x+1?",
+      "choices": [
+        "Rational",
+        "Quadratic",
+        "Linear",
+        "Exponential"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the name of a nine sided polygon?",
+      "choices": [
+        "Hexagon",
+        "Nonagon",
+        "Octagon",
+        "Heptagon"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What shape does sin(x) or cos(x) make on a graph?",
+      "choices": [
+        "A Parabola",
+        "Waves",
+        "A Straight Line",
+        "Zig-Zags"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which two men are credited with independently discovering differential calculus?",
+      "choices": [
+        "Plato and Aristotle",
+        "Asiimov and Rutherford",
+        "Newton and Leibnitz",
+        "Dvorak and Smith"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the only Millennium Prize Problem that has been solved so far?",
+      "choices": [
+        "P vs. NP problem",
+        "Riemann Hypothesis",
+        "Poincar conjecture",
+        "Fermat's conjecture"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What is the correct order of operations for solving equations?",
+      "choices": [
+        "Addition, Multiplication, Division, Subtraction, Addition, Parentheses",
+        "Parentheses, Exponents, Addition, Substraction, Multiplication, Division",
+        "Parentheses, Exponents, Multiplication, Division, Addition, Subtraction",
+        "The order in which the operations are written."
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    }
+  ]
+}

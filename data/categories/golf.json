@@ -1,0 +1,446 @@
+{
+  "id": "golf",
+  "name": "Golf",
+  "questions": [
+    {
+      "id": "glf-001",
+      "q": "Who wrote the book \"Wappenbuch des Hans Ulrich Fisch\"?",
+      "choices": [
+        "Hans Ulrich Fisch",
+        "Johann Jakob Scheuchzer",
+        "Franz Hunolt",
+        "Alphonsus Maria de Liguori"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "glf-002",
+      "q": "Who wrote the book \"Historia Academiae scientiarum Pazmaniae archiepiscopalis ac Mar. Theresianae regiae literaria\"?",
+      "choices": [
+        "Yako Yakovski",
+        "Emma Wren Cooper",
+        "John King",
+        "George Fejer"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "glf-003",
+      "q": "Who wrote the book \"Der Militr-Maria Theresien-Orden und seine Mitglieder\"?",
+      "choices": [
+        "Clment Marot",
+        "Franz Xaver Kraus",
+        "Jeremias Risler",
+        "Jaromir Hirtenfeld"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "glf-004",
+      "q": "Who wrote the book \"Edmund Yates: His Recollections and Experiences\"?",
+      "choices": [
+        "Ioannis Kokkonis",
+        "Jean Bungartz",
+        "Edmund Yates",
+        "Cesare Cazzani"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "glf-005",
+      "q": "Who wrote the book \"Nuova statistica della Svizzera: Tavole statistiche per servire di supplimento\"?",
+      "choices": [
+        "Alphonsus Maria de Liguori",
+        "Stefano Franscini",
+        "Ladislao Belasko",
+        "Concepcin Gimeno de Flaquer"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "glf-006",
+      "q": "Who wrote the book \"Nuova statistica della Svizzera\"?",
+      "choices": [
+        "George Hay",
+        "Johan Fredrik Muncktell",
+        "Stefano Franscini",
+        "Wilson Armistead"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "glf-007",
+      "q": "Who wrote the book \"Monumens de la vie privee des douze cesars\"?",
+      "choices": [
+        "Pierre-Franois Hugues d'Hancarville",
+        "Armand-Prosper Faugre",
+        "Jacob van Lennep",
+        "Pierre de Nolhac"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "glf-008",
+      "q": "Who wrote the book \"Investigaciones sobre minerales auriferos o guia para encontrarlos, reconocerlos y ensayarlos\"?",
+      "choices": [
+        "Llus Fiter",
+        "Agustn Martnez Alcbar",
+        "Ladislao Belasko",
+        "Roger Baxter"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "glf-009",
+      "q": "Who wrote the book \"Nauka kristianska za kristianete od filibeliskata Darxiava\"?",
+      "choices": [
+        "Yako Yakovski",
+        "Johan Fredrik Muncktell",
+        "Hans Ulrich Fisch",
+        "Jacob van Lennep"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "glf-010",
+      "q": "Who wrote the book \"Zee en lantreize, door verscheide gewesten van Oostindien\"?",
+      "choices": [
+        "Johan Nieuhof",
+        "John King",
+        "Pierre-Franois Hugues d'Hancarville",
+        "Yako Yakovski"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "glf-011",
+      "q": "Who wrote the book \"Lettres Sophie\"?",
+      "choices": [
+        "Frank Dillon",
+        "Salamon Rysinski",
+        "Honor Gabriel Riqueti, comte de Mirabeau",
+        "Jean Bungartz"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "glf-012",
+      "q": "Who wrote the book \"Kav ha-Yashar\"?",
+      "choices": [
+        "Ladislao Belasko",
+        "William John Hamilton",
+        "Jean Bungartz",
+        "Tsevi Hirsh aidanoer"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "glf-013",
+      "q": "Who wrote the book \"Nederlandsche bezittingen in Azie, Amerika, en Afrika\"?",
+      "choices": [
+        "Armand-Prosper Faugre",
+        "Stefano Franscini",
+        "Georg Aster",
+        "Johannes van den Bosch"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "glf-014",
+      "q": "Who wrote the book \"Madres de hombres clebres:\"?",
+      "choices": [
+        "Emma Wren Cooper",
+        "Henri de Saussure",
+        "Antonio de Castro y Casaliz",
+        "Concepcin Gimeno de Flaquer"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "glf-015",
+      "q": "Who wrote the book \"Repository of the Lives and Portraits of Distinguished Americans\"?",
+      "choices": [
+        "Joseph Delaplaine",
+        "William John Hamilton",
+        "Alfredo de Laffitte y Obineta",
+        "Jaromir Hirtenfeld"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "glf-016",
+      "q": "Who wrote the book \"Bibliographisch-statistische bersicht der Literatur des streichischen Kaiserstaates\"?",
+      "choices": [
+        "Constant von Wurzbach",
+        "Thomas Franois Drake",
+        "Samuil Micu-Klein",
+        "Honor Gabriel Riqueti, comte de Mirabeau"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "glf-017",
+      "q": "Who wrote the book \"Penses, fragments et lettres de Blaise Pascal, publis pour la premire fois conformment aux manuscrits originaux en grande partie indits\"?",
+      "choices": [
+        "Ma Zhu",
+        "Blaise Pascal",
+        "Johan Fredrik Muncktell",
+        "Eduard de Dene"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "glf-018",
+      "q": "Who wrote the book \"Leben August Gottlieb Spannenbergs, Bischofs der evangelischen Brderkirche (German)\"?",
+      "choices": [
+        "Girolamo de Rada",
+        "Yako Yakovski",
+        "Thomas Franois Drake",
+        "Jeremias Risler"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "glf-019",
+      "q": "Who wrote the book \"Histria i novena de Nostra Senyora de Meritxell\"?",
+      "choices": [
+        "Llus Fiter",
+        "Jacob van Lennep",
+        "Grigor Gaydadzhiyski",
+        "Edmund Yates"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "glf-020",
+      "q": "Who wrote the book \"Physiological Plant Anatomy\"?",
+      "choices": [
+        "Cesare Cazzani",
+        "Johan Fredrik Muncktell",
+        "Thodore de Mayerne",
+        "Gottlieb Haberlandt"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "glf-021",
+      "q": "Who wrote the book \"Life in India\"?",
+      "choices": [
+        "John Welsh Dulles",
+        "Alfredo de Laffitte y Obineta",
+        "John King",
+        "Wilson Armistead"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "glf-022",
+      "q": "Who wrote the book \"Die Schwmme Mitteldeutschlands, in besondere des Herzogthums\"?",
+      "choices": [
+        "Pierre-Franois Hugues d'Hancarville",
+        "Edmund Yates",
+        "Friedrich Staude",
+        "Clment Marot"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "glf-023",
+      "q": "Who wrote the book \"Plain Words on the Art and Practice of Illuminating (book)\"?",
+      "choices": [
+        "Emma Wren Cooper",
+        "lvaro Retana",
+        "Ramn Ortiz de Zrate",
+        "Thomas Dilworth"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "glf-024",
+      "q": "Who wrote the book \"Gua prctica del diplomtico espaol\"?",
+      "choices": [
+        "Antonio de Castro y Casaliz",
+        "Franz Xaver Kraus",
+        "Gheorghe incai",
+        "Johan Fredrik Muncktell"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "glf-025",
+      "q": "Who wrote the book \"Tunis. Land und Leute geschildert.\"?",
+      "choices": [
+        "George Fejer",
+        "Thomas Franois Drake",
+        "Llus Fiter",
+        "Ernst von Hesse-Wartegg"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "glf-026",
+      "q": "Who wrote the book \"Researches in Asia Minor, Pontus, and Armenia: with some account of their antiquities and geology\"?",
+      "choices": [
+        "William John Hamilton",
+        "Stefano Mulinari",
+        "Thomas Atkins",
+        "Ramn Ortiz de Zrate"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "glf-027",
+      "q": "Who wrote the book \"The Women of Israel\"?",
+      "choices": [
+        "Stefano Franscini",
+        "Grace Aguilar",
+        "Wilson Armistead",
+        "Friedrich Staude"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "glf-028",
+      "q": "Who wrote the book \"Les correspondants d'Alde Manuce: matriaux nouveaux d'histoire littraire, 1483-1514\"?",
+      "choices": [
+        "Edmund Yates",
+        "Pierre de Nolhac",
+        "Ernst von Hesse-Wartegg",
+        "William John Hamilton"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "glf-029",
+      "q": "Who wrote the book \"Christ in art\"?",
+      "choices": [
+        "Wilson Armistead",
+        "Johann Jakob Scheuchzer",
+        "Edward Eggleston",
+        "Paul von Ballus"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "glf-030",
+      "q": "Who wrote the book \"Works of the Right Rev. Bishop Hay of Edinburgh\"?",
+      "choices": [
+        "lvaro Retana",
+        "Wilson Armistead",
+        "Jaromir Hirtenfeld",
+        "George Hay"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "glf-031",
+      "q": "Who wrote the book \"Hunolt Sermons\"?",
+      "choices": [
+        "Llus Fiter",
+        "Franz Hunolt",
+        "Ladislao Belasko",
+        "Johann Jakob Scheuchzer"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "glf-032",
+      "q": "Who wrote the book \"Sermons for all the Sundays in the year\"?",
+      "choices": [
+        "John King",
+        "Alphonsus Maria de Liguori",
+        "Henri de Saussure",
+        "Franz Hunolt"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "glf-033",
+      "q": "Who wrote the book \"Meditations For Every Day In The Year\"?",
+      "choices": [
+        "Roger Baxter",
+        "Cesare Cazzani",
+        "Constant von Wurzbach",
+        "Leonhard Johannes Frohnmeyer"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "glf-034",
+      "q": "Who wrote the book \"Tierra euskara\"?",
+      "choices": [
+        "Alfredo de Laffitte y Obineta",
+        "Petar Arabadzhiyski",
+        "Peter August Mller Tauber",
+        "Leonhard Johannes Frohnmeyer"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "glf-035",
+      "q": "Who wrote the book \"Biografa de Juan Sebastin del Cano\"?",
+      "choices": [
+        "Ladislao Belasko",
+        "Bernardino Biondelli",
+        "Clment Marot",
+        "Antonio de Castro y Casaliz"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "glf-036",
+      "q": "Who wrote the book \"De lotgevallen van Klaasje Zevenster\"?",
+      "choices": [
+        "Jacob van Lennep",
+        "Pierre-Franois Hugues d'Hancarville",
+        "Franz Xaver Kraus",
+        "Thodore de Mayerne"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "glf-037",
+      "q": "Who wrote the book \"Anlisis histrico-crtico de la Legislacin espaola\"?",
+      "choices": [
+        "Agustn Martnez Alcbar",
+        "Franz Hunolt",
+        "Johannes van den Bosch",
+        "Ramn Ortiz de Zrate"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "glf-038",
+      "q": "Who wrote the book \"Proverbiorum Polonicorum\"?",
+      "choices": [
+        "Thomas Dilworth",
+        "Grace Aguilar",
+        "Salamon Rysinski",
+        "Honor Gabriel Riqueti, comte de Mirabeau"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "glf-039",
+      "q": "Who wrote the book \"Przysowia ludu litewskiego\"?",
+      "choices": [
+        "Pierre-Franois Hugues d'Hancarville",
+        "Ladislao Belasko",
+        "Liudvikas Adomas Juceviius",
+        "Alfredo de Laffitte y Obineta"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "glf-040",
+      "q": "Which of these works was written by Paul von Ballus?",
+      "choices": [
+        "Conference on the antiquity of the Albanian language and its grammar",
+        "Elementa linguae daco-romanae sive valachicae",
+        "A Tribute for the Negro",
+        "Preburg und seine Umgebungen"
+      ],
+      "correct": 3
+    }
+  ]
+}

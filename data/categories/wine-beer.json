@@ -1,0 +1,281 @@
+{
+  "id": "wine-beer",
+  "name": "Wine & Beer",
+  "questions": [
+    {
+      "id": "wbr-001",
+      "q": "What is the main grape in most red Bordeaux blends from the left bank?",
+      "choices": [
+        "Cabernet Sauvignon",
+        "Riesling",
+        "Pinot Grigio",
+        "Chardonnay"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wbr-002",
+      "q": "Which country is the Champagne region in?",
+      "choices": [
+        "Italy",
+        "France",
+        "Spain",
+        "Argentina"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wbr-003",
+      "q": "What gas makes beer and sparkling wine bubbly?",
+      "choices": [
+        "Oxygen",
+        "Nitrogen only",
+        "Carbon dioxide",
+        "Helium"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wbr-004",
+      "q": "Which beer style is top-fermented and often amber or copper?",
+      "choices": [
+        "Lager",
+        "Pilsner",
+        "Light lager",
+        "Ale"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wbr-005",
+      "q": "What is the primary grape in red Burgundy wines?",
+      "choices": [
+        "Pinot Noir",
+        "Merlot",
+        "Syrah",
+        "Zinfandel"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wbr-006",
+      "q": "Which white wine grape is known for high acidity and green apple notes?",
+      "choices": [
+        "Malbec",
+        "Sauvignon Blanc",
+        "Cabernet Franc",
+        "Nebbiolo"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wbr-007",
+      "q": "What does \"IPA\" stand for in beer?",
+      "choices": [
+        "Irish Pale Ale",
+        "Italian Pilsner Ale",
+        "India Pale Ale",
+        "International Pale Ale"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wbr-008",
+      "q": "Which country is famous for Rioja wine?",
+      "choices": [
+        "Portugal",
+        "Greece",
+        "Chile",
+        "Spain"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wbr-009",
+      "q": "What is wort in brewing?",
+      "choices": [
+        "Unfermented malt sugar liquid",
+        "Finished beer foam",
+        "Hop flowers",
+        "Yeast cake"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wbr-010",
+      "q": "Which sparkling wine is made in Italy using the tank method often?",
+      "choices": [
+        "Champagne",
+        "Prosecco",
+        "Port",
+        "Sherry"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wbr-011",
+      "q": "What is the role of hops in beer?",
+      "choices": [
+        "Color only",
+        "Alcohol only",
+        "Bitterness, aroma, and preservation",
+        "Carbonation only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wbr-012",
+      "q": "Which fortified wine is aged in solera systems in Spain?",
+      "choices": [
+        "Champagne",
+        "Riesling",
+        "Beaujolais",
+        "Sherry"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wbr-013",
+      "q": "What does \"dry\" mean for wine?",
+      "choices": [
+        "Low residual sugar",
+        "Very sweet",
+        "Highly carbonated",
+        "Always red"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wbr-014",
+      "q": "Which beer style is bottom-fermented and cold-conditioned?",
+      "choices": [
+        "Ale",
+        "Lager",
+        "Stout",
+        "Saison"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wbr-015",
+      "q": "What is the classic grape for red Chianti?",
+      "choices": [
+        "Tempranillo",
+        "Syrah",
+        "Sangiovese",
+        "Gamay"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wbr-016",
+      "q": "Which dessert wine is made from grapes affected by noble rot?",
+      "choices": [
+        "Moscato d’Asti only",
+        "Prosecco",
+        "Light lager",
+        "Sauternes / Tokaji-style"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wbr-017",
+      "q": "What is tannin in wine?",
+      "choices": [
+        "A compound that creates drying sensations, often from skins and oak",
+        "A sugar",
+        "A color dye",
+        "A type of yeast"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wbr-018",
+      "q": "Which beer style is dark, roasted, and often creamy on nitro?",
+      "choices": [
+        "Pilsner",
+        "Stout / porter family",
+        "Wheat beer",
+        "Pale lager"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wbr-019",
+      "q": "What is a \"vintage\" on a wine label?",
+      "choices": [
+        "The bottling plant",
+        "The cork type",
+        "The year the grapes were harvested",
+        "The alcohol percentage"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wbr-020",
+      "q": "Which spirit is beer before distillation related to, in production?",
+      "choices": [
+        "Vodka only",
+        "Tequila",
+        "Rum",
+        "Whiskey / grain spirit"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wbr-021",
+      "q": "What is malolactic fermentation often used to do in wine?",
+      "choices": [
+        "Soften acidity into creamier notes",
+        "Add carbonation",
+        "Increase sweetness always",
+        "Remove all color"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wbr-022",
+      "q": "Which hop-forward beer style is pale and often citrusy?",
+      "choices": [
+        "Bock",
+        "Pale ale / IPA family",
+        "Doppelbock",
+        "Barleywine"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wbr-023",
+      "q": "What is the standard serving temperature idea for most red wines?",
+      "choices": [
+        "Freezing",
+        "Boiling",
+        "Cool room temperature, not ice cold",
+        "Body temperature only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wbr-024",
+      "q": "Which wine region is in Argentina, famous for Malbec?",
+      "choices": [
+        "Bordeaux",
+        "Burgundy",
+        "Mosel",
+        "Mendoza"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wbr-025",
+      "q": "What is a sommelier?",
+      "choices": [
+        "A trained wine professional",
+        "A brewer of stout",
+        "A distiller of rum",
+        "A coffee roaster"
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "id": "languages",
+  "name": "Languages",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:59:09.834Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "What language has the most native speakers worldwide?",
+      "choices": [
+        "Spanish",
+        "English",
+        "Hindi",
+        "Mandarin Chinese"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What language family does English belong to?",
+      "choices": [
+        "Romance",
+        "Slavic",
+        "Celtic",
+        "Germanic"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What is the official language of Brazil?",
+      "choices": [
+        "French",
+        "Portuguese",
+        "English",
+        "Spanish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What ancient language is the root of French, Spanish, and Italian?",
+      "choices": [
+        "Arabic",
+        "Greek",
+        "Latin",
+        "Sanskrit"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What writing system is used for Japanese along with kanji?",
+      "choices": [
+        "Hangul",
+        "Kana",
+        "Cyrillic",
+        "Devanagari"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What language is primarily spoken in Iran?",
+      "choices": [
+        "Persian (Farsi)",
+        "Arabic",
+        "Turkish",
+        "Kurdish only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What language family includes Spanish, French, and Portuguese?",
+      "choices": [
+        "Germanic",
+        "Indo-Aryan",
+        "Slavic",
+        "Romance"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What is the most widely spoken language in India by number of speakers?",
+      "choices": [
+        "Hindi",
+        "Telugu",
+        "Bengali",
+        "Marathi"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What constructed international language was created by L. L. Zamenhof?",
+      "choices": [
+        "Volapuk",
+        "Interlingua",
+        "Esperanto",
+        "Lojban"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What language uses the Hangul alphabet?",
+      "choices": [
+        "Korean",
+        "Japanese",
+        "Mongolian",
+        "Chinese"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What language is the primary official language of Switzerland alongside others?",
+      "choices": [
+        "German",
+        "Dutch",
+        "Swedish",
+        "English"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What Semitic language is written right-to-left and is sacred in Islam?",
+      "choices": [
+        "Arabic",
+        "Hebrew",
+        "Amharic",
+        "Aramaic"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What language family does Russian belong to?",
+      "choices": [
+        "Slavic",
+        "Romance",
+        "Baltic",
+        "Germanic"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What is the oldest known written language of Mesopotamia?",
+      "choices": [
+        "Akkadian",
+        "Sumerian",
+        "Aramaic",
+        "Babylonian"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What language has the largest number of total speakers including second language?",
+      "choices": [
+        "Spanish",
+        "Hindi",
+        "English",
+        "Mandarin Chinese"
+      ],
+      "correct": 2
+    }
+  ]
+}

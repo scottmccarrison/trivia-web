@@ -1,0 +1,281 @@
+{
+  "id": "holidays",
+  "name": "Holidays",
+  "questions": [
+    {
+      "id": "hol-001",
+      "q": "Which holiday is celebrated on December 25 in many countries?",
+      "choices": [
+        "Christmas",
+        "Eid al-Fitr",
+        "Diwali",
+        "Hanukkah"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hol-002",
+      "q": "What is Halloween associated with?",
+      "choices": [
+        "January 1 only",
+        "October 31, costumes, and trick-or-treating",
+        "July 4 only",
+        "Easter only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hol-003",
+      "q": "Which US holiday is on July 4?",
+      "choices": [
+        "Thanksgiving",
+        "Labor Day",
+        "Independence Day",
+        "Memorial Day"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hol-004",
+      "q": "What is Hanukkah?",
+      "choices": [
+        "A Hindu festival",
+        "A secular new year",
+        "A harvest festival only",
+        "A Jewish festival of lights lasting eight nights"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hol-005",
+      "q": "Which holiday includes fasting during the day for many Muslims?",
+      "choices": [
+        "Ramadan (and Eid al-Fitr after)",
+        "Christmas",
+        "Halloween",
+        "Valentine’s Day"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hol-006",
+      "q": "What is the traditional Thanksgiving meal centerpiece in the US?",
+      "choices": [
+        "Sushi platter",
+        "Roast turkey",
+        "Pizza",
+        "Tacos"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hol-007",
+      "q": "Which holiday is known for colored eggs and a bunny in many cultures?",
+      "choices": [
+        "Diwali",
+        "Passover",
+        "Easter",
+        "Lunar New Year"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hol-008",
+      "q": "What is Diwali?",
+      "choices": [
+        "A Christian feast",
+        "A national holiday in Japan only",
+        "A solstice only",
+        "A festival of lights celebrated in Hindu, Jain, and Sikh traditions"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hol-009",
+      "q": "Which holiday is associated with hearts and cards in mid-February?",
+      "choices": [
+        "Valentine’s Day",
+        "New Year’s Day",
+        "Cinco de Mayo",
+        "St. Patrick’s Day"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hol-010",
+      "q": "What is the Lunar New Year also known as in many East Asian cultures?",
+      "choices": [
+        "Easter",
+        "Spring Festival / Tết / Seollal (regional names)",
+        "Thanksgiving",
+        "Halloween"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hol-011",
+      "q": "Which holiday is on January 1?",
+      "choices": [
+        "Independence Day",
+        "Christmas",
+        "New Year’s Day",
+        "Labor Day"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hol-012",
+      "q": "What is Passover?",
+      "choices": [
+        "A Christian holy week only",
+        "A harvest festival only",
+        "A secular holiday",
+        "A Jewish holiday commemorating the Exodus"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hol-013",
+      "q": "Which holiday is strongly associated with the color green and shamrocks?",
+      "choices": [
+        "St. Patrick’s Day",
+        "Christmas",
+        "Easter",
+        "Diwali"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hol-014",
+      "q": "What is Eid al-Fitr?",
+      "choices": [
+        "A Jewish fast day",
+        "The festival marking the end of Ramadan",
+        "A Christian feast",
+        "A lunar eclipse"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hol-015",
+      "q": "Which holiday is on the fourth Thursday of November in the US?",
+      "choices": [
+        "Christmas",
+        "Memorial Day",
+        "Thanksgiving",
+        "Columbus Day / Indigenous Peoples’ Day"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hol-016",
+      "q": "What is Carnival / Mardi Gras associated with?",
+      "choices": [
+        "A type of Christmas tree",
+        "A summer solstice only",
+        "A tax deadline",
+        "Festivities before Lent"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hol-017",
+      "q": "Which holiday includes lighting a menorah?",
+      "choices": [
+        "Hanukkah",
+        "Easter",
+        "Diwali",
+        "Halloween"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hol-018",
+      "q": "What is Earth Day about?",
+      "choices": [
+        "A new phone release",
+        "Environmental awareness, April 22",
+        "A sports final",
+        "A tax holiday"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hol-019",
+      "q": "Which holiday is observed with a national moment of remembrance for US soldiers who died in service?",
+      "choices": [
+        "Labor Day",
+        "Veterans Day",
+        "Memorial Day",
+        "Presidents’ Day"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hol-020",
+      "q": "What is Ramadan?",
+      "choices": [
+        "A Jewish holiday",
+        "A Christian feast",
+        "A secular festival",
+        "A holy month of fasting in Islam"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hol-021",
+      "q": "Which holiday is known for trick-or-treating?",
+      "choices": [
+        "Halloween",
+        "Easter",
+        "New Year’s",
+        "Thanksgiving"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hol-022",
+      "q": "What is Cinco de Mayo?",
+      "choices": [
+        "Mexican Independence Day (Sept 16)",
+        "A celebration of a Mexican battle victory on May 5",
+        "A US federal holiday",
+        "A harvest moon festival"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hol-023",
+      "q": "Which holiday features fireworks in many countries on New Year’s Eve?",
+      "choices": [
+        "Easter Sunday",
+        "Thanksgiving",
+        "New Year’s Eve / Day",
+        "Rosh Hashanah"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hol-024",
+      "q": "What is Rosh Hashanah?",
+      "choices": [
+        "A Christian holy day",
+        "A Buddhist festival",
+        "A national holiday in France",
+        "The Jewish New Year"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hol-025",
+      "q": "Which holiday is associated with giving thanks and family meals in Canada in October?",
+      "choices": [
+        "Canadian Thanksgiving",
+        "Canada Day",
+        "Boxing Day",
+        "Victoria Day"
+      ],
+      "correct": 0
+    }
+  ]
+}

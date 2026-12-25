@@ -1,0 +1,446 @@
+{
+  "id": "olympics",
+  "name": "Olympics",
+  "questions": [
+    {
+      "id": "oly-001",
+      "q": "Prior to 2018, which car company is the only Japanese company which won the 24 Hours of Le Mans?",
+      "choices": [
+        "Toyota",
+        "Subaru",
+        "Mazda",
+        "Nissan"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "oly-002",
+      "q": "In Baseball, how many times does the ball have to be pitched outside of the strike zone before the batter is walked?",
+      "choices": [
+        "1",
+        "4",
+        "2",
+        "3"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "oly-003",
+      "q": "Who won the 2011 Stanley Cup?",
+      "choices": [
+        "Montreal Canadiens",
+        "Boston Bruins",
+        "New York Rangers",
+        "Toronto Maple Leafs"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "oly-004",
+      "q": "Which country produced football players such as Cafu, Roberto Carlos and Pel?",
+      "choices": [
+        "Argentina",
+        "Portugal",
+        "Brazil",
+        "Spain"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "oly-005",
+      "q": "Which English football team is nicknamed 'The Tigers'?",
+      "choices": [
+        "Cardiff City",
+        "Bristol City",
+        "Hull City",
+        "Manchester City"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "oly-006",
+      "q": "Who has played the most tournaments in the German national soccer team?",
+      "choices": [
+        "Miroslav Klose",
+        "Philipp Lahm",
+        "Oliver Kahn",
+        "Lothar Matthus"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "oly-007",
+      "q": "Which African American is in part responsible for integrating Major League baseball?",
+      "choices": [
+        "Jackie Robinson",
+        "Curt Flood",
+        "Roy Campanella",
+        "Satchell Paige"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "oly-008",
+      "q": "With which doubles partner did John McEnroe have most success?",
+      "choices": [
+        "Mark Woodforde",
+        "Peter Fleming",
+        "Michael Stich",
+        "Mary Carillo"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "oly-009",
+      "q": "When was the FC Schalke 04 founded?",
+      "choices": [
+        "1904",
+        "1909",
+        "2008",
+        "1999"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "oly-010",
+      "q": "In Canadian football, scoring a rouge is worth how many points?",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "oly-011",
+      "q": "Which sport is NOT traditionally played during the Mongolian Naadam festival?",
+      "choices": [
+        "American Football",
+        "Wrestling",
+        "Archery",
+        "Horse-Racing"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "oly-012",
+      "q": "In bowling, what is the term used for getting three consecutive strikes?",
+      "choices": [
+        "Flamingo",
+        "Turkey",
+        "Birdie",
+        "Eagle"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "oly-013",
+      "q": "Who won NFL Super Bowl LI? (51)",
+      "choices": [
+        "Falcons",
+        "Broncos",
+        "Patriots",
+        "Eagles"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "oly-014",
+      "q": "Who scored the injury time winning goal in the 1999 UEFA Champions League final between Manchester United and Bayern Munich?",
+      "choices": [
+        "Dwight Yorke",
+        "Ole Gunnar Solskjr",
+        "Andy Cole",
+        "David Beckham"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "oly-015",
+      "q": "In baseball, how many fouls are an out?",
+      "choices": [
+        "5",
+        "3",
+        "2",
+        "0"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "oly-016",
+      "q": "Where was the Games of the XXII Olympiad held?",
+      "choices": [
+        "Barcelona",
+        "Moscow",
+        "Tokyo",
+        "Los Angeles"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "oly-017",
+      "q": "Which team has won the most Stanley Cups in the NHL?",
+      "choices": [
+        "Chicago Blackhawks",
+        "Montreal Canadians",
+        "Toronto Maple Leafs",
+        "Detroit Red Wings"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "oly-018",
+      "q": "Who is regarded as the best Romanian footballer of all time?",
+      "choices": [
+        "Gheorghe Hagi",
+        "Cristian Chivu",
+        "Nicolae Dobrin",
+        "Gheorghe Popescu"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "oly-019",
+      "q": "Who won the UEFA Champions League in 2017?",
+      "choices": [
+        "Atletico Madrid",
+        "Real Madrid C.F.",
+        "AS Monaco FC",
+        "Juventus F.C."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "oly-020",
+      "q": "What year did the New Orleans Saints win the Super Bowl?",
+      "choices": [
+        "2010",
+        "2008",
+        "2009",
+        "2011"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "oly-021",
+      "q": "What cricketing term denotes a batsman being dismissed with a score of zero?",
+      "choices": [
+        "Duck",
+        "Bye",
+        "Beamer",
+        "Carry"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "oly-022",
+      "q": "What was Sir Donald Bradman's batting average in test matches?",
+      "choices": [
+        "100",
+        "69.51",
+        "99.94",
+        "44.78"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "oly-023",
+      "q": "At which race was the 2018 F1 Drivers Championship won?",
+      "choices": [
+        "United States",
+        "Belgium",
+        "Abu Dhabi",
+        "Mexico"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "oly-024",
+      "q": "Which Formula One driver was nicknamed 'The Professor'?",
+      "choices": [
+        "Ayrton Senna",
+        "Niki Lauda",
+        "Emerson Fittipaldi",
+        "Alain Prost"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "oly-025",
+      "q": "Which NBA player has the most games played over the course of their career?",
+      "choices": [
+        "Robert Parish",
+        "Kareem Abdul-Jabbar",
+        "Kevin Garnett",
+        "Kobe Bryant"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "oly-026",
+      "q": "Who won the 2016 Formula 1 World Driver's Championship?",
+      "choices": [
+        "Nico Rosberg",
+        "Lewis Hamilton",
+        "Max Verstappen",
+        "Kimi Raikkonen"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "oly-027",
+      "q": "Who is often called \"the Maestro\" in the men's tennis circuit?",
+      "choices": [
+        "Bill Tilden",
+        "Boris Becker",
+        "Roger Federer",
+        "Pete Sampras"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "oly-028",
+      "q": "Which team was the 2014-2015 NBA Champions?",
+      "choices": [
+        "Cleveland Cavaliers",
+        "Houston Rockets",
+        "Atlanta Hawks",
+        "Golden State Warriors"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "oly-029",
+      "q": "Who won the 2017 Formula One World Drivers' Championship?",
+      "choices": [
+        "Sebastian Vettel",
+        "Nico Rosberg",
+        "Max Verstappen",
+        "Lewis Hamilton"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "oly-030",
+      "q": "The 1988 Formula 1 season had McLaren win all but one race, what race did they not win?",
+      "choices": [
+        "Japanese Grand Prix",
+        "Monaco Grand Prix",
+        "Brazilian Grand Prix",
+        "Italian Grand Prix"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "oly-031",
+      "q": "How many games did Arsenal FC go unbeaten during the 2003-2004 season of the English Premier League",
+      "choices": [
+        "51",
+        "49",
+        "22",
+        "38"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "oly-032",
+      "q": "What is the nickname of Northampton town's rugby union club?",
+      "choices": [
+        "Harlequins",
+        "Saracens",
+        "Wasps",
+        "Saints"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "oly-033",
+      "q": "The UEFA Champions League is an annual club football competition featuring clubs from which continent?",
+      "choices": [
+        "South America",
+        "Europe",
+        "Africa",
+        "Asia"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "oly-034",
+      "q": "Which country did Kabaddi, a contact sport involving tackling, originate from?",
+      "choices": [
+        "India",
+        "Australia",
+        "Turkey",
+        "Cambodia"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "oly-035",
+      "q": "Which is Kenesisa Bekele's personal best at marathon?",
+      "choices": [
+        "2:01:12",
+        "2:01:41",
+        "2:01:45",
+        "2:01:51"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "oly-036",
+      "q": "Which of these teams has Jaromir Jagr not played for?",
+      "choices": [
+        "New York Islanders",
+        "Calgary Flames",
+        "New Jersey Devils",
+        "Dallas Stars"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "oly-037",
+      "q": "Which darts player has won the most World Championship titles?",
+      "choices": [
+        "Michael van Gerwen",
+        "Raymond van Barneveld",
+        "Phil Taylor",
+        "Eric Bristow"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "oly-038",
+      "q": "Which city did the former NHL team \"The Nordiques\" originiate from?",
+      "choices": [
+        "Houston",
+        "Montreal",
+        "Quebec City",
+        "New York"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "oly-039",
+      "q": "Which of the following player scored a hat-trick during their Manchester United debut?",
+      "choices": [
+        "Cristiano Ronaldo",
+        "Wayne Rooney",
+        "Robin Van Persie",
+        "David Beckham"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "oly-040",
+      "q": "Who did Steven Gerrard win the Champions League with?",
+      "choices": [
+        "Liverpool",
+        "Real Madrid",
+        "Chelsea",
+        "Man City"
+      ],
+      "correct": 0
+    }
+  ]
+}

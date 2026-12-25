@@ -1,0 +1,173 @@
+{
+  "id": "weather",
+  "name": "Weather",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:59:09.838Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "What instrument measures atmospheric pressure?",
+      "choices": [
+        "Anemometer",
+        "Thermometer",
+        "Barometer",
+        "Hygrometer"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What scale is commonly used to rate tornado intensity?",
+      "choices": [
+        "Saffir-Simpson scale",
+        "Richter scale",
+        "Beaufort scale",
+        "Fujita scale"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What scale rates hurricane wind intensity?",
+      "choices": [
+        "Saffir-Simpson scale",
+        "Fujita scale",
+        "Richter scale",
+        "Mercalli scale"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What weather phenomenon is a rapidly rotating column of air over land?",
+      "choices": [
+        "Blizzard",
+        "Monsoon",
+        "Hurricane",
+        "Tornado"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What tropical storm system is called a hurricane in the Atlantic?",
+      "choices": [
+        "Tropical cyclone",
+        "Typhoon only",
+        "Tornado",
+        "Cyclonic wave"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What frozen precipitation falls as ice crystals?",
+      "choices": [
+        "Graupel only",
+        "Hail",
+        "Snow",
+        "Sleet"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What electrical discharge during a storm is called lightning?",
+      "choices": [
+        "St. Elmo's fire",
+        "Aurora",
+        "Thunder",
+        "Lightning"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What instrument measures wind speed?",
+      "choices": [
+        "Thermometer",
+        "Rain gauge",
+        "Anemometer",
+        "Barometer"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What weather condition involves falling ice pellets larger than 5 mm?",
+      "choices": [
+        "Hail",
+        "Snow",
+        "Sleet",
+        "Graupel"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What warm ocean current influences global weather patterns?",
+      "choices": [
+        "Gulf Stream only",
+        "El Nino",
+        "La Nina",
+        "Humboldt Current"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What cloud type is often associated with thunderstorms?",
+      "choices": [
+        "Cumulonimbus",
+        "Stratus",
+        "Altostratus",
+        "Cirrus"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What temperature scale sets water freezing at 32 degrees?",
+      "choices": [
+        "Celsius",
+        "Fahrenheit",
+        "Kelvin",
+        "Rankine"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What seasonal wind shift brings heavy rains to South Asia?",
+      "choices": [
+        "Trade winds",
+        "Monsoon",
+        "Chinook",
+        "Mistral"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What instrument measures humidity?",
+      "choices": [
+        "Thermometer",
+        "Barometer",
+        "Anemometer",
+        "Hygrometer"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What phenomenon is a prolonged period of abnormally low rainfall?",
+      "choices": [
+        "Drought",
+        "Blizzard",
+        "Flood",
+        "Tornado outbreak"
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "id": "philosophy",
+  "name": "Philosophy",
+  "questions": [
+    {
+      "id": "phi-001",
+      "q": "Who wrote The Republic?",
+      "choices": [
+        "Plato",
+        "Aristotle",
+        "Socrates",
+        "Kant"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "phi-002",
+      "q": "Which philosopher is known for the categorical imperative?",
+      "choices": [
+        "John Locke",
+        "Immanuel Kant",
+        "David Hume",
+        "Jeremy Bentham"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "phi-003",
+      "q": "Who said \"I think, therefore I am\"?",
+      "choices": [
+        "Friedrich Nietzsche",
+        "Søren Kierkegaard",
+        "René Descartes",
+        "John Stuart Mill"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "phi-004",
+      "q": "Which school of philosophy is associated with Stoicism?",
+      "choices": [
+        "Pure hedonism",
+        "Logical positivism only",
+        "Solipsism",
+        "Virtue ethics through reason and endurance"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "phi-005",
+      "q": "Which philosopher wrote Beyond Good and Evil?",
+      "choices": [
+        "Friedrich Nietzsche",
+        "Sartre",
+        "Camus",
+        "Wittgenstein"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "phi-006",
+      "q": "What is epistemology?",
+      "choices": [
+        "The study of being",
+        "The study of knowledge",
+        "The study of ethics only",
+        "The study of language only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "phi-007",
+      "q": "Who wrote Utilitarianism / developed utilitarian ethics with Bentham?",
+      "choices": [
+        "Thomas Hobbes",
+        "Jean-Jacques Rousseau",
+        "John Stuart Mill",
+        "Ayn Rand"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "phi-008",
+      "q": "Which philosopher is famous for the social contract theory with the general will?",
+      "choices": [
+        "Adam Smith",
+        "Karl Marx",
+        "Plato",
+        "Jean-Jacques Rousseau"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "phi-009",
+      "q": "What does \"tabula rasa\" mean in philosophy?",
+      "choices": [
+        "Blank slate of the mind",
+        "Eternal return",
+        "Categorical good",
+        "Absolute spirit"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "phi-010",
+      "q": "Who wrote Being and Nothingness?",
+      "choices": [
+        "Martin Heidegger",
+        "Jean-Paul Sartre",
+        "Simone de Beauvoir",
+        "Albert Camus"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "phi-011",
+      "q": "Which ancient philosopher was known for living in a tub / cynic lifestyle?",
+      "choices": [
+        "Epicurus",
+        "Zeno",
+        "Diogenes",
+        "Plotinus"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "phi-012",
+      "q": "What is the trolley problem used to explore?",
+      "choices": [
+        "Proof of the soul",
+        "Geometry of space",
+        "Economic inflation",
+        "Ethical trade-offs in moral dilemmas"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "phi-013",
+      "q": "Who wrote Critique of Pure Reason?",
+      "choices": [
+        "Immanuel Kant",
+        "G. W. F. Hegel",
+        "Arthur Schopenhauer",
+        "John Locke"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "phi-014",
+      "q": "Which philosopher wrote Thus Spoke Zarathustra?",
+      "choices": [
+        "Søren Kierkegaard",
+        "Friedrich Nietzsche",
+        "Karl Jaspers",
+        "Hannah Arendt"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "phi-015",
+      "q": "What is ontology?",
+      "choices": [
+        "A method of cooking",
+        "A type of logic puzzle",
+        "The study of being / what exists",
+        "A political party"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "phi-016",
+      "q": "Who is associated with the phrase \"the unexamined life is not worth living\"?",
+      "choices": [
+        "Aristotle",
+        "Heraclitus",
+        "Parmenides",
+        "Socrates"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "phi-017",
+      "q": "Which philosopher wrote The Second Sex?",
+      "choices": [
+        "Simone de Beauvoir",
+        "Hannah Arendt",
+        "Mary Wollstonecraft",
+        "Judith Butler"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "phi-018",
+      "q": "What is a syllogism?",
+      "choices": [
+        "A musical scale",
+        "A form of deductive reasoning with two premises",
+        "A type of fallacy only",
+        "A geometry proof"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "phi-019",
+      "q": "Who wrote Leviathan?",
+      "choices": [
+        "John Locke",
+        "Niccolò Machiavelli",
+        "Thomas Hobbes",
+        "Thomas More"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "phi-020",
+      "q": "Which philosophical method uses questioning to expose contradictions?",
+      "choices": [
+        "Phenomenology only",
+        "Deconstruction only",
+        "Pragmatism",
+        "Socratic method"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "phi-021",
+      "q": "What is determinism?",
+      "choices": [
+        "The view that events are determined by prior causes",
+        "The denial of all knowledge",
+        "Art for art’s sake",
+        "A political system"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "phi-022",
+      "q": "Who wrote Meditations (Stoic reflections)?",
+      "choices": [
+        "Seneca (also Stoic, but Meditations is Aurelius)",
+        "Marcus Aurelius",
+        "Epictetus",
+        "Cicero"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "phi-023",
+      "q": "Which concept did John Rawls develop in A Theory of Justice?",
+      "choices": [
+        "Will to power",
+        "Categorical imperative",
+        "Veil of ignorance",
+        "Ubermensch"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "phi-024",
+      "q": "What is existentialism primarily concerned with?",
+      "choices": [
+        "Only mathematics",
+        "Only language games",
+        "Only economic class",
+        "Individual existence, freedom, and meaning"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "phi-025",
+      "q": "Who wrote The Prince?",
+      "choices": [
+        "Niccolò Machiavelli",
+        "Thomas More",
+        "Francis Bacon",
+        "David Hume"
+      ],
+      "correct": 0
+    }
+  ]
+}

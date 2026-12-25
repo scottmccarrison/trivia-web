@@ -1,0 +1,281 @@
+{
+  "id": "architecture",
+  "name": "Architecture",
+  "questions": [
+    {
+      "id": "arc-001",
+      "q": "Who designed Fallingwater?",
+      "choices": [
+        "Frank Lloyd Wright",
+        "Le Corbusier",
+        "Zaha Hadid",
+        "Frank Gehry"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "arc-002",
+      "q": "Which architectural style features pointed arches and flying buttresses?",
+      "choices": [
+        "Baroque",
+        "Gothic",
+        "Brutalist",
+        "Neoclassical"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "arc-003",
+      "q": "What is a cantilever?",
+      "choices": [
+        "A type of roof tile",
+        "A stained glass panel",
+        "A beam supported at only one end",
+        "A column base"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "arc-004",
+      "q": "Which building is famous for its glass pyramid entrance?",
+      "choices": [
+        "The Colosseum",
+        "Hagia Sophia",
+        "The Pantheon",
+        "The Louvre"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "arc-005",
+      "q": "Who designed the Guggenheim Museum Bilbao?",
+      "choices": [
+        "Frank Gehry",
+        "I. M. Pei",
+        "Norman Foster",
+        "Santiago Calatrava"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "arc-006",
+      "q": "What is a blueprint in architecture?",
+      "choices": [
+        "A paint sample",
+        "A technical drawing of a building design",
+        "A brick type",
+        "A foundation drill"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "arc-007",
+      "q": "Which ancient structure is a large amphitheater in Rome?",
+      "choices": [
+        "The Parthenon",
+        "Stonehenge",
+        "The Colosseum",
+        "The Pyramids"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "arc-008",
+      "q": "What characterizes Brutalist architecture?",
+      "choices": [
+        "Only glass curtains",
+        "Thatched roofs",
+        "Log cabin walls",
+        "Raw concrete and bold geometric forms"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "arc-009",
+      "q": "Who designed the Sydney Opera House?",
+      "choices": [
+        "Jørn Utzon",
+        "Frank Lloyd Wright",
+        "Oscar Niemeyer",
+        "Tadao Ando"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "arc-010",
+      "q": "What is a flying buttress?",
+      "choices": [
+        "A type of window seat",
+        "An exterior support arch that carries roof thrust",
+        "A spiral stair",
+        "A garden path"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "arc-011",
+      "q": "Which city’s skyline is known for the Burj Khalifa?",
+      "choices": [
+        "Tokyo",
+        "Paris",
+        "Dubai",
+        "Rome"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "arc-012",
+      "q": "What is a keystone?",
+      "choices": [
+        "A garden stone",
+        "A type of marble",
+        "A roof drain",
+        "The central stone at the top of an arch"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "arc-013",
+      "q": "Which style is the Parthenon an example of?",
+      "choices": [
+        "Classical Greek",
+        "Gothic",
+        "Art Deco",
+        "Modernist"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "arc-014",
+      "q": "Who is known as a pioneer of modern architecture and the phrase \"form follows function\"?",
+      "choices": [
+        "Andrea Palladio",
+        "Louis Sullivan",
+        "Antoni Gaudí",
+        "Filippo Brunelleschi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "arc-015",
+      "q": "What is a vault in architecture?",
+      "choices": [
+        "A basement safe",
+        "A window bay",
+        "An arched structure that forms a ceiling or roof",
+        "A column capital"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "arc-016",
+      "q": "Which famous church in Barcelona was designed by Antoni Gaudí?",
+      "choices": [
+        "Notre-Dame",
+        "St. Peter’s Basilica",
+        "Westminster Abbey",
+        "Sagrada Família"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "arc-017",
+      "q": "What is a facade?",
+      "choices": [
+        "The front or exterior face of a building",
+        "The foundation concrete",
+        "A type of nail",
+        "A roof truss"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "arc-018",
+      "q": "Which ancient wonder includes the Great Pyramid of Giza?",
+      "choices": [
+        "Hanging Gardens of Babylon",
+        "Great Pyramid of Giza",
+        "Colossus of Rhodes",
+        "Lighthouse of Alexandria"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "arc-019",
+      "q": "What is modular construction?",
+      "choices": [
+        "Hand-carved stone only",
+        "Thatch weaving",
+        "Building from prefabricated repeated units",
+        "Glass blowing"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "arc-020",
+      "q": "Who designed the Seagram Building (with Philip Johnson)?",
+      "choices": [
+        "Le Corbusier",
+        "Walter Gropius",
+        "Alvar Aalto",
+        "Ludwig Mies van der Rohe"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "arc-021",
+      "q": "What does \"load-bearing wall\" mean?",
+      "choices": [
+        "A wall that supports structural weight above",
+        "A painted accent wall",
+        "A garden fence",
+        "A glass partition only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "arc-022",
+      "q": "Which city is known for Art Deco architecture on Ocean Drive?",
+      "choices": [
+        "Cairo",
+        "Miami Beach",
+        "Osaka",
+        "Stockholm"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "arc-023",
+      "q": "What is a portico?",
+      "choices": [
+        "A basement",
+        "A roof gutter",
+        "A porch leading to the entrance of a building",
+        "A stained-glass dome"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "arc-024",
+      "q": "Which architect designed the Lotus Temple in New Delhi?",
+      "choices": [
+        "Bjarke Ingels",
+        "Renzo Piano",
+        "Herzog & de Meuron",
+        "Fariborz Sahba"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "arc-025",
+      "q": "What is adaptive reuse in architecture?",
+      "choices": [
+        "Repurposing an existing building for a new use",
+        "Demolishing and replacing",
+        "Painting only",
+        "Landscaping only"
+      ],
+      "correct": 0
+    }
+  ]
+}

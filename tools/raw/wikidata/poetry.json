@@ -1,0 +1,173 @@
+{
+  "id": "poetry",
+  "name": "Poetry",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:59:09.831Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "Who wrote \"The Raven\"?",
+      "choices": [
+        "Edgar Allan Poe",
+        "Robert Frost",
+        "Walt Whitman",
+        "Emily Dickinson"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Who wrote \"I Wandered Lonely as a Cloud\"?",
+      "choices": [
+        "Samuel Taylor Coleridge",
+        "William Wordsworth",
+        "Percy Bysshe Shelley",
+        "John Keats"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Who wrote the play \"Hamlet\" and 154 sonnets?",
+      "choices": [
+        "William Shakespeare",
+        "Ben Jonson",
+        "Christopher Marlowe",
+        "John Milton"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Who wrote \"Paradise Lost\"?",
+      "choices": [
+        "John Milton",
+        "Edmund Spenser",
+        "Geoffrey Chaucer",
+        "William Blake"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Who wrote \"The Waste Land\"?",
+      "choices": [
+        "Ezra Pound",
+        "T. S. Eliot",
+        "W. B. Yeats",
+        "Wallace Stevens"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Who wrote \"Leaves of Grass\"?",
+      "choices": [
+        "Emily Dickinson",
+        "Walt Whitman",
+        "Henry Wadsworth Longfellow",
+        "Ralph Waldo Emerson"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Who wrote \"Because I could not stop for Death\"?",
+      "choices": [
+        "Elizabeth Barrett Browning",
+        "Christina Rossetti",
+        "Sylvia Plath",
+        "Emily Dickinson"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Who wrote \"The Road Not Taken\"?",
+      "choices": [
+        "Carl Sandburg",
+        "Wallace Stevens",
+        "Robert Frost",
+        "Langston Hughes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Who wrote \"Howl\"?",
+      "choices": [
+        "Jack Kerouac",
+        "Allen Ginsberg",
+        "Lawrence Ferlinghetti",
+        "Gregory Corso"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Who wrote \"Ozymandias\"?",
+      "choices": [
+        "John Keats",
+        "William Wordsworth",
+        "Lord Byron",
+        "Percy Bysshe Shelley"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Who wrote \"Jabberwocky\"?",
+      "choices": [
+        "Edward Lear",
+        "A. A. Milne",
+        "Lewis Carroll",
+        "Rudyard Kipling"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Who wrote \"The Love Song of J. Alfred Prufrock\"?",
+      "choices": [
+        "W. B. Yeats",
+        "T. S. Eliot",
+        "Hart Crane",
+        "Robert Frost"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Who wrote \"Don Juan\" as a satirical epic poem?",
+      "choices": [
+        "Samuel Taylor Coleridge",
+        "John Keats",
+        "Lord Byron",
+        "Percy Bysshe Shelley"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Who wrote \"Goblin Market\"?",
+      "choices": [
+        "Emily Bronte",
+        "Christina Rossetti",
+        "Elizabeth Barrett Browning",
+        "Alfred Tennyson"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Who wrote \"O Captain! My Captain!\" after Lincoln's death?",
+      "choices": [
+        "John Greenleaf Whittier",
+        "Ralph Waldo Emerson",
+        "Oliver Wendell Holmes",
+        "Walt Whitman"
+      ],
+      "correct": 3
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "id": "true-crime",
+  "name": "True Crime (Family-Friendly)",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:59:09.834Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "What famous ship sank in 1912 after hitting an iceberg?",
+      "choices": [
+        "Britannic",
+        "Lusitania",
+        "Titanic",
+        "Empress of Ireland"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What 1888 London serial killer case remains officially unsolved?",
+      "choices": [
+        "Springheel Jack",
+        "The Axeman",
+        "Jack the Ripper",
+        "The Zodiac"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What famous art theft in 1911 involved the Mona Lisa?",
+      "choices": [
+        "Vincenzo Peruggia theft",
+        "Great Train Robbery",
+        "Brinks job",
+        "Isabella Stewart Gardner theft"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What 1911 theft of the Mona Lisa helped make the painting world-famous?",
+      "choices": [
+        "The Great Train Robbery",
+        "The Gardner heist",
+        "The Louvre theft of 1911",
+        "The Antwerp diamond heist"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What fictional detective lives at 221B Baker Street?",
+      "choices": [
+        "Philip Marlowe",
+        "Hercule Poirot",
+        "Auguste Dupin",
+        "Sherlock Holmes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What fictional detective is famous for his \"little grey cells\"?",
+      "choices": [
+        "Hercule Poirot",
+        "Inspector Clouseau",
+        "Sherlock Holmes",
+        "Miss Marple"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What U.S. agency was founded in 1908 and investigates federal crimes?",
+      "choices": [
+        "Federal Bureau of Investigation",
+        "Secret Service",
+        "Marshals Service",
+        "CIA"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What British police force is nicknamed Scotland Yard?",
+      "choices": [
+        "Royal Irish Constabulary",
+        "Metropolitan Police Service",
+        "MI5",
+        "City of London Police"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What 1932 case involved the kidnapping of Charles Lindbergh Jr.?",
+      "choices": [
+        "D.B. Cooper case",
+        "Lindbergh kidnapping",
+        "Black Dahlia case",
+        "Judge Crater disappearance"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What famous heist at the Isabella Stewart Gardner Museum in 1990 remains unsolved?",
+      "choices": [
+        "Boston museum theft",
+        "Brinks Mat robbery",
+        "Antwerp diamond heist",
+        "Great Train Robbery"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What 1971 hijacker parachuted with ransom money and was never caught?",
+      "choices": [
+        "D. B. Cooper",
+        "DB Cooper only alias",
+        "The Phantom",
+        "The Zodiac"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What method uses fingerprints to identify individuals?",
+      "choices": [
+        "Dactyloscopy",
+        "Graphology",
+        "Facial reconstruction",
+        "Polygraph only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What document records evidence gathered in a criminal investigation?",
+      "choices": [
+        "Subpoena",
+        "Indictment",
+        "Warrant only",
+        "Case file"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What type of evidence includes DNA, fibers, and fingerprints?",
+      "choices": [
+        "Testimonial evidence",
+        "Physical evidence",
+        "Hearsay",
+        "Circumstantial only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What 1888 case name is associated with Whitechapel murders?",
+      "choices": [
+        "The Black Dahlia",
+        "The Axeman of New Orleans",
+        "Jack the Ripper",
+        "The Yorkshire Ripper"
+      ],
+      "correct": 2
+    }
+  ]
+}

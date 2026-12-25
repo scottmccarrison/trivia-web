@@ -1,0 +1,446 @@
+{
+  "id": "baseball",
+  "name": "Baseball",
+  "questions": [
+    {
+      "id": "bsb-001",
+      "q": "Talos, the mythical giant bronze man, was the protector of which island?",
+      "choices": [
+        "Crete",
+        "Sardinia",
+        "Sicily",
+        "Cyprus"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bsb-002",
+      "q": "Which of these mythological creatures is said to be half-man and half-horse?",
+      "choices": [
+        "Minotaur",
+        "Pegasus",
+        "Centaur",
+        "Gorgon"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bsb-003",
+      "q": "What was the punishment for Sysiphus's craftiness?",
+      "choices": [
+        "Tied to a boulder for eternity, being pecked by birds.",
+        "Cursed to roll a boulder up a hill for eternity.",
+        "Standing in a lake filled with water he could not drink.",
+        "To fell a tree that regenerated after every axe swing."
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bsb-004",
+      "q": "The Maori hold that which island nation was founded by Kupe, who discovered it under a long white cloud?",
+      "choices": [
+        "Vanuatu",
+        "Fiji",
+        "New Zealand",
+        "Hawaii"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bsb-005",
+      "q": "What weakpoint of Achilles was expoited by the Trojan prince, Paris?",
+      "choices": [
+        "Neck",
+        "Back",
+        "Heel",
+        "Calf"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bsb-006",
+      "q": "In African mythology, Anansi is a trickster and storyteller who takes the shape of which animal?",
+      "choices": [
+        "Wild dog",
+        "Monkey",
+        "Spider",
+        "Crocodile"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bsb-007",
+      "q": "According to Algonquian folklore, how does one transform into a Wendigo?",
+      "choices": [
+        "Excessive mutilation of animal corpses.",
+        "Performing a ritual involving murder.",
+        "Drinking the blood of many slain animals.",
+        "Participating in cannibalism."
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bsb-008",
+      "q": "The Hippogriff, not to be confused with the Griffon, is a magical creature with the front half of an eagle, and the back half of what?",
+      "choices": [
+        "A Dragon",
+        "A Tiger",
+        "A Lion",
+        "A Horse"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bsb-009",
+      "q": "How many heads does Cerberus have?",
+      "choices": [
+        "3",
+        "2",
+        "1",
+        "5"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bsb-010",
+      "q": "A minotaur is half human half what?",
+      "choices": [
+        "Cow",
+        "Horse",
+        "Bull",
+        "Eagle"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bsb-011",
+      "q": "What is the name of the wildman that Gilgamesh befriends and goes on adventures with?",
+      "choices": [
+        "Enkidu",
+        "Ishtar",
+        "Inanna",
+        "Agga"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bsb-012",
+      "q": "What mytological creatures have women's faces and vultures' bodies?",
+      "choices": [
+        "Mermaids",
+        "Harpies",
+        "Nymph",
+        "Lilith"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bsb-013",
+      "q": "Who did Hippomenes defeat in a footrace?",
+      "choices": [
+        "Atalanta",
+        "Peleus",
+        "Theseus",
+        "Jason"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bsb-014",
+      "q": "Who is a minor god that is protector and creator of various arts, such as cheese making and bee keeping.",
+      "choices": [
+        "Autonoe",
+        "Aristaeus",
+        "Carme",
+        "Cephisso"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bsb-015",
+      "q": "On the NBC show Community, whose catch-phrase was \"Pop! Pop!\"?",
+      "choices": [
+        "Star Burns",
+        "Magnitude",
+        "Leonard",
+        "Senoir Chang"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bsb-016",
+      "q": "Out of the 3 Tots in Tots TV, who speaks French in the UK Version and Spanish in the US Version?",
+      "choices": [
+        "Tilly",
+        "Tom",
+        "Tiny",
+        "None of the Above"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bsb-017",
+      "q": "Who was the winner of the 2016 WWE Royal Rumble?",
+      "choices": [
+        "Roman Reigns",
+        "Triple H",
+        "AJ Styles",
+        "Dean Ambrose"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bsb-018",
+      "q": "In Game of Thrones, what is Littlefinger's real name?",
+      "choices": [
+        "Podrick Payne",
+        "Lancel Lannister",
+        "Torrhen Karstark",
+        "Petyr Baelish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bsb-019",
+      "q": "Which company has exclusive rights to air episodes of the \"The Grand Tour\"?",
+      "choices": [
+        "Amazon",
+        "Netflix",
+        "BBC",
+        "CCTV"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bsb-020",
+      "q": "The fictional movie 'Rochelle, Rochelle' features in which sitcom?",
+      "choices": [
+        "Frasier",
+        "Cheers",
+        "Seinfeld",
+        "Friends"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bsb-021",
+      "q": "How many seasons did \"Stargate SG-1\" have?",
+      "choices": [
+        "3",
+        "7",
+        "10",
+        "12"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bsb-022",
+      "q": "In Game of Thrones, what continent lies across the Narrow Sea from Westeros?",
+      "choices": [
+        "Easteros",
+        "Westereast",
+        "Essos",
+        "Esuntos"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bsb-023",
+      "q": "What is the name of the inspector in the series \"On the Buses\"?",
+      "choices": [
+        "Harper",
+        "Naily",
+        "Gally",
+        "Blakey"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bsb-024",
+      "q": "In the show \"Futurama\" what is Fry's full name?",
+      "choices": [
+        "Fry J. Philip",
+        "Fry Rodrguez",
+        "Philip J. Fry",
+        "Fry Philip"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bsb-025",
+      "q": "Which of the following won the first season of American Idol in 2002?",
+      "choices": [
+        "Justin Guarini",
+        "Ruben Studdard",
+        "Chris Daughtry",
+        "Kelly Clarkson"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bsb-026",
+      "q": "What is the name of the race horse that Tony Soprano becomes attached to?",
+      "choices": [
+        "Pie-O-My",
+        "Man o' war",
+        "Bada Bing",
+        "Honest Earnings"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bsb-027",
+      "q": "When did the TV show Rick and Morty first air on Adult Swim?",
+      "choices": [
+        "2014",
+        "2016",
+        "2013",
+        "2015"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bsb-028",
+      "q": "Prior to working at Wizards of the Coast, \"Mark Rosewater\" was a writer for which show?",
+      "choices": [
+        "Boy Meets World",
+        "The X-Files",
+        "NYPD Blue",
+        "Roseanne"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bsb-029",
+      "q": "The 1985 Toyota Corolla \"AE86\" was the hero car for what anime?",
+      "choices": [
+        "Wangan Midnight",
+        "Initial D",
+        "Ghost MF",
+        "Ex Driver"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bsb-030",
+      "q": "Which of these characters in \"Stranger Things\" has the power of Telekinesis?",
+      "choices": [
+        "Mike",
+        "Eleven",
+        "Lucas",
+        "Karen"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bsb-031",
+      "q": "In which state of America was the Fresh Prince of Bel-Air born and raised in?",
+      "choices": [
+        "Florida",
+        "California",
+        "Pennsylvania",
+        "New Jersey"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bsb-032",
+      "q": "What is the name of the pirate that sings the intro to \"Spongebob Squarepants\"?",
+      "choices": [
+        "Patchy",
+        "Lloyd",
+        "Painty",
+        "Larry"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bsb-033",
+      "q": "Which of these television shows makes everyone look under their chair?",
+      "choices": [
+        "Oprah",
+        "Jimmy Fallon",
+        "Saturday Night Live",
+        "Larry Rubert"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bsb-034",
+      "q": "What TV show featured older women named Blanche, Rose, Dorothy and Sophia?",
+      "choices": [
+        "Cheers",
+        "The Golden Girls",
+        "The Wonder Years",
+        "Family Ties"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bsb-035",
+      "q": "What was the name of the teenage witch played by Melisa Joan Hart who lives with her witch aunts Hilda and Zelda?",
+      "choices": [
+        "Hermione",
+        "Sabrina",
+        "Dorothy",
+        "Dahlia"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bsb-036",
+      "q": "Dee from \"It's Always Sunny in Philadelphia\" has dated all of the following guys EXCEPT",
+      "choices": [
+        "Matthew \"Rickety Cricket\" Mara",
+        "Colin the Thief",
+        "Ben the Soldier",
+        "Kevin Gallagher aka Lil' Kevin"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bsb-037",
+      "q": "What is the setting of the show \"Parks and Recreation\"?",
+      "choices": [
+        "Eagleton, Indiana",
+        "Pasadena, California",
+        "London, England",
+        "Pawnee, Indiana"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bsb-038",
+      "q": "Which Italian city is home of the car manufacturer 'Fiat'?",
+      "choices": [
+        "Maranello",
+        "Modena",
+        "Turin",
+        "Rome"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bsb-039",
+      "q": "When was Tesla founded?",
+      "choices": [
+        "2008",
+        "2003",
+        "2005",
+        "2007"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bsb-040",
+      "q": "Volkswagen's legendary VR6 engine has cylinders positioned at what degree angle?",
+      "choices": [
+        "30 Degree",
+        "15 Degree",
+        "45 Degree",
+        "90 Degree"
+      ],
+      "correct": 1
+    }
+  ]
+}

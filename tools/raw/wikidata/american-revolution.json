@@ -1,0 +1,173 @@
+{
+  "id": "american-revolution",
+  "name": "American Revolution",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:58:08.056Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "In what year did the American Revolution begin with the battles of Lexington and Concord?",
+      "choices": [
+        "1776",
+        "1781",
+        "1775",
+        "1770"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Which document, adopted in 1776, declared the American colonies independent from Britain?",
+      "choices": [
+        "Bill of Rights",
+        "Constitution",
+        "Articles of Confederation",
+        "Declaration of Independence"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Who was the commander-in-chief of the Continental Army during the American Revolution?",
+      "choices": [
+        "Benjamin Franklin",
+        "George Washington",
+        "Thomas Jefferson",
+        "John Adams"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Which midnight ride warned that British troops were marching to Concord in 1775?",
+      "choices": [
+        "Samuel Adams",
+        "Patrick Henry",
+        "Nathan Hale",
+        "Paul Revere"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What event in 1773 involved colonists dumping tea into Boston Harbor?",
+      "choices": [
+        "Boston Tea Party",
+        "Boston Massacre",
+        "Intolerable Acts",
+        "Stamp Act riots"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Which 1781 battle effectively ended major fighting in the American Revolution?",
+      "choices": [
+        "Battle of Bunker Hill",
+        "Battle of Yorktown",
+        "Battle of Saratoga",
+        "Battle of Trenton"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Who wrote the pamphlet \"Common Sense\" advocating American independence?",
+      "choices": [
+        "Alexander Hamilton",
+        "Thomas Paine",
+        "Thomas Jefferson",
+        "James Madison"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Which French alliance in 1778 aided the American revolutionaries?",
+      "choices": [
+        "Treaty of Paris",
+        "Olive Branch Petition",
+        "Franco-American alliance",
+        "Spanish Armada"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What was the 1783 treaty that ended the American Revolutionary War?",
+      "choices": [
+        "Treaty of Paris",
+        "Jay Treaty",
+        "Treaty of Ghent",
+        "Treaty of Versailles"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Which patriot group protested British taxes and was known for dumping tea?",
+      "choices": [
+        "Continental Congress",
+        "Sons of Liberty",
+        "Minutemen",
+        "Federalist Society"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Who famously said \"Give me liberty, or give me death!\" before the revolution?",
+      "choices": [
+        "Patrick Henry",
+        "John Hancock",
+        "Benjamin Franklin",
+        "Samuel Adams"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Which 1775 battle was a costly British victory near Boston?",
+      "choices": [
+        "Battle of Long Island",
+        "Battle of Brandywine",
+        "Battle of Bunker Hill",
+        "Battle of Camden"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Who was the primary author of the Declaration of Independence?",
+      "choices": [
+        "Benjamin Franklin",
+        "George Washington",
+        "John Adams",
+        "Thomas Jefferson"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What was the first capital of the United States under the Constitution?",
+      "choices": [
+        "Washington, D.C.",
+        "Philadelphia",
+        "New York City",
+        "Boston"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Which battle in 1777 was a turning point that brought France into the war?",
+      "choices": [
+        "Battle of Kings Mountain",
+        "Battle of Monmouth",
+        "Battle of Yorktown",
+        "Battle of Saratoga"
+      ],
+      "correct": 3
+    }
+  ]
+}

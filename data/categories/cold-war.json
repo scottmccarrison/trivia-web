@@ -1,0 +1,446 @@
+{
+  "id": "cold-war",
+  "name": "Cold War",
+  "questions": [
+    {
+      "id": "cld-001",
+      "q": "In what year did the Berlin Wall fall?",
+      "choices": [
+        "1989",
+        "1961",
+        "1991",
+        "1979"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cld-002",
+      "q": "What was the 1962 nuclear standoff between the U.S. and Soviet Union called?",
+      "choices": [
+        "Suez Crisis",
+        "Bay of Pigs",
+        "Cuban Missile Crisis",
+        "Berlin Airlift"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cld-003",
+      "q": "The Korean War started in what year?",
+      "choices": [
+        "1945",
+        "1950",
+        "1960",
+        "1912"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cld-004",
+      "q": "Who was the first person to walk on the Moon?",
+      "choices": [
+        "Neil Armstrong",
+        "Buzz Aldrin",
+        "Yuri Gagarin",
+        "John Glenn"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cld-005",
+      "q": "What policy aimed to contain the spread of communism after World War II?",
+      "choices": [
+        "Manifest Destiny",
+        "Containment",
+        "Isolationism",
+        "Appeasement"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cld-006",
+      "q": "These two countries held a commonwealth from the 16th to 18th century.",
+      "choices": [
+        "Hutu and Rwanda",
+        "North Korea and South Korea",
+        "Poland and Lithuania",
+        "Bangladesh and Bhutan"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cld-007",
+      "q": "Who was the first human to travel into space in 1961?",
+      "choices": [
+        "Alan Shepard",
+        "Yuri Gagarin",
+        "John Glenn",
+        "Neil Armstrong"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cld-008",
+      "q": "What wall divided Berlin from 1961 to 1989?",
+      "choices": [
+        "Iron Curtain fence",
+        "Brandenburg Gate",
+        "Berlin Wall",
+        "Checkpoint Charlie wall"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cld-009",
+      "q": "What was the U.S. program that put men on the Moon called?",
+      "choices": [
+        "Gemini program",
+        "Mercury program",
+        "Skylab",
+        "Apollo program"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cld-010",
+      "q": "Which U.S. president delivered the \"Ich bin ein Berliner\" speech?",
+      "choices": [
+        "John F. Kennedy",
+        "Ronald Reagan",
+        "Harry Truman",
+        "Richard Nixon"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cld-011",
+      "q": "What military alliance was formed by Western powers in 1949?",
+      "choices": [
+        "Warsaw Pact",
+        "United Nations",
+        "League of Nations",
+        "NATO"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cld-012",
+      "q": "What was the Soviet-led military alliance formed in 1955?",
+      "choices": [
+        "NATO",
+        "Warsaw Pact",
+        "Comecon",
+        "Comintern"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cld-013",
+      "q": "What 1947 doctrine pledged U.S. support for nations resisting communism?",
+      "choices": [
+        "Truman Doctrine",
+        "Roosevelt Corollary",
+        "Marshall Plan",
+        "Monroe Doctrine"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cld-014",
+      "q": "What U.S. program sent economic aid to rebuild Western Europe?",
+      "choices": [
+        "Lend-Lease",
+        "Point Four Program",
+        "Marshall Plan",
+        "New Deal"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cld-015",
+      "q": "Who was the Soviet leader during the Cuban Missile Crisis?",
+      "choices": [
+        "Nikita Khrushchev",
+        "Leonid Brezhnev",
+        "Mikhail Gorbachev",
+        "Joseph Stalin"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cld-016",
+      "q": "What 1991 event dissolved the Soviet Union?",
+      "choices": [
+        "Fall of the Berlin Wall",
+        "Dissolution of the USSR",
+        "Velvet Revolution",
+        "Tiananmen protests"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cld-017",
+      "q": "What term described the U.S.-Soviet nuclear arms competition?",
+      "choices": [
+        "Red scare",
+        "Cold front",
+        "Space race only",
+        "Arms race"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cld-018",
+      "q": "What 1950-1953 conflict was a major Cold War hot war?",
+      "choices": [
+        "Falklands War",
+        "Vietnam War",
+        "Gulf War",
+        "Korean War"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cld-019",
+      "q": "When is the Ides of March?",
+      "choices": [
+        "March 15",
+        "March 14",
+        "March 31",
+        "March 1"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cld-020",
+      "q": "What was the name of the first permanent English settlement in America?",
+      "choices": [
+        "New York",
+        "Jamestown",
+        "St. John's",
+        "Plymouth"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cld-021",
+      "q": "What year was Canada founded in?",
+      "choices": [
+        "1798",
+        "1859",
+        "1867",
+        "1668"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cld-022",
+      "q": "The Bohemian Revolt (1618-1620) started after Protestants in Prague did what to their Catholic Lords Regents?",
+      "choices": [
+        "Insulted their mothers",
+        "Locked them in stockades",
+        "Hung them.",
+        "Threw them out of a window"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cld-023",
+      "q": "Which of these positions did the astronomer and physicist Isaac Newton not hold?",
+      "choices": [
+        "Surveyor to the City of London",
+        "Professor of Mathematics",
+        "Warden of the Royal Mint",
+        "Member of Parliament"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cld-024",
+      "q": "What year did Australia become a federation?",
+      "choices": [
+        "1910",
+        "1899",
+        "1911",
+        "1901"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cld-025",
+      "q": "What year did the Titanic sink?",
+      "choices": [
+        "1930",
+        "1917",
+        "1912",
+        "1941"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cld-026",
+      "q": "How did the Vikings call their short-lived colony in today's Canada?",
+      "choices": [
+        "Froyar",
+        "Vnland",
+        "Hlogaland",
+        "Skne"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cld-027",
+      "q": "A collection of Sanskrit hymns and verses known as the Vedas are sacred texts in what religion?",
+      "choices": [
+        "Judaism",
+        "Hinduism",
+        "Islam",
+        "Buddhism"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cld-028",
+      "q": "Hong Kong was a part of which country's territory before Britain regained it in 1945?",
+      "choices": [
+        "Japan",
+        "China",
+        "Phillipines",
+        "French Indonesia"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cld-029",
+      "q": "The Second Boer War in 1899 was fought where?",
+      "choices": [
+        "South Africa",
+        "Argentina",
+        "Nepal",
+        "Bulgaria"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cld-030",
+      "q": "The idea of Socialism was articulated and advanced by whom?",
+      "choices": [
+        "Vladimir Lenin",
+        "Joseph Stalin",
+        "Vladimir Putin",
+        "Karl Marx"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cld-031",
+      "q": "Who crowned Charlemagne as Holy Roman Emperor on Christmas Day in 800?",
+      "choices": [
+        "Pope Urban IV",
+        "Pope Leo III",
+        "Pope Stephen V",
+        "Pope Valentine"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cld-032",
+      "q": "When was the United States National Security Agency established?",
+      "choices": [
+        "July 26, 1908",
+        "July 1, 1973",
+        "November 4, 1952",
+        "November 25, 2002"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cld-033",
+      "q": "What is the oldest US state?",
+      "choices": [
+        "Rhode Island",
+        "Delaware",
+        "Maine",
+        "Virginia"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cld-034",
+      "q": "Which of these countries was sea charted in 1500 by the Portuguese maritime explorations?",
+      "choices": [
+        "Brazil",
+        "India",
+        "Mozambique",
+        "Madagascar"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cld-035",
+      "q": "Which King of England was faced with the Peasants' Revolt in 1381?",
+      "choices": [
+        "Edward III",
+        "Richard II",
+        "Edward II",
+        "Henry IV"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cld-036",
+      "q": "When did Canada leave the confederation to become their own nation?",
+      "choices": [
+        "July 1st, 1763",
+        "July 1st, 1867",
+        "July 1st, 1832",
+        "July 1st, 1902"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cld-037",
+      "q": "How old was the famous King Tutankhamen (Tut) when he died?",
+      "choices": [
+        "21",
+        "19",
+        "15",
+        "30"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cld-038",
+      "q": "The Hagia Sophia was commissioned by which emperor of the Byzantine Empire?",
+      "choices": [
+        "Constantine IV",
+        "Justinian I",
+        "Arcadius",
+        "Theodosius the Great"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cld-039",
+      "q": "What were the first states to break away from Yugoslavia?",
+      "choices": [
+        "Macedonia, Montenegro",
+        "Slovenia, Macedonia",
+        "Montenegro, Slovenia",
+        "Slovenia, Croatia"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cld-040",
+      "q": "Which British monarch was also known as \"William of Orange\"?",
+      "choices": [
+        "William I",
+        "William II",
+        "William IV",
+        "William III"
+      ],
+      "correct": 3
+    }
+  ]
+}

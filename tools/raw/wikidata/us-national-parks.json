@@ -1,0 +1,448 @@
+{
+  "id": "us-national-parks",
+  "name": "US National Parks",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:59:47.352Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "In which U.S. state would you find Yellowstone National Park (or Yellowstone)?",
+      "choices": [
+        "Wyoming",
+        "Montana",
+        "Utah",
+        "Hawaii"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "In what year was Yellowstone established as a U.S. national park?",
+      "choices": [
+        "1915",
+        "1919",
+        "1935",
+        "1872"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "In which U.S. state would you find Yosemite National Park (or Yosemite)?",
+      "choices": [
+        "California",
+        "Tennessee",
+        "Colorado",
+        "Virginia"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "In what year was Yosemite established as a U.S. national park?",
+      "choices": [
+        "1890",
+        "1935",
+        "1971",
+        "1915"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "In which U.S. state would you find Grand Canyon National Park (or Grand Canyon)?",
+      "choices": [
+        "Wyoming",
+        "Arizona",
+        "Colorado",
+        "Alaska"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "In what year was Grand Canyon established as a U.S. national park?",
+      "choices": [
+        "1938",
+        "1934",
+        "1872",
+        "1919"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "In which U.S. state would you find Zion National Park (or Zion)?",
+      "choices": [
+        "Hawaii",
+        "Utah",
+        "Florida",
+        "Tennessee"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "In what year was Zion established as a U.S. national park?",
+      "choices": [
+        "1890",
+        "1919",
+        "1917",
+        "1899"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "In which U.S. state would you find Glacier National Park (or Glacier)?",
+      "choices": [
+        "Utah",
+        "Alaska",
+        "Hawaii",
+        "Montana"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "In what year was Glacier established as a U.S. national park?",
+      "choices": [
+        "1910",
+        "1938",
+        "1899",
+        "1917"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "In which U.S. state would you find Everglades National Park (or Everglades)?",
+      "choices": [
+        "Hawaii",
+        "Wyoming",
+        "Florida",
+        "Utah"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "In what year was Everglades established as a U.S. national park?",
+      "choices": [
+        "1915",
+        "1910",
+        "1934",
+        "1994"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "In which U.S. state would you find Acadia National Park (or Acadia)?",
+      "choices": [
+        "California",
+        "Arizona",
+        "Maine",
+        "Tennessee"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "In what year was Acadia established as a U.S. national park?",
+      "choices": [
+        "1890",
+        "1919",
+        "1899",
+        "1872"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "In which U.S. state would you find Joshua Tree National Park (or Joshua Tree)?",
+      "choices": [
+        "Florida",
+        "Montana",
+        "Wyoming",
+        "California"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "In what year was Joshua Tree established as a U.S. national park?",
+      "choices": [
+        "1994",
+        "1890",
+        "1872",
+        "1919"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "In which U.S. state would you find Denali National Park (or Denali)?",
+      "choices": [
+        "Alaska",
+        "Arizona",
+        "Wyoming",
+        "Utah"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "In what year was Denali established as a U.S. national park?",
+      "choices": [
+        "1915",
+        "1917",
+        "1899",
+        "1994"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "In which U.S. state would you find Olympic National Park (or Olympic)?",
+      "choices": [
+        "Washington",
+        "Tennessee",
+        "Wyoming",
+        "Montana"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "In what year was Olympic established as a U.S. national park?",
+      "choices": [
+        "1917",
+        "1916",
+        "1938",
+        "1919"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "In which U.S. state would you find Great Smoky Mountains National Park (or Great Smoky Mountains)?",
+      "choices": [
+        "Alaska",
+        "Montana",
+        "Maine",
+        "Tennessee"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "In what year was Great Smoky Mountains established as a U.S. national park?",
+      "choices": [
+        "1971",
+        "1935",
+        "1916",
+        "1934"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "In which U.S. state would you find Sequoia National Park (or Sequoia)?",
+      "choices": [
+        "Wyoming",
+        "California",
+        "Utah",
+        "Washington"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "In what year was Sequoia established as a U.S. national park?",
+      "choices": [
+        "1872",
+        "1899",
+        "1934",
+        "1890"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "In which U.S. state would you find Shenandoah National Park (or Shenandoah)?",
+      "choices": [
+        "Washington",
+        "Wyoming",
+        "Hawaii",
+        "Virginia"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "In what year was Shenandoah established as a U.S. national park?",
+      "choices": [
+        "1938",
+        "1935",
+        "1916",
+        "1915"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "In which U.S. state would you find Arches National Park (or Arches)?",
+      "choices": [
+        "Wyoming",
+        "Alaska",
+        "Utah",
+        "Washington"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "In what year was Arches established as a U.S. national park?",
+      "choices": [
+        "1971",
+        "1915",
+        "1910",
+        "1872"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "In which U.S. state would you find Bryce Canyon National Park (or Bryce Canyon)?",
+      "choices": [
+        "Arizona",
+        "Utah",
+        "Alaska",
+        "Florida"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "In what year was Bryce Canyon established as a U.S. national park?",
+      "choices": [
+        "1934",
+        "1994",
+        "1928",
+        "1935"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "In which U.S. state would you find Death Valley National Park (or Death Valley)?",
+      "choices": [
+        "Colorado",
+        "Washington",
+        "Hawaii",
+        "California"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "In what year was Death Valley established as a U.S. national park?",
+      "choices": [
+        "1917",
+        "1994",
+        "1928",
+        "1890"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "In which U.S. state would you find Hawaiian Volcanoes National Park (or Hawaiian Volcanoes)?",
+      "choices": [
+        "Virginia",
+        "Hawaii",
+        "Alaska",
+        "California"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "In what year was Hawaiian Volcanoes established as a U.S. national park?",
+      "choices": [
+        "1994",
+        "1916",
+        "1890",
+        "1899"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "In which U.S. state would you find Mount Rainier National Park (or Mount Rainier)?",
+      "choices": [
+        "Tennessee",
+        "Arizona",
+        "Washington",
+        "Maine"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "In what year was Mount Rainier established as a U.S. national park?",
+      "choices": [
+        "1928",
+        "1910",
+        "1899",
+        "1935"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "In which U.S. state would you find Rocky Mountain National Park (or Rocky Mountain)?",
+      "choices": [
+        "Washington",
+        "Maine",
+        "Colorado",
+        "Utah"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "In what year was Rocky Mountain established as a U.S. national park?",
+      "choices": [
+        "1934",
+        "1915",
+        "1872",
+        "1919"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "In which U.S. state would you find Saguaro National Park (or Saguaro)?",
+      "choices": [
+        "Colorado",
+        "Arizona",
+        "Wyoming",
+        "Hawaii"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "In what year was Saguaro established as a U.S. national park?",
+      "choices": [
+        "1934",
+        "1994",
+        "1890",
+        "1915"
+      ],
+      "correct": 1
+    }
+  ]
+}

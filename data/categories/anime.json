@@ -1,0 +1,446 @@
+{
+  "id": "anime",
+  "name": "Anime",
+  "questions": [
+    {
+      "id": "anm-001",
+      "q": "How many bits are commonly in a single byte?",
+      "choices": [
+        "Six bits",
+        "Eight bits",
+        "Twelve bits",
+        "Fifteen bits"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "anm-002",
+      "q": "What does GHz stand for?",
+      "choices": [
+        "Gigahotz",
+        "Gigahetz",
+        "Gigahertz",
+        "Gigahatz"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "anm-003",
+      "q": "What amount of bits commonly equals one byte?",
+      "choices": [
+        "1",
+        "2",
+        "8",
+        "64"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "anm-004",
+      "q": ".at is the top-level domain for what country?",
+      "choices": [
+        "Argentina",
+        "Australia",
+        "Angola",
+        "Austria"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "anm-005",
+      "q": "On which day did the World Wide Web go online?",
+      "choices": [
+        "December 20, 1990",
+        "December 17, 1996",
+        "November 12, 1990",
+        "November 24, 1995"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "anm-006",
+      "q": "The series of the Intel HD graphics generation succeeding that of the 5000 and 6000 series (Broadwell) is called:",
+      "choices": [
+        "HD Graphics 700",
+        "HD Graphics 600",
+        "HD Graphics 7000",
+        "HD Graphics 500"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "anm-007",
+      "q": "What does the term GPU stand for?",
+      "choices": [
+        "Gaming Processor Unit",
+        "Graphics Processing Unit",
+        "Graphite Producing Unit",
+        "Graphical Proprietary Unit"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "anm-008",
+      "q": "While Apple was formed in California, in which western state was Microsoft founded?",
+      "choices": [
+        "Washington",
+        "Colorado",
+        "New Mexico",
+        "Arizona"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "anm-009",
+      "q": "What was the first commerically available computer processor?",
+      "choices": [
+        "Intel 486SX",
+        "Intel 4004",
+        "TMS 1000",
+        "AMD AM386"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "anm-010",
+      "q": "Which of these is the name for the failed key escrow device introduced by the National Security Agency in 1993?",
+      "choices": [
+        "Enigma Machine",
+        "Clipper Chip",
+        "Skipjack",
+        "Nautilus"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "anm-011",
+      "q": "Dutch computer scientist Mark Overmars is known for creating which game development engine?",
+      "choices": [
+        "Stencyl",
+        "Game Maker",
+        "Construct",
+        "Torque 2D"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "anm-012",
+      "q": "HTML is what type of language?",
+      "choices": [
+        "Macro Language",
+        "Markup Language",
+        "Programming Language",
+        "Scripting Language"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "anm-013",
+      "q": "What is known as \"the brain\" of the Computer?",
+      "choices": [
+        "Motherboard",
+        "Graphics Processing Unit",
+        "Central Processing Unit",
+        "Keyboard"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "anm-014",
+      "q": "What was the first Android version specifically optimized for tablets?",
+      "choices": [
+        "Eclair",
+        "Froyo",
+        "Honeycomb",
+        "Marshmellow"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "anm-015",
+      "q": "Which of the following computer components can be built using only NAND gates?",
+      "choices": [
+        "CPU",
+        "ALU",
+        "RAM",
+        "Register"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "anm-016",
+      "q": "What does the \"MP\" stand for in MP3?",
+      "choices": [
+        "Music Player",
+        "Multi Pass",
+        "Micro Point",
+        "Moving Picture"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "anm-017",
+      "q": "Who is the original author of the realtime physics engine called PhysX?",
+      "choices": [
+        "NovodeX",
+        "Ageia",
+        "Nvidia",
+        "AMD"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "anm-018",
+      "q": "Which of these programming languages is a low-level language?",
+      "choices": [
+        "Assembly",
+        "Python",
+        "C#",
+        "Pascal"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "anm-019",
+      "q": "Which data structure does FILO apply to?",
+      "choices": [
+        "Queue",
+        "Heap",
+        "Stack",
+        "Tree"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "anm-020",
+      "q": "What does RAID stand for?",
+      "choices": [
+        "Redundant Array of Independent Disks",
+        "Rapid Access for Indexed Devices",
+        "Range of Applications with Identical Designs",
+        "Randomized Abstract Identification Description"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "anm-021",
+      "q": "What is the name of the main Character from the Series: Dead Space?",
+      "choices": [
+        "Ellen Ripley",
+        "Commander Shepard",
+        "Isaac Clarke",
+        "Captain Kirk"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "anm-022",
+      "q": "Which of these fast-food chains is NOT mainly known to sell pizza?",
+      "choices": [
+        "Domino's",
+        "Wendy's",
+        "Little Caesars",
+        "Papa John's"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "anm-023",
+      "q": "Which country drives on the left side of the road?",
+      "choices": [
+        "Japan",
+        "Germany",
+        "Russia",
+        "China"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "anm-024",
+      "q": "How many notes are there on a standard grand piano?",
+      "choices": [
+        "98",
+        "108",
+        "78",
+        "88"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "anm-025",
+      "q": "What does the \"G\" mean in \"G-Man\"?",
+      "choices": [
+        "Going",
+        "Government",
+        "Ghost",
+        "Geronimo"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "anm-026",
+      "q": "How many letters are there in the English alphabet?",
+      "choices": [
+        "28",
+        "23",
+        "24",
+        "26"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "anm-027",
+      "q": "What is the name given to Indian food cooked over charcoal in a clay oven?",
+      "choices": [
+        "Biryani",
+        "Pani puri",
+        "Tiki masala",
+        "Tandoori"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "anm-028",
+      "q": "Which American-owned brewery led the country in sales by volume in 2015?",
+      "choices": [
+        "Anheuser Busch",
+        "Boston Beer Company",
+        "Miller Coors",
+        "D. G. Yuengling and Son, Inc"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "anm-029",
+      "q": "What planet is not named after a Greek or Roman god?",
+      "choices": [
+        "Earth",
+        "Jupiter",
+        "Mars",
+        "Mercury"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "anm-030",
+      "q": "What is the profession of Elon Musk's mom, Maye Musk?",
+      "choices": [
+        "Professor",
+        "Biologist",
+        "Model",
+        "Musician"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "anm-031",
+      "q": "Who is the author of Jurassic Park?",
+      "choices": [
+        "Peter Benchley",
+        "Chuck Paluhniuk",
+        "Michael Crichton",
+        "Irvine Welsh"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "anm-032",
+      "q": "Who founded the Khan Academy?",
+      "choices": [
+        "Ben Khan",
+        "Kitt Khan",
+        "Adel Khan",
+        "Sal Khan"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "anm-033",
+      "q": "Who is a co-founder of music streaming service Spotify?",
+      "choices": [
+        "Sean Parker",
+        "Felix Miller",
+        "Daniel Ek",
+        "Michael Breidenbruecker"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "anm-034",
+      "q": "What do sailors call the front of a boat?",
+      "choices": [
+        "Stern",
+        "Port",
+        "Bow",
+        "Starboard"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "anm-035",
+      "q": "Whose greyscale face is on the kappa emoticon on Twitch?",
+      "choices": [
+        "Justin DeSeno",
+        "John DeSeno",
+        "Jimmy DeSeno",
+        "Josh DeSeno"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "anm-036",
+      "q": "Which mountain has the highest peak in North America?",
+      "choices": [
+        "Denali, USA",
+        "Mount Saint Elias, US/Canada border",
+        "Mount Logan, Canada",
+        "Pico de Orizaba, Mexico"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "anm-037",
+      "q": "What is the Italian word for \"tomato\"?",
+      "choices": [
+        "Aglio",
+        "Cipolla",
+        "Peperoncino",
+        "Pomodoro"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "anm-038",
+      "q": "In Half-Life, what is the name of the alien that attaches to heads?",
+      "choices": [
+        "Headcrab",
+        "Bullsquid",
+        "Vortigaunt",
+        "Facehugger"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "anm-039",
+      "q": "Which canal connects the Mediterranean Sea with the Red Sea?",
+      "choices": [
+        "Suez Canal",
+        "Panama Canal",
+        "Sinai Canal",
+        "Qaraqum Canal"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "anm-040",
+      "q": "What was the name given to Japanese military dictators who ruled the country through the 12th and 19th Century?",
+      "choices": [
+        "Ninja",
+        "Samurai",
+        "Shinobi",
+        "Shogun"
+      ],
+      "correct": 3
+    }
+  ]
+}

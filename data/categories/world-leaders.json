@@ -1,0 +1,446 @@
+{
+  "id": "world-leaders",
+  "name": "World Leaders",
+  "questions": [
+    {
+      "id": "wld-001",
+      "q": "Who was the first Prime Minister of India after independence?",
+      "choices": [
+        "Jawaharlal Nehru",
+        "Indira Gandhi",
+        "Mahatma Gandhi",
+        "Sardar Patel"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wld-002",
+      "q": "Who led India's nonviolent independence movement?",
+      "choices": [
+        "Mahatma Gandhi",
+        "B. R. Ambedkar",
+        "Subhas Chandra Bose",
+        "Jawaharlal Nehru"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wld-003",
+      "q": "Who was the first black president of South Africa?",
+      "choices": [
+        "Nelson Mandela",
+        "F. W. de Klerk",
+        "Thabo Mbeki",
+        "Desmond Tutu"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wld-004",
+      "q": "Who was the British Prime Minister during most of World War II?",
+      "choices": [
+        "Clement Attlee",
+        "Anthony Eden",
+        "Winston Churchill",
+        "Neville Chamberlain"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wld-005",
+      "q": "Who led the Soviet Union during the Cuban Missile Crisis?",
+      "choices": [
+        "Nikita Khrushchev",
+        "Joseph Stalin",
+        "Mikhail Gorbachev",
+        "Leonid Brezhnev"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wld-006",
+      "q": "Who was the leader of the Cuban Revolution in 1959?",
+      "choices": [
+        "Fidel Castro",
+        "Che Guevara",
+        "Fulgencio Batista",
+        "Raul Castro"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wld-007",
+      "q": "Who was the first woman Prime Minister of the United Kingdom?",
+      "choices": [
+        "Queen Victoria",
+        "Theresa May",
+        "Angela Merkel",
+        "Margaret Thatcher"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wld-008",
+      "q": "Who was the French emperor defeated at Waterloo?",
+      "choices": [
+        "Napoleon Bonaparte",
+        "Louis XIV",
+        "Napoleon III",
+        "Charles de Gaulle"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wld-009",
+      "q": "Who was the civil rights leader known for \"I Have a Dream\"?",
+      "choices": [
+        "Rosa Parks",
+        "John Lewis",
+        "Malcolm X",
+        "Martin Luther King Jr."
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wld-010",
+      "q": "Who was the first Chancellor of a unified Germany in 1871?",
+      "choices": [
+        "Otto von Bismarck",
+        "Konrad Adenauer",
+        "Adolf Hitler",
+        "Wilhelm I"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wld-011",
+      "q": "Who was the first Prime Minister of Israel?",
+      "choices": [
+        "Shimon Peres",
+        "David Ben-Gurion",
+        "Yitzhak Rabin",
+        "Golda Meir"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wld-012",
+      "q": "Who led China's Communist Party to power in 1949?",
+      "choices": [
+        "Chiang Kai-shek",
+        "Deng Xiaoping",
+        "Sun Yat-sen",
+        "Mao Zedong"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wld-013",
+      "q": "Who was the first President of the Russian Federation after the USSR?",
+      "choices": [
+        "Mikhail Gorbachev",
+        "Vladimir Putin",
+        "Nikita Khrushchev",
+        "Boris Yeltsin"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wld-014",
+      "q": "Who was the first woman to serve as U.S. Secretary of State?",
+      "choices": [
+        "Hillary Clinton",
+        "Condoleezza Rice",
+        "Janet Reno",
+        "Madeleine Albright"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wld-015",
+      "q": "In \"Inuyasha\", what are the heros are looking to collect?",
+      "choices": [
+        "Jewel Shards",
+        "Dragon Balls",
+        "Rave Stones",
+        "Sacred Stones"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wld-016",
+      "q": "On what medium was \"Clannad\" first created?",
+      "choices": [
+        "Anime",
+        "Manga",
+        "Light novel",
+        "Visual novel"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wld-017",
+      "q": "Which of the following films was NOT directed by Hayao Miyazaki?",
+      "choices": [
+        "Princess Mononoke",
+        "Wolf Children",
+        "Spirited Away",
+        "Kiki's Delivery Service"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wld-018",
+      "q": "In \"Shakugan no Shana\" what was the Shana usually referred as?",
+      "choices": [
+        "Flame Haze",
+        "Flame-Haired Burning-Eyed Haze",
+        "Flame-Haired Burning-Eyed Hunter",
+        "Shana"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wld-019",
+      "q": "Which person from \"JoJo's Bizarre Adventure\" does NOT house a reference to a band, artist, or song earlier than 1980?",
+      "choices": [
+        "Josuke Higashikata",
+        "Jolyne Cujoh",
+        "Giorno Giovanna",
+        "Johnny Joestar"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wld-020",
+      "q": "What studio animated Ouran High School Host Club?",
+      "choices": [
+        "Production I.G",
+        "Kyoto Animation",
+        "xebec",
+        "Bones"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wld-021",
+      "q": "Who is the horror manga artist who made Uzumaki?",
+      "choices": [
+        "Junji Ito",
+        "Kazuo Umezu",
+        "Shintaro Kago",
+        "Sui Ishida"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wld-022",
+      "q": "What is the name of the protagonist of the 2017 anime \"Land of the Lustrous\"?",
+      "choices": [
+        "Phosphophyllite",
+        "Watermelon Tourmaline",
+        "Cinnabar",
+        "Padparadscha"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wld-023",
+      "q": "Who is the armored titan in \"Attack On Titan\"?",
+      "choices": [
+        "Armin Arlelt",
+        "Mikasa Ackermann",
+        "Reiner Braun",
+        "Eren Jaeger"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wld-024",
+      "q": "Who is the true moon princess in Sailor Moon?",
+      "choices": [
+        "Sailor Venus",
+        "Sailor Moon",
+        "Sailor Mars",
+        "Sailor Jupiter"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wld-025",
+      "q": "Who is the colossal titan in \"Attack On Titan\"?",
+      "choices": [
+        "Bertolt Hoover",
+        "Reiner",
+        "Eren",
+        "Sasha"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wld-026",
+      "q": "Which of the following manga have the most tankouban volumes?",
+      "choices": [
+        "JoJo's Bizarre Adventure",
+        "Detective Conan",
+        "One Piece",
+        "Golgo 13"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wld-027",
+      "q": "In the \"Dragon Ball\" franchise, what is the name of Goku's brother?",
+      "choices": [
+        "Gohan",
+        "Vegeta",
+        "Bardock",
+        "Raditz"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wld-028",
+      "q": "In \"Jewelpet Sunshine\", what is the song that plays when Kanon and her friends bust out of prison?",
+      "choices": [
+        "Eye Of The Tiger",
+        "Born to be Wild",
+        "I Don't Want to Miss a Thing",
+        "Ruby Ring"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wld-029",
+      "q": "What year did the anime \"Himouto! Umaru-chan\" air?",
+      "choices": [
+        "2014",
+        "2012",
+        "2013",
+        "2015"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wld-030",
+      "q": "What is the name of the device that allows for infinite energy in the anime \"Dimension W\"?",
+      "choices": [
+        "Wires",
+        "Collectors",
+        "Coils",
+        "Tesla"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wld-031",
+      "q": "Medaka Kurokami from \"Medaka Box\" has what abnormality?",
+      "choices": [
+        "The End",
+        "Perfection",
+        "Sandbox",
+        "Fairness"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wld-032",
+      "q": "The name of Junko Enoshima's imposter at the beginning of Danganronpa: Trigger Happy Havoc is?",
+      "choices": [
+        "Mukuro Ikusaba",
+        "Ryota Mitarai",
+        "Ultimate Imposter",
+        "Komaru Naegi"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wld-033",
+      "q": "What is the name of the school in the anime and manga \"Gosick\"?",
+      "choices": [
+        "St. Augustine",
+        "St. Mary",
+        "St. Marguerite",
+        "St. Bernadette"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wld-034",
+      "q": "What is the last line muttered in the anime film \"The End of Evangelion\"?",
+      "choices": [
+        "\"How disgusting.\"",
+        "\"Idiot, I won't let you kill me!\"",
+        "\"Nothing.\"",
+        "\"Goddammit, Shinji.\""
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wld-035",
+      "q": "What is Gatomon's name in the original Japanese version of Digimon Adventure?",
+      "choices": [
+        "Pawmon",
+        "Catmon",
+        "Tailmon",
+        "Nekomon"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wld-036",
+      "q": "In the anime Noragami who is one of the main protagonists?",
+      "choices": [
+        "Karuha",
+        "Mineha",
+        "Yukine",
+        "Mayu"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wld-037",
+      "q": "What year did \"Attack on Titan\" Season 2 begin airing?",
+      "choices": [
+        "2017",
+        "2018",
+        "2019",
+        "2020"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wld-038",
+      "q": "What year did \"Attack on Titan\" first air?",
+      "choices": [
+        "2014",
+        "2013",
+        "2012",
+        "2015"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wld-039",
+      "q": "Which of these is not a world in the anime \"Buddyfight\"?",
+      "choices": [
+        "Dragon World",
+        "Ancient Dragon World",
+        "Star Dragon World",
+        "Darkness Dragon World"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wld-040",
+      "q": "How does the character Dragowizard, Qinus Axia's from the anime \"Buddyfight\" differ between the Japanese and English dubs?",
+      "choices": [
+        "Different Body Proportions",
+        "Different Gender",
+        "Different Backstory",
+        "Different Appearance"
+      ],
+      "correct": 1
+    }
+  ]
+}

@@ -1,0 +1,446 @@
+{
+  "id": "vietnam-war",
+  "name": "Vietnam War",
+  "questions": [
+    {
+      "id": "vnm-001",
+      "q": "What 1964 incident led to increased U.S. involvement in Vietnam?",
+      "choices": [
+        "Fall of Saigon",
+        "Tet Offensive",
+        "Gulf of Tonkin incident",
+        "My Lai incident"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vnm-002",
+      "q": "What 1968 coordinated North Vietnamese attacks shocked U.S. public opinion?",
+      "choices": [
+        "Easter Offensive",
+        "Gulf of Tonkin",
+        "Operation Rolling Thunder",
+        "Tet Offensive"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vnm-003",
+      "q": "What was the capital of South Vietnam during the Vietnam War?",
+      "choices": [
+        "Hanoi",
+        "Saigon",
+        "Da Nang",
+        "Hue"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vnm-004",
+      "q": "Who was the North Vietnamese leader whose name is on the former Saigon?",
+      "choices": [
+        "Ho Chi Minh",
+        "Ngo Dinh Diem",
+        "Vo Nguyen Giap",
+        "Pol Pot"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vnm-005",
+      "q": "In what year did Saigon fall, ending the Vietnam War?",
+      "choices": [
+        "1975",
+        "1965",
+        "1968",
+        "1973"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vnm-006",
+      "q": "What 1973 agreement intended to end direct U.S. military involvement?",
+      "choices": [
+        "Paris Peace Accords",
+        "Camp David Accords",
+        "Treaty of Versailles",
+        "Geneva Accords of 1954"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vnm-007",
+      "q": "What was the communist-led guerrilla force in South Vietnam called?",
+      "choices": [
+        "Pathet Lao",
+        "Viet Cong",
+        "NVA only",
+        "Khmer Rouge"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vnm-008",
+      "q": "What U.S. military operation bombed North Vietnam starting in 1965?",
+      "choices": [
+        "Operation Rolling Thunder",
+        "Operation Linebacker only",
+        "Operation Niagara",
+        "Operation Freedom Deal"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vnm-009",
+      "q": "What controversial defoliant was used by U.S. forces in Vietnam?",
+      "choices": [
+        "Napalm only",
+        "White phosphorus only",
+        "Agent Orange",
+        "DDT"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vnm-010",
+      "q": "What 1968 massacre by U.S. soldiers became a major scandal?",
+      "choices": [
+        "Kent State shootings",
+        "Hue massacre",
+        "My Lai massacre",
+        "Tet Offensive"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vnm-011",
+      "q": "Which U.S. president significantly escalated U.S. troop levels in Vietnam?",
+      "choices": [
+        "Lyndon B. Johnson",
+        "Dwight D. Eisenhower",
+        "John F. Kennedy only",
+        "Richard Nixon"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vnm-012",
+      "q": "What 1970 U.S. incursion into Cambodia sparked campus protests?",
+      "choices": [
+        "Paris Peace Accords",
+        "Cambodian Incursion",
+        "Fall of Saigon",
+        "Tet Offensive"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vnm-013",
+      "q": "What river was a major strategic boundary during the Vietnam War?",
+      "choices": [
+        "Red River",
+        "Irrawaddy",
+        "Yangtze",
+        "Mekong River"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vnm-014",
+      "q": "What was the North Vietnamese army formally called?",
+      "choices": [
+        "Viet Cong",
+        "People's Army of Vietnam",
+        "Khmer Rouge",
+        "ARVN"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vnm-015",
+      "q": "In what year did the U.S. Congress pass the War Powers Resolution after Vietnam?",
+      "choices": [
+        "1973",
+        "1975",
+        "1964",
+        "1968"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vnm-016",
+      "q": "What is the collective noun for bears?",
+      "choices": [
+        "Sloth",
+        "Drove",
+        "Tribe",
+        "Husk"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vnm-017",
+      "q": "What scientific suborder does the family Hyaenidae belong to?",
+      "choices": [
+        "Haplorhini",
+        "Feliformia",
+        "Caniformia",
+        "Ciconiiformes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vnm-018",
+      "q": "What type of creature is a Bonobo?",
+      "choices": [
+        "Lion",
+        "Parrot",
+        "Wildcat",
+        "Ape"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vnm-019",
+      "q": "What is the scientific name for the \"Polar Bear\"?",
+      "choices": [
+        "Ursus Maritimus",
+        "Polar Bear",
+        "Ursus Spelaeus",
+        "Ursus Arctos"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vnm-020",
+      "q": "What are rhino's horn made of?",
+      "choices": [
+        "Bone",
+        "Ivory",
+        "Keratin",
+        "Skin"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vnm-021",
+      "q": "What scientific family does the Aardwolf belong to?",
+      "choices": [
+        "Canidae",
+        "Hyaenidae",
+        "Felidae",
+        "Eupleridae"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vnm-022",
+      "q": "What is the scientific name of the Common Chimpanzee?",
+      "choices": [
+        "Pan troglodytes",
+        "Gorilla gorilla",
+        "Pan paniscus",
+        "Panthera leo"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vnm-023",
+      "q": "Which species is a \"mountain chicken\"?",
+      "choices": [
+        "Frog",
+        "Chicken",
+        "Horse",
+        "Fly"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vnm-024",
+      "q": "Which of the following is NOT a venomous snake?",
+      "choices": [
+        "Malayan Krait",
+        "Yellow bellied sea snake",
+        "Black mamba",
+        "Reticulated python"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vnm-025",
+      "q": "About how much of their body weight in food do sea otters eat every day?",
+      "choices": [
+        "10%",
+        "25%",
+        "80%",
+        "45%"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vnm-026",
+      "q": "What is the collective noun for rats?",
+      "choices": [
+        "Pack",
+        "Mischief",
+        "Race",
+        "Drift"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vnm-027",
+      "q": "The Kkp is a large, flightless, nocturnal parrot native to which country?",
+      "choices": [
+        "South Africa",
+        "New Zealand",
+        "Australia",
+        "Madagascar"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vnm-028",
+      "q": "What is the scientific name for the Bald Eagle?",
+      "choices": [
+        "Tyto Alba",
+        "Haliaeetus Leucocephalus",
+        "Cyanocitta Cristata",
+        "Aquila Chrysaetos"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vnm-029",
+      "q": "What is the name of the family that the domestic cat is a member of?",
+      "choices": [
+        "Felidae",
+        "Felinae",
+        "Felis",
+        "Cat"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vnm-030",
+      "q": "Which animal was part of an Russian domestication experiment in 1959?",
+      "choices": [
+        "Pigeons",
+        "Foxes",
+        "Bears",
+        "Alligators"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vnm-031",
+      "q": "Which dog breed is named after a region in Croatia",
+      "choices": [
+        "Pekingnese",
+        "Chihuahua",
+        "Dalmatian",
+        "Pomeranian"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vnm-032",
+      "q": "What is the name for a male bee that comes from an unfertilized egg?",
+      "choices": [
+        "Drone",
+        "Soldier",
+        "Worker",
+        "Male"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vnm-033",
+      "q": "Which species of Brown Bear is not extinct?",
+      "choices": [
+        "California Grizzly Bear",
+        "Syrian Brown Bear",
+        "Atlas Bear",
+        "Mexican Grizzly Bear"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vnm-034",
+      "q": "Wombats are native to which Country?",
+      "choices": [
+        "New Zealand",
+        "Australia",
+        "Papua New Guinea",
+        "Palau"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vnm-035",
+      "q": "Which of the following is another name for the \"Poecilotheria Metallica Tarantula\"?",
+      "choices": [
+        "Hopper",
+        "Silver Stripe",
+        "Gooty",
+        "Woebegone"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vnm-036",
+      "q": "How many legs do butterflies have?",
+      "choices": [
+        "6",
+        "2",
+        "4",
+        "0"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vnm-037",
+      "q": "What was the name of the Ethiopian Wolf before they knew it was related to wolves?",
+      "choices": [
+        "Ethiopian Coyote",
+        "Simien Jackel",
+        "Amharic Fox",
+        "Canis Simiensis"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vnm-038",
+      "q": "A carnivorous animal eats flesh, what does a nucivorous animal eat?",
+      "choices": [
+        "Nothing",
+        "Fruit",
+        "Nuts",
+        "Seaweed"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vnm-039",
+      "q": "What is the scientific name of the cheetah?",
+      "choices": [
+        "Panthera onca",
+        "Lynx rufus",
+        "Acinonyx jubatus",
+        "Felis catus"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vnm-040",
+      "q": "What is the common term for bovine spongiform encephalopathy (BSE)?",
+      "choices": [
+        "Weil's disease",
+        "Mad Cow disease",
+        "Milk fever",
+        "Foot-and-mouth disease"
+      ],
+      "correct": 1
+    }
+  ]
+}

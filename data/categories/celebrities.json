@@ -1,0 +1,446 @@
+{
+  "id": "celebrities",
+  "name": "Celebrities",
+  "questions": [
+    {
+      "id": "cel-001",
+      "q": "Who played Jack in the 1997 film \"Titanic\"?",
+      "choices": [
+        "Brad Pitt",
+        "Tom Hanks",
+        "Johnny Depp",
+        "Leonardo DiCaprio"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cel-002",
+      "q": "What fast food chain has the most locations globally?",
+      "choices": [
+        "Starbucks",
+        "McDonalds",
+        "KFC",
+        "Subway"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cel-003",
+      "q": "Who wrote and starred in the \"Hamilton\" musical?",
+      "choices": [
+        "Andrew Lloyd Webber",
+        "Lin-Manuel Miranda",
+        "Stephen Sondheim",
+        "Lin-Manuel Marquez"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cel-004",
+      "q": "What do sailors call the back of a boat?",
+      "choices": [
+        "Stern",
+        "Bow",
+        "Starboard",
+        "Port"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cel-005",
+      "q": "Which comedian hosted \"The Tonight Show\" for decades?",
+      "choices": [
+        "Jay Leno",
+        "David Letterman",
+        "Conan O'Brien",
+        "Johnny Carson"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cel-006",
+      "q": "What do sailors call the left side of a boat?",
+      "choices": [
+        "Starboard",
+        "Port",
+        "Bow",
+        "Stern"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cel-007",
+      "q": "Who is the British naturalist famous for \"Planet Earth\"?",
+      "choices": [
+        "Jacques Cousteau",
+        "Jane Goodall",
+        "David Attenborough",
+        "Steve Irwin"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cel-008",
+      "q": "Virgin Trains, Virgin Atlantic and Virgin Racing, are all companies owned by which famous entrepreneur?",
+      "choices": [
+        "Richard Branson",
+        "Alan Sugar",
+        "Donald Trump",
+        "Bill Gates"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cel-009",
+      "q": "Which actress starred as Katniss in \"The Hunger Games\"?",
+      "choices": [
+        "Emma Stone",
+        "Emma Watson",
+        "Jennifer Lawrence",
+        "Scarlett Johansson"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cel-010",
+      "q": "In \"Resident Evil 3\", how many inventory slots does Jill have at the start of the game?",
+      "choices": [
+        "8",
+        "6",
+        "10",
+        "12"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cel-011",
+      "q": "Who fronted the band Queen?",
+      "choices": [
+        "Robert Plant",
+        "Mick Jagger",
+        "Freddie Mercury",
+        "David Bowie"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cel-012",
+      "q": "What is the name of the first \"Star Wars\" film by release order?",
+      "choices": [
+        "The Phantom Menace",
+        "A New Hope",
+        "The Force Awakens",
+        "Revenge of the Sith"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cel-013",
+      "q": "Which director made \"Jurassic Park\" and \"Schindler's List\"?",
+      "choices": [
+        "Christopher Nolan",
+        "James Cameron",
+        "Martin Scorsese",
+        "Steven Spielberg"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cel-014",
+      "q": "Actress Susan Sarandon caught pneumonia during filming of which movie?",
+      "choices": [
+        "Thelma and Louise",
+        "The Rocky Horror Picture Show",
+        "Dead Man Walking",
+        "Enchanted"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cel-015",
+      "q": "Which movie did NOT feature the late actor John Candy?",
+      "choices": [
+        "Ghostbusters",
+        "Little Shop Of Horrors",
+        "Home Alone",
+        "Planes Trains and Automobiles"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cel-016",
+      "q": "What is the name of the fictional retro-mod band starring Austin Powers as the lead vocalist?",
+      "choices": [
+        "Ming Tea",
+        "Cough Fi",
+        "Spear Mint",
+        "Mister E"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cel-017",
+      "q": "Before \"Jurassic Park III\" was finalized and the Spinosaurus was chosen, which dinosaur was going to be the star?",
+      "choices": [
+        "Tyrannosaurus Rex",
+        "Baryonyx",
+        "Velociraptor",
+        "Suchomimus"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cel-018",
+      "q": "Which movie sequel had improved box office results compared to its original film?",
+      "choices": [
+        "Sin City: A Dame to Kill For",
+        "Speed 2: Cruise Control",
+        "Toy Story 2",
+        "Son of the Mask"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cel-019",
+      "q": "Who Voices the Devil on Devil's Flight in Final Destination 3?",
+      "choices": [
+        "Tony Todd",
+        "Wendy Christensen",
+        "Ian McKinley",
+        "Kevin Fischer"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cel-020",
+      "q": "What Queen song plays during the final fight scene of the film \"Hardcore Henry\"?",
+      "choices": [
+        "Brighton Rock",
+        "Another Bites the Dust",
+        "We Will Rock You",
+        "Don't Stop Me Now"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cel-021",
+      "q": "What was Humphrey Bogart's middle name?",
+      "choices": [
+        "DeWinter",
+        "DeForest",
+        "Steven",
+        "Bryce"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cel-022",
+      "q": "Who directed the movie \"Alien\"?",
+      "choices": [
+        "Christopher Nolan",
+        "Michael Bay",
+        "Ridley Scott",
+        "James Cameron"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cel-023",
+      "q": "What did Alfred Hitchcock use as blood in the film \"Psycho\"?",
+      "choices": [
+        "Ketchup",
+        "Chocolate syrup",
+        "Red food coloring",
+        "Maple syrup"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cel-024",
+      "q": "Who plays \"Bruce Wayne\" in the 2008 movie \"The Dark Knight\"?",
+      "choices": [
+        "Christian Bale",
+        "Michael Caine",
+        "Ron Dean",
+        "Heath Ledger"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cel-025",
+      "q": "Which Batman villain is Mark Hamill known for having voiced?",
+      "choices": [
+        "The Joker",
+        "Two-Face",
+        "Bane",
+        "Hush"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cel-026",
+      "q": "In which 1973 film does Yul Brynner play a robotic cowboy who malfunctions and goes on a killing spree?",
+      "choices": [
+        "Runaway",
+        "Android",
+        "Westworld",
+        "The Terminators"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cel-027",
+      "q": "Which movie contains the quote, \"Say hello to my little friend!\"?",
+      "choices": [
+        "Reservoir Dogs",
+        "Heat",
+        "Scarface",
+        "Goodfellas"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cel-028",
+      "q": "In \"Jurassic World\", what is the name of the dinosaur that is a genetic hybrid?",
+      "choices": [
+        "Indominus Rex",
+        "Mosasaurus",
+        "Pteranodon",
+        "Tyrannosaurus Rex"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cel-029",
+      "q": "Who played Batman in the 1997 film \"Batman and Robin\"?",
+      "choices": [
+        "Michael Keaton",
+        "George Clooney",
+        "Val Kilmer",
+        "Christian Bale"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cel-030",
+      "q": "What was the first movie to ever use a Wilhelm Scream?",
+      "choices": [
+        "Distant Drums",
+        "Treasure of the Sierra Madre",
+        "The Charge at Feather River",
+        "Indiana Jones"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cel-031",
+      "q": "What was the last Marx Brothers film to feature Zeppo?",
+      "choices": [
+        "Duck Soup",
+        "A Night at the Opera",
+        "A Day at the Races",
+        "Monkey Business"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cel-032",
+      "q": "What is the name of the supercomputer located in the control room in \"Jurassic Park\" (1993)?",
+      "choices": [
+        "Cray X-MP",
+        "Cray XK7",
+        "Thinking Machines CM-5",
+        "IBM Blue Gene/Q"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cel-033",
+      "q": "For the film \"Raiders of The Lost Ark\", what was Harrison Ford sick with during the filming of the Cairo chase?",
+      "choices": [
+        "Anemia",
+        "Dysentery",
+        "Constipation",
+        "Acid Reflux"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cel-034",
+      "q": "Which iconic character is featured in movies such as \"The Enforcer\", \"Sudden Impact\", and \"The Dead Pool\"?",
+      "choices": [
+        "Indiana Jones",
+        "Dirty Harry",
+        "James Bond",
+        "Harry Potter"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cel-035",
+      "q": "Which boxer was famous for striking the gong in the introduction to J. Arthur Rank films?",
+      "choices": [
+        "Freddie Mills",
+        "Bombardier Billy Wells",
+        "Terry Spinks",
+        "Don Cockell"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cel-036",
+      "q": "In the 2014 film \"Birdman\", what is the primary instrument in the score?",
+      "choices": [
+        "Saxophone",
+        "Violin",
+        "Drums",
+        "Actual Live Birds Singing"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cel-037",
+      "q": "What was Dorothy's surname in 'The Wizard Of Oz'?",
+      "choices": [
+        "Perkins",
+        "Gale",
+        "Day",
+        "Parker"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cel-038",
+      "q": "Which director directed the movie \"Pan's Labyrinth\"?",
+      "choices": [
+        "Guillermo Del Toro",
+        "Alfonso Cuarn",
+        "Alejandro Gonzlez Irritu",
+        "Alejandro Jodorowsky"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cel-039",
+      "q": "In the 1951 movie \"The Day The Earth Stood Still\" which US city did the alien spaceship land in?",
+      "choices": [
+        "Los Angeles",
+        "New York",
+        "Philadelphia",
+        "Washington D.C."
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cel-040",
+      "q": "What is the name of the character Nicolas Cage plays in the movie \"National Treasure?\"",
+      "choices": [
+        "Thomas Jefferson Walker",
+        "George Washington Swanson",
+        "Benjamin Franklin Gates",
+        "John Quincy Beckett"
+      ],
+      "correct": 2
+    }
+  ]
+}

@@ -1,0 +1,537 @@
+{
+  "id": "art",
+  "name": "Art",
+  "source": "opentdb",
+  "opentdbCategoryId": 25,
+  "pulledAt": "2026-12-24T23:37:20.489Z",
+  "questions": [
+    {
+      "q": "What is the name of the Japanese art of folding paper into decorative shapes and figures?",
+      "choices": [
+        "Sumi-e",
+        "Ukiyo-e",
+        "Origami",
+        "Haiku"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What was the major distinction between the English and French Gothic styles of architecture?",
+      "choices": [
+        "Fan vaulting",
+        "Pinnacles",
+        "Gargoyles",
+        "Hemispherical Domes"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Who painted the Mona Lisa?",
+      "choices": [
+        "Leonardo da Vinci",
+        "Pablo Picasso",
+        "Vincent van Gogh",
+        "Michelangelo"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What year did Albrecht Drer create the painting \"The Young Hare\"?",
+      "choices": [
+        "1702",
+        "1402",
+        "1602",
+        "1502"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Who painted the Sistine Chapel?",
+      "choices": [
+        "Leonardo da Vinci",
+        "Michelangelo",
+        "Pablo Picasso",
+        "Raphael"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What French sculptor designed the Statue of Liberty?",
+      "choices": [
+        "Jean-Lon Grme",
+        "Frdric Auguste Bartholdi",
+        "Auguste Rodin",
+        "Henri Matisse"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Who painted \"The Starry Night\"?",
+      "choices": [
+        "Edvard Munch",
+        "Vincent van Gogh",
+        "Pablo Picasso",
+        "Claude Monet"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which artist painted \"The Treachery of Images,\" a painting of a pipe with the description \"this is not a pipe\"?",
+      "choices": [
+        "Matisse",
+        "Modigliani",
+        "Munch",
+        "Magritte"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Who designed the Chupa Chups logo?",
+      "choices": [
+        "Pablo Picasso",
+        "Andy Warhol",
+        "Salvador Dali",
+        "Vincent van Gogh"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Who painted \"Swans Reflecting Elephants\", \"Sleep\", and \"The Persistence of Memory\"?",
+      "choices": [
+        "Salvador Dali",
+        "Jackson Pollock",
+        "Vincent van Gogh",
+        "Edgar Degas"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Who sculpted the statue of David?",
+      "choices": [
+        "Michelangelo",
+        "Gian Lorenzo Bernini",
+        "Auguste Rodin",
+        "Donatello"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which Van Gogh painting depicts the view from his asylum in Saint-Rmy-de-Provence in southern France?",
+      "choices": [
+        "Wheatfields with Crows",
+        "The Starry Night",
+        "The Sower with Setting Sun",
+        "The Church at Auvers"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which of these paintings did Johannes Vermeer not paint?",
+      "choices": [
+        "Bacchus",
+        "Girl with a Pearl Earring",
+        "The Milkmaid",
+        "The Lacemaker"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What year was the Mona Lisa finished?",
+      "choices": [
+        "1487",
+        "1523",
+        "1504",
+        "1511"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What nationality was the famous artist Van Gogh?",
+      "choices": [
+        "French",
+        "Dutch",
+        "Russian",
+        "Polish"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which art movement was Pablo Picasso known for co-founding?",
+      "choices": [
+        "Futurism",
+        "Expressionism",
+        "Cubism",
+        "Impressionism"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Albrecht Drer's birthplace and place of death were in...",
+      "choices": [
+        "Augsburg",
+        "Bamberg",
+        "Nrnberg",
+        "Berlin"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What was the first successful and commercially viable photographic technique?",
+      "choices": [
+        "Collodion process",
+        "The Turin Shroud",
+        "Kodachrome film",
+        "The Daguerreotype"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which Greek sculptor designed the Athena Parthenos statue inside the Parthenon?",
+      "choices": [
+        "Phidias",
+        "Scopas",
+        "Hesiod",
+        "Praxiteles"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Who painted the biblical fresco The Creation of Adam?",
+      "choices": [
+        "Leonardo da Vinci",
+        "Michelangelo",
+        "Caravaggio",
+        "Rembrandt"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which time signature is commonly known as \"Cut Time?\"",
+      "choices": [
+        "2/2",
+        "4/4",
+        "6/8",
+        "3/4"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which artist's studio was known as 'The Factory'?",
+      "choices": [
+        "Roy Lichtenstein",
+        "David Hockney",
+        "Peter Blake",
+        "Andy Warhol"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which one of these paintings is not by Caspar David Friedrich?",
+      "choices": [
+        "The Sea of Ice",
+        "The Black Sea",
+        "Wanderer above the Sea of Fog",
+        "The Monk by the Sea"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "The painting \"The Starry Night\" by Vincent van Gogh was part of which art movement?",
+      "choices": [
+        "Post-Impressionism",
+        "Romanticism",
+        "Neoclassical",
+        "Impressionism"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What color is produced by mixing black and white?",
+      "choices": [
+        "Black",
+        "Brown",
+        "Grey",
+        "White"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "When was Salvador Dali's painting, \"The Persistence of Memory,\" completed?",
+      "choices": [
+        "1932",
+        "1929",
+        "1934",
+        "1931"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What nationality was the famous artist Pablo Picasso?",
+      "choices": [
+        "French",
+        "Italian",
+        "German",
+        "Spanish"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Paul Gauguin moved to which country in 1895?",
+      "choices": [
+        "Tahiti",
+        "France",
+        "Atuona",
+        "Lithuania"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Who painted the epic mural Guernica?",
+      "choices": [
+        "Francisco Goya",
+        "Leonardo da Vinci",
+        "Pablo Picasso",
+        "Henri Matisse"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is another name for La Gioconda / La Joconde?",
+      "choices": [
+        "The Girl with a Pearl Earring",
+        "The Mona Lisa",
+        "The Starry Night",
+        "Sunflowers"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which one of these colors are not featured in Mondrian's Broadway Boogie-Woogie?",
+      "choices": [
+        "Blue",
+        "Green",
+        "Yellow",
+        "Red"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which painting was not made by Vincent Van Gogh?",
+      "choices": [
+        "Caf Terrace at Night",
+        "The Ninth Wave",
+        "Bedroom In Arles",
+        "Starry Night"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which of these are the name of a famous marker brand?",
+      "choices": [
+        "Dopix",
+        "Copic",
+        "Cofix",
+        "Marx"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Who painted \"The Scream\"?",
+      "choices": [
+        "Edvard Munch",
+        "Vincent Van Gogh",
+        "Picasso",
+        "Henri Matisse"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which artist painted the late 15th century mural 'The Last Supper'?",
+      "choices": [
+        "Piero della Francesca",
+        "Paolo Uccello",
+        "Leonardo da Vinci",
+        "Luca Pacioli"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Who painted the painting \"Nighthawks\"?",
+      "choices": [
+        "Johannes Vermeer",
+        "Vincent van Gogh",
+        "Edward Hopper",
+        "Salvador Dali"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the world's oldest known piece of fiction?",
+      "choices": [
+        "Epic of Gilgamesh",
+        "Papyrus of Ani",
+        "Code of Hammurabi",
+        "Rosetta Stone"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which of these is not an additional variation of the color purple?",
+      "choices": [
+        "Byzantium",
+        "Kobicha",
+        "Pomp and Power",
+        "Palatinate"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What were Marcel Duchamp's readymades?",
+      "choices": [
+        "a series focused on color and light as opposed to line and shape",
+        "utilitarian objects elevated to the status of art",
+        "paintings with a barely visible outlined square",
+        "a group of identical steel boxes jutting from the wall"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Painter Piet Mondrian (1872 - 1944) was a part of what movement?",
+      "choices": [
+        "Precisionism",
+        "Cubism",
+        "Neoplasticism",
+        "Impressionism"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "The painting \"Guernica\" by Pablo Picasso expressed emotions of dread in response to which war?",
+      "choices": [
+        "World War I",
+        "Spanish Civil War",
+        "The Crimean War",
+        "Spanish-American War"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "In \"Last Supper\" by Leonardo Da Vinci, what two colors were the robes worn by Jesus?",
+      "choices": [
+        "Red and Blue",
+        "Red and White",
+        "Red and Yellow",
+        "Red and Black"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which artist is famous for cutting off his ear?",
+      "choices": [
+        "Salvador Dali",
+        "Vincent van Gogh",
+        "Rembrandt",
+        "Michelangelo"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Who painted \"American Gothic\"?",
+      "choices": [
+        "Anita Malfatti",
+        "Pablo Picasso",
+        "Marc Chagall",
+        "Grant Wood"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What is a fundamental element of the Gothic style of architecture?",
+      "choices": [
+        "pointed arch",
+        "coffered ceilings",
+        "faades surmounted by a pediment",
+        "internal frescoes"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "How many paint and pastel versions of \"The Scream\" is Norwegian painter Edvard Munch believed to have produced?",
+      "choices": [
+        "1",
+        "4",
+        "3",
+        "2"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which artist's style was to use small different colored dots to create a picture?",
+      "choices": [
+        "Georges Seurat",
+        "Paul Czanne",
+        "Vincent Van Gogh",
+        "Henri Rousseau"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What nationality was the surrealist painter Salvador Dali?",
+      "choices": [
+        "Italian",
+        "French",
+        "Portuguese",
+        "Spanish"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    }
+  ]
+}

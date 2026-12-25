@@ -1,0 +1,173 @@
+{
+  "id": "theater-musicals",
+  "name": "Theater & Musicals",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:59:09.835Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "Who wrote the plays \"Hamlet\" and \"Romeo and Juliet\"?",
+      "choices": [
+        "Oscar Wilde",
+        "Ben Jonson",
+        "William Shakespeare",
+        "Christopher Marlowe"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What musical features the songs \"Memory\" and \"Jellicle Cats\"?",
+      "choices": [
+        "Phantom of the Opera",
+        "Cats",
+        "Les Miserables",
+        "Chicago"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What musical is based on Victor Hugo's novel about Jean Valjean?",
+      "choices": [
+        "Sweeney Todd",
+        "Les Miserables",
+        "The Phantom of the Opera",
+        "Miss Saigon"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What musical features a disfigured composer beneath the Paris Opera House?",
+      "choices": [
+        "Evita",
+        "The Phantom of the Opera",
+        "Jesus Christ Superstar",
+        "Cats"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What musical by Lin-Manuel Miranda features Alexander Hamilton?",
+      "choices": [
+        "Rent",
+        "In the Heights",
+        "Hamilton",
+        "Avenue Q"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What musical is set in 1920s Chicago and features Roxie Hart?",
+      "choices": [
+        "Chicago",
+        "Cabaret",
+        "Guys and Dolls",
+        "Kiss Me, Kate"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What Shakespeare play features the fairy king Oberon?",
+      "choices": [
+        "Twelfth Night",
+        "A Midsummer Night's Dream",
+        "As You Like It",
+        "The Tempest"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What musical features \"Defying Gravity\"?",
+      "choices": [
+        "Annie",
+        "Legally Blonde",
+        "Wicked",
+        "Hairspray"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Who wrote the play \"A Doll's House\"?",
+      "choices": [
+        "Anton Chekhov",
+        "August Strindberg",
+        "Henrik Ibsen",
+        "George Bernard Shaw"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What musical features the song \"Seasons of Love\"?",
+      "choices": [
+        "Rent",
+        "Avenue Q",
+        "Spring Awakening",
+        "Next to Normal"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What 1957 musical is based on Romeo and Juliet with rival gangs?",
+      "choices": [
+        "West Side Story",
+        "Carousel",
+        "Grease",
+        "Guys and Dolls"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Who composed the musical \"Sweeney Todd\" and \"Into the Woods\"?",
+      "choices": [
+        "Stephen Sondheim",
+        "Cole Porter",
+        "Irving Berlin",
+        "Andrew Lloyd Webber"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What Greek tragedy playwright wrote \"Oedipus Rex\"?",
+      "choices": [
+        "Aristophanes",
+        "Aeschylus",
+        "Sophocles",
+        "Euripides"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What musical features \"My Fair Lady\" and Professor Higgins?",
+      "choices": [
+        "The Sound of Music",
+        "The King and I",
+        "My Fair Lady",
+        "Oklahoma!"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What play by Arthur Miller features Willy Loman?",
+      "choices": [
+        "The Glass Menagerie",
+        "The Crucible",
+        "Death of a Salesman",
+        "A Streetcar Named Desire"
+      ],
+      "correct": 2
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "id": "poetry",
+  "name": "Poetry",
+  "questions": [
+    {
+      "id": "pot-001",
+      "q": "What is a haiku?",
+      "choices": [
+        "A short form often in 5-7-5 syllables about nature or moments",
+        "A 14-line love poem",
+        "A Greek epic",
+        "A free verse novel"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pot-002",
+      "q": "How many lines are in a traditional Shakespearean sonnet?",
+      "choices": [
+        "12",
+        "14",
+        "8",
+        "20"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pot-003",
+      "q": "What is alliteration?",
+      "choices": [
+        "End rhyme only",
+        "A type of meter",
+        "Repetition of initial consonant sounds",
+        "A stanza break"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pot-004",
+      "q": "Which poet wrote \"The Raven\"?",
+      "choices": [
+        "Emily Dickinson",
+        "Walt Whitman",
+        "Robert Frost",
+        "Edgar Allan Poe"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pot-005",
+      "q": "What is a stanza?",
+      "choices": [
+        "A grouped set of lines in a poem",
+        "A rhyme dictionary",
+        "A type of meter only",
+        "A poet’s pen name"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pot-006",
+      "q": "Who wrote Leaves of Grass?",
+      "choices": [
+        "Emily Dickinson",
+        "Walt Whitman",
+        "Langston Hughes",
+        "Pablo Neruda"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pot-007",
+      "q": "What is iambic pentameter?",
+      "choices": [
+        "A free verse style",
+        "A type of rhyme scheme",
+        "A meter with five iambs (unstressed-stressed) per line",
+        "A Japanese form"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pot-008",
+      "q": "Which poet wrote \"Hope is the thing with feathers\"?",
+      "choices": [
+        "Sylvia Plath",
+        "Gwendolyn Brooks",
+        "Maya Angelou",
+        "Emily Dickinson"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pot-009",
+      "q": "What is a metaphor?",
+      "choices": [
+        "A direct comparison without like or as",
+        "A question form",
+        "A spelling pattern",
+        "A line break"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pot-010",
+      "q": "Who wrote The Divine Comedy?",
+      "choices": [
+        "Geoffrey Chaucer",
+        "Dante Alighieri",
+        "Virgil",
+        "Homer"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pot-011",
+      "q": "What is free verse?",
+      "choices": [
+        "A strict sonnet",
+        "A limerick only",
+        "Poetry without regular meter or rhyme",
+        "An epic catalog"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pot-012",
+      "q": "Which form is a Japanese linked-verse tradition?",
+      "choices": [
+        "Sonnet",
+        "Villanelle",
+        "Ode only",
+        "Renga / haikai"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pot-013",
+      "q": "What is an oxymoron in poetry?",
+      "choices": [
+        "A phrase combining contradictory terms",
+        "A long epic catalog",
+        "A rhyme couplet",
+        "A line count"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pot-014",
+      "q": "What is end rhyme?",
+      "choices": [
+        "Internal spelling only",
+        "Rhyme at the ends of lines",
+        "Alliteration only",
+        "Meter only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pot-015",
+      "q": "Which poet is famous for Harlem Renaissance verse such as \"The Weary Blues\"?",
+      "choices": [
+        "Claude McKay",
+        "Countee Cullen",
+        "Langston Hughes",
+        "Gwendolyn Brooks"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pot-016",
+      "q": "What is a couplet?",
+      "choices": [
+        "A single line",
+        "Ten stanzas",
+        "A free verse block",
+        "Two successive rhyming lines"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pot-017",
+      "q": "Who wrote the Odyssey as an epic poem?",
+      "choices": [
+        "Homer",
+        "Sophocles",
+        "Euripides",
+        "Aristophanes"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pot-018",
+      "q": "What is personification?",
+      "choices": [
+        "A type of rhyme",
+        "Giving human traits to nonhuman things",
+        "A line count",
+        "A poetic foot"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pot-019",
+      "q": "Which poet wrote \"Do not go gentle into that good night\"?",
+      "choices": [
+        "Philip Larkin",
+        "Seamus Heaney",
+        "Dylan Thomas",
+        "W. H. Auden"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pot-020",
+      "q": "What is a refrain?",
+      "choices": [
+        "A margin note",
+        "A type of paper",
+        "A pen nib",
+        "A repeated line or phrase in a poem or song"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pot-021",
+      "q": "What is a sestina?",
+      "choices": [
+        "A form with six end-words repeated in a set pattern",
+        "A three-line stanza form",
+        "A Greek chorus",
+        "A rhyme dictionary"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pot-022",
+      "q": "Who wrote \"Still I Rise\"?",
+      "choices": [
+        "Rita Dove",
+        "Maya Angelou",
+        "Nikki Giovanni",
+        "Audre Lorde"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pot-023",
+      "q": "What is anaphora?",
+      "choices": [
+        "End rhyme only",
+        "A meter foot",
+        "Repetition of a word or phrase at the start of successive clauses",
+        "A title pattern"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pot-024",
+      "q": "Which poetic device compares using \"like\" or \"as\"?",
+      "choices": [
+        "Metaphor",
+        "Onomatopoeia",
+        "Hyperbole only",
+        "Simile"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pot-025",
+      "q": "What is onomatopoeia?",
+      "choices": [
+        "A word that imitates a sound",
+        "A rhyme scheme",
+        "A line length",
+        "A stanza name"
+      ],
+      "correct": 0
+    }
+  ]
+}

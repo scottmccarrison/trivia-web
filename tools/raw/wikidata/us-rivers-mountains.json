@@ -1,0 +1,415 @@
+{
+  "id": "us-rivers-mountains",
+  "name": "US Rivers & Mountains",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:57:12.034Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "Roughly how many meters tall is Mount Blackburn in the United States?",
+      "choices": [
+        "16390",
+        "14025",
+        "14048",
+        "14094"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Roughly how many meters tall is Crestone Needle in the United States?",
+      "choices": [
+        "14203",
+        "14064",
+        "14155",
+        "14041"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Roughly how many meters tall is Mount Belford in the United States?",
+      "choices": [
+        "14018",
+        "14203",
+        "14162",
+        "14048"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Roughly how many meters tall is Mount Bross in the United States?",
+      "choices": [
+        "16390",
+        "14178",
+        "14171",
+        "14018"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Roughly how many meters tall is Kit Carson Peak in the United States?",
+      "choices": [
+        "14155",
+        "14018",
+        "14171",
+        "14159"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Roughly how many meters tall is El Diente Peak in the United States?",
+      "choices": [
+        "14155",
+        "14162",
+        "14165",
+        "14094"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Roughly how many meters tall is Mount Sill in the United States?",
+      "choices": [
+        "14155",
+        "14094",
+        "14159",
+        "14048"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Roughly how many meters tall is Mount Democrat in the United States?",
+      "choices": [
+        "14155",
+        "14203",
+        "14048",
+        "14162"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Roughly how many meters tall is Mount Russell in the United States?",
+      "choices": [
+        "14018",
+        "14043",
+        "14041",
+        "14094"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Roughly how many meters tall is Challenger Point in the United States?",
+      "choices": [
+        "14087",
+        "14159",
+        "14064",
+        "14032"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Roughly how many meters tall is Missouri Mountain in the United States?",
+      "choices": [
+        "14065",
+        "14025",
+        "14074",
+        "14043"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Roughly how many meters tall is Sunlight Peak in the United States?",
+      "choices": [
+        "14048",
+        "14065",
+        "14018",
+        "14087"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Roughly how many meters tall is Split Mountain in the United States?",
+      "choices": [
+        "14041",
+        "14064",
+        "14018",
+        "14048"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Roughly how many meters tall is Ellingwood Point in the United States?",
+      "choices": [
+        "14171",
+        "14074",
+        "14048",
+        "14159"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Roughly how many meters tall is Mount Lindsey in the United States?",
+      "choices": [
+        "14018",
+        "14048",
+        "14203",
+        "14032"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Roughly how many meters tall is Little Bear Peak in the United States?",
+      "choices": [
+        "14178",
+        "14043",
+        "16390",
+        "14032"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "About how many kilometers long is the Mississippi River in the United States?",
+      "choices": [
+        "1107",
+        "3766",
+        "1049",
+        "3058"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "About how many kilometers long is the Missouri River in the United States?",
+      "choices": [
+        "3766",
+        "3726",
+        "2000",
+        "1458"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "About how many kilometers long is the Yukon River in the United States?",
+      "choices": [
+        "3190",
+        "1579",
+        "3058",
+        "2000"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "About how many kilometers long is the St. Lawrence River in the United States?",
+      "choices": [
+        "3058",
+        "2189",
+        "1197",
+        "1107"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "About how many kilometers long is the Rio Grande in the United States?",
+      "choices": [
+        "1044",
+        "3058",
+        "3051",
+        "2189"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "About how many kilometers long is the Arkansas River in the United States?",
+      "choices": [
+        "1352",
+        "1458",
+        "2364",
+        "1175"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "About how many kilometers long is the Colorado River in the United States?",
+      "choices": [
+        "1130",
+        "1735",
+        "2334",
+        "1152"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "About how many kilometers long is the Red River in the United States?",
+      "choices": [
+        "1240",
+        "2000",
+        "2189",
+        "1735"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "About how many kilometers long is the Columbia River in the United States?",
+      "choices": [
+        "3766",
+        "3726",
+        "2000",
+        "1162"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "About how many kilometers long is the Snake River in the United States?",
+      "choices": [
+        "1735",
+        "2000",
+        "1352",
+        "1044"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "About how many kilometers long is the Ohio River in the United States?",
+      "choices": [
+        "1579",
+        "1162",
+        "1735",
+        "1175"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "About how many kilometers long is the Canadian River in the United States?",
+      "choices": [
+        "2334",
+        "3051",
+        "1458",
+        "1049"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "About how many kilometers long is the Brazos River in the United States?",
+      "choices": [
+        "1197",
+        "1352",
+        "1140",
+        "1114"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "About how many kilometers long is the Souris River in the United States?",
+      "choices": [
+        "1387",
+        "1240",
+        "1143",
+        "2189"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "About how many kilometers long is the Green River in the United States?",
+      "choices": [
+        "1143",
+        "1107",
+        "1175",
+        "1240"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "About how many kilometers long is the Milk River in the United States?",
+      "choices": [
+        "1240",
+        "1387",
+        "1173",
+        "1458"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Which of these U.S. peaks rises to about 16390 meters?",
+      "choices": [
+        "Mount Democrat",
+        "Mount Russell",
+        "Redcloud Peak",
+        "Mount Blackburn"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Which of these U.S. peaks rises to about 14203 meters?",
+      "choices": [
+        "Mount Blackburn",
+        "Crestone Needle",
+        "Pyramid Peak",
+        "Middle Palisade"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Which of these U.S. peaks rises to about 14178 meters?",
+      "choices": [
+        "Mount Bross",
+        "Challenger Point",
+        "Mount Democrat",
+        "Missouri Mountain"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Which of these U.S. peaks rises to about 14171 meters?",
+      "choices": [
+        "Mount Langley",
+        "Kit Carson Peak",
+        "Redcloud Peak",
+        "Mount Sherman"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Which of these U.S. peaks rises to about 14165 meters?",
+      "choices": [
+        "Huron Peak",
+        "Mount Russell",
+        "El Diente Peak",
+        "Mount Belford"
+      ],
+      "correct": 2
+    }
+  ]
+}

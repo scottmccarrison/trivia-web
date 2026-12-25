@@ -1,0 +1,173 @@
+{
+  "id": "cold-war",
+  "name": "Cold War",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:58:08.058Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "In what year did the Berlin Wall fall?",
+      "choices": [
+        "1961",
+        "1989",
+        "1975",
+        "1991"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What was the 1962 nuclear standoff between the U.S. and Soviet Union called?",
+      "choices": [
+        "Suez Crisis",
+        "Bay of Pigs",
+        "Cuban Missile Crisis",
+        "Berlin Airlift"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What policy aimed to contain the spread of communism after World War II?",
+      "choices": [
+        "Manifest Destiny",
+        "Containment",
+        "Isolationism",
+        "Appeasement"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Who was the first human to travel into space in 1961?",
+      "choices": [
+        "Alan Shepard",
+        "Yuri Gagarin",
+        "John Glenn",
+        "Neil Armstrong"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What wall divided Berlin from 1961 to 1989?",
+      "choices": [
+        "Iron Curtain fence",
+        "Brandenburg Gate",
+        "Berlin Wall",
+        "Checkpoint Charlie wall"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What was the U.S. program that put men on the Moon called?",
+      "choices": [
+        "Gemini program",
+        "Mercury program",
+        "Skylab",
+        "Apollo program"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Which U.S. president delivered the \"Ich bin ein Berliner\" speech?",
+      "choices": [
+        "John F. Kennedy",
+        "Ronald Reagan",
+        "Harry Truman",
+        "Richard Nixon"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What military alliance was formed by Western powers in 1949?",
+      "choices": [
+        "Warsaw Pact",
+        "United Nations",
+        "League of Nations",
+        "NATO"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What was the Soviet-led military alliance formed in 1955?",
+      "choices": [
+        "NATO",
+        "Warsaw Pact",
+        "Comecon",
+        "Comintern"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What 1947 doctrine pledged U.S. support for nations resisting communism?",
+      "choices": [
+        "Truman Doctrine",
+        "Roosevelt Corollary",
+        "Marshall Plan",
+        "Monroe Doctrine"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What U.S. program sent economic aid to rebuild Western Europe?",
+      "choices": [
+        "Lend-Lease",
+        "Point Four Program",
+        "Marshall Plan",
+        "New Deal"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Who was the Soviet leader during the Cuban Missile Crisis?",
+      "choices": [
+        "Nikita Khrushchev",
+        "Leonid Brezhnev",
+        "Mikhail Gorbachev",
+        "Joseph Stalin"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What 1991 event dissolved the Soviet Union?",
+      "choices": [
+        "Fall of the Berlin Wall",
+        "Dissolution of the USSR",
+        "Velvet Revolution",
+        "Tiananmen protests"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What term described the U.S.-Soviet nuclear arms competition?",
+      "choices": [
+        "Red scare",
+        "Cold front",
+        "Space race only",
+        "Arms race"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What 1950-1953 conflict was a major Cold War hot war?",
+      "choices": [
+        "Falklands War",
+        "Vietnam War",
+        "Gulf War",
+        "Korean War"
+      ],
+      "correct": 3
+    }
+  ]
+}

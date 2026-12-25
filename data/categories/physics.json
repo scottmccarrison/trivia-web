@@ -1,0 +1,446 @@
+{
+  "id": "physics",
+  "name": "Physics",
+  "questions": [
+    {
+      "id": "phy-001",
+      "q": "What is the SI unit of force?",
+      "choices": [
+        "Watt",
+        "Pascal",
+        "Joule",
+        "Newton"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "phy-002",
+      "q": "What is the SI unit of energy?",
+      "choices": [
+        "Volt",
+        "Newton",
+        "Watt",
+        "Joule"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "phy-003",
+      "q": "Who formulated the three laws of motion?",
+      "choices": [
+        "Isaac Newton",
+        "Albert Einstein",
+        "Galileo Galilei",
+        "Nikola Tesla"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "phy-004",
+      "q": "What is the speed of light in vacuum approximately?",
+      "choices": [
+        "300,000 km/s",
+        "3,000 km/s",
+        "3,000,000 km/s",
+        "30,000 km/s"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "phy-005",
+      "q": "What theory did Einstein publish in 1905 about space and time?",
+      "choices": [
+        "Special relativity",
+        "General relativity",
+        "Quantum mechanics",
+        "String theory"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "phy-006",
+      "q": "What force pulls objects toward Earth?",
+      "choices": [
+        "Tension",
+        "Magnetism",
+        "Friction",
+        "Gravity"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "phy-007",
+      "q": "What is the unit of electrical resistance?",
+      "choices": [
+        "Ampere",
+        "Watt",
+        "Volt",
+        "Ohm"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "phy-008",
+      "q": "What particle carries a negative electric charge?",
+      "choices": [
+        "Neutron",
+        "Proton",
+        "Photon",
+        "Electron"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "phy-009",
+      "q": "What is the tendency of an object to resist changes in motion?",
+      "choices": [
+        "Momentum",
+        "Inertia",
+        "Inclination",
+        "Impulse"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "phy-010",
+      "q": "What type of energy does a moving object have?",
+      "choices": [
+        "Thermal energy",
+        "Kinetic energy",
+        "Potential energy",
+        "Chemical energy"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "phy-011",
+      "q": "What is the unit of power?",
+      "choices": [
+        "Pascal",
+        "Joule",
+        "Newton",
+        "Watt"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "phy-012",
+      "q": "What law states that every action has an equal and opposite reaction?",
+      "choices": [
+        "Law of inertia",
+        "Ohm's law",
+        "Newton's third law",
+        "Law of gravitation"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "phy-013",
+      "q": "What is the acceleration due to gravity on Earth approximately?",
+      "choices": [
+        "9.8 m/s",
+        "9.8 m/s^2",
+        "1.6 m/s^2",
+        "32 m/s^2 only as ft"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "phy-014",
+      "q": "What phenomenon splits white light into a spectrum?",
+      "choices": [
+        "Dispersion",
+        "Diffraction",
+        "Refraction",
+        "Reflection"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "phy-015",
+      "q": "What is the unit of frequency?",
+      "choices": [
+        "Hertz",
+        "Joule",
+        "Meter",
+        "Second"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "phy-016",
+      "q": "Which company was established on April 1st, 1976 by Steve Jobs, Steve Wozniak and Ronald Wayne?",
+      "choices": [
+        "Microsoft",
+        "Atari",
+        "Apple",
+        "Commodore"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "phy-017",
+      "q": "What internet protocol was documented in RFC 1459?",
+      "choices": [
+        "HTTP",
+        "HTTPS",
+        "FTP",
+        "IRC"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "phy-018",
+      "q": "Which of the following physical typologies are used with Ethernet Networks?",
+      "choices": [
+        "Ring",
+        "Mesh",
+        "Star",
+        "Hex"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "phy-019",
+      "q": "Which internet company began life as an online bookstore called 'Cadabra'?",
+      "choices": [
+        "Amazon",
+        "eBay",
+        "Overstock",
+        "Shopify"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "phy-020",
+      "q": "What does the computer software acronym JVM stand for?",
+      "choices": [
+        "Java Vendor Machine",
+        "Java Visual Machine",
+        "Just Virtual Machine",
+        "Java Virtual Machine"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "phy-021",
+      "q": "The name of technology company HP stands for what?",
+      "choices": [
+        "Howard Packmann",
+        "Husker-Pollosk",
+        "Hellman-Pohl",
+        "Hewlett-Packard"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "phy-022",
+      "q": "What was the name of the first Bulgarian personal computer?",
+      "choices": [
+        "IMKO-1",
+        "Pravetz 82",
+        "Pravetz 8D",
+        "IZOT 1030"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "phy-023",
+      "q": "What language does Node.js use?",
+      "choices": [
+        "Java",
+        "Java Source",
+        "JavaScript",
+        "Joomla Source Code"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "phy-024",
+      "q": "In \"Hexadecimal\", what color would be displayed from the color code? \"#00FF00\"?",
+      "choices": [
+        "Red",
+        "Green",
+        "Blue",
+        "Yellow"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "phy-025",
+      "q": "What is the number of keys on a standard Windows Keyboard?",
+      "choices": [
+        "64",
+        "94",
+        "104",
+        "76"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "phy-026",
+      "q": "Which RAID array type is associated with data mirroring?",
+      "choices": [
+        "RAID 0",
+        "RAID 1",
+        "RAID 10",
+        "RAID 5"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "phy-027",
+      "q": "In the server hosting industry IaaS stands for...",
+      "choices": [
+        "Internet as a Service",
+        "Internet and a Server",
+        "Infrastructure as a Service",
+        "Infrastructure as a Server"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "phy-028",
+      "q": "What programming language was GitHub written in?",
+      "choices": [
+        "Ruby",
+        "JavaScript",
+        "Python",
+        "Lua"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "phy-029",
+      "q": "Released in 2001, the first edition of Apple's Mac OS X operating system (version 10.0) was given what animal code name?",
+      "choices": [
+        "Puma",
+        "Tiger",
+        "Leopard",
+        "Cheetah"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "phy-030",
+      "q": "The teapot often seen in many 3D modeling applications is called what?",
+      "choices": [
+        "Pixar Teapot",
+        "Utah Teapot",
+        "3D Teapot",
+        "Tennessee Teapot"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "phy-031",
+      "q": "Which programming language was developed by Sun Microsystems in 1995?",
+      "choices": [
+        "Python",
+        "Solaris OS",
+        "Java",
+        "C++"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "phy-032",
+      "q": "What was the first company to use the term \"Golden Master\"?",
+      "choices": [
+        "Apple",
+        "IBM",
+        "Microsoft",
+        "Google"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "phy-033",
+      "q": "Which of the following is the oldest of these computers by release date?",
+      "choices": [
+        "Commodore 64",
+        "TRS-80",
+        "ZX Spectrum",
+        "Apple 3"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "phy-034",
+      "q": "In any programming language, what is the most common way to iterate through an array?",
+      "choices": [
+        "'If' Statements",
+        "'Do-while' loops",
+        "'For' loops",
+        "'While' loops"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "phy-035",
+      "q": "Which of these is not a key value of Agile software development?",
+      "choices": [
+        "Individuals and interactions",
+        "Customer collaboration",
+        "Responding to change",
+        "Comprehensive documentation"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "phy-036",
+      "q": "In computing, how many bits are in a nibble?",
+      "choices": [
+        "4",
+        "16",
+        "32",
+        "2"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "phy-037",
+      "q": "Which of these Cherry MX mechanical keyboard switches is both tactile and clicky?",
+      "choices": [
+        "Cherry MX Black",
+        "Cherry MX Red",
+        "Cherry MX Blue",
+        "Cherry MX Brown"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "phy-038",
+      "q": "In computing terms, typically what does CLI stand for?",
+      "choices": [
+        "Common Language Input",
+        "Command Line Interface",
+        "Control Line Interface",
+        "Common Language Interface"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "phy-039",
+      "q": "Which computer hardware device provides an interface for all other connected devices to communicate?",
+      "choices": [
+        "Motherboard",
+        "Central Processing Unit",
+        "Hard Disk Drive",
+        "Random Access Memory"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "phy-040",
+      "q": "In computing, what does MIDI stand for?",
+      "choices": [
+        "Musical Interface of Digital Instruments",
+        "Modular Interface of Digital Instruments",
+        "Musical Instrument Digital Interface",
+        "Musical Instrument Data Interface"
+      ],
+      "correct": 2
+    }
+  ]
+}

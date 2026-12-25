@@ -1,0 +1,446 @@
+{
+  "id": "world-cuisines",
+  "name": "World Cuisines",
+  "questions": [
+    {
+      "id": "wcu-001",
+      "q": "Who wrote \"Leviathan\" about the social contract and sovereign power?",
+      "choices": [
+        "Montesquieu",
+        "John Locke",
+        "Jean-Jacques Rousseau",
+        "Thomas Hobbes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wcu-002",
+      "q": "Which philosopher wrote \"On Liberty\"?",
+      "choices": [
+        "John Locke",
+        "Karl Marx",
+        "John Stuart Mill",
+        "Adam Smith"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wcu-003",
+      "q": "Who wrote \"The Prince\" about political power?",
+      "choices": [
+        "Erasmus",
+        "Thomas More",
+        "Francis Bacon",
+        "Niccolo Machiavelli"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wcu-004",
+      "q": "Which ancient philosopher founded the Lyceum?",
+      "choices": [
+        "Plato",
+        "Aristotle",
+        "Socrates",
+        "Zeno"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wcu-005",
+      "q": "Who is associated with the method of systematic doubt?",
+      "choices": [
+        "John Locke",
+        "Immanuel Kant",
+        "David Hume",
+        "Rene Descartes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wcu-006",
+      "q": "Which philosopher wrote \"Being and Time\"?",
+      "choices": [
+        "Martin Heidegger",
+        "Jean-Paul Sartre",
+        "Simone de Beauvoir",
+        "Albert Camus"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wcu-007",
+      "q": "Who wrote \"A Treatise of Human Nature\"?",
+      "choices": [
+        "George Berkeley",
+        "David Hume",
+        "Francis Bacon",
+        "John Locke"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wcu-008",
+      "q": "Who wrote \"The Raven\"?",
+      "choices": [
+        "Edgar Allan Poe",
+        "Robert Frost",
+        "Walt Whitman",
+        "Emily Dickinson"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wcu-009",
+      "q": "Who wrote \"I Wandered Lonely as a Cloud\"?",
+      "choices": [
+        "Samuel Taylor Coleridge",
+        "William Wordsworth",
+        "Percy Bysshe Shelley",
+        "John Keats"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wcu-010",
+      "q": "Who wrote the play \"Hamlet\" and 154 sonnets?",
+      "choices": [
+        "William Shakespeare",
+        "Ben Jonson",
+        "Christopher Marlowe",
+        "John Milton"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wcu-011",
+      "q": "Who wrote \"Paradise Lost\"?",
+      "choices": [
+        "John Milton",
+        "Edmund Spenser",
+        "Geoffrey Chaucer",
+        "William Blake"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wcu-012",
+      "q": "Who wrote \"The Waste Land\"?",
+      "choices": [
+        "Ezra Pound",
+        "T. S. Eliot",
+        "W. B. Yeats",
+        "Wallace Stevens"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wcu-013",
+      "q": "Who wrote \"Leaves of Grass\"?",
+      "choices": [
+        "Emily Dickinson",
+        "Walt Whitman",
+        "Henry Wadsworth Longfellow",
+        "Ralph Waldo Emerson"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wcu-014",
+      "q": "Who wrote \"Because I could not stop for Death\"?",
+      "choices": [
+        "Elizabeth Barrett Browning",
+        "Christina Rossetti",
+        "Sylvia Plath",
+        "Emily Dickinson"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wcu-015",
+      "q": "Who wrote \"The Road Not Taken\"?",
+      "choices": [
+        "Carl Sandburg",
+        "Wallace Stevens",
+        "Robert Frost",
+        "Langston Hughes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wcu-016",
+      "q": "Who wrote \"Howl\"?",
+      "choices": [
+        "Jack Kerouac",
+        "Allen Ginsberg",
+        "Lawrence Ferlinghetti",
+        "Gregory Corso"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wcu-017",
+      "q": "Who wrote \"Ozymandias\"?",
+      "choices": [
+        "John Keats",
+        "William Wordsworth",
+        "Lord Byron",
+        "Percy Bysshe Shelley"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wcu-018",
+      "q": "Who wrote \"Jabberwocky\"?",
+      "choices": [
+        "Edward Lear",
+        "A. A. Milne",
+        "Lewis Carroll",
+        "Rudyard Kipling"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wcu-019",
+      "q": "Who wrote \"The Love Song of J. Alfred Prufrock\"?",
+      "choices": [
+        "W. B. Yeats",
+        "T. S. Eliot",
+        "Hart Crane",
+        "Robert Frost"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wcu-020",
+      "q": "Who wrote \"Don Juan\" as a satirical epic poem?",
+      "choices": [
+        "Samuel Taylor Coleridge",
+        "John Keats",
+        "Lord Byron",
+        "Percy Bysshe Shelley"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wcu-021",
+      "q": "Who wrote \"Goblin Market\"?",
+      "choices": [
+        "Emily Bronte",
+        "Christina Rossetti",
+        "Elizabeth Barrett Browning",
+        "Alfred Tennyson"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wcu-022",
+      "q": "Who wrote \"O Captain! My Captain!\" after Lincoln's death?",
+      "choices": [
+        "John Greenleaf Whittier",
+        "Ralph Waldo Emerson",
+        "Oliver Wendell Holmes",
+        "Walt Whitman"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wcu-023",
+      "q": "What famous ship sank in 1912 after hitting an iceberg?",
+      "choices": [
+        "Britannic",
+        "Lusitania",
+        "Titanic",
+        "Empress of Ireland"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wcu-024",
+      "q": "What 1888 London serial killer case remains officially unsolved?",
+      "choices": [
+        "Springheel Jack",
+        "The Axeman",
+        "Jack the Ripper",
+        "The Zodiac"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wcu-025",
+      "q": "What famous art theft in 1911 involved the Mona Lisa?",
+      "choices": [
+        "Vincenzo Peruggia theft",
+        "Great Train Robbery",
+        "Brinks job",
+        "Isabella Stewart Gardner theft"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wcu-026",
+      "q": "What 1911 theft of the Mona Lisa helped make the painting world-famous?",
+      "choices": [
+        "The Great Train Robbery",
+        "The Gardner heist",
+        "The Louvre theft of 1911",
+        "The Antwerp diamond heist"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wcu-027",
+      "q": "What fictional detective lives at 221B Baker Street?",
+      "choices": [
+        "Philip Marlowe",
+        "Hercule Poirot",
+        "Auguste Dupin",
+        "Sherlock Holmes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wcu-028",
+      "q": "What fictional detective is famous for his \"little grey cells\"?",
+      "choices": [
+        "Hercule Poirot",
+        "Inspector Clouseau",
+        "Sherlock Holmes",
+        "Miss Marple"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wcu-029",
+      "q": "What U.S. agency was founded in 1908 and investigates federal crimes?",
+      "choices": [
+        "Federal Bureau of Investigation",
+        "Secret Service",
+        "Marshals Service",
+        "CIA"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wcu-030",
+      "q": "What British police force is nicknamed Scotland Yard?",
+      "choices": [
+        "Royal Irish Constabulary",
+        "Metropolitan Police Service",
+        "MI5",
+        "City of London Police"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wcu-031",
+      "q": "What 1932 case involved the kidnapping of Charles Lindbergh Jr.?",
+      "choices": [
+        "D.B. Cooper case",
+        "Lindbergh kidnapping",
+        "Black Dahlia case",
+        "Judge Crater disappearance"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wcu-032",
+      "q": "What famous heist at the Isabella Stewart Gardner Museum in 1990 remains unsolved?",
+      "choices": [
+        "Boston museum theft",
+        "Brinks Mat robbery",
+        "Antwerp diamond heist",
+        "Great Train Robbery"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wcu-033",
+      "q": "What 1971 hijacker parachuted with ransom money and was never caught?",
+      "choices": [
+        "D. B. Cooper",
+        "DB Cooper only alias",
+        "The Phantom",
+        "The Zodiac"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wcu-034",
+      "q": "What method uses fingerprints to identify individuals?",
+      "choices": [
+        "Dactyloscopy",
+        "Graphology",
+        "Facial reconstruction",
+        "Polygraph only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wcu-035",
+      "q": "What document records evidence gathered in a criminal investigation?",
+      "choices": [
+        "Subpoena",
+        "Indictment",
+        "Warrant only",
+        "Case file"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wcu-036",
+      "q": "What type of evidence includes DNA, fibers, and fingerprints?",
+      "choices": [
+        "Testimonial evidence",
+        "Physical evidence",
+        "Hearsay",
+        "Circumstantial only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wcu-037",
+      "q": "What 1888 case name is associated with Whitechapel murders?",
+      "choices": [
+        "The Black Dahlia",
+        "The Axeman of New Orleans",
+        "Jack the Ripper",
+        "The Yorkshire Ripper"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wcu-038",
+      "q": "Which political party did William Henry Harrison belong to while president?",
+      "choices": [
+        "Democratic-Republican Party",
+        "Republican Party",
+        "Whig Party",
+        "Democratic Party"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wcu-039",
+      "q": "Which political party did John Tyler belong to while president?",
+      "choices": [
+        "Democratic Party",
+        "Democratic-Republican Party",
+        "Federalist Party",
+        "Republican Party"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wcu-040",
+      "q": "Which political party did James K. Polk belong to while president?",
+      "choices": [
+        "Whig Party",
+        "Democratic-Republican Party",
+        "Federalist Party",
+        "Democratic Party"
+      ],
+      "correct": 3
+    }
+  ]
+}

@@ -1,0 +1,446 @@
+{
+  "id": "us-civil-rights",
+  "name": "US Civil Rights",
+  "questions": [
+    {
+      "id": "crt-001",
+      "q": "Who led the Montgomery Bus Boycott and the broader civil rights movement?",
+      "choices": [
+        "Martin Luther King Jr.",
+        "Frederick Douglass",
+        "Malcolm X",
+        "Rosa Parks"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "crt-002",
+      "q": "Who refused to give up her bus seat in Montgomery, Alabama in 1955?",
+      "choices": [
+        "Ida B. Wells",
+        "Ruby Bridges",
+        "Ella Baker",
+        "Rosa Parks"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "crt-003",
+      "q": "What 1954 Supreme Court case struck down school segregation?",
+      "choices": [
+        "Plessy v. Ferguson",
+        "Brown v. Board of Education",
+        "Miranda v. Arizona",
+        "Loving v. Virginia"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "crt-004",
+      "q": "What 1964 law banned discrimination based on race, color, religion, sex, or national origin?",
+      "choices": [
+        "Emancipation Proclamation",
+        "Civil Rights Act of 1964",
+        "14th Amendment",
+        "Voting Rights Act of 1965"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "crt-005",
+      "q": "What 1965 law protected voting rights, especially in the South?",
+      "choices": [
+        "Indian Removal Act",
+        "Civil Rights Act of 1964",
+        "13th Amendment",
+        "Voting Rights Act of 1965"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "crt-006",
+      "q": "What 1963 march on Washington featured the \"I Have a Dream\" speech?",
+      "choices": [
+        "March on Washington",
+        "Birmingham campaign",
+        "March on Selma",
+        "Selma to Montgomery marches"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "crt-007",
+      "q": "Which 1957 crisis involved federal troops escorting students into a Little Rock high school?",
+      "choices": [
+        "Freedom Rides",
+        "Montgomery Bus Boycott",
+        "Greensboro sit-ins",
+        "Little Rock Nine"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "crt-008",
+      "q": "Who was the first African American Supreme Court justice?",
+      "choices": [
+        "John Lewis",
+        "A. Philip Randolph",
+        "Thurgood Marshall",
+        "Clarence Thomas"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "crt-009",
+      "q": "What 13th Amendment action ended slavery in the United States?",
+      "choices": [
+        "Abolition of slavery",
+        "Prohibition",
+        "Women's suffrage",
+        "Direct election of senators"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "crt-010",
+      "q": "Which activist co-founded the NAACP and wrote \"The Souls of Black Folk\"?",
+      "choices": [
+        "Bayard Rustin",
+        "Booker T. Washington",
+        "W. E. B. Du Bois",
+        "Marcus Garvey"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "crt-011",
+      "q": "What 1967 case legalized interracial marriage nationwide?",
+      "choices": [
+        "Loving v. Virginia",
+        "Brown v. Board",
+        "Miranda v. Arizona",
+        "Roe v. Wade"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "crt-012",
+      "q": "Who was the U.S. president who signed the Civil Rights Act of 1964?",
+      "choices": [
+        "Harry Truman",
+        "John F. Kennedy",
+        "Lyndon B. Johnson",
+        "Richard Nixon"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "crt-013",
+      "q": "What lunch-counter protests in 1960 helped desegregate public facilities?",
+      "choices": [
+        "Greensboro sit-ins",
+        "Birmingham Children's Crusade",
+        "March on Washington",
+        "Freedom Rides"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "crt-014",
+      "q": "Which constitutional amendment granted citizenship to all persons born in the U.S.?",
+      "choices": [
+        "13th Amendment",
+        "14th Amendment",
+        "15th Amendment",
+        "19th Amendment"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "crt-015",
+      "q": "Who was a key organizer of the 1963 March on Washington?",
+      "choices": [
+        "Thurgood Marshall",
+        "Medgar Evers",
+        "A. Philip Randolph",
+        "Jackie Robinson"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "crt-016",
+      "q": "Which building was set aflame on August 24th, 1812?",
+      "choices": [
+        "Parliament Building",
+        "Grand National Assembly Building",
+        "The White House",
+        "Palace of the Nation"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "crt-017",
+      "q": "Which famous military commander marched an army, which included war elephants, over the Alps during the Second Punic War?",
+      "choices": [
+        "Hannibal",
+        "Garmanicus",
+        "Alexander the Great",
+        "Tiberius"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "crt-018",
+      "q": "Which infamous European traitor was known as \"the last person to enter Parliament with honest intentions\"?",
+      "choices": [
+        "Guy Fawkes",
+        "Robert Catesby",
+        "Francis Tresham",
+        "Everard Digby"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "crt-019",
+      "q": "The Thirty Years War ended with which treaty?",
+      "choices": [
+        "Peace of Westphalia",
+        "Treaty of Versailles",
+        "Treaty of Paris",
+        "Peace of Prague"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "crt-020",
+      "q": "King Henry VIII was the second monarch of which European royal house?",
+      "choices": [
+        "York",
+        "Stuart",
+        "Tudor",
+        "Lancaster"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "crt-021",
+      "q": "In what year did the Wall Street Crash take place?",
+      "choices": [
+        "1932",
+        "1930",
+        "1925",
+        "1929"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "crt-022",
+      "q": "In what year did the nuclear power plant in Chernobyl melt down?",
+      "choices": [
+        "1986",
+        "1991",
+        "1975",
+        "1998"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "crt-023",
+      "q": "What is the historical name of Sri Lanka?",
+      "choices": [
+        "Myanmar",
+        "Ceylon",
+        "Colombo",
+        "Badulla"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "crt-024",
+      "q": "What year was the first Pizza Hut restaurant opened?",
+      "choices": [
+        "1976",
+        "1958",
+        "1965",
+        "1942"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "crt-025",
+      "q": "What did the abbreviation \"RMS\" stand for in the RMS Titanic in 1912?",
+      "choices": [
+        "Royal Majesty Service",
+        "Royal Mail Ship",
+        "Regular Maritime Schedule",
+        "Regulated Maelstrom Sensor"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "crt-026",
+      "q": "Which one of these rulers did not belong to the Habsburg dynasty?",
+      "choices": [
+        "Philip V",
+        "Charles V",
+        "Philip II",
+        "Francis Joseph"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "crt-027",
+      "q": "When Christopher Columbus sailed to America, what was the first region he arrived in?",
+      "choices": [
+        "Florida",
+        "Isthmus of Panama",
+        "The Bahamas Archipelago",
+        "Nicaragua"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "crt-028",
+      "q": "In what dialogue did Socrates defend himself to the court of Athens?",
+      "choices": [
+        "The Euthyphro",
+        "The Laws",
+        "The Republic",
+        "The Apology"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "crt-029",
+      "q": "The Watergate Scandal occured in what year?",
+      "choices": [
+        "1972",
+        "1973",
+        "1974",
+        "1971"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "crt-030",
+      "q": "Who was elected leader of the UK Labour Party in September 2015?",
+      "choices": [
+        "Ed Miliband",
+        "David Cameron",
+        "Theresa May",
+        "Jeremy Corbyn"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "crt-031",
+      "q": "Which nation joined NATO as its 29th member in 2017?",
+      "choices": [
+        "Estonia",
+        "Montenegro",
+        "Andorra",
+        "Iceland"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "crt-032",
+      "q": "In June 2017, Saudi Arabia and Egypt broke off ties with which country over its supposed support for terrorism?",
+      "choices": [
+        "Bahrain",
+        "United States of America",
+        "Qatar",
+        "Russia"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "crt-033",
+      "q": "The largest consumer market in 2015 was...",
+      "choices": [
+        "Germany",
+        "Japan",
+        "The United States of America",
+        "United Kingdom"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "crt-034",
+      "q": "What year did the effort to deploy the Common Core State Standards (CCSS) in the US begin?",
+      "choices": [
+        "2012",
+        "2006",
+        "1997",
+        "2009"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "crt-035",
+      "q": "What are the first names of the first father and son pair that were both Prime Ministers of Canada?",
+      "choices": [
+        "Justin and Pierre",
+        "John and Louis",
+        "Brian and Justin",
+        "Brian and Pierre"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "crt-036",
+      "q": "Hippocampus is the Latin name for which marine creature?",
+      "choices": [
+        "Dolphin",
+        "Whale",
+        "Octopus",
+        "Seahorse"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "crt-037",
+      "q": "What does \"hippopotamus\" mean and in what langauge?",
+      "choices": [
+        "River Horse (Latin)",
+        "Fat Pig (Greek)",
+        "Fat Pig (Latin)",
+        "River Horse (Greek)"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "crt-038",
+      "q": "By definition, where does an abyssopelagic animal live?",
+      "choices": [
+        "In the desert",
+        "On top of a mountain",
+        "Inside a tree",
+        "At the bottom of the ocean"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "crt-039",
+      "q": "What is Grumpy Cat's real name?",
+      "choices": [
+        "Sauce",
+        "Tardar Sauce",
+        "Minnie",
+        "Broccoli"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "crt-040",
+      "q": "What do you call a baby bat?",
+      "choices": [
+        "Pup",
+        "Cub",
+        "Chick",
+        "Kid"
+      ],
+      "correct": 0
+    }
+  ]
+}

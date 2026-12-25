@@ -1,0 +1,446 @@
+{
+  "id": "theater-musicals",
+  "name": "Theater & Musicals",
+  "questions": [
+    {
+      "id": "thm-001",
+      "q": "Who wrote the plays \"Hamlet\" and \"Romeo and Juliet\"?",
+      "choices": [
+        "Oscar Wilde",
+        "Ben Jonson",
+        "William Shakespeare",
+        "Christopher Marlowe"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "thm-002",
+      "q": "What musical features the songs \"Memory\" and \"Jellicle Cats\"?",
+      "choices": [
+        "Phantom of the Opera",
+        "Cats",
+        "Les Miserables",
+        "Chicago"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "thm-003",
+      "q": "What musical is based on Victor Hugo's novel about Jean Valjean?",
+      "choices": [
+        "Sweeney Todd",
+        "Les Miserables",
+        "The Phantom of the Opera",
+        "Miss Saigon"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "thm-004",
+      "q": "What musical features a disfigured composer beneath the Paris Opera House?",
+      "choices": [
+        "Evita",
+        "The Phantom of the Opera",
+        "Jesus Christ Superstar",
+        "Cats"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "thm-005",
+      "q": "What musical by Lin-Manuel Miranda features Alexander Hamilton?",
+      "choices": [
+        "Rent",
+        "In the Heights",
+        "Hamilton",
+        "Avenue Q"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "thm-006",
+      "q": "What musical is set in 1920s Chicago and features Roxie Hart?",
+      "choices": [
+        "Chicago",
+        "Cabaret",
+        "Guys and Dolls",
+        "Kiss Me, Kate"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "thm-007",
+      "q": "What Shakespeare play features the fairy king Oberon?",
+      "choices": [
+        "Twelfth Night",
+        "A Midsummer Night's Dream",
+        "As You Like It",
+        "The Tempest"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "thm-008",
+      "q": "What musical features \"Defying Gravity\"?",
+      "choices": [
+        "Annie",
+        "Legally Blonde",
+        "Wicked",
+        "Hairspray"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "thm-009",
+      "q": "Who wrote the play \"A Doll's House\"?",
+      "choices": [
+        "Anton Chekhov",
+        "August Strindberg",
+        "Henrik Ibsen",
+        "George Bernard Shaw"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "thm-010",
+      "q": "What musical features the song \"Seasons of Love\"?",
+      "choices": [
+        "Rent",
+        "Avenue Q",
+        "Spring Awakening",
+        "Next to Normal"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "thm-011",
+      "q": "What 1957 musical is based on Romeo and Juliet with rival gangs?",
+      "choices": [
+        "West Side Story",
+        "Carousel",
+        "Grease",
+        "Guys and Dolls"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "thm-012",
+      "q": "Who composed the musical \"Sweeney Todd\" and \"Into the Woods\"?",
+      "choices": [
+        "Stephen Sondheim",
+        "Cole Porter",
+        "Irving Berlin",
+        "Andrew Lloyd Webber"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "thm-013",
+      "q": "What Greek tragedy playwright wrote \"Oedipus Rex\"?",
+      "choices": [
+        "Aristophanes",
+        "Aeschylus",
+        "Sophocles",
+        "Euripides"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "thm-014",
+      "q": "What musical features \"My Fair Lady\" and Professor Higgins?",
+      "choices": [
+        "The Sound of Music",
+        "The King and I",
+        "My Fair Lady",
+        "Oklahoma!"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "thm-015",
+      "q": "What play by Arthur Miller features Willy Loman?",
+      "choices": [
+        "The Glass Menagerie",
+        "The Crucible",
+        "Death of a Salesman",
+        "A Streetcar Named Desire"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "thm-016",
+      "q": "Which of these languages was NOT included in the 2016 song \"Don't Mind\" by Kent Jones?",
+      "choices": [
+        "Japanese",
+        "Portuguese",
+        "French",
+        "Spanish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "thm-017",
+      "q": "\"All the Boys\" by Panic! At the Disco was released as a bonus track on what album?",
+      "choices": [
+        "A Fever You Can't Sweat Out",
+        "Too Weird To Live, Too Rare To Die!",
+        "Death Of A Bachelor",
+        "Vices & Virtues"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "thm-018",
+      "q": "Which of these artists do NOT originate from France?",
+      "choices": [
+        "The Chemical Brothers",
+        "Air",
+        "Justice",
+        "Daft Punk"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "thm-019",
+      "q": "What album did Gorillaz release in 2017?",
+      "choices": [
+        "Humanz",
+        "Plastic Beach",
+        "The Fall",
+        "Demon Days"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "thm-020",
+      "q": "Which M83 album is the song \"Midnight City\" featured in?",
+      "choices": [
+        "Saturdays = Youth",
+        "Before the Dawn Heals Us",
+        "Hurry Up, We're Dreaming",
+        "Junk"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "thm-021",
+      "q": "Which term best describes the connection of two sections of a musical piece through a transitional passage?",
+      "choices": [
+        "Coda",
+        "Bridge",
+        "Capo",
+        "Binary Form"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "thm-022",
+      "q": "What year did Dire Straits's Song \"Money for Nothing\" release?",
+      "choices": [
+        "1973",
+        "1980",
+        "1985",
+        "1991"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "thm-023",
+      "q": "When did The Beatles release the LP \"Please Please Me\"?",
+      "choices": [
+        "1970",
+        "1963",
+        "1960",
+        "1969"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "thm-024",
+      "q": "What was the name of the Wu-Tang Clan album Martin Shkreli bought for $2 million dollars?",
+      "choices": [
+        "Once Upon a Time in Shaolin",
+        "A Better Tomorrow",
+        "8 Diagrams",
+        "The Saga Continues"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "thm-025",
+      "q": "How many studio albums have the duo Daft Punk released?",
+      "choices": [
+        "4",
+        "1",
+        "5",
+        "2"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "thm-026",
+      "q": "Which band is the longest active band in the world with no breaks or line-up changes?",
+      "choices": [
+        "Radiohead",
+        "Rush",
+        "U2",
+        "Rolling Stones"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "thm-027",
+      "q": "Liam Howlett founded which electronic music group in 1990?",
+      "choices": [
+        "The Chemical Brothers",
+        "The Crystal Method",
+        "The Prodigy",
+        "Infected Mushroom"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "thm-028",
+      "q": "Which Aerosmith album featured \"Walk This Way\"?",
+      "choices": [
+        "Rocks",
+        "Get Your Wings",
+        "Toys in the Attic",
+        "Draw the Line"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "thm-029",
+      "q": "In the metal band Slipknot, there are 9 members, which member labelled themselves number 6?",
+      "choices": [
+        "Shawn Crahan (Clown)",
+        "Sid Wilson",
+        "Cory Taylor",
+        "Mick Thomson"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "thm-030",
+      "q": "Which of the following rappers were NOT part of the hip-hop group Odd Future?",
+      "choices": [
+        "Tyler, the Creator",
+        "Vince Staples",
+        "Frank Ocean",
+        "Mike G"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "thm-031",
+      "q": "Which famous artist featured on Rowdy Rebel's 2015 song \"Computers\"?",
+      "choices": [
+        "Lil Wayne",
+        "Will.I.AM",
+        "Kendrick Lamar",
+        "Bobby Shmurda"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "thm-032",
+      "q": "Which alternative rock band released the critically-acclaimed album \"OK Computer\"?",
+      "choices": [
+        "R.E.M.",
+        "Nirvana",
+        "Coldplay",
+        "Radiohead"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "thm-033",
+      "q": "Which country does the band Rammstein hail from?",
+      "choices": [
+        "Austria",
+        "Germany",
+        "Armenia",
+        "Belgium"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "thm-034",
+      "q": "Which of these artists has Lil A collaborated with?",
+      "choices": [
+        "Lil Pump",
+        "Boonk Gang",
+        "6ix9ine",
+        "Lil Fortnite"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "thm-035",
+      "q": "\"Lift Your Spirit\" is an album by which artist?",
+      "choices": [
+        "Aloe Blacc",
+        "Lena Meyer-Landrut",
+        "Stevie Wonder",
+        "Taylor Swift"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "thm-036",
+      "q": "Which of these is not a single by Pink Floyd guitarist, David Gilmour?",
+      "choices": [
+        "Sunset Strip",
+        "Rattle That Lock",
+        "Blue Light",
+        "Arnold Layne"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "thm-037",
+      "q": "Ozzy Osbourne was the lead singer for what metal band?",
+      "choices": [
+        "AC/DC",
+        "Iron Maiden",
+        "Black Sabbath",
+        "Judas Priest"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "thm-038",
+      "q": "Who had a 1981 hit with the song \"Japanese Boy\"?",
+      "choices": [
+        "Toyah",
+        "Aneka",
+        "Sandra",
+        "Madonna"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "thm-039",
+      "q": "What is not a wind instrument?",
+      "choices": [
+        "Oboe",
+        "Viola",
+        "Trombone",
+        "Duduk"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "thm-040",
+      "q": "Which Beatle wrote and sang the song \"Why Don't We Do It in the Road\" after being inspired by seeing two monkeys copulating in the street?",
+      "choices": [
+        "John",
+        "George",
+        "Paul",
+        "Ringo"
+      ],
+      "correct": 2
+    }
+  ]
+}

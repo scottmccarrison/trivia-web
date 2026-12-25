@@ -1,0 +1,633 @@
+{
+  "id": "ancient-civilizations",
+  "name": "Ancient Civilizations",
+  "questions": [
+    {
+      "id": "acv-001",
+      "q": "Which ancient civilization built the pyramids at Giza?",
+      "choices": [
+        "Ancient Egypt",
+        "Ancient Rome",
+        "Indus Valley",
+        "Mesopotamia"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "acv-002",
+      "q": "The greek god Poseidon was the god of what?",
+      "choices": [
+        "War",
+        "Sun",
+        "Fire",
+        "The Sea"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "acv-003",
+      "q": "Which civilization built the Colosseum?",
+      "choices": [
+        "Ancient Greece",
+        "Ancient Egypt",
+        "Phoenicia",
+        "Ancient Rome"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "acv-004",
+      "q": "Which greek god/goddess tossed a golden apple with the words \"for the fairest\" into the middle of the feast of the gods?",
+      "choices": [
+        "Eris",
+        "Hades",
+        "Ares",
+        "Artemis"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "acv-005",
+      "q": "What writing system did ancient Sumerians develop?",
+      "choices": [
+        "Cuneiform",
+        "Alphabet",
+        "Linear B",
+        "Hieroglyphics"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "acv-006",
+      "q": "This Greek goddess's name was chosen for the dwarf planet responsible for discord on Pluto's classification amongst astronomers.",
+      "choices": [
+        "Eris",
+        "Charon",
+        "Ceres",
+        "Dysnomia"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "acv-007",
+      "q": "Which ancient city was buried by Mount Vesuvius in 79 AD?",
+      "choices": [
+        "Pompeii",
+        "Carthage",
+        "Sparta",
+        "Athens"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "acv-008",
+      "q": "Who in Greek mythology, who led the Argonauts in search of the Golden Fleece?",
+      "choices": [
+        "Jason",
+        "Castor",
+        "Daedalus",
+        "Odysseus"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "acv-009",
+      "q": "What ancient wonder stood in Alexandria?",
+      "choices": [
+        "Colossus of Rhodes",
+        "Hanging Gardens",
+        "Temple of Artemis",
+        "Lighthouse of Alexandria"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "acv-010",
+      "q": "The Norse god Odin has two pet crows named \"Huginn\" and \"Muninn\". What do their names mean?",
+      "choices": [
+        "Power & Peace",
+        "Thought & Memory",
+        "War & Learning",
+        "Sleeping & Waking"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "acv-011",
+      "q": "Which civilization built Machu Picchu?",
+      "choices": [
+        "Olmec",
+        "Aztec",
+        "Maya",
+        "Inca"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "acv-012",
+      "q": "Neptune's greek name was...",
+      "choices": [
+        "Ares",
+        "Zeus",
+        "Poseidon",
+        "Apollo"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "acv-013",
+      "q": "What ancient people built ziggurats in Mesopotamia?",
+      "choices": [
+        "Hittites",
+        "Sumerians",
+        "Phoenicians",
+        "Scythians"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "acv-014",
+      "q": "Which of the following is NOT a god in Norse Mythology.",
+      "choices": [
+        "Jens",
+        "Loki",
+        "Tyr",
+        "Snotra"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "acv-015",
+      "q": "Which Greek city-state was known for its military training?",
+      "choices": [
+        "Thebes",
+        "Athens",
+        "Sparta",
+        "Corinth"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "acv-016",
+      "q": "Which of the following is not true about the life of Tiresias?",
+      "choices": [
+        "Athena turned him into a woman, and then years later back into a man",
+        "Hera blinded him after he agreed with Zeus in an argument",
+        "Revealed to Oedipus that Oedipus had married his own mother",
+        "Sailed with the Argonauts to find the golden fleece"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "acv-017",
+      "q": "What ancient empire was ruled by Cyrus the Great?",
+      "choices": [
+        "Roman Empire",
+        "Persian Empire",
+        "Maurya Empire",
+        "Macedonian Empire"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "acv-018",
+      "q": "The Nike apparel and footwear brand takes it's name from the Greek goddess of what?",
+      "choices": [
+        "Courage",
+        "Victory",
+        "Strength",
+        "Honor"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "acv-019",
+      "q": "What ancient writing used pictures and was used in Egypt?",
+      "choices": [
+        "Cuneiform",
+        "Linear A",
+        "Hieroglyphics",
+        "Runes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "acv-020",
+      "q": "The ancient Roman god of war was commonly known as which of the following?",
+      "choices": [
+        "Jupiter",
+        "Juno",
+        "Ares",
+        "Mars"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "acv-021",
+      "q": "Which ancient civilization developed democracy in Athens?",
+      "choices": [
+        "Phoenicia",
+        "Ancient Rome",
+        "Ancient Egypt",
+        "Ancient Greece"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "acv-022",
+      "q": "Which figure from Greek mythology traveled to the underworld to return his wife Eurydice to the land of the living?",
+      "choices": [
+        "Hercules",
+        "Orpheus",
+        "Perseus",
+        "Daedalus"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "acv-023",
+      "q": "What road connected the Roman Empire and was famous for its durability?",
+      "choices": [
+        "Royal Road",
+        "Roman roads / Appian Way",
+        "Amber Road only",
+        "Silk Road"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "acv-024",
+      "q": "In Greek Mythology, who killed Achilles?",
+      "choices": [
+        "Paris",
+        "Hector",
+        "Helen",
+        "Pericles"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "acv-025",
+      "q": "Which ancient people were famous seafarers and created an alphabet?",
+      "choices": [
+        "Minoans",
+        "Phoenicians",
+        "Etruscans",
+        "Numidians"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "acv-026",
+      "q": "Nidhogg is a mythical creature from what mythology?",
+      "choices": [
+        "Egyptian",
+        "Greek",
+        "Hindu",
+        "Norse"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "acv-027",
+      "q": "What ancient city-state defeated Persia at Marathon?",
+      "choices": [
+        "Athens",
+        "Argos",
+        "Corinth",
+        "Sparta"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "acv-028",
+      "q": "Who was the Roman god of fire?",
+      "choices": [
+        "Apollo",
+        "Vulcan",
+        "Jupiter",
+        "Mercury"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "acv-029",
+      "q": "Which Minoan city on Crete is associated with a legendary labyrinth?",
+      "choices": [
+        "Mycenae",
+        "Sparta",
+        "Troy",
+        "Knossos"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "acv-030",
+      "q": "In Norse mythology, what is the name of the serpent which eats the roots of the ash tree Yggdrasil?",
+      "choices": [
+        "Bragi",
+        "Nidhogg",
+        "Odin",
+        "Ymir"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "acv-031",
+      "q": "According to the Egyptian Myth of Osiris, who murdered Osiris?",
+      "choices": [
+        "Horus",
+        "Set",
+        "Ra",
+        "Anhur"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "acv-032",
+      "q": "What immense structure is referred to in Norse Mythology as the Yggdrasil.",
+      "choices": [
+        "Tree",
+        "Mountain",
+        "Temple",
+        "Castle"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "acv-033",
+      "q": "In Greek Mythology, who was the daughter of King Minos?",
+      "choices": [
+        "Ariadne",
+        "Athena",
+        "Ariel",
+        "Alana"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "acv-034",
+      "q": "Which Norse God has a horse named Sleipnir?",
+      "choices": [
+        "Thor",
+        "Frigg",
+        "Balder",
+        "Odin"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "acv-035",
+      "q": "This Greek mythological figure is the god/goddess of battle strategy (among other things).",
+      "choices": [
+        "Ares",
+        "Artemis",
+        "Apollo",
+        "Athena"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "acv-036",
+      "q": "Which of the following is not one of the Greek Fates?",
+      "choices": [
+        "Narcissus",
+        "Clotho",
+        "Atropos",
+        "Lachesis"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "acv-037",
+      "q": "What animal did Queen Pasipahe sleep with before she gave birth to the Minotaur in Greek Mythology?",
+      "choices": [
+        "Pig",
+        "Ox",
+        "Horse",
+        "Bull"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "acv-038",
+      "q": "Which Greek & Roman god was known as the god of music, truth and prophecy, healing, the sun and light, plague, poetry, and more?",
+      "choices": [
+        "Aphrodite",
+        "Apollo",
+        "Artemis",
+        "Athena"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "acv-039",
+      "q": "What is the name of the first human being in Norse mythology?",
+      "choices": [
+        "Asmund",
+        "Ask",
+        "Ake",
+        "Asger"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "acv-040",
+      "q": "Who was the King of Gods in Ancient Greek mythology?",
+      "choices": [
+        "Apollo",
+        "Hermes",
+        "Poseidon",
+        "Zeus"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "acv-041",
+      "q": "Hel was the daughter of which Norse Mythological figure?",
+      "choices": [
+        "Loki",
+        "Thor",
+        "Odin",
+        "Balder"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "acv-042",
+      "q": "What is the name of the Greek god of blacksmiths?",
+      "choices": [
+        "Dyntos",
+        "Vulcan",
+        "Hephaestus",
+        "Artagatus"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "acv-043",
+      "q": "In Greek mythology, Persephone must return to the underworld because she had eaten what kind of seeds?",
+      "choices": [
+        "Sunflower",
+        "Pomegranate",
+        "Orange",
+        "Fig"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "acv-044",
+      "q": "Who is the Egyptian god of reproduction and lettuce?",
+      "choices": [
+        "Menu",
+        "Mut",
+        "Meret",
+        "Min"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "acv-045",
+      "q": "Which of these Roman gods doesn't have a counterpart in Greek mythology?",
+      "choices": [
+        "Vulcan",
+        "Juno",
+        "Janus",
+        "Mars"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "acv-046",
+      "q": "What is the name of the Greek god of peaceful deaths?",
+      "choices": [
+        "Tartarus",
+        "Thanatos",
+        "Hades",
+        "Moros"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "acv-047",
+      "q": "Who is the God Loki's son?",
+      "choices": [
+        "Odin",
+        "Fenrir",
+        "Hel",
+        "Sigyn"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "acv-048",
+      "q": "In most traditions, who was the wife of Zeus?",
+      "choices": [
+        "Hera",
+        "Aphrodite",
+        "Athena",
+        "Hestia"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "acv-049",
+      "q": "An Ankh is the Egyptian Hieroglyph for what?",
+      "choices": [
+        "Life",
+        "Love",
+        "Hatred",
+        "Poison"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "acv-050",
+      "q": "Who is the god of war in Polynesian mythology?",
+      "choices": [
+        "Hina",
+        "'Oro",
+        "Kohara",
+        "Mui"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "acv-051",
+      "q": "What mythology did the god \"Apollo\" come from?",
+      "choices": [
+        "Roman and Spanish",
+        "Greek and Chinese",
+        "Greek, Roman and Norse",
+        "Greek and Roman"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "acv-052",
+      "q": "In Norse Mythology, Baldr was killed by Loki with a magical spear made from what plant?",
+      "choices": [
+        "Mistletoe",
+        "Wolf's Bane",
+        "Buckthorn",
+        "Hemlock"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "acv-053",
+      "q": "Hera is god of...",
+      "choices": [
+        "Agriculture",
+        "Sea",
+        "Marriage",
+        "War"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "acv-054",
+      "q": "In Greek mythology, who is the god of wine?",
+      "choices": [
+        "Dionysus",
+        "Hephaestus",
+        "Demeter",
+        "Apollo"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "acv-055",
+      "q": "Who is the father of Icarus, who flew too close to the sun?",
+      "choices": [
+        "Minos",
+        "Daedalus",
+        "Perseus",
+        "Zeus"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "acv-056",
+      "q": "In Norse Mythology, what is the name of the symbol commonly referred to as the \"Tree of Life\"?",
+      "choices": [
+        "Ymir",
+        "Tree of the Earth",
+        "Odin's Roots",
+        "Yggdrasil"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "acv-057",
+      "q": "Who was the only god from Greece who did not get a name change in Rome?",
+      "choices": [
+        "Demeter",
+        "Zeus",
+        "Apollo",
+        "Athena"
+      ],
+      "correct": 2
+    }
+  ]
+}

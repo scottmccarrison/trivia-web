@@ -89,22 +89,133 @@ export const QUESTION_COUNT = 10;
 export const FUNNEL_MAX_PICKS = [0, 3, 2, 1];
 
 /**
- * Known category ids. WS3 provides the JSON packs under
- * /data/categories/<id>.json. `mixed` samples across all other packs.
+ * Fallback category ids (UI + worker when assets are unavailable).
+ * Runtime prefers `loadCategoryIds(env)` which reads `/data/categories.json`
+ * from `env.ASSETS`. `mixed` samples across all other packs and is always allowed.
+ *
+ * Keep in sync with data/categories.json (84 packs + mixed).
  */
 export const CATEGORY_IDS = [
-  'general-knowledge',
-  'entertainment',
-  'music',
-  'science-nature',
-  'geography',
-  'history',
-  'sports',
-  'food-drink',
-  'pop-culture',
+  'us-presidents',
+  'us-civil-war',
+  'american-revolution',
+  'us-constitution',
+  'wwii',
+  'ww1',
+  'cold-war',
+  'us-civil-rights',
+  'vietnam-war',
+  'war-of-1812',
+  'us-gilded-age',
+  'us-state-capitals',
+  'us-states',
+  'us-national-parks',
+  'us-rivers-mountains',
+  'us-cities',
+  'us-landmarks',
+  'world-capitals',
+  'world-countries',
+  'countries-flags',
+  'countries-currency',
+  'countries-geography',
+  'world-geography',
+  'european-history',
+  'ancient-civilizations',
+  'world-leaders',
+  'modern-history',
+  'space',
+  'human-body',
   'animals',
+  'biology',
+  'chemistry',
+  'physics',
+  'inventions',
+  'technology',
+  'environment',
+  'weather',
+  'dinosaurs',
+  'medicine',
+  'movies',
+  'tv',
+  'music',
+  'video-games',
+  'books-literature',
+  'comics',
+  'cartoons',
+  'anime',
+  'celebrities',
+  'theater-musicals',
+  'board-games',
+  'pop-culture',
+  'sci-fi-fantasy',
+  'sports-general',
+  'olympics',
+  'football',
+  'basketball',
+  'baseball',
+  'soccer',
+  'other-sports',
+  'golf',
+  'tennis',
+  'hockey',
+  'food-drink',
+  'world-cuisines',
+  'cooking',
+  'drinks-coffee',
+  'desserts',
+  'wine-beer',
+  'art',
+  'authors',
+  'mythology',
+  'philosophy',
+  'architecture',
+  'photography',
+  'poetry',
+  'classical-music',
+  'general-knowledge',
+  'math',
+  'computers',
+  'vehicles',
+  'fashion',
+  'languages',
+  'true-crime',
+  'holidays',
   'mixed',
 ];
+
+/** Index-only pseudo category that samples across every real pack. */
+export const MIXED_ID = 'mixed';
+
+/**
+ * Load the live category allowlist from static assets.
+ * Falls back to the static `CATEGORY_IDS` export when assets are missing.
+ *
+ * @param {{ ASSETS?: { fetch(req: Request): Promise<Response> } }} [env]
+ * @returns {Promise<string[]>} category ids, always including `mixed`
+ */
+export async function loadCategoryIds(env) {
+  try {
+    const assets = env && env.ASSETS;
+    if (assets && typeof assets.fetch === 'function') {
+      const res = await assets.fetch(
+        new Request('https://assets.trivia/data/categories.json')
+      );
+      if (res.ok) {
+        const body = await res.json();
+        const list = Array.isArray(body) ? body : [];
+        const ids = list
+          .map((e) => (e && typeof e.id === 'string' ? e.id : null))
+          .filter(Boolean);
+        if (ids.length) {
+          return ids.includes(MIXED_ID) ? ids : [...ids, MIXED_ID];
+        }
+      }
+    }
+  } catch {
+    /* fall through to static list */
+  }
+  return CATEGORY_IDS.slice();
+}
 
 // ---------------------------------------------------------------------------
 // Typedefs (documentation only - plain JS has no runtime types)

@@ -1,0 +1,446 @@
+{
+  "id": "us-constitution",
+  "name": "US Constitution",
+  "questions": [
+    {
+      "id": "ucn-001",
+      "q": "In what year was the U.S. Constitution signed?",
+      "choices": [
+        "1776",
+        "1791",
+        "1787",
+        "1803"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ucn-002",
+      "q": "What is the primary purpose of the Fourth Amendment to the US Constitution?",
+      "choices": [
+        "Preventing unreasonable searches and seizures",
+        "Preventing cruel and unusual punishments",
+        "Protecting against imprisonment without due process of law",
+        "Protecting the right to keep and bear arms"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ucn-003",
+      "q": "How many articles are in the original U.S. Constitution?",
+      "choices": [
+        "5",
+        "7",
+        "10",
+        "12"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ucn-004",
+      "q": "Which of the following Pacific Islander countries is ruled by a constitutional monarchy?",
+      "choices": [
+        "Palau",
+        "Fiji",
+        "Kiribati",
+        "Tonga"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ucn-005",
+      "q": "What are the first ten amendments to the Constitution called?",
+      "choices": [
+        "Bill of Rights",
+        "Federalist Papers",
+        "Articles of Confederation",
+        "Emancipation Proclamation"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ucn-006",
+      "q": "Which branch of government is established in Article I of the Constitution?",
+      "choices": [
+        "Legislative",
+        "Judicial",
+        "Executive",
+        "Federal"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ucn-007",
+      "q": "Who is known as the \"Father of the Constitution\"?",
+      "choices": [
+        "George Washington",
+        "Alexander Hamilton",
+        "James Madison",
+        "Thomas Jefferson"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ucn-008",
+      "q": "What document served as the first U.S. constitution before 1789?",
+      "choices": [
+        "Articles of Confederation",
+        "Bill of Rights",
+        "Declaration of Independence",
+        "Magna Carta"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ucn-009",
+      "q": "How many U.S. states needed to ratify the Constitution for it to take effect?",
+      "choices": [
+        "11",
+        "13",
+        "7",
+        "9"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ucn-010",
+      "q": "Which amendment abolished slavery?",
+      "choices": [
+        "14th Amendment",
+        "13th Amendment",
+        "19th Amendment",
+        "15th Amendment"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ucn-011",
+      "q": "Which amendment granted women the right to vote?",
+      "choices": [
+        "15th Amendment",
+        "18th Amendment",
+        "21st Amendment",
+        "19th Amendment"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ucn-012",
+      "q": "What is the supreme law of the United States?",
+      "choices": [
+        "The Bill of Rights",
+        "The Declaration of Independence",
+        "The Constitution",
+        "Federal statute"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ucn-013",
+      "q": "How many U.S. Senators does each state have?",
+      "choices": [
+        "Based on population",
+        "1",
+        "2",
+        "3"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ucn-014",
+      "q": "What is the term length for a U.S. Representative?",
+      "choices": [
+        "4 years",
+        "6 years",
+        "Life",
+        "2 years"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ucn-015",
+      "q": "What is the term length for a U.S. Senator?",
+      "choices": [
+        "8 years",
+        "4 years",
+        "2 years",
+        "6 years"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ucn-016",
+      "q": "Which branch can declare laws unconstitutional?",
+      "choices": [
+        "Legislative",
+        "Executive",
+        "Federal",
+        "Judicial"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ucn-017",
+      "q": "What fraction of Congress can override a presidential veto?",
+      "choices": [
+        "Three-fourths",
+        "Three-fifths",
+        "Two-thirds",
+        "One-half"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ucn-018",
+      "q": "\"Yes, America Can!\" was this United States politician's de facto campaign slogan in 2004.",
+      "choices": [
+        "John Kerry",
+        "George W. Bush",
+        "Barack Obama",
+        "Al Gore"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ucn-019",
+      "q": "Who was the British Prime Minister at the outbreak of the Second World War?",
+      "choices": [
+        "Clement Attlee",
+        "Winston Churchill",
+        "Stanley Baldwin",
+        "Neville Chamberlain"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ucn-020",
+      "q": "Before 2011, \"True Capitalist Radio\" was known by a different name. What was that name?",
+      "choices": [
+        "True Republican Radio",
+        "Texan Capitalist Radio",
+        "United Capitalists",
+        "True Conservative Radio"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ucn-021",
+      "q": "Which city is the seat of government of the Netherlands?",
+      "choices": [
+        "Amsterdam",
+        "Utrecht",
+        "Rotterdam",
+        "The Hague"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ucn-022",
+      "q": "Between 1973 to 1990, what country was ruled by dictator Augusto Pinochet?",
+      "choices": [
+        "Chile",
+        "Ethiopia",
+        "Indonesia",
+        "Nicaragua"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ucn-023",
+      "q": "Which of these was an official candidate in the 2017 British General Election?",
+      "choices": [
+        "James Francis",
+        "Lord Buckethead",
+        "Robert Wimbledon",
+        "Sir Crumpetsby"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ucn-024",
+      "q": "Which US state was the first to allow women to vote in 1869?",
+      "choices": [
+        "California",
+        "Delaware",
+        "Wyoming",
+        "Virginia"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ucn-025",
+      "q": "Which of the following United States senators is known for performing a 24-hour long filibuster?",
+      "choices": [
+        "Strom Thurmond",
+        "Roy Blunt",
+        "John Barrasso",
+        "Chuck Schumer"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ucn-026",
+      "q": "Which United Nations principal organ has been suspended since 1994?",
+      "choices": [
+        "Trusteeship Council",
+        "Secretariat",
+        "General Assembly",
+        "Economic and Social Council"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ucn-027",
+      "q": "Who became Prime Minister of the United Kingdom in July 2016?",
+      "choices": [
+        "Boris Johnson",
+        "David Cameron",
+        "Tony Blair",
+        "Theresa May"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ucn-028",
+      "q": "The 2014 movie \"The Raid 2: Berandal\" was mainly filmed in which Asian country?",
+      "choices": [
+        "Thailand",
+        "Brunei",
+        "Indonesia",
+        "Malaysia"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ucn-029",
+      "q": "How many people are in the U.S. House of Representatives?",
+      "choices": [
+        "260",
+        "415",
+        "50",
+        "435"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ucn-030",
+      "q": "Who was the longest-serving senator in US history, serving from 1959 to 2010?",
+      "choices": [
+        "Robert Byrd",
+        "Daniel Inouye",
+        "Strom Thurmond",
+        "Joe Biden"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ucn-031",
+      "q": "Starting from 2000, China banned manufacturing and sales of all video game consoles. On which year was this ban lifted?",
+      "choices": [
+        "2015",
+        "2012",
+        "2008",
+        "2017"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ucn-032",
+      "q": "Which letter do you need to have on a European driver license in order to ride any motorbikes?",
+      "choices": [
+        "A",
+        "X",
+        "D",
+        "B"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ucn-033",
+      "q": "Due to the Nagoya Resolution, China agreed to allow Taiwan to compete separately in international sporting events under what name?",
+      "choices": [
+        "Chinese Taipei",
+        "Chinese Taiwan",
+        "Republic of Taiwan",
+        "Republic of Taipei"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ucn-034",
+      "q": "What was the personal nickname of the 40th Governor of the US State Louisiana, Huey Long?",
+      "choices": [
+        "The Champ",
+        "The Hoot Owl",
+        "The Oracle",
+        "The Kingfish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ucn-035",
+      "q": "What country saw a world record 315 million voters turn out for elections on May 20, 1991?",
+      "choices": [
+        "India",
+        "United States of America",
+        "Soviet Union",
+        "Poland"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ucn-036",
+      "q": "Which major bank's collapse was notable as one of the causes of the Financal Crisis of 2008?",
+      "choices": [
+        "HSBC",
+        "Barclays",
+        "Lloyds",
+        "Lehman Brothers"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ucn-037",
+      "q": "Which Native American tribe/nation requires at least one half blood quantum (equivalent to one parent) to be eligible for membership?",
+      "choices": [
+        "Standing Rock Sioux Tribe",
+        "Yomba Shoshone Tribe",
+        "Kiowa Tribe of Oklahoma",
+        "Pawnee Nation of Oklahoma"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ucn-038",
+      "q": "Who succeeded Joseph Stalin as General Secretary of the Communist Party of the Soviet Union?",
+      "choices": [
+        "Leonid Brezhnev",
+        "Mikhail Gorbachev",
+        "Boris Yeltsin",
+        "Nikita Khrushchev"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ucn-039",
+      "q": "Which of these is NOT one of Donald Trump's children?",
+      "choices": [
+        "Julius",
+        "Donald Jr.",
+        "Ivanka",
+        "Eric"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ucn-040",
+      "q": "What is centralism?",
+      "choices": [
+        "Conforming to one single common political agenda.",
+        "Remaining politically neutral.",
+        "Concentration of power and authority in a central organization.",
+        "The grey area in the spectrum of political left and right."
+      ],
+      "correct": 2
+    }
+  ]
+}

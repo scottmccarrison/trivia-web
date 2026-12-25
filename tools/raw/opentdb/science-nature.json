@@ -1,0 +1,1109 @@
+{
+  "id": "science-nature",
+  "name": "Science & Nature",
+  "source": "opentdb",
+  "opentdbCategoryId": 17,
+  "pulledAt": "2026-12-24T23:34:51.702Z",
+  "questions": [
+    {
+      "q": "What is the standard SI unit for distance?",
+      "choices": [
+        "Angstrom",
+        "Foot",
+        "Metre",
+        "Fathom"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "About how old is Earth?",
+      "choices": [
+        "3.5 Billion Years",
+        "2.5 Billion Years",
+        "5.5 Billion Years",
+        "4.5 Billion Years"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What does LASER stand for?",
+      "choices": [
+        "Light amplification by stimulated emission of radiation",
+        "Lite analysing by stereo ecorazer",
+        "Light amplifier by standby energy of radio",
+        "Life antimatter by standing entry of range"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What part of the body produces insulin?",
+      "choices": [
+        "Kidney",
+        "Liver",
+        "Pancreas",
+        "Stomach"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "After which Danish city is the 72th element on the periodic table named?",
+      "choices": [
+        "Odense",
+        "Copenhagen",
+        "Herning",
+        "Skagen"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Dry ice is the solid form of what substance?",
+      "choices": [
+        "Nitrogen",
+        "Ammonia",
+        "Oxygen",
+        "Carbon dioxide"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is isobutylphenylpropanoic acid more commonly known as?",
+      "choices": [
+        "Morphine",
+        "Ketamine",
+        "Aspirin",
+        "Ibuprofen"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What is the common name of the chemical compound \"dihydrogen monoxide\"?",
+      "choices": [
+        "Methane",
+        "Water",
+        "Ammonia",
+        "Laughing Gas"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What stage of development do the majority of eukaryotic cells remain in for most of their life?",
+      "choices": [
+        "Prophase",
+        "Stasis",
+        "Telophase",
+        "Interphase"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the largest living organism currently known to man?",
+      "choices": [
+        "Honey Fungus",
+        "Blue Whale",
+        "Redwood Tree",
+        "The Coral Reef"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which is not a type of neuron?",
+      "choices": [
+        "Sensory Neuron",
+        "Perceptual Neuron",
+        "Motor Neuron",
+        "Interneuron"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "The 'Islets of Langerhans' is found in which human organ?",
+      "choices": [
+        "Kidney",
+        "Liver",
+        "Brain",
+        "Pancreas"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What is the molecular formula of Ozone?",
+      "choices": [
+        "C6H2O6",
+        "O3",
+        "N2O",
+        "SO4"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which of the following is NOT a passive electrical component?",
+      "choices": [
+        "Resistor",
+        "Transistor",
+        "Capacitor",
+        "Inductor"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "How many types of quarks are there in the standard model of physics?",
+      "choices": [
+        "2",
+        "3",
+        "6",
+        "4"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "The human heart has how many chambers?",
+      "choices": [
+        "4",
+        "2",
+        "6",
+        "3"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "In physics, conservation of energy and conservation of momentum are both consequences of which of the following?",
+      "choices": [
+        "Bell's Theorem",
+        "Wick's Theorem",
+        "Noether's Theorem",
+        "Carnot's Theorem"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "The medical condition osteoporosis affects which part of the body?",
+      "choices": [
+        "Skin",
+        "Brain",
+        "Heart",
+        "Bones"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which of these choices is not one of the phases of mitosis?",
+      "choices": [
+        "Metaphase",
+        "Anaphase",
+        "Telophase",
+        "Diplophase"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which moon is the only satellite in our solar system to possess a dense atmosphere?",
+      "choices": [
+        "Titan",
+        "Europa",
+        "Miranda",
+        "Callisto"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What is radiation measured in?",
+      "choices": [
+        "Watt",
+        "Gray",
+        "Decibel",
+        "Kelvin"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the official name of the star located closest to the North Celestial Pole?",
+      "choices": [
+        "Eridanus",
+        "Polaris",
+        "Gamma Cephei",
+        "Iota Cephei"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Folic acid is the synthetic form of which vitamin?",
+      "choices": [
+        "Vitamin A",
+        "Vitamin C",
+        "Vitamin B",
+        "Vitamin D"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which of the following is not one of the groups on the periodic table?",
+      "choices": [
+        "Alkali Metals",
+        "Halogens",
+        "Fluorines",
+        "Noble Gases"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "At what depth should you make a decompression stop, or safety stop, on a typical scuba dive?",
+      "choices": [
+        "25 Feet / 7.5 Meters",
+        "15 Feet / 5 Meters",
+        "50 Feet / 15 Meters",
+        "75 Feet / 23 Meters"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Rhinoplasty is a surgical procedure on what part of the human body?",
+      "choices": [
+        "Ears",
+        "Nose",
+        "Chin",
+        "Neck"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "The asteroid belt is located between which two planets?",
+      "choices": [
+        "Jupiter and Saturn",
+        "Mars and Jupiter",
+        "Mercury and Venus",
+        "Earth and Mars"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the atomic number of Uranium",
+      "choices": [
+        "235",
+        "17",
+        "92",
+        "167"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "How many moons does Pluto have?",
+      "choices": [
+        "Two",
+        "Three",
+        "Five",
+        "One"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What genetic disease is caused by having an extra Y chromosome (XYY)?",
+      "choices": [
+        "Klinefelter's Syndrome",
+        "Jacob's Syndrome",
+        "Turner's Syndrome",
+        "Down Syndrome"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "How many planets are there in the Solar System?",
+      "choices": [
+        "9",
+        "8",
+        "11",
+        "10"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "How many objects are equivalent to one mole?",
+      "choices": [
+        "6.002 x 10^22",
+        "6.022 x 10^22",
+        "6.002 x 10^23",
+        "6.022 x 10^23"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What does the scientific name of the Cambrian-Period sea creature Anomalocaris mean?",
+      "choices": [
+        "Deformed Fish",
+        "Abnormal Shrimp",
+        "Strange Crab",
+        "Anomalous Clam"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What is the name for the auditory illusion of a note that seems to be rising infinitely?",
+      "choices": [
+        "Glissandro Illusion",
+        "Fransen Effect",
+        "McGurck Effect",
+        "Shepard Tone"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Approximately what percentage of Earth's atmosphere is Oxygen?",
+      "choices": [
+        "54%",
+        "78%",
+        "21%",
+        "7%"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which horizon in a soil profile consists of bedrock?",
+      "choices": [
+        "O",
+        "B",
+        "D",
+        "R"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What are human nails made of?",
+      "choices": [
+        "Keratin",
+        "Bone",
+        "Chitin",
+        "Calcium"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the lowest layer of the Earth's atmosphere named?",
+      "choices": [
+        "Stratosphere",
+        "Mesosphere",
+        "Thermosphere",
+        "Troposphere"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "In human biology, a circadium rhythm relates to a period of roughly how many hours?",
+      "choices": [
+        "8",
+        "16",
+        "32",
+        "24"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What element on the periodic table has 92 electrons?",
+      "choices": [
+        "Sulfur",
+        "Uranium",
+        "Hydrogen",
+        "Iron"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which of these Elements is a metalloid?",
+      "choices": [
+        "Tin",
+        "Antimony",
+        "Bromine",
+        "Rubidium"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Human cells typically have how many copies of each gene?",
+      "choices": [
+        "1",
+        "2",
+        "4",
+        "3"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "When was the first mammal successfully cloned?",
+      "choices": [
+        "1996",
+        "2009",
+        "1999",
+        "1985"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "How much radiation does a banana emit?",
+      "choices": [
+        "0.3 Microsievert",
+        "0.5 Microsievert",
+        "0.1 Microsievert",
+        "0.7 Microsievert"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What did Gregory Mendel use to test genetic crossovers?",
+      "choices": [
+        "Cats",
+        "Peas",
+        "Flowers",
+        "Parrots"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the \"powerhouse\" of the Eukaryotic animal cell?",
+      "choices": [
+        "Nucleus",
+        "Mitochondria",
+        "Chloroplast",
+        "Endoplasmic Reticulum"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the medical term for low blood sugar?",
+      "choices": [
+        "Hypothyroidism",
+        "Hypothermia",
+        "Hypoxia",
+        "Hypoglycemia"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Along with Oxygen, which element is primarily responsible for the sky appearing blue?",
+      "choices": [
+        "Helium",
+        "Carbon",
+        "Nitrogen",
+        "Hydrogen"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "The humerus, paired radius, and ulna come together to form what joint?",
+      "choices": [
+        "Knee",
+        "Elbow",
+        "Sholder",
+        "Ankle"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "The human right lung has how many lobes?",
+      "choices": [
+        "3",
+        "4",
+        "2",
+        "1"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "The moons, Miranda, Ariel, Umbriel, Titania and Oberon orbit which planet?",
+      "choices": [
+        "Jupiter",
+        "Venus",
+        "Neptune",
+        "Uranus"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What animal takes part in Schrdinger's most famous thought experiment?",
+      "choices": [
+        "Cat",
+        "Dog",
+        "Bat",
+        "Butterfly"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Au on the Periodic Table refers to which element?",
+      "choices": [
+        "Silver",
+        "Oxygen",
+        "Gold",
+        "Nickel"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What name is given to all baby marsupials?",
+      "choices": [
+        "Calf",
+        "Pup",
+        "Cub",
+        "Joey"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which portion of the Marijuana plant produces the psychoactive substance known as THC?",
+      "choices": [
+        "Female Flower",
+        "Leaves",
+        "Male Flower",
+        "Root Ball"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "On the periodic table of elements, what is the symbol for Tin?",
+      "choices": [
+        "Ti",
+        "Ni",
+        "Na",
+        "Sn"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Where did the Great Storm of 1987 make landfall at, first?",
+      "choices": [
+        "Surrey",
+        "Cornwall",
+        "Wales",
+        "The Midlands"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "In quantum physics, which of these theorised sub-atomic particles has yet to be observed?",
+      "choices": [
+        "Z boson",
+        "Tau neutrino",
+        "Gluon",
+        "Graviton"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What is the first element on the periodic table?",
+      "choices": [
+        "Hydrogen",
+        "Helium",
+        "Oxygen",
+        "Lithium"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is considered the rarest form of color blindness?",
+      "choices": [
+        "Red",
+        "Blue",
+        "Green",
+        "Purple"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What was the name of the first artificial Earth satellite, launched by the Soviet Union in 1957?",
+      "choices": [
+        "Soyuz 7K-OK",
+        "Zenit-2",
+        "Voskhod 3KV",
+        "Sputnik 1"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "At what temperature does water boil?",
+      "choices": [
+        "200F",
+        "212F",
+        "181F",
+        "178F"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the atomic number of the element Strontium?",
+      "choices": [
+        "73",
+        "38",
+        "47",
+        "11"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which psychological term refers to the stress of holding contrasting beliefs?",
+      "choices": [
+        "Flip-Flop Syndrome",
+        "Split-Brain",
+        "Blind Sight",
+        "Cognitive Dissonance"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "The Axiom of Preventive Medicine states that people with ___ risk for a disease should be screened and we should treat ___ of those people.",
+      "choices": [
+        "low, all",
+        "low, some",
+        "high, all",
+        "high, some"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which element has the atomic number of 7?",
+      "choices": [
+        "Oxygen",
+        "Nitrogen",
+        "Hydrogen",
+        "Neon"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Naturally occuring uranium primarily consists of which isotope?",
+      "choices": [
+        "235",
+        "238",
+        "239",
+        "233"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which color cannot be produced in Roses, even through genetic alteration?",
+      "choices": [
+        "Blue",
+        "Black",
+        "Orange",
+        "Brown"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which type of rock is created by intense heat AND pressure?",
+      "choices": [
+        "Metamorphic",
+        "Sedimentary",
+        "Igneous",
+        "Diamond"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "How many hearts does an octopus have?",
+      "choices": [
+        "One",
+        "Three",
+        "Two",
+        "Four"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "How many degrees Fahrenheit is 100 degrees Celsius?",
+      "choices": [
+        "326",
+        "212",
+        "100",
+        "451"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What produces the green colour of most plant leaves?",
+      "choices": [
+        "Chlorophyll",
+        "Light refraction",
+        "Natural pigments",
+        "UV radiation"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "This element, when overcome with extreme heat and pressure, creates diamonds.",
+      "choices": [
+        "Carbon",
+        "Nitrogen",
+        "Oxygen",
+        "Hydrogen"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "About what percentage of the Earth's surface is water?",
+      "choices": [
+        "30%",
+        "70%",
+        "50%",
+        "90%"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which of the following is considered classical conditioning?",
+      "choices": [
+        "Skinner box experiment",
+        "Schrdinger's cat experiment",
+        "Pavlov's dog experiments",
+        "Harlow's monkey experiments"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which of these is a semiconductor amplifying device?",
+      "choices": [
+        "tube",
+        "diode",
+        "transistor",
+        "P-N junction"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "How many planets make up our Solar System?",
+      "choices": [
+        "8",
+        "7",
+        "9",
+        "6"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the colour of unoxidized blood?",
+      "choices": [
+        "Blue",
+        "Purple",
+        "Red",
+        "Green"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Where did the dog breed \"Chihuahua\" originate?",
+      "choices": [
+        "France",
+        "Spain",
+        "Mexico",
+        "Russia"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Stars consist mainly of hydrogen and which other gas?",
+      "choices": [
+        "Oxygen",
+        "Argon",
+        "Helium",
+        "Nitrogen"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "When the Falcon Heavy was launched on it's test flight, what was the only part of the operation that failed?",
+      "choices": [
+        "Center Core Landing",
+        "Side Booster Landing",
+        "Deployment of Starman",
+        "Ignition and Liftoff"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which noble gas has the lowest atomic number?",
+      "choices": [
+        "Helium",
+        "Neon",
+        "Argon",
+        "Krypton"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "An organism described as \"heliotropic\" has a tendancy to move towards which of these things?",
+      "choices": [
+        "Water",
+        "Trees",
+        "Pollen",
+        "Light"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Who developed the first successful polio vaccine in the 1950s?",
+      "choices": [
+        "John F. Enders",
+        "Thomas Weller",
+        "Frederick Robbins",
+        "Jonas Salk"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the standard SI unit for electric current?",
+      "choices": [
+        "Ampere",
+        "Volt",
+        "Ohm",
+        "Watt"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the unit of electrical capacitance?",
+      "choices": [
+        "Gauss",
+        "Farad",
+        "Henry",
+        "Watt"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which planet did the \"Viking 1\" spacecraft send surface images of, starting in 1976?",
+      "choices": [
+        "Mars",
+        "Saturn",
+        "Jupiter",
+        "Venus"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the standard SI unit for mass?",
+      "choices": [
+        "Kilogram",
+        "Tonne",
+        "Pound",
+        "Gram"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What cell organelle is known as \"the powerhouse of the cell?\"",
+      "choices": [
+        "Nucleus",
+        "Golgi apparatus",
+        "Mitochondria",
+        "Endoplasmic reticulum"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What do you study if you are studying entomology?",
+      "choices": [
+        "Humans",
+        "the Brain",
+        "Insects",
+        "Fish"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which of these is NOT a bone found in the human arm?",
+      "choices": [
+        "Humerus",
+        "Tibia",
+        "Ulna",
+        "Radius"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which desert is the only desert in the world where the \"Saguaro\" cactus grows indigenously?",
+      "choices": [
+        "The Gobi Desert",
+        "The Yuma Desert",
+        "The Sonoran Desert",
+        "The Arabian Desert"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What physics principle relates the net electric flux out of a closed surface to the charge enclosed by that surface?",
+      "choices": [
+        "Faraday's Law",
+        "Ampere's Law",
+        "Biot-Savart Law",
+        "Gauss's Law"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which of the following plastic is commonly used for window frames, gutters and drain pipes?",
+      "choices": [
+        "Polyethylene (PE)",
+        "Polypropylene (PP)",
+        "Polyvinylchloride (PVC)",
+        "Polystyrene (PS)"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "How long is a light-year?",
+      "choices": [
+        "1 AU",
+        "105.40 Earth-years",
+        "501.2 Million Miles",
+        "9.461 Trillion Kilometres"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "An organic compound is considered an alcohol if it has what functional group?",
+      "choices": [
+        "Carbonyl",
+        "Alkyl",
+        "Hydroxyl",
+        "Aldehyde"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which Landsat Satellite currently has had the longest operational life?",
+      "choices": [
+        "Landsat 8",
+        "Landsat 7",
+        "Landsat 6",
+        "Landsat 5"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What is the standard atomic weight of a Plutonium nucleus?",
+      "choices": [
+        "94",
+        "481",
+        "128",
+        "244"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which of the following spacecraft never touched the moon?",
+      "choices": [
+        "Apollo 11",
+        "Luna 2",
+        "SMART-1",
+        "Mariner 4"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the elemental symbol for mercury?",
+      "choices": [
+        "Me",
+        "Mc",
+        "Hg",
+        "Hy"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    }
+  ]
+}

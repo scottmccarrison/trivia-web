@@ -1,0 +1,446 @@
+{
+  "id": "basketball",
+  "name": "Basketball",
+  "questions": [
+    {
+      "id": "bkb-001",
+      "q": "The decimal number 31 in hexadecimal would be what?",
+      "choices": [
+        "3D",
+        "2E",
+        "1B",
+        "1F"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bkb-002",
+      "q": "The notion of a \"set that contains all sets which do not contain themselves\" is a paradoxical idea attributed to which English philosopher?",
+      "choices": [
+        "Francis Bacon",
+        "Bertrand Russel",
+        "John Locke",
+        "Alfred North Whitehead"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bkb-003",
+      "q": "In the complex plane, multiplying a given function by i rotates it anti-clockwise by how many degrees?",
+      "choices": [
+        "180",
+        "270",
+        "90",
+        "0"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bkb-004",
+      "q": "In a normal distribution, 95% of the data lies within how many standard deviations of the mean?",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bkb-005",
+      "q": "In the hexadecimal system, what number comes after 9?",
+      "choices": [
+        "10",
+        "The Number 0",
+        "The Letter A",
+        "16"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bkb-006",
+      "q": "Which mathematician refused the Fields Medal?",
+      "choices": [
+        "Andrew Wiles",
+        "Terence Tao",
+        "Grigori Perelman",
+        "Edward Witten"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bkb-007",
+      "q": "The French mathematician variste Galois is primarily known for his work in which?",
+      "choices": [
+        "Galois Theory",
+        "Galois' Continued Fractions",
+        "Galois' Method for PDE's",
+        "Abelian Integration"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bkb-008",
+      "q": "Who proved Fermat's Last Theorem?",
+      "choices": [
+        "Andrew Wiles",
+        "Leonhard Euler",
+        "Carl Friedrich Gauss",
+        "Srinivasa Ramanujan"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bkb-009",
+      "q": "What is the alphanumeric representation of the imaginary number?",
+      "choices": [
+        "e",
+        "i",
+        "n",
+        "x"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bkb-010",
+      "q": "To the nearest whole number, how many radians are in a whole circle?",
+      "choices": [
+        "3",
+        "6",
+        "4",
+        "5"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bkb-011",
+      "q": "What is the equation for the area of a sphere?",
+      "choices": [
+        "4r^2",
+        "(1/3)hr^2",
+        "r^4",
+        "(4/3)r^3"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bkb-012",
+      "q": "What's the square root of 49?",
+      "choices": [
+        "4",
+        "12",
+        "7",
+        "9"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bkb-013",
+      "q": "What prime number comes next after 19?",
+      "choices": [
+        "25",
+        "23",
+        "21",
+        "27"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bkb-014",
+      "q": "What type of function is x+2x+1?",
+      "choices": [
+        "Rational",
+        "Quadratic",
+        "Linear",
+        "Exponential"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bkb-015",
+      "q": "What is the name of a nine sided polygon?",
+      "choices": [
+        "Hexagon",
+        "Nonagon",
+        "Octagon",
+        "Heptagon"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bkb-016",
+      "q": "What shape does sin(x) or cos(x) make on a graph?",
+      "choices": [
+        "A Parabola",
+        "Waves",
+        "A Straight Line",
+        "Zig-Zags"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bkb-017",
+      "q": "Which two men are credited with independently discovering differential calculus?",
+      "choices": [
+        "Plato and Aristotle",
+        "Asiimov and Rutherford",
+        "Newton and Leibnitz",
+        "Dvorak and Smith"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bkb-018",
+      "q": "What is the only Millennium Prize Problem that has been solved so far?",
+      "choices": [
+        "P vs. NP problem",
+        "Riemann Hypothesis",
+        "Poincar conjecture",
+        "Fermat's conjecture"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bkb-019",
+      "q": "What is the correct order of operations for solving equations?",
+      "choices": [
+        "Addition, Multiplication, Division, Subtraction, Addition, Parentheses",
+        "Parentheses, Exponents, Addition, Substraction, Multiplication, Division",
+        "Parentheses, Exponents, Multiplication, Division, Addition, Subtraction",
+        "The order in which the operations are written."
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bkb-020",
+      "q": "The Rush song \"YYZ\" derives its name from the IATA aiport identification code for which city?",
+      "choices": [
+        "Vancouver",
+        "Toronto",
+        "Ottawa",
+        "Calgary"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bkb-021",
+      "q": "Who was the previous drummer of blink-182 before Travis Barker?",
+      "choices": [
+        "Atom Willard",
+        "Ilan Rubin",
+        "Derek Grant",
+        "Scott Raynor"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bkb-022",
+      "q": "Typically, how many keys are on a piano?",
+      "choices": [
+        "24",
+        "12",
+        "96",
+        "88"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bkb-023",
+      "q": "The \"British Invasion\" was a cultural phenomenon in music where British boy bands became popular in the USA in what decade?",
+      "choices": [
+        "60's",
+        "50's",
+        "40's",
+        "30's"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bkb-024",
+      "q": "Which group performs the song \"Crash into Me\"?",
+      "choices": [
+        "Dave Matthews Band",
+        "Phish",
+        "The Grateful Dead",
+        "Destiny's Child"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bkb-025",
+      "q": "What is the name of the song by Beyonc and Alejandro Fernndez released in 2007?",
+      "choices": [
+        "La ultima vez",
+        "Rocket",
+        "Amor Gitano",
+        "Hasta Dondes Estes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bkb-026",
+      "q": "\"Drink the Sea\" is an album by which electronic music artist?",
+      "choices": [
+        "Avicii",
+        "XXYYXX",
+        "Flux Pavilion",
+        "The Glitch Mob"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bkb-027",
+      "q": "In Kendrick Lamar's 2012 album, \"Good Kid, M.A.A.D City\", the album's story takes place in which city?",
+      "choices": [
+        "Detroit",
+        "New York",
+        "Compton",
+        "Baltimore"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bkb-028",
+      "q": "Which Beatle led the way across the zebra crossing on the Abbey Road album cover?",
+      "choices": [
+        "Paul",
+        "George",
+        "Ringo",
+        "John"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bkb-029",
+      "q": "Which former boy-band star released hit solo single \"Angels\" in 1997?",
+      "choices": [
+        "Justin Timberlake",
+        "Robbie Williams",
+        "Harry Styles",
+        "Gary Barlow"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bkb-030",
+      "q": "How many albums did King Gizzard & the Lizard Wizard release in 2017?",
+      "choices": [
+        "5",
+        "3",
+        "6",
+        "2"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bkb-031",
+      "q": "Which Manchester nightclub was considered central to the 'Madchester' music scene in the late 80's?",
+      "choices": [
+        "The Warehouse Project",
+        "LIV",
+        "The Haienda",
+        "The Liar's Club"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bkb-032",
+      "q": "La Fenice opera house is in which Italian city?",
+      "choices": [
+        "Milan",
+        "Rome",
+        "Venice",
+        "Pompeii"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bkb-033",
+      "q": "What is Pink Floyd's first album?",
+      "choices": [
+        "The Dark Side of the Moon",
+        "Wish You Were Here",
+        "The Piper at the Gates of Dawn",
+        "Meddle"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bkb-034",
+      "q": "Which one of these artists appears in the album Deltron 3030?",
+      "choices": [
+        "Lamarr Kendrick",
+        "Danger Mouse",
+        "Dan the Automater",
+        "CeeLo Green"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bkb-035",
+      "q": "Which of the following guitarists recorded an album as a member of the Red Hot Chili Peppers?",
+      "choices": [
+        "Dave Navarro",
+        "Tom Morello",
+        "Billy Corgan",
+        "Ed O'Brien"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bkb-036",
+      "q": "What is Fergie's debut album called?",
+      "choices": [
+        "Fergalicious",
+        "The Sweet Escape",
+        "The Dutchess",
+        "Loose"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bkb-037",
+      "q": "What genre of EDM is the Dutch DJ, musician, and remixer Armin van Buuren most well-known for?",
+      "choices": [
+        "Trance",
+        "House",
+        "Drum and Bass",
+        "Dubstep"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bkb-038",
+      "q": "Long John Baldry, the voice of Dr. Robotnik in Adventures Of Sonic The Hedgehog, was in a band with which music artist in the 1960s?",
+      "choices": [
+        "Freddie Mercury",
+        "Paul McCartney",
+        "Elton John",
+        "Johnny Cash"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bkb-039",
+      "q": "What is the real name of rapper, The Notorious B.I.G?",
+      "choices": [
+        "Calvin Cordozar Broadus Jr.",
+        "O'Shea Jackson",
+        "Christopher Wallace",
+        "Eric Lynn Wright"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bkb-040",
+      "q": "According to Japanese folklore, what is the favorite food of the Kappa.",
+      "choices": [
+        "Kabocha",
+        "Nasu",
+        "Cucumbers",
+        "Soba"
+      ],
+      "correct": 2
+    }
+  ]
+}

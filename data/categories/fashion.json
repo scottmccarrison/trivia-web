@@ -1,0 +1,281 @@
+{
+  "id": "fashion",
+  "name": "Fashion",
+  "questions": [
+    {
+      "id": "fsh-001",
+      "q": "What is haute couture?",
+      "choices": [
+        "Custom high-end fashion made to measure",
+        "Fast fashion only",
+        "Sportswear only",
+        "A fabric dye"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fsh-002",
+      "q": "Which natural fiber comes from silkworms?",
+      "choices": [
+        "Nylon",
+        "Silk",
+        "Polyester",
+        "Acrylic"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fsh-003",
+      "q": "What is a little black dress associated with?",
+      "choices": [
+        "A uniform only",
+        "A type of shoe",
+        "Timeless versatile fashion (popularized by Chanel/audrey era)",
+        "A hat"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fsh-004",
+      "q": "What does a tailor do?",
+      "choices": [
+        "Dyes hair",
+        "Designs cars",
+        "Makes shoes only",
+        "Fits and alters clothing"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fsh-005",
+      "q": "Which fabric is made from cotton plants?",
+      "choices": [
+        "Cotton",
+        "Wool",
+        "Silk",
+        "Leather"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fsh-006",
+      "q": "What is a runway show?",
+      "choices": [
+        "A track meet",
+        "A fashion show where models display new collections",
+        "A shoe polish",
+        "A sewing machine"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fsh-007",
+      "q": "What is denim?",
+      "choices": [
+        "A silk blend only",
+        "A leather type",
+        "A sturdy cotton twill fabric often used for jeans",
+        "A rubber"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fsh-008",
+      "q": "Which accessory is worn around the neck and can be a tie or scarf?",
+      "choices": [
+        "Belt",
+        "Socks",
+        "Gloves",
+        "Neckwear"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fsh-009",
+      "q": "What is vintage clothing?",
+      "choices": [
+        "Clothing from a previous era",
+        "Brand-new only",
+        "Sportswear only",
+        "A fabric brand"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fsh-010",
+      "q": "Who is famous for the Chanel brand?",
+      "choices": [
+        "Giorgio Armani",
+        "Coco Chanel",
+        "Calvin Klein",
+        "Ralph Lauren"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fsh-011",
+      "q": "What is a mannequin used for?",
+      "choices": [
+        "Sewing",
+        "Dyeing fabric",
+        "Displaying clothing in stores",
+        "Shipping boxes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fsh-012",
+      "q": "Which shoe type has a thick sole and ankle support?",
+      "choices": [
+        "Ballet flat",
+        "Flip-flop",
+        "Loafer only",
+        "Boot"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fsh-013",
+      "q": "What is pleating?",
+      "choices": [
+        "Folding fabric into regular folds",
+        "Stretching elastic",
+        "Cutting leather",
+        "Knitting"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fsh-014",
+      "q": "What does \"bespoke\" mean in fashion?",
+      "choices": [
+        "Off-the-rack only",
+        "Custom-made to individual measurements",
+        "Clearance only",
+        "A color name"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fsh-015",
+      "q": "Which season’s collections are often shown in spring and fall?",
+      "choices": [
+        "Only winter",
+        "Only monsoon",
+        "Spring/Summer and Fall/Winter",
+        "Only holiday"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fsh-016",
+      "q": "What is a pattern in sewing?",
+      "choices": [
+        "A perfume",
+        "A runway walk",
+        "A brand logo",
+        "A template for cutting fabric pieces"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fsh-017",
+      "q": "What is wool made from?",
+      "choices": [
+        "Animal fleece, often sheep",
+        "Cotton plant",
+        "Silkworm",
+        "Polyester oil"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fsh-018",
+      "q": "What is a clutch in fashion?",
+      "choices": [
+        "A type of shoe",
+        "A small handheld bag",
+        "A hat pin",
+        "A belt buckle"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fsh-019",
+      "q": "Which type of collar stands up around the neck?",
+      "choices": [
+        "Peter Pan only",
+        "Shawl only",
+        "Mandarin / band collar",
+        "No collar"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fsh-020",
+      "q": "What is prêt-à-porter?",
+      "choices": [
+        "Haute couture only",
+        "Vintage only",
+        "A fabric",
+        "Ready-to-wear clothing"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fsh-021",
+      "q": "What does a zipper do?",
+      "choices": [
+        "Fastens clothing or bags with interlocking teeth",
+        "Irons fabric",
+        "Hem pants",
+        "Dye cloth"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fsh-022",
+      "q": "Which item is a classic piece of menswear worn over a shirt?",
+      "choices": [
+        "Beach towel",
+        "Suit jacket / blazer",
+        "Apron only",
+        "Scarf only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fsh-023",
+      "q": "What is a textile?",
+      "choices": [
+        "A shoe sole",
+        "A perfume note",
+        "A woven or knitted material used for clothing",
+        "A runway light"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fsh-024",
+      "q": "Which style era is known for flappers and Art Deco?",
+      "choices": [
+        "1880s",
+        "1970s only",
+        "2000s only",
+        "1920s"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fsh-025",
+      "q": "What is sustainable fashion aimed at?",
+      "choices": [
+        "Reducing environmental and social harm",
+        "Faster trends only",
+        "Cheaper plastics only",
+        "Ignoring labor"
+      ],
+      "correct": 0
+    }
+  ]
+}

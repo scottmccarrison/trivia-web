@@ -1,0 +1,886 @@
+{
+  "id": "movies",
+  "name": "Movies",
+  "questions": [
+    {
+      "id": "mov-001",
+      "q": "Who directed the 1982 film E.T. the Extra-Terrestrial?",
+      "choices": [
+        "Ridley Scott",
+        "James Cameron",
+        "Steven Spielberg",
+        "George Lucas"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mov-002",
+      "q": "What is the name of the assassin in the first \"Hellboy\" movie?",
+      "choices": [
+        "Karl Ruprecht Kroenen",
+        "Klaus Werner von Krupt",
+        "Grigori Efimovich Rasputin",
+        "Ilsa Haupstein"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mov-003",
+      "q": "Which 1939 film includes the line about Toto and Kansas?",
+      "choices": [
+        "The Wizard of Oz",
+        "Casablanca",
+        "Gone with the Wind",
+        "Citizen Kane"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mov-004",
+      "q": "In the movie \"The Iron Giant,\" this character is the protagonist.",
+      "choices": [
+        "Kent Mansley",
+        "Dean McCoppin",
+        "Hogarth Hughes",
+        "Annie Hughes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mov-005",
+      "q": "In which Pixar film does a cowboy doll named Woody appear?",
+      "choices": [
+        "Cars",
+        "Toy Story",
+        "Up",
+        "Shrek"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mov-006",
+      "q": "In the film \"John Wick\" why does John Wick get out of retirement?",
+      "choices": [
+        "His puppy is killed and his car was stolen",
+        "He was punched in the face",
+        "He got mugged",
+        "He needed money"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mov-007",
+      "q": "Which actor played Jack Dawson in the 1997 film Titanic?",
+      "choices": [
+        "Brad Pitt",
+        "Matt Damon",
+        "Tom Cruise",
+        "Leonardo DiCaprio"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mov-008",
+      "q": "What city did the monster attack in the film, \"Cloverfield\"?",
+      "choices": [
+        "Las Vegas, Nevada",
+        "Chicago, Illinois",
+        "Orlando, Florida",
+        "New York, New York"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mov-009",
+      "q": "Which sitcom is set in the fictional town of Stars Hollow?",
+      "choices": [
+        "Dawson's Creek",
+        "Everwood",
+        "Parks and Recreation",
+        "Gilmore Girls"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mov-010",
+      "q": "What is the correct spelling of the protagonist of the book in The NeverEnding Story (1984)?",
+      "choices": [
+        "Atreyu",
+        "Atrayu",
+        "Atraiyu",
+        "Atraeyu"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mov-011",
+      "q": "What is the name of the coffee shop where the characters hang out in Friends?",
+      "choices": [
+        "Monk's Cafe",
+        "Central Perk",
+        "MacLaren's",
+        "The Peach Pit"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mov-012",
+      "q": "When was the movie 'Con Air' released?",
+      "choices": [
+        "1985",
+        "1999",
+        "1997",
+        "1990"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mov-013",
+      "q": "Which silent-era film won the first Academy Award for Outstanding Picture?",
+      "choices": [
+        "Wings",
+        "Sunrise",
+        "The Jazz Singer",
+        "Broadway Melody"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mov-014",
+      "q": "In The Lord of the Rings: The Fellowship of the Ring, which one of the following characters from the book was left out of the film?",
+      "choices": [
+        "Strider",
+        "Tom Bombadil",
+        "Barliman Butterbur",
+        "Celeborn"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mov-015",
+      "q": "Which 1994 film stars Tom Hanks as a man who says life is like a box of chocolates?",
+      "choices": [
+        "Cast Away",
+        "Philadelphia",
+        "Apollo 13",
+        "Forrest Gump"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mov-016",
+      "q": "What character in the Winnie the Pooh films was added by Disney and does not appear in the original books?",
+      "choices": [
+        "Tigger",
+        "Heffalumps",
+        "Rabbit",
+        "Gopher"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mov-017",
+      "q": "Which actor provided the voice of Darth Vader in the original Star Wars trilogy?",
+      "choices": [
+        "James Earl Jones",
+        "Samuel L. Jackson",
+        "Morgan Freeman",
+        "Lance Reddick"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mov-018",
+      "q": "This movie contains the quote, \"I feel the need ... the need for speed!\"",
+      "choices": [
+        "Days of Thunder",
+        "The Color of Money",
+        "Cocktail",
+        "Top Gun"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mov-019",
+      "q": "In which sitcom does the fictional paper company Dunder Mifflin appear?",
+      "choices": [
+        "Parks and Recreation",
+        "Brooklyn Nine-Nine",
+        "Scrubs",
+        "The Office"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mov-020",
+      "q": "In the 1995 film \"Balto\", who are Steele's accomplices?",
+      "choices": [
+        "Dusty, Kirby, and Ralph",
+        "Nuk, Yak, and Sumac",
+        "Jenna, Sylvie, and Dixie",
+        "Kaltag, Nikki, and Star"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mov-021",
+      "q": "What is the name of the wizarding school in the Harry Potter series?",
+      "choices": [
+        "Durmstrang",
+        "Beauxbatons",
+        "Hogwarts",
+        "Ilvermorny"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mov-022",
+      "q": "What breed of dog was Marley in the film \"Marley & Me\" (2008)?",
+      "choices": [
+        "Golden Retriever",
+        "Dalmatian",
+        "Labrador Retriever",
+        "Shiba Inu"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mov-023",
+      "q": "Which film franchise features the character Ellen Ripley?",
+      "choices": [
+        "Predator",
+        "Alien",
+        "The Thing",
+        "Event Horizon"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mov-024",
+      "q": "In the 1992 film \"Army of Darkness\", what name does Ash give to his double-barreled shotgun?",
+      "choices": [
+        "Bloomstick",
+        "Blastbranch",
+        "2-Pump Chump",
+        "Boomstick"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mov-025",
+      "q": "Which animation studio produced the film Spirited Away?",
+      "choices": [
+        "Pixar",
+        "Studio Ghibli",
+        "DreamWorks",
+        "Aardman"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mov-026",
+      "q": "In Avengers: Infinity War, the Reality Stone (aka the Aether) was kept under safe possession by who?",
+      "choices": [
+        "The Collector",
+        "Doctor Strange",
+        "The Grandmaster",
+        "Scarlet Witch"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mov-027",
+      "q": "In which series does Tony Soprano lead a New Jersey crime family?",
+      "choices": [
+        "Narcos",
+        "Boardwalk Empire",
+        "The Sopranos",
+        "Ozark"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mov-028",
+      "q": "Which of the following is NOT a quote from the 1942 film Casablanca?",
+      "choices": [
+        "\"Here's lookin' at you, kid.\"",
+        "\"Of all the gin joints, in all the towns, in all the world, she walks into mine...\"",
+        "\"Round up the usual suspects.\"",
+        "\"Frankly, my dear, I don't give a damn.\""
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mov-029",
+      "q": "Which Pixar film is about a rat who dreams of becoming a chef in Paris?",
+      "choices": [
+        "Up",
+        "Cars",
+        "WALL-E",
+        "Ratatouille"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mov-030",
+      "q": "In Back to the Future Part II, Marty and Dr. Emmett Brown go to which future date?",
+      "choices": [
+        "August 28, 2015",
+        "July 20, 2015",
+        "October 21, 2015",
+        "January 25, 2015"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mov-031",
+      "q": "Who directed the 1972 crime film The Godfather?",
+      "choices": [
+        "Francis Ford Coppola",
+        "Martin Scorsese",
+        "Stanley Kubrick",
+        "Sergio Leone"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mov-032",
+      "q": "Which of the following actors has only been in a Quentin Tarantino directed film once?",
+      "choices": [
+        "Christoph Waltz",
+        "Harvey Keitel",
+        "John Travolta",
+        "Samuel L. Jackson"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mov-033",
+      "q": "Which 2019 South Korean film became the first non-English-language film to win Best Picture?",
+      "choices": [
+        "Oldboy",
+        "Shoplifters",
+        "Parasite",
+        "Burning"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mov-034",
+      "q": "In which movie does Robin Williams' character have to disguise themselves into a woman?",
+      "choices": [
+        "Old Dogs",
+        "Jumanji",
+        "Awakenings",
+        "Mrs. Doubtfire"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mov-035",
+      "q": "On which American network did the sitcom Seinfeld originally air?",
+      "choices": [
+        "ABC",
+        "NBC",
+        "CBS",
+        "FOX"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mov-036",
+      "q": "What was the first James Bond film?",
+      "choices": [
+        "Dr. No",
+        "Goldfinger",
+        "From Russia With Love",
+        "Thunderball"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mov-037",
+      "q": "What is the name of the fictional beach town terrorized by a great white shark in Jaws?",
+      "choices": [
+        "Amity Island",
+        "Stars Hollow",
+        "Twin Peaks",
+        "Cabot Cove"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mov-038",
+      "q": "Johnny Depp made his big-screen acting debut in which film?",
+      "choices": [
+        "My Bloody Valentine",
+        "Halloween",
+        "Friday the 13th",
+        "A Nightmare on Elm Street"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mov-039",
+      "q": "Which actress won Best Actress for playing Clarice Starling in The Silence of the Lambs?",
+      "choices": [
+        "Meryl Streep",
+        "Julia Roberts",
+        "Glenn Close",
+        "Jodie Foster"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mov-040",
+      "q": "What year did the James Cameron film \"Titanic\" come out in theaters?",
+      "choices": [
+        "1996",
+        "1998",
+        "1999",
+        "1997"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mov-041",
+      "q": "What is the name of the lion cub who becomes king in Disney's The Lion King?",
+      "choices": [
+        "Nala",
+        "Mufasa",
+        "Scar",
+        "Simba"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mov-042",
+      "q": "Who played Sgt. Gordon Elias in 'Platoon' (1986)?",
+      "choices": [
+        "Charlie Sheen",
+        "Matt Damon",
+        "Willem Dafoe",
+        "Johnny Depp"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mov-043",
+      "q": "Which actor played the title archaeologist in the Indiana Jones films?",
+      "choices": [
+        "Harrison Ford",
+        "Sean Connery",
+        "Tom Selleck",
+        "Nathan Fillion"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mov-044",
+      "q": "In the 1971 film \"Willy Wonka & the Chocolate Factory\", who played Willy Wonka?",
+      "choices": [
+        "Shia LeBouf",
+        "Gene Wilder",
+        "Peter Ostrum",
+        "Johnny Depp"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mov-045",
+      "q": "Which Stephen King novel was adapted into a 1976 film about a telekinetic high school prom queen?",
+      "choices": [
+        "Misery",
+        "It",
+        "Carrie",
+        "The Shining"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mov-046",
+      "q": "What is the oldest Disney film?",
+      "choices": [
+        "Pinocchio",
+        "Snow White and the Seven Dwarfs",
+        "Dumbo",
+        "Fantasia"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mov-047",
+      "q": "Who wrote the Harry Potter book series?",
+      "choices": [
+        "Stephenie Meyer",
+        "J.K. Rowling",
+        "Suzanne Collins",
+        "Rick Riordan"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mov-048",
+      "q": "Which actor plays the role of the main antagonist in the 2011 movie \"Tower Heist?\"",
+      "choices": [
+        "Eddie Murphy",
+        "Alan Alda",
+        "Alec Baldwin",
+        "Kevin Nealon"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mov-049",
+      "q": "Which Disney musical film features the song Let It Go?",
+      "choices": [
+        "Tangled",
+        "Moana",
+        "Frozen",
+        "Encanto"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mov-050",
+      "q": "At the end of the 2001 film \"Rat Race\", whose concert do the contestants crash?",
+      "choices": [
+        "Bowling for Soup",
+        "Smash Mouth",
+        "Sum 41",
+        "Linkin Park"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mov-051",
+      "q": "Who is the plumber mascot of Nintendo?",
+      "choices": [
+        "Luigi",
+        "Mario",
+        "Toad",
+        "Yoshi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mov-052",
+      "q": "Which of the following movies was not based on a novel by Stephen King?",
+      "choices": [
+        "The Thing",
+        "Carrie",
+        "Misery",
+        "The Green Mile"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mov-053",
+      "q": "Which block-building video game lets players mine resources and craft tools?",
+      "choices": [
+        "Fortnite",
+        "Terraria",
+        "Roblox",
+        "Minecraft"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mov-054",
+      "q": "7-Eleven stores were temporarily converted into Kwik E-marts to promote the release of what movie?",
+      "choices": [
+        "Spider-Man 3",
+        "The Simpsons Movie",
+        "Shrek the Third",
+        "Ratatouille"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mov-055",
+      "q": "Which app, owned by ByteDance, is known for short vertical videos?",
+      "choices": [
+        "TikTok",
+        "Snapchat",
+        "Pinterest",
+        "Instagram"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mov-056",
+      "q": "Who starred as Bruce Wayne and Batman in Tim Burton's 1989 movie \"Batman\"?",
+      "choices": [
+        "Michael Keaton",
+        "George Clooney",
+        "Val Kilmer",
+        "Adam West"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mov-057",
+      "q": "Pikachu is an Electric-type Pokemon. What type is it?",
+      "choices": [
+        "Fire",
+        "Water",
+        "Electric",
+        "Grass"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mov-058",
+      "q": "Which of the following actors does not play a role in the movie \"The Usual Suspects?\"",
+      "choices": [
+        "Kevin Spacey",
+        "Benicio Del Toro",
+        "Gabriel Byrne",
+        "Steve Buscemi"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mov-059",
+      "q": "Which wizard guides the Fellowship in The Lord of the Rings?",
+      "choices": [
+        "Saruman",
+        "Elrond",
+        "Gandalf",
+        "Aragorn"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mov-060",
+      "q": "What was the first superhero film James Gunn was involved with?",
+      "choices": [
+        "Super",
+        "Guardians of the Galaxy",
+        "The Specials",
+        "Brightburn"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mov-061",
+      "q": "Which company created the video game mascot Sonic the Hedgehog?",
+      "choices": [
+        "Sega",
+        "Nintendo",
+        "Atari",
+        "Sony"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mov-062",
+      "q": "In the Mad Max franchise, what type of car is the Pursuit Special driven by Max?",
+      "choices": [
+        "Holden Monaro",
+        "Chrysler Valiant Charger",
+        "Pontiac Firebird",
+        "Ford Falcon"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mov-063",
+      "q": "Which novel by J.D. Salinger follows the teenager Holden Caulfield?",
+      "choices": [
+        "Of Mice and Men",
+        "The Great Gatsby",
+        "To Kill a Mockingbird",
+        "The Catcher in the Rye"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mov-064",
+      "q": "Which James Bond film had the theme song written and performed by English singer-songwriter Adele?",
+      "choices": [
+        "Casino Royale",
+        "Skyfall",
+        "Quantum Solace",
+        "Spectre"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mov-065",
+      "q": "Lara Croft is the heroine of which video game series?",
+      "choices": [
+        "Metroid",
+        "Tomb Raider",
+        "Resident Evil",
+        "Hitman"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mov-066",
+      "q": "What is the make and model of the tour vehicles in \"Jurassic Park\" (1993)?",
+      "choices": [
+        "1992 Toyota Land Cruiser",
+        "1992 Jeep Wrangler YJ Sahar",
+        "1992 Ford Explorer XLT",
+        "Mercedes M-Class"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mov-067",
+      "q": "Which grunge band released the album Nevermind in 1991?",
+      "choices": [
+        "Pearl Jam",
+        "Soundgarden",
+        "Stone Temple Pilots",
+        "Nirvana"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mov-068",
+      "q": "What is the name of the foley artist who designed the famous sounds of Star Wars, including Chewbacca's roar and R2-D2's beeps and whistles?",
+      "choices": [
+        "Ken Burns",
+        "Ralph McQuarrie",
+        "Ben Burtt",
+        "Miranda Keyes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mov-069",
+      "q": "Who is Mario's younger brother in the Nintendo franchise?",
+      "choices": [
+        "Wario",
+        "Waluigi",
+        "Luigi",
+        "Toad"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mov-070",
+      "q": "Which of these Disney classics was released in 1970?",
+      "choices": [
+        "The Aristocats",
+        "One Hundred and One Dalmatians",
+        "The Fox and the Hound",
+        "The Little Mermaid"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mov-071",
+      "q": "Which studio developed the Halo video game series?",
+      "choices": [
+        "Epic Games",
+        "Bungie",
+        "Valve",
+        "Naughty Dog"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mov-072",
+      "q": "According to \"Star Wars\" lore, which planet does Obi-Wan Kenobi come from?",
+      "choices": [
+        "Stewjon",
+        "Alderaan",
+        "Tatooine",
+        "Naboo"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mov-073",
+      "q": "Which animated sitcom follows the Homer, Marge, Bart, Lisa, and Maggie family?",
+      "choices": [
+        "The Simpsons",
+        "Family Guy",
+        "King of the Hill",
+        "Bob's Burgers"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mov-074",
+      "q": "Which of the following films was directed by Ivan Reitman, written by Gary Ross, featured Kevin Kline, and was released in 1993?",
+      "choices": [
+        "Dave",
+        "John",
+        "Will",
+        "Carl"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mov-075",
+      "q": "What is the name of Harry Potter's snowy owl?",
+      "choices": [
+        "Hedwig",
+        "Errol",
+        "Pigwidgeon",
+        "Crookshanks"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mov-076",
+      "q": "Which of the following is not the name of a \"Bond Girl\"?",
+      "choices": [
+        "Vanessa Kensington",
+        "Pam Bouvier",
+        "Mary Goodnight",
+        "Wai Lin"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mov-077",
+      "q": "Which DC hero is known as the Man of Steel?",
+      "choices": [
+        "Batman",
+        "Superman",
+        "Green Lantern",
+        "The Flash"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mov-078",
+      "q": "Which Marvel superhero did Chris Evans play prior to his role as Captain America?",
+      "choices": [
+        "Cyclops",
+        "Iceman",
+        "Daredevil",
+        "Human Torch"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mov-079",
+      "q": "Which Pixar film follows a trash-compacting robot on an abandoned Earth?",
+      "choices": [
+        "Up",
+        "Cars",
+        "WALL-E",
+        "Inside Out"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mov-080",
+      "q": "In the 1999 movie Fight Club, which of these is not a rule of the \"fight club\"?",
+      "choices": [
+        "You do not talk about FIGHT CLUB",
+        "Only two guys to a fight",
+        "Always wear a shirt",
+        "Fights will go on as long as they have to"
+      ],
+      "correct": 2
+    }
+  ]
+}

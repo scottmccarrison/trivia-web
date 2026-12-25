@@ -1,0 +1,853 @@
+{
+  "id": "cartoons",
+  "name": "Cartoons",
+  "questions": [
+    {
+      "id": "car-001",
+      "q": "Before becoming the Autobot leader, Optimus Prime was known by what name on Cybertron?",
+      "choices": [
+        "Long Haul",
+        "Orion Pax",
+        "P-138",
+        "Teletran-1"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "car-002",
+      "q": "In the 1993 Disney animated series \"Bonkers\", what is the name of Bonker's second partner?",
+      "choices": [
+        "Miranda Wright",
+        "Dick Tracy",
+        "Eddie Valiant",
+        "Dr. Ludwig von Drake"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "car-003",
+      "q": "In \"SpongeBob SquarePants\", what is the name of Sandy Cheek's place of residence?",
+      "choices": [
+        "\"The Dome\"",
+        "Sandy's Bubble",
+        "Sandy's Treedome",
+        "Auquatic Reseach Centre"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "car-004",
+      "q": "Which of the following films was Don Bluth both the writer, director, and producer for?",
+      "choices": [
+        "Titan A.E.",
+        "Anastasia",
+        "All Dogs Go To Heaven",
+        "The Land Before Time"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "car-005",
+      "q": "Which episode from The Amazing World Of Gumball won the Childrens Choice Award at the British Animation Awards in 2016?",
+      "choices": [
+        "The Limit",
+        "The Kids",
+        "The Gripes",
+        "The Shell"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "car-006",
+      "q": "Which one of these cartoon characters is NOT voiced by Rob Paulsen?",
+      "choices": [
+        "Max Tennyson (Ben 10)",
+        "Carl Wheezer (Jimmy Neutron)",
+        "Yakko Warner (Animaniacs)",
+        "The Mask (The Mask, TV Series)"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "car-007",
+      "q": "What is Scooby Doo's full name?",
+      "choices": [
+        "Scooter Doo",
+        "Scoobert Doo",
+        "Scooby Dooby Doo",
+        "Scoobity Doo"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "car-008",
+      "q": "In \"Rick and Morty\", from which dimension do Rick and Morty originate from?",
+      "choices": [
+        "C-137",
+        "J1977",
+        "C-136",
+        "C500-a"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "car-009",
+      "q": "When did the last episode of \"Futurama\" air before returning in 2023?",
+      "choices": [
+        "December 25, 2010",
+        "March 28, 1999",
+        "November 4, 2021",
+        "September 4, 2013"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "car-010",
+      "q": "Butters Stotch, Pip Pirrup, and Wendy Testaburger are all characters in which long running animated TV series?",
+      "choices": [
+        "South Park",
+        "The Simpsons",
+        "Family Guy",
+        "Bob's Burgers"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "car-011",
+      "q": "What animated internet character is known to answer emails with his boxing gloves?",
+      "choices": [
+        "Strong Sad",
+        "Strong Mad",
+        "Strong Glad",
+        "Strong Bad"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "car-012",
+      "q": "In The Simpsons, which war did Seymour Skinner serve in the USA Army as a Green Beret?",
+      "choices": [
+        "World War 2",
+        "World War 1",
+        "Vietnam War",
+        "Cold War"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "car-013",
+      "q": "What was the name of the sea witch in the 1989 Disney film \"The Little Mermaid\"?",
+      "choices": [
+        "Madam Mim",
+        "Maleficent",
+        "Lady Tremaine",
+        "Ursula"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "car-014",
+      "q": "Townsend Coleman provided the voice for which turtle in the original 1987 series of \"Teenage Mutant Ninja Turtles\"?",
+      "choices": [
+        "Michelangelo",
+        "Leonardo",
+        "Donatello",
+        "Raphael"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "car-015",
+      "q": "Who is Winnie the Pooh's gloomy donkey friend?",
+      "choices": [
+        "Piglet",
+        "Eeyore",
+        "Tigger",
+        "Kanga"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "car-016",
+      "q": "In \"Gravity Falls\", how much does Waddles weigh when Mable wins him in \"The Time Traveler's Pig\"?",
+      "choices": [
+        "20 pounds",
+        "10 pounds",
+        "30 pounds",
+        "15 pounds"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "car-017",
+      "q": "What is Everest's favorite food in the Nickelodeon/Nick Jr. series \"PAW Patrol\"?",
+      "choices": [
+        "Chicken",
+        "Liver",
+        "Steak",
+        "Caribou"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "car-018",
+      "q": "In the TV show \"Rick and Morty\", Rick uses the catchphrase \"Wubba Lubba Dub Dub\", which means what in Birdperson?",
+      "choices": [
+        "I pray that my life ends soon.",
+        "Lets get this party started!",
+        "I am suffering, please help me.",
+        "I am in great pain, please help me."
+      ],
+      "correct": 3
+    },
+    {
+      "id": "car-019",
+      "q": "In \"Gravity Falls\", what does Quentin Trembley do when he is driven out from the White House?",
+      "choices": [
+        "Eat a salamander and jump out the window.",
+        "Leave in peace.",
+        "Jump out the window.",
+        "Release 1,000 captive salamanders into the white house."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "car-020",
+      "q": "The stop motion comedy show \"Robot Chicken\" was created by which of the following?",
+      "choices": [
+        "Seth MacFarlane",
+        "Seth Green",
+        "Seth Rogen",
+        "Seth Rollins"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "car-021",
+      "q": "Which of these is NOT a Disney cartoon character?",
+      "choices": [
+        "Donald Duck",
+        "Daisy Duck",
+        "Daffy Duck",
+        "Scrooge McDuck"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "car-022",
+      "q": "Adam West was the mayor of which cartoon town?",
+      "choices": [
+        "Springfield",
+        "South Park",
+        "Quahog",
+        "Langley Falls"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "car-023",
+      "q": "What is the standard frame rate for animation?",
+      "choices": [
+        "12 FPS",
+        "30 FPS",
+        "60 FPS",
+        "24 FPS"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "car-024",
+      "q": "Which of these is NOT a catchphrase used by Rick Sanchez in the TV show \"Rick and Morty\"?",
+      "choices": [
+        "Hit the sack, Jack!",
+        "Slam dunk, nothing but net!",
+        "Rikki-Tikki-Tavi, biatch!",
+        "Wubba-lubba-dub-dub!"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "car-025",
+      "q": "Which of these is not a real character in the cartoon series My Little Pony: Friendship is Magic?",
+      "choices": [
+        "Pinkie Pie",
+        "Maud Pie",
+        "Rainbow Dash",
+        "Rose Marene"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "car-026",
+      "q": "What ability does Princess Sofia the First have from her amulet that allows her to breathe underwater?",
+      "choices": [
+        "Artificial Gills",
+        "Mermaid Transformation",
+        "Bubble Head",
+        "Bubble Shield"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "car-027",
+      "q": "Which of these cartoons had a character named Heinz Doofenshmirtz?",
+      "choices": [
+        "Ren & Stimpy",
+        "Ben 10",
+        "Phineas & Ferb",
+        "Batman: The Animated Series"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "car-028",
+      "q": "What is the name of the city that The Flintstones is based in?",
+      "choices": [
+        "Stoneville",
+        "Bedrock",
+        "Rockhampton",
+        "Boulder City"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "car-029",
+      "q": "The character White Diamond from Steven Universe, is voiced by who?",
+      "choices": [
+        "Ellen McLain",
+        "Aly Michalka",
+        "Christine Ebersole",
+        "Rihanna"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "car-030",
+      "q": "In what year did the anime adaptation of \"March Comes In Like A Lion\" air?",
+      "choices": [
+        "2017",
+        "2018",
+        "2016",
+        "2015"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "car-031",
+      "q": "Who is the \"dumb blonde\" character in Nickelodeon's \"The Loud House\"?",
+      "choices": [
+        "Leni",
+        "Luan",
+        "Luna",
+        "Lincoln"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "car-032",
+      "q": "Who voices for Ruby in the animated series RWBY?",
+      "choices": [
+        "Tara Strong",
+        "Lindsay Jones",
+        "Jessica Nigri",
+        "Hayden Panettiere"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "car-033",
+      "q": "What was the first Disney movie to use CGI?",
+      "choices": [
+        "Tron",
+        "Toy Story",
+        "The Black Cauldron",
+        "Fantasia"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "car-034",
+      "q": "The song 'Little April Shower' features in which Disney cartoon film?",
+      "choices": [
+        "Bambi",
+        "Cinderella",
+        "Pinocchio",
+        "The Jungle Book"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "car-035",
+      "q": "Who created \"RWBY\"?",
+      "choices": [
+        "Miles Luna",
+        "Kerry Shawcross",
+        "Monty Oum",
+        "Shane Newville"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "car-036",
+      "q": "What is the cartoon character, Andy Capp, known as in Germany?",
+      "choices": [
+        "Willi Wakker",
+        "Dick Tingeler",
+        "Helmut Schmacker",
+        "Rod Tapper"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "car-037",
+      "q": "In the 1968 Cartoon Show \"Wacky Races\" what was the name of cavemen duo who rode in The Boulder Mobile?",
+      "choices": [
+        "The Slate Brothers",
+        "The Rock Brothers",
+        "The Stone Brothers",
+        "The Slag Brothers"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "car-038",
+      "q": "What type of animal is Disney's Bambi?",
+      "choices": [
+        "Elephant",
+        "Wolf",
+        "Deer",
+        "Mouse"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "car-039",
+      "q": "Which singer provided the voice of Metroid's Mother Brain in the animated series \"Captain N: The Game Master\"?",
+      "choices": [
+        "Freddie Mercury",
+        "Janet Jackson",
+        "Levi Stubbs",
+        "Joan Jett"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "car-040",
+      "q": "What town was \"Springfield\" from \"The Simpsons\" originally named after?",
+      "choices": [
+        "Springfield, Missouri",
+        "Springfield, Oregon",
+        "Springfield, Illinois",
+        "Springfield, Massachusetts"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "car-041",
+      "q": "Bugs Bunny, Tony the Tiger, and other bipedal animal characters are known as what type of character?",
+      "choices": [
+        "Anthropolegic",
+        "Anthrologic",
+        "Anthrogenetic",
+        "Anthropomorphic"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "car-042",
+      "q": "Who voiced the Genie in Disney's \"Aladdin\"?",
+      "choices": [
+        "Billy Crystal",
+        "Robin Williams",
+        "Adam Sandler",
+        "Jim Carrey"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "car-043",
+      "q": "What is Scooby-Doo's real name?",
+      "choices": [
+        "Scooter",
+        "Scrappy",
+        "Shooby",
+        "Scoobert"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "car-044",
+      "q": "Which Teenage Mutant Ninja Turtle traditionally wears an orange bandana?",
+      "choices": [
+        "Michelangelo",
+        "Leonardo",
+        "Donatello",
+        "Raphael"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "car-045",
+      "q": "Which Sanrio character was introduced in 1996?",
+      "choices": [
+        "My Melody",
+        "Pompompurin",
+        "Badtz-Maru",
+        "Kerropi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "car-046",
+      "q": "In \"Avatar: The Last Airbender\", which element does Aang begin to learn after being defrosted?",
+      "choices": [
+        "Air",
+        "Earth",
+        "Fire",
+        "Water"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "car-047",
+      "q": "What is the name of Ruby Rose's weapon from RWBY?",
+      "choices": [
+        "Thorned Rosebud",
+        "Crescent Rose",
+        "Magnhild",
+        "Crooked Scythe"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "car-048",
+      "q": "What year was the Disney film \"A Goofy Movie\" released?",
+      "choices": [
+        "1999",
+        "2001",
+        "1997",
+        "1995"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "car-049",
+      "q": "In the \"Star Wars\" universe, what species is Grand Admiral Thrawn?",
+      "choices": [
+        "Gungans",
+        "Chiss",
+        "Pantorans",
+        "Twi'lek"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "car-050",
+      "q": "What was the name of Jonny's pet dog in The Adventures of Jonny Quest?",
+      "choices": [
+        "Lucky",
+        "Rocky",
+        "Bandit",
+        "Max"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "car-051",
+      "q": "Which 'Family Guy' character got his own spin-off show in 2009?",
+      "choices": [
+        "Cleveland Brown",
+        "Glenn Quagmire",
+        "Joe Swanson",
+        "The Greased-up Deaf Guy"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "car-052",
+      "q": "In the animated series RWBY, what is the name of the weapon used by Weiss Schnee?",
+      "choices": [
+        "Gambol Shroud",
+        "Myrtenaster",
+        "Crescent Rose",
+        "Ember Celica"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "car-053",
+      "q": "Which of the following is not a Flintstones character?",
+      "choices": [
+        "Rockhead Slate",
+        "The Great Gazoo",
+        "Lord Rockingham IX",
+        "Barney Rubble"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "car-054",
+      "q": "Who played Stan's dog in the South Park episode \"Big Gay Al's Big Gay Boat Ride\"?",
+      "choices": [
+        "Jay Leno",
+        "George Clooney",
+        "Matt Stone",
+        "Robert Smith"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "car-055",
+      "q": "What was the number on Gerald's shirt in \"Hey Arnold!\"?",
+      "choices": [
+        "33",
+        "88",
+        "38",
+        "83"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "car-056",
+      "q": "Who is the only voice actor to have a speaking part in all of the Disney Pixar feature films?",
+      "choices": [
+        "John Ratzenberger",
+        "Tom Hanks",
+        "Dave Foley",
+        "Geoffrey Rush"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "car-057",
+      "q": "In the 1969 Cartoon show \"Dastardly and Muttley in Their Flying Machines\", which were NOT one of the lyrics in the opening theme?",
+      "choices": [
+        "Nab him",
+        "Jab him",
+        "Stab him",
+        "Tab him"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "car-058",
+      "q": "What is lost in Hawaiian and is also the name of a little girl in a 2002 film which features a alien named \"Stitch\"?",
+      "choices": [
+        "Lolo",
+        "Lucy",
+        "Lilo",
+        "Lulu"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "car-059",
+      "q": "Which of these cartoon girlfriends of popular characters first appeared before their boyfriends?",
+      "choices": [
+        "Olive Oyl",
+        "Minnie Mouse",
+        "Lola Bunny",
+        "Daisy Duck"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "car-060",
+      "q": "What is the name of the Alligator that The Simpsons \"killed\" in the episode \"Kill The Alligator and Run\"?",
+      "choices": [
+        "Captain Jake",
+        "Captain Jack",
+        "Captain Hector",
+        "Captain Flynn"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "car-061",
+      "q": "In the show \"Steven Universe\", who are the main two employees of The Big Donut?",
+      "choices": [
+        "Sadie and Lars",
+        "Steven and James",
+        "Erik and Julie",
+        "Bob and May"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "car-062",
+      "q": "Who voiced Finn in Adventure Time?",
+      "choices": [
+        "Nolan North",
+        "John DiMaggio",
+        "Tom Kenny",
+        "Jeremy Shada"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "car-063",
+      "q": "Which cartoon family lives in 31 Spooner Street, Quahog, Rhode Island USA?",
+      "choices": [
+        "The Simpsons",
+        "The Jetsons",
+        "The Hills",
+        "The Griffins"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "car-064",
+      "q": "Which city did Anger berate for ruining pizza in \"Inside Out\"?",
+      "choices": [
+        "Minnesota",
+        "San Francisco",
+        "Washington",
+        "California"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "car-065",
+      "q": "Who was the villain of ''The Lion King''?",
+      "choices": [
+        "Fred",
+        "Jafar",
+        "Vada",
+        "Scar"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "car-066",
+      "q": "Which \"Toy Story\" character was voiced by Don Rickles?",
+      "choices": [
+        "Mr. Potato Head",
+        "Slinky Dog",
+        "Hamm",
+        "Rex"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "car-067",
+      "q": "Which of the following did not feature in the cartoon 'Wacky Races'?",
+      "choices": [
+        "The Dragon Wagon",
+        "The Bouldermobile",
+        "The Crimson Haybailer",
+        "The Compact Pussycat"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "car-068",
+      "q": "What is the name of the creatures that the protagonists of the webshow RWBY fight against?",
+      "choices": [
+        "Reavers",
+        "Grimm",
+        "Heartless",
+        "Dark Ones"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "car-069",
+      "q": "What was Maggie Simpson's first canonical word, not including the Tracey Ullman shorts?",
+      "choices": [
+        "Sequel?",
+        "Ja!",
+        "Daddy.",
+        "Rusty!"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "car-070",
+      "q": "Which Hanna-Barbera cartoon character travelled with a canine companion named Beegle Beagle?",
+      "choices": [
+        "Boss Gator",
+        "Wally Gator",
+        "Yogi Bear",
+        "Grape Ape"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "car-071",
+      "q": "In \"Gravity Falls\", the character Bill Cipher remarks that \"the universe is what?\"",
+      "choices": [
+        "A hologram",
+        "An illusion",
+        "A simulation",
+        "Corrupting"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "car-072",
+      "q": "In \"The Simpsons\", where did Homer and Marge first meet?",
+      "choices": [
+        "At High School",
+        "At Church",
+        "At Summer Camp",
+        "At 742 Evergreen Terrace"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "car-073",
+      "q": "Who created the Cartoon Network series \"Adventure Time\"?",
+      "choices": [
+        "J. G. Quintel",
+        "Ben Bocquelet",
+        "Rebecca Sugar",
+        "Pendleton Ward"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "car-074",
+      "q": "How many episodes were in season five of Samurai Jack?",
+      "choices": [
+        "12",
+        "10",
+        "11",
+        "13"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "car-075",
+      "q": "In \"My Little Pony: Friendship is Magic\", which of these ponies represents the quality of honesty?",
+      "choices": [
+        "Twilight Sparkle",
+        "Applejack",
+        "Pinkie Pie",
+        "Rarity"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "car-076",
+      "q": "In My Little Pony, what is the name of Applejack's younger sister?",
+      "choices": [
+        "Red Delicious",
+        "Apple Bloom",
+        "Apple Sweets",
+        "Apple Fritter"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "car-077",
+      "q": "Which of these characters live in a pineapple under the sea in the cartoon \"SpongeBob SquarePants\".",
+      "choices": [
+        "Patrick Star",
+        "Squidward Tentacles",
+        "SpongeBob SquarePants",
+        "Mr. Krabs"
+      ],
+      "correct": 2
+    }
+  ]
+}

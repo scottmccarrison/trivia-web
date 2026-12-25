@@ -1,0 +1,173 @@
+{
+  "id": "philosophy",
+  "name": "Philosophy",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:59:09.830Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "Who wrote \"The Republic\" and taught Aristotle?",
+      "choices": [
+        "Socrates",
+        "Diogenes",
+        "Aristotle",
+        "Plato"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Who was the teacher of Plato?",
+      "choices": [
+        "Epicurus",
+        "Aristotle",
+        "Heraclitus",
+        "Socrates"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Who tutored Alexander the Great?",
+      "choices": [
+        "Plato",
+        "Socrates",
+        "Aristotle",
+        "Xenophon"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Which philosopher wrote \"Thus Spoke Zarathustra\"?",
+      "choices": [
+        "Soren Kierkegaard",
+        "Immanuel Kant",
+        "Arthur Schopenhauer",
+        "Friedrich Nietzsche"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Who wrote \"Meditations\" while Roman emperor?",
+      "choices": [
+        "Marcus Aurelius",
+        "Pliny",
+        "Epictetus",
+        "Seneca"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Which philosopher is known for \"I think, therefore I am\"?",
+      "choices": [
+        "Baruch Spinoza",
+        "David Hume",
+        "John Locke",
+        "Rene Descartes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Who wrote \"Critique of Pure Reason\"?",
+      "choices": [
+        "Immanuel Kant",
+        "Thomas Hobbes",
+        "Georg Hegel",
+        "John Stuart Mill"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Which philosopher proposed the categorical imperative?",
+      "choices": [
+        "Aristotle",
+        "Jeremy Bentham",
+        "Immanuel Kant",
+        "John Stuart Mill"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Who wrote \"Leviathan\" about the social contract and sovereign power?",
+      "choices": [
+        "Montesquieu",
+        "John Locke",
+        "Jean-Jacques Rousseau",
+        "Thomas Hobbes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Which philosopher wrote \"On Liberty\"?",
+      "choices": [
+        "John Locke",
+        "Karl Marx",
+        "John Stuart Mill",
+        "Adam Smith"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Who wrote \"The Prince\" about political power?",
+      "choices": [
+        "Erasmus",
+        "Thomas More",
+        "Francis Bacon",
+        "Niccolo Machiavelli"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Which ancient philosopher founded the Lyceum?",
+      "choices": [
+        "Plato",
+        "Aristotle",
+        "Socrates",
+        "Zeno"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Who is associated with the method of systematic doubt?",
+      "choices": [
+        "John Locke",
+        "Immanuel Kant",
+        "David Hume",
+        "Rene Descartes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Which philosopher wrote \"Being and Time\"?",
+      "choices": [
+        "Martin Heidegger",
+        "Jean-Paul Sartre",
+        "Simone de Beauvoir",
+        "Albert Camus"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Who wrote \"A Treatise of Human Nature\"?",
+      "choices": [
+        "George Berkeley",
+        "David Hume",
+        "Francis Bacon",
+        "John Locke"
+      ],
+      "correct": 1
+    }
+  ]
+}

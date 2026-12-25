@@ -1,0 +1,173 @@
+{
+  "id": "war-of-1812",
+  "name": "War of 1812",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:58:08.060Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "In what year did the War of 1812 begin?",
+      "choices": [
+        "1815",
+        "1812",
+        "1810",
+        "1809"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Which U.S. national anthem was written during the War of 1812?",
+      "choices": [
+        "My Country, 'Tis of Thee",
+        "The Star-Spangled Banner",
+        "Yankee Doodle",
+        "America the Beautiful"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Who wrote \"The Star-Spangled Banner\" after the attack on Fort McHenry?",
+      "choices": [
+        "John Adams",
+        "Francis Scott Key",
+        "Oliver Hazard Perry",
+        "Dolley Madison"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What British force did to Washington, D.C. in 1814?",
+      "choices": [
+        "Burned public buildings",
+        "Destroyed Fort McHenry",
+        "Blocked the Mississippi",
+        "Sacked New York"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Which 1815 battle made Andrew Jackson a national hero?",
+      "choices": [
+        "Battle of Baltimore",
+        "Battle of New Orleans",
+        "Battle of Lake Erie",
+        "Battle of York"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Which president was in office when the War of 1812 began?",
+      "choices": [
+        "James Monroe",
+        "John Adams",
+        "Thomas Jefferson",
+        "James Madison"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What 1814 treaty ended the War of 1812?",
+      "choices": [
+        "Treaty of Paris",
+        "Treaty of Versailles",
+        "Jay Treaty",
+        "Treaty of Ghent"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Which Great Lakes naval victory gave the U.S. control of Lake Erie?",
+      "choices": [
+        "Battle of New Orleans",
+        "Battle of Lake Erie",
+        "Battle of Plattsburgh",
+        "Battle of York"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What nickname was given to the U.S. frigate Constitution after its victories?",
+      "choices": [
+        "The Wasp",
+        "The Flying Cloud",
+        "Old Ironsides",
+        "The Eagle"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Which country was a British ally of Native American forces in the Northwest?",
+      "choices": [
+        "Spanish Florida",
+        "Tecumseh's confederacy",
+        "The Sioux Nation only",
+        "French Canada"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What city did U.S. forces capture and burn in 1813 in Canada?",
+      "choices": [
+        "Quebec City",
+        "Halifax",
+        "Montreal",
+        "York (Toronto)"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Who was the U.S. naval hero known for \"We have met the enemy and they are ours\"?",
+      "choices": [
+        "David Farragut",
+        "Stephen Decatur",
+        "Oliver Hazard Perry",
+        "John Paul Jones"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What was the U.S. declaration that preceded the War of 1812?",
+      "choices": [
+        "War declaration of 1812",
+        "Embargo Act",
+        "Non-Intercourse Act",
+        "Macon's Bill No. 2"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Which city successfully defended Fort McHenry in September 1814?",
+      "choices": [
+        "Boston",
+        "Baltimore",
+        "New Orleans",
+        "Philadelphia"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What practice by Britain angered Americans before the War of 1812?",
+      "choices": [
+        "Tea duties",
+        "Stamp taxes",
+        "Impressment of sailors",
+        "Blockade of France only"
+      ],
+      "correct": 2
+    }
+  ]
+}

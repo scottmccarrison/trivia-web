@@ -1,0 +1,281 @@
+{
+  "id": "photography",
+  "name": "Photography",
+  "questions": [
+    {
+      "id": "pho-001",
+      "q": "What does ISO control in a camera?",
+      "choices": [
+        "Sensitivity to light",
+        "Color temperature only",
+        "Focus distance",
+        "Battery life"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pho-002",
+      "q": "Which camera part controls how much light hits the sensor?",
+      "choices": [
+        "The strap",
+        "Aperture (and shutter / ISO system)",
+        "The tripod head",
+        "The lens hood"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pho-003",
+      "q": "What is a wide aperture number like f/1.8 associated with?",
+      "choices": [
+        "Less light always",
+        "Only black and white",
+        "More light and shallower depth of field",
+        "Longer exposure only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pho-004",
+      "q": "Which process develops film images in a darkroom?",
+      "choices": [
+        "Laser printing",
+        "Inkjet spray",
+        "Thermal fax",
+        "Chemical development of light-sensitive emulsion"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pho-005",
+      "q": "What is the rule of thirds in photography?",
+      "choices": [
+        "Composing with a 3x3 grid for balanced framing",
+        "Using three cameras",
+        "Shooting only at f/3",
+        "Three-minute exposures"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pho-006",
+      "q": "What does shutter speed control?",
+      "choices": [
+        "The brand of camera",
+        "How long the sensor is exposed to light",
+        "The megapixel count",
+        "The zoom brand"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pho-007",
+      "q": "Which photographer is famous for black-and-white landscape work of the American West?",
+      "choices": [
+        "Annie Leibovitz",
+        "Dorothea Lange",
+        "Ansel Adams",
+        "Richard Avedon"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pho-008",
+      "q": "What is bokeh?",
+      "choices": [
+        "A camera strap",
+        "A filter type",
+        "A studio light",
+        "The aesthetic quality of out-of-focus blur"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pho-009",
+      "q": "Which type of lens is typically used for portraits to flatter features?",
+      "choices": [
+        "Medium telephoto (e.g. 85mm)",
+        "Ultra fisheye only",
+        "Tilt-shift only",
+        "Pinhole"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pho-010",
+      "q": "What is white balance?",
+      "choices": [
+        "Exposure compensation only",
+        "Adjusting color so whites look white under the light",
+        "A type of flash",
+        "A lens cap"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pho-011",
+      "q": "What is a RAW photo file?",
+      "choices": [
+        "A printed photo",
+        "A compressed JPEG only",
+        "Unprocessed sensor data with more edit latitude",
+        "A scanned negative only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pho-012",
+      "q": "Which composition technique uses lines to lead the eye?",
+      "choices": [
+        "Double exposure only",
+        "Clipping",
+        "Bracketing",
+        "Leading lines"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pho-013",
+      "q": "What does a polarizing filter help reduce?",
+      "choices": [
+        "Glare and reflections",
+        "Megapixels",
+        "ISO noise only",
+        "Battery drain"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pho-014",
+      "q": "What is a golden hour in photography?",
+      "choices": [
+        "Noon harsh light",
+        "Soft warm light near sunrise or sunset",
+        "Midnight blue hour only",
+        "Studio strobe only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pho-015",
+      "q": "Which photographer is known for powerful Great Depression documentary images?",
+      "choices": [
+        "Annie Leibovitz",
+        "Helmut Newton",
+        "Dorothea Lange",
+        "Sebastião Salgado"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pho-016",
+      "q": "What is depth of field?",
+      "choices": [
+        "The color gamut",
+        "The battery depth",
+        "A camera case",
+        "The range of distance that appears acceptably sharp"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pho-017",
+      "q": "What is a tripod used for?",
+      "choices": [
+        "Stabilizing the camera for sharp long exposures",
+        "Printing photos",
+        "Developing film",
+        "Changing lenses only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pho-018",
+      "q": "Which exposure mode lets you set aperture while the camera sets shutter?",
+      "choices": [
+        "Manual focus only",
+        "Aperture priority",
+        "Scene auto only",
+        "Movie mode"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pho-019",
+      "q": "What is a stop in exposure terms?",
+      "choices": [
+        "A camera brand",
+        "A trip hazard",
+        "A doubling or halving of light",
+        "A type of flash"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pho-020",
+      "q": "What is chromatic aberration?",
+      "choices": [
+        "A darkroom chemical",
+        "A type of memory card",
+        "A lens flare only",
+        "Color fringing from imperfect light refraction"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pho-021",
+      "q": "Which format is common for motion pictures in cinema cameras?",
+      "choices": [
+        "Digital cinema / film formats like 35mm historically",
+        "Only instant film",
+        "Only polaroid",
+        "Only 8mm consumer"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pho-022",
+      "q": "What is long-exposure photography used for?",
+      "choices": [
+        "Only sports freezes",
+        "Light trails, smooth water, low-light scenes",
+        "Only macro bugs",
+        "Only studio portraits"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pho-023",
+      "q": "What does megapixel describe?",
+      "choices": [
+        "Battery mAh",
+        "Lens focal length",
+        "Approximately one million pixels in the image",
+        "ISO rating"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pho-024",
+      "q": "Which style uses bold lighting and contrast in black and white?",
+      "choices": [
+        "Only fisheye",
+        "Only panorama",
+        "Only drone",
+        "Low-key / high-contrast portraiture"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pho-025",
+      "q": "What is a memory card used for?",
+      "choices": [
+        "Storing captured digital photos",
+        "Printing film",
+        "Changing aperture",
+        "Focusing the lens"
+      ],
+      "correct": 0
+    }
+  ]
+}

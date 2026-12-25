@@ -1,0 +1,446 @@
+{
+  "id": "medicine",
+  "name": "Medicine",
+  "questions": [
+    {
+      "id": "med-001",
+      "q": "Who discovered penicillin in 1928?",
+      "choices": [
+        "Joseph Lister",
+        "Alexander Fleming",
+        "Robert Koch",
+        "Louis Pasteur"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "med-002",
+      "q": "What imaging technique uses X-rays to create cross-sectional body images?",
+      "choices": [
+        "PET scan",
+        "Ultrasound",
+        "CT scan",
+        "MRI only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "med-003",
+      "q": "What vaccine did Jonas Salk develop?",
+      "choices": [
+        "MMR",
+        "Flu vaccine",
+        "Polio vaccine",
+        "Smallpox vaccine"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "med-004",
+      "q": "What organ is transplanted in a kidney transplant?",
+      "choices": [
+        "Lung",
+        "Liver",
+        "Heart",
+        "Kidney"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "med-005",
+      "q": "What disease did Edward Jenner help prevent with vaccination?",
+      "choices": [
+        "Measles",
+        "Smallpox",
+        "Tuberculosis",
+        "Polio"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "med-006",
+      "q": "What condition is characterized by high blood sugar?",
+      "choices": [
+        "Asthma",
+        "Anemia",
+        "Hypertension",
+        "Diabetes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "med-007",
+      "q": "What medical specialty focuses on the heart?",
+      "choices": [
+        "Neurology",
+        "Cardiology",
+        "Dermatology",
+        "Oncology"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "med-008",
+      "q": "What infection-fighting proteins does the immune system produce?",
+      "choices": [
+        "Hormones",
+        "Enzymes",
+        "Antigens only",
+        "Antibodies"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "med-009",
+      "q": "What 1953 discovery revealed DNA's structure?",
+      "choices": [
+        "Double helix",
+        "RNA chain",
+        "Single helix",
+        "Triple helix"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "med-010",
+      "q": "What procedure uses sound waves to image the body?",
+      "choices": [
+        "X-ray",
+        "Ultrasound",
+        "CT scan",
+        "MRI"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "med-011",
+      "q": "What was the first successful organ transplant in a human in modern medicine?",
+      "choices": [
+        "Heart transplant",
+        "Lung transplant",
+        "Liver transplant",
+        "Kidney transplant"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "med-012",
+      "q": "What type of physician performs surgery?",
+      "choices": [
+        "Psychiatrist",
+        "Surgeon",
+        "Pediatrician",
+        "Radiologist"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "med-013",
+      "q": "What public health measure separates sick people to stop disease spread?",
+      "choices": [
+        "Triage",
+        "Vaccination",
+        "Quarantine",
+        "Antisepsis"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "med-014",
+      "q": "What vitamin deficiency causes scurvy?",
+      "choices": [
+        "Vitamin B12",
+        "Vitamin D",
+        "Vitamin C",
+        "Vitamin A"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "med-015",
+      "q": "What bacteria-killing drugs are used to treat bacterial infections?",
+      "choices": [
+        "Antifungals",
+        "Antivirals",
+        "Analgesics",
+        "Antibiotics"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "med-016",
+      "q": "The book \"The Little Prince\" was written by...",
+      "choices": [
+        "Miguel de Cervantes Saavedra",
+        "Jane Austen",
+        "Antoine de Saint-Exupry",
+        "F. Scott Fitzgerald"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "med-017",
+      "q": "What book series published by Jim Butcher follows a wizard in modern day Chicago?",
+      "choices": [
+        "A Hat in Time",
+        "The Cinder Spires",
+        "The Dresden Files",
+        "My Life as a Teenage Wizard"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "med-018",
+      "q": "Which of these does Charlie NOT read in The Perks of Being a Wallflower?",
+      "choices": [
+        "Hamlet",
+        "The Great Gatsby",
+        "Peter Pan",
+        "The Grapes of Wrath"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "med-019",
+      "q": "The novel \"Jane Eyre\" was written by what author?",
+      "choices": [
+        "Charlotte Bront",
+        "Emily Bront",
+        "Jane Austen",
+        "Louisa May Alcott"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "med-020",
+      "q": "In Terry Pratchett's Discworld novel 'Wyrd Sisters', which of these are not one of the three main witches?",
+      "choices": [
+        "Granny Weatherwax",
+        "Winny Hathersham",
+        "Nanny Ogg",
+        "Magrat Garlick"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "med-021",
+      "q": "Which classic horror character killed Elizabeth Lavenza?",
+      "choices": [
+        "Frankenstein's Monster",
+        "Count Dracula",
+        "Werewolf",
+        "The Creature from the Black Lagoon"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "med-022",
+      "q": "Which of these book series is by James Patterson?",
+      "choices": [
+        "Maximum Ride",
+        "Harry Potter",
+        "The Legend of Xanth",
+        "The Bartemaeus Trilogy"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "med-023",
+      "q": "Which is NOT a book in the Harry Potter Series?",
+      "choices": [
+        "The Chamber of Secrets",
+        "The Prisoner of Azkaban",
+        "The Deathly Hallows",
+        "The House Elf"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "med-024",
+      "q": "J.K. Rowling completed \"Harry Potter and the Deathly Hallows\" in which hotel in Edinburgh, Scotland?",
+      "choices": [
+        "The Dunstane Hotel",
+        "Hotel Novotel",
+        "The Balmoral",
+        "Sheraton Grand Hotel & Spa"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "med-025",
+      "q": "What is the name of the fourth book in Stephen King's The Dark Tower series?",
+      "choices": [
+        "Wolves of the Calla",
+        "Wizard and Glass",
+        "Hearts in Atlantis",
+        "The Dark Half"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "med-026",
+      "q": "In the \"The Hobbit\", who kills Smaug?",
+      "choices": [
+        "Bilbo Baggins",
+        "Gandalf the Grey",
+        "Frodo",
+        "Bard"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "med-027",
+      "q": "Under what pseudonym did Stephen King publish five novels between 1977 and 1984?",
+      "choices": [
+        "J. D. Robb",
+        "Mark Twain",
+        "Richard Bachman",
+        "Lewis Carroll"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "med-028",
+      "q": "Who wrote the children's story \"The Little Match Girl\"?",
+      "choices": [
+        "Charles Dickens",
+        "Hans Christian Andersen",
+        "Lewis Carroll",
+        "Oscar Wilde"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "med-029",
+      "q": "George Orwell wrote this book, which is often considered a statement on government oversight.",
+      "choices": [
+        "The Old Man and the Sea",
+        "1984",
+        "Catcher and the Rye",
+        "To Kill a Mockingbird"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "med-030",
+      "q": "What is Ron Weasley's middle name?",
+      "choices": [
+        "Arthur",
+        "John",
+        "Bilius",
+        "Dominic"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "med-031",
+      "q": "In Romance of the Three Kingdoms, who was not a member of the Peach Garden Oath?",
+      "choices": [
+        "Liu Bei",
+        "Zhao Yun",
+        "Guan Yu",
+        "Zhang Fei"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "med-032",
+      "q": "Which of the following authors was not born in England?",
+      "choices": [
+        "Graham Greene",
+        "H G Wells",
+        "Arthur Conan Doyle",
+        "Arthur C Clarke"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "med-033",
+      "q": "What was the first ever entry written for the SCP Foundation collaborative writing project?",
+      "choices": [
+        "SCP-001",
+        "SCP-999",
+        "SCP-173",
+        "SCP-1459"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "med-034",
+      "q": "The book \"Fahrenheit 451\" was written by whom?",
+      "choices": [
+        "Ray Bradbury",
+        "R. L. Stine",
+        "Wolfgang Amadeus Mozart",
+        "Stephen King"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "med-035",
+      "q": "This play is generally considered to be the most adaptable of Shakespeare's works, and follows two \"star-crossed lovers\".",
+      "choices": [
+        "Hamlet",
+        "The Tempest",
+        "King Lear",
+        "Romeo and Juliet"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "med-036",
+      "q": "What is the name of the three headed dog in Harry Potter and the Sorcerer's Stone?",
+      "choices": [
+        "Spike",
+        "Poofy",
+        "Spot",
+        "Fluffy"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "med-037",
+      "q": "Which of the following is NOT a work done by Shakespeare?",
+      "choices": [
+        "Measure For Measure",
+        "Titus Andronicus",
+        "Trial of Temperance",
+        "Cymbeline"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "med-038",
+      "q": "Who is the protagonist of the book: \"The Catcher in the Rye\" by J.D. Salinger",
+      "choices": [
+        "Holden David",
+        "Jerome Caulfield",
+        "Holden Caulfield",
+        "Jerome David"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "med-039",
+      "q": "Of the following, which Stephen King novel was published earliest?",
+      "choices": [
+        "\"Cujo\"",
+        "\"Misery\"",
+        "\"Christine\"",
+        "\"IT\""
+      ],
+      "correct": 0
+    },
+    {
+      "id": "med-040",
+      "q": "By what name was the author Eric Blair better known?",
+      "choices": [
+        "Aldous Huxley",
+        "Ernest Hemingway",
+        "Ray Bradbury",
+        "George Orwell"
+      ],
+      "correct": 3
+    }
+  ]
+}

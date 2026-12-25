@@ -2,30 +2,885 @@
   "id": "music",
   "name": "Music",
   "questions": [
-    {"id": "mus-001", "q": "How many strings does a standard violin have?", "choices": ["2", "6", "5", "4"], "correct": 3},
-    {"id": "mus-002", "q": "Which band released the 1969 album Abbey Road?", "choices": ["The Rolling Stones", "The Beatles", "The Who", "The Kinks"], "correct": 1},
-    {"id": "mus-003", "q": "Which genre originated in New Orleans and grew out of blues and ragtime?", "choices": ["Blues", "Ragtime", "Jazz", "Bluegrass"], "correct": 2},
-    {"id": "mus-004", "q": "Which large plucked instrument is typically strung with 47 strings?", "choices": ["Harp", "Lute", "Zither", "Mandolin"], "correct": 0},
-    {"id": "mus-005", "q": "Which singer is known as the King of Pop?", "choices": ["Michael Jackson", "Elvis Presley", "Prince", "Little Richard"], "correct": 0},
-    {"id": "mus-006", "q": "What does the musical term forte tell a performer to do?", "choices": ["Play quietly", "Play slowly", "Play loudly", "Play quickly"], "correct": 2},
-    {"id": "mus-007", "q": "Which British progressive rock band released The Dark Side of the Moon in 1973?", "choices": ["Led Zeppelin", "Pink Floyd", "Genesis", "Yes"], "correct": 1},
-    {"id": "mus-008", "q": "Who was the lead singer of the rock band Queen?", "choices": ["Brian May", "Roger Taylor", "John Deacon", "Freddie Mercury"], "correct": 3},
-    {"id": "mus-009", "q": "How many lines does a standard musical staff have?", "choices": ["4", "5", "6", "3"], "correct": 1},
-    {"id": "mus-010", "q": "Which Brazilian style of music is central to the parades of Rio de Janeiro's Carnival?", "choices": ["Samba", "Tango", "Bossa nova", "Flamenco"], "correct": 0},
-    {"id": "mus-011", "q": "Which Italian Baroque composer wrote The Four Seasons?", "choices": ["Bach", "Handel", "Haydn", "Vivaldi"], "correct": 3},
-    {"id": "mus-012", "q": "Which composer wrote the Moonlight Sonata?", "choices": ["Mozart", "Chopin", "Beethoven", "Liszt"], "correct": 2},
-    {"id": "mus-013", "q": "What does the abbreviation DJ stand for?", "choices": ["Digital Jam", "Dance Jockey", "Disc Jockey", "Dual Jukebox"], "correct": 2},
-    {"id": "mus-014", "q": "Which Swedish group performed the hit Dancing Queen?", "choices": ["Roxy Music", "Bee Gees", "Europe", "ABBA"], "correct": 3},
-    {"id": "mus-015", "q": "Which instrument has a neck with frets and typically six strings?", "choices": ["Guitar", "Trombone", "Oboe", "Cello"], "correct": 0},
-    {"id": "mus-016", "q": "Which genre is most closely associated with Bob Marley?", "choices": ["Ska", "Reggae", "Calypso", "Soca"], "correct": 1},
-    {"id": "mus-017", "q": "Which composer wrote the opera The Magic Flute?", "choices": ["Verdi", "Puccini", "Wagner", "Mozart"], "correct": 3},
-    {"id": "mus-018", "q": "Which band recorded Bohemian Rhapsody in 1975?", "choices": ["Oasis", "Radiohead", "Queen", "Pink Floyd"], "correct": 2},
-    {"id": "mus-019", "q": "Which instrument did Jimi Hendrix famously play?", "choices": ["Saxophone", "Electric guitar", "Harmonica", "Drum kit"], "correct": 1},
-    {"id": "mus-020", "q": "John Bonham, one of the most celebrated rock drummers, played in which band?", "choices": ["Led Zeppelin", "The Who", "Cream", "Deep Purple"], "correct": 0},
-    {"id": "mus-021", "q": "What is the name for a group of three musicians performing together?", "choices": ["Trio", "Duet", "Quartet", "Septet"], "correct": 0},
-    {"id": "mus-022", "q": "Which Canadian singer-songwriter wrote and recorded the song Hallelujah, released in 1984?", "choices": ["Bob Dylan", "Leonard Cohen", "Joni Mitchell", "Van Morrison"], "correct": 1},
-    {"id": "mus-023", "q": "Which jazz trumpeter was nicknamed Satchmo?", "choices": ["Dizzy Gillespie", "Miles Davis", "Chet Baker", "Louis Armstrong"], "correct": 3},
-    {"id": "mus-024", "q": "What does the musical term a cappella mean?", "choices": ["With instruments", "Played on a cello", "Sung without instrumental accompaniment", "Performed in a choir loft"], "correct": 2},
-    {"id": "mus-025", "q": "Which instrument's keys are nicknamed the ivories?", "choices": ["Harp", "Organ", "Violin", "Piano"], "correct": 3}
+    {
+      "id": "mus-001",
+      "q": "How many strings does a standard violin have?",
+      "choices": [
+        "2",
+        "6",
+        "5",
+        "4"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mus-002",
+      "q": "Which of the music artists did NOT perform in the Live Aid concert in Wembley Stadium, London in 1985?",
+      "choices": [
+        "The Rolling Stones",
+        "Queen",
+        "Elton John",
+        "David Bowie"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mus-003",
+      "q": "Which band released the 1969 album Abbey Road?",
+      "choices": [
+        "The Rolling Stones",
+        "The Beatles",
+        "The Who",
+        "The Kinks"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mus-004",
+      "q": "What is the name of the second studio album released by American rapper Post Malone in 2018?",
+      "choices": [
+        "Takin' Shots",
+        "Beerbongs & Bentleys",
+        "Rockstar",
+        "Better Now"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mus-005",
+      "q": "Which genre originated in New Orleans and grew out of blues and ragtime?",
+      "choices": [
+        "Blues",
+        "Ragtime",
+        "Jazz",
+        "Bluegrass"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mus-006",
+      "q": "What year was Min Yoongi from South Korea boy band \"BTS\" born in?",
+      "choices": [
+        "1992",
+        "1995",
+        "1993",
+        "1994"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mus-007",
+      "q": "Which large plucked instrument is typically strung with 47 strings?",
+      "choices": [
+        "Harp",
+        "Lute",
+        "Zither",
+        "Mandolin"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mus-008",
+      "q": "What band featured Sting, Stewart Copeland and Andy Summers?",
+      "choices": [
+        "Def Leppard",
+        "The Cure",
+        "The Police",
+        "Bon Jovi"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mus-009",
+      "q": "Which singer is known as the King of Pop?",
+      "choices": [
+        "Michael Jackson",
+        "Elvis Presley",
+        "Prince",
+        "Little Richard"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mus-010",
+      "q": "Which of these songs is not on the \"untitled\" album by Led Zeppelin?",
+      "choices": [
+        "Celebration Day",
+        "Stairway to Heaven",
+        "Black Dog",
+        "Rock and Roll"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mus-011",
+      "q": "What does the musical term forte tell a performer to do?",
+      "choices": [
+        "Play quietly",
+        "Play slowly",
+        "Play loudly",
+        "Play quickly"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mus-012",
+      "q": "Which of these songs was NOT released in the 90s?",
+      "choices": [
+        "\"Vogue\" by Madonna",
+        "\"Can't Stop This Thing We Started\" by Bryan Adams",
+        "\"King of Wishful Thinking\" by Go West",
+        "\"I Want It All\" by Queen"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mus-013",
+      "q": "Which British progressive rock band released The Dark Side of the Moon in 1973?",
+      "choices": [
+        "Led Zeppelin",
+        "Pink Floyd",
+        "Genesis",
+        "Yes"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mus-014",
+      "q": "Who is the lead singer of Bastille?",
+      "choices": [
+        "Will Farquarson",
+        "Dan Smith",
+        "Kyle Simmons",
+        "Chris Wood"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mus-015",
+      "q": "Who was the lead singer of the rock band Queen?",
+      "choices": [
+        "Brian May",
+        "Roger Taylor",
+        "John Deacon",
+        "Freddie Mercury"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mus-016",
+      "q": "Who had hits in the 70s with the songs \"Lonely Boy\" and \"Never Let Her Slip Away\"?",
+      "choices": [
+        "Elton John",
+        "Leo Sayer",
+        "Barry White",
+        "Andrew Gold"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mus-017",
+      "q": "How many lines does a standard musical staff have?",
+      "choices": [
+        "4",
+        "5",
+        "6",
+        "3"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mus-018",
+      "q": "Who sings the rap song \"Secret Wars Part 1\"?",
+      "choices": [
+        "MC Frontalot",
+        "Busdriver",
+        "Masta Killa",
+        "The Last Emperor"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mus-019",
+      "q": "Which Brazilian style of music is central to the parades of Rio de Janeiro's Carnival?",
+      "choices": [
+        "Samba",
+        "Tango",
+        "Bossa nova",
+        "Flamenco"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mus-020",
+      "q": "Which of these is NOT a song by Pegboard Nerds?",
+      "choices": [
+        "Swamp Thing",
+        "Emoji",
+        "WiFi Tears",
+        "BAMF"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mus-021",
+      "q": "Which Italian Baroque composer wrote The Four Seasons?",
+      "choices": [
+        "Bach",
+        "Handel",
+        "Haydn",
+        "Vivaldi"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mus-022",
+      "q": "Which of these Johns was murdered by gunshots outside the Dakota in New York in 1980?",
+      "choices": [
+        "Johnny Thunders",
+        "John Denver",
+        "John Lennon",
+        "John Cascella"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mus-023",
+      "q": "Which composer wrote the Moonlight Sonata?",
+      "choices": [
+        "Mozart",
+        "Chopin",
+        "Beethoven",
+        "Liszt"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mus-024",
+      "q": "What is the English title of the vaporwave track \"420 / \" by Macintosh Plus (Vektroid)?",
+      "choices": [
+        "Smoke Weed 420 / Everyday",
+        "Make Your Move 420 / My Mind",
+        "Lisa Frank 420 / Modern Computing",
+        "It's All In Your Head 420 / Understand"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mus-025",
+      "q": "What does the abbreviation DJ stand for?",
+      "choices": [
+        "Digital Jam",
+        "Dance Jockey",
+        "Disc Jockey",
+        "Dual Jukebox"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mus-026",
+      "q": "Which Daft Punk album is the song \"Harder, Better, Faster, Stronger\" from?",
+      "choices": [
+        "Homework",
+        "Discovery",
+        "Random Access Memories",
+        "Human After All"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mus-027",
+      "q": "Which Swedish group performed the hit Dancing Queen?",
+      "choices": [
+        "Roxy Music",
+        "Bee Gees",
+        "Europe",
+        "ABBA"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mus-028",
+      "q": "Which famous rapper is featured in Jack (Skrillex and Diplo)'s 2015 single called \"Febreze\"?",
+      "choices": [
+        "Kendrick Lamar",
+        "Future",
+        "Fatman Scoop",
+        "2 Chainz"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mus-029",
+      "q": "Which instrument has a neck with frets and typically six strings?",
+      "choices": [
+        "Guitar",
+        "Trombone",
+        "Oboe",
+        "Cello"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mus-030",
+      "q": "\"Make You Feel My Love\" was originally written and performed by which singer-songwriter?",
+      "choices": [
+        "Bob Dylan",
+        "Elvis",
+        "Adele",
+        "Billy Joel"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mus-031",
+      "q": "Which genre is most closely associated with Bob Marley?",
+      "choices": [
+        "Ska",
+        "Reggae",
+        "Calypso",
+        "Soca"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mus-032",
+      "q": "\"Doctor Jones\", \"Turn Back Time\" and \"Barbie Girl\" were UK number ones for which Eurodance group?",
+      "choices": [
+        "Aqua",
+        "Vengaboys",
+        "Eiffel 65",
+        "Sash!"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mus-033",
+      "q": "Which composer wrote the opera The Magic Flute?",
+      "choices": [
+        "Verdi",
+        "Puccini",
+        "Wagner",
+        "Mozart"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mus-034",
+      "q": "What are the first few words in the lyrics of A-Ha's 'Take On Me'?",
+      "choices": [
+        "We're talking away",
+        "We're dreaming today",
+        "We're finding a way",
+        "We're blocking the way"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mus-035",
+      "q": "Which band recorded Bohemian Rhapsody in 1975?",
+      "choices": [
+        "Oasis",
+        "Radiohead",
+        "Queen",
+        "Pink Floyd"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mus-036",
+      "q": "According to their 1974 hit, what were Brownsville Station doing \"In The Boys' Room\"?",
+      "choices": [
+        "Hangin'",
+        "Lovin'",
+        "Smokin'",
+        "Peein'"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mus-037",
+      "q": "Which instrument did Jimi Hendrix famously play?",
+      "choices": [
+        "Saxophone",
+        "Electric guitar",
+        "Harmonica",
+        "Drum kit"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mus-038",
+      "q": "What is the name of Death Grips Front Man, MC Ride?",
+      "choices": [
+        "Stefan Burnett",
+        "Zach Hill",
+        "Andy Morin",
+        "Stanley Burrell"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mus-039",
+      "q": "John Bonham, one of the most celebrated rock drummers, played in which band?",
+      "choices": [
+        "Led Zeppelin",
+        "The Who",
+        "Cream",
+        "Deep Purple"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mus-040",
+      "q": "Which song on Daft Punk's \"Random Access Memories\" features Pharrell Williams?",
+      "choices": [
+        "Doin' It Right",
+        "Get Lucky",
+        "Instant Crush",
+        "The Game of Love"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mus-041",
+      "q": "What is the name for a group of three musicians performing together?",
+      "choices": [
+        "Trio",
+        "Duet",
+        "Quartet",
+        "Septet"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mus-042",
+      "q": "\"Some people call me the space cowboy\" is the first line from what song?",
+      "choices": [
+        "Fandango",
+        "Take The Money and Run",
+        "Fly Like an Eagle",
+        "The Joker"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mus-043",
+      "q": "Which Canadian singer-songwriter wrote and recorded the song Hallelujah, released in 1984?",
+      "choices": [
+        "Bob Dylan",
+        "Leonard Cohen",
+        "Joni Mitchell",
+        "Van Morrison"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mus-044",
+      "q": "The Who's eponymous line, \"Teenage Wasteland\", appears in which of their songs?",
+      "choices": [
+        "Baba O' Riley",
+        "The Seeker",
+        "Won't Get Fooled Again",
+        "Pinball Wizard"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mus-045",
+      "q": "Which jazz trumpeter was nicknamed Satchmo?",
+      "choices": [
+        "Dizzy Gillespie",
+        "Miles Davis",
+        "Chet Baker",
+        "Louis Armstrong"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mus-046",
+      "q": "\"The Genius\" is the original and secondary name of which Wu-Tang Clan member?",
+      "choices": [
+        "Ghostface Killah",
+        "GZA",
+        "Ol' Dirty Bastard",
+        "Raekwon the Chef"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mus-047",
+      "q": "What does the musical term a cappella mean?",
+      "choices": [
+        "With instruments",
+        "Played on a cello",
+        "Sung without instrumental accompaniment",
+        "Performed in a choir loft"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mus-048",
+      "q": "Which one of these Pink Floyd albums were also a movie?",
+      "choices": [
+        "The Dark Side of the Moon",
+        "Wish You Were Here",
+        "Animals",
+        "The Wall"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mus-049",
+      "q": "Which instrument's keys are nicknamed the ivories?",
+      "choices": [
+        "Harp",
+        "Organ",
+        "Violin",
+        "Piano"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mus-050",
+      "q": "What is the opening track on Lorde's Pure Heroine?",
+      "choices": [
+        "Team",
+        "Royals",
+        "400 Lux",
+        "Tennis Court"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mus-051",
+      "q": "Which of these is not a member of the virtual band Gorillaz?",
+      "choices": [
+        "Murdoc Niccals",
+        "Noodle",
+        "Russel Hobbs",
+        "Phi Cypher"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mus-052",
+      "q": "Which musical instrument is nicknamed 'the clown of the orchestra'?",
+      "choices": [
+        "Piccolo",
+        "Tuba",
+        "Bassoon",
+        "Flute"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mus-053",
+      "q": "Who is the frontman of the band 30 Seconds to Mars?",
+      "choices": [
+        "Gerard Way",
+        "Jared Leto",
+        "Matthew Bellamy",
+        "Mike Shinoda"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mus-054",
+      "q": "The song \"Caramelldansen\" is commonly mistaken as a Japanese song, what language is the song actually sung in?",
+      "choices": [
+        "Hungarian",
+        "Finnish",
+        "Swedish",
+        "Chinese"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mus-055",
+      "q": "Which of the following songs did Elton John perform following Princess Diane's passing?",
+      "choices": [
+        "I Guess That's Why They Call It The Blues",
+        "Your Song",
+        "Candles in the Wind",
+        "Island Girl"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mus-056",
+      "q": "The 2010 song \"Eenie Meenie\" was a collaboration between which two popular artists?",
+      "choices": [
+        "Eminem & Rihanna",
+        "Usher & Pitbull",
+        "Sean Kingston & Justin Bieber",
+        "Lady Gaga & Beyonc"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mus-057",
+      "q": "How many copies have Metallica album \"Metallica\" (A.K.A The Black Album) sold worldwide (in Millions of Copies)?",
+      "choices": [
+        "19.5",
+        "20.5",
+        "22.5",
+        "25.5"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mus-058",
+      "q": "Which Beatles album does NOT feature any of the band members on it's cover?",
+      "choices": [
+        "Rubber Soul",
+        "Abbey Road",
+        "Magical Mystery Tour",
+        "The Beatles (White Album)"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mus-059",
+      "q": "Which Coldplay album won the Grammy for Best Rock Album in the 2009 Grammy Awards?",
+      "choices": [
+        "A Rush Of Blood To The Head",
+        "X&Y",
+        "Mylo Xyloto",
+        "Viva La Vida Or Death And All His Friends"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mus-060",
+      "q": "Who is a pioneer of \"Minimal Music\" in 1960s?",
+      "choices": [
+        "Steve Reich",
+        "Wolfgang Amadeus Mozart",
+        "Brian Eno",
+        "Sigur Rs"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mus-061",
+      "q": "Which of these albums is a Wu-Tang Clan album?",
+      "choices": [
+        "Perfect Hair",
+        "Iron Flag",
+        "The Low End Theory",
+        "Licensed to Ill"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mus-062",
+      "q": "Which of these bands is the oldest?",
+      "choices": [
+        "AC/DC",
+        "Metallica",
+        "Red Hot Chili Peppers",
+        "Pink Floyd"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mus-063",
+      "q": "What musician made the song \"F**kin` Perfect\" in 2010?",
+      "choices": [
+        "P!nk",
+        "Mitis",
+        "Adam lambert",
+        "Koven"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mus-064",
+      "q": "Who was the original drummer for The Beatles?",
+      "choices": [
+        "Ringo Starr",
+        "Stuart Sutcliffe",
+        "Pete Best",
+        "Tommy Moore"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mus-065",
+      "q": "In an orchestra, what is the lowest member of the brass family?",
+      "choices": [
+        "Trombone",
+        "Contrabass",
+        "Tuba",
+        "Bassoon"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mus-066",
+      "q": "What year was Weezer's album \"Pinkerton\" released?",
+      "choices": [
+        "1990",
+        "1996",
+        "2001",
+        "1994"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mus-067",
+      "q": "What album did The Lumineers release in 2016?",
+      "choices": [
+        "Winter",
+        "The Lumineers",
+        "Tracks From The Attic",
+        "Cleopatra"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mus-068",
+      "q": "Which Twitch streamer is the vocalist for Red Vox?",
+      "choices": [
+        "Vinesauce",
+        "The8BitDrummer",
+        "LIRIK",
+        "Sodapoppin"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mus-069",
+      "q": "Who won the 1989 Drum Corps International championships?",
+      "choices": [
+        "Blue Devils",
+        "The Academy",
+        "The Bluecoats",
+        "Santa Clara Vanguard"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mus-070",
+      "q": "In what film was the Michael Jackson song \"Will You Be There\" featured?",
+      "choices": [
+        "Free Willy",
+        "Sleepless in Seattle",
+        "Men in Black",
+        "Bad Boys"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mus-071",
+      "q": "Pamina and Papageno are characters in what Mozart opera?",
+      "choices": [
+        "The Marriage of Figaro",
+        "The Impresario",
+        "The Goose of Cairo",
+        "The Magic Flute"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mus-072",
+      "q": "Which of these aliases has NOT been used by electronic musician Aphex Twin?",
+      "choices": [
+        "Burial",
+        "Caustic Window",
+        "Bradley Strider",
+        "GAK"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mus-073",
+      "q": "The key of sharps does the key of G# minor contain?",
+      "choices": [
+        "3",
+        "5",
+        "7",
+        "0"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mus-074",
+      "q": "How many semitones are in an octave?",
+      "choices": [
+        "7",
+        "12",
+        "11",
+        "14"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mus-075",
+      "q": "Who is the bassist of the British rock band Queen?",
+      "choices": [
+        "John Major",
+        "John Deacon",
+        "John Barrowman",
+        "John Mayer"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mus-076",
+      "q": "Kanye West's \"Gold Digger\" featured which Oscar-winning actor?",
+      "choices": [
+        "Alec Baldwin",
+        "Dwayne Johnson",
+        "Bruce Willis",
+        "Jamie Foxx"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mus-077",
+      "q": "What was George Michael's chart-topping 1987 debut studio album?",
+      "choices": [
+        "Songs from the Last Century",
+        "Patience",
+        "Faith",
+        "Older"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mus-078",
+      "q": "What animal is featured on the cover of English electronic music group The Prodigy's album, \"The Fat of the Land\"?",
+      "choices": [
+        "Fox",
+        "Elephant",
+        "Crab",
+        "Tiger"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mus-079",
+      "q": "Which song in Drake's \"Views\" features Future?",
+      "choices": [
+        "Grammys",
+        "Too Good",
+        "Faithful",
+        "Pop Style"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mus-080",
+      "q": "Which country does the electronic music duo \"The Knife\" originate from?",
+      "choices": [
+        "Finland",
+        "Denmark",
+        "Norway",
+        "Sweden"
+      ],
+      "correct": 3
+    }
   ]
 }

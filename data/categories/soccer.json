@@ -1,0 +1,446 @@
+{
+  "id": "soccer",
+  "name": "Soccer",
+  "questions": [
+    {
+      "id": "soc-001",
+      "q": "What country was the Trabant 601 manufactured in?",
+      "choices": [
+        "Soviet Union",
+        "East Germany",
+        "Hungary",
+        "France"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "soc-002",
+      "q": "Which car tire manufacturer is famous for its \"Eagle\" brand of tires, and is the official tire supplier of NASCAR?",
+      "choices": [
+        "Pirelli",
+        "Bridgestone",
+        "Goodyear",
+        "Michelin"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "soc-003",
+      "q": "How many wheels does a unicycle have?",
+      "choices": [
+        "4",
+        "1",
+        "3",
+        "6"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "soc-004",
+      "q": "What do the 4 Rings in Audi's Logo represent?",
+      "choices": [
+        "States in which Audi makes the most sales",
+        "Main cities vital to Audi",
+        "Previously independent automobile manufacturers",
+        "Countries in which Audi makes the most sales"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "soc-005",
+      "q": "What model was the sports car gifted to Yuri Gagarin by the French government in 1965?",
+      "choices": [
+        "Porsche 911",
+        "Matra Djet",
+        "Alpine A110",
+        "AC Cobra"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "soc-006",
+      "q": "What country is the Hussarya supercar, made by the car manufacturer \"Arrinera\", assembled in?",
+      "choices": [
+        "China",
+        "Sweden",
+        "Poland",
+        "Italy"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "soc-007",
+      "q": "The British Rail Class 700, Class 707 and the Class 717 are part of what train family?",
+      "choices": [
+        "Desiro City",
+        "Networker",
+        "Aventra",
+        "Electrostar"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "soc-008",
+      "q": "Which country has the international vehicle registration letter 'A'?",
+      "choices": [
+        "Afghanistan",
+        "Australia",
+        "Austria",
+        "Armenia"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "soc-009",
+      "q": "In 2014, over 6 million General Motors vehicles were recalled due to what critical flaw?",
+      "choices": [
+        "Malfunctioning gas pedal",
+        "Breaking fuel lines",
+        "Faulty brake pads",
+        "Faulty ignition switch"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "soc-010",
+      "q": "The Italian automaker Lamborghini uses what animal as its logo?",
+      "choices": [
+        "Bat",
+        "Bull",
+        "Horse",
+        "Snake"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "soc-011",
+      "q": "What UK Train does NOT go over 125MPH?",
+      "choices": [
+        "Sprinter",
+        "Class 43",
+        "Javelin",
+        "Pendolino"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "soc-012",
+      "q": "Which of these companies does NOT manufacture motorcycles?",
+      "choices": [
+        "Toyota",
+        "Honda",
+        "Kawasaki",
+        "Yamaha"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "soc-013",
+      "q": "Which one is NOT the function of engine oil in car engines?",
+      "choices": [
+        "Lubrication",
+        "Cooling",
+        "Combustion",
+        "Reduce corrosion"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "soc-014",
+      "q": "The LS3 engine is how many cubic inches?",
+      "choices": [
+        "376",
+        "346",
+        "364",
+        "427"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "soc-015",
+      "q": "Which car tire manufacturer is famous for its \"P Zero\" line?",
+      "choices": [
+        "Goodyear",
+        "Bridgestone",
+        "Pirelli",
+        "Michelin"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "soc-016",
+      "q": "Which car is the first mass-produced hybrid vehicle?",
+      "choices": [
+        "Toyota Prius",
+        "Chevrolet Volt",
+        "Honda Fit",
+        "Peugeot 308 R HYbrid"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "soc-017",
+      "q": "Which of these automotive brands originated in Sweden?",
+      "choices": [
+        "Mercedes",
+        "Acura",
+        "Lincoln",
+        "Volvo"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "soc-018",
+      "q": "Complete the following analogy: Audi is to Volkswagen as Infiniti is to ?",
+      "choices": [
+        "Honda",
+        "Hyundai",
+        "Subaru",
+        "Nissan"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "soc-019",
+      "q": "What kind of train was Stepney, a train on the Bluebell Railway notable for his appearance in \"The Railway Series\"?",
+      "choices": [
+        "LB&SCR E2",
+        "LB&SCR A1X",
+        "LB&SCR J1",
+        "LB&SCR D1"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "soc-020",
+      "q": "The LS1 engine is how many cubic inches?",
+      "choices": [
+        "350",
+        "346",
+        "355",
+        "360"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "soc-021",
+      "q": "During World War 2, with tank was the most fear by the allies?",
+      "choices": [
+        "Marder III",
+        "PanzerKampfwagen V Panther",
+        "Mks Matilda II",
+        "PanzerKampfwagen VI Tiger"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "soc-022",
+      "q": "What part of an automobile engine uses lobes to open and close intake and exhaust valves, and allows an air/fuel mixture into the engine?",
+      "choices": [
+        "Piston",
+        "Camshaft",
+        "Drive shaft",
+        "Crankshaft"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "soc-023",
+      "q": "What are the cylinder-like parts that pump up and down within the engine?",
+      "choices": [
+        "Leaf Springs",
+        "Pistons",
+        "Radiators",
+        "ABS"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "soc-024",
+      "q": "What was the aircraft registration for the last Concorde built?",
+      "choices": [
+        "G-BOAF",
+        "F-BTSC",
+        "G-BOAC",
+        "F-BVFF"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "soc-025",
+      "q": "Which of the following FIA Rally cars was approved for use in the Group B class first?",
+      "choices": [
+        "Audi Quattro A2",
+        "Porsche 911 Turbo",
+        "BMW M1",
+        "Lancia Rally 037"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "soc-026",
+      "q": "Which car manufacturer created the \"Aventador\"?",
+      "choices": [
+        "Ferrari",
+        "Pagani",
+        "Lamborghini",
+        "Bugatti"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "soc-027",
+      "q": "What is the name of Nissan's most popular electric car?",
+      "choices": [
+        "Leaf",
+        "Tree",
+        "Deer",
+        "Roots"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "soc-028",
+      "q": "Which of these car models are produced by Lamborghini?",
+      "choices": [
+        "Aventador",
+        "Huayra",
+        "918",
+        "Chiron"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "soc-029",
+      "q": "What manufacturer made the car used in Back to the Future?",
+      "choices": [
+        "Ford",
+        "Toyota",
+        "DeLorean",
+        "Daihatsu"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "soc-030",
+      "q": "Which one of these chassis codes are used by BMW 3-series?",
+      "choices": [
+        "E39",
+        "E85",
+        "E46",
+        "F10"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "soc-031",
+      "q": "What was the name of the first front-wheel-drive car produced by Datsun (now Nissan)?",
+      "choices": [
+        "Sunny",
+        "Bluebird",
+        "Cherry",
+        "Skyline"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "soc-032",
+      "q": "Which of the following car manufacturers had a war named after it?",
+      "choices": [
+        "Toyota",
+        "Honda",
+        "Ford",
+        "Volkswagen"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "soc-033",
+      "q": "Which Variable Valve Timing technology is used by BMW?",
+      "choices": [
+        "VVT-iw",
+        "VANOS",
+        "VVEL",
+        "MultiAir"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "soc-034",
+      "q": "What animal is pictured on the logo of the automobile manufacturer Porsche?",
+      "choices": [
+        "Bull",
+        "Horse",
+        "Lion",
+        "Cheetah"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "soc-035",
+      "q": "Which animal features on the logo for Abarth, the motorsport division of Fiat?",
+      "choices": [
+        "Snake",
+        "Bull",
+        "Scorpion",
+        "Horse"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "soc-036",
+      "q": "Which of these is NOT a car model produced by Malaysian car manufacturer Proton?",
+      "choices": [
+        "Saga",
+        "Perdana",
+        "Kelisa",
+        "Inspira"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "soc-037",
+      "q": "What nickname was given to Air Canada Flight 143 after it ran out of fuel and glided to safety in 1983?",
+      "choices": [
+        "Gimli Microlight",
+        "Gimli Chaser",
+        "Gimli Glider",
+        "Gimli Superb"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "soc-038",
+      "q": "What was the first vehicle that came with air conditioning as a factory standard?",
+      "choices": [
+        "Tucker",
+        "Ford",
+        "Packard",
+        "Hudson"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "soc-039",
+      "q": "The LS7 engine is how many cubic inches?",
+      "choices": [
+        "346",
+        "364",
+        "427",
+        "376"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "soc-040",
+      "q": "Which of the following is NOT a Russian car manufacturer?",
+      "choices": [
+        "Silant",
+        "BYD",
+        "Dragon",
+        "GAZ"
+      ],
+      "correct": 1
+    }
+  ]
+}

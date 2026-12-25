@@ -1,0 +1,1109 @@
+{
+  "id": "sports",
+  "name": "Sports",
+  "source": "opentdb",
+  "opentdbCategoryId": 21,
+  "pulledAt": "2026-12-24T23:36:06.285Z",
+  "questions": [
+    {
+      "q": "Which basketball team has attended the most NBA grand finals?",
+      "choices": [
+        "Boston Celtics",
+        "Philadelphia 76ers",
+        "Los Angeles Lakers",
+        "Golden State Warriors"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which country hosted the 2020 Summer Olympics?",
+      "choices": [
+        "China",
+        "Japan",
+        "Australia",
+        "Germany"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which wrestler won the 2019 Men's Royal Rumble?",
+      "choices": [
+        "Seth Rollins",
+        "Braun Strowman",
+        "AJ Styles",
+        "Andrade"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Who won the 2015 Formula 1 World Championship?",
+      "choices": [
+        "Lewis Hamilton",
+        "Nico Rosberg",
+        "Sebastian Vettel",
+        "Jenson Button"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which driver has been the Formula 1 world champion for a record 7 times?",
+      "choices": [
+        "Ayrton Senna",
+        "Fernando Alonso",
+        "Jim Clark",
+        "Michael Schumacher"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "In a game of snooker, what colour ball is worth 3 points?",
+      "choices": [
+        "Green",
+        "Yellow",
+        "Brown",
+        "Blue"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which car manufacturer won the 2016 24 Hours of Le Mans?",
+      "choices": [
+        "Toyota",
+        "Audi",
+        "Ferrari",
+        "Porsche"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What was the final score of the Germany vs. Brazil 2014 FIFA World Cup match?",
+      "choices": [
+        "0 - 1",
+        "3 - 4",
+        "16 - 0",
+        "7 - 1"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which boxer was banned for taking a bite out of Evander Holyfield's ear in 1997?",
+      "choices": [
+        "Roy Jones Jr.",
+        "Evander Holyfield",
+        "Mike Tyson",
+        "Lennox Lewis"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which NFL team plays for New England?",
+      "choices": [
+        "Chiefs",
+        "Patriots",
+        "Dolphins",
+        "49ers"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "The Los Angeles Dodgers were originally from what U.S. city?",
+      "choices": [
+        "Las Vegas",
+        "Boston",
+        "Brooklyn",
+        "Seattle"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Who did Drew Brees pass in all time NFL passing yards in 2018?",
+      "choices": [
+        "Tom Brady",
+        "Dan Marino",
+        "Peyton Manning",
+        "Joe Montana"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which professional wrestler fell from the rafters to his death during a live Pay-Per-View event in 1999?",
+      "choices": [
+        "Chris Benoit",
+        "Lex Luger",
+        "Al Snow",
+        "Owen Hart"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which year was the third Super Bowl held?",
+      "choices": [
+        "1968",
+        "1969",
+        "1971",
+        "1970"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What is the oldest team in Major League Baseball?",
+      "choices": [
+        "Chicago Cubs",
+        "Atlanta Braves",
+        "Cincinnati Reds",
+        "St. Louis Cardinals"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which of the following pitchers was named National League Rookie of the Year for the 2013 season?",
+      "choices": [
+        "Jacob deGrom",
+        "Jose Fernandez",
+        "Shelby Miller",
+        "Matt Harvey"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Who was the British professional wrestler Shirley Crabtree better known as?",
+      "choices": [
+        "Big Daddy",
+        "Giant Haystacks",
+        "Kendo Nagasaki",
+        "Masambula"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which team was the 2015-2016 NBA Champions?",
+      "choices": [
+        "Golden State Warriors",
+        "Toronto Raptors",
+        "Cleveland Cavaliers",
+        "Oklahoma City Thunders"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which country hosted the 2018 FIFA World Cup?",
+      "choices": [
+        "Germany",
+        "Russia",
+        "United States",
+        "Saudi Arabia"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What city did the Lakers represent before relocating to Los Angeles?",
+      "choices": [
+        "Minneapolis",
+        "Philadelphia",
+        "Chicago",
+        "San Francisco"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which two teams played in Super Bowl XLII?",
+      "choices": [
+        "The Green Bay Packers & The Pittsburgh Steelers",
+        "The Philadelphia Eagles & The New England Patriots",
+        "The Seattle Seahawks & The Denver Broncos",
+        "The New York Giants & The New England Patriots"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which Italian footballer told Neuer where he's putting his shot and dragging it wide, during the match Italy-Germany, UEFA EURO 2016?",
+      "choices": [
+        "Pelle",
+        "Insigne",
+        "Barzagli",
+        "Giaccherini"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "In 2016, who won the Formula 1 World Constructor's Championship for the third time in a row?",
+      "choices": [
+        "Scuderia Ferrari",
+        "McLaren Honda",
+        "Mercedes-AMG Petronas",
+        "Red Bull Racing Renault"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is \"The Sport of Kings\"?",
+      "choices": [
+        "Horse Racing",
+        "Chess",
+        "Jousting",
+        "Fencing"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which of these NHL teams originally played in Atlanta?",
+      "choices": [
+        "St. Louis Blues",
+        "Calgary Flames",
+        "Minnesota Wild",
+        "Vancouver Canucks"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Who won the 1998 Daytona 500?",
+      "choices": [
+        "John Anderson",
+        "Jeff Gordon",
+        "Michael Walltrip",
+        "Dale Earnhardt"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What team won the 2016 MLS Cup?",
+      "choices": [
+        "Colorado Rapids",
+        "Toronto FC",
+        "Seattle Sounders",
+        "Montreal Impact"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which soccer team won the Copa Amrica 2015 Championship ?",
+      "choices": [
+        "Argentina",
+        "Chile",
+        "Brazil",
+        "Paraguay"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "The Mazda 787B won the 24 Hours of Le Mans in what year?",
+      "choices": [
+        "1990",
+        "2000",
+        "1987",
+        "1991"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What is the name of Manchester United's home stadium?",
+      "choices": [
+        "Anfield",
+        "City of Manchester Stadium",
+        "Old Trafford",
+        "St James Park"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "In what sport does Fanny Chmelar compete for Germany?",
+      "choices": [
+        "Swimming",
+        "Skiing",
+        "Showjumping",
+        "Gymnastics"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Josh Mansour is part of what NRL team?",
+      "choices": [
+        "Penrith Panthers",
+        "Melbourne Storm",
+        "Sydney Roosters",
+        "North Queensland Cowboys"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the exact length of one non-curved part in Lane 1 of an Olympic Track?",
+      "choices": [
+        "100m",
+        "84.39m",
+        "100yd",
+        "109.36yd"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What country hosted the 2014 Winter Olympics?",
+      "choices": [
+        "Canada",
+        "United States",
+        "Germany",
+        "Russia"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Who won the premier league title in the 2015-2016 season following a fairy tale run?",
+      "choices": [
+        "Tottenham Hotspur",
+        "Watford",
+        "Leicester City",
+        "Stoke City"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Why was The Green Monster at Fenway Park was originally built?",
+      "choices": [
+        "To make getting home runs harder.",
+        "To display advertisements.",
+        "To provide extra seating.",
+        "To prevent viewing games from outside the park."
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What team did England beat to win in the 1966 World Cup final?",
+      "choices": [
+        "Soviet Union",
+        "Portugal",
+        "Brazil",
+        "West Germany"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which of these track-and-field events is NOT included in the Olympic men's decathlon?",
+      "choices": [
+        "Pole vault",
+        "Long jump",
+        "Hammer throw",
+        "Shot put"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "How many French Open's did Bjrn Borg win?",
+      "choices": [
+        "4",
+        "9",
+        "2",
+        "6"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which team won the 2015-16 English Premier League?",
+      "choices": [
+        "Liverpool",
+        "Cheslea",
+        "Leicester City",
+        "Manchester United"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which of these Russian cities did NOT contain a stadium that was used in the 2018 FIFA World Cup?",
+      "choices": [
+        "Rostov-on-Don",
+        "Vladivostok",
+        "Yekaterinburg",
+        "Kaliningrad"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "In the 2014 FIFA World Cup, what was the final score in the match Brazil - Germany?",
+      "choices": [
+        "1-7",
+        "1-5",
+        "1-6",
+        "2-6"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which of the following sports is not part of the triathlon?",
+      "choices": [
+        "Cycling",
+        "Horse-Riding",
+        "Swimming",
+        "Running"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which German sportswear company's logo is the 'Formstripe'?",
+      "choices": [
+        "Nike",
+        "Adidas",
+        "Reebok",
+        "Puma"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What team did England beat in the semi-final stage to win in the 1966 World Cup final?",
+      "choices": [
+        "Portugal",
+        "West Germany",
+        "Soviet Union",
+        "Brazil"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "In what country were the 2014 Winter Olympics held in the town of Sochi?",
+      "choices": [
+        "South Korea",
+        "Russia",
+        "Norway",
+        "Canada"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which year did Jenson Button won his first ever Formula One World Drivers' Championship?",
+      "choices": [
+        "2010",
+        "2007",
+        "2006",
+        "2009"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "\"Stadium of Light\" is the home stadium for which soccer team?",
+      "choices": [
+        "Barcelona FC",
+        "Sunderland FC",
+        "Paris Saints-Germain",
+        "Manchester United"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which country hosted the 2022 FIFA World Cup?",
+      "choices": [
+        "USA",
+        "Japan",
+        "Switzerland",
+        "Qatar"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which NBA player won Most Valuable Player for the 1999-2000 season?",
+      "choices": [
+        "Shaquille O'Neal",
+        "Allen Iverson",
+        "Kobe Bryant",
+        "Paul Pierce"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which of these NHL teams have never moved since their inception?",
+      "choices": [
+        "St. Louis Blues",
+        "New Jersey Devils",
+        "Carolina Hurricanes",
+        "Dallas Stars"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "In what sport is a \"shuttlecock\" used?",
+      "choices": [
+        "Table Tennis",
+        "Rugby",
+        "Badminton",
+        "Cricket"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the oldest team in the NFL?",
+      "choices": [
+        "Arizona Cardinals",
+        "Chicago Bears",
+        "Green Bay Packers",
+        "New York Giants"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "How many times did Martina Navratilova win the Wimbledon Singles Championship?",
+      "choices": [
+        "Ten",
+        "Seven",
+        "Eight",
+        "Nine"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which of these teams isn't a member of the NHL's \"Original Six\" era?",
+      "choices": [
+        "New York Rangers",
+        "Toronto Maple Leafs",
+        "Boston Bruins",
+        "Philadelphia Flyers"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Prior to 2018, which car company is the only Japanese company which won the 24 Hours of Le Mans?",
+      "choices": [
+        "Toyota",
+        "Subaru",
+        "Mazda",
+        "Nissan"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "In Baseball, how many times does the ball have to be pitched outside of the strike zone before the batter is walked?",
+      "choices": [
+        "1",
+        "4",
+        "2",
+        "3"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Who won the 2011 Stanley Cup?",
+      "choices": [
+        "Montreal Canadiens",
+        "Boston Bruins",
+        "New York Rangers",
+        "Toronto Maple Leafs"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which country produced football players such as Cafu, Roberto Carlos and Pel?",
+      "choices": [
+        "Argentina",
+        "Portugal",
+        "Brazil",
+        "Spain"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which English football team is nicknamed 'The Tigers'?",
+      "choices": [
+        "Cardiff City",
+        "Bristol City",
+        "Hull City",
+        "Manchester City"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Who has played the most tournaments in the German national soccer team?",
+      "choices": [
+        "Miroslav Klose",
+        "Philipp Lahm",
+        "Oliver Kahn",
+        "Lothar Matthus"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which African American is in part responsible for integrating Major League baseball?",
+      "choices": [
+        "Jackie Robinson",
+        "Curt Flood",
+        "Roy Campanella",
+        "Satchell Paige"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "With which doubles partner did John McEnroe have most success?",
+      "choices": [
+        "Mark Woodforde",
+        "Peter Fleming",
+        "Michael Stich",
+        "Mary Carillo"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "When was the FC Schalke 04 founded?",
+      "choices": [
+        "1904",
+        "1909",
+        "2008",
+        "1999"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "In Canadian football, scoring a rouge is worth how many points?",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which sport is NOT traditionally played during the Mongolian Naadam festival?",
+      "choices": [
+        "American Football",
+        "Wrestling",
+        "Archery",
+        "Horse-Racing"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "In bowling, what is the term used for getting three consecutive strikes?",
+      "choices": [
+        "Flamingo",
+        "Turkey",
+        "Birdie",
+        "Eagle"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Who won NFL Super Bowl LI? (51)",
+      "choices": [
+        "Falcons",
+        "Broncos",
+        "Patriots",
+        "Eagles"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Who scored the injury time winning goal in the 1999 UEFA Champions League final between Manchester United and Bayern Munich?",
+      "choices": [
+        "Dwight Yorke",
+        "Ole Gunnar Solskjr",
+        "Andy Cole",
+        "David Beckham"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "In baseball, how many fouls are an out?",
+      "choices": [
+        "5",
+        "3",
+        "2",
+        "0"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Where was the Games of the XXII Olympiad held?",
+      "choices": [
+        "Barcelona",
+        "Moscow",
+        "Tokyo",
+        "Los Angeles"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which team has won the most Stanley Cups in the NHL?",
+      "choices": [
+        "Chicago Blackhawks",
+        "Montreal Canadians",
+        "Toronto Maple Leafs",
+        "Detroit Red Wings"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Who is regarded as the best Romanian footballer of all time?",
+      "choices": [
+        "Gheorghe Hagi",
+        "Cristian Chivu",
+        "Nicolae Dobrin",
+        "Gheorghe Popescu"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Who won the UEFA Champions League in 2017?",
+      "choices": [
+        "Atletico Madrid",
+        "Real Madrid C.F.",
+        "AS Monaco FC",
+        "Juventus F.C."
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What year did the New Orleans Saints win the Super Bowl?",
+      "choices": [
+        "2010",
+        "2008",
+        "2009",
+        "2011"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What cricketing term denotes a batsman being dismissed with a score of zero?",
+      "choices": [
+        "Duck",
+        "Bye",
+        "Beamer",
+        "Carry"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What was Sir Donald Bradman's batting average in test matches?",
+      "choices": [
+        "100",
+        "69.51",
+        "99.94",
+        "44.78"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "At which race was the 2018 F1 Drivers Championship won?",
+      "choices": [
+        "United States",
+        "Belgium",
+        "Abu Dhabi",
+        "Mexico"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which Formula One driver was nicknamed 'The Professor'?",
+      "choices": [
+        "Ayrton Senna",
+        "Niki Lauda",
+        "Emerson Fittipaldi",
+        "Alain Prost"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which NBA player has the most games played over the course of their career?",
+      "choices": [
+        "Robert Parish",
+        "Kareem Abdul-Jabbar",
+        "Kevin Garnett",
+        "Kobe Bryant"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Who won the 2016 Formula 1 World Driver's Championship?",
+      "choices": [
+        "Nico Rosberg",
+        "Lewis Hamilton",
+        "Max Verstappen",
+        "Kimi Raikkonen"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Who is often called \"the Maestro\" in the men's tennis circuit?",
+      "choices": [
+        "Bill Tilden",
+        "Boris Becker",
+        "Roger Federer",
+        "Pete Sampras"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which team was the 2014-2015 NBA Champions?",
+      "choices": [
+        "Cleveland Cavaliers",
+        "Houston Rockets",
+        "Atlanta Hawks",
+        "Golden State Warriors"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Who won the 2017 Formula One World Drivers' Championship?",
+      "choices": [
+        "Sebastian Vettel",
+        "Nico Rosberg",
+        "Max Verstappen",
+        "Lewis Hamilton"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "The 1988 Formula 1 season had McLaren win all but one race, what race did they not win?",
+      "choices": [
+        "Japanese Grand Prix",
+        "Monaco Grand Prix",
+        "Brazilian Grand Prix",
+        "Italian Grand Prix"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "How many games did Arsenal FC go unbeaten during the 2003-2004 season of the English Premier League",
+      "choices": [
+        "51",
+        "49",
+        "22",
+        "38"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the nickname of Northampton town's rugby union club?",
+      "choices": [
+        "Harlequins",
+        "Saracens",
+        "Wasps",
+        "Saints"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "The UEFA Champions League is an annual club football competition featuring clubs from which continent?",
+      "choices": [
+        "South America",
+        "Europe",
+        "Africa",
+        "Asia"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which country did Kabaddi, a contact sport involving tackling, originate from?",
+      "choices": [
+        "India",
+        "Australia",
+        "Turkey",
+        "Cambodia"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which is Kenesisa Bekele's personal best at marathon?",
+      "choices": [
+        "2:01:12",
+        "2:01:41",
+        "2:01:45",
+        "2:01:51"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which of these teams has Jaromir Jagr not played for?",
+      "choices": [
+        "New York Islanders",
+        "Calgary Flames",
+        "New Jersey Devils",
+        "Dallas Stars"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which darts player has won the most World Championship titles?",
+      "choices": [
+        "Michael van Gerwen",
+        "Raymond van Barneveld",
+        "Phil Taylor",
+        "Eric Bristow"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which city did the former NHL team \"The Nordiques\" originiate from?",
+      "choices": [
+        "Houston",
+        "Montreal",
+        "Quebec City",
+        "New York"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which of the following player scored a hat-trick during their Manchester United debut?",
+      "choices": [
+        "Cristiano Ronaldo",
+        "Wayne Rooney",
+        "Robin Van Persie",
+        "David Beckham"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Who did Steven Gerrard win the Champions League with?",
+      "choices": [
+        "Liverpool",
+        "Real Madrid",
+        "Chelsea",
+        "Man City"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "How many soccer players should be on the field at the same time?",
+      "choices": [
+        "20",
+        "24",
+        "26",
+        "22"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which of these jersey numbers has Shaquille O'Neal never worn?",
+      "choices": [
+        "36",
+        "35",
+        "33",
+        "32"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "In golf, what name is given to a hole score of two under par?",
+      "choices": [
+        "Eagle",
+        "Birdie",
+        "Bogey",
+        "Albatross"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the name of the \"tool\" used to hit the white ball in snooker or billiards?",
+      "choices": [
+        "Racquet",
+        "Bat",
+        "Cue",
+        "Mallet"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "How many players are there in an association football/soccer team?",
+      "choices": [
+        "10",
+        "9",
+        "11",
+        "8"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    }
+  ]
+}
