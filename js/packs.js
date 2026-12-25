@@ -1,3 +1,4 @@
+import { urlPrefix as sharedUrlPrefix } from '../shared/util.js';
 /**
  * Category pack loader. Tries /data/categories.json, falls back to the
  * bundled full pack list when the fetch fails (offline / missing file).
@@ -103,8 +104,7 @@ let cache = null;
  * @returns {string}
  */
 function urlPrefix() {
-  const m = location.pathname.match(/^\/[^/]+/);
-  return m ? m[0] : '';
+  return sharedUrlPrefix();
 }
 
 /**

@@ -1,8 +1,7 @@
 /**
- * Category picker + live vote overlays.
- * - All players can tap cards to nominate (max 2, toggle).
- * - Host can "Use" a card to lock it immediately (skips voting).
- * - Legacy "Start vote" opens a full-catalog tally overlay.
+ * Legacy category picker overlay (funnel is the live path).
+ * Host can still "Use" a card via host_pick_category. Nominate/vote
+ * wire protocol is gone; remaining UI is local-only.
  */
 
 import { loadCategories, categoryName } from './packs.js';
@@ -95,14 +94,12 @@ export function initCategory(app) {
    * Toggle a nomination. Max 2; a third tap is blocked with a toast.
    * @param {string} catId
    */
+  // Nominate/vote wire protocol was removed (funnel replaced it). Keep the
+  // local toggle so the legacy overlay still paints; nothing is sent.
   function toggleNominate(catId) {
     const myNoms = (app.state.myNominations || []).slice();
     const idx = myNoms.indexOf(catId);
     if (idx >= 0) {
-      if (!app.net.sendNominateCategory(catId)) {
-        app.toast('Not connected');
-        return;
-      }
       myNoms.splice(idx, 1);
       app.state.myNominations = myNoms;
       renderGrid();
@@ -110,10 +107,6 @@ export function initCategory(app) {
     }
     if (myNoms.length >= 2) {
       app.toast('You can nominate up to 2');
-      return;
-    }
-    if (!app.net.sendNominateCategory(catId)) {
-      app.toast('Not connected');
       return;
     }
     myNoms.push(catId);
@@ -166,7 +159,7 @@ export function initCategory(app) {
       row.appendChild(label);
 
       row.addEventListener('click', () => {
-        app.net.sendCastVote(cat.id);
+        // Vote wire protocol removed; local highlight only.
         app.state.myVote = cat.id;
         renderVote(ids);
         if (voteStatus) voteStatus.textContent = `Voted for ${cat.name}`;
@@ -210,10 +203,9 @@ export function initCategory(app) {
   }
 
   if (btnStartVote) {
+    // Hidden (legacy full-catalog vote). No server handler.
     btnStartVote.addEventListener('click', () => {
-      if (!app.isSelfHost()) return;
-      // Ask the server to open voting over the loaded pack (or server default).
-      app.net.sendHostStartVote(categories.map((c) => c.id));
+      btnStartVote.classList.add('hidden');
     });
   }
 

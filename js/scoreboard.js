@@ -1,3 +1,4 @@
+import { urlPrefix as sharedUrlPrefix } from '../shared/util.js';
 /**
  * Between-question scoreboard + final standings / podium.
  * Animates score tick-up on the top 5 and always shows a "you" row.
@@ -280,8 +281,7 @@ export function initScoreboard(app) {
       wrap.classList.add('hidden');
       return;
     }
-    const m = location.pathname.match(/^\/[^/]+/);
-    const prefix = m ? m[0] : '';
+    const prefix = sharedUrlPrefix();
     try {
       const res = await fetch(
         `${prefix}/api/history/${encodeURIComponent(code)}?limit=1`,
