@@ -176,29 +176,43 @@ export function initFunnel(app) {
     // Waiting dots: one per connected player; filled when they locked picks.
     if (progressEl) {
       progressEl.innerHTML = '';
-      const roster = app.state.roster || [];
+      const roster = (app.state.roster || []).filter((p) => p && p.connected !== false);
+      const submitted = (id) =>
+        f.picks && Array.isArray(f.picks[String(id)]);
       for (const p of roster) {
-        if (p.connected === false) continue;
         const dot = document.createElement('span');
         dot.className = 'funnel-dot';
-        const locked = f.picks && f.picks[String(p.id)] != null;
+        const locked = submitted(p.id);
         if (locked) dot.classList.add('is-locked');
         if (p.id === app.state.playerId) dot.classList.add('is-you');
-        dot.title = `${p.name}${locked ? ' · picked' : ' · waiting'}`;
+        const n = f.picks && f.picks[String(p.id) ];
+        const detail = Array.isArray(n) ? `${n.length}/${max} picks` : 'waiting';
+        dot.title = `${p.name} · ${detail}`;
         progressEl.appendChild(dot);
       }
-      const waiting = roster.filter(
-        (p) => p.connected !== false && !(f.picks && f.picks[String(p.id)] != null)
-      ).length;
+
+      // Prefer server counters (survives roster/`id` quirks); fall back to local.
+      let waiting = Number(f.waitingFor);
+      let lockedN = Number(f.lockedCount);
+      if (!Number.isFinite(waiting) || !Number.isFinite(lockedN)) {
+        waiting = roster.filter((p) => !submitted(p.id)).length;
+        lockedN = roster.length - waiting;
+      }
+      const total = Number.isFinite(Number(f.connectedCount))
+        ? Number(f.connectedCount)
+        : roster.length;
+
       if (statusEl) {
         if (f.done) {
           statusEl.textContent = f.winner
             ? `Winner: ${displayName(f.winner)}`
             : 'Done';
+        } else if (total === 0) {
+          statusEl.textContent = 'Waiting for players…';
         } else if (waiting > 0) {
-          statusEl.textContent = `Waiting for others… (${waiting})`;
+          statusEl.textContent = `Waiting for ${waiting} to pick (${lockedN}/${total})`;
         } else {
-          statusEl.textContent = 'Everyone picked';
+          statusEl.textContent = `Everyone picked (${lockedN}/${total}) — host can Next`;
         }
       }
     }

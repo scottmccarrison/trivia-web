@@ -1048,17 +1048,36 @@ export class Room {
   funnelSnapshot() {
     if (!this.funnel) return null;
     const f = this.funnel;
+    const connected = this.connectedPlayers();
+    // Submitted = array present (including empty pass). Maxed = filled the round.
+    let waitingFor = 0;
+    let lockedCount = 0;
+    let maxedCount = 0;
+    for (const p of connected) {
+      const picks = f.picks[String(p.id)];
+      if (!Array.isArray(picks)) waitingFor += 1;
+      else {
+        lockedCount += 1;
+        if (picks.length >= (f.maxPicks || 0)) maxedCount += 1;
+      }
+    }
     return {
       round: f.round,
       maxPicks: f.maxPicks,
       categoryIds: f.categoryIds.slice(),
       picks: Object.fromEntries(
-        Object.entries(f.picks).map(([k, v]) => [String(k), v.slice()])
+        Object.entries(f.picks)
+          .filter(([, v]) => Array.isArray(v))
+          .map(([k, v]) => [String(k), v.slice()])
       ),
       counts: countPicks(f.picks),
       endsAt: f.endsAt,
       done: !!f.done,
       winner: f.winner || undefined,
+      lockedCount,
+      maxedCount,
+      waitingFor,
+      connectedCount: connected.length,
     };
   }
 
