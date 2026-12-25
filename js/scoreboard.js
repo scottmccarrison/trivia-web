@@ -206,11 +206,14 @@ export function initScoreboard(app) {
       }
 
       if (correctEl) {
-        correctEl.textContent = gotIt
-          ? 'You got it!'
-          : correctText
-            ? `Answer: ${correctText}`
-            : 'Answer revealed';
+        // Correct answer is already the green row — no extra "Answer:" copy.
+        if (gotIt) {
+          correctEl.textContent = 'You got it!';
+          correctEl.hidden = false;
+        } else {
+          correctEl.textContent = '';
+          correctEl.hidden = true;
+        }
       }
       answerEl.hidden = false;
     } else if (answerEl) {

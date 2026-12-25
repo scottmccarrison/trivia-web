@@ -88,9 +88,12 @@ export function initLobby(app) {
 
     const you = app.state.you || {};
     if (btnReady) {
+      // Ready = personal toggle (blue → green). Start stays purple so the
+      // host "advance" action is never the same color as "I'm ready".
       btnReady.textContent = you.ready ? 'Ready ✓' : 'Ready';
       btnReady.classList.toggle('btn-primary', !you.ready);
-      btnReady.classList.toggle('btn-accent', !!you.ready);
+      btnReady.classList.toggle('btn-success', !!you.ready);
+      btnReady.classList.remove('btn-accent');
     }
 
     const isHost = !!app.state.isHost;
@@ -104,6 +107,9 @@ export function initLobby(app) {
       // Start enters the funnel (or starts immediately if a category is locked).
       btnStart.disabled = !(isHost && allReady);
       btnStart.textContent = hasCategory ? 'Start' : 'Start picks';
+      // Always the purple host action (never green Ready).
+      btnStart.classList.add('btn-accent');
+      btnStart.classList.remove('btn-primary', 'btn-success');
     }
     if (btnForce) {
       btnForce.classList.toggle('hidden', !isHost);
