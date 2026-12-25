@@ -91,17 +91,6 @@
       "correct": 3
     },
     {
-      "id": "mov-009",
-      "q": "Which sitcom is set in the fictional town of Stars Hollow?",
-      "choices": [
-        "Dawson's Creek",
-        "Everwood",
-        "Parks and Recreation",
-        "Gilmore Girls"
-      ],
-      "correct": 3
-    },
-    {
       "id": "mov-010",
       "q": "What is the correct spelling of the protagonist of the book in The NeverEnding Story (1984)?",
       "choices": [
@@ -201,17 +190,6 @@
       "correct": 3
     },
     {
-      "id": "mov-019",
-      "q": "In which sitcom does the fictional paper company Dunder Mifflin appear?",
-      "choices": [
-        "Parks and Recreation",
-        "Brooklyn Nine-Nine",
-        "Scrubs",
-        "The Office"
-      ],
-      "correct": 3
-    },
-    {
       "id": "mov-020",
       "q": "In the 1995 film \"Balto\", who are Steele's accomplices?",
       "choices": [
@@ -221,17 +199,6 @@
         "Kaltag, Nikki, and Star"
       ],
       "correct": 3
-    },
-    {
-      "id": "mov-021",
-      "q": "What is the name of the wizarding school in the Harry Potter series?",
-      "choices": [
-        "Durmstrang",
-        "Beauxbatons",
-        "Hogwarts",
-        "Ilvermorny"
-      ],
-      "correct": 2
     },
     {
       "id": "mov-022",
@@ -287,17 +254,6 @@
         "Scarlet Witch"
       ],
       "correct": 0
-    },
-    {
-      "id": "mov-027",
-      "q": "In which series does Tony Soprano lead a New Jersey crime family?",
-      "choices": [
-        "Narcos",
-        "Boardwalk Empire",
-        "The Sopranos",
-        "Ozark"
-      ],
-      "correct": 2
     },
     {
       "id": "mov-028",
@@ -375,17 +331,6 @@
         "Mrs. Doubtfire"
       ],
       "correct": 3
-    },
-    {
-      "id": "mov-035",
-      "q": "On which American network did the sitcom Seinfeld originally air?",
-      "choices": [
-        "ABC",
-        "NBC",
-        "CBS",
-        "FOX"
-      ],
-      "correct": 1
     },
     {
       "id": "mov-036",
@@ -505,17 +450,6 @@
         "Snow White and the Seven Dwarfs",
         "Dumbo",
         "Fantasia"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "mov-047",
-      "q": "Who wrote the Harry Potter book series?",
-      "choices": [
-        "Stephenie Meyer",
-        "J.K. Rowling",
-        "Suzanne Collins",
-        "Rick Riordan"
       ],
       "correct": 1
     },
@@ -707,17 +641,6 @@
       "correct": 1
     },
     {
-      "id": "mov-065",
-      "q": "Lara Croft is the heroine of which video game series?",
-      "choices": [
-        "Metroid",
-        "Tomb Raider",
-        "Resident Evil",
-        "Hitman"
-      ],
-      "correct": 1
-    },
-    {
       "id": "mov-066",
       "q": "What is the make and model of the tour vehicles in \"Jurassic Park\" (1993)?",
       "choices": [
@@ -773,17 +696,6 @@
       "correct": 0
     },
     {
-      "id": "mov-071",
-      "q": "Which studio developed the Halo video game series?",
-      "choices": [
-        "Epic Games",
-        "Bungie",
-        "Valve",
-        "Naughty Dog"
-      ],
-      "correct": 1
-    },
-    {
       "id": "mov-072",
       "q": "According to \"Star Wars\" lore, which planet does Obi-Wan Kenobi come from?",
       "choices": [
@@ -791,17 +703,6 @@
         "Alderaan",
         "Tatooine",
         "Naboo"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "mov-073",
-      "q": "Which animated sitcom follows the Homer, Marge, Bart, Lisa, and Maggie family?",
-      "choices": [
-        "The Simpsons",
-        "Family Guy",
-        "King of the Hill",
-        "Bob's Burgers"
       ],
       "correct": 0
     },

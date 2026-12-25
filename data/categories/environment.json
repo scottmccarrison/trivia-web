@@ -213,7 +213,7 @@
     },
     {
       "id": "env-020",
-      "q": "What year did Albrecht Drer create the painting \"The Young Hare\"?",
+      "q": "What year did Albrecht Dürer create the painting \"The Young Hare\"?",
       "choices": [
         "1702",
         "1402",
@@ -254,17 +254,6 @@
         "Claude Monet"
       ],
       "correct": 1
-    },
-    {
-      "id": "env-024",
-      "q": "Which artist painted \"The Treachery of Images,\" a painting of a pipe with the description \"this is not a pipe\"?",
-      "choices": [
-        "Matisse",
-        "Modigliani",
-        "Munch",
-        "Magritte"
-      ],
-      "correct": 3
     },
     {
       "id": "env-025",
@@ -356,11 +345,11 @@
     },
     {
       "id": "env-033",
-      "q": "Albrecht Drer's birthplace and place of death were in...",
+      "q": "Albrecht Dürer's birthplace and place of death were in...",
       "choices": [
         "Augsburg",
         "Bamberg",
-        "Nrnberg",
+        "Nürnberg",
         "Berlin"
       ],
       "correct": 2
@@ -419,17 +408,6 @@
         "Andy Warhol"
       ],
       "correct": 3
-    },
-    {
-      "id": "env-039",
-      "q": "Which one of these paintings is not by Caspar David Friedrich?",
-      "choices": [
-        "The Sea of Ice",
-        "The Black Sea",
-        "Wanderer above the Sea of Fog",
-        "The Monk by the Sea"
-      ],
-      "correct": 1
     },
     {
       "id": "env-040",

@@ -14,17 +14,6 @@
       "correct": 1
     },
     {
-      "id": "anm-002",
-      "q": "What does GHz stand for?",
-      "choices": [
-        "Gigahotz",
-        "Gigahetz",
-        "Gigahertz",
-        "Gigahatz"
-      ],
-      "correct": 0
-    },
-    {
       "id": "anm-003",
       "q": "What amount of bits commonly equals one byte?",
       "choices": [
@@ -56,17 +45,6 @@
         "November 24, 1995"
       ],
       "correct": 0
-    },
-    {
-      "id": "anm-006",
-      "q": "The series of the Intel HD graphics generation succeeding that of the 5000 and 6000 series (Broadwell) is called:",
-      "choices": [
-        "HD Graphics 700",
-        "HD Graphics 600",
-        "HD Graphics 7000",
-        "HD Graphics 500"
-      ],
-      "correct": 3
     },
     {
       "id": "anm-007",

@@ -22,7 +22,7 @@
         "Atheist",
         "Mormon"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "ww1-003",
@@ -66,7 +66,7 @@
         "July 2nd, 1916",
         "June 30th, 1916"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "ww1-007",
@@ -144,17 +144,6 @@
         "1916"
       ],
       "correct": 2
-    },
-    {
-      "id": "ww1-014",
-      "q": "In what year did Action of 17 November 1917 take place?",
-      "choices": [
-        "1915",
-        "1914",
-        "1920",
-        "1917"
-      ],
-      "correct": 3
     },
     {
       "id": "ww1-015",
@@ -300,17 +289,6 @@
       "correct": 0
     },
     {
-      "id": "ww1-028",
-      "q": "In what year did Romanian Army offensive in Transylvania in 1916 take place?",
-      "choices": [
-        "1916",
-        "1914",
-        "1915",
-        "1918"
-      ],
-      "correct": 0
-    },
-    {
       "id": "ww1-029",
       "q": "In what year did raid on Yarmouth take place?",
       "choices": [
@@ -331,17 +309,6 @@
         "1914"
       ],
       "correct": 0
-    },
-    {
-      "id": "ww1-031",
-      "q": "In what year did Action of 22 September 1914 take place?",
-      "choices": [
-        "1917",
-        "1918",
-        "1914",
-        "1915"
-      ],
-      "correct": 2
     },
     {
       "id": "ww1-032",

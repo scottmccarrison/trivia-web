@@ -212,17 +212,6 @@
       "correct": 0
     },
     {
-      "id": "phy-020",
-      "q": "What does the computer software acronym JVM stand for?",
-      "choices": [
-        "Java Vendor Machine",
-        "Java Visual Machine",
-        "Just Virtual Machine",
-        "Java Virtual Machine"
-      ],
-      "correct": 3
-    },
-    {
       "id": "phy-021",
       "q": "The name of technology company HP stands for what?",
       "choices": [
@@ -274,28 +263,6 @@
         "94",
         "104",
         "76"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "phy-026",
-      "q": "Which RAID array type is associated with data mirroring?",
-      "choices": [
-        "RAID 0",
-        "RAID 1",
-        "RAID 10",
-        "RAID 5"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "phy-027",
-      "q": "In the server hosting industry IaaS stands for...",
-      "choices": [
-        "Internet as a Service",
-        "Internet and a Server",
-        "Infrastructure as a Service",
-        "Infrastructure as a Server"
       ],
       "correct": 2
     },
@@ -430,17 +397,6 @@
         "Random Access Memory"
       ],
       "correct": 0
-    },
-    {
-      "id": "phy-040",
-      "q": "In computing, what does MIDI stand for?",
-      "choices": [
-        "Musical Interface of Digital Instruments",
-        "Modular Interface of Digital Instruments",
-        "Musical Instrument Digital Interface",
-        "Musical Instrument Data Interface"
-      ],
-      "correct": 2
     }
   ]
 }

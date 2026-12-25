@@ -8,13 +8,13 @@
   {
     "id": "us-civil-war",
     "name": "US Civil War",
-    "questionCount": 40,
+    "questionCount": 24,
     "topic": "us-history"
   },
   {
     "id": "american-revolution",
     "name": "American Revolution",
-    "questionCount": 40,
+    "questionCount": 25,
     "topic": "us-history"
   },
   {
@@ -26,19 +26,19 @@
   {
     "id": "wwii",
     "name": "World War II",
-    "questionCount": 61,
+    "questionCount": 42,
     "topic": "us-history"
   },
   {
     "id": "ww1",
     "name": "World War I",
-    "questionCount": 49,
+    "questionCount": 46,
     "topic": "us-history"
   },
   {
     "id": "cold-war",
     "name": "Cold War",
-    "questionCount": 40,
+    "questionCount": 37,
     "topic": "us-history"
   },
   {
@@ -56,7 +56,7 @@
   {
     "id": "war-of-1812",
     "name": "War of 1812",
-    "questionCount": 40,
+    "questionCount": 39,
     "topic": "us-history"
   },
   {
@@ -98,7 +98,7 @@
   {
     "id": "us-landmarks",
     "name": "US Landmarks",
-    "questionCount": 48,
+    "questionCount": 20,
     "topic": "us-geography"
   },
   {
@@ -140,7 +140,7 @@
   {
     "id": "european-history",
     "name": "European History",
-    "questionCount": 40,
+    "questionCount": 39,
     "topic": "world"
   },
   {
@@ -164,7 +164,7 @@
   {
     "id": "space",
     "name": "Space",
-    "questionCount": 40,
+    "questionCount": 32,
     "topic": "science-nature"
   },
   {
@@ -182,7 +182,7 @@
   {
     "id": "biology",
     "name": "Biology",
-    "questionCount": 40,
+    "questionCount": 39,
     "topic": "science-nature"
   },
   {
@@ -194,7 +194,7 @@
   {
     "id": "physics",
     "name": "Physics",
-    "questionCount": 40,
+    "questionCount": 36,
     "topic": "science-nature"
   },
   {
@@ -212,13 +212,13 @@
   {
     "id": "environment",
     "name": "Environment",
-    "questionCount": 40,
+    "questionCount": 38,
     "topic": "science-nature"
   },
   {
     "id": "weather",
     "name": "Weather",
-    "questionCount": 40,
+    "questionCount": 39,
     "topic": "science-nature"
   },
   {
@@ -230,13 +230,13 @@
   {
     "id": "medicine",
     "name": "Medicine",
-    "questionCount": 40,
+    "questionCount": 39,
     "topic": "science-nature"
   },
   {
     "id": "movies",
     "name": "Movies",
-    "questionCount": 80,
+    "questionCount": 71,
     "topic": "entertainment"
   },
   {
@@ -278,7 +278,7 @@
   {
     "id": "anime",
     "name": "Anime",
-    "questionCount": 40,
+    "questionCount": 38,
     "topic": "entertainment"
   },
   {
@@ -296,7 +296,7 @@
   {
     "id": "board-games",
     "name": "Board Games",
-    "questionCount": 40,
+    "questionCount": 39,
     "topic": "entertainment"
   },
   {
@@ -332,7 +332,7 @@
   {
     "id": "basketball",
     "name": "Basketball",
-    "questionCount": 40,
+    "questionCount": 38,
     "topic": "sports"
   },
   {
@@ -350,7 +350,7 @@
   {
     "id": "other-sports",
     "name": "Other Sports",
-    "questionCount": 40,
+    "questionCount": 39,
     "topic": "sports"
   },
   {
@@ -362,25 +362,25 @@
   {
     "id": "tennis",
     "name": "Tennis",
-    "questionCount": 40,
+    "questionCount": 39,
     "topic": "sports"
   },
   {
     "id": "hockey",
     "name": "Hockey",
-    "questionCount": 40,
+    "questionCount": 39,
     "topic": "sports"
   },
   {
     "id": "food-drink",
     "name": "Food & Drink",
-    "questionCount": 40,
+    "questionCount": 38,
     "topic": "food-drink"
   },
   {
     "id": "world-cuisines",
     "name": "World Cuisines",
-    "questionCount": 40,
+    "questionCount": 39,
     "topic": "food-drink"
   },
   {
