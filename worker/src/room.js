@@ -512,7 +512,7 @@ export class Room {
     if (this.phase === PHASE.QUESTION) {
       await this.maybeEarlyLock();
     }
-    if (this.phase === PHASE.FUNNEL && this.allConnectedFunnelPicked()) {
+    if (this.phase === PHASE.FUNNEL && this.allConnectedFunnelMaxed()) {
       await this.advanceFunnel();
     }
     await this.maybeArmEmptyTimer();
@@ -1042,20 +1042,37 @@ export class Room {
     else this.funnel.picks[String(playerId)] = [];
     await this.state.storage.put('funnel', this.funnel);
     this.broadcastFunnelState();
-    if (this.allConnectedFunnelPicked()) {
+    if (this.allConnectedFunnelMaxed()) {
       await this.advanceFunnel();
     }
   }
 
   /**
-   * True when every connected player has submitted picks this round
-   * (including an explicit empty pass). Disconnected players never block.
+   * True when every connected player has already sent *some* picks this
+   * round (including an explicit empty pass). Progress UI only — do not
+   * advance on this; players may still be adding picks up to the max.
    */
   allConnectedFunnelPicked() {
     if (!this.funnel) return false;
     const connected = this.connectedPlayers();
     if (!connected.length) return true;
     return connected.every((p) => this.funnel.picks[String(p.id)] != null);
+  }
+
+  /**
+   * Early-advance only when everyone has filled this round's max
+   * (R1=3, R2=2, R3=1). Otherwise wait for the round timer or host
+   * Continue — a player who wants fewer picks must not yank the table.
+   */
+  allConnectedFunnelMaxed() {
+    if (!this.funnel) return false;
+    const connected = this.connectedPlayers();
+    if (!connected.length) return true;
+    const max = this.funnel.maxPicks || 0;
+    return connected.every((p) => {
+      const picks = this.funnel.picks[String(p.id)];
+      return Array.isArray(picks) && picks.length >= max;
+    });
   }
 
   /**
@@ -1542,7 +1559,7 @@ export class Room {
     if (this.phase === PHASE.QUESTION) {
       await this.maybeEarlyLock();
     }
-    if (this.phase === PHASE.FUNNEL && this.allConnectedFunnelPicked()) {
+    if (this.phase === PHASE.FUNNEL && this.allConnectedFunnelMaxed()) {
       await this.advanceFunnel();
     }
     await this.maybeArmEmptyTimer();
