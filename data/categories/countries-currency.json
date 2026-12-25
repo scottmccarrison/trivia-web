@@ -1,0 +1,655 @@
+{
+  "id": "countries-currency",
+  "name": "Countries & Currency",
+  "questions": [
+    {
+      "id": "ccy-001",
+      "q": "What is the official currency of Tuvalu?",
+      "choices": [
+        "Tuvaluan dollar",
+        "peso",
+        "zoty",
+        "Georgian lari"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ccy-002",
+      "q": "Which European city is known as the \"City of Light\"?",
+      "choices": [
+        "Paris",
+        "Rome",
+        "London",
+        "Madrid"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ccy-003",
+      "q": "What is the official currency of Samoa?",
+      "choices": [
+        "Samoan tl",
+        "Solomon Islands dollar",
+        "Kazakhstani tenge",
+        "peso"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ccy-004",
+      "q": "What is the longest river in Europe?",
+      "choices": [
+        "Danube",
+        "Volga",
+        "Rhine",
+        "Thames"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ccy-005",
+      "q": "What is the official currency of Fiji?",
+      "choices": [
+        "Fijian dollar",
+        "Indian rupee",
+        "zoty",
+        "Tuvaluan dollar"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ccy-006",
+      "q": "The derisive acronym \"PIIGS\" refers to which of the following European countries and their economic statuses?",
+      "choices": [
+        "Poland, Iceland, Italy, Greece, Serbia",
+        "Poland, Iceland, Italy, Greenland, Spain",
+        "Portugal, Iceland, Ireland, Greece, Serbia",
+        "Portugal, Ireland, Italy, Greece, Spain"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ccy-007",
+      "q": "What is the official currency of Solomon Islands?",
+      "choices": [
+        "Kazakhstani tenge",
+        "Solomon Islands dollar",
+        "pound sterling",
+        "Serbian dinar"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ccy-008",
+      "q": "What is the busiest port in Europe?",
+      "choices": [
+        "Port of Antwerp",
+        "Port of Rotterdam",
+        "Port of Hamburg",
+        "Port of Amsterdam"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ccy-009",
+      "q": "What is the official currency of Georgia?",
+      "choices": [
+        "Samoan tl",
+        "Georgian lari",
+        "Russian ruble",
+        "North Korean won"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ccy-010",
+      "q": "Which of the following countries is within the Eurozone but outside of the Schengen Area?",
+      "choices": [
+        "Malta",
+        "Greece",
+        "Portugal",
+        "Cyprus"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ccy-011",
+      "q": "What is the official currency of Tonga?",
+      "choices": [
+        "Georgian lari",
+        "Tongan paanga",
+        "Kazakhstani tenge",
+        "Tuvaluan dollar"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ccy-012",
+      "q": "Which of the following is the longest river in Europe?",
+      "choices": [
+        "Volga",
+        "Danube",
+        "Ural",
+        "Dnieper"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ccy-013",
+      "q": "What is the official currency of Mexico?",
+      "choices": [
+        "Albanian lek",
+        "Romanian leu",
+        "Icelandic krna",
+        "peso"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ccy-014",
+      "q": "What is the official currency of Republic of Ireland?",
+      "choices": [
+        "Armenian dram",
+        "euro",
+        "yen",
+        "forint"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ccy-015",
+      "q": "What is the official currency of Spain?",
+      "choices": [
+        "euro",
+        "Swedish krona",
+        "renminbi",
+        "Fijian dollar"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ccy-016",
+      "q": "What is the official currency of Belgium?",
+      "choices": [
+        "United States dollar",
+        "hryvnia",
+        "euro",
+        "Romanian leu"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ccy-017",
+      "q": "What is the official currency of Luxembourg?",
+      "choices": [
+        "Solomon Islands dollar",
+        "euro",
+        "United States dollar",
+        "Swedish krona"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ccy-018",
+      "q": "What is the official currency of Finland?",
+      "choices": [
+        "renminbi",
+        "Fijian dollar",
+        "Turkish lira",
+        "euro"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ccy-019",
+      "q": "What is the official currency of Lithuania?",
+      "choices": [
+        "euro",
+        "Solomon Islands dollar",
+        "Fijian dollar",
+        "North Korean won"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ccy-020",
+      "q": "What is the official currency of Italy?",
+      "choices": [
+        "forint",
+        "Tongan paanga",
+        "euro",
+        "Turkish lira"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ccy-021",
+      "q": "What is the official currency of Austria?",
+      "choices": [
+        "Swedish krona",
+        "United States dollar",
+        "euro",
+        "rupiah"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ccy-022",
+      "q": "What is the official currency of Greece?",
+      "choices": [
+        "hryvnia",
+        "rupiah",
+        "euro",
+        "Tongan paanga"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ccy-023",
+      "q": "What is the official currency of Portugal?",
+      "choices": [
+        "euro",
+        "Russian ruble",
+        "yen",
+        "Czech koruna"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ccy-024",
+      "q": "What is the official currency of France?",
+      "choices": [
+        "Tuvaluan dollar",
+        "Serbian dinar",
+        "euro",
+        "Solomon Islands dollar"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ccy-025",
+      "q": "What is the official currency of Germany?",
+      "choices": [
+        "renminbi",
+        "euro",
+        "Tongan paanga",
+        "United States dollar"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ccy-026",
+      "q": "What is the official currency of Estonia?",
+      "choices": [
+        "euro",
+        "pound sterling",
+        "Romanian leu",
+        "Albanian lek"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ccy-027",
+      "q": "What is the official currency of Latvia?",
+      "choices": [
+        "Russian ruble",
+        "yen",
+        "Georgian lari",
+        "euro"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ccy-028",
+      "q": "What is the official currency of Slovakia?",
+      "choices": [
+        "Serbian dinar",
+        "Georgian lari",
+        "Fijian dollar",
+        "euro"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ccy-029",
+      "q": "What is the official currency of Slovenia?",
+      "choices": [
+        "Armenian dram",
+        "renminbi",
+        "euro",
+        "Albanian lek"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ccy-030",
+      "q": "What is the official currency of Bulgaria?",
+      "choices": [
+        "rupiah",
+        "euro",
+        "Albanian lek",
+        "Solomon Islands dollar"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ccy-031",
+      "q": "What is the official currency of Croatia?",
+      "choices": [
+        "yen",
+        "Solomon Islands dollar",
+        "euro",
+        "Norwegian krone"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ccy-032",
+      "q": "What is the official currency of Andorra?",
+      "choices": [
+        "United States dollar",
+        "pound sterling",
+        "euro",
+        "Icelandic krna"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ccy-033",
+      "q": "What is the official currency of Cyprus?",
+      "choices": [
+        "zoty",
+        "euro",
+        "Icelandic krna",
+        "Russian ruble"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ccy-034",
+      "q": "What is the official currency of Malta?",
+      "choices": [
+        "Romanian leu",
+        "euro",
+        "Samoan tl",
+        "rupiah"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ccy-035",
+      "q": "What is the official currency of Monaco?",
+      "choices": [
+        "euro",
+        "Indian rupee",
+        "Albanian lek",
+        "Tuvaluan dollar"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ccy-036",
+      "q": "What is the official currency of Montenegro?",
+      "choices": [
+        "euro",
+        "Fijian dollar",
+        "Norwegian krone",
+        "Tuvaluan dollar"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ccy-037",
+      "q": "What is the official currency of Vatican City?",
+      "choices": [
+        "Romanian leu",
+        "Icelandic krna",
+        "forint",
+        "euro"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ccy-038",
+      "q": "What is the official currency of San Marino?",
+      "choices": [
+        "forint",
+        "Romanian leu",
+        "euro",
+        "Brazilian real"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ccy-039",
+      "q": "What is the official currency of United States?",
+      "choices": [
+        "peso",
+        "Georgian lari",
+        "United States dollar",
+        "Romanian leu"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ccy-040",
+      "q": "What is the official currency of Timor-Leste?",
+      "choices": [
+        "Czech koruna",
+        "hryvnia",
+        "zoty",
+        "United States dollar"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ccy-041",
+      "q": "What is the official currency of Palau?",
+      "choices": [
+        "forint",
+        "Armenian dram",
+        "United States dollar",
+        "Solomon Islands dollar"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ccy-042",
+      "q": "What is the official currency of Federated States of Micronesia?",
+      "choices": [
+        "pound sterling",
+        "United States dollar",
+        "Tongan paanga",
+        "rupiah"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ccy-043",
+      "q": "What is the official currency of Marshall Islands?",
+      "choices": [
+        "Albanian lek",
+        "Armenian dram",
+        "United States dollar",
+        "Serbian dinar"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ccy-044",
+      "q": "What is the official currency of Japan?",
+      "choices": [
+        "Albanian lek",
+        "Tuvaluan dollar",
+        "Tongan paanga",
+        "yen"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ccy-045",
+      "q": "What is the official currency of United Kingdom?",
+      "choices": [
+        "forint",
+        "pound sterling",
+        "Solomon Islands dollar",
+        "euro"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ccy-046",
+      "q": "What is the official currency of Switzerland?",
+      "choices": [
+        "Swiss franc",
+        "Turkish lira",
+        "Samoan tl",
+        "Fijian dollar"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ccy-047",
+      "q": "What is the official currency of Liechtenstein?",
+      "choices": [
+        "Indian rupee",
+        "North Korean won",
+        "Swiss franc",
+        "yen"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ccy-048",
+      "q": "What is the official currency of People's Republic of China?",
+      "choices": [
+        "Norwegian krone",
+        "Tuvaluan dollar",
+        "Swiss franc",
+        "renminbi"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ccy-049",
+      "q": "What is the official currency of Russia?",
+      "choices": [
+        "Georgian lari",
+        "Swedish krona",
+        "Russian ruble",
+        "rupiah"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ccy-050",
+      "q": "What is the official currency of Indonesia?",
+      "choices": [
+        "euro",
+        "rupiah",
+        "Tuvaluan dollar",
+        "Indian rupee"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ccy-051",
+      "q": "What is the official currency of Hungary?",
+      "choices": [
+        "Turkish lira",
+        "forint",
+        "hryvnia",
+        "North Korean won"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ccy-052",
+      "q": "Which country uses the Tuvaluan dollar as its official currency?",
+      "choices": [
+        "Turkey",
+        "People's Republic of China",
+        "Tuvalu",
+        "Indonesia"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ccy-053",
+      "q": "Which country uses the Samoan tl as its official currency?",
+      "choices": [
+        "Serbia",
+        "Samoa",
+        "Indonesia",
+        "Switzerland"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ccy-054",
+      "q": "Which country uses the Fijian dollar as its official currency?",
+      "choices": [
+        "Mexico",
+        "Kazakhstan",
+        "Switzerland",
+        "Fiji"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ccy-055",
+      "q": "Which country uses the Solomon Islands dollar as its official currency?",
+      "choices": [
+        "Liechtenstein",
+        "Solomon Islands",
+        "India",
+        "Kazakhstan"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ccy-056",
+      "q": "Which country uses the Georgian lari as its official currency?",
+      "choices": [
+        "Iceland",
+        "United States",
+        "Norway",
+        "Georgia"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ccy-057",
+      "q": "Which country uses the Tongan paanga as its official currency?",
+      "choices": [
+        "Luxembourg",
+        "Greece",
+        "Brazil",
+        "Tonga"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ccy-058",
+      "q": "Which country uses the peso as its official currency?",
+      "choices": [
+        "Italy",
+        "Mexico",
+        "Brazil",
+        "Estonia"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ccy-059",
+      "q": "Which country uses the euro as its official currency?",
+      "choices": [
+        "Czech Republic",
+        "Republic of Ireland",
+        "United States",
+        "Armenia"
+      ],
+      "correct": 1
+    }
+  ]
+}

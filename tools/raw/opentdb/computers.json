@@ -1,0 +1,1065 @@
+{
+  "id": "computers",
+  "name": "Computers",
+  "source": "opentdb",
+  "opentdbCategoryId": 18,
+  "pulledAt": "2026-12-24T23:35:07.554Z",
+  "questions": [
+    {
+      "q": "Which company was established on April 1st, 1976 by Steve Jobs, Steve Wozniak and Ronald Wayne?",
+      "choices": [
+        "Microsoft",
+        "Atari",
+        "Apple",
+        "Commodore"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What internet protocol was documented in RFC 1459?",
+      "choices": [
+        "HTTP",
+        "HTTPS",
+        "FTP",
+        "IRC"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which of the following physical typologies are used with Ethernet Networks?",
+      "choices": [
+        "Ring",
+        "Mesh",
+        "Star",
+        "Hex"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which internet company began life as an online bookstore called 'Cadabra'?",
+      "choices": [
+        "Amazon",
+        "eBay",
+        "Overstock",
+        "Shopify"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What does the computer software acronym JVM stand for?",
+      "choices": [
+        "Java Vendor Machine",
+        "Java Visual Machine",
+        "Just Virtual Machine",
+        "Java Virtual Machine"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "The name of technology company HP stands for what?",
+      "choices": [
+        "Howard Packmann",
+        "Husker-Pollosk",
+        "Hellman-Pohl",
+        "Hewlett-Packard"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What was the name of the first Bulgarian personal computer?",
+      "choices": [
+        "IMKO-1",
+        "Pravetz 82",
+        "Pravetz 8D",
+        "IZOT 1030"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What language does Node.js use?",
+      "choices": [
+        "Java",
+        "Java Source",
+        "JavaScript",
+        "Joomla Source Code"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "In \"Hexadecimal\", what color would be displayed from the color code? \"#00FF00\"?",
+      "choices": [
+        "Red",
+        "Green",
+        "Blue",
+        "Yellow"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the number of keys on a standard Windows Keyboard?",
+      "choices": [
+        "64",
+        "94",
+        "104",
+        "76"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which RAID array type is associated with data mirroring?",
+      "choices": [
+        "RAID 0",
+        "RAID 1",
+        "RAID 10",
+        "RAID 5"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "In the server hosting industry IaaS stands for...",
+      "choices": [
+        "Internet as a Service",
+        "Internet and a Server",
+        "Infrastructure as a Service",
+        "Infrastructure as a Server"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What programming language was GitHub written in?",
+      "choices": [
+        "Ruby",
+        "JavaScript",
+        "Python",
+        "Lua"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Released in 2001, the first edition of Apple's Mac OS X operating system (version 10.0) was given what animal code name?",
+      "choices": [
+        "Puma",
+        "Tiger",
+        "Leopard",
+        "Cheetah"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "The teapot often seen in many 3D modeling applications is called what?",
+      "choices": [
+        "Pixar Teapot",
+        "Utah Teapot",
+        "3D Teapot",
+        "Tennessee Teapot"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which programming language was developed by Sun Microsystems in 1995?",
+      "choices": [
+        "Python",
+        "Solaris OS",
+        "Java",
+        "C++"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What was the first company to use the term \"Golden Master\"?",
+      "choices": [
+        "Apple",
+        "IBM",
+        "Microsoft",
+        "Google"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which of the following is the oldest of these computers by release date?",
+      "choices": [
+        "Commodore 64",
+        "TRS-80",
+        "ZX Spectrum",
+        "Apple 3"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "In any programming language, what is the most common way to iterate through an array?",
+      "choices": [
+        "'If' Statements",
+        "'Do-while' loops",
+        "'For' loops",
+        "'While' loops"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which of these is not a key value of Agile software development?",
+      "choices": [
+        "Individuals and interactions",
+        "Customer collaboration",
+        "Responding to change",
+        "Comprehensive documentation"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "In computing, how many bits are in a nibble?",
+      "choices": [
+        "4",
+        "16",
+        "32",
+        "2"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which of these Cherry MX mechanical keyboard switches is both tactile and clicky?",
+      "choices": [
+        "Cherry MX Black",
+        "Cherry MX Red",
+        "Cherry MX Blue",
+        "Cherry MX Brown"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "In computing terms, typically what does CLI stand for?",
+      "choices": [
+        "Common Language Input",
+        "Command Line Interface",
+        "Control Line Interface",
+        "Common Language Interface"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which computer hardware device provides an interface for all other connected devices to communicate?",
+      "choices": [
+        "Motherboard",
+        "Central Processing Unit",
+        "Hard Disk Drive",
+        "Random Access Memory"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "In computing, what does MIDI stand for?",
+      "choices": [
+        "Musical Interface of Digital Instruments",
+        "Modular Interface of Digital Instruments",
+        "Musical Instrument Digital Interface",
+        "Musical Instrument Data Interface"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "How many bytes are in a single Kibibyte?",
+      "choices": [
+        "2400",
+        "1000",
+        "1024",
+        "1240"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Color model CMYK stands for?",
+      "choices": [
+        "Cream, Maroon, Yellow, and Black",
+        "Cyan, Magenta, Yellow, and Black",
+        "Cyan, Magenta, Yellow, and Khaki",
+        "Cream, Maroon, Yellow, and Khaki"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What port does HTTP run on?",
+      "choices": [
+        "53",
+        "443",
+        "80",
+        "23"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What does AD stand for in relation to Windows Operating Systems?",
+      "choices": [
+        "Active Directory",
+        "Alternative Drive",
+        "Automated Database",
+        "Active Department"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the codename of the eighth generation Intel Core micro-architecture launched in October 2017?",
+      "choices": [
+        "Sandy Bridge",
+        "Skylake",
+        "Broadwell",
+        "Coffee Lake"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "In programming, what do you call functions with the same name but different implementations?",
+      "choices": [
+        "Overriding",
+        "Overloading",
+        "Abstracting",
+        "Inheriting"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "In the programming language Java, which of these keywords would you put on a variable to make sure it doesn't get modified?",
+      "choices": [
+        "Static",
+        "Private",
+        "Final",
+        "Public"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "How many bits make up the significand portion of a single precision floating point number?",
+      "choices": [
+        "23",
+        "8",
+        "53",
+        "15"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "In the programming language \"Python\", which of these statements would display the string \"Hello World\" correctly?",
+      "choices": [
+        "print(\"Hello World\")",
+        "console.log(\"Hello World\")",
+        "echo \"Hello World\"",
+        "printf(\"Hello World\")"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Who invented the \"Spanning Tree Protocol\"?",
+      "choices": [
+        "Paul Vixie",
+        "Vint Cerf",
+        "Michael Roberts",
+        "Radia Perlman"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "On Twitter, what was the original character limit for a Tweet?",
+      "choices": [
+        "140",
+        "120",
+        "160",
+        "100"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which of the following is a personal computer made by the Japanese company Fujitsu?",
+      "choices": [
+        "FM-7",
+        "PC-9801",
+        "Xmillennium",
+        "MSX"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "When did the online streaming service \"Mixer\" launch?",
+      "choices": [
+        "2016",
+        "2013",
+        "2009",
+        "2011"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What does the acronym CDN stand for in terms of networking?",
+      "choices": [
+        "Content Distribution Network",
+        "Computational Data Network",
+        "Compressed Data Network",
+        "Content Delivery Network"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Moore's law originally stated that the number of transistors on a microprocessor chip would double every...",
+      "choices": [
+        "Year",
+        "Four Years",
+        "Two Years",
+        "Eight Years"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "The internet domain .fm is the country-code top-level domain for which Pacific Ocean island nation?",
+      "choices": [
+        "Fiji",
+        "Micronesia",
+        "Tuvalu",
+        "Marshall Islands"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What does \"LCD\" stand for?",
+      "choices": [
+        "Liquid Crystal Display",
+        "Language Control Design",
+        "Last Common Difference",
+        "Long Continuous Design"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Generally, which component of a computer draws the most power?",
+      "choices": [
+        "Hard Drive",
+        "Processor",
+        "Power Supply",
+        "Video Card"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "The Electron computer was released in Britain during 1983 for the home computing market, by which company?",
+      "choices": [
+        "Sinclair Research",
+        "Acorn Computers",
+        "Amstrad PLC",
+        "Commodore Business Machines"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the name of Layer 7 of the OSI model?",
+      "choices": [
+        "Session",
+        "Application",
+        "Network",
+        "Present"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the maximum value of a 32-bit signed binary integer?",
+      "choices": [
+        "255",
+        "2048",
+        "9,223,372,036,854,775,807",
+        "2,147,483,647"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What is the name of the default theme that is installed with Windows XP?",
+      "choices": [
+        "Neptune",
+        "Whistler",
+        "Bliss",
+        "Luna"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "When was the programming language \"C#\" released?",
+      "choices": [
+        "1998",
+        "1999",
+        "2001",
+        "2000"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which of these names was an actual codename for a cancelled Microsoft project?",
+      "choices": [
+        "Enceladus",
+        "Pollux",
+        "Neptune",
+        "Saturn"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which one of these is not an official development name for a Ubuntu release?",
+      "choices": [
+        "Trusty Tahr",
+        "Utopic Unicorn",
+        "Mystic Mansion",
+        "Wily Werewolf"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which of these was the name of a bug found in April 2014 in the publicly available OpenSSL cryptography library?",
+      "choices": [
+        "Shellshock",
+        "Heartbleed",
+        "Corrupted Blood",
+        "Shellscript"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which of these is not a layer in the OSI model for data communications?",
+      "choices": [
+        "Connection Layer",
+        "Application Layer",
+        "Transport Layer",
+        "Physical Layer"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "The Harvard architecture for micro-controllers added which additional bus?",
+      "choices": [
+        "Instruction",
+        "Address",
+        "Data",
+        "Control"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What does the term USB stand for?",
+      "choices": [
+        "Universal Simtex Blot",
+        "Unified Signal Bus",
+        "Universal Serial Bus",
+        "Unityped Semtex Backer"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Nvidia's headquarters are based in which Silicon Valley city?",
+      "choices": [
+        "Palo Alto",
+        "Santa Clara",
+        "Cupertino",
+        "Mountain View"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Australia, Japan, and Southeast Asia are in which ITU Region?",
+      "choices": [
+        "Region 1",
+        "Region 3",
+        "Region 2",
+        "Region 4"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Lenovo acquired IBM's personal computer division, including the ThinkPad line of laptops and tablets, in what year?",
+      "choices": [
+        "2005",
+        "1999",
+        "2002",
+        "2008"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Linus Torvalds created which of these?",
+      "choices": [
+        "Linux",
+        "Microsoft Windows",
+        "Python",
+        "Wikipedia"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What does CPU stand for?",
+      "choices": [
+        "Central Process Unit",
+        "Computer Personal Unit",
+        "Central Processor Unit",
+        "Central Processing Unit"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the name of the process that sends one qubit of information using two bits of classical information?",
+      "choices": [
+        "Quantum Teleportation",
+        "Super Dense Coding",
+        "Quantum Entanglement",
+        "Quantum Programming"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "The C programming language was created by this American computer scientist.",
+      "choices": [
+        "Tim Berners Lee",
+        "al-Khwrizm",
+        "Willis Ware",
+        "Dennis Ritchie"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Who is the founder of Palantir?",
+      "choices": [
+        "Peter Thiel",
+        "Mark Zuckerberg",
+        "Marc Benioff",
+        "Jack Dorsey"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": ".rs is the top-level domain for what country?",
+      "choices": [
+        "Romania",
+        "Russia",
+        "Serbia",
+        "Rwanda"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "In web design, what does CSS stand for?",
+      "choices": [
+        "Counter Strike: Source",
+        "Cascading Style Sheet",
+        "Corrective Style Sheet",
+        "Computer Style Sheet"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "In HTML, which non-standard tag used to be be used to make elements scroll across the viewport?",
+      "choices": [
+        "<scroll></scroll>",
+        "<move></move>",
+        "<marquee></marquee>",
+        "<slide></slide>"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "The computer OEM manufacturer Clevo, known for its Sager notebook line, is based in which country?",
+      "choices": [
+        "United States",
+        "Taiwan",
+        "Germany",
+        "China (People's Republic of)"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the main CPU is the Sega Mega Drive / Sega Genesis?",
+      "choices": [
+        "Zilog Z80",
+        "Yamaha YM2612",
+        "Intel 8088",
+        "Motorola 68000"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What does LTS stand for in the software market?",
+      "choices": [
+        "Long Taco Service",
+        "Long Term Support",
+        "Ludicrous Transfer Speed",
+        "Ludicrous Turbo Speed"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "The Windows OS was delevoped by which company?",
+      "choices": [
+        "Apple",
+        "Nokia",
+        "IBM",
+        "Microsoft"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "How many bits are commonly in a single byte?",
+      "choices": [
+        "Six bits",
+        "Eight bits",
+        "Twelve bits",
+        "Fifteen bits"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What does GHz stand for?",
+      "choices": [
+        "Gigahotz",
+        "Gigahetz",
+        "Gigahertz",
+        "Gigahatz"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What amount of bits commonly equals one byte?",
+      "choices": [
+        "1",
+        "2",
+        "8",
+        "64"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": ".at is the top-level domain for what country?",
+      "choices": [
+        "Argentina",
+        "Australia",
+        "Angola",
+        "Austria"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "On which computer hardware device is the BIOS chip located?",
+      "choices": [
+        "Hard Disk Drive",
+        "Motherboard",
+        "Central Processing Unit",
+        "Graphics Processing Unit"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "On which day did the World Wide Web go online?",
+      "choices": [
+        "December 20, 1990",
+        "December 17, 1996",
+        "November 12, 1990",
+        "November 24, 1995"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the code name for the mobile operating system Android 7.0?",
+      "choices": [
+        "Ice Cream Sandwich",
+        "Jelly Bean",
+        "Nougat",
+        "Marshmallow"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which kind of algorithm is Ron Rivest not famous for creating?",
+      "choices": [
+        "Hashing algorithm",
+        "Secret sharing scheme",
+        "Asymmetric encryption",
+        "Stream cipher"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "The series of the Intel HD graphics generation succeeding that of the 5000 and 6000 series (Broadwell) is called:",
+      "choices": [
+        "HD Graphics 700",
+        "HD Graphics 600",
+        "HD Graphics 7000",
+        "HD Graphics 500"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What does the 'S' in the RSA encryption algorithm stand for?",
+      "choices": [
+        "Secure",
+        "Schottky",
+        "Shamir",
+        "Stable"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What does the term GPU stand for?",
+      "choices": [
+        "Gaming Processor Unit",
+        "Graphics Processing Unit",
+        "Graphite Producing Unit",
+        "Graphical Proprietary Unit"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "While Apple was formed in California, in which western state was Microsoft founded?",
+      "choices": [
+        "Washington",
+        "Colorado",
+        "New Mexico",
+        "Arizona"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What was the first commerically available computer processor?",
+      "choices": [
+        "Intel 486SX",
+        "Intel 4004",
+        "TMS 1000",
+        "AMD AM386"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which of these is the name for the failed key escrow device introduced by the National Security Agency in 1993?",
+      "choices": [
+        "Enigma Machine",
+        "Clipper Chip",
+        "Skipjack",
+        "Nautilus"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Dutch computer scientist Mark Overmars is known for creating which game development engine?",
+      "choices": [
+        "Stencyl",
+        "Game Maker",
+        "Construct",
+        "Torque 2D"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Whistler was the codename of this Microsoft Operating System.",
+      "choices": [
+        "Windows 2000",
+        "Windows 7",
+        "Windows XP",
+        "Windows 95"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "HTML is what type of language?",
+      "choices": [
+        "Macro Language",
+        "Markup Language",
+        "Programming Language",
+        "Scripting Language"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is known as \"the brain\" of the Computer?",
+      "choices": [
+        "Motherboard",
+        "Graphics Processing Unit",
+        "Central Processing Unit",
+        "Keyboard"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What was the first Android version specifically optimized for tablets?",
+      "choices": [
+        "Eclair",
+        "Froyo",
+        "Honeycomb",
+        "Marshmellow"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which of the following computer components can be built using only NAND gates?",
+      "choices": [
+        "CPU",
+        "ALU",
+        "RAM",
+        "Register"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What does the \"MP\" stand for in MP3?",
+      "choices": [
+        "Music Player",
+        "Multi Pass",
+        "Micro Point",
+        "Moving Picture"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which SQL keyword is used to fetch data from a database?",
+      "choices": [
+        "INDEX",
+        "VALUES",
+        "SELECT",
+        "EXEC"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Who is the original author of the realtime physics engine called PhysX?",
+      "choices": [
+        "NovodeX",
+        "Ageia",
+        "Nvidia",
+        "AMD"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which of these programming languages is a low-level language?",
+      "choices": [
+        "Assembly",
+        "Python",
+        "C#",
+        "Pascal"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which data structure does FILO apply to?",
+      "choices": [
+        "Queue",
+        "Heap",
+        "Stack",
+        "Tree"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "CMOS is tech used for constructing integrated circuits. What does CMOS stand for?",
+      "choices": [
+        "Complementary magnetic-ohms-semiconductor",
+        "Computer-made operating system",
+        "Computer-made oscillating static",
+        "Complementary metal-oxide-semiconductor"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What does RAID stand for?",
+      "choices": [
+        "Redundant Array of Independent Disks",
+        "Rapid Access for Indexed Devices",
+        "Range of Applications with Identical Designs",
+        "Randomized Abstract Identification Description"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    }
+  ]
+}

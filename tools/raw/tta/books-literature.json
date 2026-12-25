@@ -1,0 +1,20 @@
+{
+  "id": "books-literature",
+  "name": "Books & Literature",
+  "source": "tta",
+  "ttaCategory": "arts_and_literature",
+  "pulledAt": "2026-12-24T23:40:34.550Z",
+  "questions": [
+    {
+      "q": "[object Object]",
+      "choices": [
+        "Lenox",
+        "Wedgwood",
+        "Spode",
+        "Royal Doulton"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    }
+  ]
+}

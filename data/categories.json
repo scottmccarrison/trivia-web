@@ -1,13 +1,512 @@
 [
-  {"id": "general-knowledge", "name": "General Knowledge", "questionCount": 25},
-  {"id": "entertainment", "name": "Entertainment", "questionCount": 25},
-  {"id": "music", "name": "Music", "questionCount": 25},
-  {"id": "science-nature", "name": "Science & Nature", "questionCount": 25},
-  {"id": "geography", "name": "Geography", "questionCount": 25},
-  {"id": "history", "name": "History", "questionCount": 25},
-  {"id": "sports", "name": "Sports", "questionCount": 25},
-  {"id": "food-drink", "name": "Food & Drink", "questionCount": 25},
-  {"id": "pop-culture", "name": "Pop Culture", "questionCount": 25},
-  {"id": "animals", "name": "Animals", "questionCount": 25},
-  {"id": "mixed", "name": "Mixed", "questionCount": 25}
+  {
+    "id": "us-presidents",
+    "name": "US Presidents",
+    "questionCount": 80,
+    "topic": "us-history"
+  },
+  {
+    "id": "us-civil-war",
+    "name": "US Civil War",
+    "questionCount": 40,
+    "topic": "us-history"
+  },
+  {
+    "id": "american-revolution",
+    "name": "American Revolution",
+    "questionCount": 40,
+    "topic": "us-history"
+  },
+  {
+    "id": "us-constitution",
+    "name": "US Constitution",
+    "questionCount": 40,
+    "topic": "us-history"
+  },
+  {
+    "id": "wwii",
+    "name": "World War II",
+    "questionCount": 61,
+    "topic": "us-history"
+  },
+  {
+    "id": "ww1",
+    "name": "World War I",
+    "questionCount": 49,
+    "topic": "us-history"
+  },
+  {
+    "id": "cold-war",
+    "name": "Cold War",
+    "questionCount": 40,
+    "topic": "us-history"
+  },
+  {
+    "id": "us-civil-rights",
+    "name": "US Civil Rights",
+    "questionCount": 40,
+    "topic": "us-history"
+  },
+  {
+    "id": "vietnam-war",
+    "name": "Vietnam War",
+    "questionCount": 40,
+    "topic": "us-history"
+  },
+  {
+    "id": "war-of-1812",
+    "name": "War of 1812",
+    "questionCount": 40,
+    "topic": "us-history"
+  },
+  {
+    "id": "us-gilded-age",
+    "name": "US Gilded Age",
+    "questionCount": 40,
+    "topic": "us-history"
+  },
+  {
+    "id": "us-state-capitals",
+    "name": "US State Capitals",
+    "questionCount": 62,
+    "topic": "us-geography"
+  },
+  {
+    "id": "us-states",
+    "name": "US States",
+    "questionCount": 80,
+    "topic": "us-geography"
+  },
+  {
+    "id": "us-national-parks",
+    "name": "US National Parks",
+    "questionCount": 41,
+    "topic": "us-geography"
+  },
+  {
+    "id": "us-rivers-mountains",
+    "name": "US Rivers & Mountains",
+    "questionCount": 40,
+    "topic": "us-geography"
+  },
+  {
+    "id": "us-cities",
+    "name": "US Cities",
+    "questionCount": 63,
+    "topic": "us-geography"
+  },
+  {
+    "id": "us-landmarks",
+    "name": "US Landmarks",
+    "questionCount": 48,
+    "topic": "us-geography"
+  },
+  {
+    "id": "world-capitals",
+    "name": "World Capitals",
+    "questionCount": 59,
+    "topic": "world"
+  },
+  {
+    "id": "world-countries",
+    "name": "World Countries",
+    "questionCount": 80,
+    "topic": "world"
+  },
+  {
+    "id": "countries-flags",
+    "name": "Countries & Flags",
+    "questionCount": 42,
+    "topic": "world"
+  },
+  {
+    "id": "countries-currency",
+    "name": "Countries & Currency",
+    "questionCount": 59,
+    "topic": "world"
+  },
+  {
+    "id": "countries-geography",
+    "name": "Countries & Geography",
+    "questionCount": 61,
+    "topic": "world"
+  },
+  {
+    "id": "world-geography",
+    "name": "World Geography",
+    "questionCount": 59,
+    "topic": "world"
+  },
+  {
+    "id": "european-history",
+    "name": "European History",
+    "questionCount": 40,
+    "topic": "world"
+  },
+  {
+    "id": "ancient-civilizations",
+    "name": "Ancient Civilizations",
+    "questionCount": 57,
+    "topic": "world"
+  },
+  {
+    "id": "world-leaders",
+    "name": "World Leaders",
+    "questionCount": 40,
+    "topic": "world"
+  },
+  {
+    "id": "modern-history",
+    "name": "Modern History",
+    "questionCount": 40,
+    "topic": "world"
+  },
+  {
+    "id": "space",
+    "name": "Space",
+    "questionCount": 40,
+    "topic": "science-nature"
+  },
+  {
+    "id": "human-body",
+    "name": "Human Body",
+    "questionCount": 40,
+    "topic": "science-nature"
+  },
+  {
+    "id": "animals",
+    "name": "Animals",
+    "questionCount": 40,
+    "topic": "science-nature"
+  },
+  {
+    "id": "biology",
+    "name": "Biology",
+    "questionCount": 40,
+    "topic": "science-nature"
+  },
+  {
+    "id": "chemistry",
+    "name": "Chemistry",
+    "questionCount": 80,
+    "topic": "science-nature"
+  },
+  {
+    "id": "physics",
+    "name": "Physics",
+    "questionCount": 40,
+    "topic": "science-nature"
+  },
+  {
+    "id": "inventions",
+    "name": "Inventions",
+    "questionCount": 40,
+    "topic": "science-nature"
+  },
+  {
+    "id": "technology",
+    "name": "Technology",
+    "questionCount": 40,
+    "topic": "science-nature"
+  },
+  {
+    "id": "environment",
+    "name": "Environment",
+    "questionCount": 40,
+    "topic": "science-nature"
+  },
+  {
+    "id": "weather",
+    "name": "Weather",
+    "questionCount": 40,
+    "topic": "science-nature"
+  },
+  {
+    "id": "dinosaurs",
+    "name": "Dinosaurs",
+    "questionCount": 40,
+    "topic": "science-nature"
+  },
+  {
+    "id": "medicine",
+    "name": "Medicine",
+    "questionCount": 40,
+    "topic": "science-nature"
+  },
+  {
+    "id": "movies",
+    "name": "Movies",
+    "questionCount": 80,
+    "topic": "entertainment"
+  },
+  {
+    "id": "tv",
+    "name": "TV",
+    "questionCount": 80,
+    "topic": "entertainment"
+  },
+  {
+    "id": "music",
+    "name": "Music",
+    "questionCount": 80,
+    "topic": "entertainment"
+  },
+  {
+    "id": "video-games",
+    "name": "Video Games",
+    "questionCount": 80,
+    "topic": "entertainment"
+  },
+  {
+    "id": "books-literature",
+    "name": "Books & Literature",
+    "questionCount": 74,
+    "topic": "entertainment"
+  },
+  {
+    "id": "comics",
+    "name": "Comics",
+    "questionCount": 66,
+    "topic": "entertainment"
+  },
+  {
+    "id": "cartoons",
+    "name": "Cartoons",
+    "questionCount": 77,
+    "topic": "entertainment"
+  },
+  {
+    "id": "anime",
+    "name": "Anime",
+    "questionCount": 40,
+    "topic": "entertainment"
+  },
+  {
+    "id": "celebrities",
+    "name": "Celebrities",
+    "questionCount": 40,
+    "topic": "entertainment"
+  },
+  {
+    "id": "theater-musicals",
+    "name": "Theater & Musicals",
+    "questionCount": 40,
+    "topic": "entertainment"
+  },
+  {
+    "id": "board-games",
+    "name": "Board Games",
+    "questionCount": 40,
+    "topic": "entertainment"
+  },
+  {
+    "id": "pop-culture",
+    "name": "Pop Culture",
+    "questionCount": 50,
+    "topic": "entertainment"
+  },
+  {
+    "id": "sci-fi-fantasy",
+    "name": "Sci-Fi & Fantasy",
+    "questionCount": 40,
+    "topic": "entertainment"
+  },
+  {
+    "id": "sports-general",
+    "name": "Sports General",
+    "questionCount": 80,
+    "topic": "sports"
+  },
+  {
+    "id": "olympics",
+    "name": "Olympics",
+    "questionCount": 40,
+    "topic": "sports"
+  },
+  {
+    "id": "football",
+    "name": "Football (NFL)",
+    "questionCount": 40,
+    "topic": "sports"
+  },
+  {
+    "id": "basketball",
+    "name": "Basketball",
+    "questionCount": 40,
+    "topic": "sports"
+  },
+  {
+    "id": "baseball",
+    "name": "Baseball",
+    "questionCount": 40,
+    "topic": "sports"
+  },
+  {
+    "id": "soccer",
+    "name": "Soccer",
+    "questionCount": 40,
+    "topic": "sports"
+  },
+  {
+    "id": "other-sports",
+    "name": "Other Sports",
+    "questionCount": 40,
+    "topic": "sports"
+  },
+  {
+    "id": "golf",
+    "name": "Golf",
+    "questionCount": 40,
+    "topic": "sports"
+  },
+  {
+    "id": "tennis",
+    "name": "Tennis",
+    "questionCount": 40,
+    "topic": "sports"
+  },
+  {
+    "id": "hockey",
+    "name": "Hockey",
+    "questionCount": 40,
+    "topic": "sports"
+  },
+  {
+    "id": "food-drink",
+    "name": "Food & Drink",
+    "questionCount": 40,
+    "topic": "food-drink"
+  },
+  {
+    "id": "world-cuisines",
+    "name": "World Cuisines",
+    "questionCount": 40,
+    "topic": "food-drink"
+  },
+  {
+    "id": "cooking",
+    "name": "Cooking",
+    "questionCount": 25,
+    "topic": "food-drink"
+  },
+  {
+    "id": "drinks-coffee",
+    "name": "Drinks & Coffee",
+    "questionCount": 25,
+    "topic": "food-drink"
+  },
+  {
+    "id": "desserts",
+    "name": "Desserts",
+    "questionCount": 25,
+    "topic": "food-drink"
+  },
+  {
+    "id": "wine-beer",
+    "name": "Wine & Beer",
+    "questionCount": 25,
+    "topic": "food-drink"
+  },
+  {
+    "id": "art",
+    "name": "Art",
+    "questionCount": 25,
+    "topic": "arts-letters"
+  },
+  {
+    "id": "authors",
+    "name": "Authors",
+    "questionCount": 25,
+    "topic": "arts-letters"
+  },
+  {
+    "id": "mythology",
+    "name": "Mythology",
+    "questionCount": 25,
+    "topic": "arts-letters"
+  },
+  {
+    "id": "philosophy",
+    "name": "Philosophy",
+    "questionCount": 25,
+    "topic": "arts-letters"
+  },
+  {
+    "id": "architecture",
+    "name": "Architecture",
+    "questionCount": 25,
+    "topic": "arts-letters"
+  },
+  {
+    "id": "photography",
+    "name": "Photography",
+    "questionCount": 25,
+    "topic": "arts-letters"
+  },
+  {
+    "id": "poetry",
+    "name": "Poetry",
+    "questionCount": 25,
+    "topic": "arts-letters"
+  },
+  {
+    "id": "classical-music",
+    "name": "Classical Music",
+    "questionCount": 25,
+    "topic": "arts-letters"
+  },
+  {
+    "id": "general-knowledge",
+    "name": "General Knowledge",
+    "questionCount": 25,
+    "topic": "lifestyle-misc"
+  },
+  {
+    "id": "math",
+    "name": "Math",
+    "questionCount": 25,
+    "topic": "lifestyle-misc"
+  },
+  {
+    "id": "computers",
+    "name": "Computers",
+    "questionCount": 25,
+    "topic": "lifestyle-misc"
+  },
+  {
+    "id": "vehicles",
+    "name": "Vehicles",
+    "questionCount": 25,
+    "topic": "lifestyle-misc"
+  },
+  {
+    "id": "fashion",
+    "name": "Fashion",
+    "questionCount": 25,
+    "topic": "lifestyle-misc"
+  },
+  {
+    "id": "languages",
+    "name": "Languages",
+    "questionCount": 25,
+    "topic": "lifestyle-misc"
+  },
+  {
+    "id": "true-crime",
+    "name": "True Crime (Family-Friendly)",
+    "questionCount": 25,
+    "topic": "lifestyle-misc"
+  },
+  {
+    "id": "holidays",
+    "name": "Holidays",
+    "questionCount": 25,
+    "topic": "lifestyle-misc"
+  },
+  {
+    "id": "mixed",
+    "name": "Mixed",
+    "questionCount": 25,
+    "topic": "lifestyle-misc"
+  }
 ]

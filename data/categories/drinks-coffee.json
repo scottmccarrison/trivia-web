@@ -1,0 +1,281 @@
+{
+  "id": "drinks-coffee",
+  "name": "Drinks & Coffee",
+  "questions": [
+    {
+      "id": "drk-001",
+      "q": "Which espresso-based drink is roughly one-third espresso, one-third steamed milk, and one-third foam?",
+      "choices": [
+        "Cappuccino",
+        "Americano",
+        "Cold brew",
+        "Espresso romano"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "drk-002",
+      "q": "What is an Americano?",
+      "choices": [
+        "Espresso with whipped cream",
+        "Espresso diluted with hot water",
+        "Cold coffee with milk",
+        "Tea with lemon"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "drk-003",
+      "q": "Which coffee brew method steeps grounds in cold water for many hours?",
+      "choices": [
+        "Turkish coffee",
+        "Espresso",
+        "Cold brew",
+        "Moka pot"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "drk-004",
+      "q": "What plant does traditional tea come from?",
+      "choices": [
+        "Coffea arabica",
+        "Camellia japonica",
+        "Theobroma cacao",
+        "Camellia sinensis"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "drk-005",
+      "q": "Which drink is made from finely ground green tea leaves whisked with hot water?",
+      "choices": [
+        "Matcha",
+        "Chai",
+        "Kombucha",
+        "Yerba mate"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "drk-006",
+      "q": "What is a latte?",
+      "choices": [
+        "Straight espresso shot",
+        "Espresso with a larger amount of steamed milk",
+        "Coffee with whiskey",
+        "Iced tea with milk"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "drk-007",
+      "q": "Which soft drink was originally marketed as a patent medicine?",
+      "choices": [
+        "Lemon-lime soda",
+        "Root beer only",
+        "Coca-Cola",
+        "Sparkling water"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "drk-008",
+      "q": "What is the main alcohol in most vodkas?",
+      "choices": [
+        "Methanol",
+        "Glycerin",
+        "Acetic acid",
+        "Ethanol distilled from grain or potato"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "drk-009",
+      "q": "Which spirit is made from fermented sugarcane juice or molasses?",
+      "choices": [
+        "Rum",
+        "Gin",
+        "Tequila",
+        "Brandy"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "drk-010",
+      "q": "What is the base spirit in a classic gin and tonic?",
+      "choices": [
+        "Vodka",
+        "Gin",
+        "Whiskey",
+        "Rum"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "drk-011",
+      "q": "Which coffee drink consists of espresso \"stained\" with a small amount of milk?",
+      "choices": [
+        "Flat white",
+        "Affogato",
+        "Macchiato",
+        "Lungo"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "drk-012",
+      "q": "What does \"single origin\" mean for coffee?",
+      "choices": [
+        "A blend of ten countries",
+        "Decaffeinated beans",
+        "Instant coffee crystals",
+        "Beans from one farm, region, or country"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "drk-013",
+      "q": "Which tea is fully oxidized and often used in English breakfast blends?",
+      "choices": [
+        "Black tea",
+        "Green tea",
+        "White tea",
+        "Herbal rooibos"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "drk-014",
+      "q": "What is kombucha?",
+      "choices": [
+        "A coffee concentrate",
+        "A fermented tea beverage",
+        "A dairy smoothie",
+        "A type of espresso"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "drk-015",
+      "q": "Which Mexican beer style is often served with a lime wedge?",
+      "choices": [
+        "Stout",
+        "Barleywine",
+        "Lager / pale lager",
+        "Lambic"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "drk-016",
+      "q": "What is the primary flavoring in traditional masala chai?",
+      "choices": [
+        "Green tea only",
+        "Coffee beans",
+        "Cocoa nibs",
+        "Black tea with spices like cardamom and ginger"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "drk-017",
+      "q": "Which coffee roast is typically the lightest in color?",
+      "choices": [
+        "Light roast",
+        "French roast",
+        "Italian roast",
+        "Vienna roast"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "drk-018",
+      "q": "What is a frappe?",
+      "choices": [
+        "A hot espresso shot",
+        "An iced blended drink, often coffee-based",
+        "A type of wine",
+        "A milk steam"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "drk-019",
+      "q": "Which spirit is made from blue agave in Mexico?",
+      "choices": [
+        "Rum",
+        "Vodka",
+        "Tequila",
+        "Bourbon"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "drk-020",
+      "q": "What is the standard ratio of espresso shots in a traditional cappuccino?",
+      "choices": [
+        "Four shots black",
+        "No espresso",
+        "Two shots of whiskey",
+        "One shot with equal milk and foam"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "drk-021",
+      "q": "Which sparkling water style is carbonated under pressure?",
+      "choices": [
+        "Soda water / seltzer",
+        "Still water",
+        "Tap water only",
+        "Broth"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "drk-022",
+      "q": "What is cold brew coffee usually served as?",
+      "choices": [
+        "A boiling shot",
+        "A concentrate diluted with water or milk",
+        "A tea bag",
+        "A milk foam"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "drk-023",
+      "q": "Which coffee species is most widely grown commercially?",
+      "choices": [
+        "Coffea canephora only",
+        "Coffea liberica only",
+        "Coffea arabica",
+        "Camellia sinensis"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "drk-024",
+      "q": "What is a cortado?",
+      "choices": [
+        "A large iced coffee",
+        "A tea latte",
+        "A wine spritzer",
+        "Espresso cut with a small amount of warm milk"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "drk-025",
+      "q": "Which drink is made by pouring hot water over ground coffee in a filter?",
+      "choices": [
+        "Drip / filter coffee",
+        "Espresso",
+        "Turkish coffee",
+        "Cold brew"
+      ],
+      "correct": 0
+    }
+  ]
+}

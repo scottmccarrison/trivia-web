@@ -1,0 +1,446 @@
+{
+  "id": "other-sports",
+  "name": "Other Sports",
+  "questions": [
+    {
+      "id": "osp-001",
+      "q": "What car manufacturer gave away their patent for the seat-belt in the interest of saving lives?",
+      "choices": [
+        "Volvo",
+        "Ferrari",
+        "Ford",
+        "Renault"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "osp-002",
+      "q": "Automobiles produced by Tesla Motors operate on which form of energy?",
+      "choices": [
+        "Electricity",
+        "Gasoline",
+        "Diesel",
+        "Nuclear"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "osp-003",
+      "q": "Which of these cars is NOT considered one of the 5 Modern Supercars by Ferrari?",
+      "choices": [
+        "Testarossa",
+        "Enzo Ferrari",
+        "F40",
+        "288 GTO"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "osp-004",
+      "q": "Where are the cars of the brand \"Ferrari\" manufactured?",
+      "choices": [
+        "Italy",
+        "Romania",
+        "Germany",
+        "Russia"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "osp-005",
+      "q": "Which supercar company is from Sweden?",
+      "choices": [
+        "Koenigsegg",
+        "Bugatti",
+        "Lamborghini",
+        "McLaren"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "osp-006",
+      "q": "Which of the following car models has been badge-engineered (rebadged) the most?",
+      "choices": [
+        "Holden Monaro",
+        "Suzuki Swift",
+        "Isuzu Trooper",
+        "Chevy Camaro"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "osp-007",
+      "q": "Which of the following countries has officially banned the civilian use of dash cams in cars?",
+      "choices": [
+        "United States",
+        "Czechia",
+        "South Korea",
+        "Austria"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "osp-008",
+      "q": "How much horsepower is produced by the SD40-2 Locomotive?",
+      "choices": [
+        "3,200",
+        "3,000",
+        "2,578",
+        "2,190"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "osp-009",
+      "q": "Which one of the following is NOT a sub-company of the Volkswagen Group?",
+      "choices": [
+        "Porsche",
+        "Bugatti",
+        "Bentley",
+        "Opel"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "osp-010",
+      "q": "Which car brand does NOT belong to General Motors?",
+      "choices": [
+        "Ford",
+        "Buick",
+        "Cadillac",
+        "Chevrolet"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "osp-011",
+      "q": "Which of the following passenger jets is the longest?",
+      "choices": [
+        "Airbus A350-1000",
+        "Boeing 747-8",
+        "Airbus A330-200",
+        "Boeing 787-10"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "osp-012",
+      "q": "Which of the following vehicles from Ford is named after a WW2 Fighter Plane?",
+      "choices": [
+        "Explorer",
+        "Ranger",
+        "Mustang",
+        "Galaxy"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "osp-013",
+      "q": "Which of the following collision avoidance systems helps airplanes avoid colliding with each other?",
+      "choices": [
+        "GPWS",
+        "OCAS",
+        "TAWS",
+        "TCAS"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "osp-014",
+      "q": "Which Japanese company is the world's largest manufacturer of motorcycles?",
+      "choices": [
+        "Yamaha",
+        "Suzuki",
+        "Kawasaki",
+        "Honda"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "osp-015",
+      "q": "What engine is in the Lexus SC400?",
+      "choices": [
+        "2JZ-GTE",
+        "1UZ-FE",
+        "7M-GTE",
+        "5M-GE"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "osp-016",
+      "q": "Jaguar Cars was previously owned by which car manfacturer?",
+      "choices": [
+        "Chrysler",
+        "General Motors",
+        "Fiat",
+        "Ford"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "osp-017",
+      "q": "When was Cadillac founded?",
+      "choices": [
+        "1964",
+        "1898",
+        "1902",
+        "1985"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "osp-018",
+      "q": "Which of the following Union Pacific 'Big Boy' locomotives was restored to working order in 2019?",
+      "choices": [
+        "4012",
+        "4014",
+        "4004",
+        "4000"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "osp-019",
+      "q": "\"Tomb Raider\" icon Lara Croft was originally called...",
+      "choices": [
+        "Laura Cruz",
+        "Laura Craft",
+        "Laura Croft",
+        "Lara Craft"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "osp-020",
+      "q": "In Terraria, which of the following items does the Martian Saucer mini-boss NOT drop?",
+      "choices": [
+        "Anti-Gravity Hook",
+        "Influx Waver",
+        "Drill Containment Unit",
+        "Cosmic Car Key"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "osp-021",
+      "q": "How long was the World Record Speed Run of Valve Software's \"Half-Life\" that was done in 2014.",
+      "choices": [
+        "45 Minutes, 32 Seconds",
+        "5 Minutes, 50 Seconds",
+        "12 Minutes, 59 Seconds",
+        "20 Minutes, 41 Seconds"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "osp-022",
+      "q": "Which of these Counter-Strike maps is a bomb defuse scenario?",
+      "choices": [
+        "Prodigy",
+        "747",
+        "Havana",
+        "Oilrig"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "osp-023",
+      "q": "What was the world's first video game?",
+      "choices": [
+        "Draughts",
+        "Spacewar!",
+        "Pong",
+        "Space Travel"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "osp-024",
+      "q": "The '64' in the Nintendo-64 console refers to what?",
+      "choices": [
+        "The number of megabytes of RAM",
+        "Capacity of the ROM Cartridges in megabytes",
+        "The bits in the CPU architecture",
+        "Clock speed of the CPU in Hertz"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "osp-025",
+      "q": "Which car is NOT featured in \"Need for Speed: Hot Pursuit 2\"?",
+      "choices": [
+        "Ford Crown Victoria",
+        "BMW Z8",
+        "McLaren F1",
+        "Toyota MR2"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "osp-026",
+      "q": "The map featured in Arma 3 named \"Altis\" is based off of what Greek island?",
+      "choices": [
+        "Ithaca",
+        "Naxos",
+        "Anafi",
+        "Lemnos"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "osp-027",
+      "q": "What name did \"Mario\", from \"Super Mario Brothers\", originally have?",
+      "choices": [
+        "Jumpman",
+        "Ossan",
+        "Mr. Video",
+        "Mario"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "osp-028",
+      "q": "In the Mario Kart series, which game introduced the \"Shield Drifting\" mechanic?",
+      "choices": [
+        "Mario Kart: Double Dash",
+        "Mario Kart Super Circuit",
+        "Mario Kart Arcade GP DX",
+        "Mario Kart DS"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "osp-029",
+      "q": "In the \"Call Of Duty: Zombies\" map \"Origins\", how many steps are there to upgrade a Staff?",
+      "choices": [
+        "7",
+        "5",
+        "3",
+        "4"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "osp-030",
+      "q": "In what year was Hearthstone released?",
+      "choices": [
+        "2011",
+        "2013",
+        "2012",
+        "2014"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "osp-031",
+      "q": "Meryl Silverburgh, a video game character from the Metal Gear series, was originally a character in which game?",
+      "choices": [
+        "Gradius",
+        "Contra",
+        "Policenauts",
+        "Castlevania: Symphony of the Night"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "osp-032",
+      "q": "What mainly favored rifle is used by the Terrorists in Counter Strike: Global Offensive?",
+      "choices": [
+        "AK-47",
+        "AK-74",
+        "M4A4",
+        "CZ-75 AUTO"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "osp-033",
+      "q": "Which of these is NOT a possible drink to be made in the game \"VA-11 HALL-A: Cyberpunk Bartender Action\"?",
+      "choices": [
+        "Fringe Weaver",
+        "Sour Appletini",
+        "Piano Man",
+        "Bad Touch"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "osp-034",
+      "q": "\"Minecraft\" was released from beta in 2011 during a convention held in which city?",
+      "choices": [
+        "Paris",
+        "Bellevue",
+        "London",
+        "Las Vegas"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "osp-035",
+      "q": "How much did the indie game \"Cave Story\" cost when it was first released in 2004?",
+      "choices": [
+        "$0 USD",
+        "$5 USD",
+        "$10 USD",
+        "$15 USD"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "osp-036",
+      "q": "What is the name of the alligator in Where's My Water?",
+      "choices": [
+        "Cranky",
+        "Swampy",
+        "Crocky",
+        "Justice"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "osp-037",
+      "q": "Who wrote the book \"Preburg und seine Umgebungen\"?",
+      "choices": [
+        "Samuil Micu-Klein",
+        "Paul von Ballus",
+        "Grace Aguilar",
+        "Nikolaus Poda von Neuhaus"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "osp-038",
+      "q": "Who wrote the book \"Homo diluvii testis\"?",
+      "choices": [
+        "Alphonsus Maria de Liguori",
+        "Jean Bungartz",
+        "Ramn Ortiz de Zrate",
+        "Johann Jakob Scheuchzer"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "osp-039",
+      "q": "Who wrote the book \"Annulata Danica. En Kritisk Revision af de i Danmark Fundne Annulata Chaetognatha, Gephyrea, Balanoglossi, Discophoreae, Oligochaeta, Gymnocopa og Polychaeta\"?",
+      "choices": [
+        "Grace Aguilar",
+        "Thomas Dilworth",
+        "Franz Xaver Kraus",
+        "Peter August Mller Tauber"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "osp-040",
+      "q": "Who wrote the book \"A Tribute for the Negro\"?",
+      "choices": [
+        "George Fejer",
+        "Armand-Prosper Faugre",
+        "Wilson Armistead",
+        "Liudvikas Adomas Juceviius"
+      ],
+      "correct": 2
+    }
+  ]
+}

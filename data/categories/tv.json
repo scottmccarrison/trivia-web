@@ -1,0 +1,886 @@
+{
+  "id": "tv",
+  "name": "TV",
+  "questions": [
+    {
+      "id": "tvs-001",
+      "q": "Which augmented reality mobile game from 2016 had players catching creatures in real-world locations?",
+      "choices": [
+        "Ingress",
+        "Fortnite",
+        "Among Us",
+        "Pokemon GO"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tvs-002",
+      "q": "Which show is known for the songs \"You are a Pirate\", \"Cooking by the Book\" and \"We Are Number One\"?",
+      "choices": [
+        "Sofia the First",
+        "DuckTales",
+        "Tom and Jerry",
+        "LazyTown"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tvs-003",
+      "q": "What does the internet abbreviation LOL stand for?",
+      "choices": [
+        "Lots of love",
+        "Laughing out loud",
+        "Lost on land",
+        "Literally on line"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tvs-004",
+      "q": "In the TV show \"Cheers\", Sam Malone was a former relief pitcher for which baseball team?",
+      "choices": [
+        "New York Mets",
+        "Baltimore Orioles",
+        "Milwaukee Brewers",
+        "Boston Red Sox"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tvs-005",
+      "q": "Which company makes the Xbox video game console?",
+      "choices": [
+        "Microsoft",
+        "Sony",
+        "Nintendo",
+        "Sega"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tvs-006",
+      "q": "The HBO series \"Game of Thrones\" is based on which series of books?",
+      "choices": [
+        "The Wheel of Time",
+        "Harry Potter",
+        "The Notebook",
+        "A Song of Ice and Fire"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tvs-007",
+      "q": "Which 2010 film by Christopher Nolan follows a team that enters people's dreams?",
+      "choices": [
+        "Interstellar",
+        "The Prestige",
+        "Memento",
+        "Inception"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tvs-008",
+      "q": "In \"Rick And Morty\", who shot \"Mr. Poopybutthole\" in the episode \"Total Rickall\"?",
+      "choices": [
+        "Rick",
+        "Jerry",
+        "Beth",
+        "Morty"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tvs-009",
+      "q": "Which Roald Dahl novel features the eccentric chocolatier Willy Wonka?",
+      "choices": [
+        "James and the Giant Peach",
+        "Matilda",
+        "Charlie and the Chocolate Factory",
+        "The BFG"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tvs-010",
+      "q": "What's Dr. Doofenshmirtz first name?",
+      "choices": [
+        "Hans",
+        "Hank",
+        "Heinz",
+        "Heidi"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tvs-011",
+      "q": "Which fictional detective lives at 221B Baker Street?",
+      "choices": [
+        "Hercule Poirot",
+        "Philip Marlowe",
+        "Sherlock Holmes",
+        "Miss Marple"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tvs-012",
+      "q": "In \"Spongebob Squarepants,\" what is Mr. Krabs' full name?",
+      "choices": [
+        "Eugene G. Krabs",
+        "Eugene J. Krabs",
+        "Eugene D. Krabs",
+        "Eugene H. Krabs"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tvs-013",
+      "q": "Which social network was founded by Mark Zuckerberg and classmates at Harvard?",
+      "choices": [
+        "Twitter",
+        "Instagram",
+        "Snapchat",
+        "Facebook"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tvs-014",
+      "q": "In the Star Trek universe, what color is Vulcan blood?",
+      "choices": [
+        "Blue",
+        "Red",
+        "Purple",
+        "Green"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tvs-015",
+      "q": "Which classic board game involves buying properties and building hotels?",
+      "choices": [
+        "Scrabble",
+        "Monopoly",
+        "Clue",
+        "Risk"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tvs-016",
+      "q": "In Supernatural, what's is Sam's brothers name?",
+      "choices": [
+        "Dean",
+        "Dave",
+        "Steve",
+        "Mike"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tvs-017",
+      "q": "Which ghost in the arcade game Pac-Man is red?",
+      "choices": [
+        "Blinky",
+        "Pinky",
+        "Inky",
+        "Clyde"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tvs-018",
+      "q": "What is the name of the main character in \"The Flash\" TV series?",
+      "choices": [
+        "Oliver Queen",
+        "Bart Allen",
+        "Barry Allen",
+        "Bruce Wayne"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tvs-019",
+      "q": "Which 2016 Disney animated film features the song How Far I'll Go?",
+      "choices": [
+        "Frozen",
+        "Moana",
+        "Tangled",
+        "Raya and the Last Dragon"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tvs-020",
+      "q": "Guy's Grocery Games is hosted by which presenter?",
+      "choices": [
+        "Guy Fieri",
+        "Guy Martin",
+        "Guy Ritchie",
+        "Ainsley Harriott"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tvs-021",
+      "q": "In the TV show 'M*A*S*H', what was the nickname of Corporal Walter O'Reilly?",
+      "choices": [
+        "Hawkeye",
+        "Radar",
+        "Hot Lips",
+        "Trapper"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tvs-022",
+      "q": "Who played Agent Fox Mulder in the TV sci-fi drama \"The X-Files\"?",
+      "choices": [
+        "Gillian Anderson",
+        "Robert Patrick",
+        "Mitch Pileggi",
+        "David Duchovny"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tvs-023",
+      "q": "What country is Cory in the House set in?",
+      "choices": [
+        "Canada",
+        "Venezuala",
+        "The United States of America",
+        "England"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tvs-024",
+      "q": "Which of these Disney shows is classified as an anime?",
+      "choices": [
+        "Cory in the House",
+        "The Emperor's New School",
+        "Hannah Montana",
+        "Stitch!"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tvs-025",
+      "q": "In season one of the US Kitchen Nightmares, Gordan Ramsay tried to save 10 different restaurants. How many ended up closing afterwards?",
+      "choices": [
+        "6",
+        "3",
+        "9",
+        "0"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tvs-026",
+      "q": "What NBC sitcom once saw two of its characters try to pitch NBC on a sitcom about nothing?",
+      "choices": [
+        "Frasier",
+        "Becker",
+        "Friends",
+        "Seinfeld"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tvs-027",
+      "q": "In Game of Thrones what is the name of Jon Snow's sword?",
+      "choices": [
+        "Longclaw",
+        "Oathkeeper",
+        "Widow's Wail",
+        "Needle"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tvs-028",
+      "q": "In \"Star Trek\", what sauce is commonly used by Klingons on bregit lung?",
+      "choices": [
+        "Gazorpazorp pudding",
+        "Sweet chili sauce",
+        "Grapork sauce",
+        "Grapok sauce"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tvs-029",
+      "q": "Cesar Romero played which iconic Batman villain from the 1960's TV show?",
+      "choices": [
+        "The Penguin",
+        "The Riddler",
+        "Mr. Freeze",
+        "The Joker"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tvs-030",
+      "q": "Who sang the theme song for the TV show 'Rawhide'?",
+      "choices": [
+        "Frankie Laine",
+        "Guy Mitchell",
+        "Tennessee Ernie Ford",
+        "Slim Whitman"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tvs-031",
+      "q": "When did Spongebob Squarepants first air?",
+      "choices": [
+        "July 20, 2000",
+        "May 1, 1999",
+        "February 6, 2003",
+        "June 27, 1997"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tvs-032",
+      "q": "In the Sci-Fi television show Doctor Who, who plays the Tenth Doctor?",
+      "choices": [
+        "William Hartnell",
+        "Peter Capaldi",
+        "Peter Davison",
+        "David Tennant"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tvs-033",
+      "q": "Which of these voices wasn't a choice for the House AI in \"The Simpsons Treehouse of Horror\" short, House of Whacks?",
+      "choices": [
+        "Matthew Perry",
+        "George Clooney",
+        "Dennis Miller",
+        "Pierce Brosnan"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tvs-034",
+      "q": "In \"Breaking Bad,\" which main character was planned to be killed in Season 1 but wasn't because the show creator liked the actor?",
+      "choices": [
+        "Saul Goodman",
+        "Gus Fring",
+        "Hank Schrader",
+        "Jesse Pinkman"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tvs-035",
+      "q": "Which of the following was not an actor/actress on the American television show \"Saturday Night Live\" in Season 42?",
+      "choices": [
+        "Mikey Day",
+        "Kate McKinnon",
+        "Sasheer Zamata",
+        "Tina Fey"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tvs-036",
+      "q": "In Naruto: Shippuden, which of the following elements is a \"Kekkei Tta?\"",
+      "choices": [
+        "Particle Style",
+        "Any Doujutsu",
+        "Shadow Style",
+        "Ice Style"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tvs-037",
+      "q": "In \"Star Trek\", what is the Ferengi's First Rule of Acquisition?",
+      "choices": [
+        "Once you have their money, you never give it back.",
+        "Never place friendship above profit",
+        "Greed is Eternal",
+        "Never allow family to stand in the way of opportunity"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tvs-038",
+      "q": "What was the callsign of Commander William Adama in Battlestar Galactica (2004)?",
+      "choices": [
+        "Starbuck",
+        "Apollo",
+        "Husker",
+        "Crashdown"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tvs-039",
+      "q": "In which British seaside town was the BBC sitcom \"Fawlty Towers\" set?",
+      "choices": [
+        "Blackpool",
+        "Torquay",
+        "Bournemouth",
+        "Great Yarmouth"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tvs-040",
+      "q": "In \"The Simpsons\", what is the real name of \"Comic Book Guy\"?",
+      "choices": [
+        "Comic Book Guy",
+        "Edward Stone",
+        "Jack Richardson",
+        "Jeff Albertson"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tvs-041",
+      "q": "Who is the main character in the show \"Burn Notice\"?",
+      "choices": [
+        "Sam Axe",
+        "Michael Westen",
+        "Fiona Glenanne",
+        "Madeline Westen"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tvs-042",
+      "q": "What episode of \"Mr. Bean\" saw him trying to prevent people from seeing him naked?",
+      "choices": [
+        "Mr. Bean Goes to Town",
+        "The Trouble with Mr. Bean",
+        "Mr. Bean in Room 426",
+        "Back to School Mr. Bean"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tvs-043",
+      "q": "On the show \"Rick and Morty\", in episode \"Total Rickall\", who was a parasite?",
+      "choices": [
+        "Beth Smith",
+        "Summer Smith",
+        "Mr. Poopy Butthole",
+        "Pencilvester"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tvs-044",
+      "q": "Who played the sun baby in the original run of Teletubbies?",
+      "choices": [
+        "Pui Fan Lee",
+        "Sue Monroe",
+        "Jessica Smith",
+        "Lisa Brockwell"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tvs-045",
+      "q": "What was the name of the police officer in the cartoon \"Top Cat\"?",
+      "choices": [
+        "Dibble",
+        "Barbrady",
+        "Mahoney",
+        "Murphy"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tvs-046",
+      "q": "In the television show Breaking Bad, what is the street name of Walter and Jesse's notorious product?",
+      "choices": [
+        "Baby Blue",
+        "Blue Sky",
+        "Rock Candy",
+        "Pure Glass"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tvs-047",
+      "q": "In AMC's TV Series \"The Walking Dead\" what are \"Zombies\" referred to as?",
+      "choices": [
+        "Creepers",
+        "Walkers",
+        "Maggots",
+        "Hell Pigs"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tvs-048",
+      "q": "Which track by \"Massive Attack\" is used for the theme of \"House\"?",
+      "choices": [
+        "Teardrop",
+        "Protection",
+        "Angel",
+        "Black Milk"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tvs-049",
+      "q": "In \"Star Trek\", what is the Klingon death ritual?",
+      "choices": [
+        "Kiss the jagged forehead before burial.",
+        "Shoot into space in a torpedo casing.",
+        "Look into sky and yell loudly in mourning.",
+        "Split the deceased's earnings between bloodkin."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tvs-050",
+      "q": "In \"Star Trek\", what is the Klingon delicacy of \"gagh\" made from?",
+      "choices": [
+        "Serpent worms",
+        "Earthworms",
+        "Spaghetti noodles",
+        "Klingworms"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tvs-051",
+      "q": "In the cartoon 'SpongeBob SquarePants', what did the acronym E.V.I.L stand for?",
+      "choices": [
+        "Every Villain Is Lemonade",
+        "Every Villain Is Limes",
+        "Every Villain Is Lemons",
+        "Each Villain Is Lemonade"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tvs-052",
+      "q": "What was the UK \"Who Wants to be a Millionaire?\" cheating scandal known as?",
+      "choices": [
+        "Ingram Cheater",
+        "Major Fraud",
+        "Coughing Major",
+        "Millionaire Crime"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tvs-053",
+      "q": "In the show, Doctor Who, what does T.A.R.D.I.S stand for?",
+      "choices": [
+        "Time And Resting Dimensions In Space",
+        "Time And Relative Dimensions In Style",
+        "Time And Relative Dimensions In Space",
+        "Toilet Aid Rope Dog Is Soup"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tvs-054",
+      "q": "Which former Coronation Street actress was once a hostess on the British Game Show \"Double Your Money\"?",
+      "choices": [
+        "Amanda Barrie",
+        "Sue Nicholls",
+        "Violet Carson",
+        "Jean Alexander"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tvs-055",
+      "q": "Who was the first ever actor to play \"The Doctor\" on \"Doctor Who\"?",
+      "choices": [
+        "David Tennant",
+        "William Hartnell",
+        "Peter Capaldi",
+        "Tom Baker"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tvs-056",
+      "q": "Which of these Nickelodeon game shows aired first?",
+      "choices": [
+        "Nick Arcade",
+        "Finders Keepers",
+        "Nickelodeon Guts",
+        "Double Dare"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tvs-057",
+      "q": "Which actor from The Young Ones also played Lord Flashheart in one episode of Blackadder II?",
+      "choices": [
+        "Rik Mayall",
+        "Adrian Edmondson",
+        "Nigel Planer",
+        "Christopher Ryan"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tvs-058",
+      "q": "In the Netflix show, Stranger Things, what song would Will sing to himself as he was missing?",
+      "choices": [
+        "Love Will Tear Us Apart",
+        "This Charming Man",
+        "Should I Stay or Should I Go?",
+        "Africa"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tvs-059",
+      "q": "In DuckTales, what is the name of the city where all the main characters live?",
+      "choices": [
+        "Duckburg",
+        "Duckwing",
+        "Tailspin",
+        "Wingford"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tvs-060",
+      "q": "What is the Klingon's afterlife called?",
+      "choices": [
+        "Valhalla",
+        "Karon'gahk",
+        "New Jersey",
+        "Sto-vo-kor"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tvs-061",
+      "q": "What is the name of Chris's brother in \"Everybody Hates Chris\"?",
+      "choices": [
+        "Jerome",
+        "Greg",
+        "Joe",
+        "Drew"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tvs-062",
+      "q": "Which of these in the Star Trek series is NOT Klingon food?",
+      "choices": [
+        "Hors d'oeuvre",
+        "Racht",
+        "Gagh",
+        "Bloodwine"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tvs-063",
+      "q": "What was the date of original airing of the pilot episode of My Little Pony: Friendship is Magic?",
+      "choices": [
+        "November 6th, 2010",
+        "April 14th, 1984",
+        "May 18th, 2015",
+        "October 10th, 2010"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tvs-064",
+      "q": "Which character does voice actress Tara Strong NOT voice?",
+      "choices": [
+        "Bubbles (2016)",
+        "Twilight Sparkle",
+        "Timmy Turner",
+        "Harley Quinn"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tvs-065",
+      "q": "In Two and a Half Men, what is Alan Harper's son's name?",
+      "choices": [
+        "John",
+        "Jeremy",
+        "Jake",
+        "James"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tvs-066",
+      "q": "In the episode of SpongeBob SquarePants, \"Survival of the Idiots\", Spongebob called Patrick which nickname?",
+      "choices": [
+        "Starfish",
+        "Larry",
+        "Dirty Dan",
+        "Pinhead"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tvs-067",
+      "q": "How long was Ken Jennings' win streak on Jeopardy?",
+      "choices": [
+        "88",
+        "74",
+        "49",
+        "62"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tvs-068",
+      "q": "On the NBC show Community what was Star Burns' real name?",
+      "choices": [
+        "Alex",
+        "Todd",
+        "Neal",
+        "Grimus"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tvs-069",
+      "q": "What is the name of the main antagonists in Battlestar Galactica?",
+      "choices": [
+        "The Cylons",
+        "The Collective",
+        "The Federation",
+        "The Rebels"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tvs-070",
+      "q": "In season one of the Netflix political drama \"House of Cards\", what government position does Frank Underwood hold?",
+      "choices": [
+        "Attorney General",
+        "President",
+        "House Majority Whip",
+        "Chief of Staff"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tvs-071",
+      "q": "Who won the 10th season of Big Brother in the United States?",
+      "choices": [
+        "Adam Jasinski",
+        "Hayden Moss",
+        "Dick Donato",
+        "Dan Gheesling"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tvs-072",
+      "q": "In the TV series \"Person of Interest\", who plays the character \"Harold Finch\"?",
+      "choices": [
+        "Jim Caviezel",
+        "Taraji P. Henson",
+        "Kevin Chapman",
+        "Michael Emerson"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tvs-073",
+      "q": "What was the name of the inflatable duck sacrified to the crowd at the end of Episode 34 of the 18th season of Big Brother?",
+      "choices": [
+        "Esteban",
+        "Pablo",
+        "Carlos",
+        "Duckster"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tvs-074",
+      "q": "This composer worked on the 2003 TV series Battlestar Galatica.",
+      "choices": [
+        "Bear McCreary",
+        "Ramin Djawadi",
+        "Jeremy Soule",
+        "Harry Gregson-Williams"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tvs-075",
+      "q": "Which actor was not a major character in TV Show Freaks and Geeks?",
+      "choices": [
+        "Jason Segel",
+        "Seth Rogen",
+        "James Franco",
+        "Jonah Hill"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tvs-076",
+      "q": "Which actor portrays \"Walter White\" in the series \"Breaking Bad\"?",
+      "choices": [
+        "Andrew Lincoln",
+        "Aaron Paul",
+        "Bryan Cranston",
+        "RJ Mitte"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tvs-077",
+      "q": "Pat Cashman, the announcer for Super Smash Brothers: Brawl, also featured prominently in what famous TV show?",
+      "choices": [
+        "The Muppet Show",
+        "Scooby-Doo",
+        "Seinfeld",
+        "Bill Nye the Science Guy"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tvs-078",
+      "q": "Which PBS station was the first station to air \"Monty Python's Flying Circus\" (1969-1974) in the United States?",
+      "choices": [
+        "KLCS (Los Angeles)",
+        "KERA (Dallas-Fort Worth)",
+        "WETA (Washington D.C.)",
+        "WNET (New York City)"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tvs-079",
+      "q": "In the television show \"Lazy Town\", who is the actor of Robbie Rotten?",
+      "choices": [
+        "Adam Sandler",
+        "Magns Scheving",
+        "Stefn Stefnsson",
+        "Stephen Carl"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tvs-080",
+      "q": "\"The A Team\" first aired in the USA and in the UK in what year?",
+      "choices": [
+        "1981",
+        "1983",
+        "1985",
+        "1987"
+      ],
+      "correct": 1
+    }
+  ]
+}

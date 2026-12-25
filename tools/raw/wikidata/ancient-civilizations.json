@@ -1,0 +1,173 @@
+{
+  "id": "ancient-civilizations",
+  "name": "Ancient Civilizations",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:59:09.841Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "Which ancient civilization built the pyramids at Giza?",
+      "choices": [
+        "Ancient Egypt",
+        "Ancient Rome",
+        "Indus Valley",
+        "Mesopotamia"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Which civilization built the Colosseum?",
+      "choices": [
+        "Ancient Greece",
+        "Ancient Egypt",
+        "Phoenicia",
+        "Ancient Rome"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What writing system did ancient Sumerians develop?",
+      "choices": [
+        "Cuneiform",
+        "Alphabet",
+        "Linear B",
+        "Hieroglyphics"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Which ancient city was buried by Mount Vesuvius in 79 AD?",
+      "choices": [
+        "Pompeii",
+        "Carthage",
+        "Sparta",
+        "Athens"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What ancient wonder stood in Alexandria?",
+      "choices": [
+        "Colossus of Rhodes",
+        "Hanging Gardens",
+        "Temple of Artemis",
+        "Lighthouse of Alexandria"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Which civilization built Machu Picchu?",
+      "choices": [
+        "Olmec",
+        "Aztec",
+        "Maya",
+        "Inca"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What ancient people built ziggurats in Mesopotamia?",
+      "choices": [
+        "Hittites",
+        "Sumerians",
+        "Phoenicians",
+        "Scythians"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Which Greek city-state was known for its military training?",
+      "choices": [
+        "Thebes",
+        "Athens",
+        "Sparta",
+        "Corinth"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What ancient empire was ruled by Cyrus the Great?",
+      "choices": [
+        "Roman Empire",
+        "Persian Empire",
+        "Maurya Empire",
+        "Macedonian Empire"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What ancient writing used pictures and was used in Egypt?",
+      "choices": [
+        "Cuneiform",
+        "Linear A",
+        "Hieroglyphics",
+        "Runes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Which ancient civilization developed democracy in Athens?",
+      "choices": [
+        "Phoenicia",
+        "Ancient Rome",
+        "Ancient Egypt",
+        "Ancient Greece"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What road connected the Roman Empire and was famous for its durability?",
+      "choices": [
+        "Royal Road",
+        "Roman roads / Appian Way",
+        "Amber Road only",
+        "Silk Road"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Which ancient people were famous seafarers and created an alphabet?",
+      "choices": [
+        "Minoans",
+        "Phoenicians",
+        "Etruscans",
+        "Numidians"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What ancient city-state defeated Persia at Marathon?",
+      "choices": [
+        "Athens",
+        "Argos",
+        "Corinth",
+        "Sparta"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Which Minoan city on Crete is associated with a legendary labyrinth?",
+      "choices": [
+        "Mycenae",
+        "Sparta",
+        "Troy",
+        "Knossos"
+      ],
+      "correct": 3
+    }
+  ]
+}

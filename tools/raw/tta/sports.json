@@ -1,0 +1,20 @@
+{
+  "id": "sports",
+  "name": "Sports",
+  "source": "tta",
+  "ttaCategory": "sport_and_leisure",
+  "pulledAt": "2026-12-24T23:40:21.679Z",
+  "questions": [
+    {
+      "q": "[object Object]",
+      "choices": [
+        "Stoke Mandeville",
+        "Great Ormond Street",
+        "Addenbrooke's",
+        "Guy's"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    }
+  ]
+}

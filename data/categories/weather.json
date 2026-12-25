@@ -1,0 +1,446 @@
+{
+  "id": "weather",
+  "name": "Weather",
+  "questions": [
+    {
+      "id": "wea-001",
+      "q": "What instrument measures atmospheric pressure?",
+      "choices": [
+        "Anemometer",
+        "Thermometer",
+        "Barometer",
+        "Hygrometer"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wea-002",
+      "q": "What scale is commonly used to rate tornado intensity?",
+      "choices": [
+        "Saffir-Simpson scale",
+        "Richter scale",
+        "Beaufort scale",
+        "Fujita scale"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wea-003",
+      "q": "What scale rates hurricane wind intensity?",
+      "choices": [
+        "Saffir-Simpson scale",
+        "Fujita scale",
+        "Richter scale",
+        "Mercalli scale"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wea-004",
+      "q": "What weather phenomenon is a rapidly rotating column of air over land?",
+      "choices": [
+        "Blizzard",
+        "Monsoon",
+        "Hurricane",
+        "Tornado"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wea-005",
+      "q": "What tropical storm system is called a hurricane in the Atlantic?",
+      "choices": [
+        "Tropical cyclone",
+        "Typhoon only",
+        "Tornado",
+        "Cyclonic wave"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wea-006",
+      "q": "What frozen precipitation falls as ice crystals?",
+      "choices": [
+        "Graupel only",
+        "Hail",
+        "Snow",
+        "Sleet"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wea-007",
+      "q": "What electrical discharge during a storm is called lightning?",
+      "choices": [
+        "St. Elmo's fire",
+        "Aurora",
+        "Thunder",
+        "Lightning"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wea-008",
+      "q": "What instrument measures wind speed?",
+      "choices": [
+        "Thermometer",
+        "Rain gauge",
+        "Anemometer",
+        "Barometer"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wea-009",
+      "q": "What weather condition involves falling ice pellets larger than 5 mm?",
+      "choices": [
+        "Hail",
+        "Snow",
+        "Sleet",
+        "Graupel"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wea-010",
+      "q": "What warm ocean current influences global weather patterns?",
+      "choices": [
+        "Gulf Stream only",
+        "El Nino",
+        "La Nina",
+        "Humboldt Current"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wea-011",
+      "q": "What cloud type is often associated with thunderstorms?",
+      "choices": [
+        "Cumulonimbus",
+        "Stratus",
+        "Altostratus",
+        "Cirrus"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wea-012",
+      "q": "What temperature scale sets water freezing at 32 degrees?",
+      "choices": [
+        "Celsius",
+        "Fahrenheit",
+        "Kelvin",
+        "Rankine"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wea-013",
+      "q": "What seasonal wind shift brings heavy rains to South Asia?",
+      "choices": [
+        "Trade winds",
+        "Monsoon",
+        "Chinook",
+        "Mistral"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wea-014",
+      "q": "What instrument measures humidity?",
+      "choices": [
+        "Thermometer",
+        "Barometer",
+        "Anemometer",
+        "Hygrometer"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wea-015",
+      "q": "What phenomenon is a prolonged period of abnormally low rainfall?",
+      "choices": [
+        "Drought",
+        "Blizzard",
+        "Flood",
+        "Tornado outbreak"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wea-016",
+      "q": "What is the Polish city known to Germans as Danzig?",
+      "choices": [
+        "Warsaw",
+        "Zakopane",
+        "Gdask",
+        "Pozna"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wea-017",
+      "q": "How many countries are inside the United Kingdom?",
+      "choices": [
+        "Four",
+        "Two",
+        "Three",
+        "One"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wea-018",
+      "q": "Where is Fort Marlborough located?",
+      "choices": [
+        "Singapore",
+        "London",
+        "Bengkulu",
+        "Dover"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wea-019",
+      "q": "Where would you find the \"Spanish Steps\"?",
+      "choices": [
+        "Barcelona, Spain",
+        "Berlin, Germany",
+        "London, England",
+        "Rome, Italy"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wea-020",
+      "q": "In what part of Wales will you find the village Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch?",
+      "choices": [
+        "Pembrokeshire",
+        "Anglesey",
+        "Wrexham",
+        "Bridgend"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wea-021",
+      "q": "What is the region conjoining Pakistan, India, and China with unknown leadership called?",
+      "choices": [
+        "Andorra",
+        "Kashmir",
+        "Gibraltar",
+        "Quin"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wea-022",
+      "q": "Which of these countries is the smallest by population?",
+      "choices": [
+        "Slovakia",
+        "Finland",
+        "Norway",
+        "Hong Kong"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wea-023",
+      "q": "Which of these countries is \"doubly landlocked\" (surrounded entirely by one or more landlocked countries)?",
+      "choices": [
+        "Uzbekistan",
+        "Switzerland",
+        "Bolivia",
+        "Ethiopia"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wea-024",
+      "q": "When does Finland celebrate their independence day?",
+      "choices": [
+        "January 2nd",
+        "November 12th",
+        "February 8th",
+        "December 6th"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wea-025",
+      "q": "What is the official language of Costa Rica?",
+      "choices": [
+        "Spanish",
+        "English",
+        "Portuguese",
+        "Creole"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wea-026",
+      "q": "What is the name of one of the Neo-Aramaic languages spoken by the Jewish population from Northwestern Iraq?",
+      "choices": [
+        "Hulaul",
+        "Lishana Deni",
+        "Lishan Didan",
+        "Chaldean Neo-Aramaic"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wea-027",
+      "q": "Where is the city of Haarlem located?",
+      "choices": [
+        "Germany",
+        "United States",
+        "Switzerland",
+        "The Netherlands"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wea-028",
+      "q": "How many federal states does Germany have?",
+      "choices": [
+        "13",
+        "32",
+        "16",
+        "25"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wea-029",
+      "q": "The land mass of modern day Turkey is called what?",
+      "choices": [
+        "Ismuth of Ottoma",
+        "Ottoma",
+        "Anatolia",
+        "Ismuth of Anatolia"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wea-030",
+      "q": "How many timezones does Russia have?",
+      "choices": [
+        "11",
+        "6",
+        "24",
+        "16"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wea-031",
+      "q": "Which of these countries is not written in its native language?",
+      "choices": [
+        "Slovako",
+        "Suomi",
+        "Schweiz",
+        "Ellda"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wea-032",
+      "q": "Greenland is a part of which kingdom?",
+      "choices": [
+        "Denmark",
+        "Sweden",
+        "Norway",
+        "United Kingdom"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wea-033",
+      "q": "What is the name of New Zealand's indigenous people?",
+      "choices": [
+        "Maori",
+        "Vikings",
+        "Polynesians",
+        "Samoans"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wea-034",
+      "q": "What is the official language of Bhutan?",
+      "choices": [
+        "Dzongkha",
+        "Ladakhi",
+        "Karen",
+        "Groma"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wea-035",
+      "q": "The following Spanish provinces are located in the northern area of Spain except:",
+      "choices": [
+        "Asturias",
+        "Navarre",
+        "Len",
+        "Murcia"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wea-036",
+      "q": "Which of these cities is NOT in England?",
+      "choices": [
+        "Edinburgh",
+        "Oxford",
+        "Manchester",
+        "Southampton"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wea-037",
+      "q": "Which English county will you find the University of East Anglia?",
+      "choices": [
+        "Norfolk",
+        "Suffolk",
+        "Essex",
+        "Cambridgeshire"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wea-038",
+      "q": "Which of these is NOT a province in China?",
+      "choices": [
+        "Yangtze",
+        "Fujian",
+        "Sichuan",
+        "Guangdong"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wea-039",
+      "q": "In which Indian city can the Taj Mahal be found?",
+      "choices": [
+        "Mumbai",
+        "Faridabad",
+        "Agra",
+        "Thane"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wea-040",
+      "q": "Where are the Nazca Lines located?",
+      "choices": [
+        "Brazil",
+        "Colombia",
+        "Ecuador",
+        "Peru"
+      ],
+      "correct": 3
+    }
+  ]
+}

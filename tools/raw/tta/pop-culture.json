@@ -1,0 +1,20 @@
+{
+  "id": "pop-culture",
+  "name": "Pop Culture",
+  "source": "tta",
+  "ttaCategory": "society_and_culture",
+  "pulledAt": "2026-12-24T23:40:48.242Z",
+  "questions": [
+    {
+      "q": "[object Object]",
+      "choices": [
+        "Bat",
+        "Lion",
+        "Owl",
+        "Bull"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    }
+  ]
+}

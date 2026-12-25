@@ -1,6 +1,11 @@
 #!/usr/bin/env node
 // Validates bundled trivia question packs under data/.
 // ES module (root package.json has "type": "module"). Run: node scripts/validate-packs.js
+//
+// Pack size policy: 25-80 questions per pack (env overridable).
+// Every non-`mixed` index entry must have a category file; every category file
+// must have an index entry. `mixed` is index-only.
+// data/taxonomy.json must list every pack and every pack must have a topic.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -10,22 +15,12 @@ const ROOT = path.resolve(__dirname, '..');
 const DATA_DIR = path.join(ROOT, 'data');
 const INDEX_FILE = path.join(DATA_DIR, 'categories.json');
 const CATEGORY_DIR = path.join(DATA_DIR, 'categories');
+const TAXONOMY_FILE = path.join(DATA_DIR, 'taxonomy.json');
 
-const EXPECTED_IDS = [
-  'general-knowledge',
-  'entertainment',
-  'music',
-  'science-nature',
-  'geography',
-  'history',
-  'sports',
-  'food-drink',
-  'pop-culture',
-  'animals',
-];
 // Index-only entry: runtime sampling, no question file allowed.
 const MIXED_ID = 'mixed';
-const QUESTIONS_PER_PACK = 25;
+const MIN_QUESTIONS_PER_PACK = Number(process.env.MIN_QUESTIONS_PER_PACK || 25);
+const MAX_QUESTIONS_PER_PACK = Number(process.env.MAX_QUESTIONS_PER_PACK || 80);
 const MIN_INDEX_USES = 3;
 
 const errors = [];
@@ -119,11 +114,12 @@ function validateCategoryFile(id, name, indexEntry) {
     err(`${label}: "questions" must be an array`);
     return;
   }
-  if (pack.questions.length !== QUESTIONS_PER_PACK) {
-    err(`${label}: expected exactly ${QUESTIONS_PER_PACK} questions, found ${pack.questions.length}`);
+  const n = pack.questions.length;
+  if (n < MIN_QUESTIONS_PER_PACK || n > MAX_QUESTIONS_PER_PACK) {
+    err(`${label}: expected ${MIN_QUESTIONS_PER_PACK}-${MAX_QUESTIONS_PER_PACK} questions, found ${n}`);
   }
-  if (indexEntry.questionCount !== pack.questions.length) {
-    err(`${label}: index questionCount ${indexEntry.questionCount} != actual ${pack.questions.length}`);
+  if (indexEntry.questionCount !== n) {
+    err(`${label}: index questionCount ${indexEntry.questionCount} != actual ${n}`);
   }
 
   const seenIds = new Set();
@@ -135,10 +131,69 @@ function validateCategoryFile(id, name, indexEntry) {
     if (q && Number.isInteger(q.correct) && q.correct >= 0 && q.correct <= 3) dist[q.correct]++;
   });
   dist.forEach((count, i) => {
-    if (count < MIN_INDEX_USES) {
+    if (count < MIN_INDEX_USES && n >= MIN_INDEX_USES * 2) {
       warn(`${label}: correct index ${i} used only ${count} time(s) (< ${MIN_INDEX_USES}); distribution [${dist.join(', ')}]`);
     }
   });
+}
+
+function validateTaxonomy(index) {
+  const taxonomy = readJson(TAXONOMY_FILE, 'taxonomy');
+  if (!taxonomy) return;
+  if (!taxonomy.topics || !Array.isArray(taxonomy.topics)) {
+    err('taxonomy: data/taxonomy.json must have a "topics" array');
+    return;
+  }
+
+  const packToTopic = new Map();
+  const taxonomyPacks = new Set();
+  const topicIds = new Set();
+
+  for (const topic of taxonomy.topics) {
+    if (!topic || typeof topic.id !== 'string' || typeof topic.name !== 'string' || !Array.isArray(topic.packs)) {
+      err('taxonomy: each topic needs string "id", string "name", array "packs"');
+      continue;
+    }
+    if (topicIds.has(topic.id)) err(`taxonomy: duplicate topic id "${topic.id}"`);
+    topicIds.add(topic.id);
+    for (const packId of topic.packs) {
+      if (typeof packId !== 'string' || !packId) {
+        err(`taxonomy: topic "${topic.id}" has an empty pack id`);
+        continue;
+      }
+      if (taxonomyPacks.has(packId)) {
+        err(`taxonomy: pack "${packId}" listed under more than one topic`);
+      }
+      taxonomyPacks.add(packId);
+      packToTopic.set(packId, topic.id);
+    }
+  }
+
+  const indexIds = new Set();
+  for (const entry of index) {
+    if (!entry || typeof entry.id !== 'string') continue;
+    if (entry.id === MIXED_ID) continue;
+    indexIds.add(entry.id);
+    if (typeof entry.topic !== 'string' || !entry.topic) {
+      err(`index[${entry.id}]: missing required "topic"`);
+    } else if (!topicIds.has(entry.topic)) {
+      err(`index[${entry.id}]: topic "${entry.topic}" is not in taxonomy.json`);
+    } else if (packToTopic.get(entry.id) && packToTopic.get(entry.id) !== entry.topic) {
+      err(`index[${entry.id}]: topic "${entry.topic}" != taxonomy topic "${packToTopic.get(entry.id)}"`);
+    }
+    if (!taxonomyPacks.has(entry.id)) {
+      err(`taxonomy: pack "${entry.id}" is in categories.json but missing from taxonomy.json`);
+    }
+  }
+
+  for (const packId of taxonomyPacks) {
+    if (!indexIds.has(packId)) {
+      err(`taxonomy: pack "${packId}" is listed in taxonomy.json but missing from categories.json`);
+    }
+    if (!fs.existsSync(path.join(CATEGORY_DIR, `${packId}.json`))) {
+      err(`taxonomy: pack "${packId}" has no data/categories/${packId}.json file`);
+    }
+  }
 }
 
 function main() {
@@ -155,38 +210,41 @@ function main() {
           err(`index[${i}]: must have string "id", string "name", integer "questionCount"`);
           return;
         }
+        if (typeof entry.topic !== 'string' || !entry.topic) {
+          err(`index[${i}] (${entry.id}): must have non-empty string "topic"`);
+        }
         if (seen.has(entry.id)) err(`index: duplicate id "${entry.id}"`);
         seen.add(entry.id);
       });
-
-      for (const id of EXPECTED_IDS) {
-        if (!ids.includes(id)) err(`index: missing expected category "${id}"`);
-      }
 
       const mixedEntries = index.filter((e) => e && e.id === MIXED_ID);
       if (mixedEntries.length > 1) err('index: "mixed" listed more than once');
       if (mixedEntries.length === 1 && fs.existsSync(path.join(CATEGORY_DIR, `${MIXED_ID}.json`))) {
         err(`[${MIXED_ID}]: must not have a question file; mixed is runtime sampling`);
       }
+      if (mixedEntries.length === 0) err('index: missing "mixed" entry');
 
       for (const entry of index) {
         if (!entry || typeof entry.id !== 'string') continue;
         if (entry.id === MIXED_ID) continue;
-        if (!EXPECTED_IDS.includes(entry.id)) {
-          err(`index: unexpected category "${entry.id}"`);
-          continue;
-        }
         validateCategoryFile(entry.id, entry.name, entry);
       }
+
+      validateTaxonomy(index);
     }
   }
 
   // Category files without index entries.
   if (fs.existsSync(CATEGORY_DIR)) {
+    const indexIds = new Set((index || []).map((e) => e && e.id).filter(Boolean));
     for (const f of fs.readdirSync(CATEGORY_DIR)) {
       if (!f.endsWith('.json')) continue;
       const id = f.slice(0, -'.json'.length);
-      if (!EXPECTED_IDS.includes(id)) err(`category file ${f} is not an expected category`);
+      if (id === MIXED_ID) {
+        err(`category file ${f} must not exist; mixed is runtime sampling`);
+        continue;
+      }
+      if (!indexIds.has(id)) err(`category file ${f} is not listed in categories.json`);
     }
   } else {
     err(`missing directory ${path.relative(ROOT, CATEGORY_DIR)}`);
@@ -199,8 +257,11 @@ function main() {
     console.error(`FAILED: ${errors.length} error(s), ${warnings.length} warning(s)`);
     process.exit(1);
   }
-  const total = EXPECTED_IDS.length * QUESTIONS_PER_PACK;
-  console.log(`OK: ${EXPECTED_IDS.length} packs, ${total} questions validated (${warnings.length} warning(s))`);
+  const packCount = (index || []).filter((e) => e && e.id !== MIXED_ID).length;
+  const total = (index || [])
+    .filter((e) => e && e.id !== MIXED_ID)
+    .reduce((n, e) => n + (e.questionCount || 0), 0);
+  console.log(`OK: ${packCount} packs, ${total} questions validated (${warnings.length} warning(s))`);
   process.exit(0);
 }
 

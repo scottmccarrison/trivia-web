@@ -1,0 +1,446 @@
+{
+  "id": "inventions",
+  "name": "Inventions",
+  "questions": [
+    {
+      "id": "inv-001",
+      "q": "Who is credited with inventing the practical incandescent light bulb?",
+      "choices": [
+        "Humphry Davy",
+        "Nikola Tesla",
+        "Alexander Graham Bell",
+        "Thomas Edison"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "inv-002",
+      "q": "Who invented the telephone?",
+      "choices": [
+        "Alexander Graham Bell",
+        "Elisha Gray",
+        "Thomas Edison",
+        "Guglielmo Marconi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "inv-003",
+      "q": "Which brothers are credited with the first powered airplane flight?",
+      "choices": [
+        "Wright cousins",
+        "Wright brothers",
+        "Lumiere brothers",
+        "Bell brothers"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "inv-004",
+      "q": "Who is associated with the development of the World Wide Web?",
+      "choices": [
+        "Bill Gates",
+        "Vint Cerf",
+        "Tim Berners-Lee",
+        "Steve Jobs"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "inv-005",
+      "q": "What printing technology did Johannes Gutenberg develop?",
+      "choices": [
+        "Typewriter",
+        "Lithography",
+        "Offset printing",
+        "Movable-type printing press"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "inv-006",
+      "q": "Who discovered penicillin?",
+      "choices": [
+        "Joseph Lister",
+        "Louis Pasteur",
+        "Alexander Fleming",
+        "Robert Koch"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "inv-007",
+      "q": "What device did Samuel Morse help develop for long-distance communication?",
+      "choices": [
+        "Telegraph",
+        "Radio",
+        "Fax machine",
+        "Telephone"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "inv-008",
+      "q": "Who is credited with inventing the first successful polio vaccine?",
+      "choices": [
+        "Jonas Salk",
+        "Albert Sabin only",
+        "Edward Jenner",
+        "Louis Pasteur"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "inv-009",
+      "q": "What everyday fastener did Whitney help popularize in manufacturing?",
+      "choices": [
+        "Zipper",
+        "Interchangeable parts system",
+        "Velcro",
+        "Safety pin"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "inv-010",
+      "q": "Who invented the first practical camera photograph process with Nipce heritage?",
+      "choices": [
+        "Polaroid",
+        "Louis Daguerre",
+        "Kodak Brownie",
+        "George Eastman"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "inv-011",
+      "q": "What engine type is associated with James Watt's improvements?",
+      "choices": [
+        "Internal combustion",
+        "Jet engine",
+        "Steam engine",
+        "Electric motor"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "inv-012",
+      "q": "Who is credited with inventing the first mechanical computer design concepts?",
+      "choices": [
+        "Charles Babbage",
+        "John von Neumann",
+        "Alan Turing",
+        "Ada Lovelace"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "inv-013",
+      "q": "What material did John Wesley Hyatt help develop as an early plastic?",
+      "choices": [
+        "Bakelite",
+        "Nylon",
+        "Celluloid",
+        "Polyethylene"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "inv-014",
+      "q": "Which inventor is associated with the phonograph?",
+      "choices": [
+        "Guglielmo Marconi",
+        "Nikola Tesla",
+        "Emile Berliner",
+        "Thomas Edison"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "inv-015",
+      "q": "Who invented the first commercially successful typewriter with Remington?",
+      "choices": [
+        "Eli Whitney",
+        "Christopher Latham Sholes",
+        "John Deere",
+        "Samuel Morse"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "inv-016",
+      "q": "How many bytes are in a single Kibibyte?",
+      "choices": [
+        "2400",
+        "1000",
+        "1024",
+        "1240"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "inv-017",
+      "q": "Color model CMYK stands for?",
+      "choices": [
+        "Cream, Maroon, Yellow, and Black",
+        "Cyan, Magenta, Yellow, and Black",
+        "Cyan, Magenta, Yellow, and Khaki",
+        "Cream, Maroon, Yellow, and Khaki"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "inv-018",
+      "q": "What port does HTTP run on?",
+      "choices": [
+        "53",
+        "443",
+        "80",
+        "23"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "inv-019",
+      "q": "What does AD stand for in relation to Windows Operating Systems?",
+      "choices": [
+        "Active Directory",
+        "Alternative Drive",
+        "Automated Database",
+        "Active Department"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "inv-020",
+      "q": "What is the codename of the eighth generation Intel Core micro-architecture launched in October 2017?",
+      "choices": [
+        "Sandy Bridge",
+        "Skylake",
+        "Broadwell",
+        "Coffee Lake"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "inv-021",
+      "q": "In programming, what do you call functions with the same name but different implementations?",
+      "choices": [
+        "Overriding",
+        "Overloading",
+        "Abstracting",
+        "Inheriting"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "inv-022",
+      "q": "In the programming language Java, which of these keywords would you put on a variable to make sure it doesn't get modified?",
+      "choices": [
+        "Static",
+        "Private",
+        "Final",
+        "Public"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "inv-023",
+      "q": "How many bits make up the significand portion of a single precision floating point number?",
+      "choices": [
+        "23",
+        "8",
+        "53",
+        "15"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "inv-024",
+      "q": "In the programming language \"Python\", which of these statements would display the string \"Hello World\" correctly?",
+      "choices": [
+        "print(\"Hello World\")",
+        "console.log(\"Hello World\")",
+        "echo \"Hello World\"",
+        "printf(\"Hello World\")"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "inv-025",
+      "q": "Who invented the \"Spanning Tree Protocol\"?",
+      "choices": [
+        "Paul Vixie",
+        "Vint Cerf",
+        "Michael Roberts",
+        "Radia Perlman"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "inv-026",
+      "q": "On Twitter, what was the original character limit for a Tweet?",
+      "choices": [
+        "140",
+        "120",
+        "160",
+        "100"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "inv-027",
+      "q": "Which of the following is a personal computer made by the Japanese company Fujitsu?",
+      "choices": [
+        "FM-7",
+        "PC-9801",
+        "Xmillennium",
+        "MSX"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "inv-028",
+      "q": "When did the online streaming service \"Mixer\" launch?",
+      "choices": [
+        "2016",
+        "2013",
+        "2009",
+        "2011"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "inv-029",
+      "q": "What does the acronym CDN stand for in terms of networking?",
+      "choices": [
+        "Content Distribution Network",
+        "Computational Data Network",
+        "Compressed Data Network",
+        "Content Delivery Network"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "inv-030",
+      "q": "Moore's law originally stated that the number of transistors on a microprocessor chip would double every...",
+      "choices": [
+        "Year",
+        "Four Years",
+        "Two Years",
+        "Eight Years"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "inv-031",
+      "q": "The internet domain .fm is the country-code top-level domain for which Pacific Ocean island nation?",
+      "choices": [
+        "Fiji",
+        "Micronesia",
+        "Tuvalu",
+        "Marshall Islands"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "inv-032",
+      "q": "What does \"LCD\" stand for?",
+      "choices": [
+        "Liquid Crystal Display",
+        "Language Control Design",
+        "Last Common Difference",
+        "Long Continuous Design"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "inv-033",
+      "q": "Generally, which component of a computer draws the most power?",
+      "choices": [
+        "Hard Drive",
+        "Processor",
+        "Power Supply",
+        "Video Card"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "inv-034",
+      "q": "The Electron computer was released in Britain during 1983 for the home computing market, by which company?",
+      "choices": [
+        "Sinclair Research",
+        "Acorn Computers",
+        "Amstrad PLC",
+        "Commodore Business Machines"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "inv-035",
+      "q": "What is the name of Layer 7 of the OSI model?",
+      "choices": [
+        "Session",
+        "Application",
+        "Network",
+        "Present"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "inv-036",
+      "q": "What is the maximum value of a 32-bit signed binary integer?",
+      "choices": [
+        "255",
+        "2048",
+        "9,223,372,036,854,775,807",
+        "2,147,483,647"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "inv-037",
+      "q": "What is the name of the default theme that is installed with Windows XP?",
+      "choices": [
+        "Neptune",
+        "Whistler",
+        "Bliss",
+        "Luna"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "inv-038",
+      "q": "When was the programming language \"C#\" released?",
+      "choices": [
+        "1998",
+        "1999",
+        "2001",
+        "2000"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "inv-039",
+      "q": "Which of these names was an actual codename for a cancelled Microsoft project?",
+      "choices": [
+        "Enceladus",
+        "Pollux",
+        "Neptune",
+        "Saturn"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "inv-040",
+      "q": "Which one of these is not an official development name for a Ubuntu release?",
+      "choices": [
+        "Trusty Tahr",
+        "Utopic Unicorn",
+        "Mystic Mansion",
+        "Wily Werewolf"
+      ],
+      "correct": 2
+    }
+  ]
+}

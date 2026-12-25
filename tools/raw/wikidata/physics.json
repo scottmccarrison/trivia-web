@@ -1,0 +1,173 @@
+{
+  "id": "physics",
+  "name": "Physics",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:59:09.840Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "What is the SI unit of force?",
+      "choices": [
+        "Watt",
+        "Pascal",
+        "Joule",
+        "Newton"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What is the SI unit of energy?",
+      "choices": [
+        "Volt",
+        "Newton",
+        "Watt",
+        "Joule"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Who formulated the three laws of motion?",
+      "choices": [
+        "Isaac Newton",
+        "Albert Einstein",
+        "Galileo Galilei",
+        "Nikola Tesla"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What is the speed of light in vacuum approximately?",
+      "choices": [
+        "300,000 km/s",
+        "3,000 km/s",
+        "3,000,000 km/s",
+        "30,000 km/s"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What theory did Einstein publish in 1905 about space and time?",
+      "choices": [
+        "Special relativity",
+        "General relativity",
+        "Quantum mechanics",
+        "String theory"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What force pulls objects toward Earth?",
+      "choices": [
+        "Tension",
+        "Magnetism",
+        "Friction",
+        "Gravity"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What is the unit of electrical resistance?",
+      "choices": [
+        "Ampere",
+        "Watt",
+        "Volt",
+        "Ohm"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What particle carries a negative electric charge?",
+      "choices": [
+        "Neutron",
+        "Proton",
+        "Photon",
+        "Electron"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What is the tendency of an object to resist changes in motion?",
+      "choices": [
+        "Momentum",
+        "Inertia",
+        "Inclination",
+        "Impulse"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What type of energy does a moving object have?",
+      "choices": [
+        "Thermal energy",
+        "Kinetic energy",
+        "Potential energy",
+        "Chemical energy"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What is the unit of power?",
+      "choices": [
+        "Pascal",
+        "Joule",
+        "Newton",
+        "Watt"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What law states that every action has an equal and opposite reaction?",
+      "choices": [
+        "Law of inertia",
+        "Ohm's law",
+        "Newton's third law",
+        "Law of gravitation"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What is the acceleration due to gravity on Earth approximately?",
+      "choices": [
+        "9.8 m/s",
+        "9.8 m/s^2",
+        "1.6 m/s^2",
+        "32 m/s^2 only as ft"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What phenomenon splits white light into a spectrum?",
+      "choices": [
+        "Dispersion",
+        "Diffraction",
+        "Refraction",
+        "Reflection"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What is the unit of frequency?",
+      "choices": [
+        "Hertz",
+        "Joule",
+        "Meter",
+        "Second"
+      ],
+      "correct": 0
+    }
+  ]
+}

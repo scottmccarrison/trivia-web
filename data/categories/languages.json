@@ -1,0 +1,281 @@
+{
+  "id": "languages",
+  "name": "Languages",
+  "questions": [
+    {
+      "id": "lan-001",
+      "q": "Which language family does Spanish belong to?",
+      "choices": [
+        "Romance (Indo-European)",
+        "Germanic",
+        "Sino-Tibetan",
+        "Afro-Asiatic"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lan-002",
+      "q": "What is the most spoken language by native speakers worldwide?",
+      "choices": [
+        "English",
+        "Mandarin Chinese",
+        "Spanish",
+        "Hindi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "lan-003",
+      "q": "How many official languages does Switzerland have?",
+      "choices": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "lan-004",
+      "q": "What writing system is used for Russian?",
+      "choices": [
+        "Latin",
+        "Arabic",
+        "Hangul",
+        "Cyrillic"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "lan-005",
+      "q": "Which language uses the Devanagari script among its primary scripts?",
+      "choices": [
+        "Hindi",
+        "Japanese",
+        "Korean",
+        "Thai"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lan-006",
+      "q": "What is a bilingual person?",
+      "choices": [
+        "Someone who writes code",
+        "Someone who speaks two languages",
+        "A translator of music",
+        "A dialect only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "lan-007",
+      "q": "Which language is an official language of Brazil?",
+      "choices": [
+        "Spanish",
+        "French",
+        "Portuguese",
+        "Dutch"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "lan-008",
+      "q": "What is a tonal language?",
+      "choices": [
+        "A language without words",
+        "A sign language only",
+        "A programming language",
+        "A language where pitch changes word meaning"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "lan-009",
+      "q": "Which country has the most Spanish speakers?",
+      "choices": [
+        "Mexico",
+        "Spain",
+        "Argentina",
+        "Colombia"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lan-010",
+      "q": "What is Esperanto?",
+      "choices": [
+        "A dialect of French",
+        "A constructed international auxiliary language",
+        "A programming language",
+        "An ancient script"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "lan-011",
+      "q": "Which language is closely related to Dutch?",
+      "choices": [
+        "Hungarian",
+        "Finnish",
+        "German",
+        "Basque"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "lan-012",
+      "q": "What is a dialect?",
+      "choices": [
+        "A language family",
+        "A type of font",
+        "A grammar rule",
+        "A regional variety of a language"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "lan-013",
+      "q": "Which script is used to write Korean?",
+      "choices": [
+        "Hangul",
+        "Kanji only",
+        "Cyrillic",
+        "Armenian"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lan-014",
+      "q": "What language did the Roman Empire primarily speak in the West?",
+      "choices": [
+        "Greek only",
+        "Latin",
+        "Aramaic only",
+        "Gothic"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "lan-015",
+      "q": "Which language is spoken in Egypt as an official language?",
+      "choices": [
+        "Hebrew",
+        "Turkish",
+        "Arabic",
+        "Persian"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "lan-016",
+      "q": "What is a creole language?",
+      "choices": [
+        "A sign language",
+        "A dead language",
+        "A computer language",
+        "A stable language that developed from a mix of languages"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "lan-017",
+      "q": "Which language uses the most characters in common everyday use among CJK?",
+      "choices": [
+        "Chinese (thousands of hanzi)",
+        "English",
+        "Spanish",
+        "Arabic"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lan-018",
+      "q": "What is an official language of the United Nations?",
+      "choices": [
+        "Swahili only",
+        "English (and five others)",
+        "Latin only",
+        "Esperanto only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "lan-019",
+      "q": "Which language is written right-to-left among these?",
+      "choices": [
+        "Spanish",
+        "French",
+        "Arabic",
+        "Portuguese"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "lan-020",
+      "q": "What is the primary language spoken in France?",
+      "choices": [
+        "Breton",
+        "Basque",
+        "Alsatian only",
+        "French"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "lan-021",
+      "q": "Which language is the ancestor of many Romance languages?",
+      "choices": [
+        "Latin",
+        "Sanskrit",
+        "Old Norse",
+        "Ancient Egyptian"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lan-022",
+      "q": "What is sign language?",
+      "choices": [
+        "A written cipher",
+        "A language using visual gestures and expressions",
+        "A music notation",
+        "A type of dialect"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "lan-023",
+      "q": "Which language is spoken in the Netherlands?",
+      "choices": [
+        "Frisian only",
+        "German only",
+        "Dutch",
+        "Danish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "lan-024",
+      "q": "What is a polyglot?",
+      "choices": [
+        "A translator machine",
+        "A monolingual speaker",
+        "A script designer",
+        "A person who knows many languages"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "lan-025",
+      "q": "Which language family includes Japanese?",
+      "choices": [
+        "Japonic (classification debated)",
+        "Romance",
+        "Germanic",
+        "Slavic"
+      ],
+      "correct": 0
+    }
+  ]
+}

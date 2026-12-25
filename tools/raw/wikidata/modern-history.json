@@ -1,0 +1,173 @@
+{
+  "id": "modern-history",
+  "name": "Modern History",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:59:09.842Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "In what year did the Soviet Union dissolve?",
+      "choices": [
+        "1993",
+        "1989",
+        "1985",
+        "1991"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What 1989 event symbolized the end of the Cold War in Europe?",
+      "choices": [
+        "Dissolution of the USSR",
+        "Velvet Revolution",
+        "Fall of the Berlin Wall",
+        "Tiananmen protests"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What 1994 event marked the end of apartheid elections in South Africa?",
+      "choices": [
+        "Dayton Accords",
+        "Fall of the Berlin Wall",
+        "Rwandan genocide",
+        "South African multiracial elections"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What 2001 attacks led to the U.S. War on Terror?",
+      "choices": [
+        "Boston Marathon bombing",
+        "Pearl Harbor",
+        "September 11 attacks",
+        "Oklahoma City bombing"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What 1969 event saw humans first walk on the Moon?",
+      "choices": [
+        "Apollo 13",
+        "Sputnik launch",
+        "Gemini 4",
+        "Apollo 11 landing"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What 1994 peace agreement ended much of the fighting in Northern Ireland?",
+      "choices": [
+        "Camp David Accords",
+        "Oslo Accords",
+        "Dayton Accords",
+        "Good Friday Agreement"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What 2008 global event began with a financial crisis?",
+      "choices": [
+        "COVID-19 pandemic",
+        "Oil crisis of 1973",
+        "Dot-com bust",
+        "Great Recession"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What pandemic began spreading globally in 2020?",
+      "choices": [
+        "COVID-19 pandemic",
+        "H1N1 influenza",
+        "Ebola outbreak",
+        "SARS"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What 1989 event ended communist rule in Poland through elections?",
+      "choices": [
+        "Velvet Divorce",
+        "Fall of the Berlin Wall",
+        "Polish Round Table Agreement",
+        "Tiananmen protests"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What international organization was founded in 1945 after World War II?",
+      "choices": [
+        "United Nations",
+        "NATO",
+        "European Union",
+        "League of Nations"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What 2011 movement used social media to organize protests in the Middle East?",
+      "choices": [
+        "Tea Party movement",
+        "Occupy movement",
+        "Orange Revolution",
+        "Arab Spring"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What 1991 conflict was the first Gulf War?",
+      "choices": [
+        "Yom Kippur War",
+        "Six-Day War",
+        "Iran-Iraq War",
+        "Persian Gulf War"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What 1993 treaty created the European Union framework?",
+      "choices": [
+        "Lisbon Treaty",
+        "Treaty of Versailles",
+        "Treaty of Rome",
+        "Maastricht Treaty"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What 1962 event was a close call between nuclear superpowers?",
+      "choices": [
+        "Bay of Pigs",
+        "Cuban Missile Crisis",
+        "Berlin Airlift",
+        "Suez Crisis"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What 2020 agreement left the European Union?",
+      "choices": [
+        "Grexit",
+        "Nordic exit",
+        "Swiss withdrawal",
+        "Brexit"
+      ],
+      "correct": 3
+    }
+  ]
+}

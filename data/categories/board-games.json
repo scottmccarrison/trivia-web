@@ -1,0 +1,446 @@
+{
+  "id": "board-games",
+  "name": "Board Games",
+  "questions": [
+    {
+      "id": "brd-001",
+      "q": "What classic board game involves buying properties and charging rent?",
+      "choices": [
+        "Scrabble",
+        "Risk",
+        "Monopoly",
+        "Clue"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "brd-002",
+      "q": "What is the name of the poker hand containing three of a kind and a pair?",
+      "choices": [
+        "Flush",
+        "Full House",
+        "Straight",
+        "High card"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "brd-003",
+      "q": "What word game awards points for letter tiles on a grid?",
+      "choices": [
+        "Upwords",
+        "Scrabble",
+        "Boggle",
+        "Banana grams"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "brd-004",
+      "q": "What strategy game uses black and white stones on a grid?",
+      "choices": [
+        "Chess",
+        "Go",
+        "Othello",
+        "Checkers"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "brd-005",
+      "q": "What board game is a murder mystery with Colonel Mustard?",
+      "choices": [
+        "Monopoly",
+        "Life",
+        "Clue",
+        "Risk"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "brd-006",
+      "q": "What two-player strategy game features knights, bishops, and a king?",
+      "choices": [
+        "Go",
+        "Checkers",
+        "Chess",
+        "Shogi only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "brd-007",
+      "q": "What game involves world domination with armies on a map?",
+      "choices": [
+        "Axis & Allies",
+        "Risk",
+        "Diplomacy",
+        "Stratego"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "brd-008",
+      "q": "What tile-laying game involves building roads, cities, and monasteries?",
+      "choices": [
+        "Carcassonne",
+        "Ticket to Ride",
+        "Catan",
+        "Pandemic"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "brd-009",
+      "q": "What classic game has players climb ladders and slide down chutes?",
+      "choices": [
+        "Trouble",
+        "Chutes and Ladders",
+        "Sorry!",
+        "Parcheesi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "brd-010",
+      "q": "What dice game involves five of a kind and a scorecard?",
+      "choices": [
+        "Yahtzee",
+        "Farkle",
+        "Bunco",
+        "Craps"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "brd-011",
+      "q": "What party game has players guess words from drawing clues?",
+      "choices": [
+        "Cranium",
+        "Taboo",
+        "Pictionary",
+        "Charades"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "brd-012",
+      "q": "What deduction board game involves a train journey across countries?",
+      "choices": [
+        "Ticket to Ride",
+        "Catan",
+        "Carcassonne",
+        "Pandemic"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "brd-013",
+      "q": "What cooperative board game has players stop global diseases?",
+      "choices": [
+        "Horror Mansion",
+        "Forbidden Island",
+        "Pandemic",
+        "Flash Point"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "brd-014",
+      "q": "What classic game uses red and black discs on an 8x8 board?",
+      "choices": [
+        "Chess",
+        "Go",
+        "Checkers",
+        "Othello"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "brd-015",
+      "q": "What game features a spinner and colored pawns on a winding path?",
+      "choices": [
+        "The Game of Life",
+        "Candy Land",
+        "Chutes and Ladders",
+        "Sorry!"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "brd-016",
+      "q": "What word association party game bans certain words while teammates guess?",
+      "choices": [
+        "Pictionary",
+        "Codenames",
+        "Taboo",
+        "Scattergories"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "brd-017",
+      "q": "Where does water from Poland Spring water bottles come from?",
+      "choices": [
+        "Hesse, Germany",
+        "Maine, United States",
+        "Masovia, Poland",
+        "Bavaria, Poland"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "brd-018",
+      "q": "Sciophobia is the fear of what?",
+      "choices": [
+        "Shadows",
+        "Eating",
+        "Bright lights",
+        "Transportation"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "brd-019",
+      "q": "Which of the following is an existing family in \"The Sims\"?",
+      "choices": [
+        "The Family",
+        "The Simoleon Family",
+        "The Proud Family",
+        "The Goth Family"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "brd-020",
+      "q": "What company owns Outlook?",
+      "choices": [
+        "Microsoft",
+        "Google",
+        "Apple",
+        "Yahoo"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "brd-021",
+      "q": "Which one of these Swedish companies was founded in 1943?",
+      "choices": [
+        "H & M",
+        "Lindex",
+        "Clas Ohlson",
+        "IKEA"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "brd-022",
+      "q": "Which of these is the name of a Japanese system of alternative medicine, literally meaning \"finger pressure\"?",
+      "choices": [
+        "Ukiyo",
+        "Majime",
+        "Shiatsu",
+        "Ikigai"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "brd-023",
+      "q": "What name represents the letter \"M\" in the NATO phonetic alphabet?",
+      "choices": [
+        "Mike",
+        "Matthew",
+        "Mark",
+        "Max"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "brd-024",
+      "q": "Out of these four buildings, which one is the tallest, with a height of 1,776 ft (541.3 m)?",
+      "choices": [
+        "Taipei 101, Taiwan",
+        "Willis Tower, United States",
+        "One World Trade Center, United States",
+        "Jin Mao Tower, China"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "brd-025",
+      "q": "What was the height of Kingda Ka, the tallest roller coaster in the world from 2005 to 2024?",
+      "choices": [
+        "500 ft",
+        "456 ft",
+        "429 ft",
+        "396 ft"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "brd-026",
+      "q": "What word represents the letter 'T' in the NATO phonetic alphabet?",
+      "choices": [
+        "Tango",
+        "Target",
+        "Taxi",
+        "Turkey"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "brd-027",
+      "q": "In a standard Gregorian calendar, how many months begin with the letter 'J'?",
+      "choices": [
+        "Four",
+        "Five",
+        "Two",
+        "Three"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "brd-028",
+      "q": "Which of the following languages does NOT use gender as a part of its grammar?",
+      "choices": [
+        "Turkish",
+        "German",
+        "Danish",
+        "Polish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "brd-029",
+      "q": "This Ghanaian entrepreneur is a pioneer of microlending.",
+      "choices": [
+        "Esther Afua Ocloo",
+        "Farida Bedwei",
+        "Ama Ata Aido",
+        "Sionne Neely"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "brd-030",
+      "q": "Which is the capital of Spain?",
+      "choices": [
+        "Paris",
+        "Madrid",
+        "Barcelona",
+        "Lisboa"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "brd-031",
+      "q": "What are the tallest twin buildings in the world, with a height of 1,483 ft (451.9 m)?",
+      "choices": [
+        "Emirates Towers, United Arab Emirates",
+        "Huaguoyuan Towers, China",
+        "Palm Towers, Qatar",
+        "Petronas Twin Towers, Malaysia"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "brd-032",
+      "q": "Which country developed the AK-47 assault rifle?",
+      "choices": [
+        "Iran",
+        "Israel",
+        "Poland",
+        "Soviet Union"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "brd-033",
+      "q": "Which of the following buildings is example of a structure primarily built in the Art Deco architectural style?",
+      "choices": [
+        "Taipei 101",
+        "Niagara Mohawk Building",
+        "One Detroit Center",
+        "Westendstrasse 1"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "brd-034",
+      "q": "What is the name of Poland in Polish?",
+      "choices": [
+        "Pupcia",
+        "Polszka",
+        "Polska",
+        "Pland"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "brd-035",
+      "q": "Which of the following correctly describes Japanese word order?",
+      "choices": [
+        "Subject Verb Object",
+        "Verb Subject Object",
+        "Verb Object Subject",
+        "Subject Object Verb"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "brd-036",
+      "q": "Who is the origin of the quote \"What doesn't kill you makes you stronger\"?",
+      "choices": [
+        "G. Gordon Liddy",
+        "Friedrich Nietzsche",
+        "Kelly Clarkson",
+        "Christopher Hitchens"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "brd-037",
+      "q": "What did the Spanish autonomous community of Catalonia ban in 2010, that took effect in 2012?",
+      "choices": [
+        "Fiestas",
+        "Flamenco",
+        "Mariachi",
+        "Bullfighting"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "brd-038",
+      "q": "Directly between the Washington Monument and the Reflecting Pool is a memorial to which war?",
+      "choices": [
+        "World War II",
+        "Vietnam War",
+        "American Civil War",
+        "American Revolutionary War"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "brd-039",
+      "q": "When did the website \"Facebook\" launch?",
+      "choices": [
+        "2004",
+        "2005",
+        "2003",
+        "2006"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "brd-040",
+      "q": "What is the romanized Chinese word for \"airplane\"?",
+      "choices": [
+        "Feiji",
+        "Qiche",
+        "Zongxian",
+        "Huojian"
+      ],
+      "correct": 0
+    }
+  ]
+}

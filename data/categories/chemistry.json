@@ -1,0 +1,886 @@
+{
+  "id": "chemistry",
+  "name": "Chemistry",
+  "questions": [
+    {
+      "id": "chm-001",
+      "q": "What is the chemical symbol for hydrogen?",
+      "choices": [
+        "Zr",
+        "H",
+        "In",
+        "Br"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "chm-002",
+      "q": "What is the atomic number of hydrogen?",
+      "choices": [
+        "32",
+        "47",
+        "41",
+        "1"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "chm-003",
+      "q": "What is the chemical symbol for helium?",
+      "choices": [
+        "Rb",
+        "Fe",
+        "N",
+        "He"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "chm-004",
+      "q": "What is the atomic number of helium?",
+      "choices": [
+        "28",
+        "2",
+        "54",
+        "17"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "chm-005",
+      "q": "What is the chemical symbol for lithium?",
+      "choices": [
+        "Li",
+        "Ti",
+        "Nb",
+        "Y"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "chm-006",
+      "q": "What is the atomic number of lithium?",
+      "choices": [
+        "48",
+        "45",
+        "15",
+        "3"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "chm-007",
+      "q": "What is the chemical symbol for beryllium?",
+      "choices": [
+        "Be",
+        "Sr",
+        "Ar",
+        "Sn"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "chm-008",
+      "q": "What is the atomic number of beryllium?",
+      "choices": [
+        "15",
+        "4",
+        "10",
+        "14"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "chm-009",
+      "q": "What is the chemical symbol for boron?",
+      "choices": [
+        "K",
+        "B",
+        "Ga",
+        "I"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "chm-010",
+      "q": "What is the atomic number of boron?",
+      "choices": [
+        "36",
+        "5",
+        "21",
+        "37"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "chm-011",
+      "q": "What is the chemical symbol for carbon?",
+      "choices": [
+        "C",
+        "Te",
+        "Ni",
+        "Na"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "chm-012",
+      "q": "What is the atomic number of carbon?",
+      "choices": [
+        "15",
+        "31",
+        "50",
+        "6"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "chm-013",
+      "q": "What is the chemical symbol for nitrogen?",
+      "choices": [
+        "Si",
+        "Nb",
+        "Zr",
+        "N"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "chm-014",
+      "q": "What is the atomic number of nitrogen?",
+      "choices": [
+        "27",
+        "7",
+        "25",
+        "29"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "chm-015",
+      "q": "What is the chemical symbol for oxygen?",
+      "choices": [
+        "Se",
+        "O",
+        "Xe",
+        "Ti"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "chm-016",
+      "q": "What is the atomic number of oxygen?",
+      "choices": [
+        "8",
+        "48",
+        "33",
+        "45"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "chm-017",
+      "q": "What is the chemical symbol for fluorine?",
+      "choices": [
+        "Na",
+        "N",
+        "Rb",
+        "F"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "chm-018",
+      "q": "What is the atomic number of fluorine?",
+      "choices": [
+        "13",
+        "9",
+        "27",
+        "48"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "chm-019",
+      "q": "What is the chemical symbol for neon?",
+      "choices": [
+        "Ne",
+        "B",
+        "Ru",
+        "Mo"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "chm-020",
+      "q": "What is the atomic number of neon?",
+      "choices": [
+        "3",
+        "10",
+        "37",
+        "36"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "chm-021",
+      "q": "What is the chemical symbol for sodium?",
+      "choices": [
+        "Sc",
+        "Al",
+        "Na",
+        "V"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "chm-022",
+      "q": "What is the atomic number of sodium?",
+      "choices": [
+        "26",
+        "11",
+        "19",
+        "22"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "chm-023",
+      "q": "What is the chemical symbol for magnesium?",
+      "choices": [
+        "Mg",
+        "Sn",
+        "Rh",
+        "As"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "chm-024",
+      "q": "What is the atomic number of magnesium?",
+      "choices": [
+        "10",
+        "6",
+        "12",
+        "19"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "chm-025",
+      "q": "What is the chemical symbol for aluminium?",
+      "choices": [
+        "C",
+        "Be",
+        "S",
+        "Al"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "chm-026",
+      "q": "What is the atomic number of aluminium?",
+      "choices": [
+        "13",
+        "36",
+        "3",
+        "17"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "chm-027",
+      "q": "What is the chemical symbol for silicon?",
+      "choices": [
+        "Si",
+        "Cu",
+        "V",
+        "Br"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "chm-028",
+      "q": "What is the atomic number of silicon?",
+      "choices": [
+        "42",
+        "14",
+        "40",
+        "23"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "chm-029",
+      "q": "What is the chemical symbol for phosphorus?",
+      "choices": [
+        "Ne",
+        "P",
+        "Se",
+        "Mn"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "chm-030",
+      "q": "What is the atomic number of phosphorus?",
+      "choices": [
+        "15",
+        "40",
+        "26",
+        "42"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "chm-031",
+      "q": "What is the chemical symbol for sulfur?",
+      "choices": [
+        "S",
+        "Cr",
+        "H",
+        "B"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "chm-032",
+      "q": "What is the atomic number of sulfur?",
+      "choices": [
+        "54",
+        "23",
+        "8",
+        "16"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "chm-033",
+      "q": "What is the chemical symbol for chlorine?",
+      "choices": [
+        "Mo",
+        "Cl",
+        "Si",
+        "Ar"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "chm-034",
+      "q": "What is the atomic number of chlorine?",
+      "choices": [
+        "5",
+        "17",
+        "12",
+        "20"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "chm-035",
+      "q": "What is the chemical symbol for argon?",
+      "choices": [
+        "Mo",
+        "Ar",
+        "Pd",
+        "Cd"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "chm-036",
+      "q": "What is the atomic number of argon?",
+      "choices": [
+        "39",
+        "27",
+        "18",
+        "48"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "chm-037",
+      "q": "What is the chemical symbol for potassium?",
+      "choices": [
+        "K",
+        "B",
+        "Si",
+        "Sn"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "chm-038",
+      "q": "What is the atomic number of potassium?",
+      "choices": [
+        "26",
+        "36",
+        "10",
+        "19"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "chm-039",
+      "q": "What is the chemical symbol for calcium?",
+      "choices": [
+        "Cl",
+        "V",
+        "Zr",
+        "Ca"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "chm-040",
+      "q": "What is the atomic number of calcium?",
+      "choices": [
+        "21",
+        "24",
+        "41",
+        "20"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "chm-041",
+      "q": "What is the chemical symbol for scandium?",
+      "choices": [
+        "Cl",
+        "C",
+        "Al",
+        "Sc"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "chm-042",
+      "q": "What is the atomic number of scandium?",
+      "choices": [
+        "30",
+        "39",
+        "28",
+        "21"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "chm-043",
+      "q": "What is the chemical symbol for titanium?",
+      "choices": [
+        "Sb",
+        "Ti",
+        "Be",
+        "F"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "chm-044",
+      "q": "What is the atomic number of titanium?",
+      "choices": [
+        "21",
+        "34",
+        "22",
+        "1"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "chm-045",
+      "q": "What is the chemical symbol for vanadium?",
+      "choices": [
+        "Cu",
+        "K",
+        "V",
+        "Fe"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "chm-046",
+      "q": "What is the atomic number of vanadium?",
+      "choices": [
+        "23",
+        "21",
+        "26",
+        "33"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "chm-047",
+      "q": "What is the chemical symbol for chromium?",
+      "choices": [
+        "N",
+        "Cr",
+        "As",
+        "V"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "chm-048",
+      "q": "What is the atomic number of chromium?",
+      "choices": [
+        "25",
+        "38",
+        "24",
+        "5"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "chm-049",
+      "q": "What is the chemical symbol for manganese?",
+      "choices": [
+        "Sc",
+        "Kr",
+        "Mg",
+        "Mn"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "chm-050",
+      "q": "What is the atomic number of manganese?",
+      "choices": [
+        "17",
+        "20",
+        "19",
+        "25"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "chm-051",
+      "q": "What is the chemical symbol for iron?",
+      "choices": [
+        "Zn",
+        "Pd",
+        "Fe",
+        "S"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "chm-052",
+      "q": "What is the atomic number of iron?",
+      "choices": [
+        "51",
+        "26",
+        "31",
+        "17"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "chm-053",
+      "q": "What is the chemical symbol for cobalt?",
+      "choices": [
+        "Sn",
+        "Cr",
+        "Ag",
+        "Co"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "chm-054",
+      "q": "What is the atomic number of cobalt?",
+      "choices": [
+        "14",
+        "21",
+        "13",
+        "27"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "chm-055",
+      "q": "What is the chemical symbol for nickel?",
+      "choices": [
+        "Ni",
+        "Cr",
+        "Cl",
+        "Ge"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "chm-056",
+      "q": "What is the atomic number of nickel?",
+      "choices": [
+        "53",
+        "34",
+        "12",
+        "28"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "chm-057",
+      "q": "What is the chemical symbol for copper?",
+      "choices": [
+        "Ti",
+        "Ne",
+        "Sc",
+        "Cu"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "chm-058",
+      "q": "What is the atomic number of copper?",
+      "choices": [
+        "24",
+        "29",
+        "38",
+        "50"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "chm-059",
+      "q": "What is the chemical symbol for zinc?",
+      "choices": [
+        "K",
+        "Ga",
+        "Zn",
+        "Cl"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "chm-060",
+      "q": "What is the atomic number of zinc?",
+      "choices": [
+        "45",
+        "30",
+        "27",
+        "1"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "chm-061",
+      "q": "What is the chemical symbol for gallium?",
+      "choices": [
+        "Zn",
+        "In",
+        "Ga",
+        "Mn"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "chm-062",
+      "q": "What is the atomic number of gallium?",
+      "choices": [
+        "52",
+        "31",
+        "46",
+        "30"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "chm-063",
+      "q": "What is the chemical symbol for germanium?",
+      "choices": [
+        "Rh",
+        "Ge",
+        "I",
+        "Cl"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "chm-064",
+      "q": "What is the atomic number of germanium?",
+      "choices": [
+        "32",
+        "20",
+        "52",
+        "1"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "chm-065",
+      "q": "What is the chemical symbol for arsenic?",
+      "choices": [
+        "Sr",
+        "Pd",
+        "As",
+        "V"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "chm-066",
+      "q": "What is the atomic number of arsenic?",
+      "choices": [
+        "27",
+        "10",
+        "40",
+        "33"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "chm-067",
+      "q": "What is the chemical symbol for selenium?",
+      "choices": [
+        "Se",
+        "As",
+        "Cd",
+        "Fe"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "chm-068",
+      "q": "What is the atomic number of selenium?",
+      "choices": [
+        "37",
+        "1",
+        "38",
+        "34"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "chm-069",
+      "q": "What is the chemical symbol for bromine?",
+      "choices": [
+        "Br",
+        "B",
+        "I",
+        "Ge"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "chm-070",
+      "q": "What is the atomic number of bromine?",
+      "choices": [
+        "35",
+        "11",
+        "1",
+        "16"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "chm-071",
+      "q": "Which element has the chemical symbol H?",
+      "choices": [
+        "hydrogen",
+        "rubidium",
+        "aluminium",
+        "lithium"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "chm-072",
+      "q": "Which element has the chemical symbol He?",
+      "choices": [
+        "helium",
+        "palladium",
+        "hydrogen",
+        "molybdenum"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "chm-073",
+      "q": "Which element has the chemical symbol Li?",
+      "choices": [
+        "gallium",
+        "bromine",
+        "lithium",
+        "sodium"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "chm-074",
+      "q": "Which element has the chemical symbol Be?",
+      "choices": [
+        "beryllium",
+        "aluminium",
+        "sulfur",
+        "chlorine"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "chm-075",
+      "q": "Which element has the chemical symbol B?",
+      "choices": [
+        "rhodium",
+        "cobalt",
+        "strontium",
+        "boron"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "chm-076",
+      "q": "Which element has the chemical symbol C?",
+      "choices": [
+        "zinc",
+        "boron",
+        "copper",
+        "carbon"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "chm-077",
+      "q": "Which element has the chemical symbol N?",
+      "choices": [
+        "copper",
+        "hydrogen",
+        "titanium",
+        "nitrogen"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "chm-078",
+      "q": "Which element has the chemical symbol O?",
+      "choices": [
+        "oxygen",
+        "nickel",
+        "ruthenium",
+        "lithium"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "chm-079",
+      "q": "Which element has the chemical symbol F?",
+      "choices": [
+        "cadmium",
+        "palladium",
+        "manganese",
+        "fluorine"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "chm-080",
+      "q": "Which element has the chemical symbol Ne?",
+      "choices": [
+        "neon",
+        "antimony",
+        "copper",
+        "selenium"
+      ],
+      "correct": 0
+    }
+  ]
+}

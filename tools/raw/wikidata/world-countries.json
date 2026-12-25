@@ -1,0 +1,613 @@
+{
+  "id": "world-countries",
+  "name": "World Countries",
+  "source": "wikidata",
+  "pulledAt": "2026-12-24T23:33:01.506Z",
+  "questions": [
+    {
+      "id": "wct-001",
+      "q": "Which country is Beijing the capital of?",
+      "choices": [
+        "Taiwan",
+        "Brazil",
+        "People's Republic of China",
+        "Sweden"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wct-002",
+      "q": "Which country is New Delhi the capital of?",
+      "choices": [
+        "Ethiopia",
+        "Peru",
+        "Haiti",
+        "India"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wct-003",
+      "q": "Which country is Washington, D.C. the capital of?",
+      "choices": [
+        "United States",
+        "Germany",
+        "Tanzania",
+        "Japan"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wct-004",
+      "q": "Which country is Jakarta the capital of?",
+      "choices": [
+        "Philippines",
+        "Iraq",
+        "Indonesia",
+        "Lebanon"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wct-005",
+      "q": "Which country is Islamabad the capital of?",
+      "choices": [
+        "Tanzania",
+        "Pakistan",
+        "Madagascar",
+        "Turkey"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wct-006",
+      "q": "Which country is Braslia the capital of?",
+      "choices": [
+        "Brazil",
+        "Libya",
+        "India",
+        "Peru"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wct-007",
+      "q": "Which country is Abuja the capital of?",
+      "choices": [
+        "Italy",
+        "Colombia",
+        "Belarus",
+        "Nigeria"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wct-008",
+      "q": "Which country is Saint Petersburg the capital of?",
+      "choices": [
+        "Australia",
+        "Russian Empire",
+        "Israel",
+        "Norway"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wct-009",
+      "q": "Which country is Dhaka the capital of?",
+      "choices": [
+        "Slovakia",
+        "Bangladesh",
+        "Republic of the Congo",
+        "Belarus"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wct-010",
+      "q": "Which country is Moscow the capital of?",
+      "choices": [
+        "Democratic Republic of the Congo",
+        "Russia",
+        "New Zealand",
+        "Kingdom of Denmark"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wct-011",
+      "q": "Which country is Mexico City the capital of?",
+      "choices": [
+        "Mexico",
+        "Belarus",
+        "United Arab Emirates",
+        "Azerbaijan"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wct-012",
+      "q": "Which country is Addis Ababa the capital of?",
+      "choices": [
+        "Spain",
+        "New Zealand",
+        "Ethiopia",
+        "Thailand"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wct-013",
+      "q": "Which country is Tokyo the capital of?",
+      "choices": [
+        "Russia",
+        "Belarus",
+        "Japan",
+        "Senegal"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wct-014",
+      "q": "Which country is Cairo the capital of?",
+      "choices": [
+        "North Korea",
+        "South Africa",
+        "Egypt",
+        "Turkmenistan"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wct-015",
+      "q": "Which country is Manila the capital of?",
+      "choices": [
+        "Colombia",
+        "Philippines",
+        "Burundi",
+        "Papua New Guinea"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wct-016",
+      "q": "Which country is Kinshasa the capital of?",
+      "choices": [
+        "Lebanon",
+        "Turkey",
+        "Iraq",
+        "Democratic Republic of the Congo"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wct-017",
+      "q": "Which country is Hanoi the capital of?",
+      "choices": [
+        "Azerbaijan",
+        "Vietnam",
+        "Bangladesh",
+        "New Zealand"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wct-018",
+      "q": "Which country is Tehran the capital of?",
+      "choices": [
+        "Dominican Republic",
+        "Romania",
+        "Guatemala",
+        "Iran"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wct-019",
+      "q": "Which country is Ankara the capital of?",
+      "choices": [
+        "Turkey",
+        "Haiti",
+        "Germany",
+        "Israel"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wct-020",
+      "q": "Which country is Berlin the capital of?",
+      "choices": [
+        "Somalia",
+        "Dominican Republic",
+        "Sri Lanka",
+        "Germany"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wct-021",
+      "q": "Which country is Paris the capital of?",
+      "choices": [
+        "France",
+        "Serbia",
+        "Tajikistan",
+        "Hungary"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wct-022",
+      "q": "Which country is London the capital of?",
+      "choices": [
+        "Indonesia",
+        "Serbia",
+        "United Kingdom",
+        "Paraguay"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wct-023",
+      "q": "Which country is Bangkok the capital of?",
+      "choices": [
+        "Thailand",
+        "Russia",
+        "Norway",
+        "Libya"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wct-024",
+      "q": "Which country is Pretoria the capital of?",
+      "choices": [
+        "Greece",
+        "South Africa",
+        "Colombia",
+        "Argentina"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wct-025",
+      "q": "Which country is Rome the capital of?",
+      "choices": [
+        "Jordan",
+        "Kazakhstan",
+        "Italy",
+        "Romania"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wct-026",
+      "q": "Which country is Dodoma the capital of?",
+      "choices": [
+        "Papua New Guinea",
+        "Philippines",
+        "Tanzania",
+        "Cameroon"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wct-027",
+      "q": "Which country is Naypyidaw the capital of?",
+      "choices": [
+        "Myanmar",
+        "Israel",
+        "Senegal",
+        "Italy"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wct-028",
+      "q": "Which country is Bogot the capital of?",
+      "choices": [
+        "Bangladesh",
+        "Norway",
+        "Indonesia",
+        "Colombia"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wct-029",
+      "q": "Which country is Seoul the capital of?",
+      "choices": [
+        "South Korea",
+        "Saudi Arabia",
+        "Yemen",
+        "Egypt"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wct-030",
+      "q": "Which country is Madrid the capital of?",
+      "choices": [
+        "Haiti",
+        "Zambia",
+        "Spain",
+        "Libya"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wct-031",
+      "q": "Which country is Nairobi the capital of?",
+      "choices": [
+        "Kenya",
+        "Romania",
+        "Saudi Arabia",
+        "Sweden"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wct-032",
+      "q": "Which country is Buenos Aires the capital of?",
+      "choices": [
+        "Papua New Guinea",
+        "South Africa",
+        "Argentina",
+        "United Kingdom"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wct-033",
+      "q": "Which country is Kampala the capital of?",
+      "choices": [
+        "Senegal",
+        "Nigeria",
+        "Uganda",
+        "Poland"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wct-034",
+      "q": "Which country is Algiers the capital of?",
+      "choices": [
+        "Tunisia",
+        "Togo",
+        "Algeria",
+        "United States"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wct-035",
+      "q": "Which country is Kabul the capital of?",
+      "choices": [
+        "Zimbabwe",
+        "Nepal",
+        "Afghanistan",
+        "Canada"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wct-036",
+      "q": "Which country is Kyiv the capital of?",
+      "choices": [
+        "Ghana",
+        "Saudi Arabia",
+        "Mozambique",
+        "Ukraine"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wct-037",
+      "q": "Which country is Khartoum the capital of?",
+      "choices": [
+        "El Salvador",
+        "Sudan",
+        "Ivory Coast",
+        "People's Republic of China"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wct-038",
+      "q": "Which country is Baghdad the capital of?",
+      "choices": [
+        "Turkey",
+        "Russia",
+        "Romania",
+        "Iraq"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wct-039",
+      "q": "Which country is Warsaw the capital of?",
+      "choices": [
+        "Japan",
+        "Egypt",
+        "Poland",
+        "Laos"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wct-040",
+      "q": "Which country is Ottawa the capital of?",
+      "choices": [
+        "Colombia",
+        "Senegal",
+        "Canada",
+        "Kingdom of Denmark"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wct-041",
+      "q": "Which country is Rabat the capital of?",
+      "choices": [
+        "France",
+        "Morocco",
+        "Chad",
+        "Azerbaijan"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wct-042",
+      "q": "Which country is Luanda the capital of?",
+      "choices": [
+        "Angola",
+        "Venezuela",
+        "Philippines",
+        "Italy"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wct-043",
+      "q": "Which country is Tashkent the capital of?",
+      "choices": [
+        "Uzbekistan",
+        "Sudan",
+        "Paraguay",
+        "Cambodia"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wct-044",
+      "q": "Which country is Kuala Lumpur the capital of?",
+      "choices": [
+        "Argentina",
+        "Malaysia",
+        "Spain",
+        "Azerbaijan"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wct-045",
+      "q": "Which country is Lima the capital of?",
+      "choices": [
+        "Mali",
+        "Laos",
+        "Peru",
+        "Angola"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wct-046",
+      "q": "Which country is Riyadh the capital of?",
+      "choices": [
+        "Russia",
+        "Saudi Arabia",
+        "Senegal",
+        "Uzbekistan"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wct-047",
+      "q": "Which country is Accra the capital of?",
+      "choices": [
+        "El Salvador",
+        "Ghana",
+        "Singapore",
+        "Sudan"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wct-048",
+      "q": "Which country is Antananarivo the capital of?",
+      "choices": [
+        "Venezuela",
+        "Madagascar",
+        "Slovakia",
+        "Argentina"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wct-049",
+      "q": "Which country is Caracas the capital of?",
+      "choices": [
+        "Venezuela",
+        "Niger",
+        "Australia",
+        "Benin"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wct-050",
+      "q": "Which country is Yamoussoukro the capital of?",
+      "choices": [
+        "Germany",
+        "Norway",
+        "Ivory Coast",
+        "Tajikistan"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wct-051",
+      "q": "Which country is Maputo the capital of?",
+      "choices": [
+        "Honduras",
+        "Finland",
+        "United Kingdom",
+        "Mozambique"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wct-052",
+      "q": "Which country is Kathmandu the capital of?",
+      "choices": [
+        "Rwanda",
+        "Thailand",
+        "Vietnam",
+        "Nepal"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wct-053",
+      "q": "Which country is Yaound the capital of?",
+      "choices": [
+        "Laos",
+        "Belgium",
+        "Hungary",
+        "Cameroon"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wct-054",
+      "q": "Which country is Sanaa the capital of?",
+      "choices": [
+        "Turkmenistan",
+        "Yemen",
+        "Portugal",
+        "Kingdom of Great Britain"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wct-055",
+      "q": "Which country is Canberra the capital of?",
+      "choices": [
+        "Slovakia",
+        "Australia",
+        "Indonesia",
+        "El Salvador"
+      ],
+      "correct": 1
+    }
+  ]
+}

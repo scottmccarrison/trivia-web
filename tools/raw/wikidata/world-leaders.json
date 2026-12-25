@@ -1,0 +1,173 @@
+{
+  "id": "world-leaders",
+  "name": "World Leaders",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:59:09.842Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "Who was the first Prime Minister of India after independence?",
+      "choices": [
+        "Jawaharlal Nehru",
+        "Indira Gandhi",
+        "Mahatma Gandhi",
+        "Sardar Patel"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Who led India's nonviolent independence movement?",
+      "choices": [
+        "Mahatma Gandhi",
+        "B. R. Ambedkar",
+        "Subhas Chandra Bose",
+        "Jawaharlal Nehru"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Who was the first black president of South Africa?",
+      "choices": [
+        "Nelson Mandela",
+        "F. W. de Klerk",
+        "Thabo Mbeki",
+        "Desmond Tutu"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Who was the British Prime Minister during most of World War II?",
+      "choices": [
+        "Clement Attlee",
+        "Anthony Eden",
+        "Winston Churchill",
+        "Neville Chamberlain"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Who led the Soviet Union during the Cuban Missile Crisis?",
+      "choices": [
+        "Nikita Khrushchev",
+        "Joseph Stalin",
+        "Mikhail Gorbachev",
+        "Leonid Brezhnev"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Who was the first president of the United States?",
+      "choices": [
+        "George Washington",
+        "Thomas Jefferson",
+        "James Madison",
+        "John Adams"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Who was the leader of the Cuban Revolution in 1959?",
+      "choices": [
+        "Fidel Castro",
+        "Che Guevara",
+        "Fulgencio Batista",
+        "Raul Castro"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Who was the first woman Prime Minister of the United Kingdom?",
+      "choices": [
+        "Queen Victoria",
+        "Theresa May",
+        "Angela Merkel",
+        "Margaret Thatcher"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Who was the French emperor defeated at Waterloo?",
+      "choices": [
+        "Napoleon Bonaparte",
+        "Louis XIV",
+        "Napoleon III",
+        "Charles de Gaulle"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Who was the civil rights leader known for \"I Have a Dream\"?",
+      "choices": [
+        "Rosa Parks",
+        "John Lewis",
+        "Malcolm X",
+        "Martin Luther King Jr."
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Who was the first Chancellor of a unified Germany in 1871?",
+      "choices": [
+        "Otto von Bismarck",
+        "Konrad Adenauer",
+        "Adolf Hitler",
+        "Wilhelm I"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Who was the first Prime Minister of Israel?",
+      "choices": [
+        "Shimon Peres",
+        "David Ben-Gurion",
+        "Yitzhak Rabin",
+        "Golda Meir"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Who led China's Communist Party to power in 1949?",
+      "choices": [
+        "Chiang Kai-shek",
+        "Deng Xiaoping",
+        "Sun Yat-sen",
+        "Mao Zedong"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Who was the first President of the Russian Federation after the USSR?",
+      "choices": [
+        "Mikhail Gorbachev",
+        "Vladimir Putin",
+        "Nikita Khrushchev",
+        "Boris Yeltsin"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Who was the first woman to serve as U.S. Secretary of State?",
+      "choices": [
+        "Hillary Clinton",
+        "Condoleezza Rice",
+        "Janet Reno",
+        "Madeleine Albright"
+      ],
+      "correct": 3
+    }
+  ]
+}

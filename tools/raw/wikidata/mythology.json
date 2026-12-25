@@ -1,0 +1,173 @@
+{
+  "id": "mythology",
+  "name": "Mythology",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:59:09.843Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "Who is the king of the Greek gods?",
+      "choices": [
+        "Poseidon",
+        "Apollo",
+        "Zeus",
+        "Hades"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Who is the Greek god of the sea?",
+      "choices": [
+        "Zeus",
+        "Ares",
+        "Poseidon",
+        "Hermes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Who is the Greek god of the underworld?",
+      "choices": [
+        "Zeus",
+        "Hades",
+        "Apollo",
+        "Poseidon"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Who is the Norse god of thunder?",
+      "choices": [
+        "Odin",
+        "Loki",
+        "Thor",
+        "Tyr"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Who is the Greek goddess of wisdom?",
+      "choices": [
+        "Athena",
+        "Hera",
+        "Aphrodite",
+        "Artemis"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Who is the Greek god of war?",
+      "choices": [
+        "Apollo",
+        "Ares",
+        "Hermes",
+        "Hephaestus"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Who is the Roman equivalent of Greek Zeus?",
+      "choices": [
+        "Mars",
+        "Neptune",
+        "Jupiter",
+        "Saturn"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Who is the Greek messenger god?",
+      "choices": [
+        "Hermes",
+        "Apollo",
+        "Ares",
+        "Hephaestus"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Who is the Norse All-Father god?",
+      "choices": [
+        "Freyr",
+        "Loki",
+        "Thor",
+        "Odin"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Who is the Egyptian sun god?",
+      "choices": [
+        "Horus",
+        "Anubis",
+        "Osiris",
+        "Ra"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Who is the Greek goddess of love?",
+      "choices": [
+        "Athena",
+        "Hera",
+        "Aphrodite",
+        "Demeter"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Who is the Roman god of war?",
+      "choices": [
+        "Mars",
+        "Mercury",
+        "Venus",
+        "Jupiter"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What creature has the head of a man and body of a lion?",
+      "choices": [
+        "Sphinx",
+        "Griffin",
+        "Minotaur",
+        "Centaur"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What hero completed twelve labors including the Nemean lion?",
+      "choices": [
+        "Perseus",
+        "Theseus",
+        "Odysseus",
+        "Heracles"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What Greek hero navigated the Odyssey home from Troy?",
+      "choices": [
+        "Achilles",
+        "Odysseus",
+        "Jason",
+        "Hector"
+      ],
+      "correct": 1
+    }
+  ]
+}

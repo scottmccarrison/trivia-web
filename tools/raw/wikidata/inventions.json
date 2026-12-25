@@ -1,0 +1,173 @@
+{
+  "id": "inventions",
+  "name": "Inventions",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:59:08.088Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "Who is credited with inventing the practical incandescent light bulb?",
+      "choices": [
+        "Humphry Davy",
+        "Nikola Tesla",
+        "Alexander Graham Bell",
+        "Thomas Edison"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Who invented the telephone?",
+      "choices": [
+        "Alexander Graham Bell",
+        "Elisha Gray",
+        "Thomas Edison",
+        "Guglielmo Marconi"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Which brothers are credited with the first powered airplane flight?",
+      "choices": [
+        "Wright cousins",
+        "Wright brothers",
+        "Lumiere brothers",
+        "Bell brothers"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Who is associated with the development of the World Wide Web?",
+      "choices": [
+        "Bill Gates",
+        "Vint Cerf",
+        "Tim Berners-Lee",
+        "Steve Jobs"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What printing technology did Johannes Gutenberg develop?",
+      "choices": [
+        "Typewriter",
+        "Lithography",
+        "Offset printing",
+        "Movable-type printing press"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Who discovered penicillin?",
+      "choices": [
+        "Joseph Lister",
+        "Louis Pasteur",
+        "Alexander Fleming",
+        "Robert Koch"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What device did Samuel Morse help develop for long-distance communication?",
+      "choices": [
+        "Telegraph",
+        "Radio",
+        "Fax machine",
+        "Telephone"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Who is credited with inventing the first successful polio vaccine?",
+      "choices": [
+        "Jonas Salk",
+        "Albert Sabin only",
+        "Edward Jenner",
+        "Louis Pasteur"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What everyday fastener did Whitney help popularize in manufacturing?",
+      "choices": [
+        "Zipper",
+        "Interchangeable parts system",
+        "Velcro",
+        "Safety pin"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Who invented the first practical camera photograph process with Nipce heritage?",
+      "choices": [
+        "Polaroid",
+        "Louis Daguerre",
+        "Kodak Brownie",
+        "George Eastman"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What engine type is associated with James Watt's improvements?",
+      "choices": [
+        "Internal combustion",
+        "Jet engine",
+        "Steam engine",
+        "Electric motor"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Who is credited with inventing the first mechanical computer design concepts?",
+      "choices": [
+        "Charles Babbage",
+        "John von Neumann",
+        "Alan Turing",
+        "Ada Lovelace"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What material did John Wesley Hyatt help develop as an early plastic?",
+      "choices": [
+        "Bakelite",
+        "Nylon",
+        "Celluloid",
+        "Polyethylene"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Which inventor is associated with the phonograph?",
+      "choices": [
+        "Guglielmo Marconi",
+        "Nikola Tesla",
+        "Emile Berliner",
+        "Thomas Edison"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Who invented the first commercially successful typewriter with Remington?",
+      "choices": [
+        "Eli Whitney",
+        "Christopher Latham Sholes",
+        "John Deere",
+        "Samuel Morse"
+      ],
+      "correct": 1
+    }
+  ]
+}

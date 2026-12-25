@@ -1,0 +1,281 @@
+{
+  "id": "cooking",
+  "name": "Cooking",
+  "questions": [
+    {
+      "id": "cok-001",
+      "q": "Which political party did Zachary Taylor belong to while president?",
+      "choices": [
+        "Democratic Party",
+        "Federalist Party",
+        "Whig Party",
+        "Republican Party"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cok-002",
+      "q": "Which political party did Millard Fillmore belong to while president?",
+      "choices": [
+        "Republican Party",
+        "Whig Party",
+        "Democratic-Republican Party",
+        "Democratic Party"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cok-003",
+      "q": "Which political party did Franklin Pierce belong to while president?",
+      "choices": [
+        "Democratic Party",
+        "Whig Party",
+        "Federalist Party",
+        "Democratic-Republican Party"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cok-004",
+      "q": "Which political party did James Buchanan belong to while president?",
+      "choices": [
+        "Federalist Party",
+        "Democratic-Republican Party",
+        "Republican Party",
+        "Democratic Party"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cok-005",
+      "q": "Which political party did Abraham Lincoln belong to while president?",
+      "choices": [
+        "Federalist Party",
+        "Whig Party",
+        "Republican Party",
+        "Democratic Party"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cok-006",
+      "q": "Baton Rouge is the capital of which U.S. state?",
+      "choices": [
+        "Louisiana",
+        "New Hampshire",
+        "Kansas",
+        "Nebraska"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cok-007",
+      "q": "Augusta is the capital of which U.S. state?",
+      "choices": [
+        "Utah",
+        "Texas",
+        "Michigan",
+        "Maine"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cok-008",
+      "q": "Annapolis is the capital of which U.S. state?",
+      "choices": [
+        "Maryland",
+        "Vermont",
+        "Alabama",
+        "Hawaii"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cok-009",
+      "q": "Which country is Kathmandu the capital of?",
+      "choices": [
+        "Rwanda",
+        "Thailand",
+        "Vietnam",
+        "Nepal"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cok-010",
+      "q": "Which country is Yaound the capital of?",
+      "choices": [
+        "Laos",
+        "Belgium",
+        "Hungary",
+        "Cameroon"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cok-011",
+      "q": "Which country is Sanaa the capital of?",
+      "choices": [
+        "Turkmenistan",
+        "Yemen",
+        "Portugal",
+        "Kingdom of Great Britain"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cok-012",
+      "q": "Which country is Canberra the capital of?",
+      "choices": [
+        "Slovakia",
+        "Australia",
+        "Indonesia",
+        "El Salvador"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cok-013",
+      "q": "What is the main ingredient in a classic French omelette?",
+      "choices": [
+        "Eggs",
+        "Flour",
+        "Cream cheese",
+        "Potato"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cok-014",
+      "q": "Which cooking method uses hot fat to cook food quickly over high heat?",
+      "choices": [
+        "Poaching",
+        "Sautéing",
+        "Steaming",
+        "Braising"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cok-015",
+      "q": "What does \"al dente\" describe?",
+      "choices": [
+        "Bread baked twice",
+        "Meat cooked rare",
+        "Pasta cooked firm to the bite",
+        "Vegetables pureed smooth"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cok-016",
+      "q": "Which knife shape is best for rocking through herbs?",
+      "choices": [
+        "Boning knife",
+        "Cleaver",
+        "Paring knife",
+        "Chef's knife"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cok-017",
+      "q": "What is mirepoix?",
+      "choices": [
+        "A mix of onion, carrot, and celery",
+        "A type of French pastry",
+        "A sugar syrup stage",
+        "A fish stock"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cok-018",
+      "q": "Which fat is used in a traditional roux?",
+      "choices": [
+        "Water",
+        "Butter or oil",
+        "Vinegar",
+        "Milk only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cok-019",
+      "q": "What does it mean to blanch a vegetable?",
+      "choices": [
+        "Cook in a slow oven",
+        "Fry until crisp",
+        "Briefly boil then cool in ice water",
+        "Marinate overnight"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cok-020",
+      "q": "Which leavening agent makes bread rise by producing gas?",
+      "choices": [
+        "Salt",
+        "Baking soda only in ice water",
+        "Cornstarch",
+        "Yeast"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cok-021",
+      "q": "What is the term for cooking food in a sealed pouch in a water bath?",
+      "choices": [
+        "Sous vide",
+        "Sauté",
+        "Flambé",
+        "Gratin"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cok-022",
+      "q": "Which moist-heat method cooks food by submerging it in liquid just below a boil?",
+      "choices": [
+        "Grilling",
+        "Poaching",
+        "Roasting",
+        "Deep-frying"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cok-023",
+      "q": "What does \"mise en place\" mean?",
+      "choices": [
+        "Cook at high heat",
+        "Serve cold",
+        "Everything in its place before cooking",
+        "Mix two batters"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cok-024",
+      "q": "Which sugar stage is used for most hard candies?",
+      "choices": [
+        "Soft ball",
+        "Thread",
+        "Blonde caramel",
+        "Hard crack"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cok-025",
+      "q": "What is the primary thickener in a classic béchamel sauce?",
+      "choices": [
+        "Flour (roux)",
+        "Gelatin",
+        "Egg yolk",
+        "Corn tortillas"
+      ],
+      "correct": 0
+    }
+  ]
+}

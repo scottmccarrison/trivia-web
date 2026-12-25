@@ -1,0 +1,446 @@
+{
+  "id": "us-gilded-age",
+  "name": "US Gilded Age",
+  "questions": [
+    {
+      "id": "gld-001",
+      "q": "Which industrialist dominated the U.S. steel industry in the Gilded Age?",
+      "choices": [
+        "J.P. Morgan",
+        "John D. Rockefeller",
+        "Andrew Carnegie",
+        "Cornelius Vanderbilt"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gld-002",
+      "q": "Which industrialist led Standard Oil in the Gilded Age?",
+      "choices": [
+        "Thomas Edison",
+        "Andrew Carnegie",
+        "John D. Rockefeller",
+        "Henry Ford"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gld-003",
+      "q": "What transcontinental railroad was completed at Promontory Summit in 1869?",
+      "choices": [
+        "Northern Pacific",
+        "Santa Fe Railroad",
+        "Union Pacific only",
+        "First Transcontinental Railroad"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gld-004",
+      "q": "What major immigrant processing center opened in New York Bay in 1892?",
+      "choices": [
+        "Angel Island",
+        "Liberty Island",
+        "Castle Garden",
+        "Ellis Island"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gld-005",
+      "q": "Who invented the practical incandescent light bulb in the Gilded Age?",
+      "choices": [
+        "Nikola Tesla",
+        "Samuel Morse",
+        "Alexander Graham Bell",
+        "Thomas Edison"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gld-006",
+      "q": "Which 1893 Chicago exposition showcased American industrial might?",
+      "choices": [
+        "Louisiana Purchase Exposition",
+        "World's Columbian Exposition",
+        "Centennial Exposition",
+        "Pan-American Exposition"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gld-007",
+      "q": "What labor holiday grew out of the U.S. labor movement of the late 1800s?",
+      "choices": [
+        "Labor Day",
+        "Thanksgiving",
+        "Memorial Day",
+        "Veterans Day"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gld-008",
+      "q": "Who was the steel magnate who wrote \"The Gospel of Wealth\"?",
+      "choices": [
+        "Andrew Mellon",
+        "Henry Clay Frick",
+        "John D. Rockefeller",
+        "Andrew Carnegie"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gld-009",
+      "q": "What 1869 event linked the Central Pacific and Union Pacific railroads?",
+      "choices": [
+        "Pullman Strike",
+        "Haymarket Affair",
+        "Homestead Strike",
+        "Golden Spike ceremony"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gld-010",
+      "q": "Which inventor is associated with the phonograph and Menlo Park?",
+      "choices": [
+        "Thomas Edison",
+        "George Westinghouse",
+        "Samuel Morse",
+        "Nikola Tesla"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gld-011",
+      "q": "What 1892 strike at a Carnegie steel plant became a symbol of labor conflict?",
+      "choices": [
+        "Homestead Strike",
+        "Pullman Strike",
+        "Coal Strike of 1902",
+        "Haymarket Affair"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gld-012",
+      "q": "What financial panic in 1893 led to a severe economic depression?",
+      "choices": [
+        "Great Depression",
+        "Panic of 1893",
+        "Panic of 1907",
+        "Panic of 1873"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gld-013",
+      "q": "Who was the telephone inventor associated with the Gilded Age?",
+      "choices": [
+        "Alexander Graham Bell",
+        "Elisha Gray",
+        "Thomas Edison",
+        "Guglielmo Marconi"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gld-014",
+      "q": "What 1886 labor rally in Chicago is commemorated by May Day?",
+      "choices": [
+        "Haymarket Affair",
+        "Triangle Shirtwaist fire",
+        "Homestead Strike",
+        "Pullman Strike"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gld-015",
+      "q": "Which oil magnate's company became the largest U.S. corporation of the era?",
+      "choices": [
+        "Henry Flagler",
+        "John D. Rockefeller Jr.",
+        "John D. Rockefeller",
+        "Andrew Carnegie"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gld-016",
+      "q": "\"Decapods\" are an order of ten-footed crustaceans. Which of these are NOT decapods?",
+      "choices": [
+        "Lobsters",
+        "Shrimp",
+        "Crabs",
+        "Krill"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gld-017",
+      "q": "How many teeth does an adult rabbit have?",
+      "choices": [
+        "30",
+        "28",
+        "26",
+        "24"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gld-018",
+      "q": "Which of these is a colony of polyps and not a jellyfish?",
+      "choices": [
+        "Portuguese Man-of-War",
+        "Sea Wasp",
+        "Irukandji",
+        "Sea Nettle"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gld-019",
+      "q": "What is the national bird of Bahrain?",
+      "choices": [
+        "Bulbul",
+        "Hummingbird",
+        "Falcon",
+        "Sparrow"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gld-020",
+      "q": "What color/colour is a polar bear's skin?",
+      "choices": [
+        "White",
+        "Pink",
+        "Green",
+        "Black"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gld-021",
+      "q": "What colour is the female blackbird?",
+      "choices": [
+        "Black",
+        "Brown",
+        "White",
+        "Yellow"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gld-022",
+      "q": "The now extinct species \"Thylacine\" was native to where?",
+      "choices": [
+        "Baluchistan, Pakistan",
+        "Tasmania, Australia",
+        "Wallachia, Romania",
+        "Oregon, United States"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gld-023",
+      "q": "What is the collective noun for vultures?",
+      "choices": [
+        "Ambush",
+        "Building",
+        "Gaze",
+        "Wake"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gld-024",
+      "q": "What is the name of the main character of the anime \"One-Punch Man\"?",
+      "choices": [
+        "Genos",
+        "Sonic",
+        "King",
+        "Saitama"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gld-025",
+      "q": "In the anime \"My Hero Academia\", which character is shown with the ability to manipulate gravity?",
+      "choices": [
+        "Bakugo",
+        "Deku",
+        "Asui",
+        "Uraraka"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gld-026",
+      "q": "Who is the main heroine of the anime, Full Metal Panic!",
+      "choices": [
+        "Teletha Testarossa",
+        "Melissa Mao",
+        "Kyoko Tokiwa",
+        "Kaname Chidori"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gld-027",
+      "q": "On what date did the original \"Fruits Basket\" anime air in Japan?",
+      "choices": [
+        "November 1st, 2006",
+        "December 27th, 2001",
+        "July 5th, 2001",
+        "October 11th, 2001"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gld-028",
+      "q": "What name is the main character Chihiro given in the 2001 movie \"Spirited Away\"?",
+      "choices": [
+        "Hyaku (Hundred)",
+        "Ichiman (Ten thousand)",
+        "Juu (Ten)",
+        "Sen (Thousand)"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gld-029",
+      "q": "What is the name of Ryko Matoi's theme song in the anime Kill la Kill?",
+      "choices": [
+        "Don't Lose Your Way",
+        "Before My Body Is Dry",
+        "Till I Die",
+        "Suck Your Blood"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gld-030",
+      "q": "The characters of \"Log Horizon\" are trapped in what game?",
+      "choices": [
+        "Sword Art Online",
+        "Elder Tale",
+        "Tower Unite",
+        "Yggdrasil"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gld-031",
+      "q": "Which of the following anime of the mecha genre began airing in 1982?",
+      "choices": [
+        "The Super Dimension Fortress Macross",
+        "Mobile Suit Gundam",
+        "Armored Trooper VOTOMS",
+        "Neon Genesis Evangelion"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gld-032",
+      "q": "In the anime \"Gintama\" which accessory/article of clothing is the character Shinpachi commonly referred to as?",
+      "choices": [
+        "Nose Ring",
+        "Glasses",
+        "T-Shirt",
+        "Underwear"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gld-033",
+      "q": "What year did \"Bishoujo Senshi Sailor Moon\" air in Japan?",
+      "choices": [
+        "1989",
+        "1990",
+        "1994",
+        "1992"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gld-034",
+      "q": "In \"Future Diary\", what is the name of Yuno Gasai's Phone Diary?",
+      "choices": [
+        "Murder Diary",
+        "Escape Diary",
+        "Justice Diary",
+        "Yukiteru Diary"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gld-035",
+      "q": "Which of the stands from \"JoJo's Bizarre Adventure\" mimics the likeness of a tomato?",
+      "choices": [
+        "Pearl Jam",
+        "Red Hot Chili Pepper",
+        "Cream Starter",
+        "Nut King Call"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gld-036",
+      "q": "Which of the following countries does \"JoJo's Bizarre Adventure: Stardust Crusaders\" not take place in?",
+      "choices": [
+        "India",
+        "Pakistan",
+        "Philippines",
+        "Egypt"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gld-037",
+      "q": "Satella in \"Re:Zero\" is the witch of what?",
+      "choices": [
+        "Envy",
+        "Pride",
+        "Sloth",
+        "Wrath"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gld-038",
+      "q": "In the anime, Full Metal Panic!, who is Kaname's best friend?",
+      "choices": [
+        "Kyoko Tokiwa",
+        "Melissa Mao",
+        "Ren Mikihara",
+        "Teletha \"Tessa\" Testarossa"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gld-039",
+      "q": "In \"To Love-Ru\", Ren and Run are from what planet?",
+      "choices": [
+        "Deviluke",
+        "Mistletoe",
+        "Okiwana",
+        "Memorze"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gld-040",
+      "q": "Who was the Director of the 1988 Anime film \"Grave of the Fireflies\"?",
+      "choices": [
+        "Hayao Miyazaki",
+        "Satoshi Kon",
+        "Isao Takahata",
+        "Sunao Katabuchi"
+      ],
+      "correct": 2
+    }
+  ]
+}

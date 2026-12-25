@@ -1,0 +1,446 @@
+{
+  "id": "european-history",
+  "name": "European History",
+  "questions": [
+    {
+      "id": "euh-001",
+      "q": "Who was the first Roman emperor?",
+      "choices": [
+        "Julius Caesar",
+        "Augustus",
+        "Claudius",
+        "Nero"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "euh-002",
+      "q": "What 1066 battle saw William the Conqueror defeat Harold?",
+      "choices": [
+        "Battle of Bosworth Field",
+        "Battle of Crecy",
+        "Battle of Agincourt",
+        "Battle of Hastings"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "euh-003",
+      "q": "What English king had six wives?",
+      "choices": [
+        "Richard III",
+        "Edward VI",
+        "Henry VIII",
+        "Henry V"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "euh-004",
+      "q": "What 1789 event marked the start of the French Revolution?",
+      "choices": [
+        "Execution of Louis XVI",
+        "Storming of the Bastille",
+        "Reign of Terror",
+        "Tennis Court Oath"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "euh-005",
+      "q": "What French emperor was exiled to Elba and later Saint Helena?",
+      "choices": [
+        "Napoleon Bonaparte",
+        "Louis XIV",
+        "Charles de Gaulle",
+        "Robespierre"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "euh-006",
+      "q": "What medieval period followed the fall of the Western Roman Empire?",
+      "choices": [
+        "Enlightenment",
+        "Renaissance",
+        "Middle Ages",
+        "Reformation"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "euh-007",
+      "q": "What 16th-century religious movement divided Western Christianity?",
+      "choices": [
+        "Great Schism",
+        "Crusades",
+        "Protestant Reformation",
+        "Counter-Reformation only"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "euh-008",
+      "q": "What ship defeated the Spanish Armada in 1588?",
+      "choices": [
+        "Dutch fleet",
+        "Portuguese navy",
+        "English fleet under Elizabeth I",
+        "French Armada"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "euh-009",
+      "q": "What 1347-1351 pandemic killed a large part of Europe's population?",
+      "choices": [
+        "Cholera pandemic",
+        "Black Death",
+        "Spanish Flu",
+        "Plague of Justinian"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "euh-010",
+      "q": "What 1215 document limited the English king's power?",
+      "choices": [
+        "Bill of Rights",
+        "Magna Carta",
+        "Petition of Right",
+        "Domesday Book"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "euh-011",
+      "q": "Who was the Virgin Queen of England?",
+      "choices": [
+        "Elizabeth I",
+        "Victoria",
+        "Anne Boleyn",
+        "Mary I"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "euh-012",
+      "q": "What 1815 battle ended Napoleon's rule?",
+      "choices": [
+        "Battle of Austerlitz",
+        "Battle of Leipzig",
+        "Battle of Trafalgar",
+        "Battle of Waterloo"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "euh-013",
+      "q": "What Italian city was a center of Renaissance art?",
+      "choices": [
+        "Florence",
+        "Venice",
+        "Naples",
+        "Milan"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "euh-014",
+      "q": "What 1914 assassination helped trigger World War I?",
+      "choices": [
+        "Bosnian crisis",
+        "Zimmermann Telegram",
+        "Assassination of Archduke Franz Ferdinand",
+        "Sinking of the Lusitania"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "euh-015",
+      "q": "What wall divided Berlin during the Cold War?",
+      "choices": [
+        "Berlin Wall",
+        "Hadrian's Wall",
+        "Maginot Line",
+        "Iron Curtain border only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "euh-016",
+      "q": "In \"Hunter x Hunter\", which of the following is NOT a type of Nen aura?",
+      "choices": [
+        "Emission",
+        "Transmutation",
+        "Restoration",
+        "Specialization"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "euh-017",
+      "q": "Kirito and Asuna are main characters from which anime?",
+      "choices": [
+        "One Piece",
+        "Death Note",
+        "Fairy Tail",
+        "Sword Art Online"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "euh-018",
+      "q": "In the ADV (English) Dub of the anime \"Ghost Stories\", which character is portrayed as a Pentacostal Christian?",
+      "choices": [
+        "Hajime Aoyama",
+        "Satsuki Miyanoshita",
+        "Momoko Koigakubo",
+        "Mio Itai"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "euh-019",
+      "q": "Who was the Author of the manga Monster Hunter Orage?",
+      "choices": [
+        "Shin Yamamoto",
+        "Hiro Mashima",
+        "Keiichi Hikami",
+        "Hirohiko Araki"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "euh-020",
+      "q": "In \"Black Lagoon\", what colour is Rock's tie?",
+      "choices": [
+        "Crimson",
+        "Teal",
+        "Dark Brown",
+        "Black"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "euh-021",
+      "q": "Which song was the callsign for Stefan Verdemann's KWFM radio station in Urasawa Naoki's \"Monster\"?",
+      "choices": [
+        "What a Wonderful World",
+        "Over the Rainbow",
+        "When You Wish Upon A Star",
+        "Singing In The Rain"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "euh-022",
+      "q": "Which one of these characters is from \"Legendz : Tale of the Dragon Kings\"?",
+      "choices": [
+        "Shiron",
+        "Jack",
+        "Axia",
+        "Drum"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "euh-023",
+      "q": "The main protagonist of the fifth part of JoJo's Bizarre Adventure is which of the following?",
+      "choices": [
+        "Guido Mista",
+        "Jonathan Joestar",
+        "Giorno Giovanna",
+        "Joey JoJo"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "euh-024",
+      "q": "What was studio Trigger's first original long-form animated series for television?",
+      "choices": [
+        "Kiznaiver",
+        "Kill la Kill",
+        "Inferno Cop",
+        "Gurren Lagann"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "euh-025",
+      "q": "In the Naruto manga, what is the last name of Tsunade?",
+      "choices": [
+        "Senju",
+        "Haruno",
+        "Uzumaki",
+        "Yamanaka"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "euh-026",
+      "q": "Who wrote and directed the animated movie \"Spirited Away\" (2001)?",
+      "choices": [
+        "Isao Takahata",
+        "Mamoru Hosoda",
+        "Hayao Miyazaki",
+        "Hidetaka Miyazaki"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "euh-027",
+      "q": "In 2013, virtual pop-star Hatsune Miku had a sponsorship with which pizza chain?",
+      "choices": [
+        "Domino's",
+        "Papa John's",
+        "Pizza Hut",
+        "Sabarro's"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "euh-028",
+      "q": "In the 2012 animated film \"Wolf Children\", what are the names of the wolf children?",
+      "choices": [
+        "Hana & Yuki",
+        "Ame & Yuki",
+        "Ame & Hana",
+        "Chuck & Anna"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "euh-029",
+      "q": "In \"To Love-Ru: Darkness\", which of the girls attempt making a harem for Rito Yuuki?",
+      "choices": [
+        "Yami (Golden Darkness)",
+        "Haruna Sairenji",
+        "Momo Deviluke",
+        "Mea Kurosaki"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "euh-030",
+      "q": "Who voices \"Shou Suzuki\" in the English dub of \"Mob Psycho 100\"?",
+      "choices": [
+        "Casey Mongillo",
+        "Ben Diskin",
+        "Chris Niosi",
+        "David Naughton"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "euh-031",
+      "q": "Which band name isn't a Stand in \"JoJo's Bizarre Adventure\"?",
+      "choices": [
+        "Green Day",
+        "Survivor",
+        "AC/DC",
+        "Red Hot Chili Peppers"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "euh-032",
+      "q": "In \"One Piece\", what does \"the Pirate King\" mean to the captain of the Straw Hat Pirates?",
+      "choices": [
+        "Promise",
+        "Adventure",
+        "Friendship",
+        "Freedom"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "euh-033",
+      "q": "In the 2011 TV anime series, \"THE iDOLM@STER\", what was the name of Iori's stuffed toy bunny?",
+      "choices": [
+        "Bubsy",
+        "Charles",
+        "Kero",
+        "Usagi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "euh-034",
+      "q": "The two main characters of \"No Game No Life\", Sora and Shiro, together go by what name?",
+      "choices": [
+        "Immanity",
+        "Disboard",
+        "Blank",
+        "Warbeasts"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "euh-035",
+      "q": "In which manga did the \"404 Girl\" from 4chan originate from?",
+      "choices": [
+        "Azumanga Daioh",
+        "Lucky Star",
+        "Yotsuba&!",
+        "Clover"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "euh-036",
+      "q": "What color is Ryko Matoi's half of the Scissor Blade in the anime Kill la KIll?",
+      "choices": [
+        "Green",
+        "Red",
+        "Blue",
+        "Purple"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "euh-037",
+      "q": "The character Plum from \"No Game No Life\" is of what race?",
+      "choices": [
+        "Flgel",
+        "Imanity",
+        "Dhampir",
+        "Seiren"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "euh-038",
+      "q": "In Haikyuu!!, who is not a member of Karasuno VBC?",
+      "choices": [
+        "Tadashi Yamaguchi",
+        "Shigeru Yahaba",
+        "Hisashi Kinoshita",
+        "Kazuhito Narita"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "euh-039",
+      "q": "What is the theme song of \"Neon Genesis Evangelion\"?",
+      "choices": [
+        "Stardust Crusaders",
+        "A Cruel Angel's Thesis",
+        "Requiem for a Dream",
+        "God Knows"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "euh-040",
+      "q": "Which animation studio animated \"To Love-Ru\"?",
+      "choices": [
+        "Trigger",
+        "Xebec",
+        "Sunrise",
+        "Kyoto Animation"
+      ],
+      "correct": 1
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "id": "us-constitution",
+  "name": "US Constitution",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:58:08.057Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "In what year was the U.S. Constitution signed?",
+      "choices": [
+        "1776",
+        "1791",
+        "1787",
+        "1803"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "How many articles are in the original U.S. Constitution?",
+      "choices": [
+        "5",
+        "7",
+        "10",
+        "12"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What are the first ten amendments to the Constitution called?",
+      "choices": [
+        "Bill of Rights",
+        "Federalist Papers",
+        "Articles of Confederation",
+        "Emancipation Proclamation"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Which branch of government is established in Article I of the Constitution?",
+      "choices": [
+        "Legislative",
+        "Judicial",
+        "Executive",
+        "Federal"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Who is known as the \"Father of the Constitution\"?",
+      "choices": [
+        "George Washington",
+        "Alexander Hamilton",
+        "James Madison",
+        "Thomas Jefferson"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What document served as the first U.S. constitution before 1789?",
+      "choices": [
+        "Articles of Confederation",
+        "Bill of Rights",
+        "Declaration of Independence",
+        "Magna Carta"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "How many U.S. states needed to ratify the Constitution for it to take effect?",
+      "choices": [
+        "11",
+        "13",
+        "7",
+        "9"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Which amendment abolished slavery?",
+      "choices": [
+        "14th Amendment",
+        "13th Amendment",
+        "19th Amendment",
+        "15th Amendment"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Which amendment granted women the right to vote?",
+      "choices": [
+        "15th Amendment",
+        "18th Amendment",
+        "21st Amendment",
+        "19th Amendment"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What is the supreme law of the United States?",
+      "choices": [
+        "The Bill of Rights",
+        "The Declaration of Independence",
+        "The Constitution",
+        "Federal statute"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "How many U.S. Senators does each state have?",
+      "choices": [
+        "Based on population",
+        "1",
+        "2",
+        "3"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What is the term length for a U.S. Representative?",
+      "choices": [
+        "4 years",
+        "6 years",
+        "Life",
+        "2 years"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What is the term length for a U.S. Senator?",
+      "choices": [
+        "8 years",
+        "4 years",
+        "2 years",
+        "6 years"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Which branch can declare laws unconstitutional?",
+      "choices": [
+        "Legislative",
+        "Executive",
+        "Federal",
+        "Judicial"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What fraction of Congress can override a presidential veto?",
+      "choices": [
+        "Three-fourths",
+        "Three-fifths",
+        "Two-thirds",
+        "One-half"
+      ],
+      "correct": 2
+    }
+  ]
+}

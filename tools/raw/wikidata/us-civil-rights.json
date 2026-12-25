@@ -1,0 +1,173 @@
+{
+  "id": "us-civil-rights",
+  "name": "US Civil Rights",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:58:08.058Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "Who led the Montgomery Bus Boycott and the broader civil rights movement?",
+      "choices": [
+        "Martin Luther King Jr.",
+        "Frederick Douglass",
+        "Malcolm X",
+        "Rosa Parks"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Who refused to give up her bus seat in Montgomery, Alabama in 1955?",
+      "choices": [
+        "Ida B. Wells",
+        "Ruby Bridges",
+        "Ella Baker",
+        "Rosa Parks"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What 1954 Supreme Court case struck down school segregation?",
+      "choices": [
+        "Plessy v. Ferguson",
+        "Brown v. Board of Education",
+        "Miranda v. Arizona",
+        "Loving v. Virginia"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What 1964 law banned discrimination based on race, color, religion, sex, or national origin?",
+      "choices": [
+        "Emancipation Proclamation",
+        "Civil Rights Act of 1964",
+        "14th Amendment",
+        "Voting Rights Act of 1965"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What 1965 law protected voting rights, especially in the South?",
+      "choices": [
+        "Indian Removal Act",
+        "Civil Rights Act of 1964",
+        "13th Amendment",
+        "Voting Rights Act of 1965"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What 1963 march on Washington featured the \"I Have a Dream\" speech?",
+      "choices": [
+        "March on Washington",
+        "Birmingham campaign",
+        "March on Selma",
+        "Selma to Montgomery marches"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Which 1957 crisis involved federal troops escorting students into a Little Rock high school?",
+      "choices": [
+        "Freedom Rides",
+        "Montgomery Bus Boycott",
+        "Greensboro sit-ins",
+        "Little Rock Nine"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Who was the first African American Supreme Court justice?",
+      "choices": [
+        "John Lewis",
+        "A. Philip Randolph",
+        "Thurgood Marshall",
+        "Clarence Thomas"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What 13th Amendment action ended slavery in the United States?",
+      "choices": [
+        "Abolition of slavery",
+        "Prohibition",
+        "Women's suffrage",
+        "Direct election of senators"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Which activist co-founded the NAACP and wrote \"The Souls of Black Folk\"?",
+      "choices": [
+        "Bayard Rustin",
+        "Booker T. Washington",
+        "W. E. B. Du Bois",
+        "Marcus Garvey"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What 1967 case legalized interracial marriage nationwide?",
+      "choices": [
+        "Loving v. Virginia",
+        "Brown v. Board",
+        "Miranda v. Arizona",
+        "Roe v. Wade"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Who was the U.S. president who signed the Civil Rights Act of 1964?",
+      "choices": [
+        "Harry Truman",
+        "John F. Kennedy",
+        "Lyndon B. Johnson",
+        "Richard Nixon"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What lunch-counter protests in 1960 helped desegregate public facilities?",
+      "choices": [
+        "Greensboro sit-ins",
+        "Birmingham Children's Crusade",
+        "March on Washington",
+        "Freedom Rides"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Which constitutional amendment granted citizenship to all persons born in the U.S.?",
+      "choices": [
+        "13th Amendment",
+        "14th Amendment",
+        "15th Amendment",
+        "19th Amendment"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Who was a key organizer of the 1963 March on Washington?",
+      "choices": [
+        "Thurgood Marshall",
+        "Medgar Evers",
+        "A. Philip Randolph",
+        "Jackie Robinson"
+      ],
+      "correct": 2
+    }
+  ]
+}

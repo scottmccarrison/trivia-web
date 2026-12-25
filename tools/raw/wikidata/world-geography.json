@@ -1,0 +1,635 @@
+{
+  "id": "world-geography",
+  "name": "World Geography",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:58:06.948Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "What is the highest point in People's Republic of China?",
+      "choices": [
+        "Mount Everest",
+        "Mount Aragats",
+        "Volcn Bar",
+        "Yushan Main Peak"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What is the highest point in Nepal?",
+      "choices": [
+        "Jengish Chokusu",
+        "Aconcagua",
+        "Mount Everest",
+        "Mount Stanley"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What is the highest point in Pakistan?",
+      "choices": [
+        "Mount Ararat",
+        "Volcn Bar",
+        "K2",
+        "Aconcagua"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What is the highest point in India?",
+      "choices": [
+        "Jengish Chokusu",
+        "Denali",
+        "Hiten Peak",
+        "Kanchenjunga"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What is the highest point in Bhutan?",
+      "choices": [
+        "Hiten Peak",
+        "Mount Wilhelm",
+        "Gangkhar Puensum",
+        "Emi Koussi"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What is the highest point in Tajikistan?",
+      "choices": [
+        "Mount Damavand",
+        "Qurnat as Sawda'",
+        "Musala",
+        "Ismoil Somoni Peak"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What is the highest point in Afghanistan?",
+      "choices": [
+        "Gunnbjrn Fjeld",
+        "K2",
+        "Mount Damavand",
+        "Noshaq"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What is the highest point in Kyrgyzstan?",
+      "choices": [
+        "K2",
+        "Coma Pedrosa",
+        "Jengish Chokusu",
+        "Yushan Main Peak"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What is the highest point in Kazakhstan?",
+      "choices": [
+        "Mount Stanley",
+        "Khan Tengri",
+        "Shkhara",
+        "Qurnat as Sawda'"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What is the highest point in Argentina?",
+      "choices": [
+        "Cerro Chirrip",
+        "Ojos del Salado",
+        "Aconcagua",
+        "Mount Ararat"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What is the highest point in Chile?",
+      "choices": [
+        "Mount Apo",
+        "Kanchenjunga",
+        "Pico Basil",
+        "Ojos del Salado"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What is the highest point in Peru?",
+      "choices": [
+        "Huascarn",
+        "Yushan Main Peak",
+        "Khazret Sultan",
+        "Dufourspitze"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What is the highest point in Bolivia?",
+      "choices": [
+        "Mount Everest",
+        "Nevado Sajama",
+        "Mulanje Massif",
+        "Jabal an Nabi Shu'ayb"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What is the highest point in Ecuador?",
+      "choices": [
+        "Shkhara",
+        "Deriba Caldera",
+        "Chimborazo",
+        "Aconcagua"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What is the highest point in United States?",
+      "choices": [
+        "Denali",
+        "Pico Cristbal Coln",
+        "Volcn Tajumulco",
+        "Noshaq"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What is the highest point in Canada?",
+      "choices": [
+        "Mulanje Massif",
+        "Mount Logan",
+        "Jabal Sawda",
+        "Gangkhar Puensum"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What is the highest point in Tanzania?",
+      "choices": [
+        "Ojos del Salado",
+        "Huascarn",
+        "Emba Soira",
+        "Mount Kibo"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What is the highest point in Myanmar?",
+      "choices": [
+        "Mount Kibo",
+        "Hkakabo Razi",
+        "Mount Karisimbi",
+        "Mont Blanc"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What is the highest point in Colombia?",
+      "choices": [
+        "Gangkhar Puensum",
+        "Mount Apo",
+        "Pico Simn Bolvar",
+        "K2"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What is the highest point in Russia?",
+      "choices": [
+        "Mount Elbrus",
+        "Mount Afadja",
+        "Mount Kinabalu",
+        "Fansipan"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What is the highest point in Mexico?",
+      "choices": [
+        "Chimborazo",
+        "Khan Tengri",
+        "Toubkal",
+        "Pico de Orizaba"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What is the highest point in Iran?",
+      "choices": [
+        "Pico Duarte",
+        "Mafadi",
+        "Gangkhar Puensum",
+        "Mount Damavand"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What is the highest point in Kenya?",
+      "choices": [
+        "Mount Kenya",
+        "Shkhara",
+        "Mount Apo",
+        "Mount Wilhelm"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What is the highest point in Georgia?",
+      "choices": [
+        "Pico Cristbal Coln",
+        "Shkhara",
+        "Denali",
+        "Mount Kenya"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What is the highest point in Turkey?",
+      "choices": [
+        "Mount Logan",
+        "Mount Kinabalu",
+        "Ojos del Salado",
+        "Mount Ararat"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What is the highest point in Democratic Republic of the Congo?",
+      "choices": [
+        "Mount Stanley",
+        "Mount Afadja",
+        "Mount Fuji",
+        "Arybaba"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What is the highest point in Uganda?",
+      "choices": [
+        "Ojos del Salado",
+        "Mount Elbrus",
+        "Mount Logan",
+        "Mount Stanley"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What is the highest point in Venezuela?",
+      "choices": [
+        "Mount Damavand",
+        "Cheekha Dar",
+        "Pico Bolvar",
+        "Pico de Orizaba"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What is the highest point in Indonesia?",
+      "choices": [
+        "Volcn Bar",
+        "Jengish Chokusu",
+        "Puncak Jaya",
+        "Cheekha Dar"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What is the highest point in Italy?",
+      "choices": [
+        "Volcn Bar",
+        "Khan Tengri",
+        "Pico Duarte",
+        "Mont Blanc"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What is the highest point in France?",
+      "choices": [
+        "Mount Apo",
+        "Pico da Neblina",
+        "Mont Blanc",
+        "Denali"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What is the highest point in Uzbekistan?",
+      "choices": [
+        "Mont Blanc",
+        "Mount Cameroon",
+        "Khazret Sultan",
+        "Mount Fuji"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What is the highest point in Switzerland?",
+      "choices": [
+        "Pico de Orizaba",
+        "Kinyeti",
+        "Volcn Tajumulco",
+        "Dufourspitze"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "About how many meters tall is Mount Everest, the highest point in People's Republic of China?",
+      "choices": [
+        "8849",
+        "3820",
+        "6893",
+        "6768"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "About how many meters tall is Mount Everest, the highest point in Nepal?",
+      "choices": [
+        "2994",
+        "4090",
+        "7570",
+        "8849"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "About how many meters tall is K2, the highest point in Pakistan?",
+      "choices": [
+        "8611",
+        "4806",
+        "5881",
+        "7492"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "About how many meters tall is Kanchenjunga, the highest point in India?",
+      "choices": [
+        "6962",
+        "8586",
+        "5775",
+        "2925"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "About how many meters tall is Gangkhar Puensum, the highest point in Bhutan?",
+      "choices": [
+        "7570",
+        "2925",
+        "3002",
+        "4806"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "About how many meters tall is Ismoil Somoni Peak, the highest point in Tajikistan?",
+      "choices": [
+        "5610",
+        "7495",
+        "3139",
+        "4806"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "About how many meters tall is Noshaq, the highest point in Afghanistan?",
+      "choices": [
+        "2994",
+        "7492",
+        "3042",
+        "3694"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "About how many meters tall is Jengish Chokusu, the highest point in Kyrgyzstan?",
+      "choices": [
+        "6190",
+        "7439",
+        "3042",
+        "3139"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "About how many meters tall is Khan Tengri, the highest point in Kazakhstan?",
+      "choices": [
+        "8849",
+        "3147",
+        "6263",
+        "7010"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "About how many meters tall is Aconcagua, the highest point in Argentina?",
+      "choices": [
+        "6962",
+        "7495",
+        "6190",
+        "4806"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "About how many meters tall is Ojos del Salado, the highest point in Chile?",
+      "choices": [
+        "4167",
+        "6893",
+        "3011",
+        "8586"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "About how many meters tall is Huascarn, the highest point in Peru?",
+      "choices": [
+        "3143",
+        "6768",
+        "5775",
+        "4374"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "About how many meters tall is Nevado Sajama, the highest point in Bolivia?",
+      "choices": [
+        "2954",
+        "3002",
+        "6542",
+        "2918"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "About how many meters tall is Chimborazo, the highest point in Ecuador?",
+      "choices": [
+        "4806",
+        "3207",
+        "3777",
+        "6263"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "About how many meters tall is Denali, the highest point in United States?",
+      "choices": [
+        "6190",
+        "6962",
+        "5881",
+        "5109"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "About how many meters tall is Mount Logan, the highest point in Canada?",
+      "choices": [
+        "4533",
+        "3694",
+        "5881",
+        "5959"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "About how many meters tall is Mount Kibo, the highest point in Tanzania?",
+      "choices": [
+        "2994",
+        "5895",
+        "4643",
+        "3018"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "About how many meters tall is Hkakabo Razi, the highest point in Myanmar?",
+      "choices": [
+        "3777",
+        "4884",
+        "5193",
+        "5881"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "About how many meters tall is Pico Simn Bolvar, the highest point in Colombia?",
+      "choices": [
+        "5775",
+        "6542",
+        "5881",
+        "3101"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "About how many meters tall is Pico Cristbal Coln, the highest point in Colombia?",
+      "choices": [
+        "5109",
+        "5775",
+        "5642",
+        "4643"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "About how many meters tall is Mount Elbrus, the highest point in Russia?",
+      "choices": [
+        "5628",
+        "5642",
+        "3147",
+        "8611"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "About how many meters tall is Pico de Orizaba, the highest point in Mexico?",
+      "choices": [
+        "4040",
+        "5636",
+        "3450",
+        "2954"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "About how many meters tall is Mount Damavand, the highest point in Iran?",
+      "choices": [
+        "4507",
+        "5881",
+        "5628",
+        "5199"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "About how many meters tall is Mount Kenya, the highest point in Kenya?",
+      "choices": [
+        "4040",
+        "3820",
+        "5199",
+        "7492"
+      ],
+      "correct": 2
+    }
+  ]
+}

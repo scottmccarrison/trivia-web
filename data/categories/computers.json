@@ -1,0 +1,281 @@
+{
+  "id": "computers",
+  "name": "Computers",
+  "questions": [
+    {
+      "id": "cmp-001",
+      "q": "What does RAM do?",
+      "choices": [
+        "Temporarily stores data the CPU is using",
+        "Prints documents",
+        "Cools the CPU",
+        "Connects to Wi-Fi only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cmp-002",
+      "q": "Which of these is an operating system?",
+      "choices": [
+        "HTML",
+        "Linux",
+        "JPEG",
+        "USB"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cmp-003",
+      "q": "What is a bit?",
+      "choices": [
+        "A type of monitor",
+        "A cable standard",
+        "A binary digit, 0 or 1",
+        "A browser"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cmp-004",
+      "q": "Which device is used to move a cursor on screen?",
+      "choices": [
+        "Printer",
+        "Speaker",
+        "Scanner",
+        "Mouse / trackpad"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cmp-005",
+      "q": "What is an algorithm?",
+      "choices": [
+        "A step-by-step procedure to solve a problem",
+        "A type of virus",
+        "A hardware port",
+        "A color profile"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cmp-006",
+      "q": "Which storage is typically fastest for the CPU to access?",
+      "choices": [
+        "USB flash",
+        "RAM / cache (vs disk)",
+        "Hard disk tape",
+        "Optical DVD"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cmp-007",
+      "q": "What is a firewall used for?",
+      "choices": [
+        "Cooling hardware",
+        "Printing",
+        "Controlling network traffic for security",
+        "Defragmenting only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cmp-008",
+      "q": "What does SSD stand for?",
+      "choices": [
+        "Super Speed Disk",
+        "System Storage Device",
+        "Secure Software Disk",
+        "Solid-State Drive"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cmp-009",
+      "q": "Which language is commonly used for web page structure?",
+      "choices": [
+        "HTML",
+        "Python only",
+        "SQL only",
+        "Assembly only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cmp-010",
+      "q": "What is the binary representation of decimal 5?",
+      "choices": [
+        "110",
+        "101",
+        "100",
+        "111"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cmp-011",
+      "q": "What does Wi-Fi use to connect devices?",
+      "choices": [
+        "Ethernet copper only",
+        "Fiber light only",
+        "Radio waves",
+        "USB cables only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cmp-012",
+      "q": "What is a spreadsheet cell?",
+      "choices": [
+        "A CPU core",
+        "A GPU shader",
+        "A network packet",
+        "A rectangular unit in a grid of rows and columns"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cmp-013",
+      "q": "What does PDF stand for?",
+      "choices": [
+        "Portable Document Format",
+        "Personal Data File",
+        "Printed Document Form",
+        "Public Data Format"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cmp-014",
+      "q": "Which company developed the Windows operating system?",
+      "choices": [
+        "Apple",
+        "Microsoft",
+        "IBM only",
+        "Oracle"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cmp-015",
+      "q": "What is cloud computing?",
+      "choices": [
+        "Painting server racks",
+        "Local floppy disks only",
+        "Using remote servers over a network for storage and compute",
+        "A type of monitor"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cmp-016",
+      "q": "What is a computer virus?",
+      "choices": [
+        "A hardware fan failure",
+        "A screen pixel error",
+        "A power surge",
+        "Malicious software that can replicate"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cmp-017",
+      "q": "What does CPU clock speed measure?",
+      "choices": [
+        "Cycles per second (Hz)",
+        "Disk space",
+        "Monitor size",
+        "Battery mAh"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cmp-018",
+      "q": "Which is an input device?",
+      "choices": [
+        "Printer",
+        "Keyboard",
+        "Speaker",
+        "Monitor (output)"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cmp-019",
+      "q": "What is source code?",
+      "choices": [
+        "A virus signature",
+        "A network address",
+        "Human-written instructions before compilation/interpretation",
+        "A font file"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cmp-020",
+      "q": "What does LAN stand for?",
+      "choices": [
+        "Large Access Node",
+        "Linked Array Network",
+        "Long Area Net",
+        "Local Area Network"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cmp-021",
+      "q": "What is version control software used for?",
+      "choices": [
+        "Tracking changes to code over time",
+        "Defragmenting disks",
+        "Cooling CPUs",
+        "Printing photos"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cmp-022",
+      "q": "Which port is commonly used for HTTPS?",
+      "choices": [
+        "80",
+        "443",
+        "21",
+        "23"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cmp-023",
+      "q": "What does GUI stand for?",
+      "choices": [
+        "General User Input",
+        "Global Unit Internet",
+        "Graphical User Interface",
+        "Gigabit Unified Interconnect"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cmp-024",
+      "q": "What is a database?",
+      "choices": [
+        "A type of monitor",
+        "A power supply",
+        "A cooling fan",
+        "An organized collection of structured data"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cmp-025",
+      "q": "What does open source software mean?",
+      "choices": [
+        "Source code is published for use and study",
+        "Software without a screen",
+        "Hardware only",
+        "A paid app store"
+      ],
+      "correct": 0
+    }
+  ]
+}

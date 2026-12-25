@@ -1,0 +1,173 @@
+{
+  "id": "board-games",
+  "name": "Board Games",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:59:09.832Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "What classic board game involves buying properties and charging rent?",
+      "choices": [
+        "Scrabble",
+        "Risk",
+        "Monopoly",
+        "Clue"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What word game awards points for letter tiles on a grid?",
+      "choices": [
+        "Upwords",
+        "Scrabble",
+        "Boggle",
+        "Banana grams"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What strategy game uses black and white stones on a grid?",
+      "choices": [
+        "Chess",
+        "Go",
+        "Othello",
+        "Checkers"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What board game is a murder mystery with Colonel Mustard?",
+      "choices": [
+        "Monopoly",
+        "Life",
+        "Clue",
+        "Risk"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What two-player strategy game features knights, bishops, and a king?",
+      "choices": [
+        "Go",
+        "Checkers",
+        "Chess",
+        "Shogi only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What game involves world domination with armies on a map?",
+      "choices": [
+        "Axis & Allies",
+        "Risk",
+        "Diplomacy",
+        "Stratego"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What tile-laying game involves building roads, cities, and monasteries?",
+      "choices": [
+        "Carcassonne",
+        "Ticket to Ride",
+        "Catan",
+        "Pandemic"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What classic game has players climb ladders and slide down chutes?",
+      "choices": [
+        "Trouble",
+        "Chutes and Ladders",
+        "Sorry!",
+        "Parcheesi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What dice game involves five of a kind and a scorecard?",
+      "choices": [
+        "Yahtzee",
+        "Farkle",
+        "Bunco",
+        "Craps"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What party game has players guess words from drawing clues?",
+      "choices": [
+        "Cranium",
+        "Taboo",
+        "Pictionary",
+        "Charades"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What deduction board game involves a train journey across countries?",
+      "choices": [
+        "Ticket to Ride",
+        "Catan",
+        "Carcassonne",
+        "Pandemic"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What cooperative board game has players stop global diseases?",
+      "choices": [
+        "Horror Mansion",
+        "Forbidden Island",
+        "Pandemic",
+        "Flash Point"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What classic game uses red and black discs on an 8x8 board?",
+      "choices": [
+        "Chess",
+        "Go",
+        "Checkers",
+        "Othello"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What game features a spinner and colored pawns on a winding path?",
+      "choices": [
+        "The Game of Life",
+        "Candy Land",
+        "Chutes and Ladders",
+        "Sorry!"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What word association party game bans certain words while teammates guess?",
+      "choices": [
+        "Pictionary",
+        "Codenames",
+        "Taboo",
+        "Scattergories"
+      ],
+      "correct": 2
+    }
+  ]
+}

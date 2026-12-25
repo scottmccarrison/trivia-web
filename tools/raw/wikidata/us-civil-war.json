@@ -1,0 +1,173 @@
+{
+  "id": "us-civil-war",
+  "name": "US Civil War",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:58:08.056Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "In what year did the American Civil War begin?",
+      "choices": [
+        "1859",
+        "1863",
+        "1865",
+        "1861"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Who was the President of the United States during the Civil War?",
+      "choices": [
+        "Abraham Lincoln",
+        "Andrew Johnson",
+        "Ulysses S. Grant",
+        "Jefferson Davis"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What was the Confederate capital for most of the Civil War?",
+      "choices": [
+        "Charleston",
+        "Richmond",
+        "Atlanta",
+        "Montgomery"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Which 1863 battle is often called the turning point of the Civil War?",
+      "choices": [
+        "Shiloh",
+        "Antietam",
+        "Bull Run",
+        "Gettysburg"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What 1863 proclamation declared enslaved people in Confederate states free?",
+      "choices": [
+        "Emancipation Proclamation",
+        "13th Amendment",
+        "Morrill Act",
+        "Gettysburg Address"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Who was the commanding general of the Union Army by the end of the Civil War?",
+      "choices": [
+        "Robert E. Lee",
+        "William Tecumseh Sherman",
+        "Ulysses S. Grant",
+        "George McClellan"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Who commanded the Army of Northern Virginia for the Confederacy?",
+      "choices": [
+        "Stonewall Jackson",
+        "Robert E. Lee",
+        "Jubal Early",
+        "Braxton Bragg"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Where did Lee surrender to Grant in April 1865?",
+      "choices": [
+        "Fort Sumter",
+        "Richmond",
+        "Gettysburg",
+        "Appomattox Court House"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Where did the first shots of the Civil War fire in 1861?",
+      "choices": [
+        "Fort Donelson",
+        "Harper's Ferry",
+        "Fort Henry",
+        "Fort Sumter"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Which amendment abolished slavery in the United States?",
+      "choices": [
+        "15th Amendment",
+        "13th Amendment",
+        "14th Amendment",
+        "12th Amendment"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What nickname was given to Abraham Lincoln?",
+      "choices": [
+        "The Liberator",
+        "Honest Abe",
+        "The Rail Splitter only",
+        "Old Hickory"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Which Union general led the \"March to the Sea\" through Georgia?",
+      "choices": [
+        "Philip Sheridan",
+        "George Meade",
+        "William Tecumseh Sherman",
+        "Ambrose Burnside"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What was the bloodiest single-day battle of the Civil War?",
+      "choices": [
+        "Battle of Chickamauga",
+        "Battle of Gettysburg",
+        "Battle of Antietam",
+        "Battle of Fredericksburg"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What address did Lincoln deliver at Gettysburg in 1863?",
+      "choices": [
+        "House Divided speech",
+        "Second Inaugural",
+        "Emancipation Address",
+        "Gettysburg Address"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What were Northern supporters of the Union called?",
+      "choices": [
+        "Rebels",
+        "Yankees",
+        "Copperheads only",
+        "Doughboys"
+      ],
+      "correct": 1
+    }
+  ]
+}

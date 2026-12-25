@@ -1,0 +1,677 @@
+{
+  "id": "wwii",
+  "name": "World War II",
+  "questions": [
+    {
+      "id": "ww2-001",
+      "q": "Which conflict was formally ended by the Treaty of Versailles?",
+      "choices": [
+        "World War I",
+        "World War II",
+        "The Crimean War",
+        "The Franco-Prussian War"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ww2-002",
+      "q": "In what year did 1940-1944 insurgency in Chechnya take place?",
+      "choices": [
+        "1942",
+        "1939",
+        "1944",
+        "1945"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ww2-003",
+      "q": "Adolf Hitler was born on which date?",
+      "choices": [
+        "June 12, 1889",
+        "April 20, 1889",
+        "February 6, 1889",
+        "April 16, 1889"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ww2-004",
+      "q": "In what year did World War II end?",
+      "choices": [
+        "1943",
+        "1939",
+        "1944",
+        "1945"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ww2-005",
+      "q": "In what year did 1945 Greven Avro Lancaster Mk.III ME453 shootdown take place?",
+      "choices": [
+        "1942",
+        "1944",
+        "1939",
+        "1945"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ww2-006",
+      "q": "During WWII, in 1945, the United States dropped atomic bombs on the two Japanese cities of Hiroshima and what other city?",
+      "choices": [
+        "Kawasaki",
+        "Tokyo",
+        "Kagoshima",
+        "Nagasaki"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ww2-007",
+      "q": "Which Soviet leader governed the country for most of World War II?",
+      "choices": [
+        "Vladimir Lenin",
+        "Joseph Stalin",
+        "Leon Trotsky",
+        "Nikita Khrushchev"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ww2-008",
+      "q": "In what year did 20 July plot take place?",
+      "choices": [
+        "1945",
+        "1939",
+        "1944",
+        "1942"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ww2-009",
+      "q": "Who was the British Prime Minister at the outbreak of the Second World War in 1939?",
+      "choices": [
+        "Stanley Baldwin",
+        "Winston Churchill",
+        "Neville Chamberlain",
+        "Ramsay MacDonald"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ww2-010",
+      "q": "In what year did Aarhus Air Raid take place?",
+      "choices": [
+        "1944",
+        "1942",
+        "1940",
+        "1941"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ww2-011",
+      "q": "What was the code name for the German invasion of the Soviet Union in WW2?",
+      "choices": [
+        "Operation Kaiserschlact",
+        "Operation Unthinkable",
+        "Operation Barbarossa",
+        "Operation Molotov"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ww2-012",
+      "q": "In what year did Action in Tarafal Bay take place?",
+      "choices": [
+        "1944",
+        "1943",
+        "1945",
+        "1941"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ww2-013",
+      "q": "Which historical conflict killed the most people?",
+      "choices": [
+        "Taiping Rebellion",
+        "Three Kingdoms War",
+        "Mongol conquests",
+        "World War II"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ww2-014",
+      "q": "In what year did Action of 10 November 1944 take place?",
+      "choices": [
+        "1942",
+        "1945",
+        "1944",
+        "1943"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ww2-015",
+      "q": "In what year did Action of 13 May 1942 take place?",
+      "choices": [
+        "1945",
+        "1939",
+        "1942",
+        "1943"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ww2-016",
+      "q": "In what year did Action of 13 May 1944 take place?",
+      "choices": [
+        "1939",
+        "1940",
+        "1944",
+        "1945"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ww2-017",
+      "q": "In what year did Action of 13 November 1943 take place?",
+      "choices": [
+        "1940",
+        "1944",
+        "1943",
+        "1945"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ww2-018",
+      "q": "In what year did Action of 14 February 1944 take place?",
+      "choices": [
+        "1944",
+        "1939",
+        "1940",
+        "1942"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ww2-019",
+      "q": "In what year did Action of 17 July 1944 take place?",
+      "choices": [
+        "1941",
+        "1942",
+        "1944",
+        "1943"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ww2-020",
+      "q": "In what year did Action of 23 April 1945 take place?",
+      "choices": [
+        "1939",
+        "1945",
+        "1942",
+        "1943"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ww2-021",
+      "q": "In what year did Action of 24 July 1945 take place?",
+      "choices": [
+        "1942",
+        "1940",
+        "1939",
+        "1945"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ww2-022",
+      "q": "In what year did Action of 26 April 1944 take place?",
+      "choices": [
+        "1944",
+        "1942",
+        "1941",
+        "1940"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ww2-023",
+      "q": "In what year did Action of 27 February 1941 take place?",
+      "choices": [
+        "1945",
+        "1944",
+        "1940",
+        "1941"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ww2-024",
+      "q": "In what year did Action of 27 March 1942 take place?",
+      "choices": [
+        "1944",
+        "1942",
+        "1941",
+        "1939"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ww2-025",
+      "q": "In what year did Action of 28 January 1945 take place?",
+      "choices": [
+        "1942",
+        "1945",
+        "1944",
+        "1939"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ww2-026",
+      "q": "In what year did Action of 4 April 1941 take place?",
+      "choices": [
+        "1941",
+        "1942",
+        "1943",
+        "1944"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ww2-027",
+      "q": "In what year did Action of 6 October 1944 take place?",
+      "choices": [
+        "1943",
+        "1939",
+        "1944",
+        "1940"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ww2-028",
+      "q": "In what year did Action of 8 May 1941 take place?",
+      "choices": [
+        "1939",
+        "1941",
+        "1945",
+        "1940"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ww2-029",
+      "q": "In what year did Action off Calabria take place?",
+      "choices": [
+        "1940",
+        "1942",
+        "1943",
+        "1944"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ww2-030",
+      "q": "In what year did Action off Lofoten take place?",
+      "choices": [
+        "1945",
+        "1940",
+        "1941",
+        "1942"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ww2-031",
+      "q": "In what year did Air battle over the Ore Mountains take place?",
+      "choices": [
+        "1939",
+        "1943",
+        "1944",
+        "1945"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ww2-032",
+      "q": "In what year did Air raid on Darwin on the 28th take place?",
+      "choices": [
+        "1941",
+        "1943",
+        "1942",
+        "1939"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ww2-033",
+      "q": "In what year did Aitape-Wewak campaign take place?",
+      "choices": [
+        "1942",
+        "1941",
+        "1944",
+        "1945"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ww2-034",
+      "q": "In what year did Aldriga massacre take place?",
+      "choices": [
+        "1942",
+        "1940",
+        "1939",
+        "1943"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ww2-035",
+      "q": "In what year did Allied bombing of Belgrade (1944) take place?",
+      "choices": [
+        "1939",
+        "1945",
+        "1941",
+        "1944"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ww2-036",
+      "q": "In what year did Allied invasion of Italy take place?",
+      "choices": [
+        "1943",
+        "1944",
+        "1941",
+        "1945"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ww2-037",
+      "q": "In what year did Allied occupation of Iceland take place?",
+      "choices": [
+        "1943",
+        "1941",
+        "1942",
+        "1944"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ww2-038",
+      "q": "In what year did Altmark Incident take place?",
+      "choices": [
+        "1943",
+        "1940",
+        "1945",
+        "1939"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ww2-039",
+      "q": "In what year did Attack on Aruba take place?",
+      "choices": [
+        "1943",
+        "1940",
+        "1942",
+        "1939"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ww2-040",
+      "q": "In what year did Attack on Broome take place?",
+      "choices": [
+        "1942",
+        "1941",
+        "1945",
+        "1939"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ww2-041",
+      "q": "In what year did Attack on Convoy BN 7 take place?",
+      "choices": [
+        "1945",
+        "1942",
+        "1943",
+        "1940"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ww2-042",
+      "q": "In what year did Attack on Sydney Harbour take place?",
+      "choices": [
+        "1945",
+        "1944",
+        "1942",
+        "1943"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ww2-043",
+      "q": "In what year did Attack on the Dureenbee take place?",
+      "choices": [
+        "1942",
+        "1943",
+        "1944",
+        "1941"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ww2-044",
+      "q": "In what year did Attack on the NKVD Camp in Rembertw take place?",
+      "choices": [
+        "1943",
+        "1939",
+        "1942",
+        "1945"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ww2-045",
+      "q": "In what year did Augsburg raid take place?",
+      "choices": [
+        "1942",
+        "1945",
+        "1944",
+        "1940"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ww2-046",
+      "q": "In what year did Barletta massacre take place?",
+      "choices": [
+        "1939",
+        "1941",
+        "1943",
+        "1945"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ww2-047",
+      "q": "In what year did Bataille de Bruyres take place?",
+      "choices": [
+        "1945",
+        "1941",
+        "1942",
+        "1944"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ww2-048",
+      "q": "In what year did Battle between HMAS Sydney and German auxiliary cruiser Kormoran take place?",
+      "choices": [
+        "1940",
+        "1942",
+        "1945",
+        "1941"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ww2-049",
+      "q": "In what year did Battle for Hill 140 take place?",
+      "choices": [
+        "1941",
+        "1940",
+        "1943",
+        "1944"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ww2-050",
+      "q": "In what year did Battle for The Hague take place?",
+      "choices": [
+        "1940",
+        "1943",
+        "1939",
+        "1941"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ww2-051",
+      "q": "In what year did Battle of 25 April 1944 take place?",
+      "choices": [
+        "1943",
+        "1942",
+        "1944",
+        "1940"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ww2-052",
+      "q": "In what year did Battle of 42nd Street take place?",
+      "choices": [
+        "1944",
+        "1942",
+        "1943",
+        "1941"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ww2-053",
+      "q": "In what year did Battle of Abbeville take place?",
+      "choices": [
+        "1944",
+        "1942",
+        "1940",
+        "1945"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ww2-054",
+      "q": "During World War II, Winston Churchill was a leader associated with which side or country?",
+      "choices": [
+        "Italy",
+        "the United Kingdom",
+        "the Soviet Union",
+        "the Allied forces in the Pacific"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ww2-055",
+      "q": "During World War II, Franklin D. Roosevelt was a leader associated with which side or country?",
+      "choices": [
+        "Germany",
+        "the Allied forces in Europe",
+        "the Allied forces in the Pacific",
+        "the United States"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ww2-056",
+      "q": "During World War II, Joseph Stalin was a leader associated with which side or country?",
+      "choices": [
+        "Germany",
+        "the Soviet Union",
+        "the Allied forces in Europe",
+        "the United Kingdom"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ww2-057",
+      "q": "During World War II, Adolf Hitler was a leader associated with which side or country?",
+      "choices": [
+        "the Soviet Union",
+        "the United Kingdom",
+        "Free France",
+        "Germany"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ww2-058",
+      "q": "During World War II, Benito Mussolini was a leader associated with which side or country?",
+      "choices": [
+        "Free France",
+        "the United Kingdom",
+        "the United States",
+        "Italy"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ww2-059",
+      "q": "During World War II, Charles de Gaulle was a leader associated with which side or country?",
+      "choices": [
+        "Italy",
+        "Free France",
+        "the United States",
+        "the United Kingdom"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ww2-060",
+      "q": "During World War II, Dwight D. Eisenhower was a leader associated with which side or country?",
+      "choices": [
+        "the Soviet Union",
+        "Italy",
+        "Germany",
+        "the Allied forces in Europe"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ww2-061",
+      "q": "During World War II, Douglas MacArthur was a leader associated with which side or country?",
+      "choices": [
+        "Free France",
+        "Italy",
+        "the Allied forces in Europe",
+        "the Allied forces in the Pacific"
+      ],
+      "correct": 3
+    }
+  ]
+}

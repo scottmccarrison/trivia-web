@@ -1,0 +1,96 @@
+{
+  "id": "celebrities",
+  "name": "Celebrities",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:59:10.023Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "Who played Jack in the 1997 film \"Titanic\"?",
+      "choices": [
+        "Brad Pitt",
+        "Tom Hanks",
+        "Johnny Depp",
+        "Leonardo DiCaprio"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Which singer is known as the \"King of Pop\"?",
+      "choices": [
+        "Elvis Presley",
+        "Michael Jackson",
+        "Freddie Mercury",
+        "Prince"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Who wrote and starred in the \"Hamilton\" musical?",
+      "choices": [
+        "Andrew Lloyd Webber",
+        "Lin-Manuel Miranda",
+        "Stephen Sondheim",
+        "Lin-Manuel Marquez"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Which comedian hosted \"The Tonight Show\" for decades?",
+      "choices": [
+        "Jay Leno",
+        "David Letterman",
+        "Conan O'Brien",
+        "Johnny Carson"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Who is the British naturalist famous for \"Planet Earth\"?",
+      "choices": [
+        "Jacques Cousteau",
+        "Jane Goodall",
+        "David Attenborough",
+        "Steve Irwin"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Which actress starred as Katniss in \"The Hunger Games\"?",
+      "choices": [
+        "Emma Stone",
+        "Emma Watson",
+        "Jennifer Lawrence",
+        "Scarlett Johansson"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Who fronted the band Queen?",
+      "choices": [
+        "Robert Plant",
+        "Mick Jagger",
+        "Freddie Mercury",
+        "David Bowie"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Which director made \"Jurassic Park\" and \"Schindler's List\"?",
+      "choices": [
+        "Christopher Nolan",
+        "James Cameron",
+        "Martin Scorsese",
+        "Steven Spielberg"
+      ],
+      "correct": 3
+    }
+  ]
+}

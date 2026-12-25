@@ -1,0 +1,173 @@
+{
+  "id": "environment",
+  "name": "Environment",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:59:09.837Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "What gas is the primary contributor to human-caused greenhouse warming?",
+      "choices": [
+        "Nitrogen",
+        "Carbon dioxide",
+        "Oxygen",
+        "Helium"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What layer of the atmosphere protects Earth from ultraviolet radiation?",
+      "choices": [
+        "Mesosphere",
+        "Ionosphere",
+        "Troposphere",
+        "Ozone layer"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What term describes the variety of life on Earth?",
+      "choices": [
+        "Biosphere",
+        "Biome",
+        "Biodiversity",
+        "Ecology"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What process do plants use to convert sunlight into chemical energy?",
+      "choices": [
+        "Photosynthesis",
+        "Fermentation",
+        "Combustion",
+        "Respiration"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What renewable energy source uses wind turbines?",
+      "choices": [
+        "Wind power",
+        "Nuclear fission",
+        "Natural gas",
+        "Coal"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What practice reduces waste by processing used materials?",
+      "choices": [
+        "Composting only",
+        "Landfilling",
+        "Recycling",
+        "Incineration"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What 2015 international agreement aims to limit global warming?",
+      "choices": [
+        "Kyoto Protocol",
+        "Geneva Convention",
+        "Paris Agreement",
+        "Montreal Protocol"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What phenomenon involves long-term shifts in temperature and weather patterns?",
+      "choices": [
+        "Weather variation",
+        "Climate change",
+        "El Nino",
+        "Seasonal cycle"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What is the largest rainforest on Earth?",
+      "choices": [
+        "Daintree",
+        "Congo Rainforest",
+        "Taiga",
+        "Amazon Rainforest"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What species are at risk of disappearing forever?",
+      "choices": [
+        "Keystone species",
+        "Endangered species",
+        "Invasive species",
+        "Domesticated species"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What human activity is a major source of greenhouse gas emissions?",
+      "choices": [
+        "Reforestation",
+        "Wind power",
+        "Solar power",
+        "Burning fossil fuels"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What international treaty protected the ozone layer by phasing out CFCs?",
+      "choices": [
+        "Kyoto Protocol",
+        "Basel Convention",
+        "Paris Agreement",
+        "Montreal Protocol"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What term describes a species introduced outside its native range?",
+      "choices": [
+        "Keystone species",
+        "Endangered species",
+        "Invasive species",
+        "Endemic species"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What natural process returns carbon to the atmosphere from organisms?",
+      "choices": [
+        "Transpiration",
+        "Photosynthesis",
+        "Respiration",
+        "Nitrogen fixation"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What is the practice of growing trees to absorb carbon called?",
+      "choices": [
+        "Monoculture",
+        "Urbanization",
+        "Reforestation",
+        "Desertification"
+      ],
+      "correct": 2
+    }
+  ]
+}

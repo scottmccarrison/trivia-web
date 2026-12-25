@@ -1,0 +1,281 @@
+{
+  "id": "authors",
+  "name": "Authors",
+  "questions": [
+    {
+      "id": "aut-001",
+      "q": "Who wrote the novel Pride and Prejudice?",
+      "choices": [
+        "Jane Austen",
+        "Charlotte Brontë",
+        "Mary Shelley",
+        "George Eliot"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "aut-002",
+      "q": "Which author created Sherlock Holmes?",
+      "choices": [
+        "Agatha Christie",
+        "Arthur Conan Doyle",
+        "H. G. Wells",
+        "Jules Verne"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "aut-003",
+      "q": "Who wrote One Hundred Years of Solitude?",
+      "choices": [
+        "Jorge Luis Borges",
+        "Isabel Allende",
+        "Gabriel García Márquez",
+        "Octavio Paz"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "aut-004",
+      "q": "Which novelist wrote 1984?",
+      "choices": [
+        "Aldous Huxley",
+        "Ray Bradbury",
+        "H. G. Wells",
+        "George Orwell"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "aut-005",
+      "q": "Who wrote the Harry Potter series?",
+      "choices": [
+        "J. K. Rowling",
+        "J. R. R. Tolkien",
+        "C. S. Lewis",
+        "Suzanne Collins"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "aut-006",
+      "q": "Which author wrote The Great Gatsby?",
+      "choices": [
+        "Ernest Hemingway",
+        "F. Scott Fitzgerald",
+        "John Steinbeck",
+        "William Faulkner"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "aut-007",
+      "q": "Who wrote To Kill a Mockingbird?",
+      "choices": [
+        "Toni Morrison",
+        "Maya Angelou",
+        "Harper Lee",
+        "Zora Neale Hurston"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "aut-008",
+      "q": "Which writer created the fantasy world of Middle-earth?",
+      "choices": [
+        "George R. R. Martin",
+        "Ursula K. Le Guin",
+        "Terry Pratchett",
+        "J. R. R. Tolkien"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "aut-009",
+      "q": "Who wrote The Odyssey (ancient Greek epic)?",
+      "choices": [
+        "Homer",
+        "Sophocles",
+        "Plato",
+        "Herodotus"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "aut-010",
+      "q": "Which author wrote Murder on the Orient Express?",
+      "choices": [
+        "Dorothy L. Sayers",
+        "Agatha Christie",
+        "Gillian Flynn",
+        "Patricia Highsmith"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "aut-011",
+      "q": "Who wrote Frankenstein?",
+      "choices": [
+        "Bram Stoker",
+        "H. G. Wells",
+        "Mary Shelley",
+        "Edgar Allan Poe"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "aut-012",
+      "q": "Which American poet wrote \"The Road Not Taken\"?",
+      "choices": [
+        "Emily Dickinson",
+        "Walt Whitman",
+        "Langston Hughes",
+        "Robert Frost"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "aut-013",
+      "q": "Who wrote The Catcher in the Rye?",
+      "choices": [
+        "J. D. Salinger",
+        "Philip Roth",
+        "Saul Bellow",
+        "Kurt Vonnegut"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "aut-014",
+      "q": "Which author wrote Beloved?",
+      "choices": [
+        "Alice Walker",
+        "Toni Morrison",
+        "Gloria Naylor",
+        "Jesmyn Ward"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "aut-015",
+      "q": "Who wrote Don Quixote?",
+      "choices": [
+        "Lope de Vega",
+        "Calderón de la Barca",
+        "Miguel de Cervantes",
+        "Pablo Neruda"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "aut-016",
+      "q": "Which writer created Hercule Poirot?",
+      "choices": [
+        "Arthur Conan Doyle",
+        "Dorothy L. Sayers",
+        "Raymond Chandler",
+        "Agatha Christie"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "aut-017",
+      "q": "Who wrote The Handmaid’s Tale?",
+      "choices": [
+        "Margaret Atwood",
+        "Ursula K. Le Guin",
+        "Margaret Laurence",
+        "Alice Munro"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "aut-018",
+      "q": "Which author wrote Moby-Dick?",
+      "choices": [
+        "Nathaniel Hawthorne",
+        "Herman Melville",
+        "Mark Twain",
+        "James Fenimore Cooper"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "aut-019",
+      "q": "Who wrote the play Hamlet?",
+      "choices": [
+        "Christopher Marlowe",
+        "Ben Jonson",
+        "William Shakespeare",
+        "Oscar Wilde"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "aut-020",
+      "q": "Which novelist wrote Jane Eyre?",
+      "choices": [
+        "Emily Brontë",
+        "Anne Brontë",
+        "Elizabeth Gaskell",
+        "Charlotte Brontë"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "aut-021",
+      "q": "Who wrote The Little Prince?",
+      "choices": [
+        "Antoine de Saint-Exupéry",
+        "Jules Verne",
+        "Victor Hugo",
+        "Albert Camus"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "aut-022",
+      "q": "Which author is known for the novel Wuthering Heights?",
+      "choices": [
+        "Charlotte Brontë",
+        "Emily Brontë",
+        "Jane Austen",
+        "Thomas Hardy"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "aut-023",
+      "q": "Who wrote Brave New World?",
+      "choices": [
+        "George Orwell",
+        "Ray Bradbury",
+        "Aldous Huxley",
+        "H. G. Wells"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "aut-024",
+      "q": "Which poet wrote \"I Know Why the Caged Bird Sings\" as an autobiographical work?",
+      "choices": [
+        "Rita Dove",
+        "Gwendolyn Brooks",
+        "Lucille Clifton",
+        "Maya Angelou"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "aut-025",
+      "q": "Who wrote The Lord of the Rings trilogy?",
+      "choices": [
+        "J. R. R. Tolkien",
+        "C. S. Lewis",
+        "George R. R. Martin",
+        "Tad Williams"
+      ],
+      "correct": 0
+    }
+  ]
+}

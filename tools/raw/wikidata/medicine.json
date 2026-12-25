@@ -1,0 +1,173 @@
+{
+  "id": "medicine",
+  "name": "Medicine",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:59:09.839Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "Who discovered penicillin in 1928?",
+      "choices": [
+        "Joseph Lister",
+        "Alexander Fleming",
+        "Robert Koch",
+        "Louis Pasteur"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What imaging technique uses X-rays to create cross-sectional body images?",
+      "choices": [
+        "PET scan",
+        "Ultrasound",
+        "CT scan",
+        "MRI only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What vaccine did Jonas Salk develop?",
+      "choices": [
+        "MMR",
+        "Flu vaccine",
+        "Polio vaccine",
+        "Smallpox vaccine"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What organ is transplanted in a kidney transplant?",
+      "choices": [
+        "Lung",
+        "Liver",
+        "Heart",
+        "Kidney"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What disease did Edward Jenner help prevent with vaccination?",
+      "choices": [
+        "Measles",
+        "Smallpox",
+        "Tuberculosis",
+        "Polio"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What condition is characterized by high blood sugar?",
+      "choices": [
+        "Asthma",
+        "Anemia",
+        "Hypertension",
+        "Diabetes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What medical specialty focuses on the heart?",
+      "choices": [
+        "Neurology",
+        "Cardiology",
+        "Dermatology",
+        "Oncology"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What infection-fighting proteins does the immune system produce?",
+      "choices": [
+        "Hormones",
+        "Enzymes",
+        "Antigens only",
+        "Antibodies"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What 1953 discovery revealed DNA's structure?",
+      "choices": [
+        "Double helix",
+        "RNA chain",
+        "Single helix",
+        "Triple helix"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What procedure uses sound waves to image the body?",
+      "choices": [
+        "X-ray",
+        "Ultrasound",
+        "CT scan",
+        "MRI"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What was the first successful organ transplant in a human in modern medicine?",
+      "choices": [
+        "Heart transplant",
+        "Lung transplant",
+        "Liver transplant",
+        "Kidney transplant"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What type of physician performs surgery?",
+      "choices": [
+        "Psychiatrist",
+        "Surgeon",
+        "Pediatrician",
+        "Radiologist"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What public health measure separates sick people to stop disease spread?",
+      "choices": [
+        "Triage",
+        "Vaccination",
+        "Quarantine",
+        "Antisepsis"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What vitamin deficiency causes scurvy?",
+      "choices": [
+        "Vitamin B12",
+        "Vitamin D",
+        "Vitamin C",
+        "Vitamin A"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What bacteria-killing drugs are used to treat bacterial infections?",
+      "choices": [
+        "Antifungals",
+        "Antivirals",
+        "Analgesics",
+        "Antibiotics"
+      ],
+      "correct": 3
+    }
+  ]
+}

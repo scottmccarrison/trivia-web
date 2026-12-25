@@ -1,0 +1,886 @@
+{
+  "id": "video-games",
+  "name": "Video Games",
+  "questions": [
+    {
+      "id": "vid-001",
+      "q": "Which gaming series includes \"The Diabolical Box\" and \"The Curious Village\"?",
+      "choices": [
+        "Professor Layton",
+        "Persona",
+        "Etrian Odyssey",
+        "Sam & Max"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vid-002",
+      "q": "How many classes are there in Team Fortress 2?",
+      "choices": [
+        "10",
+        "9",
+        "8",
+        "7"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vid-003",
+      "q": "Prior to his appearance in Super Smash Bros. Ultimate, What was King K. Rool's last appearance in any game?",
+      "choices": [
+        "Donkey Kong 64",
+        "Donkey Kong Country 3",
+        "Mario Super Sluggers",
+        "Donkey Kong: King Of Swing"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vid-004",
+      "q": "What is the name of the machine that fails and essentially dooms mankind in the beginning of the first Half-Life game?",
+      "choices": [
+        "Oscillation generator",
+        "Dark fusion reactor",
+        "Dark fusion resonator",
+        "Anti-mass spectrometer"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vid-005",
+      "q": "How many trophies are there in \"Super Smash Bros. for Nintendo 3DS\"?",
+      "choices": [
+        "685",
+        "1360",
+        "716",
+        "1155"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vid-006",
+      "q": "What character is NOT apart of the Grand Theft Auto series?",
+      "choices": [
+        "Packie McReary",
+        "Michael Cardenas",
+        "Tommy Vercetti",
+        "Lester Crest"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vid-007",
+      "q": "Aperture Science CEO Cave Johnson is voiced by which American actor?",
+      "choices": [
+        "Nolan North",
+        "John Patrick Lowrie",
+        "Christopher Lloyd",
+        "J.K. Simmons"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vid-008",
+      "q": "What is the full name of the protagonist from the indie adventure game \"Night in the Woods\"?",
+      "choices": [
+        "Marlena Woborski",
+        "Margaret Borowski",
+        "Milena Catharina",
+        "Katia Managan"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vid-009",
+      "q": "The Internet Meme \"All your base are belong to us\" is based on the poorly translated English Version of which Video Game?",
+      "choices": [
+        "F-Zero",
+        "Wing Commander",
+        "Star Wars: X-Wing",
+        "Zero Wing"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vid-010",
+      "q": "What is the name of the main island in PLAYERUNKNOWN'S BATTLEGROUNDS?",
+      "choices": [
+        "Erangel",
+        "Marmara",
+        "Severny",
+        "Lastovo"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vid-011",
+      "q": "In what year were achivements added to Steam?",
+      "choices": [
+        "2008",
+        "2009",
+        "2006",
+        "2007"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vid-012",
+      "q": "Which survivor in Left 4 Dead sacrificed themself to save the other survivors?",
+      "choices": [
+        "Bill",
+        "Louis",
+        "Francis",
+        "Zoey"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vid-013",
+      "q": "What Nationality is D.Va from Overwatch?",
+      "choices": [
+        "Korean",
+        "Japanese",
+        "Chinese",
+        "Vietnamese"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vid-014",
+      "q": "In \"Call Of Duty: Zombies\", what is the name of the machine that upgrades weapons?",
+      "choices": [
+        "Wunderfizz",
+        "Pack-A-Punch",
+        "Gersch Device",
+        "Mule Kick"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vid-015",
+      "q": "What is the name of the playable character in the 2018 video game Deltarune: Chapter 1?",
+      "choices": [
+        "Kris",
+        "Frisk",
+        "Chara",
+        "Gaster"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vid-016",
+      "q": "Who is the main protagonist in the game Life is Strange: Before The Storm?",
+      "choices": [
+        "Max Caulfield",
+        "Chloe Price",
+        "Rachel Amber",
+        "Frank Bowers"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vid-017",
+      "q": "What is the full name of the protagonist from the SNES game Clock Tower?",
+      "choices": [
+        "Jennifer Barrows",
+        "Jennifer Simpson",
+        "Jennifer Cartwright",
+        "Jennifer Maxwell"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vid-018",
+      "q": "What is the first weapon you acquire in Half-Life?",
+      "choices": [
+        "A pistol",
+        "The H.E.V suit",
+        "A crowbar",
+        "Your fists"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vid-019",
+      "q": "In Night in the Woods, which instrument did Casey play?",
+      "choices": [
+        "Drums",
+        "Bass",
+        "Piano",
+        "Sax"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vid-020",
+      "q": "In the video game franchise \"Halo\", what is the UNSC's main opposing faction called?",
+      "choices": [
+        "The Reckoning",
+        "The Peoples",
+        "The Slaughterers",
+        "The Covenant"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vid-021",
+      "q": "Which team won the first Overwatch League championship?",
+      "choices": [
+        "Philadelphia Fusion",
+        "London Spitfire",
+        "New York Excelsior",
+        "Seoul Dynasty"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vid-022",
+      "q": "Which of the following colors does the Zombie eyes glow in the \"Nuketown\" map in \"Call of Duty: Black Ops II\" Zombies mode?",
+      "choices": [
+        "Yellow and Red",
+        "Yellow and Blue",
+        "Red and Blue",
+        "Blue and White"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vid-023",
+      "q": "In the original DOOM games, which of the following demons is a recolor of the Baron of Hell, but is weaker than the Baron?",
+      "choices": [
+        "Mancubus",
+        "Pinky",
+        "Hell Knight",
+        "Arch-Vile"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vid-024",
+      "q": "In World of Warcraft, which raid instance features a chess event?",
+      "choices": [
+        "Zul'Aman",
+        "Karazhan",
+        "Blackwing Lair",
+        "Temple of Ahn'Qiraj"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vid-025",
+      "q": "What is the name of the main healing item in Dark Souls?",
+      "choices": [
+        "Health Potion",
+        "Estus Flask",
+        "Orange Juice",
+        "Ashen Flask"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vid-026",
+      "q": "In Terraria, what does the Wall of Flesh not drop upon defeat?",
+      "choices": [
+        "Picksaw",
+        "Pwnhammer",
+        "Breaker Blade",
+        "Laser Rifle"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vid-027",
+      "q": "In the beginning of the game \"Sonic Adventure\", what color Chaos Emerald does Tails own?",
+      "choices": [
+        "Purple",
+        "Red",
+        "Green",
+        "Blue"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vid-028",
+      "q": "What is the name of the final boss in Turok: Dinosaur Hunter?",
+      "choices": [
+        "The Primagen",
+        "Oblivion",
+        "Lord Tyrannus",
+        "The Campaigner"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vid-029",
+      "q": "What American city was featured in the 1999 PC game Midtown Madness?",
+      "choices": [
+        "Washington D.C.",
+        "San Francisco",
+        "Chicago",
+        "New York City"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vid-030",
+      "q": "In the video game \"Pizza Tower\", what is the protagonist's name?",
+      "choices": [
+        "Peppino",
+        "Pastachio",
+        "Pepper",
+        "Spinachio"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vid-031",
+      "q": "Where are Terror Fiends more commonly found in the Nintendo game Miitopia?",
+      "choices": [
+        "Peculia",
+        "New Lumos",
+        "The Sky Scraper",
+        "Otherworld"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vid-032",
+      "q": "In \"Starbound\", what is the max HP of the monster \"Punchy\"?",
+      "choices": [
+        "9,000,000 HP",
+        "50,000 HP",
+        "100 HP",
+        "150,000 HP"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vid-033",
+      "q": "What animal is featured in \"Bloons TD Battles\"?",
+      "choices": [
+        "Alligators",
+        "Pigeons",
+        "Lizards",
+        "Monkeys"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vid-034",
+      "q": "In the video game Team Fortress 2, which of these is NOT a primary?",
+      "choices": [
+        "Scattergun",
+        "Grenade Launcher",
+        "Medigun",
+        "Rocket Launcher"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vid-035",
+      "q": "What is the name of the currency in the \"Animal Crossing\" series?",
+      "choices": [
+        "Sea Shells",
+        "Leaves",
+        "Bells",
+        "Bugs"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vid-036",
+      "q": "What was the original name of \"Minecraft\"?",
+      "choices": [
+        "Minecraft: Order of the Stone",
+        "Dig And Build",
+        "Infiniminer",
+        "Cave Game"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vid-037",
+      "q": "In the \"Call Of Duty: Zombies\" map \"Origins\", where is \"Stamin-Up\" located?",
+      "choices": [
+        "Generator 3",
+        "Generator 5",
+        "Generator 4",
+        "Excavation Site"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vid-038",
+      "q": "What is the name the location-based augmented reality game developed by Niantic before Pokmon GO?",
+      "choices": [
+        "Aggress",
+        "Ingress",
+        "Regress",
+        "Digress"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vid-039",
+      "q": "How many sets of grandmaster witcher gear are in The Witcher 3's Blood and Wine DLC?",
+      "choices": [
+        "3",
+        "5",
+        "6",
+        "4"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vid-040",
+      "q": "Who is the main character of \"Metal Gear Solid 3\"?",
+      "choices": [
+        "Naked Snake",
+        "Solid Snake",
+        "Liquid Snake",
+        "Venom Snake"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vid-041",
+      "q": "How many people can you recruit in the game Suikoden in a single playthrough?",
+      "choices": [
+        "108",
+        "93",
+        "96",
+        "107"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vid-042",
+      "q": "Who turns out to be the true victor in the Battle of Armageddon in Mortal Kombat?",
+      "choices": [
+        "Shao Kahn",
+        "Liu Kang",
+        "Shang Tsung",
+        "Raiden"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vid-043",
+      "q": "In which year did the orignal Sims game release?",
+      "choices": [
+        "2000",
+        "2001",
+        "1999",
+        "1998"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vid-044",
+      "q": "In \"PAYDAY 2\", what weapon has the highest base weapon damage on a per-shot basis?",
+      "choices": [
+        "HRL-7",
+        "Heavy Crossbow",
+        "Thanatos .50 cal",
+        "Broomstick Pistol"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vid-045",
+      "q": "In Counter Strike: Global Offensive, what is the code implanted onto the C4 as the Terrorists plant the bomb?",
+      "choices": [
+        "7890728",
+        "7355608",
+        "7256380",
+        "7726354"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vid-046",
+      "q": "How many times do you fight Gilgamesh in \"Final Fantasy 5\"?",
+      "choices": [
+        "4",
+        "6",
+        "5",
+        "3"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vid-047",
+      "q": "In Overwatch, how old is Reinhardt Wilhelm?",
+      "choices": [
+        "59",
+        "65",
+        "61",
+        "62"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vid-048",
+      "q": "In Splatoon, what is the age that inklings can freely change between squid and humanoid forms?",
+      "choices": [
+        "13",
+        "14",
+        "16",
+        "10"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vid-049",
+      "q": "How do you tame a horse in Minecraft?",
+      "choices": [
+        "By continually mounting it",
+        "By feeding it Wheat",
+        "By feeding it Sugar",
+        "By petting it"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vid-050",
+      "q": "Pokmon Go is a location-based augmented reality game developed and published by which company?",
+      "choices": [
+        "Niantic",
+        "Rovio",
+        "Zynga",
+        "Supercell"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vid-051",
+      "q": "In the game \"Undertale\", who was Mettaton's creator?",
+      "choices": [
+        "Undyne",
+        "Sans",
+        "Alphys",
+        "Asgore"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vid-052",
+      "q": "What element does the Zinogre use in Monster Hunter?",
+      "choices": [
+        "Ice",
+        "Fire",
+        "Water",
+        "Thunder"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vid-053",
+      "q": "What is the name of a popular franchise that includes placing blocks down and surviving in an open world?",
+      "choices": [
+        "Unturned",
+        "Roblox",
+        "Minecraft",
+        "Grand Theft Auto V"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vid-054",
+      "q": "In Dota 2, what is Earthshaker's real name?",
+      "choices": [
+        "Raigor Stonehoof",
+        "Banehallow Ambry",
+        "Carl",
+        "Barathrum"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vid-055",
+      "q": "What video game genre were the original Warcraft games?",
+      "choices": [
+        "RPG (Role Playing Game)",
+        "TBS (Turn Based Strategy)",
+        "MMO (Massively Multiplayer Online)",
+        "RTS (Real Time Strategy)"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vid-056",
+      "q": "In the game Call of Duty, what is the last level where you play as an American soldier?",
+      "choices": [
+        "Ste. Mere-Eglise (Day)",
+        "Chateau",
+        "Festung Recogne",
+        "Brecourt"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vid-057",
+      "q": "Which Mario spin-off game did Waluigi make his debut?",
+      "choices": [
+        "Mario Tennis",
+        "Mario Party 3",
+        "Mario Kart: Double Dash!!",
+        "Mario Golf: Toadstool Tour"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vid-058",
+      "q": "Which soccer player is featured on the cover of EA Sport's FIFA 18?",
+      "choices": [
+        "Lionel Messi",
+        "Neymar",
+        "Cristiano Ronaldo",
+        "Harry Kane"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vid-059",
+      "q": "Which of the following is not a playable race in the MMORPG Guild Wars 2?",
+      "choices": [
+        "Sylvari",
+        "Charr",
+        "Tengu",
+        "Asura"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vid-060",
+      "q": "In \"Fallout 4\", what is the name of the dog you find at Red Rocket truck stop?",
+      "choices": [
+        "Sparky",
+        "Quazar",
+        "Dogmeat",
+        "Chop"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vid-061",
+      "q": "How many games in the Crash Bandicoot series were released on the original Playstation?",
+      "choices": [
+        "5",
+        "4",
+        "3",
+        "6"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vid-062",
+      "q": "Which Greek letter represents the \"Half-Life\" logo?",
+      "choices": [
+        "Omega",
+        "Lambda",
+        "Alpha",
+        "Sigma"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vid-063",
+      "q": "In the MMO RPG \"Realm of the Mad God\", what class is known for having the highest possible defense?",
+      "choices": [
+        "The Wizard",
+        "The Archer",
+        "The Warrior",
+        "The Knight"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vid-064",
+      "q": "Which one of these characters is NOT a playable fighter in Super Smash Bros. Ultimate?",
+      "choices": [
+        "Kumatora",
+        "King K. Rool",
+        "Incineroar",
+        "Corrin"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vid-065",
+      "q": "What was the FIRST Valve game to have VR?",
+      "choices": [
+        "Dota 2",
+        "The Lab",
+        "Destinations",
+        "Half-Life 2"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vid-066",
+      "q": "What song is played during the ending credits of Guitar Hero: World Tour?",
+      "choices": [
+        "King Crimson - 21st Century Schizoid Man",
+        "Dragonforce - Through The Fire & The Flames",
+        "Dream Theater - Pull Me Under",
+        "Lynyrd Skynyrd - Free Bird"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vid-067",
+      "q": "What is the name of the main protagonist in \"Xenoblade Chronicles\"?",
+      "choices": [
+        "Reyn",
+        "Fiora",
+        "Shulk",
+        "Dunban"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vid-068",
+      "q": "In what year was the first \"Mass Effect\" game released?",
+      "choices": [
+        "2007",
+        "2008",
+        "2009",
+        "2010"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vid-069",
+      "q": "In the Street Fighter franchise, what's Ken's surname?",
+      "choices": [
+        "Mitchell",
+        "Michaels",
+        "Masters",
+        "Morrison"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vid-070",
+      "q": "In TF2 Lore, what are the names of the Heavy's younger sisters?",
+      "choices": [
+        "Gaba and Anna",
+        "Yana and Bronislava",
+        "Yanna and Gaba",
+        "Anna and Bronislava"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vid-071",
+      "q": "How many total monsters appear in Monster Hunter Generations?",
+      "choices": [
+        "100",
+        "98",
+        "73",
+        "105"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vid-072",
+      "q": "What is the homeworld of the Elites from Halo?",
+      "choices": [
+        "Sanghelios",
+        "Te",
+        "Doisac",
+        "Eayn"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vid-073",
+      "q": "What was the Maximum Level in World of Warcraft: Battle for Azeroth?",
+      "choices": [
+        "100",
+        "90",
+        "150",
+        "120"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vid-074",
+      "q": "Which of the following games was NOT included in Valve's \"The Orange Box\"?",
+      "choices": [
+        "Half-Life 2: Episode Two",
+        "Portal",
+        "Left 4 Dead",
+        "Team Fortress 2"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vid-075",
+      "q": "In the \"Halo\" series, what is the name of the race of aliens humans refer to as \"Grunts\"?",
+      "choices": [
+        "Unggoy",
+        "Huragok",
+        "Sangheili",
+        "Yanme'e"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vid-076",
+      "q": "In the \"Metal Gear Solid\" series, what's the name of Solid Snake's brother?",
+      "choices": [
+        "Kulus Snake",
+        "Billy Snake",
+        "Liquid Snake",
+        "Gilur Snake"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vid-077",
+      "q": "Which game did NOT get financed via Crowdfunding?",
+      "choices": [
+        "Town of Salem",
+        "Undertale",
+        "Tower Unite",
+        "Enter the Gungeon"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vid-078",
+      "q": "What was the name of Sonic the Hedgehog's original human girlfriend?",
+      "choices": [
+        "Madonna",
+        "Celeste",
+        "Sierra",
+        "Nina"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vid-079",
+      "q": "Which of these Pokmon cannot learn Surf?",
+      "choices": [
+        "Linoone",
+        "Tauros",
+        "Arbok",
+        "Nidoking"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vid-080",
+      "q": "Which of these Starbound races has a Wild West culture?",
+      "choices": [
+        "Avian",
+        "Novakid",
+        "Human",
+        "Hylotl"
+      ],
+      "correct": 1
+    }
+  ]
+}

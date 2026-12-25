@@ -13,9 +13,11 @@ import {
   CATEGORY_IDS,
   FUNNEL_MAX_PICKS,
   MAX_CLIENTS,
+  MIXED_ID,
   PHASE,
   QUESTION_COUNT,
   TIMING,
+  loadCategoryIds,
 } from '../../shared/protocol.js';
 import { sanitizeNickname, sanitizeChoiceIndex } from './sanitize.js';
 
@@ -40,15 +42,16 @@ function mulberry32(a) {
  * Normalize a funnel picks map from storage (JSON keys are strings).
  * @param {unknown} raw
  * @param {number} maxPicks
+ * @param {(id: string) => boolean} isAllowed
  * @returns {Object<string, string[]>}
  */
-function normalizePicks(raw, maxPicks) {
+function normalizePicks(raw, maxPicks, isAllowed) {
   const out = {};
   if (!raw || typeof raw !== 'object') return out;
   for (const [k, v] of Object.entries(raw)) {
     if (!Array.isArray(v)) continue;
     const ids = v
-      .filter((x) => typeof x === 'string' && CATEGORY_IDS.includes(x))
+      .filter((x) => typeof x === 'string' && isAllowed(x))
       .slice(0, maxPicks);
     if (ids.length) out[String(k)] = ids;
   }
@@ -132,6 +135,58 @@ export class Room {
     // Last reveal payload (question_result fields only). Survives hibernation
     // so mid-reveal reconnects can rebuild the reveal UI.
     this.lastReveal = null;
+    /**
+     * Cached allowlist from /data/categories.json (or protocol fallback).
+     * Rebuilt after hibernation on first use.
+     * @type {string[]|null}
+     */
+    this._categoryIds = null;
+    /** @type {Promise<string[]>|null} */
+    this._categoryIdsPromise = null;
+  }
+
+  // -------------------------------------------------------------------------
+  // Category allowlist (dynamic from assets, static fallback)
+  // -------------------------------------------------------------------------
+
+  /**
+   * Load and cache category ids from static assets. `mixed` is always allowed.
+   * @returns {Promise<string[]>}
+   */
+  async ensureCategoryIds() {
+    if (this._categoryIds && this._categoryIds.length) return this._categoryIds;
+    if (!this._categoryIdsPromise) {
+      this._categoryIdsPromise = loadCategoryIds(this.env)
+        .then((ids) => {
+          this._categoryIds = ids && ids.length ? ids : CATEGORY_IDS.slice();
+          return this._categoryIds;
+        })
+        .catch(() => {
+          this._categoryIds = CATEGORY_IDS.slice();
+          return this._categoryIds;
+        });
+    }
+    return this._categoryIdsPromise;
+  }
+
+  /** @returns {string[]} allowlist (may be empty only before first load) */
+  categoryIdsSync() {
+    return this._categoryIds && this._categoryIds.length
+      ? this._categoryIds
+      : CATEGORY_IDS;
+  }
+
+  /**
+   * @param {string} id
+   * @returns {boolean}
+   */
+  isKnownCategory(id) {
+    return id === MIXED_ID || this.categoryIdsSync().includes(id);
+  }
+
+  /** @returns {string[]} all real pack ids (no `mixed`) */
+  realCategoryIds() {
+    return this.categoryIdsSync().filter((id) => id !== MIXED_ID);
   }
 
   // -------------------------------------------------------------------------
@@ -356,7 +411,7 @@ export class Room {
       case 'host_pick_category': {
         if (player.id !== this.hostId) break;
         const categoryId = String(data.categoryId || '');
-        if (!CATEGORY_IDS.includes(categoryId)) {
+        if (!this.isKnownCategory(categoryId)) {
           this.sendErr(ws, 'bad_category', 'unknown category');
           break;
         }
@@ -667,6 +722,7 @@ export class Room {
   }
 
   async ensureLoaded() {
+    await this.ensureCategoryIds();
     if (this.code === null) this.code = (await this.state.storage.get('code')) ?? null;
     if (this.phase === null) this.phase = (await this.state.storage.get('phase')) ?? PHASE.LOBBY;
     if (this.hostId === null) this.hostId = (await this.state.storage.get('hostId')) ?? null;
@@ -944,21 +1000,23 @@ export class Room {
    */
   normalizeFunnel(raw) {
     if (!raw || typeof raw !== 'object') return null;
+    const isAllowed = (id) => this.isKnownCategory(id);
     const round = raw.round === 2 || raw.round === 3 ? raw.round : 1;
     const maxPicks = FUNNEL_MAX_PICKS[round] || 3;
+    const fallback = this.categoryIdsSync().slice();
     const categoryIds = Array.isArray(raw.categoryIds)
-      ? raw.categoryIds.filter((x) => typeof x === 'string' && CATEGORY_IDS.includes(x))
-      : CATEGORY_IDS.slice();
+      ? raw.categoryIds.filter((x) => typeof x === 'string' && isAllowed(x))
+      : fallback;
     return {
       round,
       maxPicks,
-      categoryIds: categoryIds.length ? categoryIds : CATEGORY_IDS.slice(),
-      picks: normalizePicks(raw.picks, maxPicks),
-      r1Picks: normalizePicks(raw.r1Picks, 3),
-      r2Picks: normalizePicks(raw.r2Picks, 2),
+      categoryIds: categoryIds.length ? categoryIds : fallback,
+      picks: normalizePicks(raw.picks, maxPicks, isAllowed),
+      r1Picks: normalizePicks(raw.r1Picks, 3, isAllowed),
+      r2Picks: normalizePicks(raw.r2Picks, 2, isAllowed),
       endsAt: Number(raw.endsAt) || Date.now() + TIMING.FUNNEL_ROUND_MS,
       done: !!raw.done,
-      winner: typeof raw.winner === 'string' && CATEGORY_IDS.includes(raw.winner) ? raw.winner : null,
+      winner: typeof raw.winner === 'string' && isAllowed(raw.winner) ? raw.winner : null,
     };
   }
 
@@ -992,10 +1050,11 @@ export class Room {
    * Round 1 = all categories, max 3 picks each.
    */
   async beginFunnel() {
+    await this.ensureCategoryIds();
     this.funnel = {
       round: 1,
       maxPicks: FUNNEL_MAX_PICKS[1],
-      categoryIds: CATEGORY_IDS.slice(),
+      categoryIds: this.categoryIdsSync().slice(),
       picks: {},
       r1Picks: {},
       r2Picks: {},
@@ -1119,7 +1178,7 @@ export class Room {
       const shortlist = uniquePickedIds(f.r1Picks);
       f.round = 2;
       f.maxPicks = FUNNEL_MAX_PICKS[2];
-      f.categoryIds = shortlist.length ? shortlist : CATEGORY_IDS.slice();
+      f.categoryIds = shortlist.length ? shortlist : this.categoryIdsSync().slice();
       f.picks = {};
       f.endsAt = Date.now() + TIMING.FUNNEL_ROUND_MS;
       await this.state.storage.put('funnel', f);
@@ -1225,7 +1284,7 @@ export class Room {
   async loadQuestions(categoryId, seed) {
     const packIds =
       categoryId === 'mixed'
-        ? CATEGORY_IDS.filter((id) => id !== 'mixed')
+        ? this.realCategoryIds()
         : [categoryId];
     let pool = [];
     for (const id of packIds) {

@@ -1,0 +1,281 @@
+{
+  "id": "true-crime",
+  "name": "True Crime (Family-Friendly)",
+  "questions": [
+    {
+      "id": "tcm-001",
+      "q": "What is a heist?",
+      "choices": [
+        "A theft, often of valuables, carefully planned",
+        "A court appeal",
+        "A type of witness",
+        "A prison meal"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tcm-002",
+      "q": "What is forensic science used for?",
+      "choices": [
+        "Cooking",
+        "Applying science to investigate crimes",
+        "Architecture",
+        "Astrology"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tcm-003",
+      "q": "What is a cold case?",
+      "choices": [
+        "A cold coffee",
+        "A closed appeal",
+        "An unsolved criminal investigation that remains open",
+        "A type of plea"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tcm-004",
+      "q": "Who is famous for creating the character Hercule Poirot?",
+      "choices": [
+        "Arthur Conan Doyle",
+        "Raymond Chandler",
+        "Dorothy L. Sayers",
+        "Agatha Christie"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tcm-005",
+      "q": "What does DNA evidence help establish?",
+      "choices": [
+        "Biological identity links at a crime scene",
+        "Weather reports",
+        "Stock prices",
+        "Poetry themes"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tcm-006",
+      "q": "What is a witness?",
+      "choices": [
+        "A judge",
+        "A person who saw or knows something about a case",
+        "A lawyer",
+        "A jury foreperson"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tcm-007",
+      "q": "What is the purpose of a trial?",
+      "choices": [
+        "To sell tickets",
+        "To cook food",
+        "To determine facts and legal guilt or liability",
+        "To paint art"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tcm-008",
+      "q": "Which famous art theft targeted the Mona Lisa in 1911?",
+      "choices": [
+        "The Great Train Robbery only",
+        "The Isabella Stewart Gardner theft",
+        "The Antwerp diamond heist",
+        "The Mona Lisa theft from the Louvre"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tcm-009",
+      "q": "What is a fingerprint used for?",
+      "choices": [
+        "Identifying people through unique ridge patterns",
+        "Measuring height",
+        "Counting money",
+        "Timing races"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tcm-010",
+      "q": "What is an alibi?",
+      "choices": [
+        "A type of verdict",
+        "A claim of being elsewhere when a crime occurred",
+        "A police rank",
+        "A sentencing guideline"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tcm-011",
+      "q": "Which city is associated with Scotland Yard (Metropolitan Police)?",
+      "choices": [
+        "Paris",
+        "New York",
+        "London",
+        "Sydney"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tcm-012",
+      "q": "What is burglary?",
+      "choices": [
+        "A type of fraud only",
+        "A traffic offense",
+        "A civil contract",
+        "Unlawfully entering a place to commit a crime"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tcm-013",
+      "q": "What is a courtroom?",
+      "choices": [
+        "A place where legal cases are heard",
+        "A laboratory only",
+        "A prison cell",
+        "A detective office"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tcm-014",
+      "q": "What does \"not guilty\" mean?",
+      "choices": [
+        "The crime never existed",
+        "The prosecution did not prove guilt beyond a reasonable doubt",
+        "A pardon",
+        "A commutation"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tcm-015",
+      "q": "Which famous robbery stole from a bank train in England in 1963?",
+      "choices": [
+        "The Lufthansa heist",
+        "The Brinks job",
+        "The Great Train Robbery",
+        "The Hatton Garden job"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tcm-016",
+      "q": "What is forgery?",
+      "choices": [
+        "A type of theft of goods",
+        "A traffic ticket",
+        "A patent",
+        "Falsely making or altering documents or signatures"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tcm-017",
+      "q": "What is the role of a defense attorney?",
+      "choices": [
+        "Represent the accused and protect legal rights",
+        "Prosecute the case",
+        "Judge the trial",
+        "Investigate only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tcm-018",
+      "q": "What is perjury?",
+      "choices": [
+        "A property crime",
+        "Lying under oath",
+        "A type of plea",
+        "A sentencing phase"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tcm-019",
+      "q": "Which detective fiction author created Miss Marple?",
+      "choices": [
+        "Graham Greene",
+        "Ian Fleming",
+        "Agatha Christie",
+        "John le Carré"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tcm-020",
+      "q": "What is surveillance in investigations?",
+      "choices": [
+        "Cooking classes",
+        "Art restoration",
+        "Weather forecasting",
+        "Observing people or places to gather information"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tcm-021",
+      "q": "What is a statute of limitations?",
+      "choices": [
+        "A time limit for bringing certain legal actions",
+        "A type of statue",
+        "A police badge",
+        "A prison rule"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tcm-022",
+      "q": "What is restitution?",
+      "choices": [
+        "A new trial",
+        "Making a victim whole, often by paying for losses",
+        "A jury selection",
+        "A parole board"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tcm-023",
+      "q": "Which museum suffered a famous 1990 art theft in Boston?",
+      "choices": [
+        "The Louvre",
+        "The Met",
+        "Isabella Stewart Gardner Museum",
+        "MoMA"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tcm-024",
+      "q": "What is a grand jury?",
+      "choices": [
+        "A petit jury only",
+        "A parole panel",
+        "A clemency board",
+        "A body that may decide whether to bring charges"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tcm-025",
+      "q": "What is a warrant?",
+      "choices": [
+        "Legal authorization for a search or arrest",
+        "A type of fine",
+        "A parole card",
+        "A jury duty slip"
+      ],
+      "correct": 0
+    }
+  ]
+}

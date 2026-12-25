@@ -1,0 +1,281 @@
+{
+  "id": "classical-music",
+  "name": "Classical Music",
+  "questions": [
+    {
+      "id": "clm-001",
+      "q": "Who composed the Fifth Symphony with the famous four-note motif?",
+      "choices": [
+        "Ludwig van Beethoven",
+        "Wolfgang Amadeus Mozart",
+        "Johann Sebastian Bach",
+        "Franz Schubert"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "clm-002",
+      "q": "Which composer wrote The Magic Flute?",
+      "choices": [
+        "Giuseppe Verdi",
+        "Wolfgang Amadeus Mozart",
+        "Richard Wagner",
+        "Antonio Vivaldi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "clm-003",
+      "q": "What is a symphony?",
+      "choices": [
+        "A solo drum piece",
+        "A type of folk song",
+        "A large-scale orchestral work, often in several movements",
+        "A dance only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "clm-004",
+      "q": "Who wrote The Four Seasons?",
+      "choices": [
+        "Johann Pachelbel",
+        "George Frideric Handel",
+        "Claude Debussy",
+        "Antonio Vivaldi"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "clm-005",
+      "q": "Which instrument family includes the violin, viola, and cello?",
+      "choices": [
+        "Strings",
+        "Brass",
+        "Percussion",
+        "Woodwinds"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "clm-006",
+      "q": "Who composed The Nutcracker ballet?",
+      "choices": [
+        "Igor Stravinsky",
+        "Pyotr Ilyich Tchaikovsky",
+        "Sergei Prokofiev",
+        "Modest Mussorgsky"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "clm-007",
+      "q": "What is a concerto?",
+      "choices": [
+        "An unaccompanied choir piece",
+        "A drum cadence",
+        "A work for soloist(s) and orchestra",
+        "A tone poem only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "clm-008",
+      "q": "Who wrote the Well-Tempered Clavier?",
+      "choices": [
+        "Ludwig van Beethoven",
+        "Frederic Chopin",
+        "Franz Liszt",
+        "Johann Sebastian Bach"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "clm-009",
+      "q": "Which composer is known for the Prelude in C major and Clair de lune styles?",
+      "choices": [
+        "Claude Debussy",
+        "Maurice Ravel",
+        "Erik Satie",
+        "Gabriel Fauré"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "clm-010",
+      "q": "What is an orchestra conductor’s primary role?",
+      "choices": [
+        "Tuning only",
+        "Interpreting and unifying the performance",
+        "Writing lyrics",
+        "Selling tickets"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "clm-011",
+      "q": "Who composed the opera Carmen?",
+      "choices": [
+        "Giacomo Puccini",
+        "Wolfgang Amadeus Mozart",
+        "Georges Bizet",
+        "Giuseppe Verdi"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "clm-012",
+      "q": "What is a fugue?",
+      "choices": [
+        "A dance in 3/4 only",
+        "A brass fanfare",
+        "A percussion solo",
+        "A contrapuntal composition built on a subject"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "clm-013",
+      "q": "Which composer wrote the piano études including Revolutionary Étude?",
+      "choices": [
+        "Frederic Chopin",
+        "Franz Liszt",
+        "Robert Schumann",
+        "Johannes Brahms"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "clm-014",
+      "q": "What is a libretto?",
+      "choices": [
+        "A violin case",
+        "The text of an opera or vocal work",
+        "A pitch pipe",
+        "A stage light"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "clm-015",
+      "q": "Who wrote The Planets orchestral suite?",
+      "choices": [
+        "Jean Sibelius",
+        "Ralph Vaughan Williams",
+        "Gustav Holst",
+        "Benjamin Britten"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "clm-016",
+      "q": "Which period comes after the Baroque and before the Romantic?",
+      "choices": [
+        "Medieval only",
+        "Impressionist only",
+        "Minimalist only",
+        "Classical"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "clm-017",
+      "q": "What is a sonata?",
+      "choices": [
+        "A multi-movement work for one or two instruments",
+        "A choir anthem",
+        "A drumline",
+        "An opera chorus"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "clm-018",
+      "q": "Who composed Swan Lake?",
+      "choices": [
+        "Igor Stravinsky",
+        "Pyotr Ilyich Tchaikovsky",
+        "Aaron Copland",
+        "Samuel Barber"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "clm-019",
+      "q": "What is a chamber ensemble?",
+      "choices": [
+        "A stadium rock band",
+        "A marching band only",
+        "A small group of instrumentalists",
+        "A solo vocalist"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "clm-020",
+      "q": "Which composer wrote the New World Symphony?",
+      "choices": [
+        "Bedřich Smetana",
+        "Béla Bartók",
+        "Zoltán Kodály",
+        "Antonín Dvořák"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "clm-021",
+      "q": "What is pitch?",
+      "choices": [
+        "How high or low a musical sound is",
+        "The volume only",
+        "The tempo only",
+        "The instrument brand"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "clm-022",
+      "q": "Who wrote the opera The Marriage of Figaro?",
+      "choices": [
+        "Ludwig van Beethoven",
+        "Wolfgang Amadeus Mozart",
+        "Giuseppe Verdi",
+        "Richard Strauss"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "clm-023",
+      "q": "What is a motif?",
+      "choices": [
+        "A stage prop",
+        "A type of violin bow",
+        "A short recurring musical idea",
+        "A tempo marking"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "clm-024",
+      "q": "Which composer is associated with the Rite of Spring?",
+      "choices": [
+        "Sergei Rachmaninoff",
+        "Camille Saint-Saëns",
+        "Anton Bruckner",
+        "Igor Stravinsky"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "clm-025",
+      "q": "What does allegro mean?",
+      "choices": [
+        "Fast and lively",
+        "Very slow",
+        "Loud only",
+        "Soft only"
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,446 @@
+{
+  "id": "hockey",
+  "name": "Hockey",
+  "questions": [
+    {
+      "id": "hck-001",
+      "q": "What term describes clothing produced quickly to match trends?",
+      "choices": [
+        "Vintage",
+        "Ready-to-wear",
+        "Fast fashion",
+        "Haute couture"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hck-002",
+      "q": "What natural protein fiber comes from sheep and is used in sweaters?",
+      "choices": [
+        "Cotton",
+        "Silk",
+        "Polyester",
+        "Wool"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hck-003",
+      "q": "What fashion designer founded the house known for the New Look in 1947?",
+      "choices": [
+        "Christian Dior",
+        "Yves Saint Laurent",
+        "Hubert de Givenchy",
+        "Coco Chanel"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hck-004",
+      "q": "On what date is Independence Day celebrated in the United States?",
+      "choices": [
+        "September 17",
+        "July 4",
+        "July 1",
+        "June 14"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hck-005",
+      "q": "What U.S. holiday is celebrated on the fourth Thursday of November?",
+      "choices": [
+        "Columbus Day",
+        "Memorial Day",
+        "Labor Day",
+        "Thanksgiving"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hck-006",
+      "q": "What holiday features costumes and trick-or-treating in the U.S.?",
+      "choices": [
+        "Halloween",
+        "Valentine's Day",
+        "St. Patrick's Day",
+        "Easter"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hck-007",
+      "q": "What winter holiday is associated with a decorated tree and gift-giving in many countries?",
+      "choices": [
+        "Diwali",
+        "Christmas",
+        "Hanukkah",
+        "Kwanzaa only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hck-008",
+      "q": "What Jewish festival of lights lasts eight nights?",
+      "choices": [
+        "Hanukkah",
+        "Yom Kippur",
+        "Passover",
+        "Rosh Hashanah"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hck-009",
+      "q": "What Hindu festival of lights is celebrated with lamps and fireworks?",
+      "choices": [
+        "Diwali",
+        "Holi",
+        "Onam",
+        "Navratri"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hck-010",
+      "q": "What Christian holiday celebrates the resurrection of Jesus?",
+      "choices": [
+        "Pentecost",
+        "Epiphany",
+        "Christmas",
+        "Easter"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hck-011",
+      "q": "What U.S. holiday honors military members who died in service?",
+      "choices": [
+        "Veterans Day",
+        "Armed Forces Day",
+        "Labor Day",
+        "Memorial Day"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hck-012",
+      "q": "What holiday celebrates romantic love on February 14?",
+      "choices": [
+        "Sweetest Day",
+        "April Fools' Day",
+        "Valentine's Day",
+        "Mother's Day"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hck-013",
+      "q": "What Irish holiday is celebrated on March 17?",
+      "choices": [
+        "Bastille Day",
+        "St. Andrew's Day",
+        "St. Patrick's Day",
+        "St. George's Day"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hck-014",
+      "q": "What holiday marks the beginning of the Christian season of Lent?",
+      "choices": [
+        "Epiphany",
+        "Mardi Gras / Carnival season",
+        "All Saints' Day",
+        "Advent"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hck-015",
+      "q": "What secular holiday is celebrated on April 1 with practical jokes?",
+      "choices": [
+        "May Day",
+        "Pi Day",
+        "Groundhog Day",
+        "April Fools' Day"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hck-016",
+      "q": "What festival marks the end of Ramadan?",
+      "choices": [
+        "Mawlid",
+        "Laylat al-Qadr",
+        "Eid al-Fitr",
+        "Eid al-Adha"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hck-017",
+      "q": "What U.S. holiday is dedicated to workers and is in September?",
+      "choices": [
+        "Veterans Day",
+        "Memorial Day",
+        "Labor Day",
+        "Presidents Day"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hck-018",
+      "q": "What Chinese festival is also called the Spring Festival?",
+      "choices": [
+        "Dragon Boat Festival",
+        "Mid-Autumn Festival",
+        "Lunar New Year",
+        "Qingming Festival"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hck-019",
+      "q": "What language has the most native speakers worldwide?",
+      "choices": [
+        "Spanish",
+        "English",
+        "Hindi",
+        "Mandarin Chinese"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hck-020",
+      "q": "What language family does English belong to?",
+      "choices": [
+        "Romance",
+        "Slavic",
+        "Celtic",
+        "Germanic"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hck-021",
+      "q": "What ancient language is the root of French, Spanish, and Italian?",
+      "choices": [
+        "Arabic",
+        "Greek",
+        "Latin",
+        "Sanskrit"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hck-022",
+      "q": "What writing system is used for Japanese along with kanji?",
+      "choices": [
+        "Hangul",
+        "Kana",
+        "Cyrillic",
+        "Devanagari"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hck-023",
+      "q": "What language is primarily spoken in Iran?",
+      "choices": [
+        "Persian (Farsi)",
+        "Arabic",
+        "Turkish",
+        "Kurdish only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hck-024",
+      "q": "What language family includes Spanish, French, and Portuguese?",
+      "choices": [
+        "Germanic",
+        "Indo-Aryan",
+        "Slavic",
+        "Romance"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hck-025",
+      "q": "What is the most widely spoken language in India by number of speakers?",
+      "choices": [
+        "Hindi",
+        "Telugu",
+        "Bengali",
+        "Marathi"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hck-026",
+      "q": "What constructed international language was created by L. L. Zamenhof?",
+      "choices": [
+        "Volapuk",
+        "Interlingua",
+        "Esperanto",
+        "Lojban"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hck-027",
+      "q": "What language uses the Hangul alphabet?",
+      "choices": [
+        "Korean",
+        "Japanese",
+        "Mongolian",
+        "Chinese"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hck-028",
+      "q": "What language is the primary official language of Switzerland alongside others?",
+      "choices": [
+        "German",
+        "Dutch",
+        "Swedish",
+        "English"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hck-029",
+      "q": "What Semitic language is written right-to-left and is sacred in Islam?",
+      "choices": [
+        "Arabic",
+        "Hebrew",
+        "Amharic",
+        "Aramaic"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hck-030",
+      "q": "What language family does Russian belong to?",
+      "choices": [
+        "Slavic",
+        "Romance",
+        "Baltic",
+        "Germanic"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hck-031",
+      "q": "What is the oldest known written language of Mesopotamia?",
+      "choices": [
+        "Akkadian",
+        "Sumerian",
+        "Aramaic",
+        "Babylonian"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hck-032",
+      "q": "What language has the largest number of total speakers including second language?",
+      "choices": [
+        "Spanish",
+        "Hindi",
+        "English",
+        "Mandarin Chinese"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hck-033",
+      "q": "Who is the king of the Greek gods?",
+      "choices": [
+        "Poseidon",
+        "Apollo",
+        "Zeus",
+        "Hades"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hck-034",
+      "q": "Who is the Greek god of the sea?",
+      "choices": [
+        "Zeus",
+        "Ares",
+        "Poseidon",
+        "Hermes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hck-035",
+      "q": "Who is the Greek god of the underworld?",
+      "choices": [
+        "Zeus",
+        "Hades",
+        "Apollo",
+        "Poseidon"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hck-036",
+      "q": "Who is the Norse god of thunder?",
+      "choices": [
+        "Odin",
+        "Loki",
+        "Thor",
+        "Tyr"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hck-037",
+      "q": "Who is the Greek goddess of wisdom?",
+      "choices": [
+        "Athena",
+        "Hera",
+        "Aphrodite",
+        "Artemis"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hck-038",
+      "q": "Who is the Greek god of war?",
+      "choices": [
+        "Apollo",
+        "Ares",
+        "Hermes",
+        "Hephaestus"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hck-039",
+      "q": "Who is the Roman equivalent of Greek Zeus?",
+      "choices": [
+        "Mars",
+        "Neptune",
+        "Jupiter",
+        "Saturn"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hck-040",
+      "q": "Who is the Greek messenger god?",
+      "choices": [
+        "Hermes",
+        "Apollo",
+        "Ares",
+        "Hephaestus"
+      ],
+      "correct": 0
+    }
+  ]
+}

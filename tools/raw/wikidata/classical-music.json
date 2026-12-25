@@ -1,0 +1,173 @@
+{
+  "id": "classical-music",
+  "name": "Classical Music",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:59:09.831Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "Who composed the Fifth Symphony with its famous four-note motif?",
+      "choices": [
+        "Johannes Brahms",
+        "Wolfgang Amadeus Mozart",
+        "Ludwig van Beethoven",
+        "Johann Sebastian Bach"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Who composed \"The Magic Flute\"?",
+      "choices": [
+        "Giuseppe Verdi",
+        "Franz Schubert",
+        "Wolfgang Amadeus Mozart",
+        "Ludwig van Beethoven"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Who composed the \"Brandenburg Concertos\"?",
+      "choices": [
+        "Antonio Vivaldi",
+        "George Frideric Handel",
+        "Johann Sebastian Bach",
+        "Joseph Haydn"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Who composed \"The Four Seasons\"?",
+      "choices": [
+        "Georg Philipp Telemann",
+        "Antonio Vivaldi",
+        "Arcangelo Corelli",
+        "Johann Sebastian Bach"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Who composed the \"Ninth Symphony\" with the \"Ode to Joy\"?",
+      "choices": [
+        "Franz Schubert",
+        "Ludwig van Beethoven",
+        "Robert Schumann",
+        "Johannes Brahms"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Who composed \"The Planets\" orchestral suite?",
+      "choices": [
+        "Claude Debussy",
+        "Ralph Vaughan Williams",
+        "Gustav Holst",
+        "Igor Stravinsky"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Who composed the ballet \"Swan Lake\"?",
+      "choices": [
+        "Sergei Prokofiev",
+        "Igor Stravinsky",
+        "Nikolai Rimsky-Korsakov",
+        "Pyotr Ilyich Tchaikovsky"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Who composed \"Messiah\" including the \"Hallelujah Chorus\"?",
+      "choices": [
+        "Henry Purcell",
+        "George Frideric Handel",
+        "Antonio Vivaldi",
+        "Johann Sebastian Bach"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Who composed \"The Rite of Spring\"?",
+      "choices": [
+        "Igor Stravinsky",
+        "Claude Debussy",
+        "Maurice Ravel",
+        "Bela Bartok"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Which composer was deaf late in life yet continued composing?",
+      "choices": [
+        "Wolfgang Amadeus Mozart",
+        "Ludwig van Beethoven",
+        "Franz Liszt",
+        "Johann Sebastian Bach"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Who composed \"Clair de Lune\"?",
+      "choices": [
+        "Erik Satie",
+        "Claude Debussy",
+        "Maurice Ravel",
+        "Gabriel Faure"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Who composed the \"New World Symphony\"?",
+      "choices": [
+        "Antonin Dvorak",
+        "Edvard Grieg",
+        "Bedrich Smetana",
+        "Johannes Brahms"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Who composed \"Eine kleine Nachtmusik\"?",
+      "choices": [
+        "Joseph Haydn",
+        "Ludwig van Beethoven",
+        "Wolfgang Amadeus Mozart",
+        "Franz Schubert"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Who composed the opera \"La Traviata\"?",
+      "choices": [
+        "Giuseppe Verdi",
+        "Gioachino Rossini",
+        "Gaetano Donizetti",
+        "Giacomo Puccini"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Who composed \"Pictures at an Exhibition\"?",
+      "choices": [
+        "Modest Mussorgsky",
+        "Sergei Rachmaninoff",
+        "Nikolai Rimsky-Korsakov",
+        "Pyotr Ilyich Tchaikovsky"
+      ],
+      "correct": 0
+    }
+  ]
+}

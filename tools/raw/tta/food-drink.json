@@ -1,0 +1,20 @@
+{
+  "id": "food-drink",
+  "name": "Food & Drink",
+  "source": "tta",
+  "ttaCategory": "food_and_drink",
+  "pulledAt": "2026-12-24T23:41:01.289Z",
+  "questions": [
+    {
+      "q": "[object Object]",
+      "choices": [
+        "Stamppot",
+        "Chicken Machboos",
+        "Poutine",
+        "Roast Beef Dinner"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    }
+  ]
+}

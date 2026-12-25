@@ -1,0 +1,735 @@
+{
+  "id": "comics",
+  "name": "Comics",
+  "source": "opentdb",
+  "opentdbCategoryId": 29,
+  "pulledAt": "2026-12-24T23:38:45.540Z",
+  "questions": [
+    {
+      "q": "What is the full first name of the babysitter in Calvin and Hobbes?",
+      "choices": [
+        "Rose",
+        "Ruby",
+        "Rosalyn",
+        "Rachel"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "In the Marvel Universe, the planet of Svartalfheim is home to what race?",
+      "choices": [
+        "Dark Elves",
+        "Frost Giants",
+        "Kronans",
+        "Skrulls"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Who is Batman?",
+      "choices": [
+        "Clark Kent",
+        "Barry Allen",
+        "Tony Stark",
+        "Bruce Wayne"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "In Calvin and Hobbes, what is the name of Susie's stuffed rabbit?",
+      "choices": [
+        "Mr. Bunbun",
+        "Mr. Bun",
+        "Mr. Rabbit",
+        "Mr. Hoppy"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which of these game-based comics were published in 2011 by DC Comics?",
+      "choices": [
+        "Left 4 Dead: The Sacrifice",
+        "Infamous",
+        "Prototype",
+        "Kane & Lynch"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What are the Three Virtues of Bionicle?",
+      "choices": [
+        "Build, Play, Change",
+        "Unity, Duty, Destiny",
+        "Work, Play, Live",
+        "Forge, Build, Fight"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "In the Homestuck Series, what is the alternate name for the Kingdom of Lights?",
+      "choices": [
+        "No Name",
+        "Prospit",
+        "Golden City",
+        "Yellow Moon"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Who authored The Adventures of Tintin?",
+      "choices": [
+        "E.P. Jacobs",
+        "Rin Tin Tin",
+        "Chic Young",
+        "Herg"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which superhero is known for his super speed?",
+      "choices": [
+        "Superman",
+        "Flash",
+        "Batman",
+        "Spiderman"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the real hair colour of the mainstream comic book version (Earth-616) of Daredevil?",
+      "choices": [
+        "Auburn",
+        "Brown",
+        "Blonde",
+        "Black"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "In the Marvel comic \"The Superior Spider-Man\", Peter Parker's body is taken over by which character?",
+      "choices": [
+        "Norman Osborn",
+        "Otto Octavius",
+        "Mary Jane",
+        "Eddie Brock"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is Homestuck character Gamzee's last name?",
+      "choices": [
+        "Makera",
+        "Makare",
+        "Makara",
+        "Makrea"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "When was Marvel Comics founded?",
+      "choices": [
+        "1932",
+        "1939",
+        "1951",
+        "1936"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Who was the first American Vampire (Scott Snyder's American Vampire)?",
+      "choices": [
+        "Hattie Hargrove",
+        "Pearl Jones",
+        "Skinner Sweet",
+        "James \"Jim\" Book"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "In DC comics, what is Owlman's real name?",
+      "choices": [
+        "Thomas Wayne",
+        "Bruce Wayne",
+        "Thomas Wayne Jr.",
+        "Joseph Chill"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the real name of the \"Master Of Magnetism\" Magneto?",
+      "choices": [
+        "Charles Xavier",
+        "Max Eisenhardt",
+        "Pietro Maximoff",
+        "Johann Schmidt"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What otherworldly land does Thor come from?",
+      "choices": [
+        "Asgard",
+        "Midgard",
+        "Jotunheim",
+        "Sovengarde"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What's the race of Invincible's father?",
+      "choices": [
+        "Kryptonian",
+        "Viltrumite",
+        "Kree",
+        "Irken"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which pulp hero made appearances in Hellboy and BPRD comics before getting his own spin-off?",
+      "choices": [
+        "Lobster Johnson",
+        "Roger the Homunculus",
+        "The Spider",
+        "The Wendigo"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What is the real full name of Captain America?",
+      "choices": [
+        "Steven John Rogers",
+        "Steven Peggy Rogers",
+        "Steven Grant Rogers",
+        "Steven William Rogers"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "In \"Sonic the Hedgehog\" comic, who was the creator of Roboticizer?",
+      "choices": [
+        "Julian Robotnik",
+        "Ivo Robotnik",
+        "Snively Robotnik",
+        "Professor Charles the Hedgehog"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which universe crossover was introduced in the \"Sonic the Hedgehog\" comic issue #247?",
+      "choices": [
+        "Super Mario Brothers",
+        "Alex Kidd",
+        "Mega Man",
+        "Super Monkey Ball"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "In the comics, which Sonic character took command of the Dark Legion after Luger's assassination?",
+      "choices": [
+        "Lien-Da",
+        "Kragok",
+        "Dimitri",
+        "Remington"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which \"Green Arrow\" sidekick commonly wears a baseball cap?",
+      "choices": [
+        "Black Canary",
+        "Emiko Queen",
+        "Dick Grayson",
+        "Roy Harper"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Better known by his nickname Logan, what is Wolverine's birth name?",
+      "choices": [
+        "Logan Wolf",
+        "Thomas Wilde",
+        "James Howlett",
+        "John Savage"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "In the \"Archie\" comics, who was Jughead's first girlfriend?",
+      "choices": [
+        "Ethel",
+        "Debbi",
+        "Margret",
+        "Joani"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What's the weakness of american vampires (Scott Snyder's American Vampire)?",
+      "choices": [
+        "Sunlight",
+        "Wood",
+        "Silver",
+        "Gold"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "In \"Homestuck\" what is Dave Strider's guardian?",
+      "choices": [
+        "Bro",
+        "Becquerel",
+        "Doc Scratch",
+        "Halley"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the designation given to the Marvel Cinematic Universe?",
+      "choices": [
+        "Earth-616",
+        "Earth-199999",
+        "Earth-10005",
+        "Earth-2008"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What are the names of the two \"Canon fan trolls\" in \"Homestuck\"?",
+      "choices": [
+        "The Wrycrown and Voksea Olkido",
+        "Mierfa Durgas and Nektan Whelan",
+        "Aikter Frekik and Xagrai Ollomu",
+        "Grekei Ceknux and Riya Camacho"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What is Hellboy's true name?",
+      "choices": [
+        "Anung Un Rama",
+        "Right Hand of Doom",
+        "Ogdru Jahad",
+        "Azzael"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Who was the inspiration for Cuthbert Calculus in the Tintin series?",
+      "choices": [
+        "Jacques Piccard",
+        "Will Morris",
+        "Auguste Picard",
+        "J. Cecil Maby"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which Batman sidekick is the son of Talia al Ghul?",
+      "choices": [
+        "Dick Grayson",
+        "Tim Drake",
+        "Damian Wayne",
+        "Jason Todd"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What's the name of Batman's parents?",
+      "choices": [
+        "Joey & Jackie",
+        "Jason & Sarah",
+        "Todd & Mira",
+        "Thomas & Martha"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "In the DC Comics 2016 reboot, Rebirth, which speedster escaped from the Speed Force after he had been erased from existance?",
+      "choices": [
+        "Johnny Quick",
+        "Jay Garrick",
+        "Wally West",
+        "Eobard Thawne"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which Doom Patrol member was a later addition, first appearing in 1989?",
+      "choices": [
+        "Elast-Girl",
+        "Robotman",
+        "Negative Man",
+        "Crazy Jane"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the name of the comic about a young boy, and a tiger who is actually a stuffed animal?",
+      "choices": [
+        "Winnie the Pooh",
+        "Albert and Pogo",
+        "Calvin and Hobbes",
+        "Peanuts"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "In the Hellboy universe, what was Abe Sapien's birth name?",
+      "choices": [
+        "Lord Baltimore",
+        "Sir Edward Grey",
+        "Langdon Everett Caul",
+        "Landis Pope"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Found in the Marvel Comics fictional universe, what is the name of the nearly indestructible metal that coats Wolverine's bones and claws?",
+      "choices": [
+        "Titanium",
+        "Vibranium",
+        "Adamantium",
+        "Carbonadium"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "When Batman trolls the online chat rooms, what alias does he use?",
+      "choices": [
+        "iAmBatman",
+        "JonDoe297",
+        "BWayne13",
+        "BW1129"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "In Calvin and Hobbes, what is the name of the babysitter's boyfriend?",
+      "choices": [
+        "Dave",
+        "Charles",
+        "Charlie",
+        "Nathaniel"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "In the Hellboy universe, who founded the BPRD?",
+      "choices": [
+        "Kate Corrigan",
+        "Johann Kraus",
+        "Trevor Bruttenholm",
+        "Benjamin Daimio"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "In Bionicle, who was formerly a Av-Matoran and is now the Toa of Light?",
+      "choices": [
+        "Jaller",
+        "Vakama",
+        "Takua",
+        "Tahu"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What year was the first San Diego Comic-Con?",
+      "choices": [
+        "2000",
+        "1990",
+        "1985",
+        "1970"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which one of these superhero teams appears in the Invincible comics?",
+      "choices": [
+        "Guardians of the Globe",
+        "Avengers",
+        "Justice League",
+        "Teenage Mutant Ninja Turtles"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "In what Homestuck Update was [S] Game Over released?",
+      "choices": [
+        "October 25th, 2014",
+        "April 13th, 2009",
+        "April 8th, 2012",
+        "August 28th, 2003"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "This Marvel superhero is often called \"The man without fear\".",
+      "choices": [
+        "Thor",
+        "Wolverine",
+        "Daredevil",
+        "Hulk"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "In Marvel comics, which of the following is not one of the infinity stones?",
+      "choices": [
+        "Time",
+        "Power",
+        "Soul",
+        "Energy"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the name of the main character in the webcomic Gunnerkrigg Court by Tom Siddell?",
+      "choices": [
+        "Antimony",
+        "Bismuth",
+        "Mercury",
+        "Cobalt"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "In the Batman comics, by what other name is the villain Dr. Jonathan Crane known?",
+      "choices": [
+        "Scarecrow",
+        "Bane",
+        "Calendar Man",
+        "Clayface"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "In Marvel Comics, Taurus is the founder and leader of which criminal organization?",
+      "choices": [
+        "Scorpio",
+        "Zodiac",
+        "Tiger Mafia",
+        "The Union"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "In Calvin and Hobbes, what is the name of the principal at Calvin's school?",
+      "choices": [
+        "Mr. Spittle",
+        "Mr. Boreman",
+        "Mr. Spitling",
+        "Mr. Moe"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the alter-ego of the DC comics character \"Superman\"?",
+      "choices": [
+        "Bruce Wayne",
+        "Clark Kent",
+        "Arthur Curry",
+        "John Jones"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "The main six year old protagonist in Calvin and Hobbes is named after what theologian?",
+      "choices": [
+        "John Calvin",
+        "Calvin Klein",
+        "Calvin Coolidge",
+        "Phillip Calvin McGraw"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "According to their longtime nickname, what kind of \"duo\" are Batman & Robin?",
+      "choices": [
+        "Dangerous",
+        "Dynastic",
+        "Dynamic",
+        "Delirious"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "In \"Homestuck\" the \"Kingdom of Darkness\" is also known as?",
+      "choices": [
+        "Derse",
+        "Skaia",
+        "Prospit",
+        "The Medium"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "In Pre-Super Genesis universe of \"Sonic the Hedgehog\" comic, what was the name of Sally Acorn's brother?",
+      "choices": [
+        "Maximillian Acorn",
+        "Alexis Acorn",
+        "Frederick Acorn",
+        "Elias Acorn"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Who is the second person to take up the mantle of Night Owl in the Watchmen graphic novel?",
+      "choices": [
+        "Nelson Gardner",
+        "Hollis Mason",
+        "Daniel Dreiberg",
+        "Adrian Veidt"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Who is the creator of the comic series \"The Walking Dead\"?",
+      "choices": [
+        "Stan Lee",
+        "Robert Kirkman",
+        "Malcolm Wheeler-Nicholson",
+        "Robert Crumb"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which issue of the \"Sonic the Hedgehog\" comic did Scourge the Hedgehog make his first appearance?",
+      "choices": [
+        "Sonic Universe #32",
+        "Sonic the Hedgehog #161",
+        "Sonic the Hedgehog #47",
+        "Sonic the Hedgehog #11"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "In Black Hammer, what dimension does Colonel Weird travel through?",
+      "choices": [
+        "Hyperspace",
+        "Para-Zone",
+        "Mirror Universe",
+        "Phantom Zone"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Who created Ultron of Earth-616?",
+      "choices": [
+        "Amadeus Cho",
+        "Tony Stark",
+        "Henry Pym",
+        "Reed Richards"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What was the name of the first Robin in the Batman comics?",
+      "choices": [
+        "Bruce Wayne",
+        "Jason Todd",
+        "Tim Drake",
+        "Dick Grayson"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Who wrote the Batman comic series \"The Killing Joke\"?",
+      "choices": [
+        "Bill Finger",
+        "Frank Miller",
+        "Alan Moore",
+        "Jerry Siegel"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "In the webcomic \"Ava's Demon\", what sin is \"Nevy Nervine\" based off of?",
+      "choices": [
+        "Sloth",
+        "Wrath",
+        "Envy",
+        "Lust"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which planet did Superman come from?",
+      "choices": [
+        "Avalon",
+        "Krypton",
+        "Xolnar",
+        "Starhaven"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    }
+  ]
+}

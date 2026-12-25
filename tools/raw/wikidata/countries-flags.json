@@ -1,0 +1,448 @@
+{
+  "id": "countries-flags",
+  "name": "Countries & Flags",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:58:01.474Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "The national flag of which country features a red maple leaf?",
+      "choices": [
+        "Greece",
+        "Canada",
+        "Norway",
+        "Germany"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "The national flag of which country features a red circle on a white field?",
+      "choices": [
+        "Mexico",
+        "Norway",
+        "Japan",
+        "Greece"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "The national flag of which country features a green field with a yellow diamond and blue globe?",
+      "choices": [
+        "Canada",
+        "United Kingdom",
+        "Brazil",
+        "Italy"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "The national flag of which country features stars and stripes with thirteen red and white stripes?",
+      "choices": [
+        "United States",
+        "South Korea",
+        "Mexico",
+        "Germany"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "The national flag of which country features the Union Jack?",
+      "choices": [
+        "United Kingdom",
+        "India",
+        "Japan",
+        "United States"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "The national flag of which country features three vertical bands of blue, white, and red?",
+      "choices": [
+        "India",
+        "United States",
+        "France",
+        "China"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "The national flag of which country features three vertical bands of green, white, and red?",
+      "choices": [
+        "Italy",
+        "Brazil",
+        "Canada",
+        "Germany"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "The national flag of which country features three horizontal bands of black, red, and gold?",
+      "choices": [
+        "Norway",
+        "Switzerland",
+        "Brazil",
+        "Germany"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "The national flag of which country features three horizontal bands of saffron, white, and green with a navy wheel?",
+      "choices": [
+        "South Korea",
+        "China",
+        "Netherlands",
+        "India"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "The national flag of which country features a vertical tricolor of green, white, and red with a coat of arms?",
+      "choices": [
+        "Mexico",
+        "Sweden",
+        "South Korea",
+        "Brazil"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "The national flag of which country features a white cross on a red square field?",
+      "choices": [
+        "France",
+        "Canada",
+        "South Korea",
+        "Switzerland"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "The national flag of which country features a red and blue taegeuk with four black trigrams?",
+      "choices": [
+        "South Africa",
+        "South Korea",
+        "United Kingdom",
+        "United States"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "The national flag of which country features a Union Jack canton with the Southern Cross?",
+      "choices": [
+        "Switzerland",
+        "Netherlands",
+        "Australia",
+        "South Korea"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "The national flag of which country features a horizontal Y-shaped green band?",
+      "choices": [
+        "Greece",
+        "South Africa",
+        "France",
+        "China"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "The national flag of which country features five yellow stars on a red field?",
+      "choices": [
+        "France",
+        "Mexico",
+        "China",
+        "India"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "The national flag of which country features three horizontal bands of red, yellow, and red?",
+      "choices": [
+        "Norway",
+        "Brazil",
+        "Spain",
+        "India"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "The national flag of which country features three horizontal bands of red, white, and blue?",
+      "choices": [
+        "Norway",
+        "Switzerland",
+        "Netherlands",
+        "Italy"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "The national flag of which country features a yellow cross on a blue field?",
+      "choices": [
+        "Brazil",
+        "Italy",
+        "South Africa",
+        "Sweden"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "The national flag of which country features a blue cross with white outline on a red field?",
+      "choices": [
+        "Netherlands",
+        "Norway",
+        "Mexico",
+        "Sweden"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "The national flag of which country features nine horizontal blue and white stripes with a white cross?",
+      "choices": [
+        "Greece",
+        "Norway",
+        "Mexico",
+        "Sweden"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Which flag feature is associated with Canada?",
+      "choices": [
+        "three horizontal bands of red, white, and blue",
+        "a green field with a yellow diamond and blue globe",
+        "a red maple leaf",
+        "stars and stripes with thirteen red and white stripes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Which flag feature is associated with Japan?",
+      "choices": [
+        "nine horizontal blue and white stripes with a white cross",
+        "a white cross on a red square field",
+        "a red circle on a white field",
+        "a red maple leaf"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Which flag feature is associated with Brazil?",
+      "choices": [
+        "nine horizontal blue and white stripes with a white cross",
+        "three horizontal bands of black, red, and gold",
+        "a green field with a yellow diamond and blue globe",
+        "a red maple leaf"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Which flag feature is associated with United States?",
+      "choices": [
+        "three horizontal bands of red, white, and blue",
+        "a yellow cross on a blue field",
+        "stars and stripes with thirteen red and white stripes",
+        "nine horizontal blue and white stripes with a white cross"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Which flag feature is associated with United Kingdom?",
+      "choices": [
+        "the Union Jack",
+        "a red circle on a white field",
+        "three horizontal bands of red, yellow, and red",
+        "nine horizontal blue and white stripes with a white cross"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Which flag feature is associated with France?",
+      "choices": [
+        "three vertical bands of blue, white, and red",
+        "a blue cross with white outline on a red field",
+        "a red circle on a white field",
+        "a red and blue taegeuk with four black trigrams"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Which flag feature is associated with Italy?",
+      "choices": [
+        "three vertical bands of green, white, and red",
+        "stars and stripes with thirteen red and white stripes",
+        "a vertical tricolor of green, white, and red with a coat of arms",
+        "a yellow cross on a blue field"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Which flag feature is associated with Germany?",
+      "choices": [
+        "three horizontal bands of black, red, and gold",
+        "three horizontal bands of saffron, white, and green with a navy wheel",
+        "stars and stripes with thirteen red and white stripes",
+        "three vertical bands of blue, white, and red"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Which flag feature is associated with India?",
+      "choices": [
+        "the Union Jack",
+        "a blue cross with white outline on a red field",
+        "three horizontal bands of red, yellow, and red",
+        "three horizontal bands of saffron, white, and green with a navy wheel"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Which flag feature is associated with Mexico?",
+      "choices": [
+        "a horizontal Y-shaped green band",
+        "three horizontal bands of red, white, and blue",
+        "three vertical bands of green, white, and red",
+        "a vertical tricolor of green, white, and red with a coat of arms"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Which flag feature is associated with Switzerland?",
+      "choices": [
+        "a green field with a yellow diamond and blue globe",
+        "a vertical tricolor of green, white, and red with a coat of arms",
+        "three horizontal bands of red, yellow, and red",
+        "a white cross on a red square field"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "Which flag feature is associated with South Korea?",
+      "choices": [
+        "three horizontal bands of red, white, and blue",
+        "a red and blue taegeuk with four black trigrams",
+        "a Union Jack canton with the Southern Cross",
+        "a yellow cross on a blue field"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Which flag feature is associated with Australia?",
+      "choices": [
+        "a horizontal Y-shaped green band",
+        "a Union Jack canton with the Southern Cross",
+        "a yellow cross on a blue field",
+        "the Union Jack"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Which flag feature is associated with South Africa?",
+      "choices": [
+        "a blue cross with white outline on a red field",
+        "five yellow stars on a red field",
+        "a horizontal Y-shaped green band",
+        "three horizontal bands of black, red, and gold"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Which flag feature is associated with China?",
+      "choices": [
+        "five yellow stars on a red field",
+        "three vertical bands of blue, white, and red",
+        "a vertical tricolor of green, white, and red with a coat of arms",
+        "three horizontal bands of red, yellow, and red"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Which flag feature is associated with Spain?",
+      "choices": [
+        "three horizontal bands of red, yellow, and red",
+        "three horizontal bands of saffron, white, and green with a navy wheel",
+        "three vertical bands of blue, white, and red",
+        "a green field with a yellow diamond and blue globe"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Which flag feature is associated with Netherlands?",
+      "choices": [
+        "five yellow stars on a red field",
+        "three horizontal bands of saffron, white, and green with a navy wheel",
+        "three horizontal bands of red, white, and blue",
+        "a blue cross with white outline on a red field"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Which flag feature is associated with Sweden?",
+      "choices": [
+        "nine horizontal blue and white stripes with a white cross",
+        "a red and blue taegeuk with four black trigrams",
+        "a yellow cross on a blue field",
+        "three horizontal bands of red, white, and blue"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Which flag feature is associated with Norway?",
+      "choices": [
+        "a blue cross with white outline on a red field",
+        "a red maple leaf",
+        "a red circle on a white field",
+        "a Union Jack canton with the Southern Cross"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "Which flag feature is associated with Greece?",
+      "choices": [
+        "nine horizontal blue and white stripes with a white cross",
+        "a vertical tricolor of green, white, and red with a coat of arms",
+        "a white cross on a red square field",
+        "three horizontal bands of red, yellow, and red"
+      ],
+      "correct": 0
+    }
+  ]
+}

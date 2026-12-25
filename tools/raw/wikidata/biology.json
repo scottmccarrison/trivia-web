@@ -1,0 +1,173 @@
+{
+  "id": "biology",
+  "name": "Biology",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:59:09.840Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "What is the basic unit of life?",
+      "choices": [
+        "Atom",
+        "Organ",
+        "Cell",
+        "Tissue"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What process do cells use to divide for growth and repair?",
+      "choices": [
+        "Fission only",
+        "Mitosis",
+        "Meiosis",
+        "Budding"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What organelle is known as the powerhouse of the cell?",
+      "choices": [
+        "Mitochondrion",
+        "Golgi apparatus",
+        "Ribosome",
+        "Nucleus"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What molecule carries genetic information in most organisms?",
+      "choices": [
+        "ATP",
+        "Lipid",
+        "Glucose",
+        "DNA"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What process converts sunlight energy into chemical energy in plants?",
+      "choices": [
+        "Fermentation",
+        "Transpiration",
+        "Respiration",
+        "Photosynthesis"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What term describes animals that eat only plants?",
+      "choices": [
+        "Herbivores",
+        "Carnivores",
+        "Omnivores",
+        "Detritivores"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What structure contains genetic material in eukaryotic cells?",
+      "choices": [
+        "Nucleus",
+        "Vacuole",
+        "Membrane",
+        "Cytoplasm"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What is the study of how traits are inherited?",
+      "choices": [
+        "Anatomy",
+        "Ecology",
+        "Physiology",
+        "Genetics"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What process do plants use to release water vapor?",
+      "choices": [
+        "Evaporation only",
+        "Condensation",
+        "Transpiration",
+        "Respiration"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What term for an organism that makes its own food?",
+      "choices": [
+        "Decomposer",
+        "Parasite",
+        "Autotroph",
+        "Heterotroph"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What are the building blocks of proteins?",
+      "choices": [
+        "Nucleotides",
+        "Fatty acids",
+        "Monosaccharides",
+        "Amino acids"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What theory explains the diversity of species through natural selection?",
+      "choices": [
+        "Germ theory",
+        "Atomic theory",
+        "Theory of evolution",
+        "Cell theory"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What tiny structures in cells produce energy?",
+      "choices": [
+        "Peroxisomes",
+        "Mitochondria",
+        "Lysosomes",
+        "Ribosomes"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What term describes two different species living closely together?",
+      "choices": [
+        "Symbiosis",
+        "Predation",
+        "Competition",
+        "Extinction"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What is the liquid portion of blood called?",
+      "choices": [
+        "Lymph",
+        "Platelets",
+        "Serum only",
+        "Plasma"
+      ],
+      "correct": 3
+    }
+  ]
+}

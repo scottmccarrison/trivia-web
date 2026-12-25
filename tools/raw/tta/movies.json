@@ -1,0 +1,20 @@
+{
+  "id": "movies",
+  "name": "Movies",
+  "source": "tta",
+  "ttaCategory": "film_and_tv",
+  "pulledAt": "2026-12-24T23:40:28.085Z",
+  "questions": [
+    {
+      "q": "[object Object]",
+      "choices": [
+        "\"Greed, for lack of a better word, is good.\"",
+        "\"May the Force be with you.\"",
+        "\"Love means never having to say you're sorry.\"",
+        "\"This is the day you will always remember as the day you almost caught Captain Jack Sparrow!\""
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    }
+  ]
+}

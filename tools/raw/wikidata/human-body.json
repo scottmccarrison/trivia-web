@@ -1,0 +1,173 @@
+{
+  "id": "human-body",
+  "name": "Human Body",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:59:08.088Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "What organ pumps blood through the human body?",
+      "choices": [
+        "Heart",
+        "Lungs",
+        "Liver",
+        "Kidneys"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What is the largest organ of the human body?",
+      "choices": [
+        "Skin",
+        "Brain",
+        "Liver",
+        "Lungs"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What organ is primarily responsible for breathing gas exchange?",
+      "choices": [
+        "Heart",
+        "Stomach",
+        "Lungs",
+        "Liver"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What organ filters waste from the blood to make urine?",
+      "choices": [
+        "Kidneys",
+        "Gallbladder",
+        "Pancreas",
+        "Spleen"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What is the control center of the nervous system?",
+      "choices": [
+        "Brain",
+        "Spinal cord",
+        "Cerebellum only",
+        "Heart"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What molecule carries genetic instructions in humans?",
+      "choices": [
+        "DNA",
+        "Glucose",
+        "RNA only",
+        "ATP"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "How many bones are in the average adult human body?",
+      "choices": [
+        "250",
+        "206",
+        "226",
+        "186"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What blood cells primarily fight infection?",
+      "choices": [
+        "Plasma",
+        "White blood cells",
+        "Platelets",
+        "Red blood cells"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What gas do humans exhale as a waste product of respiration?",
+      "choices": [
+        "Hydrogen",
+        "Oxygen",
+        "Nitrogen",
+        "Carbon dioxide"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What organ produces insulin in the human body?",
+      "choices": [
+        "Pancreas",
+        "Liver",
+        "Thyroid",
+        "Adrenal gland"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What is the hardest substance in the human body?",
+      "choices": [
+        "Keratin of hair",
+        "Bone",
+        "Tooth enamel",
+        "Cartilage"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What part of the eye focuses light onto the retina?",
+      "choices": [
+        "Pupil",
+        "Iris",
+        "Lens",
+        "Cornea only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What organ is affected by cirrhosis?",
+      "choices": [
+        "Kidney",
+        "Lung",
+        "Liver",
+        "Heart"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What system includes the heart and blood vessels?",
+      "choices": [
+        "Digestive system",
+        "Circulatory system",
+        "Nervous system",
+        "Endocrine system"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What is the largest bone in the human body?",
+      "choices": [
+        "Skull",
+        "Femur",
+        "Humerus",
+        "Tibia"
+      ],
+      "correct": 1
+    }
+  ]
+}

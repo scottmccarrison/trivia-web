@@ -1,0 +1,446 @@
+{
+  "id": "human-body",
+  "name": "Human Body",
+  "questions": [
+    {
+      "id": "hum-001",
+      "q": "What organ pumps blood through the human body?",
+      "choices": [
+        "Heart",
+        "Lungs",
+        "Liver",
+        "Kidneys"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hum-002",
+      "q": "What genetic disease is caused by having an extra Y chromosome (XYY)?",
+      "choices": [
+        "Klinefelter's Syndrome",
+        "Jacob's Syndrome",
+        "Turner's Syndrome",
+        "Down Syndrome"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hum-003",
+      "q": "What is the largest organ of the human body?",
+      "choices": [
+        "Skin",
+        "Brain",
+        "Liver",
+        "Lungs"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hum-004",
+      "q": "What are human nails made of?",
+      "choices": [
+        "Keratin",
+        "Bone",
+        "Chitin",
+        "Calcium"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hum-005",
+      "q": "What organ is primarily responsible for breathing gas exchange?",
+      "choices": [
+        "Heart",
+        "Stomach",
+        "Lungs",
+        "Liver"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hum-006",
+      "q": "Human cells typically have how many copies of each gene?",
+      "choices": [
+        "1",
+        "2",
+        "4",
+        "3"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hum-007",
+      "q": "What organ filters waste from the blood to make urine?",
+      "choices": [
+        "Kidneys",
+        "Gallbladder",
+        "Pancreas",
+        "Spleen"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hum-008",
+      "q": "What is the \"powerhouse\" of the Eukaryotic animal cell?",
+      "choices": [
+        "Nucleus",
+        "Mitochondria",
+        "Chloroplast",
+        "Endoplasmic Reticulum"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hum-009",
+      "q": "What is the control center of the nervous system?",
+      "choices": [
+        "Brain",
+        "Spinal cord",
+        "Cerebellum only",
+        "Heart"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hum-010",
+      "q": "What is the medical term for low blood sugar?",
+      "choices": [
+        "Hypothyroidism",
+        "Hypothermia",
+        "Hypoxia",
+        "Hypoglycemia"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hum-011",
+      "q": "What molecule carries genetic instructions in humans?",
+      "choices": [
+        "DNA",
+        "Glucose",
+        "RNA only",
+        "ATP"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hum-012",
+      "q": "The human right lung has how many lobes?",
+      "choices": [
+        "3",
+        "4",
+        "2",
+        "1"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hum-013",
+      "q": "How many bones are in the average adult human body?",
+      "choices": [
+        "250",
+        "206",
+        "226",
+        "186"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hum-014",
+      "q": "How many hearts does an octopus have?",
+      "choices": [
+        "One",
+        "Three",
+        "Two",
+        "Four"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hum-015",
+      "q": "What blood cells primarily fight infection?",
+      "choices": [
+        "Plasma",
+        "White blood cells",
+        "Platelets",
+        "Red blood cells"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hum-016",
+      "q": "Which of the following is considered classical conditioning?",
+      "choices": [
+        "Skinner box experiment",
+        "Schrdinger's cat experiment",
+        "Pavlov's dog experiments",
+        "Harlow's monkey experiments"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hum-017",
+      "q": "What gas do humans exhale as a waste product of respiration?",
+      "choices": [
+        "Hydrogen",
+        "Oxygen",
+        "Nitrogen",
+        "Carbon dioxide"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hum-018",
+      "q": "What is the colour of unoxidized blood?",
+      "choices": [
+        "Blue",
+        "Purple",
+        "Red",
+        "Green"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hum-019",
+      "q": "What organ produces insulin in the human body?",
+      "choices": [
+        "Pancreas",
+        "Liver",
+        "Thyroid",
+        "Adrenal gland"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hum-020",
+      "q": "An organism described as \"heliotropic\" has a tendancy to move towards which of these things?",
+      "choices": [
+        "Water",
+        "Trees",
+        "Pollen",
+        "Light"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hum-021",
+      "q": "What is the hardest substance in the human body?",
+      "choices": [
+        "Keratin of hair",
+        "Bone",
+        "Tooth enamel",
+        "Cartilage"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hum-022",
+      "q": "What cell organelle is known as \"the powerhouse of the cell?\"",
+      "choices": [
+        "Nucleus",
+        "Golgi apparatus",
+        "Mitochondria",
+        "Endoplasmic reticulum"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hum-023",
+      "q": "What part of the eye focuses light onto the retina?",
+      "choices": [
+        "Pupil",
+        "Iris",
+        "Lens",
+        "Cornea only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hum-024",
+      "q": "What do you study if you are studying entomology?",
+      "choices": [
+        "Humans",
+        "the Brain",
+        "Insects",
+        "Fish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hum-025",
+      "q": "What organ is affected by cirrhosis?",
+      "choices": [
+        "Kidney",
+        "Lung",
+        "Liver",
+        "Heart"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hum-026",
+      "q": "Which of these is NOT a bone found in the human arm?",
+      "choices": [
+        "Humerus",
+        "Tibia",
+        "Ulna",
+        "Radius"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hum-027",
+      "q": "What system includes the heart and blood vessels?",
+      "choices": [
+        "Digestive system",
+        "Circulatory system",
+        "Nervous system",
+        "Endocrine system"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hum-028",
+      "q": "An organic compound is considered an alcohol if it has what functional group?",
+      "choices": [
+        "Carbonyl",
+        "Alkyl",
+        "Hydroxyl",
+        "Aldehyde"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hum-029",
+      "q": "What is the largest bone in the human body?",
+      "choices": [
+        "Skull",
+        "Femur",
+        "Humerus",
+        "Tibia"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hum-030",
+      "q": "How many objects are equivalent to one mole?",
+      "choices": [
+        "6.002 x 10^22",
+        "6.022 x 10^22",
+        "6.002 x 10^23",
+        "6.022 x 10^23"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hum-031",
+      "q": "What does the scientific name of the Cambrian-Period sea creature Anomalocaris mean?",
+      "choices": [
+        "Deformed Fish",
+        "Abnormal Shrimp",
+        "Strange Crab",
+        "Anomalous Clam"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hum-032",
+      "q": "Approximately what percentage of Earth's atmosphere is Oxygen?",
+      "choices": [
+        "54%",
+        "78%",
+        "21%",
+        "7%"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hum-033",
+      "q": "Which horizon in a soil profile consists of bedrock?",
+      "choices": [
+        "O",
+        "B",
+        "D",
+        "R"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hum-034",
+      "q": "What is the lowest layer of the Earth's atmosphere named?",
+      "choices": [
+        "Stratosphere",
+        "Mesosphere",
+        "Thermosphere",
+        "Troposphere"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hum-035",
+      "q": "In human biology, a circadium rhythm relates to a period of roughly how many hours?",
+      "choices": [
+        "8",
+        "16",
+        "32",
+        "24"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hum-036",
+      "q": "What element on the periodic table has 92 electrons?",
+      "choices": [
+        "Sulfur",
+        "Uranium",
+        "Hydrogen",
+        "Iron"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hum-037",
+      "q": "Which of these Elements is a metalloid?",
+      "choices": [
+        "Tin",
+        "Antimony",
+        "Bromine",
+        "Rubidium"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hum-038",
+      "q": "When was the first mammal successfully cloned?",
+      "choices": [
+        "1996",
+        "2009",
+        "1999",
+        "1985"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hum-039",
+      "q": "How much radiation does a banana emit?",
+      "choices": [
+        "0.3 Microsievert",
+        "0.5 Microsievert",
+        "0.1 Microsievert",
+        "0.7 Microsievert"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hum-040",
+      "q": "What did Gregory Mendel use to test genetic crossovers?",
+      "choices": [
+        "Cats",
+        "Peas",
+        "Flowers",
+        "Parrots"
+      ],
+      "correct": 1
+    }
+  ]
+}

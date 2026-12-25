@@ -1,0 +1,1109 @@
+{
+  "id": "books-literature",
+  "name": "Books & Literature",
+  "source": "opentdb",
+  "opentdbCategoryId": 10,
+  "pulledAt": "2026-12-24T23:33:32.436Z",
+  "questions": [
+    {
+      "q": "What is the name of Eragon's dragon in \"Eragon\"?",
+      "choices": [
+        "Glaedr",
+        "Thorn",
+        "Saphira",
+        "Arya"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "The book \"The Little Prince\" was written by...",
+      "choices": [
+        "Miguel de Cervantes Saavedra",
+        "Jane Austen",
+        "Antoine de Saint-Exupry",
+        "F. Scott Fitzgerald"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What book series published by Jim Butcher follows a wizard in modern day Chicago?",
+      "choices": [
+        "A Hat in Time",
+        "The Cinder Spires",
+        "The Dresden Files",
+        "My Life as a Teenage Wizard"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which of these does Charlie NOT read in The Perks of Being a Wallflower?",
+      "choices": [
+        "Hamlet",
+        "The Great Gatsby",
+        "Peter Pan",
+        "The Grapes of Wrath"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "The novel \"Jane Eyre\" was written by what author?",
+      "choices": [
+        "Charlotte Bront",
+        "Emily Bront",
+        "Jane Austen",
+        "Louisa May Alcott"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "In Terry Pratchett's Discworld novel 'Wyrd Sisters', which of these are not one of the three main witches?",
+      "choices": [
+        "Granny Weatherwax",
+        "Winny Hathersham",
+        "Nanny Ogg",
+        "Magrat Garlick"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which classic horror character killed Elizabeth Lavenza?",
+      "choices": [
+        "Frankenstein's Monster",
+        "Count Dracula",
+        "Werewolf",
+        "The Creature from the Black Lagoon"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Which of these book series is by James Patterson?",
+      "choices": [
+        "Maximum Ride",
+        "Harry Potter",
+        "The Legend of Xanth",
+        "The Bartemaeus Trilogy"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which is NOT a book in the Harry Potter Series?",
+      "choices": [
+        "The Chamber of Secrets",
+        "The Prisoner of Azkaban",
+        "The Deathly Hallows",
+        "The House Elf"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "J.K. Rowling completed \"Harry Potter and the Deathly Hallows\" in which hotel in Edinburgh, Scotland?",
+      "choices": [
+        "The Dunstane Hotel",
+        "Hotel Novotel",
+        "The Balmoral",
+        "Sheraton Grand Hotel & Spa"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the name of the fourth book in Stephen King's The Dark Tower series?",
+      "choices": [
+        "Wolves of the Calla",
+        "Wizard and Glass",
+        "Hearts in Atlantis",
+        "The Dark Half"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "In the \"The Hobbit\", who kills Smaug?",
+      "choices": [
+        "Bilbo Baggins",
+        "Gandalf the Grey",
+        "Frodo",
+        "Bard"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Under what pseudonym did Stephen King publish five novels between 1977 and 1984?",
+      "choices": [
+        "J. D. Robb",
+        "Mark Twain",
+        "Richard Bachman",
+        "Lewis Carroll"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Who wrote the children's story \"The Little Match Girl\"?",
+      "choices": [
+        "Charles Dickens",
+        "Hans Christian Andersen",
+        "Lewis Carroll",
+        "Oscar Wilde"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "George Orwell wrote this book, which is often considered a statement on government oversight.",
+      "choices": [
+        "The Old Man and the Sea",
+        "1984",
+        "Catcher and the Rye",
+        "To Kill a Mockingbird"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is Ron Weasley's middle name?",
+      "choices": [
+        "Arthur",
+        "John",
+        "Bilius",
+        "Dominic"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "In Romance of the Three Kingdoms, who was not a member of the Peach Garden Oath?",
+      "choices": [
+        "Liu Bei",
+        "Zhao Yun",
+        "Guan Yu",
+        "Zhang Fei"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which of the following authors was not born in England?",
+      "choices": [
+        "Graham Greene",
+        "H G Wells",
+        "Arthur Conan Doyle",
+        "Arthur C Clarke"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What was the first ever entry written for the SCP Foundation collaborative writing project?",
+      "choices": [
+        "SCP-001",
+        "SCP-999",
+        "SCP-173",
+        "SCP-1459"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "The book \"Fahrenheit 451\" was written by whom?",
+      "choices": [
+        "Ray Bradbury",
+        "R. L. Stine",
+        "Wolfgang Amadeus Mozart",
+        "Stephen King"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "This play is generally considered to be the most adaptable of Shakespeare's works, and follows two \"star-crossed lovers\".",
+      "choices": [
+        "Hamlet",
+        "The Tempest",
+        "King Lear",
+        "Romeo and Juliet"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the name of the three headed dog in Harry Potter and the Sorcerer's Stone?",
+      "choices": [
+        "Spike",
+        "Poofy",
+        "Spot",
+        "Fluffy"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which of the following is NOT a work done by Shakespeare?",
+      "choices": [
+        "Measure For Measure",
+        "Titus Andronicus",
+        "Trial of Temperance",
+        "Cymbeline"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Who is the protagonist of the book: \"The Catcher in the Rye\" by J.D. Salinger",
+      "choices": [
+        "Holden David",
+        "Jerome Caulfield",
+        "Holden Caulfield",
+        "Jerome David"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Of the following, which Stephen King novel was published earliest?",
+      "choices": [
+        "\"Cujo\"",
+        "\"Misery\"",
+        "\"Christine\"",
+        "\"IT\""
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "By what name was the author Eric Blair better known?",
+      "choices": [
+        "Aldous Huxley",
+        "Ernest Hemingway",
+        "Ray Bradbury",
+        "George Orwell"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "In the book series \"Odd Thomas\", Danny Jessup has what genetic disease?",
+      "choices": [
+        "Osteogenesis Imperfecta",
+        "Spinocerebellar ataxia",
+        "Adrenoleukodystrophy",
+        "Cystic Fibrosis"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "In the book \"The Martian\", how long was Mark Watney trapped on Mars (in Sols)?",
+      "choices": [
+        "765 Days",
+        "401 Days",
+        "549 Days",
+        "324 Days"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "In which classic novel is there a character named Homer Simpson?",
+      "choices": [
+        "The Day of the Locust",
+        "Catch-22",
+        "Of Mice and Men",
+        "A Separate Peace"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "How many Harry Potter books are there?",
+      "choices": [
+        "8",
+        "5",
+        "6",
+        "7"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "In the \"Harry Potter\" novels, what must a Hogwarts student do to enter the Ravenclaw Common Room?",
+      "choices": [
+        "Rhythmically tap barrels with a wand",
+        "Speak a password",
+        "Knock in sequence",
+        "Answer a riddle"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What was the name of the Mysterious Island, in Jules Verne's \"The Mysterious Island\"?",
+      "choices": [
+        "Vulcania Island",
+        "Lincoln Island",
+        "Prometheus Island",
+        "Neptune Island"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which of the following was the author of \"Username Evie\"?",
+      "choices": [
+        "Zoe Sugg",
+        "Joe Weller",
+        "Alfie Deyes",
+        "Joe Sugg"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "American illustrator and writer Maurice Sendak is most well-known for writing which children's book?",
+      "choices": [
+        "The Neverending Story",
+        "Charlie and the Chocolate Factory",
+        "The Cat in the Hat",
+        "Where The Wild Things Are"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which novel by John Grisham was conceived on a road trip to Florida while thinking about stolen books with his wife?",
+      "choices": [
+        "Rogue Lawyer",
+        "Camino Island",
+        "Gray Mountain",
+        "The Litigators"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which fictional English county was the setting for Thomas Hardy's novels?",
+      "choices": [
+        "Barsetshire",
+        "Fulchester",
+        "Wessex",
+        "Ambridge"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What was the pen name of novelist, Mary Ann Evans?",
+      "choices": [
+        "George Eliot",
+        "George Orwell",
+        "George Bernard Shaw",
+        "George Saunders"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Who wrote the 1967 horror novel \"Rosemary's Baby\"?",
+      "choices": [
+        "Stephen King",
+        "Robert Bloch",
+        "Mary Shelley",
+        "Ira Levin"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "In the Lord of the Rings, who is the father of the dwarf Gimli?",
+      "choices": [
+        "Thorin Oakenshield",
+        "Gloin",
+        "Bombur",
+        "Dwalin"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Who was the original author of Frankenstein?",
+      "choices": [
+        "Edgar Allan Poe",
+        "Bram Stoker",
+        "Mary Shelley",
+        "H. P. Lovecraft"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "In \"The Lord of the Rings,\" who is the owner of Asfaloth, the horse which brings Frodo to Rivendell?",
+      "choices": [
+        "Glorfindel",
+        "Arwen",
+        "Aragorn",
+        "Haldir"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which of the following is the world's best-selling book?",
+      "choices": [
+        "The Little Prince",
+        "Harry Potter and the Philosopher's Stone",
+        "The Lord of the Rings",
+        "The Da Vinci Code"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "In The Lies Of Locke Lamora, what does \"Lamora\" mean in Throne Therin?",
+      "choices": [
+        "Thievery",
+        "Justice",
+        "Chaos",
+        "Shadow"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Who wrote \"Harry Potter\"?",
+      "choices": [
+        "J.R.R. Tolkien",
+        "Terry Pratchett",
+        "J.K. Rowling",
+        "Daniel Radcliffe"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "In what Harry Potter book was a Horcrux first encountered?",
+      "choices": [
+        "The Half-Blood Prince",
+        "The Chamber of Secrets",
+        "The Goblet of Fire",
+        "The Deathly Hallows"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "q": "In the Beatrix Potter books, what type of animal is Tommy Brock?",
+      "choices": [
+        "Fox",
+        "Frog",
+        "Rabbit",
+        "Badger"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "In the year 1818, novelist Mary Shelly is credited with writing a fiction novel and creating this infamous character.",
+      "choices": [
+        "Frankenstein's monster",
+        "Dracula",
+        "The Thing",
+        "The Invisible Man"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "\"Green Eggs And Ham\" is a book by which author?",
+      "choices": [
+        "Beatrix Potter",
+        "Roald Dahl",
+        "Dr. Seuss",
+        "A.A. Milne"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is Hermione Granger's middle name?",
+      "choices": [
+        "Jane",
+        "Emma",
+        "Jean",
+        "Jo"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Who wrote the novel \"Moby-Dick\"?",
+      "choices": [
+        "William Golding",
+        "William Shakespeare",
+        "J. R. R. Tolkien",
+        "Herman Melville"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "In the Harry Potter universe, who does Draco Malfoy end up marrying?",
+      "choices": [
+        "Pansy Parkinson",
+        "Astoria Greengrass",
+        "Millicent Bulstrode",
+        "Hermione Granger"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "In \"Little Women\", which of the March sisters married Laurie?",
+      "choices": [
+        "Amy",
+        "Beth",
+        "Jo",
+        "Meg"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "The novel \"Of Mice And Men\" was written by what author?",
+      "choices": [
+        "George Orwell",
+        "John Steinbeck",
+        "Mark Twain",
+        "Harper Lee"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the name of the gang that Ponyboy is a part of in the book, The Outsiders?",
+      "choices": [
+        "The Outsiders",
+        "The Greasers",
+        "The Mafia",
+        "The Socs"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which American author was also a budding travel writer and wrote of his adventures with his dog Charley?",
+      "choices": [
+        "John Steinbeck",
+        "F. Scott Fitzgerald",
+        "Ernest Hemingway",
+        "William Faulkner"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the title of the first Sherlock Holmes book by Arthur Conan Doyle?",
+      "choices": [
+        "A Study in Scarlet",
+        "The Sign of the Four",
+        "A Case of Identity",
+        "The Doings of Raffles Haw"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which poet wrote \"The Ballad of Reading Gaol\" whilst imprisoned for being gay?",
+      "choices": [
+        "Lord Byron",
+        "William Blake",
+        "Oscar Wilde",
+        "Wilfred Owen"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "In the children's book series, where is Paddington Bear originally from?",
+      "choices": [
+        "Peru",
+        "India",
+        "Iceland",
+        "Canada"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What was the name of Captain Nemo's submarine in \"20,000 Leagues Under the Sea\"?",
+      "choices": [
+        "The Neptune",
+        "The Poseidon",
+        "The Nautilus",
+        "The Atlantis"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "In the novel 1984, written by George Orwell, what is the name of the totalitarian regime that controls Oceania?",
+      "choices": [
+        "INGSOC",
+        "Neo-Bolshevism",
+        "Obliteration of the Self",
+        "Earth Alliance"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "According to The Hitchhiker's Guide to the Galaxy book, the answer to life, the universe and everything else is...",
+      "choices": [
+        "Loving everyone around you",
+        "Chocolate",
+        "Death",
+        "42"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What's Harry Potter's dad's name?",
+      "choices": [
+        "Joey Potter",
+        "Frank Potter",
+        "James Potter",
+        "Hairy Potter Sr."
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Which Russian author wrote the epic novel War and Peace?",
+      "choices": [
+        "Fyodor Dostoyevsky",
+        "Alexander Pushkin",
+        "Leo Tolstoy",
+        "Vladimir Nabokov"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What was Sir Handel's original name in \"The Railway Series\" and it's animated counterpart \"Thomas and Friends?\"",
+      "choices": [
+        "Eagle",
+        "Kyte",
+        "Swallow",
+        "Falcon"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "According to Bram Stoker's novel, in which British coastal town did Dracula come ashore?",
+      "choices": [
+        "Scarborough",
+        "Whitby",
+        "Brighton",
+        "Portsmouth"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What is the make and model of the tour vehicles in \"Jurassic Park\" (1990)?",
+      "choices": [
+        "1989 Jeep Wrangler YJ Sahar",
+        "1989 Ford Explorer XLT",
+        "1989 Toyota Land Cruiser",
+        "Mercedes M-Class"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Who wrote \"A Tale of Two Cities\"?",
+      "choices": [
+        "Charles Darwin",
+        "Mark Twain",
+        "Roald Dahl",
+        "Charles Dickens"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "In Michael Crichton's novel \"Jurassic Park\", John Hammond meets his demise at the claws of which dinosaur?",
+      "choices": [
+        "Procompsognathus",
+        "Dilophosaurus",
+        "Tyrannosaurus Rex",
+        "Velociraptor"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "q": "In the Magic: The Gathering universe, the Fallen Empires expansion takes place on which continent?",
+      "choices": [
+        "Otaria",
+        "Sarpadia",
+        "Terisiare",
+        "Shiv"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Who is the author of the \"A Song of Ice and Fire\" book series, starting with \"A Game of Thrones\"?",
+      "choices": [
+        "George R. R. Martin",
+        "Brandon Sanderson",
+        "J. R. R. Tolkien",
+        "Steven Erikson"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "George Orwell's novel \"Animal Farm\" was inspired by which historical event?",
+      "choices": [
+        "The rise of Imperial Japan and Pacific control.",
+        "The rise of fascism and Hitler's influences.",
+        "The rise of communism and Stalin's policies.",
+        "Franklin D. Roosevelt's New Deal and its effects on The Great Depression."
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Who wrote \"The Scarlet Letter\", published in 1850?",
+      "choices": [
+        "Washington Irving",
+        "James Fenimore Cooper",
+        "Catherine Maria Sedgwick",
+        "Nathaniel Hawthorne"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "In the novel \"Lord of the Rings\", how many rings of power were given to the race of man?",
+      "choices": [
+        "5",
+        "9",
+        "11",
+        "13"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "The title of Adolf Hitler's autobiography \"Mein Kampf\" is what when translated to English?",
+      "choices": [
+        "My Hatred",
+        "My Sadness",
+        "My Struggle",
+        "My Desire"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which famous book is sub-titled 'The Modern Prometheus'?",
+      "choices": [
+        "Dracula",
+        "The Strange Case of Dr. Jekyll and Mr. Hyde",
+        "Frankenstein",
+        "The Legend of Sleepy Hollow"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the name of the town in which Lily and James Potter are buried?",
+      "choices": [
+        "Godric's Hollow",
+        "Hogsmeade",
+        "Ottery St. Catchpole",
+        "Little Hangleton"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What is the name of the protagonist of J.D. Salinger's novel Catcher in the Rye?",
+      "choices": [
+        "Fletcher Christian",
+        "Jay Gatsby",
+        "Randall Flagg",
+        "Holden Caulfield"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "q": "What is the name of the author of book series 'Percy Jackson'?",
+      "choices": [
+        "J.K. Rowling",
+        "Rick Riordan",
+        "Sandra Bullock",
+        "Roald Dahl"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Who was the author of the 1954 novel, \"Lord of the Flies\"?",
+      "choices": [
+        "Stephen King",
+        "F. Scott Fitzgerald",
+        "William Golding",
+        "Hunter Fox"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Mary Shelley is the author of what classic horror story?",
+      "choices": [
+        "Dracula",
+        "Frankenstein",
+        "Strange Case of Dr Jekyll and Mr Hyde",
+        "The Legend of Sleepy Hollow"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Who wrote the novel 'Fear And Loathing In Las Vegas'?",
+      "choices": [
+        "F. Scott Fitzgerald",
+        "Henry Miller",
+        "Hunter S. Thompson",
+        "William S. Burroughs"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "In The Lies of Locke Lamora, what title is Locke known by in the criminal world?",
+      "choices": [
+        "The Rose of the Marrows",
+        "The Thorn of Emberlain",
+        "The Thorn of Camorr",
+        "The Thorn of the Marrows"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Where does the book \"The Silence of the Lambs\" get its title from?",
+      "choices": [
+        "The relation it has with killing the innocents",
+        "The main character's trauma in childhood",
+        "The villain's favourite meal",
+        "The voice of innocent people being shut by the powerful"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "In the \"Harry Potter\" series, what is Headmaster Dumbledore's full name?",
+      "choices": [
+        "Albus Percival Wulfric Brian Dumbledore",
+        "Albus Valum Jetta Mobius Dumbledore",
+        "Albus James Lunae Otto Dumbledore",
+        "Albus Valencium Horatio Kul Dumbledore"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "What is the name of Sherlock Holmes's brother?",
+      "choices": [
+        "Mycroft Holmes",
+        "Mederi Holmes",
+        "Martin Holmes",
+        "Herbie Hancock Holmes"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "In Rudyard Kipling's \"The Jungle Book\", what type of snake was Kaa?",
+      "choices": [
+        "Cobra",
+        "Python",
+        "Anaconda",
+        "Viper"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What is the fourth book of the Old Testament?",
+      "choices": [
+        "Genesis",
+        "Exodus",
+        "Leviticus",
+        "Numbers"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which of the following is not a work authored by Fyodor Dostoevsky?",
+      "choices": [
+        "Notes from the Underground",
+        "Crime and Punishment",
+        "The Brothers Karamazov",
+        "Anna Karenina"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which author co-wrote \"The Communist Manifesto\" alongside Karl Marx?",
+      "choices": [
+        "Robert Owen",
+        "Alexander Kerensky",
+        "Paul Lafargue",
+        "Friedrich Engels"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "How many books are in the Chronicles of Narnia series?",
+      "choices": [
+        "6",
+        "7",
+        "8",
+        "5"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "q": "What's the second book in George R. R. Martin's 'A Song of Ice and Fire' series?",
+      "choices": [
+        "A Dance with Dragons",
+        "A Storm of Swords",
+        "A Clash of Kings",
+        "A Feast for Crows"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "q": "In the Harry Potter universe, what is Cornelius Fudge's middle name?",
+      "choices": [
+        "James",
+        "Harold",
+        "Christopher",
+        "Oswald"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Who is the author of the series \"Malazan Book of the Fallen\"?",
+      "choices": [
+        "Ian Cameron Esslemont",
+        "George R. R. Martin",
+        "Steven Erikson",
+        "J. R. R. Tolkien"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "In the Magic: The Gathering universe, which plane does the Homelands expansion take place in?",
+      "choices": [
+        "Bant",
+        "Ulgrotha",
+        "Llanowar",
+        "Tazeem"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Abel Magwitch is a character from which Charles Dickens novel?",
+      "choices": [
+        "Great Expectations",
+        "The Pickwick Papers",
+        "Nicholas Nickleby",
+        "Oliver Twist"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "Who wrote the young adult novel \"The Fault in Our Stars\"?",
+      "choices": [
+        "John Green",
+        "Stephenie Meyer",
+        "Suzanne Collins",
+        "Stephen Chbosky"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "q": "Where does Stephen King's \"IT\" take place?",
+      "choices": [
+        "Rockford, Illinois",
+        "Innsmouth, Massachusetts",
+        "Kingsland, Texas",
+        "Derry, Maine"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "q": "In Margaret Atwood's \"The Handmaid's Tale\", what is Offred's real name is implied to be?",
+      "choices": [
+        "August",
+        "April",
+        "May",
+        "June"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "q": "In Alice in Wonderland, what is the name of Alice's kitten?",
+      "choices": [
+        "Oscar",
+        "Heath",
+        "Dinah",
+        "Smokey"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "q": "Which author and poet famously wrote the line, \"The female of the species is more deadly than the male\"?",
+      "choices": [
+        "Edgar Allan Poe",
+        "William Shakespeare",
+        "Rudyard Kipling",
+        "William Wordsworth"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    }
+  ]
+}

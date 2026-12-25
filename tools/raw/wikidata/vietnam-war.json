@@ -1,0 +1,173 @@
+{
+  "id": "vietnam-war",
+  "name": "Vietnam War",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:58:08.059Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "What 1964 incident led to increased U.S. involvement in Vietnam?",
+      "choices": [
+        "Fall of Saigon",
+        "Tet Offensive",
+        "Gulf of Tonkin incident",
+        "My Lai incident"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What 1968 coordinated North Vietnamese attacks shocked U.S. public opinion?",
+      "choices": [
+        "Easter Offensive",
+        "Gulf of Tonkin",
+        "Operation Rolling Thunder",
+        "Tet Offensive"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What was the capital of South Vietnam during the Vietnam War?",
+      "choices": [
+        "Hanoi",
+        "Saigon",
+        "Da Nang",
+        "Hue"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Who was the North Vietnamese leader whose name is on the former Saigon?",
+      "choices": [
+        "Ho Chi Minh",
+        "Ngo Dinh Diem",
+        "Vo Nguyen Giap",
+        "Pol Pot"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "In what year did Saigon fall, ending the Vietnam War?",
+      "choices": [
+        "1975",
+        "1965",
+        "1968",
+        "1973"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What 1973 agreement intended to end direct U.S. military involvement?",
+      "choices": [
+        "Paris Peace Accords",
+        "Camp David Accords",
+        "Treaty of Versailles",
+        "Geneva Accords of 1954"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What was the communist-led guerrilla force in South Vietnam called?",
+      "choices": [
+        "Pathet Lao",
+        "Viet Cong",
+        "NVA only",
+        "Khmer Rouge"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What U.S. military operation bombed North Vietnam starting in 1965?",
+      "choices": [
+        "Operation Rolling Thunder",
+        "Operation Linebacker only",
+        "Operation Niagara",
+        "Operation Freedom Deal"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What controversial defoliant was used by U.S. forces in Vietnam?",
+      "choices": [
+        "Napalm only",
+        "White phosphorus only",
+        "Agent Orange",
+        "DDT"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What 1968 massacre by U.S. soldiers became a major scandal?",
+      "choices": [
+        "Kent State shootings",
+        "Hue massacre",
+        "My Lai massacre",
+        "Tet Offensive"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "Which U.S. president significantly escalated U.S. troop levels in Vietnam?",
+      "choices": [
+        "Lyndon B. Johnson",
+        "Dwight D. Eisenhower",
+        "John F. Kennedy only",
+        "Richard Nixon"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What 1970 U.S. incursion into Cambodia sparked campus protests?",
+      "choices": [
+        "Paris Peace Accords",
+        "Cambodian Incursion",
+        "Fall of Saigon",
+        "Tet Offensive"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What river was a major strategic boundary during the Vietnam War?",
+      "choices": [
+        "Red River",
+        "Irrawaddy",
+        "Yangtze",
+        "Mekong River"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What was the North Vietnamese army formally called?",
+      "choices": [
+        "Viet Cong",
+        "People's Army of Vietnam",
+        "Khmer Rouge",
+        "ARVN"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "In what year did the U.S. Congress pass the War Powers Resolution after Vietnam?",
+      "choices": [
+        "1973",
+        "1975",
+        "1964",
+        "1968"
+      ],
+      "correct": 0
+    }
+  ]
+}

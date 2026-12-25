@@ -1,0 +1,281 @@
+{
+  "id": "mythology",
+  "name": "Mythology",
+  "questions": [
+    {
+      "id": "myt-001",
+      "q": "In Greek mythology, who is the king of the gods?",
+      "choices": [
+        "Zeus",
+        "Hades",
+        "Poseidon",
+        "Apollo"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "myt-002",
+      "q": "Which Greek god is associated with the sea?",
+      "choices": [
+        "Ares",
+        "Poseidon",
+        "Hermes",
+        "Hephaestus"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "myt-003",
+      "q": "In Norse mythology, who wields the hammer Mjölnir?",
+      "choices": [
+        "Odin",
+        "Loki",
+        "Thor",
+        "Tyr"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "myt-004",
+      "q": "Which creature has the head of a human and the body of a lion?",
+      "choices": [
+        "Minotaur",
+        "Pegasus",
+        "Hydra",
+        "Sphinx"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "myt-005",
+      "q": "In Greek myth, who flew too close to the sun with wax wings?",
+      "choices": [
+        "Icarus",
+        "Daedalus",
+        "Perseus",
+        "Theseus"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "myt-006",
+      "q": "Which Roman god is the equivalent of the Greek Ares?",
+      "choices": [
+        "Mercury",
+        "Mars",
+        "Jupiter",
+        "Saturn"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "myt-007",
+      "q": "In Greek mythology, what is Hades?",
+      "choices": [
+        "A type of ship",
+        "A mountain",
+        "The underworld and its ruler",
+        "A hero’s horse"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "myt-008",
+      "q": "Which Egyptian god has a jackal head?",
+      "choices": [
+        "Ra",
+        "Horus",
+        "Thoth",
+        "Anubis"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "myt-009",
+      "q": "In Norse myth, what is Ragnarök?",
+      "choices": [
+        "A prophesied end of the gods / world age",
+        "A feast hall",
+        "A sword",
+        "A river"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "myt-010",
+      "q": "Which Greek hero completed twelve labors?",
+      "choices": [
+        "Achilles",
+        "Heracles (Hercules)",
+        "Odysseus",
+        "Jason"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "myt-011",
+      "q": "In Greek myth, who is the messenger of the gods?",
+      "choices": [
+        "Hephaestus",
+        "Dionysus",
+        "Hermes",
+        "Pan"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "myt-012",
+      "q": "Which Japanese folklore creature is a shape-shifting fox?",
+      "choices": [
+        "Tengu",
+        "Kappa",
+        "Oni",
+        "Kitsune"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "myt-013",
+      "q": "In Greek mythology, what monster had snakes for hair?",
+      "choices": [
+        "Medusa",
+        "Chimera",
+        "Scylla",
+        "Siren"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "myt-014",
+      "q": "Who is the Roman god of the sea, matching Poseidon?",
+      "choices": [
+        "Pluto",
+        "Neptune",
+        "Mars",
+        "Vulcan"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "myt-015",
+      "q": "In Hindu mythology, who is the destroyer god in the trimurti?",
+      "choices": [
+        "Vishnu",
+        "Brahma",
+        "Shiva",
+        "Ganesha"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "myt-016",
+      "q": "Which Greek myth figure is known for solving the Minotaur’s labyrinth?",
+      "choices": [
+        "Perseus",
+        "Hercules",
+        "Orpheus",
+        "Theseus"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "myt-017",
+      "q": "In Norse mythology, who is the trickster god?",
+      "choices": [
+        "Loki",
+        "Odin",
+        "Baldr",
+        "Heimdallr"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "myt-018",
+      "q": "Which bird is associated with rebirth in Egyptian mythology?",
+      "choices": [
+        "Raven only",
+        "Phoenix (Greek) / Bennu (Egyptian)",
+        "Eagle only",
+        "Owl"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "myt-019",
+      "q": "In Greek myth, who is the god of wine?",
+      "choices": [
+        "Demeter",
+        "Hestia",
+        "Dionysus",
+        "Hera"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "myt-020",
+      "q": "Which Celtic myth cycle features Cú Chulainn?",
+      "choices": [
+        "Matter of Britain",
+        "Kalevala",
+        "Eddas",
+        "Ulster Cycle"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "myt-021",
+      "q": "In Greek mythology, what is ambrosia?",
+      "choices": [
+        "Food of the gods",
+        "A weapon",
+        "A ship",
+        "A mountain pass"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "myt-022",
+      "q": "In Japanese mythology, who created the world with Izanagi?",
+      "choices": [
+        "Amaterasu",
+        "Izanami",
+        "Tsukuyomi",
+        "Susanoo"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "myt-023",
+      "q": "Which Greek hero led the Argonauts?",
+      "choices": [
+        "Achilles",
+        "Ajax",
+        "Jason",
+        "Hector"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "myt-024",
+      "q": "In Greek myth, who turned people to stone with her gaze after Athena’s curse?",
+      "choices": [
+        "Circe",
+        "Calypso",
+        "Ariadne",
+        "Medusa"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "myt-025",
+      "q": "Which Norse world is the home of the gods?",
+      "choices": [
+        "Asgard",
+        "Midgard",
+        "Jotunheim",
+        "Niflheim"
+      ],
+      "correct": 0
+    }
+  ]
+}

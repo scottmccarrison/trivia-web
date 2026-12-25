@@ -1,0 +1,281 @@
+{
+  "id": "math",
+  "name": "Math",
+  "questions": [
+    {
+      "id": "mth-001",
+      "q": "What is 7 × 8?",
+      "choices": [
+        "56",
+        "54",
+        "48",
+        "64"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mth-002",
+      "q": "What is the square root of 81?",
+      "choices": [
+        "8",
+        "9",
+        "7",
+        "11"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mth-003",
+      "q": "How many degrees are in a right angle?",
+      "choices": [
+        "45",
+        "180",
+        "90",
+        "60"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mth-004",
+      "q": "What is 15% of 200?",
+      "choices": [
+        "15",
+        "25",
+        "35",
+        "30"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mth-005",
+      "q": "What is the value of pi to two decimal places?",
+      "choices": [
+        "3.14",
+        "3.41",
+        "2.14",
+        "3.12"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mth-006",
+      "q": "What is 12 + 15?",
+      "choices": [
+        "25",
+        "27",
+        "28",
+        "26"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mth-007",
+      "q": "Which number is prime?",
+      "choices": [
+        "15",
+        "21",
+        "17",
+        "27"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mth-008",
+      "q": "What is 100 ÷ 4?",
+      "choices": [
+        "20",
+        "30",
+        "50",
+        "25"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mth-009",
+      "q": "What is the area of a square with side length 5?",
+      "choices": [
+        "25",
+        "10",
+        "20",
+        "30"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mth-010",
+      "q": "What is 2^5 (2 to the fifth power)?",
+      "choices": [
+        "16",
+        "32",
+        "25",
+        "64"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mth-011",
+      "q": "What is the sum of angles in a triangle?",
+      "choices": [
+        "90 degrees",
+        "360 degrees",
+        "180 degrees",
+        "270 degrees"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mth-012",
+      "q": "What is 9 × 9?",
+      "choices": [
+        "72",
+        "99",
+        "88",
+        "81"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mth-013",
+      "q": "What is the next prime after 7?",
+      "choices": [
+        "11",
+        "9",
+        "10",
+        "13"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mth-014",
+      "q": "What is 0.5 as a fraction?",
+      "choices": [
+        "1/3",
+        "1/2",
+        "2/3",
+        "1/4"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mth-015",
+      "q": "What is the perimeter of a rectangle with length 4 and width 3?",
+      "choices": [
+        "12",
+        "10",
+        "14",
+        "7"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mth-016",
+      "q": "What is 20% of 50?",
+      "choices": [
+        "5",
+        "15",
+        "20",
+        "10"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mth-017",
+      "q": "What is the cube of 3?",
+      "choices": [
+        "27",
+        "9",
+        "18",
+        "36"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mth-018",
+      "q": "How many minutes are in 2.5 hours?",
+      "choices": [
+        "125",
+        "150",
+        "100",
+        "130"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mth-019",
+      "q": "What is the greatest common factor of 12 and 18?",
+      "choices": [
+        "3",
+        "9",
+        "6",
+        "12"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mth-020",
+      "q": "What is 1/4 + 1/4?",
+      "choices": [
+        "1/8",
+        "2/8 only",
+        "1",
+        "1/2"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mth-021",
+      "q": "What is the slope of a horizontal line?",
+      "choices": [
+        "0",
+        "1",
+        "Undefined",
+        "Infinity"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mth-022",
+      "q": "What is 11^2?",
+      "choices": [
+        "111",
+        "121",
+        "132",
+        "101"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mth-023",
+      "q": "What is the median of 3, 5, 7?",
+      "choices": [
+        "3",
+        "7",
+        "5",
+        "4"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mth-024",
+      "q": "What is 1000 - 375?",
+      "choices": [
+        "675",
+        "525",
+        "725",
+        "625"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mth-025",
+      "q": "What is the name of a polygon with 8 sides?",
+      "choices": [
+        "Octagon",
+        "Hexagon",
+        "Decagon",
+        "Pentagon"
+      ],
+      "correct": 0
+    }
+  ]
+}

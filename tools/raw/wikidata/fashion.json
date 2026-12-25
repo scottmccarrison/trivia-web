@@ -1,0 +1,173 @@
+{
+  "id": "fashion",
+  "name": "Fashion",
+  "source": "wikidata",
+  "pulledAt": "2026-12-25T00:59:09.833Z",
+  "questions": [
+    {
+      "id": "",
+      "q": "What French fashion house is famous for the No. 5 perfume?",
+      "choices": [
+        "Gucci",
+        "Dior",
+        "Prada",
+        "Chanel"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What does \"haute couture\" refer to?",
+      "choices": [
+        "Ready-to-wear only",
+        "Sportswear",
+        "High custom-made fashion",
+        "Vintage clothing"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What fabric is produced by silkworms?",
+      "choices": [
+        "Linen",
+        "Wool",
+        "Silk",
+        "Cotton"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What tough cotton twill fabric is used for jeans?",
+      "choices": [
+        "Satin",
+        "Denim",
+        "Velvet",
+        "Chiffon"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "Which Italian city is a major fashion capital alongside Paris and Milan?",
+      "choices": [
+        "Florence",
+        "Turin",
+        "Venice",
+        "Naples"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What magazine is a leading fashion publication founded in the U.S.?",
+      "choices": [
+        "Vogue",
+        "Cosmopolitan",
+        "Harper's Bazaar",
+        "Elle"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What fashion designer founded the brand with the double-G logo?",
+      "choices": [
+        "Gucci",
+        "Prada",
+        "Armani",
+        "Versace"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What British designer is known for punk-inspired fashion and tartan?",
+      "choices": [
+        "Burberry",
+        "Alexander McQueen",
+        "Vivienne Westwood",
+        "Stella McCartney"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What U.S. designer is associated with the purple label and classic American style?",
+      "choices": [
+        "Calvin Klein",
+        "Ralph Lauren",
+        "Tommy Hilfiger",
+        "Marc Jacobs"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What garment is a one-piece typically worn for formal evening events?",
+      "choices": [
+        "Tunic",
+        "Evening gown",
+        "Sundress",
+        "Kimono"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "",
+      "q": "What accessory is worn around the neck and often made of silk?",
+      "choices": [
+        "Scarf",
+        "Cufflink",
+        "Brooch",
+        "Belt"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "",
+      "q": "What Japanese fashion district is famous for street style?",
+      "choices": [
+        "Akihabara",
+        "Shibuya",
+        "Harajuku",
+        "Ginza"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What term describes clothing produced quickly to match trends?",
+      "choices": [
+        "Vintage",
+        "Ready-to-wear",
+        "Fast fashion",
+        "Haute couture"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "",
+      "q": "What natural protein fiber comes from sheep and is used in sweaters?",
+      "choices": [
+        "Cotton",
+        "Silk",
+        "Polyester",
+        "Wool"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "",
+      "q": "What fashion designer founded the house known for the New Look in 1947?",
+      "choices": [
+        "Christian Dior",
+        "Yves Saint Laurent",
+        "Hubert de Givenchy",
+        "Coco Chanel"
+      ],
+      "correct": 0
+    }
+  ]
+}
