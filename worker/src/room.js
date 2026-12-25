@@ -1161,9 +1161,8 @@ export class Room {
     else this.funnel.picks[String(playerId)] = [];
     await this.state.storage.put('funnel', this.funnel);
     this.broadcastFunnelState();
-    if (this.allConnectedFunnelMaxed()) {
-      await this.advanceFunnel(ws, this.funnel.round);
-    }
+    // Do not auto-advance on max: host clicks Next (same as scoreboard),
+    // or the round timer fires. Avoids yanking the table mid-thought.
   }
 
   /**

@@ -207,11 +207,26 @@ export function initFunnel(app) {
       }
     }
 
-    // Host controls.
+    // Host controls: same pattern as scoreboard "Next".
+    // Enabled (blue) only when every connected player has maxed this round.
     if (btnContinue) {
       const show = !!app.state.isHost && !f.done;
       btnContinue.classList.toggle('hidden', !show);
-      btnContinue.textContent = isFinal ? 'Lock in' : 'Continue';
+      const roster = app.state.roster || [];
+      const connected = roster.filter((p) => p && p.connected !== false);
+      const allMaxed =
+        connected.length > 0 &&
+        connected.every((p) => {
+          const picks = f.picks && (f.picks[String(p.id)] || f.picks[p.id]);
+          return Array.isArray(picks) && picks.length >= max;
+        });
+      btnContinue.textContent = 'Next';
+      btnContinue.disabled = !allMaxed;
+      btnContinue.classList.toggle('btn-primary', allMaxed);
+      btnContinue.classList.toggle('btn-ghost', !allMaxed);
+      btnContinue.title = allMaxed
+        ? 'Everyone has picked — go to the next round'
+        : 'Available when every player has used all their picks (or the timer ends)';
     }
     if (btnSkip) {
       btnSkip.classList.toggle('hidden', !(app.state.isHost && !f.done));
