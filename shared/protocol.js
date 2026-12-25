@@ -16,11 +16,9 @@ export const C2S = {
   SET_NICKNAME: 'set_nickname',
   SET_READY: 'set_ready',
   HOST_PICK_CATEGORY: 'host_pick_category',
-  NOMINATE_CATEGORY: 'nominate_category',
-  HOST_START_FINAL_VOTE: 'host_start_final_vote',
-  HOST_LOCK_VOTE: 'host_lock_vote',
-  HOST_START_VOTE: 'host_start_vote',
-  CAST_VOTE: 'cast_vote',
+  FUNNEL_PICK: 'funnel_pick',
+  HOST_FUNNEL_CONTINUE: 'host_funnel_continue',
+  HOST_SKIP_FUNNEL: 'host_skip_funnel',
   HOST_START_GAME: 'host_start_game',
   SUBMIT_ANSWER: 'submit_answer',
   HOST_SKIP_QUESTION: 'host_skip_question',
@@ -40,9 +38,7 @@ export const S2C = {
   PLAYER_JOINED: 'player_joined',
   PLAYER_LEFT: 'player_left',
   PLAYER_UPDATED: 'player_updated',
-  VOTE_STARTED: 'vote_started',
-  VOTE_UPDATE: 'vote_update',
-  NOMINEES: 'nominees',
+  FUNNEL_STATE: 'funnel_state',
   CATEGORY_SELECTED: 'category_selected',
   GAME_STARTED: 'game_started',
   QUESTION: 'question',
@@ -61,8 +57,7 @@ export const S2C = {
 
 export const PHASE = {
   LOBBY: 'lobby',
-  CATEGORY: 'category',
-  VOTING: 'voting',
+  FUNNEL: 'funnel',
   READY: 'ready',
   COUNTDOWN: 'countdown',
   QUESTION: 'question',
@@ -80,7 +75,7 @@ export const TIMING = {
   REVEAL_MS: 2500,
   SCOREBOARD_MS: 2500,
   COUNTDOWN_MS: 3000,
-  VOTE_MS: 30000,
+  FUNNEL_ROUND_MS: 45000,
   DISCONNECT_HOLD_MS: 60000,
   EMPTY_TTL_MS: 60000,
   IDLE_TTL_MS: 10 * 60 * 1000,
@@ -89,6 +84,9 @@ export const TIMING = {
 
 export const MAX_CLIENTS = 10;
 export const QUESTION_COUNT = 10;
+
+/** Max picks per funnel round (index 0 unused; round is 1-based). */
+export const FUNNEL_MAX_PICKS = [0, 3, 2, 1];
 
 /**
  * Known category ids. WS3 provides the JSON packs under
@@ -151,14 +149,12 @@ export const CATEGORY_IDS = [
  * Client → Server payloads (after `{type}`):
  * - hello: `{name?}`
  * - set_nickname: `{name}`
- * - set_ready: `{ready: boolean}`
- * - host_pick_category: `{categoryId}`
- * - nominate_category: `{categoryId}` toggle on/off, max 2 per player (mixed allowed)
- * - host_start_final_vote: `{}` host only; votable set = unique current nominees
- * - host_lock_vote: `{}` host only; end final vote early
- * - host_start_vote: `{categoryIds?}` legacy full-catalog vote
- * - cast_vote: `{categoryId}` one vote per player (recast replaces)
- * - host_start_game: `{}`
+ * - set_ready: `{ready: boolean}` (lobby only)
+ * - host_pick_category: `{categoryId}` debug/override; locks category and skips funnel
+ * - funnel_pick: `{categoryIds: string[]}` replaces this round's picks (max by round)
+ * - host_funnel_continue: `{}` host: force next round / resolve R3
+ * - host_skip_funnel: `{}` host: abort funnel, use `mixed`, start game
+ * - host_start_game: `{}` if category set → start; else enter funnel
  * - submit_answer: `{questionId, choiceIndex}`
  * - host_skip_question: `{}`
  * - host_kick: `{targetId}`
@@ -170,19 +166,17 @@ export const CATEGORY_IDS = [
  * - welcome: `{sessionId, resumeToken, playerId, isHost, color, phase, roster, category?, you: {id, playerId, name, score, streak, ready}, inProgress}` plus phase snapshot fields (see below)
  * - state: phase-specific snapshot (same phase fields as welcome)
  * Phase snapshot fields (welcome/state only; NEVER `correct`/`correctIndex`):
- * - lobby/ready (and every snapshot): `{nominations, myNominations, votable}`
- * - voting: `{categoryIds, tally, endsAt, voteKind, myVote}`
+ * - funnel: `{funnel: FunnelState}` (also sent as standalone `funnel_state`)
  * - countdown: `{endsAt, questionCount}`
  * - question: `{question}` (question payload, no answers)
  * - reveal: no extra fields (resume uses `question` then `question_result` follow-ups)
  * - scoreboard: `{entries}`
  * - game_over: `{finalStandings}`
  * After `welcome`, the server also re-emits live-phase S2C for resume:
- * `question`, then `question_result` (reveal only), `scoreboard`, or `game_over`.
+ * `funnel_state` (funnel), `question`, then `question_result` (reveal only),
+ * `scoreboard`, or `game_over`.
  * - player_joined / player_left / player_updated: `{player: PublicPlayer}`
- * - vote_started: `{categoryIds, endsAt, kind: 'final'|'catalog'}`
- * - vote_update: `{tally: Object<string,number>, endsAt}`
- * - nominees: `{nominations: {categoryId, count}[], myNominations: string[], votable: boolean}`
+ * - funnel_state: `{round: 1|2|3, maxPicks: number, categoryIds: string[], picks: Object<string,string[]>, counts: Object<string,number>, endsAt: number, done: boolean, winner?: string}`
  * - category_selected: `{categoryId, by: 'host'|'vote'}`
  * - game_started: `{categoryId, questionCount: 10}` (shuffle `seed` is server-side only)
  * - question: `{questionId, n, total, q, choices: string[4], endsAt, answeredCount, myChoice: number|null}` (NO correct; myChoice is this player's locked answer 0..3, or null)
@@ -193,5 +187,9 @@ export const CATEGORY_IDS = [
  * - kicked: `{reason}`
  * - error: `{code, message}`
  * - pong: `{}`
+ *
+ * Funnel rounds: R1 all categories (max 3), R2 = R1 shortlist (max 2),
+ * R3 = top clamp(players+1,3,6) by R2 count (max 1). Winner → category_selected
+ * → game_started automatically.
  */
 export const PROTOCOL_DOC = 'see JSDoc block above';

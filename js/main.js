@@ -7,6 +7,7 @@
 
 import { createNet } from './net.js';
 import { initLobby } from './lobby.js';
+import { initFunnel } from './funnel.js';
 import { initCategory } from './category.js';
 import { initGame } from './game.js';
 import { initScoreboard } from './scoreboard.js';
@@ -27,6 +28,7 @@ const OVERLAYS = [
   'home',
   'nickname',
   'lobby',
+  'funnel',
   'category',
   'vote',
   'question',
@@ -170,6 +172,8 @@ const app = {
     roster: [],
     you: { score: 0, streak: 0, ready: false },
     inProgress: false,
+    /** Live 3-round category funnel snapshot (or null). */
+    funnel: null,
     voteTally: {},
     myVote: null,
     voteEndsAt: 0,
@@ -286,6 +290,7 @@ const app = {
 
 // Screen modules (wired after DOM ready)
 const lobby = initLobby(app);
+const funnel = initFunnel(app);
 const category = initCategory(app);
 const game = initGame(app);
 const scoreboard = initScoreboard(app);
@@ -326,14 +331,9 @@ function handleMessage(data) {
         cacheResume(app.state.roomCode, data.resumeToken);
       }
       if (data.category) app.state.selectedCategory = data.category;
-      if (Array.isArray(data.nominations)) app.state.nominations = data.nominations.slice();
-      if (Array.isArray(data.myNominations)) app.state.myNominations = data.myNominations.slice();
-      if (typeof data.votable !== 'undefined') app.state.voteVotable = !!data.votable;
-      if (data.voteKind) app.state.voteKind = data.voteKind;
-      if (data.myVote !== undefined) app.state.myVote = data.myVote;
+      if (data.funnel) app.state.funnel = data.funnel;
 
       // Rebuild UI from any resume snapshot fields, else route by phase.
-      // During reveal, prefer reveal UX — do not race to question/scoreboard (C1/M4).
       if (data.phase === 'reveal') {
         if (data.question) game.setQuestionContext(data.question);
         game.showReveal(data.question_result || data);
@@ -343,6 +343,13 @@ function handleMessage(data) {
         scoreboard.showScoreboard({ entries: data.entries || data.scoreboard });
       } else if (data.finalStandings) {
         scoreboard.showFinal({ finalStandings: data.finalStandings });
+      } else if (data.funnel || data.phase === 'funnel') {
+        // Restore funnel overlay after reconnect / resume.
+        app.state.funnel = data.funnel || app.state.funnel;
+        funnel.load().then(() => {
+          funnel.render();
+          app.showOverlay('funnel');
+        });
       } else {
         routePhase(app.state.phase, data);
       }
@@ -367,20 +374,7 @@ function handleMessage(data) {
       }
       if (typeof data.isHost !== 'undefined') app.state.isHost = !!data.isHost;
       if (data.category) app.state.selectedCategory = data.category;
-      if (data.tally) app.state.voteTally = data.tally;
-      if (data.endsAt) app.state.voteEndsAt = data.endsAt;
-      if (Array.isArray(data.categoryIds)) {
-        app.state.voteCategoryIds = data.categoryIds;
-      }
-      if (Array.isArray(data.nominations)) {
-        app.state.nominations = data.nominations.slice();
-      }
-      if (Array.isArray(data.myNominations)) {
-        app.state.myNominations = data.myNominations.slice();
-      }
-      if (typeof data.votable !== 'undefined') app.state.voteVotable = !!data.votable;
-      if (data.voteKind) app.state.voteKind = data.voteKind;
-      if (data.myVote !== undefined) app.state.myVote = data.myVote;
+      if (data.funnel) app.state.funnel = data.funnel;
       if (data.question) {
         // Full question snapshot on state resume — unless we are in reveal (C1).
         if (data.phase !== 'reveal') game.showQuestion(data.question);
@@ -397,6 +391,12 @@ function handleMessage(data) {
       if (data.phase === 'reveal') {
         // Prefer reveal UX; placeholder if question_result is not present (M4).
         game.showReveal(data.question_result || data);
+      } else if (data.funnel || data.phase === 'funnel') {
+        app.state.funnel = data.funnel || app.state.funnel;
+        funnel.load().then(() => {
+          funnel.render();
+          app.showOverlay('funnel');
+        });
       } else if (!data.question && !sbEntries && !data.finalStandings) {
         routePhase(app.state.phase, data);
       } else if (data.phase === 'countdown' && data.endsAt && !data.question) {
@@ -476,69 +476,36 @@ function handleMessage(data) {
       break;
     }
 
-    case 'vote_started': {
-      app.state.voteTally = {};
-      app.state.myVote = null;
-      app.state.voteKind = data.kind || 'catalog';
-      app.state.voteCategoryIds = Array.isArray(data.categoryIds)
-        ? data.categoryIds.slice()
-        : [];
-      app.state.voteEndsAt = data.endsAt;
-      if (app.state.voteKind === 'final') {
-        // Final vote lives on the lobby screen — do not leave the lobby.
-        app.state.voteVotable = true;
-        lobby.render();
-        if (app.activeOverlay() !== 'lobby') app.showOverlay('lobby');
-      } else {
-        category.startVoteUi(data.endsAt, data.categoryIds);
-        app.showOverlay('vote');
-      }
-      break;
-    }
-
-    case 'vote_update': {
-      if (data.tally) app.state.voteTally = data.tally;
-      if (data.endsAt) app.state.voteEndsAt = data.endsAt;
-      if (app.state.voteKind === 'final') {
-        lobby.renderNominees();
-      } else if (data.endsAt) {
-        category.startVoteUi(data.endsAt, app.state.voteCategoryIds);
-      } else {
-        category.renderVote(app.state.voteCategoryIds);
-      }
-      break;
-    }
-
-    case 'nominees': {
-      if (Array.isArray(data.nominations)) {
-        app.state.nominations = data.nominations.slice();
-      }
-      if (Array.isArray(data.myNominations)) {
-        app.state.myNominations = data.myNominations.slice();
-      }
-      if (typeof data.votable !== 'undefined') {
-        app.state.voteVotable = !!data.votable;
-      }
-      lobby.render();
-      category.refresh();
+    case 'funnel_state': {
+      // Standalone funnel snapshot (also nested on welcome/state as `funnel`).
+      // Drop the type tag; funnel.js reads app.state.funnel fields directly.
+      const snap = { ...data };
+      delete snap.type;
+      app.state.funnel = snap;
+      funnel.load().then(() => {
+        funnel.render();
+        app.showOverlay('funnel');
+      });
       break;
     }
 
     case 'category_selected': {
       app.state.selectedCategory = data.categoryId;
-      app.state.voteVotable = false;
-      app.state.myVote = null;
-      app.state.nominations = [];
-      app.state.myNominations = [];
-      category.refresh();
       app.toast(`Category: ${category.displayName(data.categoryId)}`);
-      // Stay on the lobby (ready-up) — never jump to the vote overlay.
-      if (app.activeOverlay() === 'lobby' || app.activeOverlay() === 'category') {
-        lobby.render();
-        if (app.activeOverlay() === 'category') app.showOverlay('lobby');
-      } else {
-        lobby.render();
+      // Host override during funnel cancels picks → back to ready-up.
+      // R3 winner (by=vote) keeps the winner card until game_started.
+      if (app.activeOverlay() === 'funnel') {
+        if (data.by === 'host') {
+          funnel.stopTick();
+          app.state.funnel = null;
+          app.showOverlay('lobby');
+        } else if (app.state.funnel) {
+          funnel.render();
+        }
+      } else if (app.activeOverlay() === 'category') {
+        app.showOverlay('lobby');
       }
+      lobby.render();
       break;
     }
 
@@ -547,6 +514,13 @@ function handleMessage(data) {
       app.state.questionCount = data.questionCount || 10;
       app.state.seed = data.seed;
       app.state.prevScores = {};
+      // Funnel is done — leave the overlay and stop the round timer.
+      funnel.stopTick();
+      app.state.funnel = null;
+      if (app.activeOverlay() === 'funnel') {
+        // Countdown state arrives next; park on the question shell.
+        app.showOverlay('question');
+      }
       break;
     }
 
@@ -618,7 +592,7 @@ function handleMessage(data) {
 
 /**
  * Map a protocol phase string onto an overlay.
- * Phases: lobby, category, voting, ready, countdown, question, reveal,
+ * Phases: lobby, funnel, category, ready, countdown, question, reveal,
  *         scoreboard, game_over.
  * @param {string} phase
  * @param {any} [data]
@@ -630,28 +604,22 @@ function routePhase(phase, data) {
       lobby.render();
       app.showOverlay('lobby');
       break;
+    case 'funnel':
+      // Prefer a payload funnel; else keep whatever is already in state.
+      if (data?.funnel) app.state.funnel = data.funnel;
+      if (app.state.funnel) {
+        funnel.load().then(() => {
+          funnel.render();
+          app.showOverlay('funnel');
+        });
+      } else {
+        app.showOverlay('lobby');
+      }
+      break;
     case 'category':
       category.refresh();
       app.showOverlay('category');
       break;
-    case 'voting': {
-      // Final nominee votes stay on the lobby DOM (spec: clarity > cleverness).
-      const kind = data?.voteKind || app.state.voteKind || 'catalog';
-      if (kind === 'final') {
-        app.state.voteVotable = true;
-        if (data?.endsAt) app.state.voteEndsAt = data.endsAt;
-        if (Array.isArray(data?.categoryIds)) {
-          app.state.voteCategoryIds = data.categoryIds.slice();
-        }
-        if (data?.myVote !== undefined) app.state.myVote = data.myVote;
-        lobby.render();
-        app.showOverlay('lobby');
-      } else {
-        category.startVoteUi(data?.endsAt || app.state.voteEndsAt, data?.categoryIds);
-        app.showOverlay('vote');
-      }
-      break;
-    }
     case 'countdown':
       // Fall through to question UI; timer will come with the question payload.
       if (data?.question) game.showQuestion(data.question);
@@ -894,10 +862,12 @@ function leaveRoom() {
     app.net = null;
   }
   game.stopTimer();
+  funnel.stopTick();
   if (room) clearResume(room);
   app.state.phase = 'home';
   app.state.isHost = false;
   app.state.roster = [];
+  app.state.funnel = null;
   app.state.myVote = null;
   app.state.nominations = [];
   app.state.myNominations = [];
@@ -918,14 +888,10 @@ function boot() {
   wireHome();
   wireNickname();
   wireChrome();
-  // Shared display-name lookup for lobby nominee rows.
+  // Shared display-name lookup (used by game/scoreboard category labels).
   app.categoryDisplayName = (id) => category.displayName(id);
-  // Categories button (lobby) opens the picker and refreshes nominate state.
-  app.onOpenCategoryPicker = () => {
-    category.refresh();
-    category.renderGrid();
-  };
   category.load();
+  funnel.load();
   app.showOverlay('home');
 }
 
