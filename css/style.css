@@ -932,6 +932,46 @@ input#join-code {
 
 /* ---------- scoreboard / final ---------- */
 
+.sb-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.6em;
+  height: 1.6em;
+  border-radius: 50%;
+  font-weight: 700;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.sb-mark.is-right {
+  background: rgba(46, 204, 113, 0.2);
+  color: #6ddea8;
+  box-shadow: 0 0 0 1px rgba(109, 222, 168, 0.45);
+}
+
+.sb-mark.is-wrong {
+  background: rgba(231, 76, 60, 0.2);
+  color: #ff8a80;
+  box-shadow: 0 0 0 1px rgba(255, 138, 128, 0.45);
+}
+
+.sb-delta {
+  min-width: 2.5em;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.sb-delta.is-right {
+  color: #6ddea8;
+}
+
+.sb-delta.is-wrong {
+  color: #ff8a80;
+  opacity: 0.85;
+}
+
 .sb-answer {
   margin: 0 0 12px;
   padding: 10px 12px;

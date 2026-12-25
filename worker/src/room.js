@@ -442,6 +442,8 @@ export class Room {
       }
       case 'play_again': {
         if (this.phase !== PHASE.GAME_OVER) break;
+        // Host drives replay; guests can also press it and we still reset
+        // for the whole room (same lobby, same seats).
         await this.resetToLobby();
         break;
       }
@@ -863,6 +865,8 @@ export class Room {
         remaining: this.game && this.questions
           ? Math.max(0, this.questions.length - (this.game.questionIndex + 1))
           : 0,
+        results: (this.lastReveal && this.lastReveal.results) || {},
+        pointsDelta: (this.lastReveal && this.lastReveal.pointsDelta) || {},
       });
     }
     if (this.phase === PHASE.GAME_OVER) {
@@ -1394,6 +1398,8 @@ export class Room {
     const bucket = this.answers[q.id] || {};
     const distribution = [0, 0, 0, 0];
     const pointsDelta = {};
+    /** Per-player right/wrong for the scoreboard. Safe after reveal. */
+    const results = {};
 
     for (const p of this.playerList()) {
       const choice = bucket[p.id];
@@ -1401,6 +1407,11 @@ export class Room {
       if (choice == null || choice !== q.correct) {
         pointsDelta[p.id] = 0;
         p.streak = 0;
+        results[p.id] = {
+          correct: false,
+          choiceIndex: choice == null ? null : Number(choice),
+          points: 0,
+        };
       } else {
         // Speed bonus uses remainingMs at submit time.
         const remainingMs = Math.max(0, p.lastAnswerRemainingMs || 0);
@@ -1408,6 +1419,11 @@ export class Room {
         pointsDelta[p.id] = pts;
         p.score += pts;
         p.streak = streakBefore + 1;
+        results[p.id] = {
+          correct: true,
+          choiceIndex: Number(choice),
+          points: pts,
+        };
       }
       if (choice != null && choice >= 0 && choice <= 3) {
         distribution[choice] += 1;
@@ -1421,6 +1437,7 @@ export class Room {
       correctIndex: q.correct,
       distribution,
       pointsDelta,
+      results,
       scoreboard: this.scoreEntries(),
     };
     this.lastReveal = result;
@@ -1441,6 +1458,9 @@ export class Room {
       type: 'scoreboard',
       entries: this.scoreEntries(),
       remaining,
+      // Who was right this question (from last reveal) so the card is obvious.
+      results: (this.lastReveal && this.lastReveal.results) || {},
+      pointsDelta: (this.lastReveal && this.lastReveal.pointsDelta) || {},
     });
     await this.setPhase(PHASE.SCOREBOARD);
     // No auto-advance: host clicks Next question (host_skip_question) so the
@@ -1497,6 +1517,13 @@ export class Room {
     }
     await this.persistPlayers();
     await this.setPhase(PHASE.LOBBY);
+    // Re-welcome every live socket so both seats land in the lobby together
+    // without tearing down connections (play again must not kick anyone).
+    for (const ws of this.state.getWebSockets()) {
+      const m = ws.deserializeAttachment() || {};
+      if (m.playerId == null) continue;
+      this.sendWelcomeWithResume(ws, m.playerId, m.sessionId);
+    }
   }
 
   async kickPlayer(targetId, reason) {

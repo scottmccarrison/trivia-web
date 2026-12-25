@@ -58,6 +58,7 @@ export function initScoreboard(app) {
    * @param {Array} entries
    * @param {object} [opts]
    * @param {boolean} [opts.animate]
+   * @param {object} [opts.results] playerId -> {correct, points, choiceIndex}
    */
   function renderList(container, entries, opts = {}) {
     if (!container) return;
@@ -70,6 +71,7 @@ export function initScoreboard(app) {
 
     container.innerHTML = '';
     const prevScores = app.state.prevScores || {};
+    const results = opts.results || {};
 
     for (const e of rows) {
       const li = document.createElement('li');
@@ -88,6 +90,17 @@ export function initScoreboard(app) {
       name.className = 'sb-name';
       name.textContent = e.name + (String(e.playerId) === String(youId) ? ' (you)' : '');
 
+      const mark = document.createElement('span');
+      mark.className = 'sb-mark';
+      const r = results[String(e.playerId)] || results[e.playerId];
+      if (r) {
+        mark.textContent = r.correct ? '✓' : '✗';
+        mark.classList.add(r.correct ? 'is-right' : 'is-wrong');
+        mark.title = r.correct ? 'Correct' : 'Wrong or no answer';
+      } else {
+        mark.hidden = true;
+      }
+
       const score = document.createElement('span');
       score.className = 'sb-score';
       const prev = Number(prevScores[e.playerId]) || 0;
@@ -98,6 +111,14 @@ export function initScoreboard(app) {
         score.textContent = String(e.score);
       }
 
+      const delta = document.createElement('span');
+      delta.className = 'sb-delta';
+      const pts = r ? Number(r.points) || 0 : 0;
+      if (r) {
+        delta.textContent = pts > 0 ? `+${pts}` : '0';
+        delta.classList.add(pts > 0 ? 'is-right' : 'is-wrong');
+      }
+
       const streak = document.createElement('span');
       streak.className = 'sb-streak';
       streak.textContent = e.streak ? `🔥${e.streak}` : '';
@@ -105,7 +126,9 @@ export function initScoreboard(app) {
       li.appendChild(rank);
       li.appendChild(sw);
       li.appendChild(name);
+      li.appendChild(mark);
       li.appendChild(score);
+      li.appendChild(delta);
       li.appendChild(streak);
       container.appendChild(li);
 
@@ -146,7 +169,7 @@ export function initScoreboard(app) {
     } else if (answerEl) {
       answerEl.hidden = true;
     }
-    renderList(sbList, msg.entries, { animate: true });
+    renderList(sbList, msg.entries, { animate: true, results: msg.results || {} });
 
     const host = isSelfHost();
     const remainingRaw = Number(msg.remaining);
