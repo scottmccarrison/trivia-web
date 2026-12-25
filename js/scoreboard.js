@@ -11,6 +11,7 @@ export function initScoreboard(app) {
   const finalList = document.getElementById('final-list');
   const podium = document.getElementById('podium');
   const btnPlayAgain = document.getElementById('btn-play-again');
+  const btnRematch = document.getElementById('btn-rematch');
 
   /**
    * Sort standings by rank then score desc. Spectators keep null scores
@@ -380,6 +381,10 @@ export function initScoreboard(app) {
     if (btnPlayAgain) {
       btnPlayAgain.classList.toggle('hidden', !app.state.isHost);
     }
+    if (btnRematch) {
+      // Host-only: skip lobby + funnel, same category.
+      btnRematch.classList.toggle('hidden', !app.state.isHost);
+    }
 
     app.showOverlay('final');
   }
@@ -387,6 +392,13 @@ export function initScoreboard(app) {
   if (btnPlayAgain) {
     btnPlayAgain.addEventListener('click', () => {
       app.net.sendPlayAgain();
+    });
+  }
+
+  if (btnRematch) {
+    btnRematch.addEventListener('click', () => {
+      if (!app.net) return;
+      app.net.sendHostRematch();
     });
   }
 

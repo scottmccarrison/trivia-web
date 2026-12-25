@@ -214,12 +214,16 @@ const app = {
     nominations: [],
     myNominations: [],
     selectedCategory: null,
+    questionCount: 10,
     prevScores: {},
     lastResult: null,
     /** Question id we already answered (resume lock) (H3). */
     answeredQuestionId: null,
     /** Choice index for answeredQuestionId, if known (H3). */
     myChoiceIndex: null,
+    /** Locked final-question wager for this player (or null). */
+    myWager: null,
+    wagerMax: 500,
   },
 
   /**
@@ -369,6 +373,14 @@ function handleMessage(data) {
       }
       if (data.category) app.state.selectedCategory = data.category;
       if (data.funnel) app.state.funnel = data.funnel;
+      if (Number.isFinite(Number(data.questionCount))) {
+        app.state.questionCount = Number(data.questionCount);
+      }
+      if (data.phase === 'wager') {
+        showWager(data.wager || {});
+        lobby.render();
+        break;
+      }
 
       // Rebuild UI from any resume snapshot fields, else route by phase.
       // Lobby after play-again must win over stale question/score fields.
@@ -423,6 +435,9 @@ function handleMessage(data) {
       if (typeof data.isHost !== 'undefined') app.state.isHost = !!data.isHost;
       if (data.category) app.state.selectedCategory = data.category;
       if (data.funnel) app.state.funnel = data.funnel;
+      if (Number.isFinite(Number(data.questionCount))) {
+        app.state.questionCount = Number(data.questionCount);
+      }
       if (data.question) {
         // Full question snapshot on state resume — unless we are in reveal (C1).
         if (data.phase !== 'reveal') game.showQuestion(data.question);
@@ -567,16 +582,36 @@ function handleMessage(data) {
 
     case 'game_started': {
       app.state.selectedCategory = data.categoryId;
-      app.state.questionCount = data.questionCount || 10;
+      app.state.questionCount = data.questionCount || app.state.questionCount || 10;
       app.state.seed = data.seed;
       app.state.prevScores = {};
+      app.state.myWager = null;
       // Funnel is done — leave the overlay and stop the round timer.
       funnel.stopTick();
       app.state.funnel = null;
-      if (app.activeOverlay() === 'funnel') {
+      const active = app.activeOverlay();
+      if (active === 'funnel' || active === 'wager' || active === 'final') {
         // Countdown state arrives next; park on the question shell.
         app.showOverlay('question');
       }
+      break;
+    }
+
+    case 'question_count': {
+      if (Number.isFinite(Number(data.n))) {
+        app.state.questionCount = Number(data.n);
+        lobby.refreshControls();
+      }
+      break;
+    }
+
+    case 'wager_state': {
+      showWager(data);
+      break;
+    }
+
+    case 'reaction': {
+      spawnReaction(data);
       break;
     }
 
@@ -722,9 +757,156 @@ function routePhase(phase, data) {
       if (data?.finalStandings) scoreboard.showFinal(data);
       else app.showOverlay('final');
       break;
+    case 'wager':
+      showWager(data?.wager || {});
+      break;
     default:
       app.showOverlay('lobby');
       break;
+  }
+}
+
+/**
+ * Final-question wager overlay.
+ * @param {any} msg wager_state payload
+ */
+function showWager(msg) {
+  const max = Number(msg?.maxWager) || 500;
+  const myWager = msg?.myWager == null ? null : Number(msg.myWager);
+  const locked = Array.isArray(msg?.locked) ? msg.locked : [];
+  const isHost = !!app.state.isHost;
+  const youSpec = !!app.state.isSpectator || !!app.state.you?.isSpectator;
+
+  app.state.wagerMax = max;
+  app.state.myWager = myWager;
+
+  const maxEl = document.getElementById('wager-max');
+  const input = /** @type {HTMLInputElement|null} */ (
+    document.getElementById('wager-input')
+  );
+  const lockBtn = document.getElementById('btn-lock-wager');
+  const nextBtn = document.getElementById('btn-wager-continue');
+  const status = document.getElementById('wager-status');
+  const progress = document.getElementById('wager-progress');
+  const presets = document.querySelectorAll('.wager-preset');
+
+  if (maxEl) maxEl.textContent = `Max: ${max}`;
+  if (input) {
+    input.max = String(max);
+    input.disabled = myWager != null || youSpec;
+    if (myWager == null && input.value === '0') input.value = String(Math.min(250, max));
+  }
+  for (const p of presets) {
+    /** @type {HTMLButtonElement} */ (p).disabled = myWager != null || youSpec;
+    if (p.dataset.w === 'max') {
+      /* max resolves on click */
+    }
+  }
+
+  if (lockBtn) {
+    lockBtn.classList.toggle('hidden', youSpec || myWager != null);
+    lockBtn.disabled = myWager != null || youSpec;
+  }
+  if (nextBtn) {
+    // Host Next: gray until all connected players locked, then blue.
+    nextBtn.classList.toggle('hidden', !isHost);
+    const roster = app.state.roster || [];
+    const players = roster.filter((p) => !p.isSpectator && p.connected !== false);
+    const lockedIds = new Set(locked.map((id) => String(id)));
+    if (myWager != null) lockedIds.add(String(app.state.playerId));
+    const allMaxed =
+      players.length > 0 &&
+      players.every((p) => lockedIds.has(String(p.id)));
+    nextBtn.textContent = 'Next';
+    nextBtn.disabled = !allMaxed;
+    // Same box: only color changes via disabled CSS.
+    nextBtn.classList.add('btn-primary');
+    nextBtn.onclick = () => {
+      if (app.net) app.net.sendHostWagerContinue();
+    };
+  }
+  if (status) {
+    if (youSpec) status.textContent = 'Spectating - no wager';
+    else if (myWager != null) status.textContent = `Wager locked: ${myWager}`;
+    else status.textContent = 'Pick a stake and lock in';
+  }
+  if (progress) {
+    progress.innerHTML = '';
+    for (const p of app.state.roster || []) {
+      if (p.isSpectator) continue;
+      const dot = document.createElement('span');
+      const done =
+        locked.some((id) => String(id) === String(p.id)) ||
+        (myWager != null && String(p.id) === String(app.state.playerId));
+      dot.className = 'progress-dot' + (done ? ' is-done' : '');
+      dot.title = p.name;
+      progress.appendChild(dot);
+    }
+  }
+  app.showOverlay('wager');
+}
+
+/**
+ * Float-up reaction bubble on the active overlay.
+ * @param {{name?: string, emoji: string}} msg
+ */
+function spawnReaction(msg) {
+  const emoji = String(msg?.emoji || '');
+  if (!emoji) return;
+  const overlay = document.querySelector('.overlay:not([hidden]) .card, .overlay:not([hidden]) .game-panel');
+  if (!overlay) return;
+  const host = /** @type {HTMLElement} */ (overlay);
+  if (getComputedStyle(host).position === 'static') host.style.position = 'relative';
+
+  const span = document.createElement('span');
+  span.className = 'react-float';
+  span.textContent = emoji;
+  if (msg?.name) span.title = msg.name;
+  span.style.left = `${20 + Math.random() * 60}%`;
+  span.style.bottom = '12%';
+  host.appendChild(span);
+  // Cap live bubbles.
+  const live = host.querySelectorAll('.react-float');
+  if (live.length > 12) live[0].remove();
+  setTimeout(() => span.remove(), 1600);
+}
+
+function wireReactionBars() {
+  document.querySelectorAll('[data-react-bar]').forEach((bar) => {
+    bar.addEventListener('click', (ev) => {
+      const t = /** @type {HTMLElement} */ (ev.target);
+      const btn = t.closest('.react-btn');
+      if (!btn) return;
+      const emoji = btn.getAttribute('data-emoji');
+      if (!emoji || !app.net) return;
+      app.net.sendReaction(emoji);
+    });
+  });
+}
+
+function wireWagerControls() {
+  const input = /** @type {HTMLInputElement|null} */ (
+    document.getElementById('wager-input')
+  );
+  const lockBtn = document.getElementById('btn-lock-wager');
+  const presets = document.querySelectorAll('.wager-preset');
+
+  for (const p of presets) {
+    p.addEventListener('click', () => {
+      if (!input || input.disabled) return;
+      const w = p.getAttribute('data-w');
+      if (w === 'max') input.value = String(app.state.wagerMax || 500);
+      else input.value = String(w || 0);
+    });
+  }
+
+  if (lockBtn) {
+    lockBtn.addEventListener('click', () => {
+      if (!app.net || app.state.myWager != null) return;
+      const amount = Math.max(0, Math.floor(Number(input?.value) || 0));
+      const max = app.state.wagerMax || 500;
+      app.net.sendSubmitWager(Math.min(amount, max));
+    });
   }
 }
 
@@ -1008,6 +1190,8 @@ function boot() {
   wireHome();
   wireNickname();
   wireChrome();
+  wireReactionBars();
+  wireWagerControls();
   // Shared display-name lookup (used by game/scoreboard category labels).
   app.categoryDisplayName = (id) => category.displayName(id);
   category.load();

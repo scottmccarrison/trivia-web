@@ -73,6 +73,22 @@
         <button id="btn-copy-link" type="button" class="btn btn-ghost">Copy link</button>
       </div>
       <div id="lobby-roster" class="roster" aria-live="polite"></div>
+      <div class="qcount-row" id="qcount-row">
+        <span class="qcount-label">Questions</span>
+        <div class="qcount-options" role="group" aria-label="Questions per game">
+          <button type="button" class="qcount-btn" data-n="5">5</button>
+          <button type="button" class="qcount-btn is-on" data-n="10">10</button>
+          <button type="button" class="qcount-btn" data-n="15">15</button>
+        </div>
+        <span id="qcount-note" class="qcount-note">10 questions</span>
+      </div>
+      <div class="react-bar" data-react-bar aria-label="Reactions">
+        <button type="button" class="react-btn" data-emoji="👍">👍</button>
+        <button type="button" class="react-btn" data-emoji="😂">😂</button>
+        <button type="button" class="react-btn" data-emoji="🔥">🔥</button>
+        <button type="button" class="react-btn" data-emoji="😮">😮</button>
+        <button type="button" class="react-btn" data-emoji="🎉">🎉</button>
+      </div>
       <div class="actions">
         <button id="btn-ready" type="button" class="btn btn-primary">Ready</button>
         <button id="btn-start-game" type="button" class="btn btn-accent hidden" disabled>Start</button>
@@ -153,6 +169,28 @@
     </div>
   </div>
 
+  <div id="overlay-wager" class="overlay" role="dialog" aria-modal="true" aria-labelledby="wager-title" hidden>
+    <div class="card">
+      <h2 id="wager-title" class="title">Final question wager</h2>
+      <p class="subtitle">Stake up to your max. Right adds it. Wrong takes it away.</p>
+      <p id="wager-max" class="status">Max: 500</p>
+      <label class="sr-only" for="wager-input">Wager amount</label>
+      <input id="wager-input" class="wager-input" type="number" min="0" step="50" value="0" inputmode="numeric" />
+      <div class="wager-presets">
+        <button type="button" class="btn btn-ghost btn-sm wager-preset" data-w="0">0</button>
+        <button type="button" class="btn btn-ghost btn-sm wager-preset" data-w="100">100</button>
+        <button type="button" class="btn btn-ghost btn-sm wager-preset" data-w="250">250</button>
+        <button type="button" class="btn btn-ghost btn-sm wager-preset" data-w="max">Max</button>
+      </div>
+      <div id="wager-progress" class="funnel-progress" aria-label="wager lock status"></div>
+      <div class="actions">
+        <button id="btn-lock-wager" type="button" class="btn btn-primary">Lock in</button>
+        <button id="btn-wager-continue" type="button" class="btn btn-primary hidden" disabled>Next</button>
+      </div>
+      <p id="wager-status" class="status" aria-live="polite"></p>
+    </div>
+  </div>
+
   <div id="overlay-scoreboard" class="overlay" role="dialog" aria-modal="true" aria-labelledby="sb-title" hidden>
     <div class="card">
       <h2 id="sb-title" class="title">Scoreboard</h2>
@@ -162,6 +200,13 @@
         <p id="sb-correct" class="sb-correct"></p>
       </div>
       <ol id="sb-list" class="sb-list" aria-live="polite"></ol>
+      <div class="react-bar" data-react-bar aria-label="Reactions">
+        <button type="button" class="react-btn" data-emoji="👍">👍</button>
+        <button type="button" class="react-btn" data-emoji="😂">😂</button>
+        <button type="button" class="react-btn" data-emoji="🔥">🔥</button>
+        <button type="button" class="react-btn" data-emoji="😮">😮</button>
+        <button type="button" class="react-btn" data-emoji="🎉">🎉</button>
+      </div>
       <p id="sb-waiting" class="status hidden">Waiting for the host…</p>
       <div class="actions">
         <button id="btn-next-question" type="button" class="btn btn-primary hidden">Next question</button>
@@ -180,6 +225,7 @@
       </div>
       <div class="actions">
         <button id="btn-play-again" type="button" class="btn btn-primary hidden">Play again</button>
+        <button id="btn-rematch" type="button" class="btn btn-accent hidden">Rematch</button>
         <button id="btn-leave-final" type="button" class="btn btn-ghost">Leave</button>
       </div>
     </div>

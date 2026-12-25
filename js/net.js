@@ -414,6 +414,31 @@ export function createNet(opts) {
       return sendRaw({ type: 'play_again' });
     },
 
+    /** {n: 5|10|15} */
+    sendSetQuestionCount(n) {
+      return sendRaw({ type: 'set_question_count', n: Number(n) });
+    },
+
+    /** {amount} lock final-question wager */
+    sendSubmitWager(amount) {
+      return sendRaw({ type: 'submit_wager', amount: Number(amount) });
+    },
+
+    /** {} host: force start of final question after wagers */
+    sendHostWagerContinue() {
+      return sendRaw({ type: 'host_wager_continue' });
+    },
+
+    /** {} host: new game, same category, skip lobby/funnel */
+    sendHostRematch() {
+      return sendRaw({ type: 'host_rematch' });
+    },
+
+    /** {emoji} */
+    sendReaction(emoji) {
+      return sendRaw({ type: 'reaction', emoji });
+    },
+
     /** {} */
     sendPing() {
       return sendRaw({ type: 'ping' });
