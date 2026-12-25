@@ -435,14 +435,14 @@ export class Room {
       }
       case 'host_funnel_continue': {
         if (player.id !== this.hostId) break;
-        if (!this.throttleHost(player)) break;
+        if (!this.throttleHost(player, 'funnel_continue')) break;
         if (this.phase !== PHASE.FUNNEL || !this.funnel) break;
         await this.advanceFunnel(ws, this.funnel.round);
         break;
       }
       case 'host_skip_funnel': {
         if (player.id !== this.hostId) break;
-        if (!this.throttleHost(player)) break;
+        if (!this.throttleHost(player, 'skip_funnel')) break;
         if (this.phase !== PHASE.FUNNEL) break;
         // Skip to mixed and start immediately (debug / "just play").
         await this.clearFunnel();
@@ -452,7 +452,7 @@ export class Room {
       }
       case 'host_start_game': {
         if (player.id !== this.hostId) break;
-        if (!this.throttleHost(player)) break;
+        if (!this.throttleHost(player, 'start_game')) break;
         if (this.phase !== PHASE.READY && this.phase !== PHASE.LOBBY) break;
         // Category already locked (host override / resume): start now.
         // Otherwise enter the 3-round category funnel.
@@ -469,7 +469,7 @@ export class Room {
       }
       case 'host_skip_question': {
         if (player.id !== this.hostId) break;
-        if (!this.throttleHost(player)) break;
+        if (!this.throttleHost(player, 'skip_question')) break;
         if (this.phase === PHASE.QUESTION) {
           await this.enterReveal();
         } else if (this.phase === PHASE.REVEAL) {
@@ -481,7 +481,7 @@ export class Room {
       }
       case 'host_kick': {
         if (player.id !== this.hostId) break;
-        if (!this.throttleHost(player)) break;
+        if (!this.throttleHost(player, 'kick')) break;
         const targetId = Number(data.targetId);
         if (!Number.isInteger(targetId) || targetId === player.id) break;
         await this.kickPlayer(targetId, 'host');
@@ -505,7 +505,7 @@ export class Room {
         if (this.phase !== PHASE.GAME_OVER) break;
         // Host drives replay so a guest spam cannot reset the room.
         if (player.id !== this.hostId) break;
-        if (!this.throttleHost(player)) break;
+        if (!this.throttleHost(player, 'play_again')) break;
         await this.resetToLobby();
         break;
       }
@@ -565,7 +565,7 @@ export class Room {
       }
     }
 
-    // 60s slot hold, then purge.
+    // DISCONNECT_HOLD_MS slot hold, then purge.
     await this.scheduleTimer(
       Date.now() + TIMING.DISCONNECT_HOLD_MS,
       'purge_player',
@@ -1097,12 +1097,20 @@ export class Room {
    * @param {any} data
    */
   /**
-   * 250ms debounce for host control messages (start/skip/continue/play again).
-   * @param {{id:number, lastHostAt?:number}} player
+   * Per-action debounce for host controls (start/skip/continue/play again).
+   * Different actions are independent so Continue → Lock is not eaten.
+   * @param {{id:number, lastHostAt?:number, lastHostAction?:string}} player
+   * @param {string} action
    */
-  throttleHost(player) {
+  throttleHost(player, action) {
     const now = Date.now();
-    if (now - (player.lastHostAt || 0) < TIMING.HOST_ACTION_RATE_LIMIT_MS) return false;
+    if (
+      player.lastHostAction === action &&
+      now - (player.lastHostAt || 0) < TIMING.HOST_ACTION_RATE_LIMIT_MS
+    ) {
+      return false;
+    }
+    player.lastHostAction = action;
     player.lastHostAt = now;
     return true;
   }
