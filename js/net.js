@@ -46,6 +46,7 @@ export function createNet(opts) {
   let reconnectAttempts = 0;
   let reconnectTimer = null;
   let pingTimer = null;
+  let pongTimer = null;
   let roomCode = String(opts.roomCode || '').toUpperCase();
   let name = opts.name || '';
   let resumeToken = opts.resumeToken || '';
@@ -95,6 +96,31 @@ export function createNet(opts) {
       clearInterval(pingTimer);
       pingTimer = null;
     }
+    if (pongTimer) {
+      clearTimeout(pongTimer);
+      pongTimer = null;
+    }
+  }
+
+  /**
+   * Force-drop a half-dead socket and schedule reconnect (heartbeat miss).
+   */
+  function recycleDeadSocket() {
+    if (closedByUser) return;
+    try {
+      if (ws) ws.close();
+    } catch {
+      /* ignore */
+    }
+    scheduleReconnect();
+  }
+
+  function armPongTimeout() {
+    if (pongTimer) clearTimeout(pongTimer);
+    pongTimer = setTimeout(() => {
+      pongTimer = null;
+      recycleDeadSocket();
+    }, 10000);
   }
 
   function attach() {
@@ -111,10 +137,11 @@ export function createNet(opts) {
       reconnectAttempts = 0;
       // Identify ourselves; server replies with `welcome`.
       sendRaw({ type: 'hello', name: name || undefined });
-      // Keep-alive; server replies with `pong`.
+      // Keep-alive every 15s; if pong misses once, recycle the socket.
       pingTimer = setInterval(() => {
-        sendRaw({ type: 'ping' });
-      }, 25000);
+        if (!sendRaw({ type: 'ping' })) return;
+        armPongTimeout();
+      }, 15000);
       opts.onOpen && opts.onOpen();
       emit('open', {});
     });
@@ -134,6 +161,10 @@ export function createNet(opts) {
         if (typeof data.resumeToken === 'string' && data.resumeToken) {
           resumeToken = data.resumeToken;
         }
+      }
+      if (data.type === 'pong' && pongTimer) {
+        clearTimeout(pongTimer);
+        pongTimer = null;
       }
 
       // 404-class room errors before welcome: stop, do not reconnect (H2).
@@ -207,11 +238,37 @@ export function createNet(opts) {
       return;
     }
     reconnectAttempts += 1;
-    const delay = Math.min(10000, 400 * Math.pow(1.6, reconnectAttempts));
+    // Fast while a live session is at stake (cap 3s, not 10s).
+    const delay = Math.min(3000, 400 * Math.pow(1.5, reconnectAttempts));
     reconnectTimer = setTimeout(() => {
       reconnectTimer = null;
       attach();
     }, delay);
+  }
+
+  /**
+   * Immediately reconnect when the tab becomes visible or the network
+   * comes back (phone lock/unlock, Wi-Fi roam).
+   */
+  function onWake() {
+    if (closedByUser) return;
+    if (ws && ws.readyState === WebSocket.OPEN) return;
+    if (reconnectTimer) {
+      clearTimeout(reconnectTimer);
+      reconnectTimer = null;
+    }
+    reconnectAttempts = 0;
+    attach();
+  }
+
+  if (typeof document !== 'undefined') {
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible') onWake();
+    });
+  }
+  if (typeof window !== 'undefined') {
+    window.addEventListener('online', onWake);
+    window.addEventListener('focus', onWake);
   }
 
   attach();

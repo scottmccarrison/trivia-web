@@ -6,7 +6,7 @@
  * R3: top X from R2 counts, exactly 1 (radio). Winner starts the game.
  */
 
-import { loadCategories, categoryName } from './packs.js';
+import { loadCategories, loadTopics, categoryName } from './packs.js';
 
 /**
  * @param {object} app shared app context from main.js
@@ -21,14 +21,17 @@ export function initFunnel(app) {
   const btnContinue = document.getElementById('btn-funnel-continue');
   const btnSkip = document.getElementById('btn-funnel-skip');
 
-  /** @type {{id:string,name:string,questionCount:number}[]} */
+  /** @type {{id:string,name:string,questionCount:number,topic?:string}[]} */
   let categories = [];
+  /** @type {{id:string,name:string,packs:string[]}[]} */
+  let topics = [];
   /** Countdown interval for the round timer label. */
   let tickTimer = null;
 
-  /** Load category pack metadata (names/counts). */
+  /** Load category pack metadata (names/counts/topics). */
   async function load() {
     categories = await loadCategories();
+    topics = await loadTopics();
   }
 
   /**
@@ -124,7 +127,11 @@ export function initFunnel(app) {
     const counts = f.counts || {};
     const isFinal = round === 3;
 
-    for (const id of ids) {
+    /**
+     * @param {string} id
+     * @returns {HTMLButtonElement}
+     */
+    const makeCard = (id) => {
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'cat-card funnel-card' + (isFinal ? ' is-radio' : '');
@@ -149,7 +156,50 @@ export function initFunnel(app) {
       btn.appendChild(name);
       btn.appendChild(meta);
       btn.addEventListener('click', () => togglePick(id));
-      gridEl.appendChild(btn);
+      return btn;
+    };
+
+    // R3 is a short finalist list — keep it flat and easy to tap.
+    if (isFinal) {
+      for (const id of ids) gridEl.appendChild(makeCard(id));
+    } else {
+      // Group R1/R2 by topic so 80+ packs stay scannable.
+      const topicName = new Map(topics.map((t) => [t.id, t.name]));
+      const topicOrder = topics.map((t) => t.id);
+      const packTopic = new Map();
+      for (const t of topics) {
+        for (const pid of t.packs) packTopic.set(pid, t.id);
+      }
+      for (const c of categories) {
+        if (c.topic && !packTopic.has(c.id)) packTopic.set(c.id, c.topic);
+      }
+
+      /** @type {Map<string, string[]>} */
+      const groups = new Map();
+      for (const id of ids) {
+        const tid = packTopic.get(id) || 'other';
+        if (!groups.has(tid)) groups.set(tid, []);
+        groups.get(tid).push(id);
+      }
+
+      const orderedTopics = [
+        ...topicOrder.filter((t) => groups.has(t)),
+        ...[...groups.keys()].filter((t) => !topicOrder.includes(t) && t !== 'other'),
+        ...(groups.has('other') ? ['other'] : []),
+      ];
+
+      for (const tid of orderedTopics) {
+        const list = groups.get(tid) || [];
+        if (!list.length) continue;
+        const h = document.createElement('h3');
+        h.className = 'funnel-topic';
+        h.textContent = topicName.get(tid) || (tid === 'other' ? 'More' : tid);
+        gridEl.appendChild(h);
+        const wrap = document.createElement('div');
+        wrap.className = 'funnel-topic-grid';
+        for (const id of list) wrap.appendChild(makeCard(id));
+        gridEl.appendChild(wrap);
+      }
     }
 
     // Host controls.
