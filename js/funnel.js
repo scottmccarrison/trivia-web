@@ -174,6 +174,8 @@ export function initFunnel(app) {
   }
 
   function collapseAllTopics() {
+    collapsed.add('favorites');
+    collapsed.add('recent');
     for (const t of topics) collapsed.add(t.id);
     collapsed.add('other');
     saveIds(COLLAPSED_KEY, collapsed);
@@ -412,25 +414,24 @@ export function initFunnel(app) {
       const favIds = ids.filter((id) => favSet.has(id));
       const restIds = ids.filter((id) => !favSet.has(id));
 
-      if (favIds.length) {
-        const section = document.createElement('div');
-        section.className = 'funnel-topic-section funnel-favorites-section';
-        const h = document.createElement('h3');
-        h.className = 'funnel-topic funnel-topic-favorites';
-        h.textContent = '★ Favorites';
-        section.appendChild(h);
-        appendCards(section, favIds);
-        gridEl.appendChild(section);
-      }
-
-      const recentIds = recents.filter((id) => restIds.includes(id) || favIds.includes(id));
-      if (recentIds.length) {
-        const tid = 'recent';
+      /**
+       * Collapsible strip/section header (Favorites, Recent, topics).
+       * @param {string} tid
+       * @param {string} label
+       * @param {string[]} list
+       * @param {string} [extraClass]
+       * @param {boolean} [allowHide] topic hide (x) button
+       */
+      const appendCollapsible = (tid, label, list, extraClass = '', allowHide = false) => {
+        if (!list.length) return;
+        if (allowHide && hidden.has(tid)) return;
         const isCollapsed = collapsed.has(tid);
         const section = document.createElement('div');
         section.className =
-          'funnel-topic-section funnel-favorites-section' +
+          'funnel-topic-section' +
+          (extraClass ? ` ${extraClass}` : '') +
           (isCollapsed ? ' is-collapsed' : '');
+        section.dataset.topicId = tid;
 
         const head = document.createElement('div');
         head.className = 'funnel-topic-head';
@@ -438,21 +439,40 @@ export function initFunnel(app) {
         chev.type = 'button';
         chev.className = 'funnel-topic-chev' + (isCollapsed ? ' is-collapsed' : '');
         chev.setAttribute('aria-expanded', isCollapsed ? 'false' : 'true');
-        chev.setAttribute('aria-label', isCollapsed ? 'Expand Recent' : 'Collapse Recent');
+        chev.setAttribute('aria-label', isCollapsed ? `Expand ${label}` : `Collapse ${label}`);
         chev.textContent = isCollapsed ? '▸' : '▾';
         chev.addEventListener('click', () => toggleCollapsed(tid));
 
         const h = document.createElement('h3');
-        h.className = 'funnel-topic funnel-topic-favorites';
-        h.textContent = 'Recent';
+        h.className =
+          'funnel-topic' +
+          (extraClass.includes('favorites') ? ' funnel-topic-favorites' : '');
+        h.textContent = label;
         h.addEventListener('click', () => toggleCollapsed(tid));
 
         head.appendChild(chev);
         head.appendChild(h);
+        if (allowHide) {
+          const hide = document.createElement('button');
+          hide.type = 'button';
+          hide.className = 'funnel-topic-hide';
+          hide.title = 'Hide this topic (this device)';
+          hide.setAttribute('aria-label', `Hide ${label}`);
+          hide.textContent = '×';
+          hide.addEventListener('click', (e) => {
+            e.stopPropagation();
+            hideTopic(tid);
+          });
+          head.appendChild(hide);
+        }
         section.appendChild(head);
-        if (!isCollapsed) appendCards(section, recentIds);
+        if (!isCollapsed) appendCards(section, list);
         gridEl.appendChild(section);
-      }
+      };
+
+      appendCollapsible('favorites', '★ Favorites', favIds, 'funnel-favorites-section');
+      const recentIds = recents.filter((id) => restIds.includes(id) || favIds.includes(id));
+      appendCollapsible('recent', 'Recent', recentIds, 'funnel-favorites-section');
 
       const topicName = new Map(topics.map((t) => [t.id, t.name]));
       const topicOrder = topics.map((t) => t.id);
@@ -478,58 +498,11 @@ export function initFunnel(app) {
         ...(groups.has('other') ? ['other'] : []),
       ];
 
-      /**
-       * Collapsible topic header + body. Hidden topics are omitted entirely.
-       * @param {string} tid
-       * @param {string[]} list
-       */
-      const appendTopicSection = (tid, list) => {
-        if (hidden.has(tid)) return;
-        const section = document.createElement('div');
-        section.className =
-          'funnel-topic-section' +
-          (collapsed.has(tid) ? ' is-collapsed' : '');
-        section.dataset.topicId = tid;
-
-        const head = document.createElement('div');
-        head.className = 'funnel-topic-head';
-
-        const chev = document.createElement('button');
-        chev.type = 'button';
-        chev.className = 'funnel-topic-chev' + (collapsed.has(tid) ? ' is-collapsed' : '');
-        chev.setAttribute('aria-expanded', collapsed.has(tid) ? 'false' : 'true');
-        chev.setAttribute('aria-label', collapsed.has(tid) ? `Expand ${tid}` : `Collapse ${tid}`);
-        chev.textContent = collapsed.has(tid) ? '▸' : '▾';
-        chev.addEventListener('click', () => toggleCollapsed(tid));
-
-        const h = document.createElement('h3');
-        h.className = 'funnel-topic';
-        h.textContent = topicName.get(tid) || (tid === 'other' ? 'More' : tid);
-        h.addEventListener('click', () => toggleCollapsed(tid));
-
-        const hide = document.createElement('button');
-        hide.type = 'button';
-        hide.className = 'funnel-topic-hide';
-        hide.title = 'Hide this topic (this device)';
-        hide.setAttribute('aria-label', `Hide ${h.textContent}`);
-        hide.textContent = '×';
-        hide.addEventListener('click', (e) => {
-          e.stopPropagation();
-          hideTopic(tid);
-        });
-
-        head.appendChild(chev);
-        head.appendChild(h);
-        head.appendChild(hide);
-        section.appendChild(head);
-        if (!collapsed.has(tid)) appendCards(section, list);
-        gridEl.appendChild(section);
-      };
-
       for (const tid of orderedTopics) {
         const list = groups.get(tid) || [];
         if (!list.length) continue;
-        appendTopicSection(tid, list);
+        const label = topicName.get(tid) || (tid === 'other' ? 'More' : tid);
+        appendCollapsible(tid, label, list, '', true);
       }
     }
 
