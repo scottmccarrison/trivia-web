@@ -688,6 +688,26 @@ function routePhase(phase, data) {
 // ---------------------------------------------------------------------------
 
 /**
+ * Sticky chrome connection badge.
+ * @param {'live'|'reconnect'|'offline'|null} state
+ */
+function setConnBadge(state) {
+  const el = document.getElementById('conn-badge');
+  if (!el) return;
+  if (!state) {
+    el.hidden = true;
+    return;
+  }
+  el.hidden = false;
+  el.dataset.state = state;
+  el.textContent =
+    state === 'live' ? 'Live' : state === 'reconnect' ? 'Reconnecting…' : 'Offline';
+  el.classList.toggle('is-live', state === 'live');
+  el.classList.toggle('is-reconnect', state === 'reconnect');
+  el.classList.toggle('is-offline', state === 'offline');
+}
+
+/**
  * Open the WebSocket for an existing room code.
  * @param {string} room
  * @param {string} [name]
@@ -701,11 +721,13 @@ function startConnection(room, name) {
     resumeToken: resumeToken || undefined,
     onMessage: handleMessage,
     onOpen: () => {
+      setConnBadge('live');
       const status = document.getElementById('home-status');
       if (status) status.textContent = '';
     },
     onClose: () => {
       if (app.state.roomCode) {
+        setConnBadge('reconnect');
         app.toast('Reconnecting…');
       }
     },
@@ -714,6 +736,7 @@ function startConnection(room, name) {
     },
     onFatal: (message) => {
       // Bad/unknown room or reconnect gave up (H2): back to home/join.
+      setConnBadge(null);
       app.state.roomCode = '';
       if (app.net) {
         app.net.close();
@@ -874,6 +897,7 @@ function leaveRoom() {
   const room = app.state.roomCode;
   // Clear roomCode first so onClose does not toast "Reconnecting…".
   app.state.roomCode = '';
+  setConnBadge(null);
   if (app.net) {
     app.net.close();
     app.net = null;
