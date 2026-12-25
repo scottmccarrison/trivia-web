@@ -33,6 +33,7 @@ const OVERLAYS = [
   'vote',
   'question',
   'reveal',
+  'wager',
   'scoreboard',
   'final',
 ];
