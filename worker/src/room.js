@@ -390,6 +390,18 @@ export class Room {
         break;
       }
       case 'set_nickname': {
+        // Editable in lobby/ready/funnel until the first question starts.
+        const locked =
+          this.inProgress &&
+          (this.phase === PHASE.COUNTDOWN ||
+            this.phase === PHASE.QUESTION ||
+            this.phase === PHASE.REVEAL ||
+            this.phase === PHASE.SCOREBOARD ||
+            this.phase === PHASE.GAME_OVER);
+        if (locked) {
+          this.sendErr(ws, 'name_locked', 'name is locked during the round');
+          break;
+        }
         const name = sanitizeNickname(data.name, player.name);
         player.name = name;
         await this.persistPlayers();
