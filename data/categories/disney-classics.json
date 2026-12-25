@@ -276,6 +276,171 @@
         "Laundry"
       ],
       "correct": 0
+    },
+    {
+      "id": "dsn-026",
+      "q": "In Aladdin, what does Aladdin find that holds the Genie?",
+      "choices": [
+        "A wand",
+        "A magic lamp",
+        "A book",
+        "A hat"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dsn-027",
+      "q": "In The Lion King, what does Mufasa tell Simba about the stars?",
+      "choices": [
+        "They are fireflies",
+        "They are maps",
+        "Past kings look down on us",
+        "They are snacks"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dsn-028",
+      "q": "In Moana, what is the name of the ocean helper who chooses her?",
+      "choices": [
+        "A dragon",
+        "A giant",
+        "A wizard",
+        "The ocean"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dsn-029",
+      "q": "In Mulan, what is the name of the lucky cricket?",
+      "choices": [
+        "Cri-Kee",
+        "Jiminy",
+        "Heimlich",
+        "Pascal"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dsn-030",
+      "q": "In The Little Mermaid, what is Ursula's garden of?",
+      "choices": [
+        "Roses",
+        "Lost souls / polyps",
+        "Shells",
+        "Apples"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dsn-031",
+      "q": "In Tangled, what flower heals the queen?",
+      "choices": [
+        "A rose",
+        "A sunflower",
+        "A magic golden flower",
+        "A tulip"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dsn-032",
+      "q": "In Cinderella, what animals help make her dress?",
+      "choices": [
+        "Cats",
+        "Fish",
+        "Horses",
+        "Mice and birds"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dsn-033",
+      "q": "In Aladdin, what is Jasmine's pet tiger's name?",
+      "choices": [
+        "Rajah",
+        "Shere Khan",
+        "Tigger",
+        "Simba"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dsn-034",
+      "q": "In Beauty and the Beast, what is the Beast's enchanted castle full of?",
+      "choices": [
+        "Ghosts",
+        "Living objects",
+        "Aliens",
+        "Dinosaurs"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dsn-035",
+      "q": "In The Princess and the Frog, what is Tiana's dream?",
+      "choices": [
+        "To fly",
+        "To sing opera",
+        "To open her own restaurant",
+        "To race cars"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dsn-036",
+      "q": "In Pocahontas, what is the willow tree spirit's vibe?",
+      "choices": [
+        "A robot",
+        "A shark",
+        "A train",
+        "Wise grandmother tree energy"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dsn-037",
+      "q": "In Hercules, who trains Hercules to be a hero?",
+      "choices": [
+        "Philoctetes (Phil)",
+        "Zeus",
+        "Hades",
+        "Ares"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dsn-038",
+      "q": "In Hercules, who is the villain god of the underworld?",
+      "choices": [
+        "Zeus",
+        "Hades",
+        "Poseidon",
+        "Apollo"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dsn-039",
+      "q": "In Tangled, who is the horse who helps Flynn?",
+      "choices": [
+        "Bullseye",
+        "Sven",
+        "Maximus",
+        "Spirit"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dsn-040",
+      "q": "In Mulan, what is Mulan's horse's name?",
+      "choices": [
+        "Tornado",
+        "Comet",
+        "Buck",
+        "Khan"
+      ],
+      "correct": 3
     }
   ]
 }

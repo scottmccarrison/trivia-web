@@ -1,0 +1,281 @@
+{
+  "id": "studio-ghibli",
+  "name": "Studio Ghibli",
+  "questions": [
+    {
+      "id": "ghb-001",
+      "q": "Who is the famous director behind many Ghibli films?",
+      "choices": [
+        "Hayao Miyazaki",
+        "Steven Spielberg",
+        "Walt Disney",
+        "Chris Columbus"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ghb-002",
+      "q": "What is the giant friendly forest spirit in My Neighbor Totoro?",
+      "choices": [
+        "Ponyo",
+        "Totoro",
+        "Howl",
+        "Calcifer"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ghb-003",
+      "q": "What kind of creature is Totoro?",
+      "choices": [
+        "A dragon",
+        "A cat bus only",
+        "A forest spirit",
+        "A wizard"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ghb-004",
+      "q": "In Spirited Away, what is Chihiro's job in the spirit world?",
+      "choices": [
+        "Baking bread",
+        "Flying a plane",
+        "Farming",
+        "Working in a bathhouse"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ghb-005",
+      "q": "In Spirited Away, what is Haku?",
+      "choices": [
+        "A boy / river spirit friend",
+        "A villain chef",
+        "A train",
+        "A horse"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ghb-006",
+      "q": "In Kiki's Delivery Service, what is Kiki's talent?",
+      "choices": [
+        "Cooking",
+        "Witch flying / delivery service",
+        "Farming",
+        "Boxing"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ghb-007",
+      "q": "In Ponyo, what kind of creature is Ponyo?",
+      "choices": [
+        "A cat",
+        "A bird",
+        "A goldfish / magical girl fish",
+        "A horse"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ghb-008",
+      "q": "In Howl's Moving Castle, what is Howl's home?",
+      "choices": [
+        "A boat",
+        "A treehouse",
+        "A train",
+        "A moving castle"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ghb-009",
+      "q": "What is one theme of Ghibli films?",
+      "choices": [
+        "Wonder, nature, and kindness",
+        "War only",
+        "Taxes",
+        "Silence"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ghb-010",
+      "q": "Would this work for family trivia?",
+      "choices": [
+        "No, too adult",
+        "Yes, beautiful family films",
+        "No, silent",
+        "No, war"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ghb-011",
+      "q": "What is one reason people love Ghibli?",
+      "choices": [
+        "Gore",
+        "Silence",
+        "Gentle magic and gorgeous worlds",
+        "Traffic"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ghb-012",
+      "q": "What is one good message?",
+      "choices": [
+        "Be mean",
+        "Quit early",
+        "Ignore friends",
+        "Respect nature and be brave"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ghb-013",
+      "q": "In Totoro, what is the famous bus?",
+      "choices": [
+        "The Cat Bus",
+        "The Dragon Train",
+        "The Magic School Bus",
+        "The Mystery Machine"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ghb-014",
+      "q": "What is one of the food vibes in Ghibli?",
+      "choices": [
+        "Only salads",
+        "Cozy delicious food scenes",
+        "Only soap",
+        "Only rocks"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ghb-015",
+      "q": "What is one of the best parts?",
+      "choices": [
+        "Gore",
+        "Fear",
+        "Imagination and heart",
+        "Greed"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ghb-016",
+      "q": "In Princess Mononoke, what is a big theme?",
+      "choices": [
+        "Cooking contests",
+        "Traffic",
+        "Laundry",
+        "Nature vs industry"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ghb-017",
+      "q": "What is one of the fun spirit ideas?",
+      "choices": [
+        "Little soot sprites and spirits",
+        "Only robots",
+        "Only sharks",
+        "Only trains"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ghb-018",
+      "q": "Would kids enjoy Totoro and Ponyo?",
+      "choices": [
+        "No",
+        "Yes, perfect for kids",
+        "Only adults",
+        "Only silence"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ghb-019",
+      "q": "What is one of the studio's strengths?",
+      "choices": [
+        "Gore",
+        "Silence",
+        "Strong characters and quiet wonder",
+        "Taxes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ghb-020",
+      "q": "In Kiki, where does she live / deliver?",
+      "choices": [
+        "A desert",
+        "A fort",
+        "A mall",
+        "A seaside town"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ghb-021",
+      "q": "What is one of the best kid takeaways?",
+      "choices": [
+        "Kindness and courage",
+        "Be mean",
+        "Quit early",
+        "Ignore friends"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ghb-022",
+      "q": "What is one of the famous Ghibli images?",
+      "choices": [
+        "A robot",
+        "Totoro in the rain with an umbrella",
+        "A shark",
+        "A race car"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ghb-023",
+      "q": "Would this be good for mixed-age trivia?",
+      "choices": [
+        "No",
+        "Only adults",
+        "Yes",
+        "Only silence"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ghb-024",
+      "q": "What is one of the best family notes?",
+      "choices": [
+        "Greed",
+        "Fear",
+        "Meanness",
+        "Cozy adventure and heart"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ghb-025",
+      "q": "What is one of the film vibes?",
+      "choices": [
+        "Soft fantasy adventure",
+        "Horror",
+        "War",
+        "Cooking"
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "id": "spongebob",
+  "name": "SpongeBob SquarePants",
+  "questions": [
+    {
+      "id": "spg-001",
+      "q": "What kind of creature is SpongeBob?",
+      "choices": [
+        "A sea sponge",
+        "A starfish",
+        "A squid",
+        "A crab"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "spg-002",
+      "q": "Who is SpongeBob's best friend?",
+      "choices": [
+        "Squidward",
+        "Patrick Star",
+        "Mr. Krabs",
+        "Sandy"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "spg-003",
+      "q": "Who is the grumpy neighbor / clarinet player?",
+      "choices": [
+        "Patrick",
+        "Plankton",
+        "Squidward Tentacles",
+        "Larry"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "spg-004",
+      "q": "Where does SpongeBob work?",
+      "choices": [
+        "The Chum Bucket",
+        "The Bikini Mall",
+        "The Jellyfish Fields",
+        "The Krusty Krab"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "spg-005",
+      "q": "What is the famous burger called?",
+      "choices": [
+        "The Krabby Patty",
+        "The Mega Meal",
+        "The Sea Stack",
+        "The Patty Supreme"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "spg-006",
+      "q": "Who is SpongeBob's pet snail?",
+      "choices": [
+        "Larry",
+        "Gary",
+        "Patrick",
+        "Spot"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "spg-007",
+      "q": "Who is the squirrel in a suit?",
+      "choices": [
+        "Mrs. Puff",
+        "Pearl",
+        "Sandy Cheeks",
+        "Karen"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "spg-008",
+      "q": "Who is the tiny villain who wants the formula?",
+      "choices": [
+        "Mr. Krabs",
+        "Larry",
+        "Dennis",
+        "Plankton"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "spg-009",
+      "q": "What is Patrick's species?",
+      "choices": [
+        "A starfish",
+        "A sponge",
+        "A crab",
+        "A fish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "spg-010",
+      "q": "What is one theme?",
+      "choices": [
+        "War",
+        "Friendship and silly optimism",
+        "Taxes",
+        "Silence"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "spg-011",
+      "q": "Would this work for family trivia?",
+      "choices": [
+        "No, too adult",
+        "No, silent",
+        "Yes, huge with kids",
+        "No, war"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "spg-012",
+      "q": "What is Mrs. Puff's job?",
+      "choices": [
+        "Judge",
+        "Pilot",
+        "Farmer",
+        "Boating school teacher"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "spg-013",
+      "q": "What is one of SpongeBob's hobbies?",
+      "choices": [
+        "Jellyfishing / blowing bubbles",
+        "Farming",
+        "Flying",
+        "Surgery"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "spg-014",
+      "q": "What is one of the show's vibes?",
+      "choices": [
+        "Horror",
+        "Underwater cartoon comedy",
+        "War",
+        "Cooking"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "spg-015",
+      "q": "What is one good message?",
+      "choices": [
+        "Be mean",
+        "Quit early",
+        "Be kind and try hard",
+        "Ignore friends"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "spg-016",
+      "q": "What is the Krusty Krab manager like?",
+      "choices": [
+        "Sleepy",
+        "Silent",
+        "Scary",
+        "Money-loving Mr. Krabs"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "spg-017",
+      "q": "What is Squidward's dream sometimes?",
+      "choices": [
+        "Art and peace and quiet",
+        "Cooking",
+        "Farming",
+        "Racing"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "spg-018",
+      "q": "What is one of the funny locations?",
+      "choices": [
+        "New York",
+        "Bikini Bottom",
+        "Paris",
+        "London"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "spg-019",
+      "q": "What is one of Sandy's skills?",
+      "choices": [
+        "Cooking only",
+        "Farming only",
+        "Karate and science",
+        "Sleeping"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "spg-020",
+      "q": "What is one reason kids love it?",
+      "choices": [
+        "Gore",
+        "Silence",
+        "Homework",
+        "Silly catchphrases and characters"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "spg-021",
+      "q": "What is one of Patrick's famous ideas?",
+      "choices": [
+        "Goofy plans that backfire",
+        "Perfect plans",
+        "Sleep only",
+        "Farming"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "spg-022",
+      "q": "What is one of the best lines energy?",
+      "choices": [
+        "Silence",
+        "I'm ready! / imagination",
+        "Taxes",
+        "Traffic"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "spg-023",
+      "q": "Would this fit a family game?",
+      "choices": [
+        "No",
+        "Only adults",
+        "Yes",
+        "Only silence"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "spg-024",
+      "q": "What is one of the show's strengths?",
+      "choices": [
+        "Gore",
+        "Fear",
+        "Greed",
+        "Absurd humor kids quote"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "spg-025",
+      "q": "What is Gary's sound?",
+      "choices": [
+        "Meow",
+        "Woof",
+        "Quack",
+        "Roar"
+      ],
+      "correct": 0
+    }
+  ]
+}
