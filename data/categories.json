@@ -504,6 +504,24 @@
     "topic": "lifestyle-misc"
   },
   {
+    "id": "harry-potter",
+    "name": "Harry Potter",
+    "questionCount": 30,
+    "topic": "entertainment"
+  },
+  {
+    "id": "star-wars",
+    "name": "Star Wars",
+    "questionCount": 30,
+    "topic": "entertainment"
+  },
+  {
+    "id": "superheroes",
+    "name": "Superheroes",
+    "questionCount": 30,
+    "topic": "entertainment"
+  },
+  {
     "id": "mixed",
     "name": "Mixed",
     "questionCount": 25,

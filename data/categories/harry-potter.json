@@ -1,0 +1,186 @@
+{
+  "id": "harry-potter",
+  "name": "Harry Potter",
+  "questions": [
+    {
+      "id": "hp-001",
+      "q": "What is the name of Harry Potter's pet snowy owl?",
+      "choices": ["Hedwig", "Errol", "Pigwidgeon", "Fawkes"],
+      "correct": 0
+    },
+    {
+      "id": "hp-002",
+      "q": "From which platform at King's Cross station do Hogwarts students catch the school train?",
+      "choices": ["Platform 7", "Platform 9 and three-quarters", "Platform 12", "Platform 4"],
+      "correct": 1
+    },
+    {
+      "id": "hp-003",
+      "q": "Which Hogwarts house is Harry Potter sorted into?",
+      "choices": ["Ravenclaw", "Hufflepuff", "Gryffindor", "Slytherin"],
+      "correct": 2
+    },
+    {
+      "id": "hp-004",
+      "q": "Who is the Potions master during Harry's first years at Hogwarts?",
+      "choices": ["Professor Flitwick", "Professor Sprout", "Professor Quirrell", "Professor Snape"],
+      "correct": 3
+    },
+    {
+      "id": "hp-005",
+      "q": "Which Quidditch position does Harry play for Gryffindor?",
+      "choices": ["Seeker", "Keeper", "Chaser", "Beater"],
+      "correct": 0
+    },
+    {
+      "id": "hp-006",
+      "q": "What is the name of the three-headed dog that guards a trapdoor at Hogwarts?",
+      "choices": ["Fang", "Fluffy", "Buckbeak", "Norbert"],
+      "correct": 1
+    },
+    {
+      "id": "hp-007",
+      "q": "Which spell is most famous as a way to disarm an opponent?",
+      "choices": ["Lumos", "Alohomora", "Expelliarmus", "Wingardium Leviosa"],
+      "correct": 2
+    },
+    {
+      "id": "hp-008",
+      "q": "What is the name of the hidden wizarding shopping street in London?",
+      "choices": ["Knockturn Alley", "Diagon Alley", "Nocturne Lane", "Grimmauld Place"],
+      "correct": 3
+    },
+    {
+      "id": "hp-009",
+      "q": "What kind of magical creature is Buckbeak?",
+      "choices": ["Hippogriff", "Dragon", "Phoenix", "Thestral"],
+      "correct": 0
+    },
+    {
+      "id": "hp-010",
+      "q": "What is the full name of Harry's closest Muggle-born friend at Hogwarts?",
+      "choices": ["Luna Lovegood", "Hermione Jean Granger", "Ginny Molly Weasley", "Nymphadora Tonks"],
+      "correct": 1
+    },
+    {
+      "id": "hp-011",
+      "q": "What is the name of the Weasley family home near Ottery St Catchpole?",
+      "choices": ["Shell Cottage", "Number Twelve", "The Burrow", "Godric's Hollow"],
+      "correct": 2
+    },
+    {
+      "id": "hp-012",
+      "q": "Who is the headmaster of Hogwarts when Harry first arrives?",
+      "choices": ["Professor McGonagall", "Professor Dumbledore", "Professor Slughorn", "Professor Flitwick"],
+      "correct": 3
+    },
+    {
+      "id": "hp-013",
+      "q": "Which charm produces a beam of light from the caster's wand?",
+      "choices": ["Lumos", "Nox", "Reparo", "Obliviate"],
+      "correct": 0
+    },
+    {
+      "id": "hp-014",
+      "q": "What are the names of Draco Malfoy's two closest friends at Hogwarts?",
+      "choices": ["Goyle and Zabini", "Crabbe and Goyle", "Nott and Crabbe", "Parkinson and Zabini"],
+      "correct": 1
+    },
+    {
+      "id": "hp-015",
+      "q": "What is the name of the magical map that shows every person at Hogwarts?",
+      "choices": ["The Marauder's Map", "The Hogwarts Charter", "The Secret Scroll", "The Founder's Chart"],
+      "correct": 2
+    },
+    {
+      "id": "hp-016",
+      "q": "What is the name of the wizarding bank run largely by goblins?",
+      "choices": ["Ollivanders", "Flourish and Blotts", "Gringotts", "Madam Malkin's"],
+      "correct": 3
+    },
+    {
+      "id": "hp-017",
+      "q": "Which subject does Professor McGonagall teach?",
+      "choices": ["Transfiguration", "Charms", "Herbology", "Astronomy"],
+      "correct": 0
+    },
+    {
+      "id": "hp-018",
+      "q": "What is the name of Hagrid's large boarhound dog?",
+      "choices": ["Fluffy", "Fang", "Buckbeak", "Fenrir"],
+      "correct": 1
+    },
+    {
+      "id": "hp-019",
+      "q": "What does the Mirror of Erised show to whoever looks into it?",
+      "choices": ["The future", "A hidden room", "Their heart's deepest desire", "Their worst fear"],
+      "correct": 2
+    },
+    {
+      "id": "hp-020",
+      "q": "What kind of magical being is Dobby when Harry first meets him?",
+      "choices": ["House-elf", "Goblin", "Centaurs", "Boggart"],
+      "correct": 3
+    },
+    {
+      "id": "hp-021",
+      "q": "What is the name of the wizarding prison guarded by Dementors?",
+      "choices": ["Azkaban", "Nurmengard", "Askaban Keep", "St Mungo's"],
+      "correct": 0
+    },
+    {
+      "id": "hp-022",
+      "q": "Which Hogwarts house values loyalty and hard work above cunning or bravery?",
+      "choices": ["Slytherin", "Hufflepuff", "Ravenclaw", "Gryffindor"],
+      "correct": 1
+    },
+    {
+      "id": "hp-023",
+      "q": "What is the name of the train that carries students from London to Hogwarts?",
+      "choices": ["The Hogwarts Express", "The Knight Bus", "The Polar Express", "The Hogwarts Limited"],
+      "correct": 2
+    },
+    {
+      "id": "hp-024",
+      "q": "Who is the head of Gryffindor House and Transfiguration teacher?",
+      "choices": ["Professor Sprout", "Professor Binns", "Professor Trelawney", "Professor McGonagall"],
+      "correct": 3
+    },
+    {
+      "id": "hp-025",
+      "q": "Which sport is played on broomsticks at Hogwarts?",
+      "choices": ["Quidditch", "Gobstones", "Wizard chess", "Exploding Snap"],
+      "correct": 0
+    },
+    {
+      "id": "hp-026",
+      "q": "What is the name of the journal that Tom Riddle used while at Hogwarts?",
+      "choices": ["The Half-Blood Prince's book", "Riddle's diary", "The Monster Book", "Lockhart's diary"],
+      "correct": 1
+    },
+    {
+      "id": "hp-027",
+      "q": "Which subject covers plants, herbs, and greenhouse work at Hogwarts?",
+      "choices": ["Potions", "Care of Magical Creatures", "Herbology", "Divination"],
+      "correct": 2
+    },
+    {
+      "id": "hp-028",
+      "q": "What is the name of the snowy owl's owner in the early Harry Potter books?",
+      "choices": ["Ron Weasley", "Neville Longbottom", "Draco Malfoy", "Harry Potter"],
+      "correct": 3
+    },
+    {
+      "id": "hp-029",
+      "q": "What is the name of the pub that serves as the entrance to Diagon Alley?",
+      "choices": ["The Leaky Cauldron", "The Three Broomsticks", "The Hog's Head", "The Hopping Pot"],
+      "correct": 0
+    },
+    {
+      "id": "hp-030",
+      "q": "Which Hogwarts house is known for ambition, leadership, and cunning?",
+      "choices": ["Gryffindor", "Slytherin", "Hufflepuff", "Ravenclaw"],
+      "correct": 1
+    }
+  ]
+}
