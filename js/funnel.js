@@ -377,11 +377,13 @@ export function initFunnel(app) {
       const roster = app.state.roster || [];
       const connected = roster.filter((p) => p && p.connected !== false);
       const allMaxed =
-        connected.length > 0 &&
-        connected.every((p) => {
-          const picks = f.picks && (f.picks[String(p.id)] || f.picks[p.id]);
-          return Array.isArray(picks) && picks.length >= max;
-        });
+        typeof f.canAdvance === 'boolean'
+          ? f.canAdvance
+          : connected.length > 0 &&
+            connected.every((p) => {
+              const picks = f.picks && (f.picks[String(p.id)] || f.picks[p.id]);
+              return Array.isArray(picks) && picks.length >= max;
+            });
       btnContinue.textContent = 'Next';
       btnContinue.disabled = !allMaxed;
       // Same box always — only color/opacity change (no size jump).

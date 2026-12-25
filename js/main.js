@@ -19,6 +19,7 @@ import {
   playWin,
 } from './audio.js';
 import { FALLBACK_CATEGORIES } from './packs.js';
+import { urlPrefix as sharedUrlPrefix, sameId } from '../shared/util.js';
 
 // ---------------------------------------------------------------------------
 // Overlay ids in DOM order
@@ -235,9 +236,7 @@ const app = {
   isSelfHost() {
     const id = this.state.playerId;
     if (id == null) return false;
-    const me = (this.state.roster || []).find(
-      (r) => r && String(r.id) === String(id),
-    );
+    const me = (this.state.roster || []).find((r) => r && sameId(r.id, id));
     if (me && typeof me.isHost === 'boolean') return !!me.isHost;
     return false;
   },
@@ -367,9 +366,7 @@ function handleMessage(data) {
       // Host flag comes from OUR roster seat only (never data.isHost alone).
       app.state.isHost = app.isSelfHost();
       {
-        const me = app.state.roster.find(
-          (r) => r && String(r.id) === String(data.playerId),
-        );
+        const me = app.state.roster.find((r) => r && sameId(r.id, data.playerId));
         if (me && typeof me.isSpectator === 'boolean') {
           app.state.isSpectator = me.isSpectator;
         }
@@ -391,6 +388,7 @@ function handleMessage(data) {
       if (Number.isFinite(Number(data.questionCount))) {
         app.state.questionCount = Number(data.questionCount);
       }
+      if (typeof data.canStart === 'boolean') app.state.canStart = data.canStart;
       if (data.phase === 'wager') {
         showWager(data.wager || {});
         lobby.render();
@@ -453,6 +451,10 @@ function handleMessage(data) {
       if (Number.isFinite(Number(data.questionCount))) {
         app.state.questionCount = Number(data.questionCount);
       }
+      if (typeof data.canStart === 'boolean') {
+        app.state.canStart = data.canStart;
+        lobby.refreshControls();
+      }
       if (data.question) {
         // Full question snapshot on state resume — unless we are in reveal (C1).
         if (data.phase !== 'reveal') game.showQuestion(data.question);
@@ -492,9 +494,7 @@ function handleMessage(data) {
     case 'player_joined': {
       const p = data.player;
       if (p && p.id != null) {
-        const idx = app.state.roster.findIndex(
-          (r) => r && String(r.id) === String(p.id),
-        );
+        const idx = app.state.roster.findIndex((r) => r && sameId(r.id, p.id));
         if (idx >= 0) app.state.roster[idx] = { ...app.state.roster[idx], ...p };
         else app.state.roster.push(p);
         // Host flag is the roster seat — never inherit from a join notice.
@@ -526,7 +526,7 @@ function handleMessage(data) {
         );
         if (idx >= 0) app.state.roster[idx] = { ...app.state.roster[idx], ...p };
         else app.state.roster.push(p);
-        const isSelf = String(p.id) === String(app.state.playerId);
+        const isSelf = sameId(p.id, app.state.playerId);
         if (isSelf) {
           app.state.you = {
             ...app.state.you,
@@ -992,6 +992,8 @@ function startConnection(room, name, opts = {}) {
       const status = document.getElementById('home-status');
       if (status) status.textContent = message || 'Room not found';
       app.state.isHost = false;
+  app.state.canStart = false;
+      app.state.canStart = false;
       app.showOverlay('home');
     },
   });
@@ -1096,7 +1098,7 @@ function wireHome() {
   if (btnHost) {
     btnHost.addEventListener('click', async () => {
       // Worker requires POST /api/room first, then WS GET /api/room/{CODE}.
-      const prefix = location.pathname.match(/^\/[^/]+/)?.[0] || '';
+      const prefix = sharedUrlPrefix();
       if (status) status.textContent = 'Creating room…';
       try {
         const res = await fetch(`${prefix}/api/room`, { method: 'POST' });

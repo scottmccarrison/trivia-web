@@ -129,8 +129,10 @@ export function initLobby(app) {
       const allReady =
         players.length >= 2 &&
         players.every((p) => p.ready || p.connected === false);
-      // Start enters the funnel (or starts immediately if a category is locked).
-      btnStart.disabled = !(isHost && allReady);
+      // Prefer server flag when present; local roster is the fallback.
+      const canStart =
+        typeof app.state.canStart === 'boolean' ? app.state.canStart : allReady;
+      btnStart.disabled = !(isHost && canStart);
       btnStart.textContent = hasCategory ? 'Start' : 'Start picks';
       // Always the purple host action (never green Ready).
       btnStart.classList.add('btn-accent');

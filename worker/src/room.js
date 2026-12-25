@@ -25,6 +25,7 @@ import {
   loadCategoryIds,
 } from '../../shared/protocol.js';
 import { sanitizeNickname, sanitizeChoiceIndex } from './sanitize.js';
+import { log, logCaught } from '../../shared/log.js';
 
 const COLOR_PALETTE_SIZE = 10;
 
@@ -169,7 +170,8 @@ export class Room {
           this._categoryIds = ids && ids.length ? ids : CATEGORY_IDS.slice();
           return this._categoryIds;
         })
-        .catch(() => {
+        .catch((err) => {
+          logCaught('category_allowlist_fallback', err);
           this._categoryIds = CATEGORY_IDS.slice();
           return this._categoryIds;
         });
@@ -1046,6 +1048,13 @@ export class Room {
    * @param {number|null} playerId - receiver, so `myChoice` is per-socket
    */
   applyPhaseSnapshot(payload, playerId = null) {
+    if (this.phase === PHASE.LOBBY || this.phase === PHASE.READY) {
+      // Host Start unlocks when every connected player seat is ready.
+      const players = this.connectedActivePlayers();
+      const canStart =
+        players.length >= 2 && players.every((p) => p.ready || !p.connected);
+      payload.canStart = canStart;
+    }
     if (this.phase === PHASE.FUNNEL && this.funnel) {
       payload.funnel = this.funnelSnapshot();
     }
@@ -1274,6 +1283,8 @@ export class Room {
       maxedCount,
       waitingFor,
       connectedCount: connected.length,
+      // Host Next unlocks only when every active player has maxed (or timer).
+      canAdvance: this.allConnectedFunnelMaxed(),
     };
   }
 
@@ -1535,6 +1546,7 @@ export class Room {
     const seed = crypto.getRandomValues(new Uint32Array(1))[0] >>> 0;
     const questions = await this.loadQuestions(categoryId, seed);
     if (!questions || !questions.length) {
+      log('pack_unavailable', { categoryId, code: this.code });
       if (ws) {
         this.sendErr(ws, 'pack_unavailable', `no questions for category ${categoryId}`);
       }
@@ -1615,8 +1627,8 @@ export class Room {
             out.push(q);
           }
         }
-      } catch {
-        /* skip missing pack */
+      } catch (err) {
+        logCaught('pack_load_fail', err, { id });
       }
       return out;
     });
@@ -1645,7 +1657,8 @@ export class Room {
                 q.correct >= 0 &&
                 q.correct <= 3,
             );
-          } catch {
+          } catch (err) {
+            logCaught('pack_resample_fail', err, { id });
             return [];
           }
         }),
@@ -2090,8 +2103,8 @@ export class Room {
         )
         .bind(this.code, categoryId, Date.now(), payload)
         .run();
-    } catch {
-      /* best-effort */
+    } catch (err) {
+      logCaught('history_insert_fail', err, { code: this.code });
     }
   }
 

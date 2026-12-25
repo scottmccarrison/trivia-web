@@ -6,3 +6,5 @@ worker
 node_modules
 .git
 .wrangler
+tools
+tools/raw

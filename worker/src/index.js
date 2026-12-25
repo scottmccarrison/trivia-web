@@ -5,6 +5,7 @@
 export { Room } from './room.js';
 
 import { generateRoomCode, isValidRoomCode } from './codegen.js';
+import { logCaught } from '../shared/log.js';
 
 const CREATE_ATTEMPTS = 8;
 
@@ -149,8 +150,9 @@ async function getHistory(env, code, url) {
       };
     });
     return json({ games });
-  } catch {
+  } catch (err) {
     // Missing table / D1 down: empty history rather than a hard error.
+    logCaught('history_read_fail', err, { code });
     return json({ games: [] });
   }
 }

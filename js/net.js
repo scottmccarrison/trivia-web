@@ -9,6 +9,9 @@
  * same name. Reconnect uses a resumeToken cached by the caller.
  */
 
+import { TIMING } from '../shared/protocol.js';
+import { urlPrefix as sharedUrlPrefix, sameId } from '../shared/util.js';
+
 /** Alphabet for room codes — no I/O. */
 export const ROOM_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ';
 
@@ -68,8 +71,7 @@ export function createNet(opts) {
   }
 
   function urlPrefix() {
-    const m = location.pathname.match(/^\/[^/]+/);
-    return m ? m[0] : '';
+    return sharedUrlPrefix();
   }
 
   function buildWsUrl(code) {
@@ -124,7 +126,7 @@ export function createNet(opts) {
     pongTimer = setTimeout(() => {
       pongTimer = null;
       recycleDeadSocket();
-    }, 10000);
+    }, TIMING.PONG_TIMEOUT_MS);
   }
 
   function detachSocket() {
@@ -164,7 +166,7 @@ export function createNet(opts) {
       pingTimer = setInterval(() => {
         if (!sendRaw({ type: 'ping' })) return;
         armPongTimeout();
-      }, 15000);
+      }, TIMING.PING_INTERVAL_MS);
       opts.onOpen && opts.onOpen();
       emit('open', {});
     });
@@ -263,7 +265,7 @@ export function createNet(opts) {
     }
     reconnectAttempts += 1;
     // Fast while a live session is at stake (cap 3s, not 10s).
-    const delay = Math.min(3000, 400 * Math.pow(1.5, reconnectAttempts));
+    const delay = Math.min(TIMING.RECONNECT_MAX_DELAY_MS, 400 * Math.pow(1.5, reconnectAttempts));
     reconnectTimer = setTimeout(() => {
       reconnectTimer = null;
       attach();

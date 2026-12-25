@@ -30,6 +30,9 @@ jobs:
         with:
           node-version: '22'
 
+      - name: Validate packs
+        run: npm run validate
+
       - name: Deploy worker (prod)
         working-directory: worker
         run: npx --yes wrangler@latest deploy
