@@ -18,9 +18,9 @@
       "q": "What is the heroine's first name?",
       "choices": [
         "Luna",
-        "Sophie",
         "Kira",
-        "Emma"
+        "Emma",
+        "Sophie"
       ],
       "correct": 1
     },
@@ -28,10 +28,10 @@
       "id": "kot-003",
       "q": "What last name does Sophie use in the human world?",
       "choices": [
-        "Everly",
         "Blackwood",
+        "Rowan",
         "Foster",
-        "Rowan"
+        "Everly"
       ],
       "correct": 2
     },
@@ -39,10 +39,10 @@
       "id": "kot-004",
       "q": "What is the magical elven city called?",
       "choices": [
-        "Avalon",
-        "Elvendar",
         "Keeper City",
-        "The Lost Cities"
+        "The Lost Cities",
+        "Avalon",
+        "Elvendar"
       ],
       "correct": 3
     },
@@ -62,9 +62,9 @@
       "q": "What is the school in the elven world called?",
       "choices": [
         "Hogwarts",
-        "Foxfire",
         "Camp Half-Blood",
-        "Ravenhold"
+        "Ravenhold",
+        "Foxfire"
       ],
       "correct": 1
     },
@@ -72,10 +72,10 @@
       "id": "kot-007",
       "q": "What is the matchmaking / family emphasis often about in elven culture?",
       "choices": [
-        "Sports teams",
         "Cooking contests",
+        "Space travel only",
         "Matchings and family status",
-        "Space travel only"
+        "Sports teams"
       ],
       "correct": 2
     },
@@ -83,10 +83,10 @@
       "id": "kot-008",
       "q": "What is Sophie's best friend / close ally among the elves early on?",
       "choices": [
-        "No friends ever",
-        "Only humans",
         "Only animals",
-        "Keefe / Fitz / Biana as close friends"
+        "Keefe / Fitz / Biana as close friends",
+        "No friends ever",
+        "Only humans"
       ],
       "correct": 3
     },
@@ -106,9 +106,9 @@
       "q": "What is an ability that elves in this world often have?",
       "choices": [
         "Flying with wings",
-        "Special talents (like telepathy)",
         "Becoming animals",
-        "Breathing underwater only"
+        "Breathing underwater only",
+        "Special talents (like telepathy)"
       ],
       "correct": 1
     },
@@ -116,10 +116,10 @@
       "id": "kot-011",
       "q": "What is the name of the elven world home city area Sophie discovers?",
       "choices": [
-        "New York",
         "Paris",
+        "Tokyo",
         "The Lost Cities (like Havenfield, Eternalia)",
-        "Tokyo"
+        "New York"
       ],
       "correct": 2
     },
@@ -127,14 +127,12 @@
       "id": "kot-012",
       "q": "What magical winged creature becomes Sophie's important companion?",
       "choices": [
-        "A dragon always",
-        "A robot dog",
         "A tiger",
-        "An alicorn named Silveny"
+        "An alicorn named Silveny",
+        "A dragon always",
+        "A robot dog"
       ],
-      "correct": 3,
-      "confidence": "high",
-      "source": "canon / well-known fact"
+      "correct": 3
     },
     {
       "id": "kot-013",
@@ -152,148 +150,135 @@
       "q": "What kind of school subjects do students learn at Foxfire?",
       "choices": [
         "Only baseball",
-        "Elven powers and culture",
         "Only gardening",
-        "Only driving"
+        "Only driving",
+        "Elven powers and culture"
       ],
       "correct": 1
     },
     {
       "id": "kot-015",
-      "q": "What is the famous elven way of traveling between places?",
+      "q": "Who is a prank-loving friend known for jokes?",
       "choices": [
-        "Teleport rings only",
-        "Broomsticks",
-        "Leaping through paths",
-        "Skateboards"
+        "Lord Cassius",
+        "Prentice",
+        "Keefe Sencen",
+        "Mr. Forkle"
       ],
-      "correct": 2,
-      "confidence": "high",
-      "source": "canon / well-known fact"
+      "correct": 2
     },
     {
       "id": "kot-016",
-      "q": "Who is a prank-loving friend known for jokes?",
+      "q": "What is the secret group trying to change the elven world?",
       "choices": [
-        "Mr. Forkle",
-        "Lord Cassius",
-        "Prentice",
-        "Keefe Sencen"
+        "The Cull",
+        "The Neverseen",
+        "The Matchmakers",
+        "The Council only"
       ],
       "correct": 3
     },
     {
       "id": "kot-017",
-      "q": "What is the secret group trying to change the elven world?",
+      "q": "What is a Matchmaker's job?",
       "choices": [
-        "The Neverseen",
-        "The Matchmakers",
-        "The Council only",
-        "The Cull"
+        "Arrange elf matches/marriages for families",
+        "Coach sports",
+        "Grow food",
+        "Fly ships"
       ],
       "correct": 0
     },
     {
       "id": "kot-018",
-      "q": "What is a Matchmaker's job?",
+      "q": "Where do elves often live in fancy homes?",
       "choices": [
-        "Coach sports",
-        "Arrange elf matches/marriages for families",
-        "Grow food",
-        "Fly ships"
+        "In caves of ice",
+        "On the moon",
+        "Under the sea only",
+        "In the Lost Cities (glittering cities)"
       ],
       "correct": 1
     },
     {
       "id": "kot-019",
-      "q": "Where do elves often live in fancy homes?",
+      "q": "What is a special crystal technology elves use?",
       "choices": [
-        "In caves of ice",
-        "On the moon",
-        "In the Lost Cities (glittering cities)",
-        "Under the sea only"
+        "Smoke signals",
+        "Stone tablets",
+        "Pathfinders / caches (magical devices)",
+        "iPhones only"
       ],
       "correct": 2
     },
     {
       "id": "kot-020",
-      "q": "What is a special crystal technology elves use?",
+      "q": "What is one of Sophie's strong talents besides telepathy?",
       "choices": [
-        "iPhones only",
-        "Smoke signals",
-        "Stone tablets",
-        "Pathfinders / caches (magical devices)"
+        "Singing only",
+        "Other powerful abilities like enhancing / elemental related gifts",
+        "None",
+        "Cooking only"
       ],
       "correct": 3
     },
     {
       "id": "kot-021",
-      "q": "What is one of Sophie's strong talents besides telepathy?",
+      "q": "What is the name of the first book?",
       "choices": [
-        "Other powerful abilities like enhancing / elemental related gifts",
-        "None",
-        "Cooking only",
-        "Singing only"
+        "Keeper of the Lost Cities",
+        "The Neverseen",
+        "Lodestar",
+        "Everblaze"
       ],
       "correct": 0
     },
     {
       "id": "kot-022",
-      "q": "What is the name of the first book?",
+      "q": "What grade/school age is Sophie when the story starts?",
       "choices": [
-        "The Neverseen",
-        "Keeper of the Lost Cities",
-        "Lodestar",
-        "Everblaze"
+        "About five",
+        "About eighteen",
+        "About thirty",
+        "About twelve"
       ],
       "correct": 1
     },
     {
       "id": "kot-023",
-      "q": "What grade/school age is Sophie when the story starts?",
+      "q": "What must Sophie handle while learning elven life?",
       "choices": [
-        "About five",
-        "About eighteen",
-        "About twelve",
-        "About thirty"
+        "Only sports",
+        "Only shopping",
+        "School, friends, and big secrets",
+        "Only chores"
       ],
       "correct": 2
     },
     {
       "id": "kot-024",
-      "q": "What must Sophie handle while learning elven life?",
+      "q": "What theme is big in the series?",
       "choices": [
-        "Only chores",
-        "Only sports",
-        "Only shopping",
-        "School, friends, and big secrets"
+        "Farm life",
+        "Finding where you belong / friendship",
+        "Space racing",
+        "Car repair"
       ],
       "correct": 3
     },
     {
       "id": "kot-025",
-      "q": "What theme is big in the series?",
+      "q": "What is Sophie's main ability?",
       "choices": [
-        "Finding where you belong / friendship",
-        "Space racing",
-        "Car repair",
-        "Farm life"
+        "Telepathy",
+        "Flying",
+        "Fire",
+        "Invisibility"
       ],
       "correct": 0
     },
     {
-      "id": "kot-031",
-      "q": "What is Sophie's main ability?",
-      "choices": [
-        "Flying",
-        "Fire",
-        "Telepathy",
-        "Invisibility"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "kot-032",
+      "id": "kot-026",
       "q": "What is the name of Sophie's elven world?",
       "choices": [
         "Narnia",
@@ -301,150 +286,161 @@
         "Arendelle",
         "The Lost Cities"
       ],
+      "correct": 1
+    },
+    {
+      "id": "kot-027",
+      "q": "What is Foxfire?",
+      "choices": [
+        "A farm",
+        "A fort",
+        "The elven school",
+        "A mall"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kot-028",
+      "q": "Who is a close friend/ally?",
+      "choices": [
+        "Only coaches",
+        "Keefe / Fitz / Biana",
+        "Only strangers",
+        "Only villains"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "kot-029",
+      "q": "Who writes Keeper of the Lost Cities?",
+      "choices": [
+        "Shannon Messenger",
+        "Tui Sutherland",
+        "Rick Riordan",
+        "Suzanne Collins"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kot-030",
+      "q": "What is the main character's name?",
+      "choices": [
+        "Sophie Sweeney",
+        "Sophie Fox",
+        "Sophie Swift",
+        "Sophie Foster"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kot-031",
+      "q": "What is Sophie's special ability?",
+      "choices": [
+        "Fire magic",
+        "Invisibility",
+        "Telepathy / many abilities",
+        "Flying"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kot-032",
+      "q": "What is the name of the elf world / lost cities?",
+      "choices": [
+        "Atlantis",
+        "The Lost Cities",
+        "The Elven Realm",
+        "Everglen"
+      ],
       "correct": 3
     },
     {
       "id": "kot-033",
-      "q": "What is Foxfire?",
+      "q": "What is the name of Sophie's elven friend who is a boy?",
       "choices": [
-        "The elven school",
-        "A mall",
-        "A farm",
-        "A fort"
+        "Fitz Vacker",
+        "Keefe Sencen",
+        "Dex Dizznee",
+        "Biana Vacker"
       ],
       "correct": 0
     },
     {
       "id": "kot-034",
-      "q": "Would this work for kids who know the books?",
+      "q": "Who is the funny, snarky friend?",
       "choices": [
-        "No",
-        "Yes",
-        "Only adults",
-        "Only silence"
+        "Fitz Vacker",
+        "Dex Dizznee",
+        "Alden Vacker",
+        "Keefe Sencen"
       ],
       "correct": 1
     },
     {
       "id": "kot-035",
-      "q": "What is one of the themes?",
+      "q": "Who is the alchemist / inventor friend?",
       "choices": [
-        "War",
-        "Taxes",
-        "Finding your place and found family",
-        "Silence"
+        "Fitz Vacker",
+        "Tam Song",
+        "Dex Dizznee",
+        "Keefe Sencen"
       ],
       "correct": 2
     },
     {
       "id": "kot-036",
-      "q": "Who is a close friend/ally?",
+      "q": "Who is the beautiful Vacker sister friend?",
       "choices": [
-        "Only strangers",
-        "Only villains",
-        "Only coaches",
-        "Keefe / Fitz / Biana"
+        "Marella",
+        "Biana Vacker",
+        "Dex Dizznee",
+        "Linh Song"
       ],
       "correct": 3
     },
     {
       "id": "kot-037",
-      "q": "What is one of the big threats?",
+      "q": "What is the name of the secret organization / order of villains?",
       "choices": [
         "The Neverseen",
-        "The Bake Club",
-        "The Traffic Team",
-        "The Laundry League"
+        "The Black Swan",
+        "The Council",
+        "The Elven Ring"
       ],
       "correct": 0
     },
     {
       "id": "kot-038",
-      "q": "Would this be good for middle-grade trivia?",
+      "q": "What is the name of the good secret group trying to help Sophie?",
       "choices": [
-        "No",
-        "Yes",
-        "Only silence",
-        "Only war"
+        "The Neverseen",
+        "The Council",
+        "The Vackers",
+        "The Black Swan"
       ],
       "correct": 1
     },
     {
       "id": "kot-039",
-      "q": "What is one of the good messages?",
+      "q": "What is the name of the elven government?",
       "choices": [
-        "Be mean",
-        "Quit early",
-        "Belonging and bravery",
-        "Ignore friends"
+        "The Senate",
+        "The Order",
+        "The Council",
+        "The King"
       ],
       "correct": 2
     },
     {
       "id": "kot-040",
-      "q": "Would girls 8-12 know this?",
+      "q": "What is the name of Sophie's adoptive elven parents?",
       "choices": [
-        "No one",
-        "Only adults",
-        "Only silence",
-        "Many do"
+        "The Dizznees",
+        "The Fitzroy / Grady and Edaline",
+        "The Vackers",
+        "The Sencens"
       ],
       "correct": 3
-    },
-    {
-      "id": "kot-041",
-      "q": "What is one of the fun powers?",
-      "choices": [
-        "Special elven abilities",
-        "Only cooking",
-        "Only farming",
-        "Only sleeping"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "kot-042",
-      "q": "Would this fit Book Worlds?",
-      "choices": [
-        "No",
-        "Yes",
-        "Only silence",
-        "Only war"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "kot-043",
-      "q": "What is one of the series strengths?",
-      "choices": [
-        "Gore",
-        "Silence",
-        "Big world and friendship",
-        "Taxes"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "kot-044",
-      "q": "Would this be fun for a kids book round?",
-      "choices": [
-        "No",
-        "Only adults",
-        "Only silence",
-        "Yes"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "kot-045",
-      "q": "What is one of the best parts?",
-      "choices": [
-        "School life plus secret danger",
-        "Greed",
-        "Fear",
-        "Meanness"
-      ],
-      "correct": 0
     }
   ]
 }

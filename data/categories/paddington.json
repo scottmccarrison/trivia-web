@@ -3,7 +3,7 @@
   "name": "Paddington",
   "questions": [
     {
-      "id": "pdg-001",
+      "id": "pad-001",
       "q": "What kind of animal is Paddington?",
       "choices": [
         "A bear",
@@ -14,40 +14,40 @@
       "correct": 0
     },
     {
-      "id": "pdg-002",
+      "id": "pad-002",
       "q": "Where is Paddington from?",
       "choices": [
         "Canada",
-        "Peru",
         "Japan",
-        "Egypt"
+        "Egypt",
+        "Peru"
       ],
       "correct": 1
     },
     {
-      "id": "pdg-003",
+      "id": "pad-003",
       "q": "What city does Paddington live in after arriving?",
       "choices": [
-        "Paris",
         "Rome",
+        "Madrid",
         "London",
-        "Madrid"
+        "Paris"
       ],
       "correct": 2
     },
     {
-      "id": "pdg-004",
+      "id": "pad-004",
       "q": "Who are the family that takes him in?",
       "choices": [
-        "The Weasleys",
-        "The Pevensies",
         "The Banks",
-        "The Brown family"
+        "The Brown family",
+        "The Weasleys",
+        "The Pevensies"
       ],
       "correct": 3
     },
     {
-      "id": "pdg-005",
+      "id": "pad-005",
       "q": "What is Paddington famous for loving?",
       "choices": [
         "Marmalade",
@@ -58,29 +58,7 @@
       "correct": 0
     },
     {
-      "id": "pdg-006",
-      "q": "What is one theme?",
-      "choices": [
-        "War",
-        "Kindness, manners, and found family",
-        "Taxes",
-        "Silence"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "pdg-007",
-      "q": "Would this work for family trivia?",
-      "choices": [
-        "No, too adult",
-        "No, silent",
-        "Yes, perfect for kids",
-        "No, war"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "pdg-008",
+      "id": "pad-006",
       "q": "What does Paddington keep in his hat sometimes?",
       "choices": [
         "Rocks",
@@ -88,194 +66,381 @@
         "Tools",
         "Sandwiches / things he needs"
       ],
-      "correct": 3
-    },
-    {
-      "id": "pdg-009",
-      "q": "What is one of the famous locations?",
-      "choices": [
-        "The station / the Brown house / London",
-        "A farm",
-        "A fort",
-        "A mall"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pdg-010",
-      "q": "What is one reason people love Paddington?",
-      "choices": [
-        "Gore",
-        "Sweet humor and big heart",
-        "Silence",
-        "Traffic"
-      ],
       "correct": 1
     },
     {
-      "id": "pdg-011",
-      "q": "What is one good message?",
-      "choices": [
-        "Be mean",
-        "Quit early",
-        "Be kind to strangers / be polite",
-        "Ignore friends"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "pdg-012",
-      "q": "What is one of the funny mishaps?",
-      "choices": [
-        "War",
-        "Taxes",
-        "Laundry",
-        "Innocent mistakes and sticky situations"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "pdg-013",
+      "id": "pad-007",
       "q": "Who is the scary neighbor energy later softens?",
       "choices": [
-        "Mr. Curry / neighborhood friction with heart",
-        "A shark",
         "A robot",
-        "A horse"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pdg-014",
-      "q": "What is one of the films' strengths?",
-      "choices": [
-        "Horror",
-        "Warm family comedy",
-        "Silence",
-        "Greed"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "pdg-015",
-      "q": "Would this be good for young kids trivia?",
-      "choices": [
-        "No",
-        "Only adults",
-        "Yes",
-        "Only silence"
+        "A horse",
+        "Mr. Curry / neighborhood friction with heart",
+        "A shark"
       ],
       "correct": 2
     },
     {
-      "id": "pdg-016",
+      "id": "pad-008",
       "q": "What is one of Paddington's looks?",
       "choices": [
-        "Tuxedo",
-        "Pajamas",
         "Armor",
-        "Blue duffle coat and red hat"
+        "Blue duffle coat and red hat",
+        "Tuxedo",
+        "Pajamas"
       ],
       "correct": 3
     },
     {
-      "id": "pdg-017",
-      "q": "What is one of the best parts?",
+      "id": "pad-009",
+      "q": "What does Paddington keep under his hat for emergencies?",
       "choices": [
-        "Found family and adventure",
-        "Greed",
-        "Fear",
-        "Meanness"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pdg-018",
-      "q": "What is one of the aunt's names?",
-      "choices": [
-        "Aunt May",
-        "Aunt Lucy",
-        "Aunt Viv",
-        "Aunt Petunia"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "pdg-019",
-      "q": "Would adults enjoy this too?",
-      "choices": [
-        "No",
-        "Only kids",
-        "Yes, charming for all ages",
-        "Only silence"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "pdg-020",
-      "q": "What is one of the funniest bits?",
-      "choices": [
-        "Silence",
-        "Taxes",
-        "Traffic",
-        "Paddington's polite chaos"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "pdg-021",
-      "q": "What is one of the city vibes?",
-      "choices": [
-        "London landmarks",
-        "Space station",
-        "Desert camp",
-        "Farm only"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pdg-022",
-      "q": "What is one of the best kid lessons?",
-      "choices": [
-        "Be mean",
-        "Good manners and good hearts matter",
-        "Quit early",
-        "Ignore friends"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "pdg-023",
-      "q": "What is one of the most famous foods?",
-      "choices": [
-        "Pizza bagels",
-        "Salad bowls",
         "Marmalade sandwiches",
-        "Sushi rolls"
+        "A phone",
+        "A first aid kit",
+        "A compass"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pad-010",
+      "q": "What is the name of Paddington's suitcase?",
+      "choices": [
+        "His red box",
+        "His hat box",
+        "His briefcase",
+        "His battered suitcase"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pad-011",
+      "q": "What does Paddington say when he is polite?",
+      "choices": [
+        "Rude words",
+        "Only growls",
+        "Please and thank you / very polite bear",
+        "Nothing"
       ],
       "correct": 2
     },
     {
-      "id": "pdg-024",
-      "q": "Would this work for a family game night?",
+      "id": "pad-012",
+      "q": "What is the name of the neighbor who is stern but softens?",
       "choices": [
-        "No",
-        "Only silence",
-        "Only war",
-        "Yes"
+        "Mr. Gruber",
+        "Mr. Curry",
+        "Mrs. Brown",
+        "Mrs. Bird"
       ],
       "correct": 3
     },
     {
-      "id": "pdg-025",
-      "q": "What is one of the sweetest stories?",
+      "id": "pad-013",
+      "q": "What is the name of the antique shop owner who is kind?",
       "choices": [
-        "A small bear finding a home",
-        "A robot",
-        "A race",
-        "A heist"
+        "Mr. Gruber",
+        "Mr. Curry",
+        "Mr. Brown",
+        "Mr. Phoenix"
       ],
       "correct": 0
+    },
+    {
+      "id": "pad-014",
+      "q": "What is the name of the Browns' housekeeper?",
+      "choices": [
+        "Mrs. Brown",
+        "Mrs. Curry",
+        "Mrs. Gruber",
+        "Mrs. Bird"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pad-015",
+      "q": "What is the name of Paddington's first movie?",
+      "choices": [
+        "A Bear Called Paddington",
+        "Paddington in Peru",
+        "Paddington",
+        "Paddington 2"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pad-016",
+      "q": "What is the name of the sequel that is famous for being very sweet?",
+      "choices": [
+        "Paddington in Peru",
+        "Paddington 2",
+        "Paddington 3",
+        "Paddington Returns"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pad-017",
+      "q": "What is the name of the author who created Paddington?",
+      "choices": [
+        "Michael Bond",
+        "A.A. Milne",
+        "Beatrix Potter",
+        "Michael Morpurgo"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pad-018",
+      "q": "What is the name of the famous London station where he is found?",
+      "choices": [
+        "King's Cross",
+        "Waterloo",
+        "Victoria",
+        "Paddington Station"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pad-019",
+      "q": "What is the name of the label around his neck?",
+      "choices": [
+        "A map",
+        "A phone number only",
+        "A label asking for someone to please look after him",
+        "A price tag"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pad-020",
+      "q": "What is the name of the sticky situation Paddington often causes?",
+      "choices": [
+        "A perfect dinner",
+        "A mess / disaster with marmalade",
+        "A quiet nap",
+        "A clean house"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pad-021",
+      "q": "What is the name of the burglar / villain in Paddington 2?",
+      "choices": [
+        "Phoenix",
+        "Curry",
+        "Gruber",
+        "Knuckles"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pad-022",
+      "q": "What is the name of the prison in Paddington 2?",
+      "choices": [
+        "The Tower",
+        "A zoo",
+        "A hotel",
+        "A prison where he makes friends"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pad-023",
+      "q": "What is the name of Paddington's love of London landmarks?",
+      "choices": [
+        "He only stays home",
+        "He moves to Peru",
+        "He explores London / visits landmarks",
+        "He hates London"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pad-024",
+      "q": "What is the name of the pop-up book he loves?",
+      "choices": [
+        "A dictionary",
+        "A London pop-up book",
+        "A map of Peru",
+        "A cookbook"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pad-025",
+      "q": "What is the name of the family's dog?",
+      "choices": [
+        "No dog / the Browns do not have a main dog in the books",
+        "Pudding",
+        "Biscuit",
+        "Marmalade"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pad-026",
+      "q": "What is the name of the bear's politeness catchphrase style?",
+      "choices": [
+        "Yelling",
+        "Silence",
+        "Growling",
+        "Hard stares / polite thank yous"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pad-027",
+      "q": "What is the name of the marmalade sandwich tradition?",
+      "choices": [
+        "He never eats",
+        "He only eats fish",
+        "He keeps sandwiches in his hat",
+        "He hides pizza"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pad-028",
+      "q": "What is the name of the musical style of the Paddington movies?",
+      "choices": [
+        "Sci-fi thriller",
+        "Warm family comedy",
+        "Horror",
+        "Action war"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pad-029",
+      "q": "What is the name of the bear's home in Peru?",
+      "choices": [
+        "Aunt Lucy's home",
+        "Uncle Pablo",
+        "Cousin Pedro",
+        "The zoo"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pad-030",
+      "q": "Who is Aunt Lucy?",
+      "choices": [
+        "Mrs. Brown",
+        "Mrs. Bird",
+        "The queen",
+        "Paddington's aunt in Peru"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pad-031",
+      "q": "What is the name of the type of bear Paddington is?",
+      "choices": [
+        "A grizzly",
+        "A panda",
+        "A spectacled bear / Peruvian bear",
+        "A polar bear"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pad-032",
+      "q": "What is the name of the famous gaze / hard stare?",
+      "choices": [
+        "A smile",
+        "Paddington's hard stare",
+        "The Queen's wave",
+        "A growl"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pad-033",
+      "q": "What is the name of the Browns' children?",
+      "choices": [
+        "Jonathan and Judy",
+        "Sam and Sally",
+        "Tom and Tina",
+        "Ben and Bella"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pad-034",
+      "q": "What is the name of the movie where he is wrongly accused?",
+      "choices": [
+        "Paddington",
+        "A Bear Called Paddington",
+        "Paddington in Peru",
+        "Paddington 2"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pad-035",
+      "q": "What is the name of the cookbook / food obsession?",
+      "choices": [
+        "Fish and chips",
+        "Scones",
+        "Marmalade",
+        "Honey cake"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pad-036",
+      "q": "What is the name of the hat he wears?",
+      "choices": [
+        "A crown",
+        "A red bush hat",
+        "A top hat",
+        "A baseball cap"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pad-037",
+      "q": "What is the name of the blue coat he wears?",
+      "choices": [
+        "A blue duffle coat",
+        "A red coat",
+        "A green coat",
+        "A yellow coat"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pad-038",
+      "q": "What is the name of the city's train station namesake?",
+      "choices": [
+        "Bear Station",
+        "Marmalade Station",
+        "London Station",
+        "Paddington Station"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pad-039",
+      "q": "What is the name of the famous babysitter-style bear story?",
+      "choices": [
+        "Paddington is the bear",
+        "Corduroy",
+        "Paddington",
+        "Winnie the Pooh"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pad-040",
+      "q": "What is the name of the film that is a prison comedy and love letter to London?",
+      "choices": [
+        "A Bear in Paris",
+        "Paddington 2",
+        "Paddington",
+        "Paddington 3"
+      ],
+      "correct": 3
     }
   ]
 }

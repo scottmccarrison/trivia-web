@@ -3,7 +3,7 @@
   "name": "Willy Wonka",
   "questions": [
     {
-      "id": "wwk-001",
+      "id": "won-001",
       "q": "Who wrote Charlie and the Chocolate Factory?",
       "choices": [
         "Roald Dahl",
@@ -14,268 +14,433 @@
       "correct": 0
     },
     {
-      "id": "wwk-002",
+      "id": "won-002",
       "q": "What is the name of the famous chocolate factory owner?",
       "choices": [
         "Charlie Bucket",
-        "Willy Wonka",
         "Grandpa Joe",
-        "Augustus Gloop"
+        "Augustus Gloop",
+        "Willy Wonka"
       ],
       "correct": 1
     },
     {
-      "id": "wwk-003",
+      "id": "won-003",
       "q": "What is Charlie's last name?",
       "choices": [
-        "Brown",
         "Wonka",
+        "Gloop",
         "Bucket",
-        "Gloop"
+        "Brown"
       ],
       "correct": 2
     },
     {
-      "id": "wwk-004",
+      "id": "won-004",
       "q": "What is the golden ticket for?",
       "choices": [
-        "A school dance",
-        "A car",
         "A boat",
-        "A tour of the chocolate factory"
+        "A tour of the chocolate factory",
+        "A school dance",
+        "A car"
       ],
       "correct": 3
     },
     {
-      "id": "wwk-005",
-      "q": "What is one of the famous candies?",
+      "id": "won-005",
+      "q": "Who is the kid who loves chocolate so much?",
       "choices": [
-        "Everlasting Gobstopper / chocolate river treats",
-        "Broccoli",
-        "Soap",
-        "Rocks"
+        "Augustus Gloop",
+        "Violet Beauregarde",
+        "Veruca Salt",
+        "Mike Teavee"
       ],
       "correct": 0
     },
     {
-      "id": "wwk-006",
-      "q": "Would this work for family trivia?",
+      "id": "won-006",
+      "q": "What is one of Charlie's qualities?",
       "choices": [
-        "No, too adult",
-        "Yes, classic family story",
-        "No, silent",
-        "No, war"
+        "Greedy",
+        "Mean",
+        "Lazy",
+        "Humble and good-hearted"
       ],
       "correct": 1
     },
     {
-      "id": "wwk-007",
-      "q": "Who is the kid who loves chocolate so much?",
+      "id": "won-007",
+      "q": "Who is Grandpa Joe?",
+      "choices": [
+        "A pilot",
+        "A judge",
+        "Charlie's grandfather / adventure buddy",
+        "A coach"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "won-008",
+      "q": "What is one of Wonka's traits?",
+      "choices": [
+        "Boring",
+        "Mysterious and imaginative",
+        "Mean only",
+        "Sleepy only"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "won-009",
+      "q": "What is the name of the chocolate factory owner?",
+      "choices": [
+        "Willy Wonka",
+        "Walter Wonka",
+        "William Wonka",
+        "Willy Wanka"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "won-010",
+      "q": "What is the name of Charlie's poor family home?",
+      "choices": [
+        "A mansion",
+        "A chocolate shop",
+        "A hotel",
+        "A tiny house near the factory"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "won-011",
+      "q": "What do the golden tickets get you?",
+      "choices": [
+        "Money",
+        "A house",
+        "A tour of the chocolate factory",
+        "A lifetime of chocolate only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "won-012",
+      "q": "How many golden tickets are hidden?",
+      "choices": [
+        "One",
+        "Five",
+        "Three",
+        "Ten"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "won-013",
+      "q": "What is the name of the girl who is a brat about gum?",
       "choices": [
         "Violet Beauregarde",
         "Veruca Salt",
         "Augustus Gloop",
         "Mike Teavee"
       ],
-      "correct": 2
-    },
-    {
-      "id": "wwk-008",
-      "q": "What is one theme?",
-      "choices": [
-        "War",
-        "Taxes",
-        "Silence",
-        "Goodness and imagination / greed vs heart"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "wwk-009",
-      "q": "What is one reason kids love it?",
-      "choices": [
-        "Candy wonderland",
-        "Gore",
-        "Silence",
-        "Homework"
-      ],
       "correct": 0
     },
     {
-      "id": "wwk-010",
-      "q": "What is one good message?",
+      "id": "won-014",
+      "q": "What is the name of the boy who falls into the chocolate river?",
       "choices": [
-        "Be mean",
-        "Kindness and honesty matter",
-        "Quit early",
-        "Ignore friends"
+        "Mike Teavee",
+        "Charlie Bucket",
+        "Veruca Salt",
+        "Augustus Gloop"
       ],
       "correct": 1
     },
     {
-      "id": "wwk-011",
-      "q": "What is one of the Oompa Loompa vibes?",
+      "id": "won-015",
+      "q": "What is the name of the girl who wants everything now?",
       "choices": [
-        "Silence",
-        "Taxes",
-        "Sing-song moral songs",
-        "Traffic"
+        "Charlie Bucket",
+        "Augustus Gloop",
+        "Veruca Salt",
+        "Violet Beauregarde"
       ],
       "correct": 2
     },
     {
-      "id": "wwk-012",
-      "q": "Would this be good for kids trivia?",
+      "id": "won-016",
+      "q": "What is the name of the boy who loves TV?",
       "choices": [
-        "No",
-        "Only adults",
-        "Only silence",
-        "Yes"
+        "Grandpa Joe",
+        "Mike Teavee",
+        "Charlie Bucket",
+        "Augustus Gloop"
       ],
       "correct": 3
     },
     {
-      "id": "wwk-013",
-      "q": "What is one of the fun rooms?",
+      "id": "won-017",
+      "q": "Who goes to the factory with Charlie?",
       "choices": [
-        "Chocolate room / inventing room",
-        "A farm",
-        "A fort",
-        "A mall"
+        "Grandpa Joe",
+        "Grandpa George",
+        "His dad",
+        "His mom"
       ],
       "correct": 0
     },
     {
-      "id": "wwk-014",
-      "q": "What is one of Charlie's qualities?",
+      "id": "won-018",
+      "q": "What happens to Violet after chewing the gum?",
       "choices": [
-        "Greedy",
-        "Humble and good-hearted",
-        "Mean",
-        "Lazy"
+        "She turns into a candy",
+        "She floats away",
+        "She shrinks",
+        "She turns blue / becomes a blueberry"
       ],
       "correct": 1
     },
     {
-      "id": "wwk-015",
-      "q": "Who is Grandpa Joe?",
+      "id": "won-019",
+      "q": "What happens to Augustus in the chocolate river?",
       "choices": [
-        "A coach",
-        "A pilot",
-        "Charlie's grandfather / adventure buddy",
-        "A judge"
+        "He wins chocolate",
+        "He turns into chocolate",
+        "He falls in and gets sucked up a pipe",
+        "He swims away"
       ],
       "correct": 2
     },
     {
-      "id": "wwk-016",
-      "q": "What is one of the famous devices?",
+      "id": "won-020",
+      "q": "What happens to Veruca Salt?",
       "choices": [
-        "A rocket",
-        "A race car",
-        "A boat",
-        "The great glass elevator"
+        "She leaves early happy",
+        "She falls down a garbage chute",
+        "She wins a prize",
+        "She turns into candy"
       ],
       "correct": 3
     },
     {
-      "id": "wwk-017",
-      "q": "Would adults like this too?",
+      "id": "won-021",
+      "q": "What happens to Mike Teavee?",
       "choices": [
-        "Yes, timeless story",
-        "No",
-        "Only kids",
-        "Only silence"
+        "He is shrunk by the TV machine",
+        "He becomes giant",
+        "He wins a car",
+        "He becomes candy"
       ],
       "correct": 0
     },
     {
-      "id": "wwk-018",
-      "q": "What is one of the best parts?",
+      "id": "won-022",
+      "q": "What does Charlie win at the end?",
       "choices": [
-        "Gore",
-        "Wonder and moral lessons",
-        "Fear",
-        "Greed"
+        "A chocolate bar",
+        "A golden goose",
+        "A trip to space",
+        "The chocolate factory"
       ],
       "correct": 1
     },
     {
-      "id": "wwk-019",
-      "q": "What is one of the candy fantasies?",
+      "id": "won-023",
+      "q": "What is the name of the Oompa-Loompas' song style?",
       "choices": [
-        "Only salads",
-        "Only soap",
-        "Edible wonderland inventions",
-        "Only socks"
+        "They only dance",
+        "They cry",
+        "They sing songs after each bad kid",
+        "They are silent"
       ],
       "correct": 2
     },
     {
-      "id": "wwk-020",
-      "q": "Would this work for a family game?",
+      "id": "won-024",
+      "q": "What is the name of the factory's most famous room besides the river?",
       "choices": [
-        "No",
-        "Only silence",
-        "Only war",
-        "Yes"
+        "The Fizzy Lifting Drink room",
+        "The Inventing Room",
+        "The TV Room",
+        "The Candy Garden"
       ],
       "correct": 3
     },
     {
-      "id": "wwk-021",
-      "q": "What is one of the best kid takeaways?",
+      "id": "won-025",
+      "q": "What drink makes you float?",
       "choices": [
-        "Character beats greed",
-        "Quit early",
-        "Be mean",
-        "Ignore friends"
+        "Fizzy Lifting Drinks",
+        "Chocolate river",
+        "Gum juice",
+        "Fudge soda"
       ],
       "correct": 0
     },
     {
-      "id": "wwk-022",
-      "q": "What is one of the film adaptations vibe?",
+      "id": "won-026",
+      "q": "What is the name of the golden goose / egg room vibe?",
       "choices": [
-        "Horror",
-        "Classic family musical / adventure energy",
-        "War",
-        "Cooking"
+        "The TV room",
+        "The nut room",
+        "The inventing room",
+        "The Chocolate Room / golden goose eggs"
       ],
       "correct": 1
     },
     {
-      "id": "wwk-023",
-      "q": "What is one of Wonka's traits?",
+      "id": "won-027",
+      "q": "What is the name of the squirrel room?",
       "choices": [
-        "Mean only",
-        "Sleepy only",
-        "Mysterious and imaginative",
-        "Boring"
+        "The Forest Room",
+        "The Squirrel School",
+        "The Nut Sorting Room",
+        "The Acorn Room"
       ],
       "correct": 2
     },
     {
-      "id": "wwk-024",
-      "q": "Would this be a strong category for all ages?",
+      "id": "won-028",
+      "q": "What happens to Veruca in the nut room?",
       "choices": [
-        "No",
-        "Only adults",
-        "Only silence",
-        "Yes"
+        "She becomes a squirrel",
+        "The squirrels think she is a bad nut and send her down the chute",
+        "She gets nuts",
+        "She wins a squirrel"
       ],
       "correct": 3
     },
     {
-      "id": "wwk-025",
-      "q": "What is one of the most famous lines energy?",
+      "id": "won-029",
+      "q": "What is the name of the famous chocolate bar Charlie finds?",
       "choices": [
-        "Pure imagination",
-        "Only taxes",
-        "Only traffic",
-        "Only laundry"
+        "A Wonka bar",
+        "A Bucket bar",
+        "A Golden chocolate",
+        "A Fizzy bar"
       ],
       "correct": 0
+    },
+    {
+      "id": "won-030",
+      "q": "What is the name of Charlie's grandparents who share a bed?",
+      "choices": [
+        "Only Grandpa George",
+        "Only Grandma Josephine",
+        "Only Grandma Georgina",
+        "Grandpa Joe and the others"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "won-031",
+      "q": "What is the name of the city where the factory is?",
+      "choices": [
+        "New York",
+        "Paris",
+        "The city near the Bucket home / unnamed town",
+        "London only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "won-032",
+      "q": "What is the name of the 1971 movie Wonka actor who is iconic?",
+      "choices": [
+        "Willy Wonka actor 3",
+        "Gene Wilder",
+        "Johnny Depp",
+        "Timoth\u00e9e Chalamet"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "won-033",
+      "q": "What is the name of the 2023 movie about young Wonka?",
+      "choices": [
+        "Wonka",
+        "Charlie",
+        "The Chocolate Man",
+        "Young Wonka"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "won-034",
+      "q": "Who plays young Wonka in the 2023 film?",
+      "choices": [
+        "Gene Wilder",
+        "Johnny Depp",
+        "Tom Holland",
+        "Timoth\u00e9e Chalamet"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "won-035",
+      "q": "What is the name of the TV / media machine room?",
+      "choices": [
+        "The Nut Room",
+        "The Gum Room",
+        "The Television Chocolate Room",
+        "The Fizzy Room"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "won-036",
+      "q": "What is the name of the chewing gum meal invention?",
+      "choices": [
+        "Magic gum",
+        "Three-course dinner gum",
+        "Fizzy gum",
+        "Blueberry gum"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "won-037",
+      "q": "What is the name of the famous chocolate river?",
+      "choices": [
+        "The Chocolate River",
+        "The Fudge River",
+        "The Cocoa Stream",
+        "The Sweet River"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "won-038",
+      "q": "What is the name of the boat on the chocolate river?",
+      "choices": [
+        "The chocolate train",
+        "The candy car",
+        "The fudge ferry",
+        "The pink boat"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "won-039",
+      "q": "What is the name of the bad kid who is a big TV fan?",
+      "choices": [
+        "Veruca Salt",
+        "Violet Beauregarde",
+        "Mike Teavee",
+        "Augustus Gloop"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "won-040",
+      "q": "What is the name of the bad kid who chews gum constantly?",
+      "choices": [
+        "Mike Teavee",
+        "Violet Beauregarde",
+        "Veruca Salt",
+        "Charlie Bucket"
+      ],
+      "correct": 3
     }
   ]
 }

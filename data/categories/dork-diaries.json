@@ -3,10 +3,10 @@
   "name": "Dork Diaries",
   "questions": [
     {
-      "id": "ddr-001",
+      "id": "dd-001",
       "q": "Who writes Dork Diaries?",
       "choices": [
-        "Rachel Renée Russell",
+        "Rachel Ren\u00e9e Russell",
         "Jeff Kinney",
         "Dav Pilkey",
         "Dr. Seuss"
@@ -14,40 +14,40 @@
       "correct": 0
     },
     {
-      "id": "ddr-002",
+      "id": "dd-002",
       "q": "What format are the books?",
       "choices": [
         "Poetry only",
-        "Diary with doodles",
         "Maps only",
-        "Recipes"
+        "Recipes",
+        "Diary with doodles"
       ],
       "correct": 1
     },
     {
-      "id": "ddr-003",
+      "id": "dd-003",
       "q": "Who is the main diary writer?",
       "choices": [
-        "Chloe",
         "Zoey",
+        "Brandon",
         "Nikki Maxwell",
-        "Brandon"
+        "Chloe"
       ],
       "correct": 2
     },
     {
-      "id": "ddr-004",
+      "id": "dd-004",
       "q": "What is Nikki's big worry often?",
       "choices": [
-        "Taxes",
-        "Traffic",
         "Farming",
-        "Fitting in / school life"
+        "Fitting in / school life",
+        "Taxes",
+        "Traffic"
       ],
       "correct": 3
     },
     {
-      "id": "ddr-005",
+      "id": "dd-005",
       "q": "Who are Nikki's best friends?",
       "choices": [
         "Chloe and Zoey",
@@ -58,224 +58,389 @@
       "correct": 0
     },
     {
-      "id": "ddr-006",
-      "q": "What is one theme?",
-      "choices": [
-        "War",
-        "Friendship, school, and being yourself",
-        "Space",
-        "Taxes"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "ddr-007",
-      "q": "Would this work for family trivia?",
-      "choices": [
-        "No, too adult",
-        "No, silent",
-        "Yes for kid readers",
-        "No, war"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "ddr-008",
-      "q": "What is one of the school vibes?",
-      "choices": [
-        "Only cooking",
-        "Only farming",
-        "Only sleep",
-        "Mean-girl drama handled with heart"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "ddr-009",
-      "q": "What is one reason girls love the series?",
-      "choices": [
-        "Relatable diary humor",
-        "Gore",
-        "Silence",
-        "Homework"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "ddr-010",
+      "id": "dd-006",
       "q": "Who is Brandon?",
       "choices": [
         "A coach",
-        "A crush / friend energy in school",
         "A pilot",
-        "A judge"
+        "A judge",
+        "A crush / friend energy in school"
       ],
       "correct": 1
     },
     {
-      "id": "ddr-011",
+      "id": "dd-007",
       "q": "What is one of Nikki's talents?",
       "choices": [
-        "Farming",
         "Flying",
+        "Boxing",
         "Art / doodling",
-        "Boxing"
+        "Farming"
       ],
       "correct": 2
     },
     {
-      "id": "ddr-012",
-      "q": "What is one good message?",
-      "choices": [
-        "Be mean",
-        "Quit early",
-        "Ignore friends",
-        "You can be proud of who you are"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "ddr-013",
-      "q": "What is one of the funny bits?",
-      "choices": [
-        "Drawings and kid life mishaps",
-        "Gore",
-        "Silence",
-        "Taxes"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "ddr-014",
-      "q": "Would this fit a kids game?",
-      "choices": [
-        "No",
-        "Yes",
-        "Only adults",
-        "Only silence"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "ddr-015",
-      "q": "What is one of the rival vibes?",
-      "choices": [
-        "A shark",
-        "A robot",
-        "A mean girl at school named MacKenzie energy",
-        "A horse"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "ddr-016",
-      "q": "What is one of the best parts?",
-      "choices": [
-        "Greed",
-        "Fear",
-        "Meanness",
-        "Confidence and kindness themes"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "ddr-017",
+      "id": "dd-008",
       "q": "What is the book design like?",
       "choices": [
+        "A cookbook",
         "Looks like a personal journal",
         "A textbook",
-        "A map",
-        "A cookbook"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "ddr-018",
-      "q": "What is one of the family bits?",
-      "choices": [
-        "War",
-        "Family life and school stress with laughs",
-        "Space",
-        "Traffic"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "ddr-019",
-      "q": "What is one reason for parties?",
-      "choices": [
-        "No one",
-        "Only adults",
-        "Many kids know the series",
-        "Only silence"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "ddr-020",
-      "q": "What is one of the best takeaways?",
-      "choices": [
-        "Quit early",
-        "Be mean",
-        "Ignore friends",
-        "Real friends like the real you"
+        "A map"
       ],
       "correct": 3
     },
     {
-      "id": "ddr-021",
-      "q": "What is one of the dance/performance vibes?",
+      "id": "dd-009",
+      "q": "What is the main character's name?",
       "choices": [
-        "School events and big feelings",
-        "Farming",
+        "Nikki Maxwell",
+        "Nikki James",
+        "Nikki Russell",
+        "Nikki Maxwell is the star"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dd-010",
+      "q": "What is Nikki's big social worry?",
+      "choices": [
+        "Homework only",
+        "Sports",
         "Cooking",
-        "Laundry"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "ddr-022",
-      "q": "Would boys and girls both know it?",
-      "choices": [
-        "No",
-        "Many kids do",
-        "Only adults",
-        "Only silence"
+        "Fitting in at school / being a dork"
       ],
       "correct": 1
     },
     {
-      "id": "ddr-023",
-      "q": "What is one of the series' strengths?",
+      "id": "dd-011",
+      "q": "What is the name of the boy Nikki has a crush on?",
       "choices": [
-        "Gore",
-        "Silence",
-        "Humor plus diary format",
-        "Taxes"
+        "Blake",
+        "Brett",
+        "Brandon Roberts",
+        "Bryan"
       ],
       "correct": 2
     },
     {
-      "id": "ddr-024",
-      "q": "What is one of the school projects energy?",
+      "id": "dd-012",
+      "q": "What is Nikki's talent?",
       "choices": [
-        "Only sleep",
-        "Only traffic",
-        "Only socks",
-        "Creative assignments and mishaps"
+        "Chess",
+        "Art / drawing",
+        "Basketball",
+        "Cooking"
       ],
       "correct": 3
     },
     {
-      "id": "ddr-025",
-      "q": "What is one of the best kid lessons?",
+      "id": "dd-013",
+      "q": "What is the name of Nikki's rival?",
       "choices": [
-        "Kindness beats popularity games",
-        "Be mean",
-        "Quit early",
-        "Ignore friends"
+        "MacKenzie Hollister",
+        "Mackenzie",
+        "Melanie",
+        "Madison"
       ],
       "correct": 0
+    },
+    {
+      "id": "dd-014",
+      "q": "What is the name of the school?",
+      "choices": [
+        "WCD Middle",
+        "Dork Academy",
+        "Maxwell Middle",
+        "Westchester Country Day"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dd-015",
+      "q": "What does Nikki's dad do?",
+      "choices": [
+        "Doctor",
+        "Teacher",
+        "Pest control / owns a bug business",
+        "Baker"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dd-016",
+      "q": "What is the name of the bug business vibe?",
+      "choices": [
+        "Roach Co",
+        "Maxwell Pest Control",
+        "Bug Busters",
+        "Dork Bugs"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dd-017",
+      "q": "What is the name of Nikki's little sister?",
+      "choices": [
+        "Brianna",
+        "Brooke",
+        "Bella",
+        "Brittany"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dd-018",
+      "q": "What is the name of the diary brand style?",
+      "choices": [
+        "Diary of a Wimpy Kid",
+        "Notebook Girls",
+        "Doodle Diaries",
+        "Dork Diaries"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dd-019",
+      "q": "What is the name of the book cover style?",
+      "choices": [
+        "Newspaper",
+        "Comic strip",
+        "Pink / doodles / diary look",
+        "Plain black"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dd-020",
+      "q": "What is the name of the mean girl style?",
+      "choices": [
+        "She is a teacher",
+        "MacKenzie is rich and mean",
+        "She is kind",
+        "She is shy"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dd-021",
+      "q": "What is the name of Nikki's first big event often?",
+      "choices": [
+        "School dances / contests / social events",
+        "Space missions",
+        "Sports championships",
+        "Cooking shows"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dd-022",
+      "q": "What is the name of the band / music energy?",
+      "choices": [
+        "A football team",
+        "A cooking club",
+        "A chess club",
+        "Nikki's friends and music vibes"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dd-023",
+      "q": "What is the name of the art show / contest energy?",
+      "choices": [
+        "Science fairs only",
+        "Debate",
+        "Art contests and creative projects",
+        "Sports tryouts"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dd-024",
+      "q": "What is the name of the diary's secret worry style?",
+      "choices": [
+        "Time travel",
+        "Awkward school moments",
+        "Space monsters",
+        "Pirates"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dd-025",
+      "q": "What is the name of the series format readers love?",
+      "choices": [
+        "Funny diary + drawings",
+        "Long essays",
+        "Poems",
+        "Interviews"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dd-026",
+      "q": "What is the name of Brandon's personality?",
+      "choices": [
+        "Mean",
+        "Lazy",
+        "Strict",
+        "Kind and cute / artistic too"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dd-027",
+      "q": "What is the name of the school mean girl group?",
+      "choices": [
+        "The Book Club",
+        "The Cooking Club",
+        "The CCPs / MacKenzie crew",
+        "The Art Club"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dd-028",
+      "q": "What is the name of the family minivan / car energy?",
+      "choices": [
+        "A train",
+        "The family car / dad's work van",
+        "A limo",
+        "A bike"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dd-029",
+      "q": "What is the name of the book series for middle schoolers?",
+      "choices": [
+        "Dork Diaries",
+        "Harry Potter",
+        "Percy Jackson",
+        "Goosebumps"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dd-030",
+      "q": "What is the name of the author's daughter who helps?",
+      "choices": [
+        "Nope",
+        "Only sons",
+        "Her sister",
+        "Rachel's daughters / Nikki named after family energy"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dd-031",
+      "q": "What is the name of the diary date / entry style?",
+      "choices": [
+        "Only letters",
+        "Only emails",
+        "Dated diary entries",
+        "No dates"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dd-032",
+      "q": "What is the name of the fashion / style interest?",
+      "choices": [
+        "Armor",
+        "Nikki likes art and style",
+        "Sports uniforms",
+        "Lab coats"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dd-033",
+      "q": "What is the name of the crush storyline style?",
+      "choices": [
+        "Awkward crush moments",
+        "Space romance",
+        "War stories",
+        "Cooking love"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dd-034",
+      "q": "What is the name of the father's job jokes?",
+      "choices": [
+        "Astronaut jokes",
+        "Pilot jokes",
+        "Chef jokes",
+        "Pest control embarrassments"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dd-035",
+      "q": "What is the name of the pet / animal energy?",
+      "choices": [
+        "A horse",
+        "A tiger",
+        "Family pets / little sister",
+        "A dragon"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dd-036",
+      "q": "What is the name of the school newspaper / blog energy?",
+      "choices": [
+        "Dino news",
+        "School media and gossip",
+        "Space radio",
+        "Pirate news"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dd-037",
+      "q": "What is the name of the series' humor style?",
+      "choices": [
+        "Relatable school diary humor",
+        "Horror",
+        "War",
+        "Lecture"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dd-038",
+      "q": "What is the name of the book #1?",
+      "choices": [
+        "Dork Diaries 1",
+        "Maxwell Diaries",
+        "Not So Dork",
+        "Tales from a Not-So-Fabulous Life"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dd-039",
+      "q": "What is the name of the diary she actually writes in?",
+      "choices": [
+        "A blog only",
+        "A letter",
+        "Nikki's diary",
+        "Her phone only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dd-040",
+      "q": "What is the name of the sibling who is little and funny?",
+      "choices": [
+        "Chloe",
+        "Brianna",
+        "Brandon",
+        "MacKenzie"
+      ],
+      "correct": 3
     }
   ]
 }

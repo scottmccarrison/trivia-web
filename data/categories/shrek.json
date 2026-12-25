@@ -18,9 +18,9 @@
       "q": "What is Shrek's best friend?",
       "choices": [
         "Puss in Boots",
-        "Donkey",
         "Lord Farquaad",
-        "Gingy"
+        "Gingy",
+        "Donkey"
       ],
       "correct": 1
     },
@@ -28,10 +28,10 @@
       "id": "shk-003",
       "q": "What princess does Shrek rescue?",
       "choices": [
-        "Cinderella",
         "Aurora",
+        "Belle",
         "Princess Fiona",
-        "Belle"
+        "Cinderella"
       ],
       "correct": 2
     },
@@ -39,10 +39,10 @@
       "id": "shk-004",
       "q": "What is the name of the tiny lord / ruler early on?",
       "choices": [
-        "Prince Charming",
-        "Robin Hood",
         "King Harold",
-        "Lord Farquaad"
+        "Lord Farquaad",
+        "Prince Charming",
+        "Robin Hood"
       ],
       "correct": 3
     },
@@ -62,9 +62,9 @@
       "q": "What is Shrek's home like?",
       "choices": [
         "A castle",
-        "A swamp",
         "A boat",
-        "A spaceship"
+        "A spaceship",
+        "A swamp"
       ],
       "correct": 1
     },
@@ -72,10 +72,10 @@
       "id": "shk-007",
       "q": "What is Fiona's secret?",
       "choices": [
-        "She is a horse",
         "She is a robot",
+        "She is a fish",
         "Her ogre form / true self",
-        "She is a fish"
+        "She is a horse"
       ],
       "correct": 2
     },
@@ -83,48 +83,26 @@
       "id": "shk-008",
       "q": "Who is the smooth cat hero?",
       "choices": [
-        "Donkey",
-        "Shrek",
         "Gingy",
-        "Puss in Boots"
+        "Puss in Boots",
+        "Donkey",
+        "Shrek"
       ],
       "correct": 3
     },
     {
       "id": "shk-009",
-      "q": "What is one theme?",
+      "q": "Who is the gingerbread cookie character?",
       "choices": [
-        "Looking past appearances / kindness",
-        "War",
-        "Taxes",
-        "Silence"
+        "Gingy / Gingerbread Man",
+        "Pinocchio",
+        "Puss",
+        "Farquaad"
       ],
       "correct": 0
     },
     {
       "id": "shk-010",
-      "q": "What is a famous fairy tale mix style?",
-      "choices": [
-        "Horror",
-        "Fairy tale parody comedy",
-        "Documentary",
-        "Cooking"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "shk-011",
-      "q": "Who is the gingerbread cookie character?",
-      "choices": [
-        "Pinocchio",
-        "Puss",
-        "Gingy / Gingerbread Man",
-        "Farquaad"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "shk-012",
       "q": "What does Donkey make Shrek do often?",
       "choices": [
         "Sleep",
@@ -132,291 +110,313 @@
         "Hide",
         "Talk about feelings / adventures"
       ],
+      "correct": 1
+    },
+    {
+      "id": "shk-011",
+      "q": "What is one of Shrek's moods?",
+      "choices": [
+        "Empty",
+        "Sleepy",
+        "Grumpy outside, warm inside",
+        "Mean forever"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "shk-012",
+      "q": "What is Farquaad's kingdom called?",
+      "choices": [
+        "Corona",
+        "Duloc",
+        "Agrabah",
+        "Arendelle"
+      ],
       "correct": 3
     },
     {
       "id": "shk-013",
-      "q": "Would this work for family trivia?",
+      "q": "Who is Dragon?",
       "choices": [
-        "Yes, very family popular",
-        "No, too adult",
-        "No, silent",
-        "No, war"
+        "A fierce dragon who loves Donkey",
+        "A cat",
+        "A horse",
+        "A plant"
       ],
       "correct": 0
     },
     {
       "id": "shk-014",
-      "q": "What is one of Shrek's moods?",
+      "q": "What is Fiona's curse energy?",
       "choices": [
-        "Mean forever",
-        "Grumpy outside, warm inside",
-        "Empty",
-        "Sleepy"
+        "Flying",
+        "Invisibility",
+        "Super speed",
+        "Day/night form transformation"
       ],
       "correct": 1
     },
     {
       "id": "shk-015",
-      "q": "What is one fun joke style?",
+      "q": "What is the fairy tale forest vibe?",
       "choices": [
-        "Only silence",
-        "Only taxes",
-        "Fairy tale spoofs",
-        "Only traffic"
+        "War",
+        "Cooking",
+        "Parody of classic stories",
+        "Space"
       ],
       "correct": 2
     },
     {
       "id": "shk-016",
-      "q": "What is Farquaad's kingdom called?",
+      "q": "What does Shrek want early on?",
       "choices": [
-        "Agrabah",
-        "Arendelle",
-        "Corona",
-        "Duloc"
+        "To be a pilot",
+        "To be left alone in his swamp",
+        "To be a king",
+        "To be a chef"
       ],
       "correct": 3
     },
     {
       "id": "shk-017",
-      "q": "What is one good message?",
+      "q": "What is one of Donkey's favorite things?",
       "choices": [
-        "Be yourself and love what's real",
-        "Quit early",
-        "Be mean",
-        "Ignore friends"
+        "Waffles / friendship / talking",
+        "Silence",
+        "Sleeping",
+        "Farming"
       ],
       "correct": 0
     },
     {
       "id": "shk-018",
-      "q": "Who is Dragon?",
+      "q": "What does Shrek like about his swamp?",
       "choices": [
-        "A cat",
-        "A fierce dragon who loves Donkey",
-        "A horse",
-        "A plant"
+        "It is a mall",
+        "It is a boat",
+        "It is a fort",
+        "It is his quiet home"
       ],
       "correct": 1
     },
     {
       "id": "shk-019",
-      "q": "What is Fiona's curse energy?",
+      "q": "What is the name of the kingdom Shrek lives near?",
       "choices": [
-        "Flying",
-        "Invisibility",
-        "Day/night form transformation",
-        "Super speed"
+        "Agrabah",
+        "Camelot",
+        "Duloc",
+        "Far Far Away"
       ],
       "correct": 2
     },
     {
       "id": "shk-020",
-      "q": "What is one reason people love Shrek?",
+      "q": "What is the name of the short ruler of Duloc?",
       "choices": [
-        "Gore",
-        "Silence",
-        "Taxes",
-        "Heart and humor together"
+        "Rumpelstiltskin",
+        "Lord Farquaad",
+        "Prince Charming",
+        "King Harold"
       ],
       "correct": 3
     },
     {
       "id": "shk-021",
-      "q": "What is the fairy tale forest vibe?",
+      "q": "What princess does Shrek rescue from a dragon?",
       "choices": [
-        "Parody of classic stories",
-        "Space",
-        "War",
-        "Cooking"
+        "Princess Fiona",
+        "Princess Pea",
+        "Princess Aurora",
+        "Princess Ella"
       ],
       "correct": 0
     },
     {
       "id": "shk-022",
-      "q": "What does Shrek want early on?",
+      "q": "What is the name of the talking donkey?",
       "choices": [
-        "To be a king",
-        "To be left alone in his swamp",
-        "To be a chef",
-        "To be a pilot"
+        "Dronkey",
+        "Eddie",
+        "Burro",
+        "Donkey"
       ],
       "correct": 1
     },
     {
       "id": "shk-023",
-      "q": "What is one of Donkey's favorite things?",
+      "q": "What does Donkey love to do?",
       "choices": [
-        "Silence",
-        "Sleeping",
-        "Waffles / friendship / talking",
-        "Farming"
+        "Fight",
+        "Cook",
+        "Talk and sing",
+        "Sleep"
       ],
       "correct": 2
     },
     {
       "id": "shk-024",
-      "q": "Would kids understand the jokes?",
+      "q": "What is the name of the gingerbread man?",
       "choices": [
-        "No",
-        "Only adults",
-        "Only silence",
-        "Yes, many layers for kids and adults"
+        "Graham",
+        "Gingy",
+        "Ginger",
+        "Cookie"
       ],
       "correct": 3
     },
     {
       "id": "shk-025",
-      "q": "What is one of the best parts?",
+      "q": "What does Gingy say about his legs?",
       "choices": [
-        "Found family and fairy tale fun",
-        "Gore",
-        "Fear",
-        "Greed"
+        "They broke off / not the gumdrop buttons!",
+        "They are made of steel",
+        "They can fly",
+        "They are invisible"
       ],
       "correct": 0
     },
     {
       "id": "shk-026",
-      "q": "What does Shrek like about his swamp?",
+      "q": "What is the name of the smooth cat in boots?",
       "choices": [
-        "It is a mall",
-        "It is his quiet home",
-        "It is a boat",
-        "It is a fort"
+        "Kitty Softpaws",
+        "Tom Cat",
+        "Felix",
+        "Puss in Boots"
       ],
       "correct": 1
     },
     {
       "id": "shk-027",
-      "q": "What is one of the fairy tale cameos?",
+      "q": "What is Puss in Boots's homeland vibe?",
       "choices": [
-        "Only robots",
-        "Only sharks",
-        "Pinocchio / gingerbread / three bears",
-        "Only trains"
+        "English knight",
+        "Space cowboy",
+        "Spanish / suave swashbuckler",
+        "French chef"
       ],
       "correct": 2
     },
     {
       "id": "shk-028",
-      "q": "What is one of the best songs energy?",
+      "q": "What is the name of the kingdom Far Far Away?",
       "choices": [
-        "Opera only",
-        "Silence",
-        "Traffic",
-        "I'm a Believer / pop soundtrack vibes"
+        "Foreverland",
+        "Far Far Away",
+        "Duloc",
+        "Happily Ever After"
       ],
       "correct": 3
     },
     {
       "id": "shk-029",
-      "q": "What is one of the heart points?",
+      "q": "Who are Fiona's parents?",
       "choices": [
-        "Love who people really are",
-        "Be mean",
-        "Quit early",
-        "Ignore friends"
+        "King Harold and Queen Lillian",
+        "The Fairy Godmother",
+        "Prince Charming",
+        "Rumpelstiltskin"
       ],
       "correct": 0
     },
     {
       "id": "shk-030",
-      "q": "What is one of the comedy styles?",
+      "q": "What is the name of the fairy godmother villain in Shrek 2?",
       "choices": [
-        "Horror",
-        "Parody and slapstick",
-        "War",
-        "Taxes"
+        "Maleficent",
+        "Mother Gothel",
+        "Witch of the West",
+        "Fairy Godmother"
       ],
       "correct": 1
     },
     {
       "id": "shk-031",
-      "q": "Would kids love Shrek trivia?",
+      "q": "What is the name of Fiona's prince boyfriend / rival in Shrek 2?",
       "choices": [
-        "No",
-        "Only silence",
-        "Yes",
-        "Only war"
+        "Puss",
+        "Rumpelstiltskin",
+        "Prince Charming",
+        "Lord Farquaad"
       ],
       "correct": 2
     },
     {
       "id": "shk-032",
-      "q": "What is one of the best friendships?",
+      "q": "What is the name of the swamp Shrek lives in?",
       "choices": [
-        "Only rivals",
-        "Only strangers",
-        "Only villains",
-        "Shrek and Donkey"
+        "The moat",
+        "The swamp",
+        "The marsh",
+        "The bog"
       ],
       "correct": 3
     },
     {
       "id": "shk-033",
-      "q": "What is one of the ogre-life jokes?",
+      "q": "What is the name of the sequel where Shrek becomes a father?",
       "choices": [
-        "Swamp living vs fairy tale expectations",
-        "Only cooking",
-        "Only farming",
-        "Only sleeping"
+        "Shrek the Third",
+        "Shrek 2",
+        "Shrek Forever After",
+        "Shrek 5"
       ],
       "correct": 0
     },
     {
       "id": "shk-034",
-      "q": "Would adults quote Shrek too?",
+      "q": "What is the name of the Shrek film with Rumpelstiltskin deals?",
       "choices": [
-        "No",
-        "Yes",
-        "Only kids",
-        "Only silence"
+        "Shrek 2",
+        "Shrek the Third",
+        "Puss in Boots",
+        "Shrek Forever After"
       ],
       "correct": 1
     },
     {
       "id": "shk-035",
-      "q": "What is one of the romantic story beats?",
+      "q": "What is the name of the talking gingerbread cookie?",
       "choices": [
-        "Only war",
-        "Only traffic",
-        "Fiona and Shrek seeing true beauty",
-        "Only laundry"
+        "Cookie Dough",
+        "Biscuit",
+        "Gingy",
+        "Ginger Snap"
       ],
       "correct": 2
     },
     {
       "id": "shk-036",
-      "q": "Would this be good for mixed ages?",
+      "q": "What is the name of the tiny man with the magic mirror?",
       "choices": [
-        "No",
-        "Only silence",
-        "Only war",
-        "Yes"
+        "Magic Mirror",
+        "Lord Farquaad",
+        "Rumpelstiltskin",
+        "Thelonious"
       ],
       "correct": 3
     },
     {
       "id": "shk-037",
-      "q": "What is one of the famous locations?",
+      "q": "What does the Magic Mirror do?",
       "choices": [
-        "The swamp / Duloc / dragon's keep",
-        "A mall",
-        "A farm always",
-        "A boat always"
+        "Shows / answers questions with shows",
+        "Tells jokes",
+        "Cooks food",
+        "Flies"
       ],
       "correct": 0
     },
     {
       "id": "shk-038",
-      "q": "What is one of the best kid messages?",
+      "q": "What is the name of the dragon who guards the princess?",
       "choices": [
-        "Be mean",
-        "Be yourself",
-        "Quit early",
-        "Ignore friends"
+        "Fiona",
+        "Fire",
+        "Smog",
+        "Dragon"
       ],
       "correct": 1
     }
