@@ -699,21 +699,25 @@ input#join-code {
   overflow-y: auto;
   overflow-x: hidden;
   min-width: 0;
+  display: block;
 }
 
 .funnel-topic {
-  grid-column: 1 / -1;
   margin: 14px 0 6px;
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: #9aa3b5;
+  background: #12141c;
+  padding: 6px 2px 4px;
   position: sticky;
   top: 0;
   z-index: 1;
-  background: #12141c;
-  padding: 6px 2px 4px;
+}
+
+.funnel-topic-section {
+  display: block;
 }
 
 .funnel-topic:first-child {
@@ -721,7 +725,6 @@ input#join-code {
 }
 
 .funnel-topic-grid {
-  grid-column: 1 / -1;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 8px;

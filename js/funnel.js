@@ -191,14 +191,17 @@ export function initFunnel(app) {
       for (const tid of orderedTopics) {
         const list = groups.get(tid) || [];
         if (!list.length) continue;
+        const section = document.createElement('div');
+        section.className = 'funnel-topic-section';
         const h = document.createElement('h3');
         h.className = 'funnel-topic';
         h.textContent = topicName.get(tid) || (tid === 'other' ? 'More' : tid);
-        gridEl.appendChild(h);
+        section.appendChild(h);
         const wrap = document.createElement('div');
         wrap.className = 'funnel-topic-grid';
         for (const id of list) wrap.appendChild(makeCard(id));
-        gridEl.appendChild(wrap);
+        section.appendChild(wrap);
+        gridEl.appendChild(section);
       }
     }
 
