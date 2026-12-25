@@ -486,6 +486,8 @@ export class Room {
         if (player.id !== this.hostId) break;
         if (!this.throttleHost(player, 'wager_continue')) break;
         if (this.phase !== PHASE.WAGER) break;
+        // Next only when everyone locked (timer is the other path). Skip can force.
+        if (!this.allConnectedWagered()) break;
         await this.leaveWagerPhase();
         break;
       }
@@ -1965,7 +1967,7 @@ export class Room {
     if (this.phase !== PHASE.WAGER || !this.game) return;
     if (player.isSpectator) return;
     const now = Date.now();
-    if (now - (player.lastWagerAt || 0) < TIMING.ANSWER_RATE_LIMIT_MS) return;
+    if (now - (player.lastWagerAt || 0) < TIMING.WAGER_RATE_LIMIT_MS) return;
     player.lastWagerAt = now;
     // Lock once per wager round.
     if (this.game.wagers && this.game.wagers[player.id] != null) return;
@@ -1978,9 +1980,7 @@ export class Room {
     await this.state.storage.put('game', this.game);
     await this.persistPlayers();
     this.broadcastWagerState();
-    if (this.allConnectedWagered()) {
-      await this.leaveWagerPhase();
-    }
+    // Do not auto-advance: host clicks Next (same as funnel), or the timer fires.
   }
 
   allConnectedWagered() {

@@ -236,7 +236,16 @@ export function initGame(app) {
       for (let i = 0; i < Math.max(0, msg.answeredCount); i++) lockedPeers.add(`c${i}`);
     }
 
-    if (counterEl) counterEl.textContent = `Q ${msg.n}/${msg.total}`;
+    if (counterEl) {
+      // Surface the locked stake on the final question only.
+      const total = Number(msg.total) || 0;
+      const n = Number(msg.n) || 0;
+      const myWager =
+        app.state.myWager == null ? null : Number(app.state.myWager);
+      const wagerBit =
+        total > 0 && n === total && myWager != null ? ` · Wager: ${myWager}` : '';
+      counterEl.textContent = `Q ${msg.n}/${msg.total}${wagerBit}`;
+    }
     if (promptEl) promptEl.textContent = msg.q || '…';
 
     if (tilesEl) {

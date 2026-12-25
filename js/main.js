@@ -31,6 +31,7 @@ const OVERLAYS = [
   'funnel',
   'category',
   'vote',
+  'wager',
   'question',
   'reveal',
   'scoreboard',
