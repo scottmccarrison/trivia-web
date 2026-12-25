@@ -1,0 +1,281 @@
+{
+  "id": "goosebumps",
+  "name": "Goosebumps",
+  "questions": [
+    {
+      "id": "gsb-001",
+      "q": "Who writes Goosebumps?",
+      "choices": [
+        "R.L. Stine",
+        "Stephen King",
+        "Rick Riordan",
+        "Dr. Seuss"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gsb-002",
+      "q": "What kind of books are Goosebumps?",
+      "choices": [
+        "Cookbooks",
+        "Spooky but kid-friendly thrills",
+        "Bibles",
+        "Textbooks"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gsb-003",
+      "q": "What is one famous Goosebumps dummy / puppet villain?",
+      "choices": [
+        "Pennywise",
+        "Chucky",
+        "Slappy the Dummy",
+        "Puppet Master"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gsb-004",
+      "q": "What is one theme?",
+      "choices": [
+        "War",
+        "Taxes",
+        "Silence",
+        "Facing fears with a twist"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gsb-005",
+      "q": "Would this work for family trivia?",
+      "choices": [
+        "Yes for kids who like mild spooky",
+        "No, too adult",
+        "No, silent",
+        "No, war"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gsb-006",
+      "q": "What is one of the famous titles?",
+      "choices": [
+        "Harry Potter",
+        "Welcome to Dead House / Say Cheese and Die",
+        "Percy Jackson",
+        "Narnia"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gsb-007",
+      "q": "What is one reason kids love them?",
+      "choices": [
+        "Gore",
+        "Silence",
+        "Short scary stories with twist endings",
+        "Homework"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gsb-008",
+      "q": "What is one good message?",
+      "choices": [
+        "Be mean",
+        "Quit early",
+        "Ignore friends",
+        "Courage in weird situations"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gsb-009",
+      "q": "What is one of the book's styles?",
+      "choices": [
+        "Twist endings and monsters",
+        "Only cooking",
+        "Only farming",
+        "Only traffic"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gsb-010",
+      "q": "Is Goosebumps too scary for most kids?",
+      "choices": [
+        "Adults only",
+        "Usually mild / age-appropriate scares",
+        "Babies only",
+        "Silent only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gsb-011",
+      "q": "What is one famous monster type?",
+      "choices": [
+        "Only puppies",
+        "Only flowers",
+        "Vampires / dummies / blobs / ghosts",
+        "Only cakes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gsb-012",
+      "q": "Would this fit a kids night?",
+      "choices": [
+        "No",
+        "Only silence",
+        "Only war",
+        "Yes with mild-scare fans"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gsb-013",
+      "q": "What is one of the TV show vibes?",
+      "choices": [
+        "Spooky family adventure",
+        "Cooking show",
+        "Sports",
+        "News"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gsb-014",
+      "q": "What is one of the fun things?",
+      "choices": [
+        "Taxes",
+        "Creepy what-if adventures",
+        "Traffic",
+        "Laundry"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gsb-015",
+      "q": "What is one of the best parts?",
+      "choices": [
+        "Gore",
+        "Fear only",
+        "Kids beating scary problems with brains",
+        "Greed"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gsb-016",
+      "q": "Who is R.L. Stine?",
+      "choices": [
+        "A coach",
+        "A pilot",
+        "A chef",
+        "The author"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gsb-017",
+      "q": "What is one of the series' strengths?",
+      "choices": [
+        "Safe scares for kids",
+        "Adult only",
+        "Silence",
+        "Taxes"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gsb-018",
+      "q": "Would parents allow it?",
+      "choices": [
+        "Never",
+        "Many do for mild horror",
+        "Only adults",
+        "Only silence"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gsb-019",
+      "q": "What is one of the famous twists?",
+      "choices": [
+        "Always happy",
+        "Always boring",
+        "Things are not what they seem",
+        "Always quiet"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gsb-020",
+      "q": "What is one of the book details?",
+      "choices": [
+        "Only recipes",
+        "Only maps",
+        "Only socks",
+        "Creepy covers and cliffhangers"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gsb-021",
+      "q": "What is one of the famous Goosebumps ideas?",
+      "choices": [
+        "Things are not what they seem",
+        "Always happy",
+        "Always boring",
+        "Always quiet"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gsb-022",
+      "q": "Would this be good for fans of spooky-but-safe?",
+      "choices": [
+        "No",
+        "Yes",
+        "Only adults",
+        "Only silence"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gsb-023",
+      "q": "What is one of the most famous baddies?",
+      "choices": [
+        "Gru",
+        "Shrek",
+        "Slappy",
+        "Buzz"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gsb-024",
+      "q": "What is one of the best parts for trivia?",
+      "choices": [
+        "None",
+        "Only silence",
+        "Only war",
+        "Many iconic titles and villains"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gsb-025",
+      "q": "What is one of the vibes?",
+      "choices": [
+        "Campfire story energy",
+        "Beach party",
+        "Farm day",
+        "Traffic"
+      ],
+      "correct": 0
+    }
+  ]
+}

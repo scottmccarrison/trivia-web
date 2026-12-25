@@ -1,0 +1,281 @@
+{
+  "id": "miraculous-ladybug",
+  "name": "Miraculous Ladybug",
+  "questions": [
+    {
+      "id": "mlb-001",
+      "q": "Who is the main hero in the red suit with spots?",
+      "choices": [
+        "Ladybug / Marinette",
+        "Cat Noir",
+        "Queen Bee",
+        "Hawk Moth"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mlb-002",
+      "q": "Who is the cat-themed hero?",
+      "choices": [
+        "Ladybug",
+        "Cat Noir / Adrien",
+        "Alya",
+        "Chloe"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mlb-003",
+      "q": "What city is the show set in?",
+      "choices": [
+        "London",
+        "Tokyo",
+        "Paris",
+        "New York"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mlb-004",
+      "q": "What is the main villain's goal?",
+      "choices": [
+        "To bake",
+        "To farm",
+        "To sleep",
+        "To steal Miraculouses / cause trouble"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mlb-005",
+      "q": "What is Marinette's secret hero name?",
+      "choices": [
+        "Ladybug",
+        "Tikki",
+        "Alya",
+        "Rena"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mlb-006",
+      "q": "What is Adrien's secret hero name?",
+      "choices": [
+        "Plagg",
+        "Cat Noir",
+        "Nino",
+        "Gabe"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mlb-007",
+      "q": "What is one theme?",
+      "choices": [
+        "War",
+        "Taxes",
+        "Courage, friendship, and responsibility",
+        "Silence"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mlb-008",
+      "q": "What are the heroes' special items called?",
+      "choices": [
+        "Amulets only",
+        "Rings only",
+        "Hats",
+        "Miraculouses / magical jewels"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mlb-009",
+      "q": "Who is Marinette's best friend / blogger?",
+      "choices": [
+        "Alya Césaire",
+        "Chloe",
+        "Sabrina",
+        "Rose"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mlb-010",
+      "q": "What is one reason kids love the show?",
+      "choices": [
+        "Gore",
+        "Hero action and secret identities",
+        "Silence",
+        "Homework"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mlb-011",
+      "q": "What is Cat Noir's famous pun energy?",
+      "choices": [
+        "Cowboy jokes",
+        "Chef jokes",
+        "Cat puns and charm",
+        "Silent"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mlb-012",
+      "q": "Would this work for family trivia?",
+      "choices": [
+        "No, too adult",
+        "No, silent",
+        "No, war",
+        "Yes, very kid popular"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mlb-013",
+      "q": "What does Ladybug say when she purifies villains?",
+      "choices": [
+        "Miraculous Ladybug! / time to de-evilize",
+        "Bazinga",
+        "Pivot",
+        "Ew David"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mlb-014",
+      "q": "What is one of the show's strengths?",
+      "choices": [
+        "Gore",
+        "Teamwork of the heroes",
+        "Fear",
+        "Greed"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mlb-015",
+      "q": "Who is the Guardian helper kwami of Ladybug?",
+      "choices": [
+        "Plagg",
+        "Wayzz",
+        "Tikki",
+        "Nooroo"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mlb-016",
+      "q": "Who is Cat Noir's kwami?",
+      "choices": [
+        "Tikki",
+        "Trixx",
+        "Bunny",
+        "Plagg"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mlb-017",
+      "q": "What is one fun Paris detail?",
+      "choices": [
+        "Eiffel Tower adventures",
+        "Farm chores",
+        "Snow camp",
+        "Desert trip"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mlb-018",
+      "q": "What is one good message?",
+      "choices": [
+        "Be mean",
+        "Anyone can be a hero with heart",
+        "Quit early",
+        "Ignore friends"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mlb-019",
+      "q": "What is Chloe known for?",
+      "choices": [
+        "Kindness",
+        "Sleeping",
+        "Rich mean-girl energy / rivalry",
+        "Farming"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mlb-020",
+      "q": "What is the show's genre?",
+      "choices": [
+        "Horror",
+        "War",
+        "Cooking",
+        "Superhero magical girl/boy action comedy"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mlb-021",
+      "q": "What is one of Hawk Moth's methods?",
+      "choices": [
+        "Akumatizing people into villains",
+        "Baking",
+        "Farming",
+        "Singing"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mlb-022",
+      "q": "What do the heroes learn?",
+      "choices": [
+        "To quit",
+        "To balance school and hero work",
+        "To hide",
+        "To cheat"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mlb-023",
+      "q": "What is one of the funniest bits?",
+      "choices": [
+        "Silence",
+        "Gore",
+        "Marinette's crush stumbles",
+        "Taxes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mlb-024",
+      "q": "Would this be good for girls 8-12 trivia?",
+      "choices": [
+        "No",
+        "Only adults",
+        "Only silence",
+        "Yes, widely loved"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mlb-025",
+      "q": "What is one of the show's heart points?",
+      "choices": [
+        "Helping people even when it's hard",
+        "Greed",
+        "Fear",
+        "Meanness"
+      ],
+      "correct": 0
+    }
+  ]
+}

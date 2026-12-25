@@ -1,0 +1,281 @@
+{
+  "id": "the-big-bang-theory",
+  "name": "The Big Bang Theory",
+  "questions": [
+    {
+      "id": "bbt-001",
+      "q": "Who is the experimental physicist / main genius?",
+      "choices": [
+        "Sheldon Cooper",
+        "Leonard Hofstadter",
+        "Howard Wolowitz",
+        "Raj Koothrappali"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bbt-002",
+      "q": "Who is Sheldon's roommate / neighbor friend?",
+      "choices": [
+        "Penny",
+        "Leonard Hofstadter",
+        "Howard",
+        "Raj"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bbt-003",
+      "q": "Who is the waitress / actress neighbor?",
+      "choices": [
+        "Bernadette",
+        "Amy",
+        "Penny",
+        "Beverly"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bbt-004",
+      "q": "What university do the scientists work at?",
+      "choices": [
+        "MIT",
+        "Harvard",
+        "Stanford",
+        "Caltech"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bbt-005",
+      "q": "Who is the engineer / friend who goes to space?",
+      "choices": [
+        "Howard Wolowitz",
+        "Sheldon",
+        "Leonard",
+        "Raj"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bbt-006",
+      "q": "Who is the astrophysicist friend from India?",
+      "choices": [
+        "Howard",
+        "Raj Koothrappali",
+        "Sheldon",
+        "Barry"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bbt-007",
+      "q": "Who becomes Sheldon's girlfriend / neurobiologist?",
+      "choices": [
+        "Penny",
+        "Bernadette",
+        "Amy Farrah Fowler",
+        "Leslie"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bbt-008",
+      "q": "Who is Howard's wife / microbiologist?",
+      "choices": [
+        "Penny",
+        "Amy",
+        "Beverly",
+        "Bernadette Rostenkowski"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bbt-009",
+      "q": "What do the guys love besides science?",
+      "choices": [
+        "Comic books and geek culture",
+        "Hunting",
+        "Farming",
+        "Sailing"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bbt-010",
+      "q": "What is Sheldon's famous seat?",
+      "choices": [
+        "The window",
+        "His spot on the couch",
+        "The floor",
+        "The stairs"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bbt-011",
+      "q": "What is Sheldon's famous catchphrase about knocking?",
+      "choices": [
+        "Bazinga only",
+        "Hello, Newman",
+        "Knock knock knock [name] three times",
+        "Pivot!"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bbt-012",
+      "q": "What word does Sheldon often yell?",
+      "choices": [
+        "Cowabunga",
+        "How you doin'",
+        "Ew, David",
+        "Bazinga!"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bbt-013",
+      "q": "What board game / hobby do they often play?",
+      "choices": [
+        "Games / video games / Halo-ish fun",
+        "Golf",
+        "Tennis",
+        "Soccer"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bbt-014",
+      "q": "What is Leonard's health / personality vibe?",
+      "choices": [
+        "Mean",
+        "Nice guy with asthma / reasonable friend",
+        "Robot",
+        "Silent"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bbt-015",
+      "q": "What is Penny's job early on?",
+      "choices": [
+        "Doctor",
+        "Judge",
+        "Waitress / aspiring actress",
+        "Pilot"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bbt-016",
+      "q": "What is Howard's famous outfit vibe?",
+      "choices": [
+        "Overalls",
+        "Clown suit",
+        "Space suit always",
+        "Turtleneck / belt-buckle / fancy scarves"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bbt-017",
+      "q": "What is one theme of the show?",
+      "choices": [
+        "Friendship and growing into adulthood",
+        "War",
+        "Farming",
+        "Taxes"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bbt-018",
+      "q": "Who is Sheldon's mom?",
+      "choices": [
+        "Beverly",
+        "Mary Cooper",
+        "Mrs. Wolowitz",
+        "Aunt May"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bbt-019",
+      "q": "What does Sheldon struggle with socially?",
+      "choices": [
+        "Math",
+        "Cooking",
+        "Social rules / sarcasm / flexibility",
+        "Running"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bbt-020",
+      "q": "What is a famous job location?",
+      "choices": [
+        "A farm",
+        "A mall",
+        "A boat",
+        "The university lab / apartments across the hall"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bbt-021",
+      "q": "What is Bernadette's voice known for?",
+      "choices": [
+        "A surprisingly fierce / high voice",
+        "Whispering only",
+        "Silent",
+        "Yelling only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bbt-022",
+      "q": "What does Raj sometimes do early on?",
+      "choices": [
+        "Quit science",
+        "Struggle to talk to women without alcohol (later grows)",
+        "Leave the show",
+        "Stop eating"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bbt-023",
+      "q": "What is one reason people love the show?",
+      "choices": [
+        "Gore",
+        "War",
+        "Geek jokes and friendships",
+        "Silence"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bbt-024",
+      "q": "What is the apartment number often?",
+      "choices": [
+        "1A",
+        "99",
+        "12",
+        "Apartment 4A / 4B hallway"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bbt-025",
+      "q": "Would family trivia work with clean BBT questions?",
+      "choices": [
+        "Yes for characters and setup",
+        "No, impossible",
+        "No, silent",
+        "No, war"
+      ],
+      "correct": 0
+    }
+  ]
+}

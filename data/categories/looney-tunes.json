@@ -1,0 +1,281 @@
+{
+  "id": "looney-tunes",
+  "name": "Looney Tunes",
+  "questions": [
+    {
+      "id": "ltn-001",
+      "q": "What kind of comedy is Looney Tunes?",
+      "choices": [
+        "Classic cartoon slapstick",
+        "Horror",
+        "War",
+        "Cooking"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ltn-002",
+      "q": "Who is the famous rabbit trickster?",
+      "choices": [
+        "Daffy Duck",
+        "Bugs Bunny",
+        "Tweety",
+        "Sylvester"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ltn-003",
+      "q": "What is Bugs Bunny's famous line?",
+      "choices": [
+        "How you doin'",
+        "Bazinga",
+        "What's up, Doc?",
+        "Ew, David"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ltn-004",
+      "q": "Who is the greedy / angry duck?",
+      "choices": [
+        "Bugs",
+        "Porky",
+        "Taz",
+        "Daffy Duck"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ltn-005",
+      "q": "Who is the lisping pig?",
+      "choices": [
+        "Porky Pig",
+        "Bugs",
+        "Foghorn",
+        "Yosemite Sam"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ltn-006",
+      "q": "Who is the cat always after the bird?",
+      "choices": [
+        "Tweety",
+        "Sylvester",
+        "Taz",
+        "Wile E."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ltn-007",
+      "q": "Who is the little yellow bird?",
+      "choices": [
+        "Road Runner",
+        "Daffy",
+        "Tweety",
+        "Bugs"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ltn-008",
+      "q": "Who is the slow-speaking rooster?",
+      "choices": [
+        "Yosemite Sam",
+        "Bugs",
+        "Daffy",
+        "Foghorn Leghorn"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ltn-009",
+      "q": "Who is the coyote always chasing the bird?",
+      "choices": [
+        "Wile E. Coyote",
+        "Sylvester",
+        "Taz",
+        "Elmer Fudd"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ltn-010",
+      "q": "What is the Road Runner's sound?",
+      "choices": [
+        "Beep beep only",
+        "Meep meep!",
+        "Quack",
+        "Roar"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ltn-011",
+      "q": "Who is the hunter with the speech pattern?",
+      "choices": [
+        "Yosemite Sam",
+        "Bugs",
+        "Elmer Fudd",
+        "Marvin"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ltn-012",
+      "q": "Who is the little devil who spins?",
+      "choices": [
+        "Bugs",
+        "Daffy",
+        "Sylvester",
+        "The Tasmanian Devil (Taz)"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ltn-013",
+      "q": "What is one of the funniest bits?",
+      "choices": [
+        "Cartoon physics and fails",
+        "Silence",
+        "Taxes",
+        "Farming"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ltn-014",
+      "q": "What is Yosemite Sam known for?",
+      "choices": [
+        "Quiet",
+        "Angry cowboy energy",
+        "Sleepy",
+        "Kind"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ltn-015",
+      "q": "What is one reason kids love Looney Tunes?",
+      "choices": [
+        "Gore",
+        "Silence",
+        "Funny chases and catchphrases",
+        "Homework"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ltn-016",
+      "q": "Would this work for family trivia?",
+      "choices": [
+        "No, too adult",
+        "No, silent",
+        "No, war",
+        "Yes, classic and clean"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ltn-017",
+      "q": "Who is Marvin the Martian?",
+      "choices": [
+        "A space alien with a helmet",
+        "A cowboy",
+        "A chef",
+        "A coach"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ltn-018",
+      "q": "What is Bugs often doing?",
+      "choices": [
+        "Sleeping",
+        "Outsmarting hunters and rivals",
+        "Farming",
+        "Cooking"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ltn-019",
+      "q": "What is one classic gadget joke?",
+      "choices": [
+        "Only phones",
+        "Only cars",
+        "ACME products backfire",
+        "Only cakes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ltn-020",
+      "q": "What is the tone?",
+      "choices": [
+        "Horror",
+        "War",
+        "Silence",
+        "Silly cartoon fun"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ltn-021",
+      "q": "Who says Th-th-th-that's all folks?",
+      "choices": [
+        "Porky Pig",
+        "Bugs",
+        "Daffy",
+        "Taz"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ltn-022",
+      "q": "What is a famous pair?",
+      "choices": [
+        "Scooby and Shaggy",
+        "Wile E. Coyote and Road Runner",
+        "Tom and Jerry only",
+        "Chip and Dale"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ltn-023",
+      "q": "What is one good cartoon lesson?",
+      "choices": [
+        "Be mean",
+        "Quit early",
+        "Cheaters and bullies usually lose",
+        "Ignore friends"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ltn-024",
+      "q": "What kind of shorts are they?",
+      "choices": [
+        "Documentary",
+        "News",
+        "Cooking",
+        "Animated comedy shorts"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ltn-025",
+      "q": "What is Daffy's rivalry like with Bugs?",
+      "choices": [
+        "Jealousy and funny competition",
+        "Silence",
+        "Farming",
+        "Sleeping"
+      ],
+      "correct": 0
+    }
+  ]
+}

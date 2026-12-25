@@ -1,0 +1,281 @@
+{
+  "id": "pokemon",
+  "name": "Pokemon",
+  "questions": [
+    {
+      "id": "pkm-001",
+      "q": "What is the name of the franchise about collecting creatures?",
+      "choices": [
+        "Pokemon",
+        "Digimon",
+        "Skylanders",
+        "Bakugan"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pkm-002",
+      "q": "Who is the most famous yellow Pokemon?",
+      "choices": [
+        "Eevee",
+        "Pikachu",
+        "Charmander",
+        "Mewtwo"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pkm-003",
+      "q": "What is Ash's first famous partner in the anime?",
+      "choices": [
+        "Bulbasaur",
+        "Squirtle",
+        "Pikachu",
+        "Eevee"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pkm-004",
+      "q": "What device stores Pokemon?",
+      "choices": [
+        "A phone",
+        "A backpack",
+        "A hat",
+        "A Poke Ball"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pkm-005",
+      "q": "What is the goal of many trainers?",
+      "choices": [
+        "Catch and train Pokemon / badges",
+        "Cooking",
+        "Farming",
+        "Sleeping"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pkm-006",
+      "q": "What type is Pikachu?",
+      "choices": [
+        "Fire",
+        "Electric",
+        "Water",
+        "Grass"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pkm-007",
+      "q": "What type is Charmander's line?",
+      "choices": [
+        "Water",
+        "Grass",
+        "Fire",
+        "Ice"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pkm-008",
+      "q": "What type is Squirtle's line?",
+      "choices": [
+        "Fire",
+        "Grass",
+        "Rock",
+        "Water"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pkm-009",
+      "q": "What type is Bulbasaur's line?",
+      "choices": [
+        "Grass",
+        "Fire",
+        "Water",
+        "Ghost"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pkm-010",
+      "q": "What is the professor name in Kanto often?",
+      "choices": [
+        "Professor Elm",
+        "Professor Oak",
+        "Professor Birch",
+        "Professor Ivy"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pkm-011",
+      "q": "What is one theme?",
+      "choices": [
+        "War",
+        "Taxes",
+        "Friendship and adventure",
+        "Silence"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pkm-012",
+      "q": "Would this work for family trivia?",
+      "choices": [
+        "No, too adult",
+        "No, silent",
+        "No, war",
+        "Yes, extremely kid popular"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pkm-013",
+      "q": "What is one of the battle styles?",
+      "choices": [
+        "Pokemon battles with moves/types",
+        "Only soccer",
+        "Only golf",
+        "Only tennis"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pkm-014",
+      "q": "What is one reason kids love Pokemon?",
+      "choices": [
+        "Gore",
+        "Collecting and battling friends",
+        "Silence",
+        "Homework"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pkm-015",
+      "q": "What is one famous evolution idea?",
+      "choices": [
+        "They vanish",
+        "They sleep",
+        "Pokemon evolve into stronger forms",
+        "They farm"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pkm-016",
+      "q": "What is a Gym?",
+      "choices": [
+        "A mall",
+        "A farm",
+        "A boat",
+        "A place to earn badges / battle leaders"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pkm-017",
+      "q": "What is one of the famous regions?",
+      "choices": [
+        "Kanto / Johto / Hoenn and more",
+        "Only Mars",
+        "Only Egypt",
+        "Only Antarctica"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pkm-018",
+      "q": "What is one good message?",
+      "choices": [
+        "Be mean",
+        "Train hard and be a good friend",
+        "Quit early",
+        "Ignore friends"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pkm-019",
+      "q": "Who is Jessie and James style team?",
+      "choices": [
+        "Team Ninja",
+        "Team Apple",
+        "Team Rocket",
+        "Team Galaxy"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pkm-020",
+      "q": "What is one of Pikachu's sounds?",
+      "choices": [
+        "Meow",
+        "Roar",
+        "Neigh",
+        "Pika pika!"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pkm-021",
+      "q": "Would this be good for mixed-age trivia?",
+      "choices": [
+        "Yes",
+        "No",
+        "Only adults",
+        "Only silence"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pkm-022",
+      "q": "What is one of the card game / show vibes?",
+      "choices": [
+        "Only cooking",
+        "Games, shows, and trading cards",
+        "Only farming",
+        "Only traffic"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pkm-023",
+      "q": "What is one of Ash's dreams?",
+      "choices": [
+        "To be a chef",
+        "To be a pilot",
+        "To be a Pokemon Master",
+        "To be a farmer"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pkm-024",
+      "q": "What is one of the fun type matchups?",
+      "choices": [
+        "Only color",
+        "Only size",
+        "Only weight",
+        "Water beats Fire style type chart"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pkm-025",
+      "q": "What is one of the best takeaways?",
+      "choices": [
+        "Teamwork between trainers and Pokemon",
+        "Greed",
+        "Fear",
+        "Meanness"
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "id": "kung-fu-panda",
+  "name": "Kung Fu Panda",
+  "questions": [
+    {
+      "id": "kfp-001",
+      "q": "Who is the panda hero?",
+      "choices": [
+        "Po",
+        "Tigress",
+        "Shifu",
+        "Tai Lung"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kfp-002",
+      "q": "What is Po's favorite food?",
+      "choices": [
+        "Salad",
+        "Noodles / dumplings",
+        "Soap",
+        "Rocks"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kfp-003",
+      "q": "Who is the wise red panda master?",
+      "choices": [
+        "Oogway",
+        "Tigress",
+        "Master Shifu",
+        "Mantis"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kfp-004",
+      "q": "Who is the wise tortoise master?",
+      "choices": [
+        "Shifu",
+        "Po",
+        "Crane",
+        "Master Oogway"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "kfp-005",
+      "q": "What is Po's dream early on?",
+      "choices": [
+        "To do kung fu / be a hero",
+        "To be a chef only",
+        "To sleep",
+        "To farm"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kfp-006",
+      "q": "Who is the fierce tiger warrior?",
+      "choices": [
+        "Viper",
+        "Tigress",
+        "Crane",
+        "Monkey"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kfp-007",
+      "q": "What is one theme?",
+      "choices": [
+        "War",
+        "Taxes",
+        "Believing in yourself / training hard",
+        "Silence"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kfp-008",
+      "q": "Who is the villain snow leopard in the first film?",
+      "choices": [
+        "Kai",
+        "Chameleon",
+        "Shen",
+        "Tai Lung"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "kfp-009",
+      "q": "What is the Dragon Warrior idea?",
+      "choices": [
+        "A chosen kung fu hero",
+        "A chef title",
+        "A pilot",
+        "A farmer"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kfp-010",
+      "q": "Would this work for family trivia?",
+      "choices": [
+        "No, too adult",
+        "Yes, beloved by kids",
+        "No, silent",
+        "No, war"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kfp-011",
+      "q": "What is one of Po's qualities?",
+      "choices": [
+        "Silence",
+        "Meanness",
+        "Big heart and humor",
+        "Sleeping"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kfp-012",
+      "q": "What is one fun action style?",
+      "choices": [
+        "Only soccer",
+        "Only golf",
+        "Only tennis",
+        "Wushu / animated kung fu"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "kfp-013",
+      "q": "What is one good message?",
+      "choices": [
+        "There is no secret ingredient / be yourself",
+        "Quit early",
+        "Be mean",
+        "Ignore friends"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kfp-014",
+      "q": "Who is Master Oogway known for?",
+      "choices": [
+        "Jokes",
+        "Wisdom and calm quotes",
+        "Sleeping",
+        "Farming"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kfp-015",
+      "q": "What is the Jade Palace?",
+      "choices": [
+        "A mall",
+        "A farm",
+        "Where the kung fu masters train",
+        "A boat"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kfp-016",
+      "q": "What is one of the Furious Five?",
+      "choices": [
+        "Only Po",
+        "Only Oogway",
+        "Only Shifu",
+        "Tigress, Monkey, Viper, Crane, Mantis"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "kfp-017",
+      "q": "What is Po's dad's noodle shop vibe?",
+      "choices": [
+        "A cozy family noodle shop",
+        "A bank",
+        "A school",
+        "A fort"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kfp-018",
+      "q": "What is one reason people love the movie?",
+      "choices": [
+        "Gore",
+        "Funny hero journey",
+        "Silence",
+        "Taxes"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kfp-019",
+      "q": "Would girls and boys both like this?",
+      "choices": [
+        "No",
+        "Only adults",
+        "Yes, action and heart",
+        "Only silence"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kfp-020",
+      "q": "What is one of Shifu's early doubts?",
+      "choices": [
+        "Who to cook for",
+        "Where to sleep",
+        "What to farm",
+        "Whether Po can be the hero"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "kfp-021",
+      "q": "What is one of the movie's best parts?",
+      "choices": [
+        "Training montages and friendship",
+        "Gore",
+        "Fear",
+        "Greed"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kfp-022",
+      "q": "What is Po's skill growth?",
+      "choices": [
+        "Quit",
+        "From noodle fan to Dragon Warrior",
+        "Hide",
+        "Sleep"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kfp-023",
+      "q": "What is one of the funny Po habits?",
+      "choices": [
+        "Silence",
+        "Taxes",
+        "Food thinking / accidental awesomeness",
+        "Traffic"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kfp-024",
+      "q": "Would this be good for trivia night?",
+      "choices": [
+        "No",
+        "Only silence",
+        "Only war",
+        "Yes, quotable and fun"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "kfp-025",
+      "q": "What is one of the franchise's later ideas?",
+      "choices": [
+        "More adventures / new villains / family themes",
+        "Only cooking",
+        "Only farming",
+        "Only sleep"
+      ],
+      "correct": 0
+    }
+  ]
+}

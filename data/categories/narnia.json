@@ -1,0 +1,281 @@
+{
+  "id": "narnia",
+  "name": "The Chronicles of Narnia",
+  "questions": [
+    {
+      "id": "nrn-001",
+      "q": "Who wrote The Chronicles of Narnia?",
+      "choices": [
+        "C.S. Lewis",
+        "J.R.R. Tolkien",
+        "Rick Riordan",
+        "Erin Hunter"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nrn-002",
+      "q": "What is the famous doorway into Narnia?",
+      "choices": [
+        "A train",
+        "A wardrobe / closet",
+        "A boat",
+        "A car"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nrn-003",
+      "q": "Who are the main siblings who visit Narnia?",
+      "choices": [
+        "The Baudelaires",
+        "The Weasleys",
+        "The Pevensie children",
+        "The Everdeens"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nrn-004",
+      "q": "Who is the great lion guide?",
+      "choices": [
+        "Simba",
+        "Toothless",
+        "Bagheera",
+        "Aslan"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nrn-005",
+      "q": "Who is the false queen with Turkish delight temptation?",
+      "choices": [
+        "The White Witch",
+        "Maleficent",
+        "Ursula",
+        "Gothel"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nrn-006",
+      "q": "What is one theme?",
+      "choices": [
+        "War only",
+        "Courage, faith, and goodness",
+        "Taxes",
+        "Silence"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nrn-007",
+      "q": "What is the first book often called?",
+      "choices": [
+        "Prince Caspian",
+        "The Voyage of the Dawn Treader",
+        "The Lion, the Witch and the Wardrobe",
+        "The Silver Chair"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nrn-008",
+      "q": "What season does the White Witch keep Narnia in?",
+      "choices": [
+        "Always summer",
+        "Always rain",
+        "Always night",
+        "Always winter, never Christmas"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nrn-009",
+      "q": "What is one of the children's names?",
+      "choices": [
+        "Peter / Susan / Edmund / Lucy",
+        "Only Harry",
+        "Only Katniss",
+        "Only Frodo"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nrn-010",
+      "q": "Would this work for family trivia?",
+      "choices": [
+        "No, too adult",
+        "Yes, classic family fantasy",
+        "No, silent",
+        "No, war"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nrn-011",
+      "q": "What is Narnia like?",
+      "choices": [
+        "A school",
+        "A farm",
+        "A magical world of talking animals and quests",
+        "A mall"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nrn-012",
+      "q": "What does Aslan represent?",
+      "choices": [
+        "A villain",
+        "A chef",
+        "A pilot",
+        "Goodness and sacrifice / heart of the stories"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nrn-013",
+      "q": "What is one reason people love Narnia?",
+      "choices": [
+        "Adventure and wonder",
+        "Gore",
+        "Silence",
+        "Taxes"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nrn-014",
+      "q": "What is the wardrobe?",
+      "choices": [
+        "A monster",
+        "A portal to Narnia",
+        "A boat",
+        "A horse"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nrn-015",
+      "q": "Who is Mr. Tumnus?",
+      "choices": [
+        "A lion",
+        "A wolf",
+        "A faun friend of Lucy",
+        "A shark"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nrn-016",
+      "q": "What is one of the best parts?",
+      "choices": [
+        "Cooking",
+        "Laundry",
+        "Traffic",
+        "Talking animals and quests"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nrn-017",
+      "q": "Would kids understand the stories?",
+      "choices": [
+        "Yes, adventure classics",
+        "No",
+        "Only adults",
+        "Only silence"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nrn-018",
+      "q": "What is one of the later books' ideas?",
+      "choices": [
+        "Only school",
+        "More journeys to Narnia and ships like the Dawn Treader",
+        "Only sports",
+        "Only cooking"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nrn-019",
+      "q": "What is one good message?",
+      "choices": [
+        "Be mean",
+        "Quit early",
+        "Stand up for what is right",
+        "Ignore friends"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nrn-020",
+      "q": "What is the land of Narnia's magic vibe?",
+      "choices": [
+        "Space station",
+        "City mall",
+        "Farm",
+        "Mythic fantasy world"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nrn-021",
+      "q": "Who is Edmund's early mistake arc?",
+      "choices": [
+        "Temptation and redemption",
+        "He is a robot",
+        "He is a coach",
+        "He is a plant"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nrn-022",
+      "q": "What is one of the most famous lines energy?",
+      "choices": [
+        "Only taxes",
+        "Narnia and Aslan adventure",
+        "Only traffic",
+        "Only socks"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nrn-023",
+      "q": "Would this be good for trivia?",
+      "choices": [
+        "No",
+        "Only silence",
+        "Yes, well known",
+        "Only war"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nrn-024",
+      "q": "What is one of the big creatures?",
+      "choices": [
+        "Only goldfish",
+        "Only cats",
+        "Only pigeons",
+        "Centaurs / fauns / talking beasts"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nrn-025",
+      "q": "What is one of the books' strengths?",
+      "choices": [
+        "Imagination and moral courage",
+        "Gore",
+        "Fear",
+        "Greed"
+      ],
+      "correct": 0
+    }
+  ]
+}
