@@ -222,8 +222,9 @@ export function initFunnel(app) {
         });
       btnContinue.textContent = 'Next';
       btnContinue.disabled = !allMaxed;
-      btnContinue.classList.toggle('btn-primary', allMaxed);
-      btnContinue.classList.toggle('btn-ghost', !allMaxed);
+      // Same box always — only color/opacity change (no size jump).
+      btnContinue.classList.add('btn-primary');
+      btnContinue.classList.remove('btn-ghost', 'btn-success', 'btn-accent');
       btnContinue.title = allMaxed
         ? 'Everyone has picked — go to the next round'
         : 'Available when every player has used all their picks (or the timer ends)';
