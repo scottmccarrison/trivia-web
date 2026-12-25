@@ -376,6 +376,10 @@ export function initGame(app) {
       myChoice: myChoice == null ? null : Number(myChoice),
       pointsDelta: msg.pointsDelta,
       scoreboard: msg.scoreboard,
+      questionId: qid,
+      categoryId: app.state.selectedCategory || null,
+      n: currentQuestion?.n,
+      total: currentQuestion?.total,
     };
     app.state.you = app.state.you || {};
     if (meSpectator) {

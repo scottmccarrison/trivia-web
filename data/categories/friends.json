@@ -26,14 +26,16 @@
     },
     {
       "id": "frd-003",
-      "q": "Who lives across the hall from Joey in early seasons?",
+      "q": "Who is Joey's roommate in early seasons?",
       "choices": [
         "Ross",
         "Monica",
         "Chandler",
         "Rachel"
       ],
-      "correct": 2
+      "correct": 2,
+      "confidence": "high",
+      "source": "canon / well-known fact"
     },
     {
       "id": "frd-004",

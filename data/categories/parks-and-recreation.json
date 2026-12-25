@@ -26,14 +26,16 @@
     },
     {
       "id": "pnr-003",
-      "q": "Who is Leslie's cheerful assistant / friend?",
+      "q": "Who is Leslie's deadpan intern and later assistant?",
       "choices": [
         "Tom Haverford",
         "Ann Perkins",
         "April Ludgate",
         "Donna"
       ],
-      "correct": 2
+      "correct": 2,
+      "confidence": "high",
+      "source": "canon / well-known fact"
     },
     {
       "id": "pnr-004",

@@ -103,14 +103,16 @@
     },
     {
       "id": "enc-010",
-      "q": "What instrument does Mirabel love?",
+      "q": "What gift does Isabela usually show off first?",
       "choices": [
-        "Violin only",
-        "Arepa and family music / accordion vibes in songs",
-        "Trumpet",
-        "Harp"
+        "Making perfect flowers and plants",
+        "Super strength",
+        "Weather control",
+        "Shapeshifting"
       ],
-      "correct": 1
+      "correct": 0,
+      "confidence": "high",
+      "source": "canon / well-known fact"
     },
     {
       "id": "enc-011",

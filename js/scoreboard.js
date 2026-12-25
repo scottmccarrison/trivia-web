@@ -13,6 +13,73 @@ export function initScoreboard(app) {
   const podium = document.getElementById('podium');
   const btnPlayAgain = document.getElementById('btn-play-again');
   const btnRematch = document.getElementById('btn-rematch');
+  const btnReport = document.getElementById('btn-q-report');
+  const reportMenu = document.getElementById('q-report-menu');
+
+  /**
+   * Open a prefilled GitHub issue (user submits while signed in).
+   * @param {'question'|'answer'} kind
+   */
+  function openQuestionReport(kind) {
+    const last = app.state.lastResult || {};
+    const lines = [
+      `**Type:** ${kind === 'question' ? 'Question wording/content is wrong' : 'Correct answer is wrong'}`,
+      '',
+      `**Room:** ${app.state.roomCode || 'n/a'}`,
+      `**Category:** ${last.categoryId || app.state.selectedCategory || 'n/a'}`,
+      `**Question id:** ${last.questionId ?? 'n/a'}`,
+      `**Position:** ${last.n ?? '?'}/${last.total ?? '?'}`,
+      '',
+      `**Question:** ${last.q || '(missing)'}`,
+      '',
+      '**Choices:**',
+      ...(Array.isArray(last.choices) ? last.choices.map((c, i) => {
+        const mark = i === last.correctIndex ? ' (marked correct)' : '';
+        const mine = i === last.myChoice ? ' (your pick)' : '';
+        return `${i}. ${c}${mark}${mine}`;
+      }) : []),
+      '',
+      '**What is wrong:**',
+      'Explain briefly here.',
+    ];
+    const title =
+      kind === 'question'
+        ? `Bad question: ${String(last.questionId ?? 'unknown')}`
+        : `Wrong answer key: ${String(last.questionId ?? 'unknown')}`;
+    const url =
+      'https://github.com/scottmccarrison/trivia-web/issues/new' +
+      `?labels=bug&title=${encodeURIComponent(title)}` +
+      `&body=${encodeURIComponent(lines.join('\n'))}`;
+    window.open(url, '_blank', 'noopener,noreferrer');
+    if (reportMenu) reportMenu.classList.add('hidden');
+    if (btnReport) btnReport.setAttribute('aria-expanded', 'false');
+    app.toast('Opened GitHub issue draft');
+  }
+
+  if (btnReport) {
+    btnReport.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const open = reportMenu && reportMenu.classList.contains('hidden');
+      if (reportMenu) reportMenu.classList.toggle('hidden', !open);
+      btnReport.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+  if (reportMenu) {
+    reportMenu.addEventListener('click', (e) => {
+      const t = /** @type {HTMLElement} */ (e.target);
+      const btn = t.closest('.q-report-opt');
+      if (!btn) return;
+      const kind = btn.getAttribute('data-kind') === 'answer' ? 'answer' : 'question';
+      openQuestionReport(kind);
+    });
+  }
+  document.addEventListener('click', (e) => {
+    if (!reportMenu || reportMenu.classList.contains('hidden')) return;
+    const t = /** @type {HTMLElement} */ (e.target);
+    if (t.closest && t.closest('.q-report-wrap')) return;
+    reportMenu.classList.add('hidden');
+    if (btnReport) btnReport.setAttribute('aria-expanded', 'false');
+  });
 
   /**
    * Sort standings by rank then score desc. Spectators keep null scores

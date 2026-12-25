@@ -147,14 +147,16 @@
     },
     {
       "id": "ofc-014",
-      "q": "What kind of business is Jim's wife's family background connected to in office jokes about paper?",
+      "q": "What is the name of the paper company Michael starts after leaving Dunder Mifflin?",
       "choices": [
-        "Restaurant ownership",
-        "Paper sales",
-        "Car sales",
-        "Real estate"
+        "Michael Scott Paper Company",
+        "Schrute Farms Paper",
+        "The Paper Company",
+        "Scott & Co"
       ],
-      "correct": 1
+      "correct": 0,
+      "confidence": "high",
+      "source": "canon / well-known fact"
     },
     {
       "id": "ofc-015",

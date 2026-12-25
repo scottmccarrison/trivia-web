@@ -48,14 +48,16 @@
     },
     {
       "id": "ngj-005",
-      "q": "Who is the evil warlord uncle?",
+      "q": "Who is the evil warlord and Sensei Wu's brother?",
       "choices": [
         "Lord Garmadon",
         "Sensei Wu",
         "Nadakhan",
         "Pythor"
       ],
-      "correct": 0
+      "correct": 0,
+      "confidence": "high",
+      "source": "canon / well-known fact"
     },
     {
       "id": "ngj-006",
@@ -130,9 +132,11 @@
         "Sleeping",
         "Farming",
         "Cooking",
-        "Wisms / tea / guidance"
+        "Wisdom / tea / guidance"
       ],
-      "correct": 3
+      "correct": 3,
+      "confidence": "high",
+      "source": "canon / well-known fact"
     },
     {
       "id": "ngj-013",

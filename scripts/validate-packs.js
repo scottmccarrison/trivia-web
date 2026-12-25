@@ -89,6 +89,17 @@ function validateQuestion(q, idx, label, seenIds, seenQ) {
     }
   }
 
+  // Factcheck notes (optional but recommended on franchise packs).
+  if (q.confidence != null) {
+    const c = String(q.confidence);
+    if (!['high', 'medium', 'low'].includes(c)) {
+      err(`${where}: confidence must be high|medium|low (got "${c}")`);
+    }
+  }
+  if (q.source != null && (typeof q.source !== 'string' || !q.source.trim())) {
+    err(`${where}: source must be a non-empty string when present`);
+  }
+
   if (!Number.isInteger(q.correct)) {
     err(`${where}: "correct" must be an integer`);
   } else if (q.correct < 0 || q.correct > 3) {

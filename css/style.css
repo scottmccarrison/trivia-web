@@ -1311,6 +1311,71 @@ input#join-code {
   color: #e8e8ef;
 }
 
+.sb-answer-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.sb-answer-head .sb-question {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.q-report-wrap {
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.q-report-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: #1a1a24;
+  cursor: pointer;
+  font-size: 15px;
+  line-height: 1;
+  opacity: 0.75;
+}
+
+.q-report-btn:hover,
+.q-report-btn:focus-visible {
+  opacity: 1;
+  border-color: rgba(255, 180, 80, 0.5);
+}
+
+.q-report-menu {
+  position: absolute;
+  top: 36px;
+  right: 0;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 160px;
+  padding: 6px;
+  border-radius: 10px;
+  background: #22222e;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.q-report-opt {
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #e8e8f0;
+  padding: 10px 12px;
+  text-align: left;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.q-report-opt:hover {
+  background: #2c2c3c;
+}
+
 .sb-correct {
   margin: 0;
   font-size: 15px;

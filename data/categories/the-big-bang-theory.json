@@ -4,14 +4,16 @@
   "questions": [
     {
       "id": "bbt-001",
-      "q": "Who is the experimental physicist / main genius?",
+      "q": "Who is the theoretical physicist / main genius?",
       "choices": [
         "Sheldon Cooper",
         "Leonard Hofstadter",
         "Howard Wolowitz",
         "Raj Koothrappali"
       ],
-      "correct": 0
+      "correct": 0,
+      "confidence": "high",
+      "source": "canon / well-known fact"
     },
     {
       "id": "bbt-002",
