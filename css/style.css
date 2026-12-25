@@ -1671,6 +1671,16 @@ input#join-code {
   gap: 8px;
   justify-content: center;
   margin: 10px 0 4px;
+  flex-wrap: wrap;
+}
+
+.react-bar.is-scroll {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  justify-content: flex-start;
+  padding-bottom: 4px;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
 }
 
 .react-btn {
@@ -1682,10 +1692,38 @@ input#join-code {
   cursor: pointer;
   font-size: 18px;
   line-height: 1;
+  flex: 0 0 auto;
 }
 
 .react-btn:active {
   transform: translateY(1px);
+}
+
+.reaction-feed {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  min-height: 28px;
+  margin: 8px 0 2px;
+  align-items: center;
+  justify-content: center;
+}
+
+.reaction-feed-item {
+  font-size: 18px;
+  line-height: 1;
+  animation: react-pop 0.25s ease both;
+}
+
+@keyframes react-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
 }
 
 .react-float {
@@ -1693,7 +1731,12 @@ input#join-code {
   font-size: 28px;
   pointer-events: none;
   z-index: 30;
-  animation: react-float 1.5s ease-out forwards;
+  animation: react-float 2.6s ease-out forwards;
+}
+
+.react-float-decor {
+  font-size: 34px;
+  animation-duration: 3s;
 }
 
 @keyframes react-float {
@@ -1701,13 +1744,13 @@ input#join-code {
     opacity: 0;
     transform: translateY(12px) scale(0.8);
   }
-  15% {
+  12% {
     opacity: 1;
     transform: translateY(0) scale(1.05);
   }
   100% {
     opacity: 0;
-    transform: translateY(-90px) scale(1);
+    transform: translateY(-110px) scale(1);
   }
 }
 

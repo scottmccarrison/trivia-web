@@ -82,13 +82,7 @@
         </div>
         <span id="qcount-note" class="qcount-note">10 questions</span>
       </div>
-      <div class="react-bar" data-react-bar aria-label="Reactions">
-        <button type="button" class="react-btn" data-emoji="👍">👍</button>
-        <button type="button" class="react-btn" data-emoji="😂">😂</button>
-        <button type="button" class="react-btn" data-emoji="🔥">🔥</button>
-        <button type="button" class="react-btn" data-emoji="😮">😮</button>
-        <button type="button" class="react-btn" data-emoji="🎉">🎉</button>
-      </div>
+      <div class="react-bar" data-react-bar aria-label="Reactions"></div>
       <div class="actions">
         <button id="btn-ready" type="button" class="btn btn-primary">Ready</button>
         <button id="btn-start-game" type="button" class="btn btn-accent hidden" disabled>Start</button>
@@ -157,6 +151,8 @@
       </div>
       <h2 id="q-prompt" class="q-prompt">…</h2>
       <div id="answer-tiles" class="answer-tiles" role="group" aria-label="Answers"></div>
+      <div id="q-reaction-feed" class="reaction-feed" data-reaction-feed aria-live="polite"></div>
+      <div class="react-bar" data-react-bar aria-label="Reactions"></div>
       <p id="q-status" class="status" aria-live="polite"></p>
       <div class="host-tools hidden" id="q-host-tools">
         <button id="btn-skip-q" type="button" class="btn btn-ghost btn-sm">Skip</button>
@@ -205,13 +201,8 @@
         <p id="sb-correct" class="sb-correct"></p>
       </div>
       <ol id="sb-list" class="sb-list" aria-live="polite"></ol>
-      <div class="react-bar" data-react-bar aria-label="Reactions">
-        <button type="button" class="react-btn" data-emoji="👍">👍</button>
-        <button type="button" class="react-btn" data-emoji="😂">😂</button>
-        <button type="button" class="react-btn" data-emoji="🔥">🔥</button>
-        <button type="button" class="react-btn" data-emoji="😮">😮</button>
-        <button type="button" class="react-btn" data-emoji="🎉">🎉</button>
-      </div>
+      <div id="sb-reaction-feed" class="reaction-feed" data-reaction-feed aria-live="polite"></div>
+      <div class="react-bar" data-react-bar aria-label="Reactions"></div>
       <p id="sb-waiting" class="status hidden">Waiting for the host…</p>
       <div class="actions">
         <button id="btn-next-question" type="button" class="btn btn-primary hidden">Next question</button>
