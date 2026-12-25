@@ -662,6 +662,32 @@ input#join-code {
   min-width: 0;
 }
 
+.funnel-topic {
+  grid-column: 1 / -1;
+  margin: 14px 0 6px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #9aa3b5;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: #12141c;
+  padding: 6px 2px 4px;
+}
+
+.funnel-topic:first-child {
+  margin-top: 0;
+}
+
+.funnel-topic-grid {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
 /* Keep 2 columns even when .category-grid collapses on narrow screens. */
 .category-grid.funnel-grid {
   grid-template-columns: repeat(2, minmax(0, 1fr));

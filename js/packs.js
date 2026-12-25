@@ -127,6 +127,7 @@ export async function loadCategories(url) {
         id: c.id,
         name: c.name,
         questionCount: Number.isFinite(c.questionCount) ? c.questionCount : 40,
+        topic: typeof c.topic === 'string' ? c.topic : '',
       }));
     if (cleaned.length === 0) throw new Error('no valid categories');
     cache = cleaned;
@@ -135,6 +136,24 @@ export async function loadCategories(url) {
     console.warn('categories fetch failed, using fallback list', e);
     cache = FALLBACK_CATEGORIES.slice();
     return cache;
+  }
+}
+
+/**
+ * Load topic groups for the funnel UI (optional; empty on failure).
+ * @returns {Promise<{id:string,name:string,packs:string[]}[]>}
+ */
+export async function loadTopics() {
+  try {
+    const resp = await fetch(`${urlPrefix()}/data/taxonomy.json`, { cache: 'no-cache' });
+    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+    const body = await resp.json();
+    const topics = Array.isArray(body?.topics) ? body.topics : [];
+    return topics
+      .filter((t) => t && typeof t.id === 'string' && Array.isArray(t.packs))
+      .map((t) => ({ id: t.id, name: t.name || t.id, packs: t.packs }));
+  } catch {
+    return [];
   }
 }
 
