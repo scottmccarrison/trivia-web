@@ -16,7 +16,7 @@ import { pressFeedback, buzz } from './audio.js';
 /** localStorage key for pinned category ids (JSON string array). */
 const FAVORITES_KEY = 'trivia:favorites';
 /** Collapsed topic ids (session-long hide of a section body). */
-const COLLAPSED_KEY = 'trivia:collapsedTopics';
+const EXPANDED_KEY = 'trivia:expandedTopics';
 /** Fully hidden topic ids (section removed from the grid). */
 const HIDDEN_KEY = 'trivia:hiddenTopics';
 /** Recently picked category ids (most recent first). */
@@ -52,7 +52,8 @@ export function initFunnel(app) {
   /** Pinned category ids (persisted in localStorage). */
   let favorites = loadFavorites();
   /** Collapsed topic ids. */
-  let collapsed = loadIdSet(COLLAPSED_KEY);
+  /** Expanded section ids. Empty set = everything starts collapsed. */
+  let expanded = loadIdSet(EXPANDED_KEY);
   /** Hidden topic ids. */
   let hidden = loadIdSet(HIDDEN_KEY);
   /** Recently picked category ids (most recent first). */
@@ -152,9 +153,9 @@ export function initFunnel(app) {
 
   /** @param {string} tid */
   function toggleCollapsed(tid) {
-    if (collapsed.has(tid)) collapsed.delete(tid);
-    else collapsed.add(tid);
-    saveIds(COLLAPSED_KEY, collapsed);
+    if (expanded.has(tid)) expanded.delete(tid);
+    else expanded.add(tid);
+    saveIds(EXPANDED_KEY, expanded);
     render();
   }
 
@@ -174,17 +175,15 @@ export function initFunnel(app) {
   }
 
   function collapseAllTopics() {
-    collapsed.add('favorites');
-    collapsed.add('recent');
-    for (const t of topics) collapsed.add(t.id);
-    collapsed.add('other');
-    saveIds(COLLAPSED_KEY, collapsed);
+    expanded = new Set();
+    saveIds(EXPANDED_KEY, expanded);
     render();
   }
 
   function expandAllTopics() {
-    collapsed = new Set();
-    saveIds(COLLAPSED_KEY, collapsed);
+    expanded = new Set(['favorites', 'recent', 'other']);
+    for (const t of topics) expanded.add(t.id);
+    saveIds(EXPANDED_KEY, expanded);
     render();
   }
 
@@ -425,7 +424,7 @@ export function initFunnel(app) {
       const appendCollapsible = (tid, label, list, extraClass = '', allowHide = false) => {
         if (!list.length) return;
         if (allowHide && hidden.has(tid)) return;
-        const isCollapsed = collapsed.has(tid);
+        const isCollapsed = !expanded.has(tid);
         const section = document.createElement('div');
         section.className =
           'funnel-topic-section' +
