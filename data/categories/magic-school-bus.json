@@ -1,0 +1,281 @@
+{
+  "id": "magic-school-bus",
+  "name": "The Magic School Bus",
+  "questions": [
+    {
+      "id": "msb-001",
+      "q": "Who is the famous teacher with wild field trips?",
+      "choices": [
+        "Ms. Frizzle",
+        "Miss Honey",
+        "Mrs. Puff",
+        "Ms. Finster"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "msb-002",
+      "q": "What do the kids ride on magical trips?",
+      "choices": [
+        "A rocket",
+        "The Magic School Bus",
+        "A boat",
+        "A train"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "msb-003",
+      "q": "What subject does Ms. Frizzle teach in adventures?",
+      "choices": [
+        "Cooking",
+        "Driving",
+        "Science",
+        "Farming"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "msb-004",
+      "q": "What is one of the bus's abilities?",
+      "choices": [
+        "It sleeps",
+        "It cries",
+        "It farms",
+        "It transforms for science trips"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "msb-005",
+      "q": "Who is one of the students often?",
+      "choices": [
+        "Arnold / Keesha / Wanda / Carlos and classmates",
+        "A shark",
+        "A horse",
+        "A plant"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "msb-006",
+      "q": "What is Arnold known for?",
+      "choices": [
+        "Being mean",
+        "Being cautious / hoping no danger",
+        "Being a pilot",
+        "Being a chef"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "msb-007",
+      "q": "What is one theme?",
+      "choices": [
+        "War",
+        "Space only",
+        "Curiosity and science learning",
+        "Taxes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "msb-008",
+      "q": "What is one trip topic?",
+      "choices": [
+        "Only cakes",
+        "Only socks",
+        "Only shoes",
+        "Space, body, ocean, weather, and more"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "msb-009",
+      "q": "What is Ms. Frizzle's style?",
+      "choices": [
+        "Exciting dress-up and big questions",
+        "Silent",
+        "Sleepy",
+        "Angry"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "msb-010",
+      "q": "Would this work for family trivia?",
+      "choices": [
+        "No, too adult",
+        "Yes, perfect science kids show",
+        "No, silent",
+        "No, war"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "msb-011",
+      "q": "What do the kids learn to do?",
+      "choices": [
+        "Quit",
+        "Hide",
+        "Ask questions and explore",
+        "Cheat"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "msb-012",
+      "q": "What is the bus often called?",
+      "choices": [
+        "The Bat Bus",
+        "The Ghost Bus",
+        "The Fun Truck",
+        "The Magic School Bus"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "msb-013",
+      "q": "What is one good message?",
+      "choices": [
+        "Science is an adventure",
+        "Be mean",
+        "Quit early",
+        "Ignore friends"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "msb-014",
+      "q": "Who is the lizard / class pet vibe in some versions?",
+      "choices": [
+        "Pal",
+        "Liz the lizard",
+        "Perry",
+        "Scooby"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "msb-015",
+      "q": "What is one fun show detail?",
+      "choices": [
+        "They sleep always",
+        "They farm",
+        "They shrink or fly or dive into topics",
+        "They cook"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "msb-016",
+      "q": "What kind of show is it?",
+      "choices": [
+        "Horror",
+        "War",
+        "Cooking",
+        "Educational animated adventure"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "msb-017",
+      "q": "What does Carlos love?",
+      "choices": [
+        "Puns / jokes",
+        "Silence",
+        "Sleeping",
+        "Farming"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "msb-018",
+      "q": "What is one reason teachers love it?",
+      "choices": [
+        "Gore",
+        "Science made exciting",
+        "Silence",
+        "Traffic"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "msb-019",
+      "q": "What is Arnold's catchphrase vibe?",
+      "choices": [
+        "Bazinga",
+        "Pivot",
+        "I should have stayed home today",
+        "Ew David"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "msb-020",
+      "q": "What is a famous topic episode?",
+      "choices": [
+        "Laundry",
+        "Taxes",
+        "Traffic",
+        "Inside the human body / solar system"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "msb-021",
+      "q": "What does Ms. Frizzle say about mistakes?",
+      "choices": [
+        "Take chances / get messy",
+        "Quit",
+        "Hide",
+        "Sleep"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "msb-022",
+      "q": "Who is the bus driver sometimes / assistant?",
+      "choices": [
+        "A shark",
+        "The bus is magic / Liz helps",
+        "A robot",
+        "A horse"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "msb-023",
+      "q": "Would kids learn from this?",
+      "choices": [
+        "No, nothing",
+        "Only fear",
+        "Yes, science curiosity",
+        "Only sleep"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "msb-024",
+      "q": "What is one of the best parts?",
+      "choices": [
+        "Gore",
+        "Silence",
+        "Greeds",
+        "Wonder and discovery"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "msb-025",
+      "q": "What is the show's age vibe?",
+      "choices": [
+        "Great for kids and families",
+        "Adult only",
+        "Horror only",
+        "Silent"
+      ],
+      "correct": 0
+    }
+  ]
+}

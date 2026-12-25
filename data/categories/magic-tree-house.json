@@ -1,0 +1,281 @@
+{
+  "id": "magic-tree-house",
+  "name": "Magic Tree House",
+  "questions": [
+    {
+      "id": "mth-001",
+      "q": "Who writes the Magic Tree House books?",
+      "choices": [
+        "Mary Pope Osborne",
+        "Rick Riordan",
+        "Jeff Kinney",
+        "Dr. Seuss"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mth-002",
+      "q": "Who are the two siblings who travel in time?",
+      "choices": [
+        "Katniss and Prim",
+        "Jack and Annie",
+        "Dipper and Mabel",
+        "Phineas and Ferb"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mth-003",
+      "q": "What do they find in the woods?",
+      "choices": [
+        "A castle",
+        "A spaceship",
+        "A magic tree house",
+        "A mall"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mth-004",
+      "q": "What is one theme?",
+      "choices": [
+        "War",
+        "Taxes",
+        "Silence",
+        "Adventure and learning history / science"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mth-005",
+      "q": "What does Jack often do?",
+      "choices": [
+        "Read and take notes",
+        "Fight",
+        "Cook",
+        "Race"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mth-006",
+      "q": "What does Annie often do?",
+      "choices": [
+        "Sleep",
+        "Jump into action with heart",
+        "Quit",
+        "Hide"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mth-007",
+      "q": "Would this work for family trivia?",
+      "choices": [
+        "No, too adult",
+        "No, silent",
+        "Yes, perfect for younger kids",
+        "No, war"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mth-008",
+      "q": "What is one of the trips?",
+      "choices": [
+        "Only soccer",
+        "Only laundry",
+        "Only traffic",
+        "Dinosaurs / knights / space / history places"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mth-009",
+      "q": "Who is Morgan le Fay sometimes involved?",
+      "choices": [
+        "A magical helper / librarian figure",
+        "A coach",
+        "A pilot",
+        "A chef"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mth-010",
+      "q": "What is one reason kids love the series?",
+      "choices": [
+        "Gore",
+        "Time travel field trips",
+        "Silence",
+        "Homework"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mth-011",
+      "q": "What is one good message?",
+      "choices": [
+        "Be mean",
+        "Quit early",
+        "Reading can take you anywhere",
+        "Ignore friends"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mth-012",
+      "q": "What is one of the fun details?",
+      "choices": [
+        "They never learn",
+        "They sleep always",
+        "They farm",
+        "They research before they jump in"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mth-013",
+      "q": "Would early readers enjoy this?",
+      "choices": [
+        "Yes, great chapter book series",
+        "No",
+        "Only adults",
+        "Only silence"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mth-014",
+      "q": "What is one of the first adventures often?",
+      "choices": [
+        "Only cooking",
+        "Dinosaurs / knights or similar quests",
+        "Only socks",
+        "Only shoes"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mth-015",
+      "q": "What do they bring from trips?",
+      "choices": [
+        "Only guns",
+        "Only cars",
+        "Knowledge / sometimes a little keepsake energy",
+        "Only cakes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mth-016",
+      "q": "What is one of the best parts?",
+      "choices": [
+        "Gore",
+        "Fear",
+        "Greed",
+        "History and imagination mixed"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mth-017",
+      "q": "What is the tree house filled with?",
+      "choices": [
+        "Books",
+        "Toys only",
+        "Food",
+        "Tools"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mth-018",
+      "q": "What is one of the travel ideas?",
+      "choices": [
+        "They walk",
+        "They wish to go somewhere and go",
+        "They drive",
+        "They swim"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mth-019",
+      "q": "Would this be good for family trivia?",
+      "choices": [
+        "No",
+        "Only silence",
+        "Yes",
+        "Only war"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mth-020",
+      "q": "What is one of the sibling dynamics?",
+      "choices": [
+        "They are identical",
+        "They are rivals only",
+        "They are silent",
+        "Jack is careful, Annie is bold"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mth-021",
+      "q": "What is one of the fun facts style?",
+      "choices": [
+        "Little history/science bits in stories",
+        "Only taxes",
+        "Only traffic",
+        "Only laundry"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mth-022",
+      "q": "What is one reason teachers love it?",
+      "choices": [
+        "Gore",
+        "Kids excited about reading",
+        "Silence",
+        "Homework"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mth-023",
+      "q": "What is one of the magic rules?",
+      "choices": [
+        "A map only",
+        "A coin only",
+        "A book points the way",
+        "A shoe only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mth-024",
+      "q": "What is one of the series' strengths?",
+      "choices": [
+        "Horror",
+        "War",
+        "Silence",
+        "Gentle adventure for kids"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mth-025",
+      "q": "What is one of the best takeaways?",
+      "choices": [
+        "Curiosity is a superpower",
+        "Be mean",
+        "Quit early",
+        "Ignore friends"
+      ],
+      "correct": 0
+    }
+  ]
+}

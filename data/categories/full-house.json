@@ -1,0 +1,281 @@
+{
+  "id": "full-house",
+  "name": "Full House",
+  "questions": [
+    {
+      "id": "fuh-001",
+      "q": "Who is the widowed dad / Danny Tanner?",
+      "choices": [
+        "Danny Tanner",
+        "Jesse Katsopolis",
+        "Joey Gladstone",
+        "Uncle Phil"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fuh-002",
+      "q": "Who are the three Tanner daughters?",
+      "choices": [
+        "Only D.J.",
+        "D.J., Stephanie, and Michelle",
+        "Alex and Haley",
+        "Lucy and Ricky"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fuh-003",
+      "q": "Who is the cool musician uncle?",
+      "choices": [
+        "Joey",
+        "Danny",
+        "Jesse Katsopolis",
+        "Joey Tribbiani"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fuh-004",
+      "q": "Who is the funny best friend / comedian uncle figure?",
+      "choices": [
+        "Jesse",
+        "Danny",
+        "Kimmy",
+        "Joey Gladstone"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fuh-005",
+      "q": "Who is D.J.'s best friend / neighbor?",
+      "choices": [
+        "Kimmy Gibbler",
+        "Stephanie",
+        "Michelle",
+        "Rebecca"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fuh-006",
+      "q": "Who is Jesse's wife / co-star love interest later?",
+      "choices": [
+        "Kimmy",
+        "Rebecca Donaldson",
+        "D.J.",
+        "Stephanie"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fuh-007",
+      "q": "What city is the show set in?",
+      "choices": [
+        "New York",
+        "Chicago",
+        "San Francisco",
+        "Miami"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fuh-008",
+      "q": "What is Michelle known for?",
+      "choices": [
+        "Boxing",
+        "Farming",
+        "Flying",
+        "Cute toddler catchphrases"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fuh-009",
+      "q": "What is Stephanie's catchphrase energy?",
+      "choices": [
+        "How rude!",
+        "Ew, David",
+        "Bazinga",
+        "Pivot!"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fuh-010",
+      "q": "What is one theme?",
+      "choices": [
+        "War",
+        "Family, teamwork, and growing up",
+        "Space",
+        "Taxes"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fuh-011",
+      "q": "What does Danny do for work?",
+      "choices": [
+        "Doctor",
+        "Pilot",
+        "TV host / morning show work",
+        "Farmer"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fuh-012",
+      "q": "What does Jesse do for work?",
+      "choices": [
+        "Judge",
+        "Chef",
+        "Pilot",
+        "Musician / radio / entertainment"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fuh-013",
+      "q": "What does Joey do?",
+      "choices": [
+        "Comedy / entertainment",
+        "Surgery",
+        "Farming",
+        "Trucking"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fuh-014",
+      "q": "What is one reason people love Full House?",
+      "choices": [
+        "Gore",
+        "Heart and family hugs",
+        "Horror",
+        "Silence"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fuh-015",
+      "q": "Where do they all live?",
+      "choices": [
+        "A tent",
+        "A boat",
+        "A shared family house",
+        "A space station"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fuh-016",
+      "q": "What is one classic family show idea?",
+      "choices": [
+        "A heist",
+        "A war",
+        "A crime",
+        "A lesson learned together"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fuh-017",
+      "q": "Who is Nicky and Alex?",
+      "choices": [
+        "Jesse and Rebecca's twin boys",
+        "D.J.'s pets",
+        "Coaches",
+        "Teachers"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fuh-018",
+      "q": "What is D.J.'s role in the family?",
+      "choices": [
+        "Baby only",
+        "Oldest sister looking out for others",
+        "Coach",
+        "Judge"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fuh-019",
+      "q": "What is one of the show's famous elements?",
+      "choices": [
+        "Silence",
+        "Gore",
+        "Opening credits song / heart",
+        "Traffic"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fuh-020",
+      "q": "What does the Tanner house represent?",
+      "choices": [
+        "Greed",
+        "Fear",
+        "Loneliness",
+        "Love and support after loss"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fuh-021",
+      "q": "Would this work for family trivia?",
+      "choices": [
+        "Yes, perfect for all ages",
+        "No, too adult",
+        "No, silent",
+        "No, war"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fuh-022",
+      "q": "What is Joey's comedy style?",
+      "choices": [
+        "Only poetry",
+        "Silly voices and impressions",
+        "Only silence",
+        "Only sports"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fuh-023",
+      "q": "What is one of the best messages?",
+      "choices": [
+        "Ignore everyone",
+        "Quit often",
+        "Family is who shows up for you",
+        "Be mean"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fuh-024",
+      "q": "Who is the neighbor with big personality?",
+      "choices": [
+        "A shark",
+        "A robot",
+        "A horse",
+        "Kimmy Gibbler"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fuh-025",
+      "q": "What kind of show is it?",
+      "choices": [
+        "Family sitcom",
+        "Horror",
+        "War drama",
+        "Cooking"
+      ],
+      "correct": 0
+    }
+  ]
+}

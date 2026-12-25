@@ -1,0 +1,281 @@
+{
+  "id": "everybody-loves-raymond",
+  "name": "Everybody Loves Raymond",
+  "questions": [
+    {
+      "id": "elr-001",
+      "q": "Who is the main character / sportswriter?",
+      "choices": [
+        "Raymond Barone",
+        "Robert Barone",
+        "Frank Barone",
+        "Debra Barone"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "elr-002",
+      "q": "Who is Ray's wife?",
+      "choices": [
+        "Marie Barone",
+        "Debra Barone",
+        "Amy",
+        "Patricia"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "elr-003",
+      "q": "Who is Ray's overbearing mother?",
+      "choices": [
+        "Debra",
+        "Amy",
+        "Marie Barone",
+        "Linda"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "elr-004",
+      "q": "Who is Ray's dad who says wise-cracking things?",
+      "choices": [
+        "Robert",
+        "Ray",
+        "Nemo",
+        "Frank Barone"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "elr-005",
+      "q": "Who is Ray's tall brother / cop?",
+      "choices": [
+        "Robert Barone",
+        "Frank",
+        "Ray",
+        "Marco"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "elr-006",
+      "q": "What town is the show set in?",
+      "choices": [
+        "Scranton",
+        "Long Island, New York",
+        "Chicago",
+        "Boston"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "elr-007",
+      "q": "What is Ray's job?",
+      "choices": [
+        "Doctor",
+        "Pilot",
+        "Sports writer",
+        "Baker"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "elr-008",
+      "q": "What is Robert's job?",
+      "choices": [
+        "Chef",
+        "Teacher",
+        "Farmer",
+        "Police officer"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "elr-009",
+      "q": "What is Marie known for?",
+      "choices": [
+        "Critiquing cooking / meddling with love",
+        "Silence",
+        "Farming",
+        "Flying"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "elr-010",
+      "q": "What is Frank known for?",
+      "choices": [
+        "Singing",
+        "Blunt dad jokes / lazy chair vibes",
+        "Dancing",
+        "Surgery"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "elr-011",
+      "q": "What is one theme?",
+      "choices": [
+        "Space",
+        "War",
+        "Family boundaries and in-law love",
+        "Taxes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "elr-012",
+      "q": "What does Debra often deal with?",
+      "choices": [
+        "Alien invasions",
+        "Car races",
+        "Farming",
+        "Busy family life and Marie's opinions"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "elr-013",
+      "q": "What is one reason people love the show?",
+      "choices": [
+        "Relatable family comedy",
+        "Gore",
+        "Horror",
+        "Silence"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "elr-014",
+      "q": "Where do the parents live?",
+      "choices": [
+        "In a castle",
+        "Across the street",
+        "In a boat",
+        "In space"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "elr-015",
+      "q": "What is Ray's sport focus often?",
+      "choices": [
+        "Hockey only",
+        "Tennis only",
+        "Sports writing about baseball / teams",
+        "Chess"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "elr-016",
+      "q": "What is Robert's insecurity often about?",
+      "choices": [
+        "Cooking",
+        "Flying",
+        "Farming",
+        "Living in Ray's shadow"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "elr-017",
+      "q": "What is a classic episode idea?",
+      "choices": [
+        "In-law dinner / family argument / ball game",
+        "Space walk",
+        "Farm crop",
+        "Car wash"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "elr-018",
+      "q": "What is Marie's cooking reputation?",
+      "choices": [
+        "She hates cooking",
+        "She believes her cooking is perfect",
+        "She only eats out",
+        "She is a chef star"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "elr-019",
+      "q": "What is Frank's chair?",
+      "choices": [
+        "A horse",
+        "A boat",
+        "His favorite easy chair",
+        "A tractor"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "elr-020",
+      "q": "What does Ray learn often?",
+      "choices": [
+        "To quit",
+        "To hide",
+        "To cheat",
+        "To grow up a little in family life"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "elr-021",
+      "q": "What is one of the show's strengths?",
+      "choices": [
+        "Sibling and parent comedy",
+        "Gore",
+        "War",
+        "Silence"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "elr-022",
+      "q": "Who is Amy?",
+      "choices": [
+        "A coach",
+        "Robert's wife / Marie's preferred daughter-in-law energy",
+        "A pilot",
+        "A chef"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "elr-023",
+      "q": "Would clean questions work for family trivia?",
+      "choices": [
+        "No, too adult",
+        "No, silent",
+        "Yes",
+        "No, gore"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "elr-024",
+      "q": "What is the show's vibe?",
+      "choices": [
+        "Horror",
+        "Space",
+        "Cooking",
+        "Warm family sitcom"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "elr-025",
+      "q": "What is one funny family theme?",
+      "choices": [
+        "Loving people even when they drive you nuts",
+        "Ignoring family",
+        "Quitting",
+        "Greed"
+      ],
+      "correct": 0
+    }
+  ]
+}

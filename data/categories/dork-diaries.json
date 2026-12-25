@@ -1,0 +1,281 @@
+{
+  "id": "dork-diaries",
+  "name": "Dork Diaries",
+  "questions": [
+    {
+      "id": "ddr-001",
+      "q": "Who writes Dork Diaries?",
+      "choices": [
+        "Rachel Renée Russell",
+        "Jeff Kinney",
+        "Dav Pilkey",
+        "Dr. Seuss"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ddr-002",
+      "q": "What format are the books?",
+      "choices": [
+        "Poetry only",
+        "Diary with doodles",
+        "Maps only",
+        "Recipes"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ddr-003",
+      "q": "Who is the main diary writer?",
+      "choices": [
+        "Chloe",
+        "Zoey",
+        "Nikki Maxwell",
+        "Brandon"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ddr-004",
+      "q": "What is Nikki's big worry often?",
+      "choices": [
+        "Taxes",
+        "Traffic",
+        "Farming",
+        "Fitting in / school life"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ddr-005",
+      "q": "Who are Nikki's best friends?",
+      "choices": [
+        "Chloe and Zoey",
+        "Only Brandon",
+        "Only teachers",
+        "Only pets"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ddr-006",
+      "q": "What is one theme?",
+      "choices": [
+        "War",
+        "Friendship, school, and being yourself",
+        "Space",
+        "Taxes"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ddr-007",
+      "q": "Would this work for family trivia?",
+      "choices": [
+        "No, too adult",
+        "No, silent",
+        "Yes for kid readers",
+        "No, war"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ddr-008",
+      "q": "What is one of the school vibes?",
+      "choices": [
+        "Only cooking",
+        "Only farming",
+        "Only sleep",
+        "Mean-girl drama handled with heart"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ddr-009",
+      "q": "What is one reason girls love the series?",
+      "choices": [
+        "Relatable diary humor",
+        "Gore",
+        "Silence",
+        "Homework"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ddr-010",
+      "q": "Who is Brandon?",
+      "choices": [
+        "A coach",
+        "A crush / friend energy in school",
+        "A pilot",
+        "A judge"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ddr-011",
+      "q": "What is one of Nikki's talents?",
+      "choices": [
+        "Farming",
+        "Flying",
+        "Art / doodling",
+        "Boxing"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ddr-012",
+      "q": "What is one good message?",
+      "choices": [
+        "Be mean",
+        "Quit early",
+        "Ignore friends",
+        "You can be proud of who you are"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ddr-013",
+      "q": "What is one of the funny bits?",
+      "choices": [
+        "Drawings and kid life mishaps",
+        "Gore",
+        "Silence",
+        "Taxes"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ddr-014",
+      "q": "Would this fit a kids game?",
+      "choices": [
+        "No",
+        "Yes",
+        "Only adults",
+        "Only silence"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ddr-015",
+      "q": "What is one of the rival vibes?",
+      "choices": [
+        "A shark",
+        "A robot",
+        "A mean girl at school named MacKenzie energy",
+        "A horse"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ddr-016",
+      "q": "What is one of the best parts?",
+      "choices": [
+        "Greed",
+        "Fear",
+        "Meanness",
+        "Confidence and kindness themes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ddr-017",
+      "q": "What is the book design like?",
+      "choices": [
+        "Looks like a personal journal",
+        "A textbook",
+        "A map",
+        "A cookbook"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ddr-018",
+      "q": "What is one of the family bits?",
+      "choices": [
+        "War",
+        "Family life and school stress with laughs",
+        "Space",
+        "Traffic"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ddr-019",
+      "q": "What is one reason for parties?",
+      "choices": [
+        "No one",
+        "Only adults",
+        "Many kids know the series",
+        "Only silence"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ddr-020",
+      "q": "What is one of the best takeaways?",
+      "choices": [
+        "Quit early",
+        "Be mean",
+        "Ignore friends",
+        "Real friends like the real you"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ddr-021",
+      "q": "What is one of the dance/performance vibes?",
+      "choices": [
+        "School events and big feelings",
+        "Farming",
+        "Cooking",
+        "Laundry"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ddr-022",
+      "q": "Would boys and girls both know it?",
+      "choices": [
+        "No",
+        "Many kids do",
+        "Only adults",
+        "Only silence"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ddr-023",
+      "q": "What is one of the series' strengths?",
+      "choices": [
+        "Gore",
+        "Silence",
+        "Humor plus diary format",
+        "Taxes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ddr-024",
+      "q": "What is one of the school projects energy?",
+      "choices": [
+        "Only sleep",
+        "Only traffic",
+        "Only socks",
+        "Creative assignments and mishaps"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ddr-025",
+      "q": "What is one of the best kid lessons?",
+      "choices": [
+        "Kindness beats popularity games",
+        "Be mean",
+        "Quit early",
+        "Ignore friends"
+      ],
+      "correct": 0
+    }
+  ]
+}

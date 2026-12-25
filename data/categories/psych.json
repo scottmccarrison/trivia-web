@@ -1,0 +1,281 @@
+{
+  "id": "psych",
+  "name": "Psych",
+  "questions": [
+    {
+      "id": "psy-001",
+      "q": "Who pretends to be a psychic detective?",
+      "choices": [
+        "Shawn Spencer",
+        "Burton Guster",
+        "Lassiter",
+        "Juliet"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "psy-002",
+      "q": "Who is Shawn's best friend / partner?",
+      "choices": [
+        "Lassiter",
+        "Burton 'Gus' Guster",
+        "Henry",
+        "Woody"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "psy-003",
+      "q": "What is the detective agency name?",
+      "choices": [
+        "Spencer & Co",
+        "SBPD",
+        "Psych",
+        "Gus Snacks"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "psy-004",
+      "q": "Where is the show set?",
+      "choices": [
+        "New York",
+        "Chicago",
+        "Seattle",
+        "Santa Barbara, California"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "psy-005",
+      "q": "Who is the strict detective / rival?",
+      "choices": [
+        "Carlton Lassiter",
+        "Shawn",
+        "Gus",
+        "Henry"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "psy-006",
+      "q": "Who is the kind detective / love interest?",
+      "choices": [
+        "Karen",
+        "Juliet O'Hara",
+        "Maddie",
+        "Abigail"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "psy-007",
+      "q": "Who is Shawn's dad / ex-cop mentor?",
+      "choices": [
+        "Lassiter",
+        "Woody",
+        "Henry Spencer",
+        "Buzz"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "psy-008",
+      "q": "What is Shawn's real talent actually?",
+      "choices": [
+        "Magic",
+        "Cooking",
+        "Farming",
+        "Keen observation skills"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "psy-009",
+      "q": "What is Gus's day job often?",
+      "choices": [
+        "Pharmaceutical sales / serious friend",
+        "Chef",
+        "Pilot",
+        "Coach"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "psy-010",
+      "q": "What is one of Shawn's catchphrases?",
+      "choices": [
+        "Bazinga",
+        "I've heard it both ways / suck it",
+        "How you doin'",
+        "Pivot!"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "psy-011",
+      "q": "What is one theme?",
+      "choices": [
+        "War",
+        "Space",
+        "Mystery with buddy comedy",
+        "Taxes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "psy-012",
+      "q": "What is one reason people love Psych?",
+      "choices": [
+        "Gore",
+        "Silence",
+        "Horror",
+        "Fast jokes and friendship"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "psy-013",
+      "q": "Who is Woody?",
+      "choices": [
+        "The quirky coroner",
+        "A pilot",
+        "A chef",
+        "A coach"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "psy-014",
+      "q": "What kind of cases do they take?",
+      "choices": [
+        "Farming",
+        "Murder / mystery cases solved with observation",
+        "Cooking",
+        "Sports"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "psy-015",
+      "q": "What is one of Gus's fears often?",
+      "choices": [
+        "Silence",
+        "Cooking",
+        "Danger / scary situations",
+        "Laundry"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "psy-016",
+      "q": "What is Shawn's relationship with Lassiter?",
+      "choices": [
+        "Father/son",
+        "Twins",
+        "Coach",
+        "Annoying but mutual respect"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "psy-017",
+      "q": "What is one fun episode vibe?",
+      "choices": [
+        "Pop-culture references and silly bits",
+        "Boring lectures",
+        "Traffic",
+        "Laundry"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "psy-018",
+      "q": "Would clean Psych questions work for families?",
+      "choices": [
+        "No, impossible",
+        "Yes for characters and setup",
+        "No, silent",
+        "No, war"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "psy-019",
+      "q": "What is Shawn's agency gimmick?",
+      "choices": [
+        "Real magic",
+        "Cooking",
+        "Pretending psychic power",
+        "Farming"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "psy-020",
+      "q": "What does Juliet do?",
+      "choices": [
+        "Chef",
+        "Pilot",
+        "Judge",
+        "Police detective work"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "psy-021",
+      "q": "What is one good message?",
+      "choices": [
+        "Friends solve hard things together",
+        "Quit early",
+        "Ignore people",
+        "Be mean"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "psy-022",
+      "q": "What is the show's tone?",
+      "choices": [
+        "Horror",
+        "Comedy mystery",
+        "War",
+        "Cooking"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "psy-023",
+      "q": "Who is Buzz?",
+      "choices": [
+        "A shark",
+        "A robot",
+        "A friendly junior detective",
+        "A horse"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "psy-024",
+      "q": "What is one of Shawn's skills besides 'psychic' work?",
+      "choices": [
+        "Boxing",
+        "Farming",
+        "Singing",
+        "Noticing tiny details"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "psy-025",
+      "q": "What is a fun family-friendly detail?",
+      "choices": [
+        "Buddy comedy and goofy schemes",
+        "Gore",
+        "Adult only",
+        "Silence"
+      ],
+      "correct": 0
+    }
+  ]
+}

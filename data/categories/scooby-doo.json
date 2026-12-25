@@ -1,0 +1,281 @@
+{
+  "id": "scooby-doo",
+  "name": "Scooby-Doo",
+  "questions": [
+    {
+      "id": "scb-001",
+      "q": "What kind of animal is Scooby-Doo?",
+      "choices": [
+        "A Great Dane dog",
+        "A cat",
+        "A horse",
+        "A bear"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "scb-002",
+      "q": "Who is Scooby's best friend / owner?",
+      "choices": [
+        "Fred",
+        "Shaggy Rogers",
+        "Daphne",
+        "Velma"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "scb-003",
+      "q": "Who is the leader of Mystery Inc. who builds traps?",
+      "choices": [
+        "Shaggy",
+        "Scooby",
+        "Fred Jones",
+        "Velma"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "scb-004",
+      "q": "Who is the smart one who says Jinkies?",
+      "choices": [
+        "Daphne",
+        "Shaggy",
+        "Fred",
+        "Velma Dinkley"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "scb-005",
+      "q": "Who is the fashion-forward member of the gang?",
+      "choices": [
+        "Daphne Blake",
+        "Velma",
+        "Scooby",
+        "Shaggy"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "scb-006",
+      "q": "What is Scooby's favorite food?",
+      "choices": [
+        "Salad",
+        "Scooby Snacks / food in general",
+        "Soap",
+        "Rocks"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "scb-007",
+      "q": "What does the gang often unmask?",
+      "choices": [
+        "Aliens only",
+        "Robots only",
+        "Villains in costumes",
+        "Fish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "scb-008",
+      "q": "What is one theme?",
+      "choices": [
+        "War",
+        "Space",
+        "Taxes",
+        "Teamwork and solving mysteries"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "scb-009",
+      "q": "What is the famous van called?",
+      "choices": [
+        "The Mystery Machine",
+        "The Batmobile",
+        "The Ghost Bus",
+        "The Fun Truck"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "scb-010",
+      "q": "What does Shaggy often say?",
+      "choices": [
+        "Bazinga",
+        "Zoinks!",
+        "How you doin'",
+        "Pivot!"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "scb-011",
+      "q": "What does Velma often say?",
+      "choices": [
+        "Ew, David",
+        "Smelly Cat",
+        "Jinkies!",
+        "How rude"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "scb-012",
+      "q": "What is one reason kids love Scooby-Doo?",
+      "choices": [
+        "Gore",
+        "Silence",
+        "Homework",
+        "Silly scares and funny chases"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "scb-013",
+      "q": "What is the gang's job in a way?",
+      "choices": [
+        "Mystery solvers",
+        "Doctors",
+        "Pilots",
+        "Farmers"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "scb-014",
+      "q": "What does Scooby say when talking?",
+      "choices": [
+        "Hello, Newman",
+        "Ruh-roh / Scooby-Dooby-Doo",
+        "Bazinga",
+        "Let it go"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "scb-015",
+      "q": "What is one classic chase scene vibe?",
+      "choices": [
+        "Space battle",
+        "Farm work",
+        "Hallway doors / funny music",
+        "Traffic"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "scb-016",
+      "q": "Would this work for family trivia?",
+      "choices": [
+        "No, too adult",
+        "No, silent",
+        "No, war",
+        "Yes, perfect for all ages"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "scb-017",
+      "q": "Who is always hungry alongside Scooby?",
+      "choices": [
+        "Shaggy",
+        "Fred",
+        "Velma",
+        "Daphne"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "scb-018",
+      "q": "What does Fred love?",
+      "choices": [
+        "Cooking",
+        "Traps and the van",
+        "Farming",
+        "Sleeping"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "scb-019",
+      "q": "What is a typical episode ending?",
+      "choices": [
+        "They quit",
+        "They sleep",
+        "The villain is unmasked",
+        "They move"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "scb-020",
+      "q": "What is one good message?",
+      "choices": [
+        "Be mean",
+        "Quit early",
+        "Ignore friends",
+        "Don't judge by spooky looks / use your brain"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "scb-021",
+      "q": "What is one of the show's fun parts?",
+      "choices": [
+        "Funny voices and silly scares",
+        "Gore",
+        "Silence",
+        "Taxes"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "scb-022",
+      "q": "What city/town vibe do they visit?",
+      "choices": [
+        "A farm always",
+        "Mystery locations / spooky places",
+        "Space",
+        "A mall always"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "scb-023",
+      "q": "What is Daphne often known for?",
+      "choices": [
+        "Sleepy",
+        "Mean",
+        "Brave and stylish",
+        "Scary"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "scb-024",
+      "q": "What is Velma's big skill?",
+      "choices": [
+        "Cooking",
+        "Flying",
+        "Farming",
+        "Research and deduction"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "scb-025",
+      "q": "What is Scooby's full name vibe?",
+      "choices": [
+        "Scooby-Doo",
+        "Scooby-Don't",
+        "Scooby-Doo-Do",
+        "Scooby-Blue"
+      ],
+      "correct": 0
+    }
+  ]
+}
