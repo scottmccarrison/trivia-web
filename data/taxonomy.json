@@ -86,6 +86,16 @@
       ]
     },
     {
+      "id": "music",
+      "name": "Music",
+      "packs": [
+        "80s-hits",
+        "90s-pop",
+        "2000s-pop",
+        "movie-musicals"
+      ]
+    },
+    {
       "id": "tv-movies",
       "name": "TV & Movies",
       "packs": [
@@ -177,7 +187,9 @@
         "other-sports",
         "golf",
         "tennis",
-        "hockey"
+        "hockey",
+        "nfl",
+        "nba"
       ]
     },
     {
