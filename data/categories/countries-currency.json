@@ -8,7 +8,7 @@
       "choices": [
         "Tuvaluan dollar",
         "peso",
-        "zoty",
+        "złoty",
         "Georgian lari"
       ],
       "correct": 0
@@ -52,7 +52,7 @@
       "choices": [
         "Fijian dollar",
         "Indian rupee",
-        "zoty",
+        "złoty",
         "Tuvaluan dollar"
       ],
       "correct": 0
@@ -140,7 +140,7 @@
       "choices": [
         "Albanian lek",
         "Romanian leu",
-        "Icelandic krna",
+        "Icelandic króna",
         "peso"
       ],
       "correct": 3
@@ -350,7 +350,7 @@
         "United States dollar",
         "pound sterling",
         "euro",
-        "Icelandic krna"
+        "Icelandic króna"
       ],
       "correct": 2
     },
@@ -358,9 +358,9 @@
       "id": "ccy-033",
       "q": "What is the official currency of Cyprus?",
       "choices": [
-        "zoty",
+        "złoty",
         "euro",
-        "Icelandic krna",
+        "Icelandic króna",
         "Russian ruble"
       ],
       "correct": 1
@@ -403,7 +403,7 @@
       "q": "What is the official currency of Vatican City?",
       "choices": [
         "Romanian leu",
-        "Icelandic krna",
+        "Icelandic króna",
         "forint",
         "euro"
       ],
@@ -437,7 +437,7 @@
       "choices": [
         "Czech koruna",
         "hryvnia",
-        "zoty",
+        "złoty",
         "United States dollar"
       ],
       "correct": 3

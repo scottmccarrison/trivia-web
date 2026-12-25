@@ -5,181 +5,331 @@
     {
       "id": "sh-001",
       "q": "What is the name of Superman's home planet before he came to Earth?",
-      "choices": ["Krypton", "Oa", "Mars", "Xandar"],
+      "choices": [
+        "Krypton",
+        "Oa",
+        "Mars",
+        "Xandar"
+      ],
       "correct": 0
     },
     {
       "id": "sh-002",
       "q": "What is Batman's secret civilian identity?",
-      "choices": ["Clark Kent", "Bruce Wayne", "Barry Allen", "Hal Jordan"],
+      "choices": [
+        "Clark Kent",
+        "Bruce Wayne",
+        "Barry Allen",
+        "Hal Jordan"
+      ],
       "correct": 1
     },
     {
       "id": "sh-003",
       "q": "What is Spider-Man's real name?",
-      "choices": ["Peter Quill", "Steve Rogers", "Peter Parker", "Matt Murdock"],
+      "choices": [
+        "Peter Quill",
+        "Steve Rogers",
+        "Peter Parker",
+        "Matt Murdock"
+      ],
       "correct": 2
     },
     {
       "id": "sh-004",
       "q": "Which metal is bonded to Wolverine's skeleton and claws?",
-      "choices": ["Vibranium", "Carbonadium", "Uru", "Adamantium"],
+      "choices": [
+        "Vibranium",
+        "Carbonadium",
+        "Uru",
+        "Adamantium"
+      ],
       "correct": 3
     },
     {
       "id": "sh-005",
       "q": "What is the name of Batman's trusted butler?",
-      "choices": ["Alfred", "Jarvis", "Edwin", "Pennyworth the Younger"],
+      "choices": [
+        "Alfred",
+        "Jarvis",
+        "Edwin",
+        "Pennyworth the Younger"
+      ],
       "correct": 0
     },
     {
       "id": "sh-006",
       "q": "Which superhero is often called the Fastest Man Alive?",
-      "choices": ["Quicksilver", "The Flash", "Shazam", "Superman"],
+      "choices": [
+        "Quicksilver",
+        "The Flash",
+        "Shazam",
+        "Superman"
+      ],
       "correct": 1
     },
     {
       "id": "sh-007",
       "q": "What is Wonder Woman's home island called in many comic and film versions?",
-      "choices": ["Atlantis", "Themyscira", "Kamar-Taj", "Genosha"],
-      "correct": 2
+      "choices": [
+        "Atlantis",
+        "Themyscira",
+        "Kamar-Taj",
+        "Genosha"
+      ],
+      "correct": 1
     },
     {
       "id": "sh-008",
       "q": "Which newspaper employs Peter Parker as a photographer?",
-      "choices": ["Daily Planet", "Daily Bugle", "Daily Star", "Gotham Gazette"],
-      "correct": 3
+      "choices": [
+        "Daily Planet",
+        "Daily Bugle",
+        "Daily Star",
+        "Gotham Gazette"
+      ],
+      "correct": 1
     },
     {
       "id": "sh-009",
       "q": "What is Iron Man's real name?",
-      "choices": ["Tony Stark", "Bruce Banner", "Steve Rogers", "Hank Pym"],
+      "choices": [
+        "Tony Stark",
+        "Bruce Banner",
+        "Steve Rogers",
+        "Hank Pym"
+      ],
       "correct": 0
     },
     {
       "id": "sh-010",
       "q": "What is the name of Thor's famous hammer?",
-      "choices": ["Stormbreaker", "Mjolnir", "Gungnir", "Jarnbjorn"],
+      "choices": [
+        "Stormbreaker",
+        "Mjolnir",
+        "Gungnir",
+        "Jarnbjorn"
+      ],
       "correct": 1
     },
     {
       "id": "sh-011",
       "q": "Which city does Batman protect as his main territory?",
-      "choices": ["Metropolis", "Star City", "Gotham City", "Central City"],
+      "choices": [
+        "Metropolis",
+        "Star City",
+        "Gotham City",
+        "Central City"
+      ],
       "correct": 2
     },
     {
       "id": "sh-012",
       "q": "What job does Clark Kent hold at a major city newspaper?",
-      "choices": ["Editor", "Columnist", "Publisher", "Reporter"],
+      "choices": [
+        "Editor",
+        "Columnist",
+        "Publisher",
+        "Reporter"
+      ],
       "correct": 3
     },
     {
       "id": "sh-013",
       "q": "What source of power fuels a Green Lantern ring?",
-      "choices": ["Willpower", "Sunlight", "Speed Force", "Magic"],
+      "choices": [
+        "Willpower",
+        "Sunlight",
+        "Speed Force",
+        "Magic"
+      ],
       "correct": 0
     },
     {
       "id": "sh-014",
       "q": "Which two creators are most closely linked to the creation of Spider-Man?",
-      "choices": ["Jack Kirby and Joe Simon", "Stan Lee and Steve Ditko", "Bob Kane and Bill Finger", "Jerry Siegel and Joe Shuster"],
+      "choices": [
+        "Jack Kirby and Joe Simon",
+        "Stan Lee and Steve Ditko",
+        "Bob Kane and Bill Finger",
+        "Jerry Siegel and Joe Shuster"
+      ],
       "correct": 1
     },
     {
       "id": "sh-015",
       "q": "What is the name of Wonder Woman's famous golden lasso?",
-      "choices": ["Lasso of Light", "Lasso of Truth", "Lasso of Power", "Lasso of Hestia"],
-      "correct": 2
+      "choices": [
+        "Lasso of Light",
+        "Lasso of Truth",
+        "Lasso of Power",
+        "Lasso of Hestia"
+      ],
+      "correct": 1
     },
     {
       "id": "sh-016",
       "q": "Who is Superman's most famous love interest at the Daily Planet?",
-      "choices": ["Diana Prince", "Lois Lane", "Vicki Vale", "Iris West"],
-      "correct": 3
+      "choices": [
+        "Diana Prince",
+        "Lois Lane",
+        "Vicki Vale",
+        "Iris West"
+      ],
+      "correct": 1
     },
     {
       "id": "sh-017",
       "q": "What is the name of Captain America's iconic shield metal in the Marvel Cinematic Universe?",
-      "choices": ["Vibranium", "Adamantium", "Uru", "Nth metal"],
+      "choices": [
+        "Vibranium",
+        "Adamantium",
+        "Uru",
+        "Nth metal"
+      ],
       "correct": 0
     },
     {
       "id": "sh-018",
       "q": "What is Captain America's real name?",
-      "choices": ["Bucky Barnes", "Steve Rogers", "Sam Wilson", "Clint Barton"],
+      "choices": [
+        "Bucky Barnes",
+        "Steve Rogers",
+        "Sam Wilson",
+        "Clint Barton"
+      ],
       "correct": 1
     },
     {
       "id": "sh-019",
       "q": "What is the name of the school that trains young mutants in Marvel Comics?",
-      "choices": ["Hogwarts", "Xavier Institute", "Avengers Compound", "Baxter Building"],
-      "correct": 2
+      "choices": [
+        "Hogwarts",
+        "Xavier Institute",
+        "Avengers Compound",
+        "Baxter Building"
+      ],
+      "correct": 1
     },
     {
       "id": "sh-020",
       "q": "Who is the mutant leader often known as Professor X?",
-      "choices": ["Scott Summers", "Logan", "Erik Lehnsherr", "Charles Xavier"],
+      "choices": [
+        "Scott Summers",
+        "Logan",
+        "Erik Lehnsherr",
+        "Charles Xavier"
+      ],
       "correct": 3
     },
     {
       "id": "sh-021",
       "q": "What is the real name of the Incredible Hulk?",
-      "choices": ["Bruce Banner", "Tony Stark", "Henry Pym", "Reed Richards"],
+      "choices": [
+        "Bruce Banner",
+        "Tony Stark",
+        "Henry Pym",
+        "Reed Richards"
+      ],
       "correct": 0
     },
     {
       "id": "sh-022",
       "q": "Which color of kryptonite is most famous for weakening Superman?",
-      "choices": ["Red", "Green", "Blue", "Gold"],
+      "choices": [
+        "Red",
+        "Green",
+        "Blue",
+        "Gold"
+      ],
       "correct": 1
     },
     {
       "id": "sh-023",
       "q": "What undersea kingdom is Aquaman associated with?",
-      "choices": ["Latveria", "Atlantis", "Attilan", "Asgard"],
-      "correct": 2
+      "choices": [
+        "Latveria",
+        "Atlantis",
+        "Attilan",
+        "Asgard"
+      ],
+      "correct": 1
     },
     {
       "id": "sh-024",
       "q": "Which team does Iron Man help lead alongside other Marvel heroes?",
-      "choices": ["Justice League", "X-Men", "Guardians of the Galaxy", "Avengers"],
+      "choices": [
+        "Justice League",
+        "X-Men",
+        "Guardians of the Galaxy",
+        "Avengers"
+      ],
       "correct": 3
     },
     {
       "id": "sh-025",
       "q": "What is the name of the fictional African nation ruled by Black Panther?",
-      "choices": ["Wakanda", "Zamunda", "Genosha", "Latveria"],
+      "choices": [
+        "Wakanda",
+        "Zamunda",
+        "Genosha",
+        "Latveria"
+      ],
       "correct": 0
     },
     {
       "id": "sh-026",
       "q": "Which Marvel character is a wall-crawling hero from New York with spider powers?",
-      "choices": ["Daredevil", "Spider-Man", "Ant-Man", "Falcon"],
+      "choices": [
+        "Daredevil",
+        "Spider-Man",
+        "Ant-Man",
+        "Falcon"
+      ],
       "correct": 1
     },
     {
       "id": "sh-027",
       "q": "What is the name of the DC superhero team that includes Batman and Superman?",
-      "choices": ["Avengers", "X-Men", "Justice League", "Teen Titans"],
+      "choices": [
+        "Avengers",
+        "X-Men",
+        "Justice League",
+        "Teen Titans"
+      ],
       "correct": 2
     },
     {
       "id": "sh-028",
       "q": "Who is the clown prince of crime and one of Batman's greatest foes?",
-      "choices": ["Lex Luthor", "General Zod", "Brainiac", "The Joker"],
+      "choices": [
+        "Lex Luthor",
+        "General Zod",
+        "Brainiac",
+        "The Joker"
+      ],
       "correct": 3
     },
     {
       "id": "sh-029",
       "q": "What alias does Barry Allen use as a speedster hero?",
-      "choices": ["The Flash", "Green Lantern", "Shazam", "Nightwing"],
+      "choices": [
+        "The Flash",
+        "Green Lantern",
+        "Shazam",
+        "Nightwing"
+      ],
       "correct": 0
     },
     {
       "id": "sh-030",
       "q": "Which DC hero is an Amazon warrior princess with super strength and a lasso?",
-      "choices": ["Supergirl", "Wonder Woman", "Hawkgirl", "Black Canary"],
+      "choices": [
+        "Supergirl",
+        "Wonder Woman",
+        "Hawkgirl",
+        "Black Canary"
+      ],
       "correct": 1
     }
   ]

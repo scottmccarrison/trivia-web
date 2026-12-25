@@ -14,17 +14,6 @@
       "correct": 0
     },
     {
-      "id": "ww2-002",
-      "q": "In what year did 1940-1944 insurgency in Chechnya take place?",
-      "choices": [
-        "1942",
-        "1939",
-        "1944",
-        "1945"
-      ],
-      "correct": 0
-    },
-    {
       "id": "ww2-003",
       "q": "Adolf Hitler was born on which date?",
       "choices": [
@@ -44,18 +33,7 @@
         "1944",
         "1945"
       ],
-      "correct": 0
-    },
-    {
-      "id": "ww2-005",
-      "q": "In what year did 1945 Greven Avro Lancaster Mk.III ME453 shootdown take place?",
-      "choices": [
-        "1942",
-        "1944",
-        "1939",
-        "1945"
-      ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "ww2-006",
@@ -66,7 +44,7 @@
         "Kagoshima",
         "Nagasaki"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "ww2-007",
@@ -99,7 +77,7 @@
         "Neville Chamberlain",
         "Ramsay MacDonald"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "ww2-010",
@@ -143,172 +121,7 @@
         "Mongol conquests",
         "World War II"
       ],
-      "correct": 1
-    },
-    {
-      "id": "ww2-014",
-      "q": "In what year did Action of 10 November 1944 take place?",
-      "choices": [
-        "1942",
-        "1945",
-        "1944",
-        "1943"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "ww2-015",
-      "q": "In what year did Action of 13 May 1942 take place?",
-      "choices": [
-        "1945",
-        "1939",
-        "1942",
-        "1943"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "ww2-016",
-      "q": "In what year did Action of 13 May 1944 take place?",
-      "choices": [
-        "1939",
-        "1940",
-        "1944",
-        "1945"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "ww2-017",
-      "q": "In what year did Action of 13 November 1943 take place?",
-      "choices": [
-        "1940",
-        "1944",
-        "1943",
-        "1945"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "ww2-018",
-      "q": "In what year did Action of 14 February 1944 take place?",
-      "choices": [
-        "1944",
-        "1939",
-        "1940",
-        "1942"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "ww2-019",
-      "q": "In what year did Action of 17 July 1944 take place?",
-      "choices": [
-        "1941",
-        "1942",
-        "1944",
-        "1943"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "ww2-020",
-      "q": "In what year did Action of 23 April 1945 take place?",
-      "choices": [
-        "1939",
-        "1945",
-        "1942",
-        "1943"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "ww2-021",
-      "q": "In what year did Action of 24 July 1945 take place?",
-      "choices": [
-        "1942",
-        "1940",
-        "1939",
-        "1945"
-      ],
       "correct": 3
-    },
-    {
-      "id": "ww2-022",
-      "q": "In what year did Action of 26 April 1944 take place?",
-      "choices": [
-        "1944",
-        "1942",
-        "1941",
-        "1940"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "ww2-023",
-      "q": "In what year did Action of 27 February 1941 take place?",
-      "choices": [
-        "1945",
-        "1944",
-        "1940",
-        "1941"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "ww2-024",
-      "q": "In what year did Action of 27 March 1942 take place?",
-      "choices": [
-        "1944",
-        "1942",
-        "1941",
-        "1939"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "ww2-025",
-      "q": "In what year did Action of 28 January 1945 take place?",
-      "choices": [
-        "1942",
-        "1945",
-        "1944",
-        "1939"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "ww2-026",
-      "q": "In what year did Action of 4 April 1941 take place?",
-      "choices": [
-        "1941",
-        "1942",
-        "1943",
-        "1944"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "ww2-027",
-      "q": "In what year did Action of 6 October 1944 take place?",
-      "choices": [
-        "1943",
-        "1939",
-        "1944",
-        "1940"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "ww2-028",
-      "q": "In what year did Action of 8 May 1941 take place?",
-      "choices": [
-        "1939",
-        "1941",
-        "1945",
-        "1940"
-      ],
-      "correct": 1
     },
     {
       "id": "ww2-029",
@@ -373,17 +186,6 @@
         "1940",
         "1939",
         "1943"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "ww2-035",
-      "q": "In what year did Allied bombing of Belgrade (1944) take place?",
-      "choices": [
-        "1939",
-        "1945",
-        "1941",
-        "1944"
       ],
       "correct": 3
     },
@@ -551,17 +353,6 @@
         "1941"
       ],
       "correct": 0
-    },
-    {
-      "id": "ww2-051",
-      "q": "In what year did Battle of 25 April 1944 take place?",
-      "choices": [
-        "1943",
-        "1942",
-        "1944",
-        "1940"
-      ],
-      "correct": 2
     },
     {
       "id": "ww2-052",

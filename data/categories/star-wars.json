@@ -5,181 +5,331 @@
     {
       "id": "sw-001",
       "q": "What is the name of Han Solo's famous starship?",
-      "choices": ["Millennium Falcon", "Tantive IV", "Slave I", "Naboo Royal Starship"],
+      "choices": [
+        "Millennium Falcon",
+        "Tantive IV",
+        "Slave I",
+        "Naboo Royal Starship"
+      ],
       "correct": 0
     },
     {
       "id": "sw-002",
       "q": "What is the name of the desert planet where Luke Skywalker grows up?",
-      "choices": ["Alderaan", "Tatooine", "Hoth", "Dagobah"],
+      "choices": [
+        "Alderaan",
+        "Tatooine",
+        "Hoth",
+        "Dagobah"
+      ],
       "correct": 1
     },
     {
       "id": "sw-003",
       "q": "Which weapon is most closely associated with the Jedi and the Sith?",
-      "choices": ["Blaster rifle", "Bowcaster", "Lightsaber", "Force pike"],
+      "choices": [
+        "Blaster rifle",
+        "Bowcaster",
+        "Lightsaber",
+        "Force pike"
+      ],
       "correct": 2
     },
     {
       "id": "sw-004",
       "q": "What is the name of the protocol droid who speaks millions of languages?",
-      "choices": ["BB-8", "K-2SO", "R2-D2", "C-3PO"],
+      "choices": [
+        "BB-8",
+        "K-2SO",
+        "R2-D2",
+        "C-3PO"
+      ],
       "correct": 3
     },
     {
       "id": "sw-005",
       "q": "Who is the loyal Wookiee co-pilot of the Millennium Falcon?",
-      "choices": ["Chewbacca", "Lando Calrissian", "Wedge Antilles", "Biggs Darklighter"],
+      "choices": [
+        "Chewbacca",
+        "Lando Calrissian",
+        "Wedge Antilles",
+        "Biggs Darklighter"
+      ],
       "correct": 0
     },
     {
       "id": "sw-006",
       "q": "Which planet is Princess Leia Organa associated with before its destruction?",
-      "choices": ["Naboo", "Alderaan", "Coruscant", "Bespin"],
+      "choices": [
+        "Naboo",
+        "Alderaan",
+        "Coruscant",
+        "Bespin"
+      ],
       "correct": 1
     },
     {
       "id": "sw-007",
       "q": "What is the name of the Jedi Master who trains Luke on a swampy world?",
-      "choices": ["Obi-Wan Kenobi", "Yoda", "Mace Windu", "Qui-Gon Jinn"],
-      "correct": 2
+      "choices": [
+        "Obi-Wan Kenobi",
+        "Yoda",
+        "Mace Windu",
+        "Qui-Gon Jinn"
+      ],
+      "correct": 1
     },
     {
       "id": "sw-008",
       "q": "What is the name of the Galactic Empire's planet-destroying battle station?",
-      "choices": ["Star Destroyer", "Executor", "Death Star", "Eclipse"],
-      "correct": 3
+      "choices": [
+        "Star Destroyer",
+        "Executor",
+        "Death Star",
+        "Eclipse"
+      ],
+      "correct": 2
     },
     {
       "id": "sw-009",
       "q": "How many parsecs does Han Solo claim the Millennium Falcon made the Kessel Run in?",
-      "choices": ["Twelve", "Twenty", "Four", "Six"],
+      "choices": [
+        "Twelve",
+        "Twenty",
+        "Four",
+        "Six"
+      ],
       "correct": 0
     },
     {
       "id": "sw-010",
       "q": "Who composed the iconic Star Wars film score?",
-      "choices": ["Howard Shore", "John Williams", "Hans Zimmer", "Ennio Morricone"],
+      "choices": [
+        "Howard Shore",
+        "John Williams",
+        "Hans Zimmer",
+        "Ennio Morricone"
+      ],
       "correct": 1
     },
     {
       "id": "sw-011",
       "q": "What is the name of the bounty hunter who tracks Han Solo in the original trilogy?",
-      "choices": ["Jango Fett", "Boba Fett", "Cad Bane", "Dengar"],
-      "correct": 2
+      "choices": [
+        "Jango Fett",
+        "Boba Fett",
+        "Cad Bane",
+        "Dengar"
+      ],
+      "correct": 1
     },
     {
       "id": "sw-012",
       "q": "What species is Chewbacca?",
-      "choices": ["Ewok", "Rodian", "Twi'lek", "Wookiee"],
+      "choices": [
+        "Ewok",
+        "Rodian",
+        "Twi'lek",
+        "Wookiee"
+      ],
       "correct": 3
     },
     {
       "id": "sw-013",
       "q": "What is the name of the forest moon that hosts a key battle against the Empire?",
-      "choices": ["Endor", "Yavin 4", "Naboo", "Kashyyyk"],
+      "choices": [
+        "Endor",
+        "Yavin 4",
+        "Naboo",
+        "Kashyyyk"
+      ],
       "correct": 0
     },
     {
       "id": "sw-014",
       "q": "What does the Imperial walker designation AT-AT stand for?",
-      "choices": ["All Terrain Assault Transport", "All Terrain Armored Transport", "Armored Terrain Attack Tank", "All Terrain Armored Trooper"],
+      "choices": [
+        "All Terrain Assault Transport",
+        "All Terrain Armored Transport",
+        "Armored Terrain Attack Tank",
+        "All Terrain Armored Trooper"
+      ],
       "correct": 1
     },
     {
       "id": "sw-015",
       "q": "What is the name of Anakin Skywalker's mother?",
-      "choices": ["Padme Amidala", "Shmi Skywalker", "Beru Lars", "Breha Organa"],
-      "correct": 2
+      "choices": [
+        "Padme Amidala",
+        "Shmi Skywalker",
+        "Beru Lars",
+        "Breha Organa"
+      ],
+      "correct": 1
     },
     {
       "id": "sw-016",
       "q": "What is the capital world of the Galactic Republic and later the Empire?",
-      "choices": ["Coruscant", "Naboo", "Alderaan", "Kamino"],
-      "correct": 3
+      "choices": [
+        "Coruscant",
+        "Naboo",
+        "Alderaan",
+        "Kamino"
+      ],
+      "correct": 0
     },
     {
       "id": "sw-017",
       "q": "Who is the young farm boy who learns the ways of the Force in the original film?",
-      "choices": ["Luke Skywalker", "Han Solo", "Lando Calrissian", "Owen Lars"],
+      "choices": [
+        "Luke Skywalker",
+        "Han Solo",
+        "Lando Calrissian",
+        "Owen Lars"
+      ],
       "correct": 0
     },
     {
       "id": "sw-018",
       "q": "Which dark side order is the ancient enemy of the Jedi?",
-      "choices": ["Sith", "Mandalorians", "Inquisitors", "Knights of Ren"],
-      "correct": 1
+      "choices": [
+        "Sith",
+        "Mandalorians",
+        "Inquisitors",
+        "Knights of Ren"
+      ],
+      "correct": 0
     },
     {
       "id": "sw-019",
       "q": "What is the name of Luke and Leia's biological mother in the prequel era?",
-      "choices": ["Leia Organa", "Padme Amidala", "Mon Mothma", "Ahsoka Tano"],
-      "correct": 2
+      "choices": [
+        "Leia Organa",
+        "Padme Amidala",
+        "Mon Mothma",
+        "Ahsoka Tano"
+      ],
+      "correct": 1
     },
     {
       "id": "sw-020",
       "q": "What color is Yoda's lightsaber in the prequel films?",
-      "choices": ["Blue", "Red", "Green", "Purple"],
-      "correct": 3
+      "choices": [
+        "Blue",
+        "Red",
+        "Green",
+        "Purple"
+      ],
+      "correct": 2
     },
     {
       "id": "sw-021",
       "q": "Who is the clone army's genetic template and bounty hunter source?",
-      "choices": ["Jango Fett", "Boba Fett", "Django Fett", "Count Dooku"],
+      "choices": [
+        "Jango Fett",
+        "Boba Fett",
+        "Django Fett",
+        "Count Dooku"
+      ],
       "correct": 0
     },
     {
       "id": "sw-022",
       "q": "What is the name of the ice planet where the Rebels hide early in The Empire Strikes Back?",
-      "choices": ["Hoth", "Dagobah", "Bespin", "Endor"],
-      "correct": 1
+      "choices": [
+        "Hoth",
+        "Dagobah",
+        "Bespin",
+        "Endor"
+      ],
+      "correct": 0
     },
     {
       "id": "sw-023",
       "q": "Who says the line about finding your lack of faith disturbing?",
-      "choices": ["Obi-Wan Kenobi", "Emperor Palpatine", "Darth Vader", "Grand Moff Tarkin"],
+      "choices": [
+        "Obi-Wan Kenobi",
+        "Emperor Palpatine",
+        "Darth Vader",
+        "Grand Moff Tarkin"
+      ],
       "correct": 2
     },
     {
       "id": "sw-024",
       "q": "What is the name of the first Star Wars film released in 1977?",
-      "choices": ["Return of the Jedi", "The Phantom Menace", "A New Hope", "Attack of the Clones"],
-      "correct": 3
+      "choices": [
+        "Return of the Jedi",
+        "The Phantom Menace",
+        "A New Hope",
+        "Attack of the Clones"
+      ],
+      "correct": 2
     },
     {
       "id": "sw-025",
       "q": "What is the name of the Jedi who first finds young Anakin on Tatooine?",
-      "choices": ["Qui-Gon Jinn", "Obi-Wan Kenobi", "Mace Windu", "Yoda"],
+      "choices": [
+        "Qui-Gon Jinn",
+        "Obi-Wan Kenobi",
+        "Mace Windu",
+        "Yoda"
+      ],
       "correct": 0
     },
     {
       "id": "sw-026",
       "q": "What are the small, fuzzy inhabitants of the forest moon of Endor called?",
-      "choices": ["Jawas", "Ewoks", "Gungans", "Tusken Raiders"],
+      "choices": [
+        "Jawas",
+        "Ewoks",
+        "Gungans",
+        "Tusken Raiders"
+      ],
       "correct": 1
     },
     {
       "id": "sw-027",
       "q": "What is the name of the underground asteroid city where Han meets an old friend?",
-      "choices": ["Mos Eisley", "Cloud City", "Coruscant", "Theed"],
-      "correct": 2
+      "choices": [
+        "Mos Eisley",
+        "Cloud City",
+        "Coruscant",
+        "Theed"
+      ],
+      "correct": 1
     },
     {
       "id": "sw-028",
       "q": "Who plays Han Solo in the original Star Wars trilogy?",
-      "choices": ["Mark Hamill", "Carrie Fisher", "Alec Guinness", "Harrison Ford"],
+      "choices": [
+        "Mark Hamill",
+        "Carrie Fisher",
+        "Alec Guinness",
+        "Harrison Ford"
+      ],
       "correct": 3
     },
     {
       "id": "sw-029",
       "q": "What is the name of the Sith title used by the Emperor?",
-      "choices": ["Darth Sidious", "Darth Maul", "Darth Tyranus", "Darth Vader"],
+      "choices": [
+        "Darth Sidious",
+        "Darth Maul",
+        "Darth Tyranus",
+        "Darth Vader"
+      ],
       "correct": 0
     },
     {
       "id": "sw-030",
       "q": "Which Star Wars character is a small astromech droid who often bleeps and whistles?",
-      "choices": ["C-3PO", "R2-D2", "BB-8", "IG-88"],
+      "choices": [
+        "C-3PO",
+        "R2-D2",
+        "BB-8",
+        "IG-88"
+      ],
       "correct": 1
     }
   ]

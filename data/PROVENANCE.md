@@ -106,3 +106,11 @@ under CC BY-SA 4.0 and is attributed here.
 | holidays | lifestyle-misc | 0 | 0 | 0 | 0 | 0 | 0 |
 
 Raw pull snapshots live under `tools/raw/` (not shipped to the site).
+
+## Quality pass (feat/quality-pass)
+
+A later dedupe/quality pass (see `data/QUALITY_REPORT.md`) dropped 123 questions
+including OpenTDB and Wikidata fill items (year-in-name stubs, wrong-pack dumps,
+obscure us-landmarks stubs) and fixed 34 answer keys + 22 encoding/typo strings.
+Per-pack source columns above are the 2026-12-25 bulk-import snapshot (pre-pass);
+post-pass totals live in `data/categories.json` `questionCount`.
