@@ -1,0 +1,281 @@
+{
+  "id": "babysitters-club",
+  "name": "The Baby-Sitters Club",
+  "questions": [
+    {
+      "id": "bbc-001",
+      "q": "Who wrote The Baby-Sitters Club books?",
+      "choices": [
+        "Ann M. Martin",
+        "R.L. Stine",
+        "Jeff Kinney",
+        "J.K. Rowling"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bbc-002",
+      "q": "What is the club's main idea?",
+      "choices": [
+        "A band",
+        "Friends run a babysitting business",
+        "A sports team",
+        "A detective agency"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bbc-003",
+      "q": "Who is the club president / organizer?",
+      "choices": [
+        "Claudia",
+        "Stacey",
+        "Kristy Thomas",
+        "Mary Anne"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bbc-004",
+      "q": "Who is the artsy member?",
+      "choices": [
+        "Kristy",
+        "Stacey",
+        "Dawn",
+        "Claudia Kishi"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bbc-005",
+      "q": "Who is the fashion / city friend?",
+      "choices": [
+        "Stacey McGill",
+        "Mary Anne",
+        "Kristy",
+        "Claudia"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bbc-006",
+      "q": "What is one theme?",
+      "choices": [
+        "War",
+        "Friendship, responsibility, and growing up",
+        "Taxes",
+        "Silence"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bbc-007",
+      "q": "Would this work for family trivia?",
+      "choices": [
+        "No, too adult",
+        "No, silent",
+        "Yes for kid readers",
+        "No, war"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bbc-008",
+      "q": "What is one reason girls love the series?",
+      "choices": [
+        "Gore",
+        "Silence",
+        "Homework",
+        "Friend group and kid-life stories"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bbc-009",
+      "q": "What is one good message?",
+      "choices": [
+        "Be responsible and kind to kids and friends",
+        "Be mean",
+        "Quit early",
+        "Ignore friends"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bbc-010",
+      "q": "What is one of the club rules?",
+      "choices": [
+        "Only cooking",
+        "Meetings and duties for babysitting jobs",
+        "Only farming",
+        "Only traffic"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bbc-011",
+      "q": "What is one of the book strengths?",
+      "choices": [
+        "Gore",
+        "Silence",
+        "Relatable friendships",
+        "Taxes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bbc-012",
+      "q": "Would this be good for middle-grade trivia?",
+      "choices": [
+        "No",
+        "Only adults",
+        "Only silence",
+        "Yes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bbc-013",
+      "q": "What is one of the babysitting adventures?",
+      "choices": [
+        "Kids' mishaps solved with heart",
+        "Only war",
+        "Only space",
+        "Only sleep"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bbc-014",
+      "q": "What is one of the best parts?",
+      "choices": [
+        "Greed",
+        "Each friend has a personality / gift",
+        "Fear",
+        "Meanness"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bbc-015",
+      "q": "Would this fit Book Worlds?",
+      "choices": [
+        "No",
+        "Only silence",
+        "Yes",
+        "Only war"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bbc-016",
+      "q": "What is one of the Mary Anne vibes?",
+      "choices": [
+        "Mean",
+        "Sleepy",
+        "Scary",
+        "Shy and caring"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bbc-017",
+      "q": "What is one of the Dawn vibes?",
+      "choices": [
+        "California / health-food energy sometimes",
+        "Only desert",
+        "Only fort",
+        "Only boat"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bbc-018",
+      "q": "What is one of the best kid lessons?",
+      "choices": [
+        "Quit early",
+        "Teamwork and care",
+        "Be mean",
+        "Ignore friends"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bbc-019",
+      "q": "Would this work for mixed kids trivia?",
+      "choices": [
+        "No",
+        "Only adults",
+        "Yes",
+        "Only silence"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bbc-020",
+      "q": "What is one of the series' strengths?",
+      "choices": [
+        "Gore",
+        "Silence",
+        "Taxes",
+        "Long friendship stories kids love"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bbc-021",
+      "q": "What is one of the fun details?",
+      "choices": [
+        "Club notebooks and job stories",
+        "Only recipes",
+        "Only maps",
+        "Only socks"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bbc-022",
+      "q": "Would parents know these books?",
+      "choices": [
+        "No one",
+        "Many do",
+        "Only kids",
+        "Only silence"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bbc-023",
+      "q": "What is one of the sweetest themes?",
+      "choices": [
+        "Greed",
+        "Fear",
+        "Growing up with friends",
+        "Meanness"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bbc-024",
+      "q": "Would this be a strong book franchise category?",
+      "choices": [
+        "No",
+        "Only silence",
+        "Only war",
+        "Yes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bbc-025",
+      "q": "What is one of the best takeaways?",
+      "choices": [
+        "Friends can build something together",
+        "Be mean",
+        "Quit early",
+        "Ignore friends"
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -536,7 +536,7 @@
   {
     "id": "bluey",
     "name": "Bluey",
-    "questionCount": 25,
+    "questionCount": 40,
     "topic": "tv-movies"
   },
   {
@@ -554,19 +554,19 @@
   {
     "id": "disney-classics",
     "name": "Disney Classics",
-    "questionCount": 25,
+    "questionCount": 40,
     "topic": "tv-movies"
   },
   {
     "id": "pixar",
     "name": "Pixar",
-    "questionCount": 25,
+    "questionCount": 40,
     "topic": "tv-movies"
   },
   {
     "id": "frozen",
     "name": "Frozen",
-    "questionCount": 25,
+    "questionCount": 40,
     "topic": "tv-movies"
   },
   {
@@ -584,13 +584,13 @@
   {
     "id": "toy-story",
     "name": "Toy Story",
-    "questionCount": 25,
+    "questionCount": 40,
     "topic": "tv-movies"
   },
   {
     "id": "percy-jackson",
     "name": "Percy Jackson",
-    "questionCount": 30,
+    "questionCount": 45,
     "topic": "book-worlds"
   },
   {
@@ -842,6 +842,66 @@
   {
     "id": "goosebumps",
     "name": "Goosebumps",
+    "questionCount": 25,
+    "topic": "book-worlds"
+  },
+  {
+    "id": "spongebob",
+    "name": "SpongeBob SquarePants",
+    "questionCount": 25,
+    "topic": "tv-movies"
+  },
+  {
+    "id": "tom-and-jerry",
+    "name": "Tom and Jerry",
+    "questionCount": 25,
+    "topic": "tv-movies"
+  },
+  {
+    "id": "my-little-pony",
+    "name": "My Little Pony",
+    "questionCount": 25,
+    "topic": "tv-movies"
+  },
+  {
+    "id": "studio-ghibli",
+    "name": "Studio Ghibli",
+    "questionCount": 25,
+    "topic": "tv-movies"
+  },
+  {
+    "id": "paddington",
+    "name": "Paddington",
+    "questionCount": 25,
+    "topic": "tv-movies"
+  },
+  {
+    "id": "matilda",
+    "name": "Matilda",
+    "questionCount": 25,
+    "topic": "tv-movies"
+  },
+  {
+    "id": "willy-wonka",
+    "name": "Willy Wonka",
+    "questionCount": 25,
+    "topic": "tv-movies"
+  },
+  {
+    "id": "princess-bride",
+    "name": "The Princess Bride",
+    "questionCount": 25,
+    "topic": "tv-movies"
+  },
+  {
+    "id": "geronimo-stilton",
+    "name": "Geronimo Stilton",
+    "questionCount": 25,
+    "topic": "book-worlds"
+  },
+  {
+    "id": "babysitters-club",
+    "name": "The Baby-Sitters Club",
     "questionCount": 25,
     "topic": "book-worlds"
   }

@@ -1,0 +1,281 @@
+{
+  "id": "tom-and-jerry",
+  "name": "Tom and Jerry",
+  "questions": [
+    {
+      "id": "tjy-001",
+      "q": "What kind of chase is the show famous for?",
+      "choices": [
+        "Cat and mouse chases",
+        "Dog and bone",
+        "Fish and bird",
+        "Car and bike"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tjy-002",
+      "q": "Who is the cat?",
+      "choices": [
+        "Jerry",
+        "Tom",
+        "Spike",
+        "Butch"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tjy-003",
+      "q": "Who is the mouse?",
+      "choices": [
+        "Tom",
+        "Tuffy",
+        "Jerry",
+        "Spike"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tjy-004",
+      "q": "What is one theme?",
+      "choices": [
+        "War",
+        "Taxes",
+        "Silence",
+        "Slapstick comedy with rivalry and heart"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tjy-005",
+      "q": "Would this work for family trivia?",
+      "choices": [
+        "Yes, classic for all ages",
+        "No, too adult",
+        "No, silent",
+        "No, war"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tjy-006",
+      "q": "Who is the big bulldog sometimes?",
+      "choices": [
+        "Butch",
+        "Spike",
+        "Tom",
+        "Jerry"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tjy-007",
+      "q": "What is one of the famous slapstick ideas?",
+      "choices": [
+        "Only cooking",
+        "Only farming",
+        "Traps and chase fails",
+        "Only sleep"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tjy-008",
+      "q": "What is one reason kids love it?",
+      "choices": [
+        "Gore",
+        "Silence",
+        "Homework",
+        "Physical comedy and music"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tjy-009",
+      "q": "What is one good message?",
+      "choices": [
+        "Chase with heart / unlikely peace",
+        "Be mean",
+        "Quit early",
+        "Ignore friends"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tjy-010",
+      "q": "What is one of the short-film vibes?",
+      "choices": [
+        "Long books",
+        "Classic cartoon shorts",
+        "Cooking shows",
+        "Sports"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tjy-011",
+      "q": "Who is Jerry's little relative sometimes?",
+      "choices": [
+        "Tom",
+        "Spike",
+        "Tuffy / Nibbles",
+        "Butch"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tjy-012",
+      "q": "What is one of the funniest bits?",
+      "choices": [
+        "Silence",
+        "Taxes",
+        "Traffic",
+        "Smashing plates and clever escapes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tjy-013",
+      "q": "Would adults like it too?",
+      "choices": [
+        "Yes, timeless comedy",
+        "No",
+        "Only kids",
+        "Only silence"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tjy-014",
+      "q": "What is one of the house settings?",
+      "choices": [
+        "A spaceship",
+        "A suburban house",
+        "A farm always",
+        "A castle always"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tjy-015",
+      "q": "What is one of the best parts?",
+      "choices": [
+        "Gore",
+        "Fear",
+        "No dialogue needed / visual fun",
+        "Greed"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tjy-016",
+      "q": "What is Tom known for?",
+      "choices": [
+        "Cooking",
+        "Flying",
+        "Farming",
+        "Chasing Jerry"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tjy-017",
+      "q": "What is Jerry known for?",
+      "choices": [
+        "Outsmarting Tom",
+        "Sleeping",
+        "Quitting",
+        "Hiding"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tjy-018",
+      "q": "What is one of the rare sweet moments?",
+      "choices": [
+        "They never care",
+        "They sometimes help each other",
+        "They fight forever",
+        "They leave"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tjy-019",
+      "q": "What is one of the music vibes?",
+      "choices": [
+        "Silence",
+        "Opera only",
+        "Playful orchestral chase music",
+        "News"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tjy-020",
+      "q": "Would this be good for a kids round?",
+      "choices": [
+        "No",
+        "Only adults",
+        "Only silence",
+        "Yes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tjy-021",
+      "q": "What is one of the best cartoon lessons?",
+      "choices": [
+        "Persistence and quick thinking",
+        "Quit early",
+        "Be mean",
+        "Ignore friends"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tjy-022",
+      "q": "Who is the angry owner sometimes?",
+      "choices": [
+        "A shark",
+        "The house owner / Mammy Two-Shoes eras / humans",
+        "A robot",
+        "A horse"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tjy-023",
+      "q": "What is one of the most famous chase tools?",
+      "choices": [
+        "Only phones",
+        "Only cars",
+        "Rolling pins / mousetraps / paint cans",
+        "Only cakes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tjy-024",
+      "q": "What is one of the show's strengths?",
+      "choices": [
+        "Gore",
+        "Silence",
+        "Taxes",
+        "Universal comedy"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tjy-025",
+      "q": "What is one of the funniest fails?",
+      "choices": [
+        "Tom's plans exploding on him",
+        "Jerry always loses",
+        "Silence",
+        "Sleeping"
+      ],
+      "correct": 0
+    }
+  ]
+}

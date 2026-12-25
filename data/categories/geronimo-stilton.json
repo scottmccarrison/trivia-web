@@ -1,0 +1,281 @@
+{
+  "id": "geronimo-stilton",
+  "name": "Geronimo Stilton",
+  "questions": [
+    {
+      "id": "gst-001",
+      "q": "Who is the famous mouse author character?",
+      "choices": [
+        "Geronimo Stilton",
+        "Jerry Mouse",
+        "Mickey",
+        "Stuart Little"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gst-002",
+      "q": "What is Geronimo's job?",
+      "choices": [
+        "Pilot",
+        "Newspaper editor / writer",
+        "Chef",
+        "Judge"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gst-003",
+      "q": "What is one theme?",
+      "choices": [
+        "War",
+        "Taxes",
+        "Adventure, family, and humor",
+        "Silence"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gst-004",
+      "q": "Would this work for family trivia?",
+      "choices": [
+        "No, too adult",
+        "No, silent",
+        "No, war",
+        "Yes, great for kids"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gst-005",
+      "q": "What is one of the book styles?",
+      "choices": [
+        "Colorful fonts and fun layouts",
+        "Only silence",
+        "Only maps",
+        "Only recipes"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gst-006",
+      "q": "Who is Geronimo's adventurous relative sometimes?",
+      "choices": [
+        "Only strangers",
+        "Thea Stilton / Trap / Benjamin energy",
+        "Only robots",
+        "Only horses"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gst-007",
+      "q": "What is one reason kids love the series?",
+      "choices": [
+        "Gore",
+        "Silence",
+        "Funny mouse adventures",
+        "Homework"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gst-008",
+      "q": "What is one good message?",
+      "choices": [
+        "Be mean",
+        "Quit early",
+        "Ignore friends",
+        "Curiosity and family"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gst-009",
+      "q": "Where do the stories often start?",
+      "choices": [
+        "Mouse Island / New Mouse City",
+        "A fort",
+        "A desert",
+        "A moon"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gst-010",
+      "q": "Would this be good for early readers trivia?",
+      "choices": [
+        "No",
+        "Yes",
+        "Only adults",
+        "Only silence"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gst-011",
+      "q": "What is one of the funniest bits?",
+      "choices": [
+        "Gore",
+        "Taxes",
+        "Geronimo's nervous adventures",
+        "Traffic"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gst-012",
+      "q": "What is one of the book strengths?",
+      "choices": [
+        "Silence",
+        "Fear",
+        "Greed",
+        "Silly stories that hook readers"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gst-013",
+      "q": "Would kids know this series?",
+      "choices": [
+        "Many do",
+        "No one",
+        "Only adults",
+        "Only silence"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gst-014",
+      "q": "What is one of the adventure types?",
+      "choices": [
+        "Only cooking",
+        "Treasure / mystery / travel",
+        "Only farming",
+        "Only laundry"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gst-015",
+      "q": "What is one of the best parts?",
+      "choices": [
+        "Greed",
+        "Fear",
+        "Friendship and laughs",
+        "Meanness"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gst-016",
+      "q": "Would this work for family night?",
+      "choices": [
+        "No",
+        "Only silence",
+        "Only war",
+        "Yes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gst-017",
+      "q": "What is one of the visual fun details?",
+      "choices": [
+        "Special fonts and illustrations",
+        "Only black text",
+        "Only silence",
+        "Only photos"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gst-018",
+      "q": "What is one of the character vibes?",
+      "choices": [
+        "A shark",
+        "A reluctant hero mouse",
+        "A robot",
+        "A plant"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gst-019",
+      "q": "Would this fit Book Worlds?",
+      "choices": [
+        "No",
+        "Only adults",
+        "Yes",
+        "Only silence"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gst-020",
+      "q": "What is one of the takeaways?",
+      "choices": [
+        "Quit early",
+        "Be mean",
+        "Ignore friends",
+        "Reading is an adventure"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gst-021",
+      "q": "What is one of the series' strengths?",
+      "choices": [
+        "Kid-friendly humor and heart",
+        "Gore",
+        "Silence",
+        "Taxes"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gst-022",
+      "q": "What is one of the travel books vibe?",
+      "choices": [
+        "Only farm",
+        "World adventures with laughs",
+        "Only mall",
+        "Only boat"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gst-023",
+      "q": "Would this be fun for girls and boys?",
+      "choices": [
+        "No",
+        "Only adults",
+        "Yes",
+        "Only silence"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gst-024",
+      "q": "What is one of the best kid lessons?",
+      "choices": [
+        "Be mean",
+        "Quit",
+        "Hide",
+        "Family helps each other"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gst-025",
+      "q": "What is one of the fun details?",
+      "choices": [
+        "Mouse-sized world jokes",
+        "Only silence",
+        "Only traffic",
+        "Only socks"
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "id": "willy-wonka",
+  "name": "Willy Wonka",
+  "questions": [
+    {
+      "id": "wwk-001",
+      "q": "Who wrote Charlie and the Chocolate Factory?",
+      "choices": [
+        "Roald Dahl",
+        "Dr. Seuss",
+        "Roald Unicorn",
+        "C.S. Lewis"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wwk-002",
+      "q": "What is the name of the famous chocolate factory owner?",
+      "choices": [
+        "Charlie Bucket",
+        "Willy Wonka",
+        "Grandpa Joe",
+        "Augustus Gloop"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wwk-003",
+      "q": "What is Charlie's last name?",
+      "choices": [
+        "Brown",
+        "Wonka",
+        "Bucket",
+        "Gloop"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wwk-004",
+      "q": "What is the golden ticket for?",
+      "choices": [
+        "A school dance",
+        "A car",
+        "A boat",
+        "A tour of the chocolate factory"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wwk-005",
+      "q": "What is one of the famous candies?",
+      "choices": [
+        "Everlasting Gobstopper / chocolate river treats",
+        "Broccoli",
+        "Soap",
+        "Rocks"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wwk-006",
+      "q": "Would this work for family trivia?",
+      "choices": [
+        "No, too adult",
+        "Yes, classic family story",
+        "No, silent",
+        "No, war"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wwk-007",
+      "q": "Who is the kid who loves chocolate so much?",
+      "choices": [
+        "Violet Beauregarde",
+        "Veruca Salt",
+        "Augustus Gloop",
+        "Mike Teavee"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wwk-008",
+      "q": "What is one theme?",
+      "choices": [
+        "War",
+        "Taxes",
+        "Silence",
+        "Goodness and imagination / greed vs heart"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wwk-009",
+      "q": "What is one reason kids love it?",
+      "choices": [
+        "Candy wonderland",
+        "Gore",
+        "Silence",
+        "Homework"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wwk-010",
+      "q": "What is one good message?",
+      "choices": [
+        "Be mean",
+        "Kindness and honesty matter",
+        "Quit early",
+        "Ignore friends"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wwk-011",
+      "q": "What is one of the Oompa Loompa vibes?",
+      "choices": [
+        "Silence",
+        "Taxes",
+        "Sing-song moral songs",
+        "Traffic"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wwk-012",
+      "q": "Would this be good for kids trivia?",
+      "choices": [
+        "No",
+        "Only adults",
+        "Only silence",
+        "Yes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wwk-013",
+      "q": "What is one of the fun rooms?",
+      "choices": [
+        "Chocolate room / inventing room",
+        "A farm",
+        "A fort",
+        "A mall"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wwk-014",
+      "q": "What is one of Charlie's qualities?",
+      "choices": [
+        "Greedy",
+        "Humble and good-hearted",
+        "Mean",
+        "Lazy"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wwk-015",
+      "q": "Who is Grandpa Joe?",
+      "choices": [
+        "A coach",
+        "A pilot",
+        "Charlie's grandfather / adventure buddy",
+        "A judge"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wwk-016",
+      "q": "What is one of the famous devices?",
+      "choices": [
+        "A rocket",
+        "A race car",
+        "A boat",
+        "The great glass elevator"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wwk-017",
+      "q": "Would adults like this too?",
+      "choices": [
+        "Yes, timeless story",
+        "No",
+        "Only kids",
+        "Only silence"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wwk-018",
+      "q": "What is one of the best parts?",
+      "choices": [
+        "Gore",
+        "Wonder and moral lessons",
+        "Fear",
+        "Greed"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wwk-019",
+      "q": "What is one of the candy fantasies?",
+      "choices": [
+        "Only salads",
+        "Only soap",
+        "Edible wonderland inventions",
+        "Only socks"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wwk-020",
+      "q": "Would this work for a family game?",
+      "choices": [
+        "No",
+        "Only silence",
+        "Only war",
+        "Yes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wwk-021",
+      "q": "What is one of the best kid takeaways?",
+      "choices": [
+        "Character beats greed",
+        "Quit early",
+        "Be mean",
+        "Ignore friends"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wwk-022",
+      "q": "What is one of the film adaptations vibe?",
+      "choices": [
+        "Horror",
+        "Classic family musical / adventure energy",
+        "War",
+        "Cooking"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wwk-023",
+      "q": "What is one of Wonka's traits?",
+      "choices": [
+        "Mean only",
+        "Sleepy only",
+        "Mysterious and imaginative",
+        "Boring"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wwk-024",
+      "q": "Would this be a strong category for all ages?",
+      "choices": [
+        "No",
+        "Only adults",
+        "Only silence",
+        "Yes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wwk-025",
+      "q": "What is one of the most famous lines energy?",
+      "choices": [
+        "Pure imagination",
+        "Only taxes",
+        "Only traffic",
+        "Only laundry"
+      ],
+      "correct": 0
+    }
+  ]
+}

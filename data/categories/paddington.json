@@ -1,0 +1,281 @@
+{
+  "id": "paddington",
+  "name": "Paddington",
+  "questions": [
+    {
+      "id": "pdg-001",
+      "q": "What kind of animal is Paddington?",
+      "choices": [
+        "A bear",
+        "A dog",
+        "A cat",
+        "A rabbit"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pdg-002",
+      "q": "Where is Paddington from?",
+      "choices": [
+        "Canada",
+        "Peru",
+        "Japan",
+        "Egypt"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pdg-003",
+      "q": "What city does Paddington live in after arriving?",
+      "choices": [
+        "Paris",
+        "Rome",
+        "London",
+        "Madrid"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pdg-004",
+      "q": "Who are the family that takes him in?",
+      "choices": [
+        "The Weasleys",
+        "The Pevensies",
+        "The Banks",
+        "The Brown family"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pdg-005",
+      "q": "What is Paddington famous for loving?",
+      "choices": [
+        "Marmalade",
+        "Pizza",
+        "Salad",
+        "Sushi"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pdg-006",
+      "q": "What is one theme?",
+      "choices": [
+        "War",
+        "Kindness, manners, and found family",
+        "Taxes",
+        "Silence"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pdg-007",
+      "q": "Would this work for family trivia?",
+      "choices": [
+        "No, too adult",
+        "No, silent",
+        "Yes, perfect for kids",
+        "No, war"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pdg-008",
+      "q": "What does Paddington keep in his hat sometimes?",
+      "choices": [
+        "Rocks",
+        "Soap",
+        "Tools",
+        "Sandwiches / things he needs"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pdg-009",
+      "q": "What is one of the famous locations?",
+      "choices": [
+        "The station / the Brown house / London",
+        "A farm",
+        "A fort",
+        "A mall"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pdg-010",
+      "q": "What is one reason people love Paddington?",
+      "choices": [
+        "Gore",
+        "Sweet humor and big heart",
+        "Silence",
+        "Traffic"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pdg-011",
+      "q": "What is one good message?",
+      "choices": [
+        "Be mean",
+        "Quit early",
+        "Be kind to strangers / be polite",
+        "Ignore friends"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pdg-012",
+      "q": "What is one of the funny mishaps?",
+      "choices": [
+        "War",
+        "Taxes",
+        "Laundry",
+        "Innocent mistakes and sticky situations"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pdg-013",
+      "q": "Who is the scary neighbor energy later softens?",
+      "choices": [
+        "Mr. Curry / neighborhood friction with heart",
+        "A shark",
+        "A robot",
+        "A horse"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pdg-014",
+      "q": "What is one of the films' strengths?",
+      "choices": [
+        "Horror",
+        "Warm family comedy",
+        "Silence",
+        "Greed"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pdg-015",
+      "q": "Would this be good for young kids trivia?",
+      "choices": [
+        "No",
+        "Only adults",
+        "Yes",
+        "Only silence"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pdg-016",
+      "q": "What is one of Paddington's looks?",
+      "choices": [
+        "Tuxedo",
+        "Pajamas",
+        "Armor",
+        "Blue duffle coat and red hat"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pdg-017",
+      "q": "What is one of the best parts?",
+      "choices": [
+        "Found family and adventure",
+        "Greed",
+        "Fear",
+        "Meanness"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pdg-018",
+      "q": "What is one of the aunt's names?",
+      "choices": [
+        "Aunt May",
+        "Aunt Lucy",
+        "Aunt Viv",
+        "Aunt Petunia"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pdg-019",
+      "q": "Would adults enjoy this too?",
+      "choices": [
+        "No",
+        "Only kids",
+        "Yes, charming for all ages",
+        "Only silence"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pdg-020",
+      "q": "What is one of the funniest bits?",
+      "choices": [
+        "Silence",
+        "Taxes",
+        "Traffic",
+        "Paddington's polite chaos"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pdg-021",
+      "q": "What is one of the city vibes?",
+      "choices": [
+        "London landmarks",
+        "Space station",
+        "Desert camp",
+        "Farm only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pdg-022",
+      "q": "What is one of the best kid lessons?",
+      "choices": [
+        "Be mean",
+        "Good manners and good hearts matter",
+        "Quit early",
+        "Ignore friends"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pdg-023",
+      "q": "What is one of the most famous foods?",
+      "choices": [
+        "Pizza bagels",
+        "Salad bowls",
+        "Marmalade sandwiches",
+        "Sushi rolls"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pdg-024",
+      "q": "Would this work for a family game night?",
+      "choices": [
+        "No",
+        "Only silence",
+        "Only war",
+        "Yes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pdg-025",
+      "q": "What is one of the sweetest stories?",
+      "choices": [
+        "A small bear finding a home",
+        "A robot",
+        "A race",
+        "A heist"
+      ],
+      "correct": 0
+    }
+  ]
+}

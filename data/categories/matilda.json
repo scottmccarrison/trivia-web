@@ -1,0 +1,281 @@
+{
+  "id": "matilda",
+  "name": "Matilda",
+  "questions": [
+    {
+      "id": "mtd-001",
+      "q": "Who wrote Matilda?",
+      "choices": [
+        "Roald Dahl",
+        "Dr. Seuss",
+        "Jeff Kinney",
+        "Rick Riordan"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mtd-002",
+      "q": "What is Matilda's special talent / power?",
+      "choices": [
+        "Flying",
+        "Telekinesis / moving things with her mind",
+        "Invisibility",
+        "Super strength"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mtd-003",
+      "q": "Who is the kind teacher who loves Matilda?",
+      "choices": [
+        "Miss Trunchbull",
+        "Miss Frizzle",
+        "Miss Honey",
+        "Miss Finster"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mtd-004",
+      "q": "Who is the scary headmistress?",
+      "choices": [
+        "Miss Honey",
+        "Miss Frizzle",
+        "Miss Piggy",
+        "Miss Trunchbull"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mtd-005",
+      "q": "What does Matilda love to do?",
+      "choices": [
+        "Read books",
+        "Race cars",
+        "Farm",
+        "Cook"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mtd-006",
+      "q": "What are Matilda's parents like at first?",
+      "choices": [
+        "Perfect",
+        "Not very kind / neglectful of her gifts",
+        "Silent",
+        "Royalty"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mtd-007",
+      "q": "Would this work for family trivia?",
+      "choices": [
+        "No, too adult",
+        "No, silent",
+        "Yes, classic for kids",
+        "No, war"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mtd-008",
+      "q": "What is one theme?",
+      "choices": [
+        "War",
+        "Taxes",
+        "Silence",
+        "Brains, courage, and kindness win"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mtd-009",
+      "q": "What is one reason kids love Matilda?",
+      "choices": [
+        "A smart kid heroine",
+        "Gore",
+        "Silence",
+        "Homework"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mtd-010",
+      "q": "What is one good message?",
+      "choices": [
+        "Be mean",
+        "Reading and kindness are power",
+        "Quit early",
+        "Ignore friends"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mtd-011",
+      "q": "What is one of the school vibes?",
+      "choices": [
+        "A mall",
+        "A fort",
+        "A tough school with a sweet teacher",
+        "A boat"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mtd-012",
+      "q": "What is one of the fun pranks / paybacks?",
+      "choices": [
+        "Sleeping",
+        "Farming",
+        "Quitting",
+        "Matilda using her powers cleverly"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mtd-013",
+      "q": "Would this be good for girls 8-12 trivia?",
+      "choices": [
+        "Yes, perfect",
+        "No",
+        "Only adults",
+        "Only silence"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mtd-014",
+      "q": "What is one of the best parts?",
+      "choices": [
+        "Gore",
+        "Justice and heart",
+        "Fear",
+        "Greed"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mtd-015",
+      "q": "Who is Miss Honey's kindness about?",
+      "choices": [
+        "Greed",
+        "Silence",
+        "Caring for students / found family",
+        "Meanness"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mtd-016",
+      "q": "What is one of the fun details?",
+      "choices": [
+        "Traffic",
+        "Taxes",
+        "Laundry",
+        "Library love and clever plans"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mtd-017",
+      "q": "Would parents love it too?",
+      "choices": [
+        "Yes, beloved family story",
+        "No",
+        "Only kids",
+        "Only silence"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mtd-018",
+      "q": "What is one of the best quotes energy?",
+      "choices": [
+        "Quit early",
+        "Don't underestimate kids / books matter",
+        "Be mean",
+        "Ignore friends"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mtd-019",
+      "q": "What is one of the Trunchbull vibes?",
+      "choices": [
+        "A friendly coach",
+        "A chef",
+        "Intimidating authority figure in a story",
+        "A pilot"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mtd-020",
+      "q": "Would this work for mixed ages?",
+      "choices": [
+        "No",
+        "Only silence",
+        "Only war",
+        "Yes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mtd-021",
+      "q": "What is one of the story strengths?",
+      "choices": [
+        "A child standing up to unfairness",
+        "Greed",
+        "Fear",
+        "Meanness"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mtd-022",
+      "q": "What is one of the funniest bits?",
+      "choices": [
+        "Silence",
+        "Matilda's calm brilliance",
+        "Taxes",
+        "Traffic"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mtd-023",
+      "q": "What is one of the best parts for kids?",
+      "choices": [
+        "Quitting",
+        "Hiding",
+        "Feeling empowered by reading",
+        "Cheating"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mtd-024",
+      "q": "Would this be a great book/movie category?",
+      "choices": [
+        "No",
+        "Only adults",
+        "Only silence",
+        "Yes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mtd-025",
+      "q": "What is one of the sweetest friendships?",
+      "choices": [
+        "Matilda and Miss Honey",
+        "Only rivals",
+        "Only strangers",
+        "Only villains"
+      ],
+      "correct": 0
+    }
+  ]
+}

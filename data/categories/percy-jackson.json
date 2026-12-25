@@ -331,6 +331,171 @@
         "Lion"
       ],
       "correct": 1
+    },
+    {
+      "id": "pjo-031",
+      "q": "What book follows The Last Olympian's era with Roman heroes?",
+      "choices": [
+        "Wings of Fire",
+        "Warrior Cats",
+        "The Heroes of Olympus series",
+        "Narnia"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pjo-032",
+      "q": "Who is the Roman camp leader type in later books?",
+      "choices": [
+        "Only Grover",
+        "Only Chiron",
+        "Only Hades",
+        "Reyna / Octavian dynamics"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pjo-033",
+      "q": "What is a drakon / monster type Percy faces?",
+      "choices": [
+        "A huge serpent-like monster",
+        "A puppy",
+        "A carrot",
+        "A sock"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pjo-034",
+      "q": "What is one of Percy's hero qualities?",
+      "choices": [
+        "Greed",
+        "Loyalty to friends",
+        "Fear",
+        "Meanness"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pjo-035",
+      "q": "What is one of the Oracle's roles?",
+      "choices": [
+        "Cook",
+        "Race",
+        "Give prophecies",
+        "Sleep"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pjo-036",
+      "q": "What is one of the best monster ideas?",
+      "choices": [
+        "Only cats",
+        "Only flowers",
+        "Only cakes",
+        "Myth creatures in modern places"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pjo-037",
+      "q": "What is one of the fun modern-myth bits?",
+      "choices": [
+        "Gods in modern America",
+        "Only castles",
+        "Only space",
+        "Only farms"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pjo-038",
+      "q": "What is one of Annabeth's strengths?",
+      "choices": [
+        "Silence",
+        "Strategy and architecture smarts",
+        "Greed",
+        "Fear"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pjo-039",
+      "q": "What is one of the best friendship notes?",
+      "choices": [
+        "Only rivals",
+        "Only strangers",
+        "Grover, Annabeth, and Percy as a team",
+        "Only enemies"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pjo-040",
+      "q": "What is one of the Hades underworld vibes?",
+      "choices": [
+        "A beach",
+        "A mall",
+        "A farm",
+        "Dark realm with souls"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pjo-041",
+      "q": "What is one of the camp games?",
+      "choices": [
+        "Capture the flag",
+        "Chess only",
+        "Golf only",
+        "Tennis only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pjo-042",
+      "q": "What is one of the best messages?",
+      "choices": [
+        "Quit early",
+        "Bravery and belonging",
+        "Be mean",
+        "Ignore friends"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pjo-043",
+      "q": "What is one of the book titles?",
+      "choices": [
+        "The Lake of Snacks",
+        "The Hill of Socks",
+        "The Sea of Monsters",
+        "The Field of Shoes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pjo-044",
+      "q": "What is one of the best kid takeaways?",
+      "choices": [
+        "Be mean",
+        "Quit",
+        "Hide",
+        "Heroes can be imperfect and still good"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pjo-045",
+      "q": "What is one of the cool powers?",
+      "choices": [
+        "Controlling water",
+        "Flying only",
+        "Invisibility only",
+        "Fire only"
+      ],
+      "correct": 0
     }
   ]
 }
