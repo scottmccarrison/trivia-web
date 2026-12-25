@@ -199,9 +199,10 @@ const app = {
     playerId: null,
     sessionId: null,
     isHost: false,
+    isSpectator: false,
     color: 0,
     roster: [],
-    you: { score: 0, streak: 0, ready: false },
+    you: { score: 0, streak: 0, ready: false, isSpectator: false },
     inProgress: false,
     /** Live 3-round category funnel snapshot (or null). */
     funnel: null,
@@ -339,6 +340,7 @@ function handleMessage(data) {
       app.state.sessionId = data.sessionId;
       app.state.playerId = data.playerId;
       app.state.isHost = !!data.isHost;
+      app.state.isSpectator = !!data.isSpectator;
       if (typeof data.color !== 'undefined') app.state.color = data.color;
       app.state.phase = data.phase || 'lobby';
       app.state.roster = Array.isArray(data.roster) ? data.roster.slice() : [];
@@ -349,12 +351,16 @@ function handleMessage(data) {
           (r) => r && String(r.id) === String(data.playerId),
         );
         if (me && typeof me.isHost === 'boolean') app.state.isHost = me.isHost;
+        if (me && typeof me.isSpectator === 'boolean') {
+          app.state.isSpectator = me.isSpectator;
+        }
       }
       if (data.you) {
         app.state.you = {
-          score: Number(data.you.score) || 0,
+          score: data.you.score == null ? null : Number(data.you.score),
           streak: Number(data.you.streak) || 0,
           ready: !!data.you.ready,
+          isSpectator: !!data.you.isSpectator,
           name: data.you.name || app.cachedName(),
         };
       }
@@ -404,11 +410,15 @@ function handleMessage(data) {
       }
       if (data.you) {
         app.state.you = {
-          score: Number(data.you.score) || 0,
+          score: data.you.score == null ? null : Number(data.you.score),
           streak: Number(data.you.streak) || 0,
           ready: !!data.you.ready,
+          isSpectator: !!data.you.isSpectator,
           name: data.you.name || app.state.you?.name,
         };
+        if (typeof data.you.isSpectator === 'boolean') {
+          app.state.isSpectator = data.you.isSpectator;
+        }
       }
       if (typeof data.isHost !== 'undefined') app.state.isHost = !!data.isHost;
       if (data.category) app.state.selectedCategory = data.category;
@@ -482,8 +492,12 @@ function handleMessage(data) {
             ...app.state.you,
             ready: !!p.ready,
             name: p.name || app.state.you?.name,
-            score: Number(p.score ?? app.state.you?.score) || 0,
+            score: p.score == null ? null : Number(p.score ?? app.state.you?.score) || 0,
+            isSpectator: !!p.isSpectator,
           };
+          if (typeof p.isSpectator === 'boolean') {
+            app.state.isSpectator = p.isSpectator;
+          }
           // Host transfer: keep local isHost in sync (H1).
           if (typeof p.isHost !== 'undefined') {
             app.state.isHost = !!p.isHost;
@@ -742,14 +756,17 @@ function setConnBadge(state) {
  * Open the WebSocket for an existing room code.
  * @param {string} room
  * @param {string} [name]
+ * @param {{spectate?: boolean}} [opts]
  */
-function startConnection(room, name) {
+function startConnection(room, name, opts = {}) {
   const resumeToken = cachedResume(room);
+  const spectate = !!opts.spectate;
   if (app.net) app.net.close();
   app.net = createNet({
     roomCode: room,
     name: name || undefined,
     resumeToken: resumeToken || undefined,
+    spectate: spectate || undefined,
     onMessage: handleMessage,
     onOpen: () => {
       setConnBadge('live');
@@ -788,7 +805,7 @@ function startConnection(room, name) {
 /**
  * Join (or host) a room by code. Optionally prompt for nickname first.
  * @param {string} code
- * @param {{skipNickPrompt?: boolean}} [opts]
+ * @param {{skipNickPrompt?: boolean, spectate?: boolean}} [opts]
  */
 function joinRoom(code, opts = {}) {
   const room = String(code || '').toUpperCase().replace(/[^A-Z]/g, '').slice(0, 4);
@@ -799,12 +816,17 @@ function joinRoom(code, opts = {}) {
   }
   app.state.roomCode = room;
   // Pending join target for the shared nickname Continue handler.
-  app.pendingJoin = { room };
+  app.pendingJoin = { room, spectate: !!opts.spectate };
   cancelResumeExpire(room);
+
+  const spectateToggle = /** @type {HTMLInputElement|null} */ (
+    document.getElementById('nick-spectate')
+  );
+  if (spectateToggle) spectateToggle.checked = !!opts.spectate;
 
   const stored = cachedName(room);
   if (stored && opts.skipNickPrompt !== false) {
-    startConnection(room, stored);
+    startConnection(room, stored, { spectate: !!opts.spectate });
     // Stay on current overlay until welcome arrives (lobby).
     return;
   }
@@ -813,7 +835,11 @@ function joinRoom(code, opts = {}) {
   app.showOverlay('nickname');
   const input = /** @type {HTMLInputElement} */ (document.getElementById('nick-input'));
   const status = document.getElementById('nick-status');
-  if (status) status.textContent = `Joining ${room}`;
+  if (status) {
+    status.textContent = opts.spectate
+      ? `Spectating ${room}`
+      : `Joining ${room}`;
+  }
   if (input) {
     input.value = '';
     input.focus();
@@ -832,13 +858,18 @@ function wireNickname() {
   const go = () => {
     const room = app.pendingJoin?.room || app.state.roomCode;
     const name = (input?.value || '').trim().slice(0, 16);
+    const spectateToggle = /** @type {HTMLInputElement|null} */ (
+      document.getElementById('nick-spectate')
+    );
+    const spectate = !!spectateToggle?.checked;
     if (!name) {
       if (status) status.textContent = 'Name required (1–16 chars)';
       return;
     }
     if (!room) return;
+    if (app.pendingJoin) app.pendingJoin.spectate = spectate;
     cacheName(room, name);
-    startConnection(room, name);
+    startConnection(room, name, { spectate });
   };
 
   if (btn) btn.addEventListener('click', go);
@@ -856,6 +887,7 @@ function wireNickname() {
 function wireHome() {
   const btnHost = document.getElementById('btn-host');
   const btnJoin = document.getElementById('btn-join');
+  const btnWatch = document.getElementById('btn-watch');
   const codeInput = /** @type {HTMLInputElement} */ (document.getElementById('join-code'));
   const status = document.getElementById('home-status');
 
@@ -887,6 +919,12 @@ function wireHome() {
     codeInput.addEventListener('keydown', (e) => {
       if (e.key === 'Enter') goJoin();
     });
+  }
+
+  // Watch = join as spectator (no score / streak).
+  if (btnWatch && codeInput) {
+    const goWatch = () => joinRoom(codeInput.value, { spectate: true });
+    btnWatch.addEventListener('click', goWatch);
   }
 
   // If a room code is in the URL, offer auto-join via the form default.

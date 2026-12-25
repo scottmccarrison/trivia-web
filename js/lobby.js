@@ -51,6 +51,13 @@ export function initLobby(app) {
         row.appendChild(host);
       }
 
+      if (p.isSpectator) {
+        const spec = document.createElement('span');
+        spec.className = 'badge badge-spectator';
+        spec.textContent = 'Spectator';
+        row.appendChild(spec);
+      }
+
       if (p.connected === false) {
         const off = document.createElement('span');
         off.className = 'badge badge-off';
@@ -58,10 +65,17 @@ export function initLobby(app) {
         row.appendChild(off);
       }
 
+      // Spectators never ready-up; show an em dash instead of a check.
       const check = document.createElement('span');
-      check.className = 'ready-check' + (p.ready ? ' is-ready' : '');
-      check.textContent = p.ready ? '✓' : '·';
-      check.title = p.ready ? 'Ready' : 'Not ready';
+      if (p.isSpectator) {
+        check.className = 'ready-check is-spectator';
+        check.textContent = '—';
+        check.title = 'Spectator';
+      } else {
+        check.className = 'ready-check' + (p.ready ? ' is-ready' : '');
+        check.textContent = p.ready ? '✓' : '·';
+        check.title = p.ready ? 'Ready' : 'Not ready';
+      }
       row.appendChild(check);
 
       // Host can kick others (not self).
@@ -87,9 +101,12 @@ export function initLobby(app) {
     if (codeEl) codeEl.textContent = app.state.roomCode || '----';
 
     const you = app.state.you || {};
+    const youSpectator = !!app.state.isSpectator || !!you.isSpectator;
     if (btnReady) {
       // Ready = personal toggle (blue → green). Start stays purple so the
       // host "advance" action is never the same color as "I'm ready".
+      // Spectators cannot ready-up.
+      btnReady.classList.toggle('hidden', youSpectator);
       btnReady.textContent = you.ready ? 'Ready ✓' : 'Ready';
       btnReady.classList.toggle('btn-primary', !you.ready);
       btnReady.classList.toggle('btn-success', !!you.ready);
@@ -102,8 +119,11 @@ export function initLobby(app) {
     if (btnStart) {
       btnStart.classList.toggle('hidden', !isHost);
       const roster = app.state.roster || [];
+      // Spectators never block ready-up / Start.
+      const players = roster.filter((p) => !p.isSpectator);
       const allReady =
-        roster.length >= 2 && roster.every((p) => p.ready || p.connected === false);
+        players.length >= 2 &&
+        players.every((p) => p.ready || p.connected === false);
       // Start enters the funnel (or starts immediately if a category is locked).
       btnStart.disabled = !(isHost && allReady);
       btnStart.textContent = hasCategory ? 'Start' : 'Start picks';

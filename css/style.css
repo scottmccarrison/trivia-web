@@ -471,6 +471,35 @@ input#join-code {
   opacity: 0.55;
 }
 
+.badge-spectator {
+  background: #6b4fd833;
+  color: #c4b0ff;
+  margin-left: 8px;
+  vertical-align: middle;
+}
+
+.spectate-toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 12px 0 4px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #1a1a24;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  cursor: pointer;
+  font-size: 14px;
+  color: #c8c8d4;
+  user-select: none;
+}
+
+.spectate-toggle input {
+  width: 18px;
+  height: 18px;
+  accent-color: #6b4fd8;
+  cursor: pointer;
+}
+
 .ready-check {
   width: 22px;
   height: 22px;
@@ -487,6 +516,12 @@ input#join-code {
 .ready-check.is-ready {
   background: #1d3b2a;
   border-color: #2f6b48;
+}
+
+.ready-check.is-spectator {
+  background: #22222c;
+  color: #8a8a9a;
+  border-color: rgba(255, 255, 255, 0.06);
 }
 
 .kick-btn {
@@ -1347,6 +1382,11 @@ input#join-code {
   text-align: right;
 }
 
+.sb-score.is-spectator {
+  opacity: 0.55;
+  font-weight: 500;
+}
+
 .sb-streak {
   font-size: 12px;
   opacity: 0.7;
@@ -1401,6 +1441,48 @@ input#join-code {
 .podium-score {
   font-size: 12px;
   opacity: 0.75;
+}
+
+/* ---------- last finished game (D1 history) ---------- */
+
+.last-games {
+  margin: 8px 0 4px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #1a1a24;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  text-align: left;
+}
+
+.last-games-title {
+  margin: 0 0 6px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  opacity: 0.7;
+}
+
+.last-games-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.last-game-title {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.last-game-when {
+  font-size: 12px;
+  opacity: 0.65;
+  margin-top: 2px;
+}
+
+.last-game-top {
+  font-size: 13px;
+  margin-top: 6px;
+  opacity: 0.9;
 }
 
 /* ---------- confetti + toast ---------- */

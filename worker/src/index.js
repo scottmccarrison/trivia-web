@@ -28,6 +28,12 @@ export default {
       return createRoom(env);
     }
 
+    // GET /api/history/{CODE}?limit=3 → recent finished games (public, room-scoped)
+    const historyMatch = path.match(/^\/api\/history\/([^/]+)$/);
+    if (historyMatch && request.method === 'GET') {
+      return getHistory(env, String(historyMatch[1] || '').toUpperCase(), url);
+    }
+
     // GET /api/room/{CODE} with Upgrade: websocket → DO
     const roomMatch = path.match(/^\/api\/room\/([^/]+)$/);
     if (roomMatch) {
@@ -86,4 +92,65 @@ function json(obj, status = 200) {
       'cache-control': 'no-store',
     },
   });
+}
+
+/**
+ * Recent finished games for a room code (D1, public, no auth).
+ * `GET /api/history/{CODE}?limit=3`
+ * @param {any} env
+ * @param {string} code
+ * @param {URL} url
+ */
+async function getHistory(env, code, url) {
+  if (!isValidRoomCode(code)) {
+    return json({ error: 'invalid room code' }, 404);
+  }
+  const rawLimit = Number(url.searchParams.get('limit'));
+  const limit = Number.isFinite(rawLimit) ? Math.min(20, Math.max(1, rawLimit | 0)) : 3;
+  const db = env && env.DB;
+  if (!db) {
+    return json({ games: [] });
+  }
+  try {
+    const { results } = await db
+      .prepare(
+        'SELECT id, room_code, category_id, finished_at, standings_json FROM games WHERE room_code = ? ORDER BY finished_at DESC, id DESC LIMIT ?'
+      )
+      .bind(code, limit)
+      .all();
+    const games = (results || []).map((row) => {
+      let standings = [];
+      try {
+        standings = JSON.parse(row.standings_json || '[]');
+        if (!Array.isArray(standings)) standings = [];
+      } catch {
+        standings = [];
+      }
+      const ranked = standings
+        .filter((e) => e && !e.isSpectator && e.score != null)
+        .slice()
+        .sort((a, b) => (a.rank || 0) - (b.rank || 0) || (b.score || 0) - (a.score || 0));
+      const winner = ranked[0]
+        ? { name: ranked[0].name, score: ranked[0].score, playerId: ranked[0].playerId }
+        : null;
+      const top3 = ranked.slice(0, 3).map((e) => ({
+        playerId: e.playerId,
+        name: e.name,
+        score: e.score,
+        rank: e.rank,
+      }));
+      return {
+        id: row.id,
+        categoryId: row.category_id,
+        finishedAt: row.finished_at,
+        winner,
+        top3,
+        standings,
+      };
+    });
+    return json({ games });
+  } catch {
+    // Missing table / D1 down: empty history rather than a hard error.
+    return json({ games: [] });
+  }
 }

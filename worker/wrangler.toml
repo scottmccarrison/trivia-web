@@ -23,6 +23,13 @@ not_found_handling = "single-page-application"
 name = "ROOMS"
 class_name = "Room"
 
+# Game history (D1). Create: npx wrangler d1 create trivia
+# Schema: worker/schema.sql
+[[d1_databases]]
+binding = "DB"
+database_name = "trivia"
+database_id = "7f2ba6df-7dcb-4c2c-8289-6d0c3348d573"
+
 [[migrations]]
 tag = "v1"
 new_sqlite_classes = ["Room"]

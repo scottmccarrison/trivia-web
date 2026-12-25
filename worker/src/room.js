@@ -13,6 +13,7 @@ import {
   CATEGORY_IDS,
   FUNNEL_MAX_PICKS,
   MAX_CLIENTS,
+  MAX_SPECTATORS,
   MIXED_ID,
   PHASE,
   QUESTION_COUNT,
@@ -244,6 +245,10 @@ export class Room {
     // Resume path: ?resumeToken=
     const resumeToken = url.searchParams.get('resumeToken') || '';
     const queryName = url.searchParams.get('name') || '';
+    // Preferred spectator join: GET /api/room/{CODE}?spectate=1
+    const querySpectate =
+      url.searchParams.get('spectate') === '1' ||
+      url.searchParams.get('spectate') === 'true';
 
     let playerId = null;
     let sessionId = crypto.randomUUID();
@@ -280,8 +285,14 @@ export class Room {
         resumed.name = sanitizeNickname(queryName, resumed.name);
       }
     } else {
-      // Fresh join: allocate id + color.
-      if (livePlayers.length >= MAX_CLIENTS) {
+      // Fresh join: allocate id + color. Player seats vs spectator seats
+      // (MAX_CLIENTS players + MAX_SPECTATORS spectators).
+      const wantSpectator = querySpectate;
+      if (wantSpectator) {
+        if (this.spectatorList().length >= MAX_SPECTATORS) {
+          return jsonErr('spectator seats full', 409);
+        }
+      } else if (this.activePlayerList().length >= MAX_CLIENTS) {
         return jsonErr('room full', 409);
       }
       playerId = this.nextId;
@@ -303,13 +314,15 @@ export class Room {
         streak: 0,
         ready: false,
         connected: true,
+        isSpectator: wantSpectator,
         resumeToken: newToken,
         sessionId,
         lastAnswerAt: 0,
         disconnectedAt: null,
       };
       this.resumeTokens[newToken] = playerId;
-      if (this.hostId == null) {
+      // Host is always a player seat (never a spectator).
+      if (this.hostId == null && !wantSpectator) {
         this.hostId = playerId;
       }
     }
@@ -382,6 +395,14 @@ export class Room {
             player: this.publicPlayer(player),
           });
         }
+        // C2S join_mode (query `?spectate=1` preferred at upgrade). Switch
+        // allowed only before the first question so seats stay consistent.
+        if (
+          data.joinMode === 'play' ||
+          data.joinMode === 'spectate'
+        ) {
+          await this.setJoinMode(player, data.joinMode === 'spectate');
+        }
         try {
           this.sendWelcomeWithResume(ws, playerId, player.sessionId);
         } catch {
@@ -412,6 +433,8 @@ export class Room {
         break;
       }
       case 'set_ready': {
+        // Spectators never ready-up and never block player readiness.
+        if (player.isSpectator) break;
         if (this.phase !== PHASE.LOBBY && this.phase !== PHASE.READY) break;
         player.ready = data.ready === true;
         await this.persistPlayers();
@@ -559,9 +582,9 @@ export class Room {
       player: this.publicPlayer(player),
     });
 
-    // Host transfer to next connected player by id order.
+    // Host transfer to next connected *player* by id order (never spectators).
     if (this.hostId === playerId) {
-      const next = this.playerList()
+      const next = this.activePlayerList()
         .filter((p) => p.connected && p.id !== playerId)
         .sort((a, b) => a.id - b.id)[0];
       if (next) {
@@ -749,7 +772,13 @@ export class Room {
     if (this.phase === null) this.phase = (await this.state.storage.get('phase')) ?? PHASE.LOBBY;
     if (this.hostId === null) this.hostId = (await this.state.storage.get('hostId')) ?? null;
     if (this.nextId === null) this.nextId = (await this.state.storage.get('nextId')) ?? 1;
-    if (this.players === null) this.players = (await this.state.storage.get('players')) ?? {};
+    if (this.players === null) {
+      this.players = (await this.state.storage.get('players')) ?? {};
+      // Backfill isSpectator for seats created before this flag existed.
+      for (const p of Object.values(this.players)) {
+        if (p && p.isSpectator == null) p.isSpectator = false;
+      }
+    }
     if (this.resumeTokens === null) {
       this.resumeTokens = (await this.state.storage.get('resumeTokens')) ?? {};
     }
@@ -786,6 +815,16 @@ export class Room {
     return Object.values(this.players || {});
   }
 
+  /** Player seats only (excludes spectators). */
+  activePlayerList() {
+    return this.playerList().filter((p) => !p.isSpectator);
+  }
+
+  /** Spectator seats only. */
+  spectatorList() {
+    return this.playerList().filter((p) => !!p.isSpectator);
+  }
+
   hasLivePlayers() {
     const now = Date.now();
     // Count disconnected-but-still-in-hold players as live so empty GC
@@ -802,6 +841,51 @@ export class Room {
     return this.playerList().filter((p) => p.connected);
   }
 
+  /** Connected player seats (no spectators). Used for ready/funnel/early-lock. */
+  connectedActivePlayers() {
+    return this.connectedPlayers().filter((p) => !p.isSpectator);
+  }
+
+  /**
+   * Switch play ↔ spectate before the first question. Enforces seat caps.
+   * @param {object} player
+   * @param {boolean} toSpectator
+   */
+  async setJoinMode(player, toSpectator) {
+    if (!!player.isSpectator === toSpectator) return;
+    const locked =
+      this.inProgress &&
+      (this.phase === PHASE.COUNTDOWN ||
+        this.phase === PHASE.QUESTION ||
+        this.phase === PHASE.REVEAL ||
+        this.phase === PHASE.SCOREBOARD ||
+        this.phase === PHASE.GAME_OVER);
+    if (locked) return;
+    if (toSpectator) {
+      if (this.spectatorList().length >= MAX_SPECTATORS) return;
+      player.isSpectator = true;
+      player.ready = false;
+      // Host never sits as a spectator — transfer first.
+      if (this.hostId === player.id) {
+        const next = this.activePlayerList()
+          .filter((p) => p.connected && p.id !== player.id)
+          .sort((a, b) => a.id - b.id)[0];
+        this.hostId = next ? next.id : null;
+        await this.state.storage.put('hostId', this.hostId);
+      }
+    } else {
+      if (this.activePlayerList().length >= MAX_CLIENTS) return;
+      player.isSpectator = false;
+      if (this.hostId == null) this.hostId = player.id;
+    }
+    await this.persistPlayers();
+    this.broadcast({
+      type: 'player_updated',
+      player: this.publicPlayer(player),
+    });
+    this.broadcastState();
+  }
+
   // -------------------------------------------------------------------------
   // Messaging helpers
   // -------------------------------------------------------------------------
@@ -814,28 +898,48 @@ export class Room {
       ready: !!p.ready,
       connected: !!p.connected,
       isHost: p.id === this.hostId,
-      score: p.score,
+      isSpectator: !!p.isSpectator,
+      score: p.isSpectator ? null : p.score,
     };
   }
 
   roster() {
     return this.playerList()
       .slice()
-      .sort((a, b) => a.id - b.id)
+      .sort((a, b) => {
+        // Players first (by id), then spectators (by id).
+        const as = a.isSpectator ? 1 : 0;
+        const bs = b.isSpectator ? 1 : 0;
+        if (as !== bs) return as - bs;
+        return a.id - b.id;
+      })
       .map((p) => this.publicPlayer(p));
   }
 
   scoreEntries() {
-    return this.playerList()
+    const players = this.activePlayerList()
       .slice()
-      .sort((a, b) => b.score - a.score || a.id - b.id)
-      .map((p, i) => ({
-        playerId: p.id,
-        name: p.name,
-        score: p.score,
-        rank: i + 1,
-        streak: p.streak,
-      }));
+      .sort((a, b) => b.score - a.score || a.id - b.id);
+    const spectators = this.spectatorList()
+      .slice()
+      .sort((a, b) => a.id - b.id);
+    const playerEntries = players.map((p, i) => ({
+      playerId: p.id,
+      name: p.name,
+      score: p.score,
+      rank: i + 1,
+      streak: p.streak,
+      isSpectator: false,
+    }));
+    const spectatorEntries = spectators.map((p) => ({
+      playerId: p.id,
+      name: p.name,
+      score: null,
+      rank: null,
+      streak: 0,
+      isSpectator: true,
+    }));
+    return playerEntries.concat(spectatorEntries);
   }
 
   buildWelcome(playerId, sessionId) {
@@ -846,6 +950,7 @@ export class Room {
       resumeToken: p.resumeToken,
       playerId,
       isHost: playerId === this.hostId,
+      isSpectator: !!p.isSpectator,
       color: p.color,
       phase: this.phase,
       roster: this.roster(),
@@ -853,9 +958,10 @@ export class Room {
         id: playerId,
         playerId,
         name: p.name,
-        score: p.score,
+        score: p.isSpectator ? null : p.score,
         streak: p.streak,
         ready: !!p.ready,
+        isSpectator: !!p.isSpectator,
       },
       inProgress: !!this.inProgress,
     };
@@ -1131,6 +1237,8 @@ export class Room {
     if (this.phase !== PHASE.FUNNEL || !this.funnel || this.funnel.done) return;
     const player = this.players[playerId];
     if (!player) return;
+    // Spectators do not vote in the funnel.
+    if (player.isSpectator) return;
     const now = Date.now();
     if (now - (player.lastFunnelPickAt || 0) < TIMING.FUNNEL_PICK_RATE_LIMIT_MS) {
       // Resync so optimistic client state cannot drift.
@@ -1166,25 +1274,25 @@ export class Room {
   }
 
   /**
-   * True when every connected player has already sent *some* picks this
-   * round (including an explicit empty pass). Progress UI only — do not
-   * advance on this; players may still be adding picks up to the max.
+   * True when every connected *player* has already sent *some* picks this
+   * round (including an explicit empty pass). Spectators do not vote and
+   * never block. Progress UI only — do not advance on this.
    */
   allConnectedFunnelPicked() {
     if (!this.funnel) return false;
-    const connected = this.connectedPlayers();
+    const connected = this.connectedActivePlayers();
     if (!connected.length) return true;
     return connected.every((p) => this.funnel.picks[String(p.id)] != null);
   }
 
   /**
-   * Early-advance only when everyone has filled this round's max
-   * (R1=3, R2=2, R3=1). Otherwise wait for the round timer or host
-   * Continue — a player who wants fewer picks must not yank the table.
+   * Early-advance only when every connected *player* has filled this round's
+   * max (R1=3, R2=2, R3=1). Spectators do not block. Otherwise wait for the
+   * round timer or host Continue.
    */
   allConnectedFunnelMaxed() {
     if (!this.funnel) return false;
-    const connected = this.connectedPlayers();
+    const connected = this.connectedActivePlayers();
     if (!connected.length) return true;
     const max = this.funnel.maxPicks || 0;
     return connected.every((p) => {
@@ -1210,7 +1318,7 @@ export class Room {
       if (d1) return d1;
       return a.localeCompare(b);
     });
-    const n = this.playerList().length;
+    const n = this.activePlayerList().length;
     const x = Math.max(3, Math.min(6, n + 1));
     return pool.slice(0, x);
   }
@@ -1530,12 +1638,12 @@ export class Room {
     await this.maybeEarlyLock();
   }
 
-  /** Skip to reveal once every connected player has answered. */
+  /** Skip to reveal once every connected *player* has answered. Spectators may answer but never block. */
   async maybeEarlyLock() {
     if (this.phase !== PHASE.QUESTION || !this.game || !this.questions) return;
     const q = this.questions[this.game.questionIndex];
     if (!q) return;
-    const connected = this.connectedPlayers();
+    const connected = this.connectedActivePlayers();
     if (!connected.length) return;
     const bucket = this.answers[q.id] || {};
     const allAnswered = connected.every((p) => bucket[p.id] != null);
@@ -1562,26 +1670,41 @@ export class Room {
     for (const p of this.playerList()) {
       const choice = bucket[p.id];
       const streakBefore = p.streak || 0;
+      const isSpectator = !!p.isSpectator;
       if (choice == null || choice !== q.correct) {
+        // Spectators never score; still record right/wrong for the card.
         pointsDelta[p.id] = 0;
-        p.streak = 0;
+        if (!isSpectator) p.streak = 0;
         results[p.id] = {
           correct: false,
           choiceIndex: choice == null ? null : Number(choice),
           points: 0,
+          isSpectator,
         };
       } else {
-        // Speed bonus uses remainingMs at submit time.
-        const remainingMs = Math.max(0, p.lastAnswerRemainingMs || 0);
-        const pts = scoreForAnswer(remainingMs, TIMING.QUESTION_MS, streakBefore);
-        pointsDelta[p.id] = pts;
-        p.score += pts;
-        p.streak = streakBefore + 1;
-        results[p.id] = {
-          correct: true,
-          choiceIndex: Number(choice),
-          points: pts,
-        };
+        if (isSpectator) {
+          // Private practice answer: no score, no streak.
+          pointsDelta[p.id] = 0;
+          results[p.id] = {
+            correct: true,
+            choiceIndex: Number(choice),
+            points: 0,
+            isSpectator: true,
+          };
+        } else {
+          // Speed bonus uses remainingMs at submit time.
+          const remainingMs = Math.max(0, p.lastAnswerRemainingMs || 0);
+          const pts = scoreForAnswer(remainingMs, TIMING.QUESTION_MS, streakBefore);
+          pointsDelta[p.id] = pts;
+          p.score += pts;
+          p.streak = streakBefore + 1;
+          results[p.id] = {
+            correct: true,
+            choiceIndex: Number(choice),
+            points: pts,
+            isSpectator: false,
+          };
+        }
       }
       if (choice != null && choice >= 0 && choice <= 3) {
         distribution[choice] += 1;
@@ -1651,6 +1774,40 @@ export class Room {
     this.inProgress = false;
     await this.state.storage.put('inProgress', false);
     await this.setPhase(PHASE.GAME_OVER);
+    // Best-effort history write — never block or fail game over (D1).
+    await this.persistGameHistory(standings);
+  }
+
+  /**
+   * Insert one finished game into D1 `games`. Errors are swallowed so a
+   * D1 outage never blocks the final screen.
+   * @param {Array<object>} standings
+   */
+  async persistGameHistory(standings) {
+    const db = this.env && this.env.DB;
+    if (!db || !this.code) return;
+    try {
+      const categoryId =
+        (this.game && this.game.categoryId) || this.category || null;
+      const payload = JSON.stringify(
+        (standings || []).map((e) => ({
+          playerId: e.playerId,
+          name: e.name,
+          score: e.score,
+          rank: e.rank,
+          streak: e.streak,
+          isSpectator: !!e.isSpectator,
+        }))
+      );
+      await db
+        .prepare(
+          'INSERT INTO games (room_code, category_id, finished_at, standings_json) VALUES (?, ?, ?, ?)'
+        )
+        .bind(this.code, categoryId, Date.now(), payload)
+        .run();
+    } catch {
+      /* best-effort */
+    }
   }
 
   async resetToLobby() {
@@ -1722,14 +1879,15 @@ export class Room {
         ready: false,
         connected: false,
         isHost: false,
-        score: p.score,
+        isSpectator: !!p.isSpectator,
+        score: p.isSpectator ? null : p.score,
       },
     });
 
     if (this.hostId === playerId) {
-      // Only connected players may inherit host (match webSocketClose).
-      const next = this.playerList()
-        .filter((p) => p.connected)
+      // Only connected player seats may inherit host (match webSocketClose).
+      const next = this.activePlayerList()
+        .filter((pp) => pp.connected)
         .sort((a, b) => a.id - b.id)[0];
       this.hostId = next ? next.id : null;
       await this.state.storage.put('hostId', this.hostId);

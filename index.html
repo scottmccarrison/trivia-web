@@ -44,6 +44,7 @@
         <input id="join-code" type="text" maxlength="4" placeholder="CODE"
                autocomplete="off" autocapitalize="characters" spellcheck="false" />
         <button id="btn-join" type="button" class="btn btn-primary">Join</button>
+        <button id="btn-watch" type="button" class="btn btn-ghost">Watch</button>
       </div>
       <p id="home-status" class="status" aria-live="polite"></p>
     </div>
@@ -55,6 +56,10 @@
       <p class="subtitle">1–16 characters</p>
       <label class="sr-only" for="nick-input">Nickname</label>
       <input id="nick-input" type="text" maxlength="16" placeholder="nickname" autocomplete="off" />
+      <label class="spectate-toggle" for="nick-spectate">
+        <input id="nick-spectate" type="checkbox" />
+        <span>Watch as spectator (no score)</span>
+      </label>
       <button id="btn-nick-go" type="button" class="btn btn-primary">Continue</button>
       <p id="nick-status" class="status" aria-live="polite"></p>
     </div>
@@ -169,6 +174,10 @@
       <h2 id="final-title" class="title">Final standings</h2>
       <div id="podium" class="podium"></div>
       <ol id="final-list" class="sb-list" aria-live="polite"></ol>
+      <div id="last-games" class="last-games hidden" aria-live="polite">
+        <h3 class="last-games-title">Last game</h3>
+        <ol id="last-games-list" class="last-games-list"></ol>
+      </div>
       <div class="actions">
         <button id="btn-play-again" type="button" class="btn btn-primary hidden">Play again</button>
         <button id="btn-leave-final" type="button" class="btn btn-ghost">Leave</button>

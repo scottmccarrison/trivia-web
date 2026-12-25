@@ -1,7 +1,7 @@
 /**
  * WebSocket client for the trivia room protocol.
  *
- * Connects to: GET /api/room/{CODE}?name=&resumeToken= (WebSocket)
+ * Connects to: GET /api/room/{CODE}?name=&resumeToken=&spectate=1 (WebSocket)
  * Room codes: 4 chars from ABCDEFGHJKLMNPQRSTUVWXYZ (no I/O).
  *
  * Session object exposes typed send helpers for every client→server
@@ -31,6 +31,7 @@ export function generateRoomCode() {
  * @param {string} opts.roomCode
  * @param {string} [opts.name]
  * @param {string} [opts.resumeToken]
+ * @param {boolean} [opts.spectate] join as spectator (`?spectate=1`)
  * @param {(msg: object) => void} opts.onMessage
  * @param {() => void} [opts.onOpen]
  * @param {(ev: CloseEvent) => void} [opts.onClose]
@@ -50,6 +51,7 @@ export function createNet(opts) {
   let roomCode = String(opts.roomCode || '').toUpperCase();
   let name = opts.name || '';
   let resumeToken = opts.resumeToken || '';
+  let spectate = !!opts.spectate;
   /** True once the server has sent `welcome` (session is real). */
   let gotWelcome = false;
 
@@ -75,6 +77,8 @@ export function createNet(opts) {
     const params = new URLSearchParams();
     if (name) params.set('name', name);
     if (resumeToken) params.set('resumeToken', resumeToken);
+    // Preferred spectator join flag on the WS upgrade URL.
+    if (spectate) params.set('spectate', '1');
     const qs = params.toString();
     return `${proto}//${location.host}${urlPrefix()}/api/room/${code}${qs ? `?${qs}` : ''}`;
   }
@@ -147,7 +151,11 @@ export function createNet(opts) {
     ws.addEventListener('open', () => {
       reconnectAttempts = 0;
       // Identify ourselves; server replies with `welcome`.
-      sendRaw({ type: 'hello', name: name || undefined });
+      sendRaw({
+        type: 'hello',
+        name: name || undefined,
+        joinMode: spectate ? 'spectate' : 'play',
+      });
       // Keep-alive every 15s; if pong misses once, recycle the socket.
       pingTimer = setInterval(() => {
         if (!sendRaw({ type: 'ping' })) return;
@@ -335,7 +343,11 @@ export function createNet(opts) {
 
     /** {{name?}} */
     sendHello(n) {
-      return sendRaw({ type: 'hello', name: n || name || undefined });
+      return sendRaw({
+        type: 'hello',
+        name: n || name || undefined,
+        joinMode: spectate ? 'spectate' : 'play',
+      });
     },
 
     /** {name} */
