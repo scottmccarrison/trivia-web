@@ -4,11 +4,18 @@
  * R1: all categories, up to 3 picks (toggle).
  * R2: shortlist from R1 picks, up to 2.
  * R3: top X from R2 counts, exactly 1 (radio). Winner starts the game.
+ *
+ * Client-only extras: per-device category favorites (pins) and funnel search.
  */
 
 import { loadCategories, loadTopics, categoryName } from './packs.js';
 import { TIMING } from '../shared/protocol.js';
 import { pressFeedback, buzz } from './audio.js';
+
+/** localStorage key for pinned category ids (JSON string array). */
+const FAVORITES_KEY = 'trivia:favorites';
+/** Hard cap on pins; extras are ignored with a toast. */
+const MAX_FAVORITES = 24;
 
 /**
  * @param {object} app shared app context from main.js
@@ -22,6 +29,8 @@ export function initFunnel(app) {
   const statusEl = document.getElementById('funnel-status');
   const btnContinue = document.getElementById('btn-funnel-continue');
   const btnSkip = document.getElementById('btn-funnel-skip');
+  const searchEl = document.getElementById('funnel-search');
+  const searchClearEl = document.getElementById('funnel-search-clear');
 
   /** @type {{id:string,name:string,questionCount:number,topic?:string}[]} */
   let categories = [];
@@ -29,6 +38,76 @@ export function initFunnel(app) {
   let topics = [];
   /** Countdown interval for the round timer label. */
   let tickTimer = null;
+  /** Pinned category ids (persisted in localStorage). */
+  let favorites = loadFavorites();
+
+  /**
+   * Read pins from localStorage. Safe when storage is unavailable.
+   * @returns {string[]}
+   */
+  function loadFavorites() {
+    try {
+      const raw = localStorage.getItem(FAVORITES_KEY);
+      const list = raw ? JSON.parse(raw) : [];
+      return Array.isArray(list) ? list.filter((x) => typeof x === 'string') : [];
+    } catch {
+      return [];
+    }
+  }
+
+  /**
+   * Persist pins. No-op when storage is unavailable.
+   * @param {string[]} ids
+   */
+  function saveFavorites(ids) {
+    try {
+      localStorage.setItem(FAVORITES_KEY, JSON.stringify(ids));
+    } catch {
+      /* private mode / quota — pins stay in-memory for this session */
+    }
+  }
+
+  /**
+   * @param {string} id
+   * @returns {boolean}
+   */
+  function isFavorite(id) {
+    return favorites.includes(id);
+  }
+
+  /**
+   * Toggle a pin. Over the cap, ignore the add and toast.
+   * @param {string} id
+   */
+  function toggleFavorite(id) {
+    const idx = favorites.indexOf(id);
+    if (idx >= 0) {
+      favorites.splice(idx, 1);
+    } else {
+      if (favorites.length >= MAX_FAVORITES) {
+        app.toast(`Up to ${MAX_FAVORITES} favorites`);
+        return;
+      }
+      favorites.push(id);
+    }
+    saveFavorites(favorites);
+  }
+
+  /**
+   * Current search query (trimmed, lowercased). Empty string = no filter.
+   * @returns {string}
+   */
+  function searchQuery() {
+    return searchEl ? searchEl.value.trim().toLowerCase() : '';
+  }
+
+  /**
+   * Show/hide the search clear button based on input contents.
+   */
+  function syncSearchClear() {
+    if (!searchClearEl || !searchEl) return;
+    searchClearEl.classList.toggle('hidden', !searchEl.value);
+  }
 
   /** Load category pack metadata (names/counts/topics). */
   async function load() {
@@ -128,12 +207,17 @@ export function initFunnel(app) {
     gridEl.innerHTML = '';
     const counts = f.counts || {};
     const isFinal = round === 3;
+    const q = searchQuery();
 
     /**
+     * Build one pick card (wrapped with a star toggle).
      * @param {string} id
-     * @returns {HTMLButtonElement}
+     * @returns {HTMLDivElement}
      */
     const makeCard = (id) => {
+      const wrap = document.createElement('div');
+      wrap.className = 'funnel-card-wrap';
+
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'cat-card funnel-card' + (isFinal ? ' is-radio' : '');
@@ -158,14 +242,73 @@ export function initFunnel(app) {
       btn.appendChild(name);
       btn.appendChild(meta);
       btn.addEventListener('click', () => togglePick(id));
-      return btn;
+
+      // Star / pin toggle — sibling of the pick button so it never counts as a pick.
+      const fav = isFavorite(id);
+      const star = document.createElement('button');
+      star.type = 'button';
+      star.className = 'funnel-star' + (fav ? ' is-on' : '');
+      star.dataset.categoryId = id;
+      star.setAttribute('aria-pressed', fav ? 'true' : 'false');
+      star.setAttribute('aria-label', fav ? `Unpin ${displayName(id)}` : `Pin ${displayName(id)}`);
+      star.title = fav ? 'Unpin' : 'Pin';
+      star.textContent = '★';
+      star.addEventListener('click', (e) => {
+        e.stopPropagation();
+        toggleFavorite(id);
+        render();
+      });
+
+      // Keep the search field focused while clicking cards/stars (clear-on-blur).
+      // mousedown (not pointerdown) so touch scroll on the grid still works.
+      const keepFocus = (e) => e.preventDefault();
+      btn.addEventListener('mousedown', keepFocus);
+      star.addEventListener('mousedown', keepFocus);
+
+      wrap.appendChild(btn);
+      wrap.appendChild(star);
+      return wrap;
     };
 
-    // R3 is a short finalist list — keep it flat and easy to tap.
-    if (isFinal) {
-      for (const id of ids) gridEl.appendChild(makeCard(id));
+    /**
+     * Append a 2-col grid of cards for `list`.
+     * @param {HTMLElement} parent
+     * @param {string[]} list
+     */
+    const appendCards = (parent, list) => {
+      const wrap = document.createElement('div');
+      wrap.className = 'funnel-topic-grid';
+      for (const id of list) wrap.appendChild(makeCard(id));
+      parent.appendChild(wrap);
+    };
+
+    // Non-empty search: flat filtered list (no topic headers). Stars stay on cards.
+    if (q) {
+      const filtered = ids.filter((id) => {
+        const name = displayName(id).toLowerCase();
+        return name.includes(q) || id.toLowerCase().includes(q);
+      });
+      appendCards(gridEl, filtered);
+    } else if (isFinal) {
+      // R3 is a short finalist list — keep it flat and easy to tap.
+      appendCards(gridEl, ids);
     } else {
-      // Group R1/R2 by topic so 80+ packs stay scannable.
+      // Group R1/R2: ★ Favorites first (intersection with this round), then topics.
+      const favSet = new Set(favorites);
+      const favIds = ids.filter((id) => favSet.has(id));
+      const restIds = ids.filter((id) => !favSet.has(id));
+
+      if (favIds.length) {
+        const section = document.createElement('div');
+        section.className = 'funnel-topic-section funnel-favorites-section';
+        const h = document.createElement('h3');
+        h.className = 'funnel-topic funnel-topic-favorites';
+        h.textContent = '★ Favorites';
+        section.appendChild(h);
+        appendCards(section, favIds);
+        gridEl.appendChild(section);
+      }
+
       const topicName = new Map(topics.map((t) => [t.id, t.name]));
       const topicOrder = topics.map((t) => t.id);
       const packTopic = new Map();
@@ -178,7 +321,7 @@ export function initFunnel(app) {
 
       /** @type {Map<string, string[]>} */
       const groups = new Map();
-      for (const id of ids) {
+      for (const id of restIds) {
         const tid = packTopic.get(id) || 'other';
         if (!groups.has(tid)) groups.set(tid, []);
         groups.get(tid).push(id);
@@ -199,10 +342,7 @@ export function initFunnel(app) {
         h.className = 'funnel-topic';
         h.textContent = topicName.get(tid) || (tid === 'other' ? 'More' : tid);
         section.appendChild(h);
-        const wrap = document.createElement('div');
-        wrap.className = 'funnel-topic-grid';
-        for (const id of list) wrap.appendChild(makeCard(id));
-        section.appendChild(wrap);
+        appendCards(section, list);
         gridEl.appendChild(section);
       }
     }
@@ -326,6 +466,33 @@ export function initFunnel(app) {
     btnSkip.addEventListener('click', () => {
       if (!app.state.isHost) return;
       if (!app.net.sendHostSkipFunnel()) app.toast('Not connected');
+    });
+  }
+
+  // Funnel search: filter cards by name/id. Clear button + clear-on-blur.
+  if (searchEl) {
+    searchEl.addEventListener('input', () => {
+      syncSearchClear();
+      render();
+    });
+    searchEl.addEventListener('blur', (e) => {
+      // Ignore blur into the funnel cards/search (mousedown keepFocus handles
+      // most cases; relatedTarget covers keyboard/tab navigation).
+      const t = e.relatedTarget;
+      if (t && t.closest && t.closest('.funnel-card-wrap, .funnel-search')) return;
+      if (searchEl.value) {
+        searchEl.value = '';
+        syncSearchClear();
+        render();
+      }
+    });
+  }
+  if (searchClearEl && searchEl) {
+    searchClearEl.addEventListener('click', () => {
+      searchEl.value = '';
+      syncSearchClear();
+      searchEl.focus();
+      render();
     });
   }
 
