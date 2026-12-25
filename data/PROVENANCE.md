@@ -72,6 +72,9 @@ under CC BY-SA 4.0 and is attributed here.
 | board-games | entertainment | 0 | 15 | 1 | 0 | 24 | 40 |
 | pop-culture | entertainment | 0 | 0 | 50 | 0 | 0 | 50 |
 | sci-fi-fantasy | entertainment | 0 | 0 | 10 | 0 | 30 | 40 |
+| harry-potter | entertainment | 30 | 0 | 0 | 0 | 0 | 30 |
+| star-wars | entertainment | 30 | 0 | 0 | 0 | 0 | 30 |
+| superheroes | entertainment | 30 | 0 | 0 | 0 | 0 | 30 |
 | sports-general | sports | 25 | 0 | 100 | 0 | 0 | 80 |
 | olympics | sports | 0 | 0 | 0 | 0 | 40 | 40 |
 | football | sports | 0 | 0 | 1 | 0 | 39 | 40 |
@@ -104,5 +107,14 @@ under CC BY-SA 4.0 and is attributed here.
 | languages | lifestyle-misc | 0 | 0 | 0 | 0 | 0 | 0 |
 | true-crime | lifestyle-misc | 0 | 0 | 0 | 0 | 0 | 0 |
 | holidays | lifestyle-misc | 0 | 0 | 0 | 0 | 0 | 0 |
+
+## Franchise packs (2026-12-25)
+
+The entertainment franchise packs `harry-potter`, `star-wars`, and `superheroes`
+(30 questions each) are **hand-authored original questions** written for this game.
+They were not scraped from Wikidata, OpenTDB, The Trivia API, wiki dumps, or Jeopardy
+archives. Facts about the franchises are common public knowledge; the question wording,
+choice sets, and distractors are original. Family-friendly framing, with at most light
+mid-series-level references.
 
 Raw pull snapshots live under `tools/raw/` (not shipped to the site).
