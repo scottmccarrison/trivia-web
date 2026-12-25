@@ -5,7 +5,7 @@
 export { Room } from './room.js';
 
 import { generateRoomCode, isValidRoomCode } from './codegen.js';
-import { logCaught } from '../shared/log.js';
+import { logCaught } from '../../shared/log.js';
 
 const CREATE_ATTEMPTS = 8;
 
