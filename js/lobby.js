@@ -7,6 +7,8 @@
  * immediately.
  */
 
+import { pressFeedback } from './audio.js';
+
 /**
  * @param {object} app shared app context from main.js
  */
@@ -127,6 +129,7 @@ export function initLobby(app) {
     btnReady.addEventListener('click', () => {
       const next = !app.state.you?.ready;
       if (app.net.sendSetReady(next)) {
+        pressFeedback();
         // Optimistic; server `player_updated` will confirm.
         if (app.state.you) app.state.you.ready = next;
         refreshControls();

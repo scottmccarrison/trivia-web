@@ -8,6 +8,7 @@
 
 import { loadCategories, loadTopics, categoryName } from './packs.js';
 import { TIMING } from '../shared/protocol.js';
+import { pressFeedback, buzz } from './audio.js';
 
 /**
  * @param {object} app shared app context from main.js
@@ -227,6 +228,7 @@ export function initFunnel(app) {
   function togglePick(catId) {
     const f = app.state.funnel;
     if (!f || f.done) return;
+    pressFeedback();
     const max = f.maxPicks || 3;
     let mine = myPicks();
     const idx = mine.indexOf(catId);

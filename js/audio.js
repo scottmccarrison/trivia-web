@@ -80,9 +80,34 @@ export function playTick() {
   blip({ freq: 880, dur: 0.04, type: 'triangle', gain: 0.025 });
 }
 
+/** Mechanical press (buttons, chips). */
+export function playPress() {
+  blip({ freq: 180, dur: 0.045, type: 'square', gain: 0.02 });
+}
+
 /** Answer locked / selection click. */
 export function playSelect() {
   blip({ freq: 520, dur: 0.07, type: 'square', gain: 0.03 });
+}
+
+/**
+ * Device haptic blip where supported (mobile). No-op on desktop.
+ * @param {number|number[]} [pattern]
+ */
+export function buzz(pattern = 10) {
+  try {
+    if (typeof navigator !== 'undefined' && typeof navigator.vibrate === 'function') {
+      navigator.vibrate(pattern);
+    }
+  } catch {
+    /* ignore */
+  }
+}
+
+/** Combined physical press: sound + light haptic. */
+export function pressFeedback() {
+  playPress();
+  buzz(8);
 }
 
 /** Correct answer. */
