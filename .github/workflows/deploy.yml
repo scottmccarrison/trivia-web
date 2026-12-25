@@ -33,6 +33,9 @@ jobs:
       - name: Validate packs
         run: npm run validate
 
+      - name: Unit tests
+        run: npm test
+
       - name: Deploy worker (prod)
         working-directory: worker
         run: npx --yes wrangler@latest deploy

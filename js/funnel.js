@@ -450,12 +450,7 @@ export function initFunnel(app) {
       if (left < 0) left = 0;
       const secs = Math.ceil(left / 1000);
       const frac = total > 0 ? left / total : 0;
-      if (fill) {
-        const pct = Math.max(0, Math.min(1, frac)) * 100;
-        fill.style.width = `${pct}%`;
-        fill.classList.toggle('warn', pct <= 40 && pct > 15);
-        fill.classList.toggle('danger', pct <= 15);
-      }
+      app.setTimerFraction(frac);
       if (lab) {
         const max = maxPicks();
         lab.textContent =

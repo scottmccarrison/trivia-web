@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "deploy": "bash deploy.sh",
-    "validate": "node scripts/validate-packs.js"
+    "validate": "node scripts/validate-packs.js",
+    "test": "node --test tests/*.test.js"
   }
 }
