@@ -1,0 +1,281 @@
+{
+  "id": "nba",
+  "name": "NBA",
+  "questions": [
+    {
+      "id": "nba-001",
+      "q": "How many players are on the court for one NBA team?",
+      "choices": [
+        "5",
+        "6",
+        "7",
+        "4"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nba-002",
+      "q": "How many points is a regular shot worth?",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nba-003",
+      "q": "How many points is a three-pointer worth?",
+      "choices": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nba-004",
+      "q": "How many periods (halves) in a college-style vs NBA game? NBA uses:",
+      "choices": [
+        "2 halves",
+        "3 periods",
+        "5 quarters",
+        "4 quarters"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nba-005",
+      "q": "What is a slam dunk?",
+      "choices": [
+        "Scoring by putting the ball through the hoop from above",
+        "A free throw",
+        "A bounce pass",
+        "A timeout"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nba-006",
+      "q": "What is a free throw?",
+      "choices": [
+        "A three-pointer",
+        "Uncontested shot from the line",
+        "A dunk",
+        "A jump ball"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nba-007",
+      "q": "How long is an NBA shot clock (roughly)?",
+      "choices": [
+        "30 seconds",
+        "35 seconds",
+        "24 seconds",
+        "20 seconds"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nba-008",
+      "q": "What is a triple-double?",
+      "choices": [
+        "Three dunks",
+        "Three quarters",
+        "Three free throws",
+        "Double digits in three stat categories"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nba-009",
+      "q": "What is the NBA championship trophy called?",
+      "choices": [
+        "Larry O'Brien Trophy",
+        "Vince Lombardi Trophy",
+        "Stanley Cup",
+        "Commissioner's Trophy"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nba-010",
+      "q": "What is a pick and roll?",
+      "choices": [
+        "A dance",
+        "Screen then cut to basket",
+        "A kick",
+        "A free throw"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nba-011",
+      "q": "What is a layup?",
+      "choices": [
+        "A three",
+        "A steal",
+        "Shot close to the rim",
+        "A block"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nba-012",
+      "q": "What is a block?",
+      "choices": [
+        "A dunk",
+        "A pass",
+        "A foul always",
+        "Deflecting a shot"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nba-013",
+      "q": "What is a rebound?",
+      "choices": [
+        "Gaining the ball after a missed shot",
+        "A dunk",
+        "A steal",
+        "A timeout"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nba-014",
+      "q": "What is a steal?",
+      "choices": [
+        "A block",
+        "Taking the ball from the offense",
+        "A rebound",
+        "A free throw"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nba-015",
+      "q": "What is overtime?",
+      "choices": [
+        "A foul",
+        "A trade",
+        "Extra period if tied",
+        "A draft pick"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nba-016",
+      "q": "What is a jump ball?",
+      "choices": [
+        "A dunk",
+        "A three",
+        "A free throw",
+        "Toss to start or resolve possession"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nba-017",
+      "q": "What is the three-second rule area often called?",
+      "choices": [
+        "The paint / key",
+        "The logo",
+        "The bench",
+        "The tunnel"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nba-018",
+      "q": "What is a fast break?",
+      "choices": [
+        "A slow walk",
+        "Quick offense toward the basket",
+        "A timeout",
+        "A halftime"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nba-019",
+      "q": "What is a double dribble?",
+      "choices": [
+        "A dunk",
+        "A free throw",
+        "Illegal dribble (stop and restart)",
+        "A block"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nba-020",
+      "q": "What is a travel?",
+      "choices": [
+        "A dunk",
+        "A pass",
+        "A shot",
+        "Illegal steps without dribbling"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nba-021",
+      "q": "What is a technical foul?",
+      "choices": [
+        "Unsportsmanlike / rule violation foul",
+        "A dunk",
+        "A three",
+        "A rebound"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nba-022",
+      "q": "What is a free-agent / draft idea?",
+      "choices": [
+        "Only by trade",
+        "Teams add players by draft or free agency",
+        "Only by lottery win",
+        "Only by coin flip"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nba-023",
+      "q": "What is a three-point contest vibe?",
+      "choices": [
+        "Halftime nap",
+        "Timeout dance",
+        "All-Star weekend fun",
+        "Trade show"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nba-024",
+      "q": "What is a dunk contest vibe?",
+      "choices": [
+        "The draft",
+        "The lottery",
+        "The Finals only",
+        "All-Star Saturday night"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nba-025",
+      "q": "What is a buzzer beater?",
+      "choices": [
+        "Shot made as time expires",
+        "A foul",
+        "A timeout",
+        "A free throw only"
+      ],
+      "correct": 0
+    }
+  ]
+}

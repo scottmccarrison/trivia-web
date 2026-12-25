@@ -1,0 +1,281 @@
+{
+  "id": "nfl",
+  "name": "NFL",
+  "questions": [
+    {
+      "id": "nfl-001",
+      "q": "How many players are on the field for one NFL team?",
+      "choices": [
+        "11",
+        "10",
+        "12",
+        "9"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nfl-002",
+      "q": "How long is an NFL field from end zone to end zone?",
+      "choices": [
+        "120 yards",
+        "100 yards",
+        "80 yards",
+        "50 yards"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nfl-003",
+      "q": "How many points is a touchdown worth?",
+      "choices": [
+        "7",
+        "3",
+        "6",
+        "2"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nfl-004",
+      "q": "What is the Super Bowl trophy called?",
+      "choices": [
+        "Stanley Cup",
+        "Larry O'Brien Trophy",
+        "World Series Trophy",
+        "Vince Lombardi Trophy"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nfl-005",
+      "q": "How many quarters are in an NFL game?",
+      "choices": [
+        "4",
+        "2",
+        "3",
+        "5"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nfl-006",
+      "q": "What is a safety worth?",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "6"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nfl-007",
+      "q": "How many yards is a typical field goal attempt from close range?",
+      "choices": [
+        "Always 100",
+        "Always 50",
+        "Often 20-40 yards",
+        "Always 5"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nfl-008",
+      "q": "What does QB stand for?",
+      "choices": [
+        "Quick back",
+        "Quality back",
+        "Quiet back",
+        "Quarterback"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nfl-009",
+      "q": "What is a touchdown celebration dance area often called?",
+      "choices": [
+        "End zone",
+        "Red zone only",
+        "Huddle",
+        "Pocket"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nfl-010",
+      "q": "What is the red zone?",
+      "choices": [
+        "The end zone only",
+        "Area inside the 20-yard line",
+        "The bench",
+        "The tunnel"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nfl-011",
+      "q": "How many points is a field goal?",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "6"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nfl-012",
+      "q": "What is a fumble?",
+      "choices": [
+        "A pass",
+        "A kick",
+        "A tackle",
+        "Dropping the ball live"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nfl-013",
+      "q": "What is an interception?",
+      "choices": [
+        "Defense catches a pass",
+        "A touchdown",
+        "A punt",
+        "A kickoff"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nfl-014",
+      "q": "How many challenges do teams often get (coach's challenge era, simplified)?",
+      "choices": [
+        "Unlimited",
+        "Limited challenges / replays",
+        "Zero",
+        "One per quarter unlimited"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nfl-015",
+      "q": "What is a punt?",
+      "choices": [
+        "A pass",
+        "A run",
+        "A kick on fourth down",
+        "A timeout"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nfl-016",
+      "q": "What is the name of the biggest end-of-season NFL game?",
+      "choices": [
+        "Pro Bowl",
+        "Hall of Fame Game",
+        "Kickoff Classic",
+        "Super Bowl"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nfl-017",
+      "q": "What is a sack?",
+      "choices": [
+        "Tackling the QB behind the line",
+        "A touchdown",
+        "A field goal",
+        "A fumble score"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nfl-018",
+      "q": "What is a blitz?",
+      "choices": [
+        "A punt",
+        "Extra rushers after the QB",
+        "A pass",
+        "A penalty only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nfl-019",
+      "q": "How many downs does the offense get to gain 10 yards?",
+      "choices": [
+        "3",
+        "5",
+        "4",
+        "2"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nfl-020",
+      "q": "What is a first down?",
+      "choices": [
+        "A touchdown",
+        "A field goal",
+        "A safety",
+        "10 yards gained / new set of downs"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nfl-021",
+      "q": "What is a Hail Mary?",
+      "choices": [
+        "A long desperate pass",
+        "A short run",
+        "A punt",
+        "A kneel"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nfl-022",
+      "q": "What is a kneel-down?",
+      "choices": [
+        "A pass",
+        "QB takes a knee to run clock",
+        "A kickoff",
+        "A sack"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nfl-023",
+      "q": "What is a timeout used for?",
+      "choices": [
+        "Score 3 points",
+        "Gain 10 yards",
+        "Stop the clock / talk strategy",
+        "Change quarters"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nfl-024",
+      "q": "What is the NFC/AFC story?",
+      "choices": [
+        "Two teams",
+        "Two cities",
+        "Two balls",
+        "Two conferences that meet in the Super Bowl"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nfl-025",
+      "q": "What is a pick-six?",
+      "choices": [
+        "Interception returned for a touchdown",
+        "A field goal",
+        "A punt return",
+        "A kickoff only"
+      ],
+      "correct": 0
+    }
+  ]
+}

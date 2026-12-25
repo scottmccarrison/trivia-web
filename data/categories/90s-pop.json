@@ -1,0 +1,281 @@
+{
+  "id": "90s-pop",
+  "name": "90s Pop",
+  "questions": [
+    {
+      "id": "nin-001",
+      "q": "Who is the Baby One More Time pop star?",
+      "choices": [
+        "Britney Spears",
+        "Christina Aguilera",
+        "Jessica Simpson",
+        "Mandy Moore"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nin-002",
+      "q": "Who sang Wannabe with the Spice Girls?",
+      "choices": [
+        "All Saints",
+        "Spice Girls",
+        "TLC",
+        "Destiny's Child"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nin-003",
+      "q": "What band sang Wonderwall?",
+      "choices": [
+        "Blur",
+        "Radiohead",
+        "Oasis",
+        "Coldplay"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nin-004",
+      "q": "Who sang I Will Always Love You (90s hit version)?",
+      "choices": [
+        "Celine Dion",
+        "Mariah Carey",
+        "Toni Braxton",
+        "Whitney Houston"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nin-005",
+      "q": "What girl group sang Waterfalls?",
+      "choices": [
+        "TLC",
+        "En Vogue",
+        "Spice Girls",
+        "Destiny's Child"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nin-006",
+      "q": "Who sang ...Baby One More Time?",
+      "choices": [
+        "Christina Aguilera",
+        "Britney Spears",
+        "Mandy Moore",
+        "Tiffany"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nin-007",
+      "q": "What boy band sang I Want It That Way?",
+      "choices": [
+        "*NSYNC",
+        "98 Degrees",
+        "Backstreet Boys",
+        "Boyz II Men"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nin-008",
+      "q": "Who sang Genie in a Bottle?",
+      "choices": [
+        "Britney Spears",
+        "Jessica Simpson",
+        "Mandy Moore",
+        "Christina Aguilera"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nin-009",
+      "q": "What band sang Smells Like Teen Spirit?",
+      "choices": [
+        "Nirvana",
+        "Pearl Jam",
+        "Soundgarden",
+        "Alice in Chains"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nin-010",
+      "q": "Who sang My Heart Will Go On?",
+      "choices": [
+        "Whitney Houston",
+        "Celine Dion",
+        "Mariah Carey",
+        "Shania Twain"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nin-011",
+      "q": "What rapper/actor was big with Fresh Prince music?",
+      "choices": [
+        "Tupac",
+        "Notorious B.I.G.",
+        "Will Smith",
+        "Jay-Z"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nin-012",
+      "q": "Who sang No Scrubs?",
+      "choices": [
+        "Destiny's Child",
+        "Spice Girls",
+        "En Vogue",
+        "TLC"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nin-013",
+      "q": "What band sang Creep?",
+      "choices": [
+        "Radiohead",
+        "Oasis",
+        "Blur",
+        "Weezer"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nin-014",
+      "q": "Who sang Vision of Love / big 90s ballads?",
+      "choices": [
+        "Whitney Houston",
+        "Mariah Carey",
+        "Celine Dion",
+        "Toni Braxton"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nin-015",
+      "q": "What boy band was famous for Bye Bye Bye (late 90s/early 00s)?",
+      "choices": [
+        "Backstreet Boys",
+        "O-Town",
+        "*NSYNC",
+        "98 Degrees"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nin-016",
+      "q": "Who sang Ironic?",
+      "choices": [
+        "Sheryl Crow",
+        "Jewel",
+        "Sarah McLachlan",
+        "Alanis Morissette"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nin-017",
+      "q": "What rapper sang Mo Money Mo Problems era / Juicy?",
+      "choices": [
+        "Notorious B.I.G.",
+        "Tupac",
+        "Nas",
+        "Puff Daddy"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nin-018",
+      "q": "Who sang Sunny Came Home?",
+      "choices": [
+        "Sarah McLachlan",
+        "Shawn Colvin",
+        "Jewel",
+        "Sheryl Crow"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nin-019",
+      "q": "What country star had 90s hits like Man! I Feel Like a Woman (late 90s)?",
+      "choices": [
+        "Faith Hill",
+        "Reba McEntire",
+        "Shania Twain",
+        "The Chicks"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nin-020",
+      "q": "Who sang Quit Playing Games (With My Heart)?",
+      "choices": [
+        "*NSYNC",
+        "Boyz II Men",
+        "98 Degrees",
+        "Backstreet Boys"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nin-021",
+      "q": "What band sang Semi-Charmed Life?",
+      "choices": [
+        "Third Eye Blind",
+        "Counting Crows",
+        "Dave Matthews Band",
+        "Matchbox Twenty"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nin-022",
+      "q": "Who sang Believe (90s dance hit)?",
+      "choices": [
+        "Madonna",
+        "Cher",
+        "Paula Abdul",
+        "Celine Dion"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nin-023",
+      "q": "What hip-hop duo/act was huge with Jump Around era?",
+      "choices": [
+        "Run-DMC only",
+        "Beastie Boys only",
+        "House of Pain / Cypress Hill era",
+        "N.W.A only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nin-024",
+      "q": "Who sang You Oughta Know?",
+      "choices": [
+        "Liz Phair",
+        "Sheryl Crow",
+        "PJ Harvey",
+        "Alanis Morissette"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nin-025",
+      "q": "What is a famous 90s music video dance style?",
+      "choices": [
+        "Boy band choreography / grunge flannel",
+        "Only ballet",
+        "Only salsa",
+        "Only tap"
+      ],
+      "correct": 0
+    }
+  ]
+}

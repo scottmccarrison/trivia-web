@@ -345,7 +345,7 @@ export function initFunnel(app) {
       name.className = 'cat-name';
       name.textContent = displayName(id);
 
-      // R3 only: show vote counts. Pack size is noise in R1/R2.
+      // R3 only: show vote counts. Otherwise show audience blurb if present.
       if (isFinal) {
         const meta = document.createElement('span');
         meta.className = 'cat-count';
@@ -355,6 +355,14 @@ export function initFunnel(app) {
         btn.appendChild(meta);
       } else {
         btn.appendChild(name);
+        const cat = categories.find((c) => c.id === id);
+        const blurb = cat && cat.blurb ? cat.blurb : '';
+        if (blurb) {
+          const meta = document.createElement('span');
+          meta.className = 'cat-blurb';
+          meta.textContent = blurb;
+          btn.appendChild(meta);
+        }
       }
       btn.addEventListener('click', () => togglePick(id));
 

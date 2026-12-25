@@ -321,7 +321,10 @@
     "id": "olympics",
     "name": "Olympics",
     "questionCount": 40,
-    "topic": "sports"
+    "topic": "sports",
+    "blurb": "Games, medals, and traditions",
+    "difficulty": "easy",
+    "audience": "family"
   },
   {
     "id": "football",
@@ -339,13 +342,19 @@
     "id": "baseball",
     "name": "Baseball",
     "questionCount": 40,
-    "topic": "sports"
+    "topic": "sports",
+    "blurb": "America pastime",
+    "difficulty": "medium",
+    "audience": "family"
   },
   {
     "id": "soccer",
     "name": "Soccer",
     "questionCount": 40,
-    "topic": "sports"
+    "topic": "sports",
+    "blurb": "The beautiful game",
+    "difficulty": "medium",
+    "audience": "family"
   },
   {
     "id": "other-sports",
@@ -507,7 +516,10 @@
     "id": "harry-potter",
     "name": "Harry Potter",
     "questionCount": 30,
-    "topic": "entertainment"
+    "topic": "entertainment",
+    "blurb": "Wizarding world classics",
+    "difficulty": "medium",
+    "audience": "family"
   },
   {
     "id": "star-wars",
@@ -531,85 +543,127 @@
     "id": "the-office-us",
     "name": "The Office (US)",
     "questionCount": 40,
-    "topic": "tv-movies"
+    "topic": "tv-movies",
+    "blurb": "Office comedy quotes",
+    "difficulty": "medium",
+    "audience": "family"
   },
   {
     "id": "bluey",
     "name": "Bluey",
     "questionCount": 40,
-    "topic": "tv-movies"
+    "topic": "tv-movies",
+    "blurb": "Great for little kids and parents",
+    "difficulty": "easy",
+    "audience": "kids"
   },
   {
     "id": "gravity-falls",
     "name": "Gravity Falls",
     "questionCount": 25,
-    "topic": "tv-movies"
+    "topic": "tv-movies",
+    "blurb": "Weird mystery comedy",
+    "difficulty": "medium",
+    "audience": "family"
   },
   {
     "id": "avatar-last-airbender",
     "name": "Avatar: The Last Airbender",
     "questionCount": 40,
-    "topic": "tv-movies"
+    "topic": "tv-movies",
+    "blurb": "Bending adventure with heart",
+    "difficulty": "medium",
+    "audience": "family"
   },
   {
     "id": "disney-classics",
     "name": "Disney Classics",
     "questionCount": 40,
-    "topic": "tv-movies"
+    "topic": "tv-movies",
+    "blurb": "Disney movies everyone knows",
+    "difficulty": "easy",
+    "audience": "family"
   },
   {
     "id": "pixar",
     "name": "Pixar",
     "questionCount": 40,
-    "topic": "tv-movies"
+    "topic": "tv-movies",
+    "blurb": "Pixar movie favorites",
+    "difficulty": "easy",
+    "audience": "family"
   },
   {
     "id": "frozen",
     "name": "Frozen",
     "questionCount": 40,
-    "topic": "tv-movies"
+    "topic": "tv-movies",
+    "blurb": "Arendelle favorites for kids",
+    "difficulty": "easy",
+    "audience": "kids"
   },
   {
     "id": "moana",
     "name": "Moana",
     "questionCount": 25,
-    "topic": "tv-movies"
+    "topic": "tv-movies",
+    "blurb": "Ocean adventure for the whole family",
+    "difficulty": "easy",
+    "audience": "kids"
   },
   {
     "id": "encanto",
     "name": "Encanto",
     "questionCount": 25,
-    "topic": "tv-movies"
+    "topic": "tv-movies",
+    "blurb": "Family magic and songs",
+    "difficulty": "easy",
+    "audience": "kids"
   },
   {
     "id": "toy-story",
     "name": "Toy Story",
     "questionCount": 40,
-    "topic": "tv-movies"
+    "topic": "tv-movies",
+    "blurb": "Woody and Buzz for all ages",
+    "difficulty": "easy",
+    "audience": "family"
   },
   {
     "id": "percy-jackson",
     "name": "Percy Jackson",
     "questionCount": 45,
-    "topic": "book-worlds"
+    "topic": "book-worlds",
+    "blurb": "Demigod adventures",
+    "difficulty": "medium",
+    "audience": "teens"
   },
   {
     "id": "warrior-cats",
     "name": "Warrior Cats",
     "questionCount": 40,
-    "topic": "book-worlds"
+    "topic": "book-worlds",
+    "blurb": "Clan cat epics",
+    "difficulty": "medium",
+    "audience": "teens"
   },
   {
     "id": "keepers-of-the-lost-city",
     "name": "Keepers of the Lost City",
     "questionCount": 40,
-    "topic": "book-worlds"
+    "topic": "book-worlds",
+    "blurb": "Lost Cities fan favorite",
+    "difficulty": "medium",
+    "audience": "teens"
   },
   {
     "id": "wings-of-fire",
     "name": "Wings of Fire",
     "questionCount": 40,
-    "topic": "book-worlds"
+    "topic": "book-worlds",
+    "blurb": "Dragon tribe sagas",
+    "difficulty": "medium",
+    "audience": "teens"
   },
   {
     "id": "caraval",
@@ -621,13 +675,19 @@
     "id": "diary-of-a-wimpy-kid",
     "name": "Diary of a Wimpy Kid",
     "questionCount": 25,
-    "topic": "book-worlds"
+    "topic": "book-worlds",
+    "blurb": "School life humor",
+    "difficulty": "easy",
+    "audience": "kids"
   },
   {
     "id": "dog-man",
     "name": "Dog Man",
     "questionCount": 25,
-    "topic": "book-worlds"
+    "topic": "book-worlds",
+    "blurb": "Graphic novel laughs",
+    "difficulty": "easy",
+    "audience": "kids"
   },
   {
     "id": "land-of-stories",
@@ -639,7 +699,10 @@
     "id": "friends",
     "name": "Friends (TV)",
     "questionCount": 25,
-    "topic": "tv-movies"
+    "topic": "tv-movies",
+    "blurb": "Central Perk crew",
+    "difficulty": "medium",
+    "audience": "family"
   },
   {
     "id": "parks-and-recreation",
@@ -747,13 +810,19 @@
     "id": "phineas-and-ferb",
     "name": "Phineas and Ferb",
     "questionCount": 25,
-    "topic": "tv-movies"
+    "topic": "tv-movies",
+    "blurb": "Summer invention fun",
+    "difficulty": "medium",
+    "audience": "kids"
   },
   {
     "id": "scooby-doo",
     "name": "Scooby-Doo",
     "questionCount": 40,
-    "topic": "tv-movies"
+    "topic": "tv-movies",
+    "blurb": "Mystery Inc. laughs",
+    "difficulty": "easy",
+    "audience": "kids"
   },
   {
     "id": "looney-tunes",
@@ -777,19 +846,28 @@
     "id": "ninjago",
     "name": "Lego Ninjago",
     "questionCount": 25,
-    "topic": "tv-movies"
+    "topic": "tv-movies",
+    "blurb": "LEGO ninja action",
+    "difficulty": "medium",
+    "audience": "kids"
   },
   {
     "id": "miraculous-ladybug",
     "name": "Miraculous Ladybug",
     "questionCount": 39,
-    "topic": "tv-movies"
+    "topic": "tv-movies",
+    "blurb": "Paris heroes, kid favorite",
+    "difficulty": "easy",
+    "audience": "kids"
   },
   {
     "id": "shrek",
     "name": "Shrek",
     "questionCount": 38,
-    "topic": "tv-movies"
+    "topic": "tv-movies",
+    "blurb": "Fairy tale comedy",
+    "difficulty": "medium",
+    "audience": "family"
   },
   {
     "id": "despicable-me",
@@ -801,25 +879,37 @@
     "id": "kung-fu-panda",
     "name": "Kung Fu Panda",
     "questionCount": 25,
-    "topic": "tv-movies"
+    "topic": "tv-movies",
+    "blurb": "Po and the Furious Five",
+    "difficulty": "medium",
+    "audience": "kids"
   },
   {
     "id": "how-to-train-your-dragon",
     "name": "How to Train Your Dragon",
     "questionCount": 25,
-    "topic": "tv-movies"
+    "topic": "tv-movies",
+    "blurb": "Viking dragon friendship",
+    "difficulty": "medium",
+    "audience": "family"
   },
   {
     "id": "pokemon",
     "name": "Pokemon",
     "questionCount": 38,
-    "topic": "tv-movies"
+    "topic": "tv-movies",
+    "blurb": "Catchy creatures and battles",
+    "difficulty": "medium",
+    "audience": "kids"
   },
   {
     "id": "narnia",
     "name": "The Chronicles of Narnia",
     "questionCount": 39,
-    "topic": "book-worlds"
+    "topic": "book-worlds",
+    "blurb": "Classic fantasy wardrobe world",
+    "difficulty": "medium",
+    "audience": "family"
   },
   {
     "id": "series-of-unfortunate-events",
@@ -831,7 +921,10 @@
     "id": "magic-tree-house",
     "name": "Magic Tree House",
     "questionCount": 25,
-    "topic": "book-worlds"
+    "topic": "book-worlds",
+    "blurb": "Time-travel chapter books",
+    "difficulty": "easy",
+    "audience": "kids"
   },
   {
     "id": "dork-diaries",
@@ -843,49 +936,73 @@
     "id": "goosebumps",
     "name": "Goosebumps",
     "questionCount": 25,
-    "topic": "book-worlds"
+    "topic": "book-worlds",
+    "blurb": "Mild spooky fun",
+    "difficulty": "medium",
+    "audience": "kids"
   },
   {
     "id": "spongebob",
     "name": "SpongeBob SquarePants",
     "questionCount": 39,
-    "topic": "tv-movies"
+    "topic": "tv-movies",
+    "blurb": "Silly Bikini Bottom fun",
+    "difficulty": "easy",
+    "audience": "kids"
   },
   {
     "id": "tom-and-jerry",
     "name": "Tom and Jerry",
     "questionCount": 25,
-    "topic": "tv-movies"
+    "topic": "tv-movies",
+    "blurb": "Classic cartoon chases",
+    "difficulty": "easy",
+    "audience": "kids"
   },
   {
     "id": "my-little-pony",
     "name": "My Little Pony",
     "questionCount": 25,
-    "topic": "tv-movies"
+    "topic": "tv-movies",
+    "blurb": "Friendship magic",
+    "difficulty": "easy",
+    "audience": "kids"
   },
   {
     "id": "studio-ghibli",
     "name": "Studio Ghibli",
     "questionCount": 25,
-    "topic": "tv-movies"
+    "topic": "tv-movies",
+    "blurb": "Beautiful family animation",
+    "difficulty": "medium",
+    "audience": "family"
   },
   {
     "id": "paddington",
     "name": "Paddington",
     "questionCount": 25,
-    "topic": "tv-movies"
+    "topic": "tv-movies",
+    "blurb": "Very kind bear energy",
+    "difficulty": "easy",
+    "audience": "kids"
   },
   {
     "id": "matilda",
     "name": "Matilda",
     "questionCount": 25,
-    "topic": "tv-movies"
+    "topic": "tv-movies",
+    "blurb": "Smart kid heroine",
+    "difficulty": "easy",
+    "audience": "kids"
   },
   {
     "id": "willy-wonka",
     "name": "Willy Wonka",
     "questionCount": 25,
-    "topic": "tv-movies"
+    "topic": "tv-movies",
+    "blurb": "Chocolate factory wonder",
+    "difficulty": "easy",
+    "audience": "kids"
   },
   {
     "id": "princess-bride",
@@ -909,7 +1026,10 @@
     "id": "stranger-things",
     "name": "Stranger Things",
     "questionCount": 25,
-    "topic": "tv-movies"
+    "topic": "tv-movies",
+    "blurb": "Mild sci-fi thrills for older kids",
+    "difficulty": "medium",
+    "audience": "teens"
   },
   {
     "id": "bad-guys",
@@ -921,12 +1041,72 @@
     "id": "harry-potter-movies",
     "name": "Harry Potter (Movies)",
     "questionCount": 25,
-    "topic": "tv-movies"
+    "topic": "tv-movies",
+    "blurb": "Hogwarts on screen",
+    "difficulty": "medium",
+    "audience": "family"
   },
   {
     "id": "hunger-games",
     "name": "The Hunger Games",
     "questionCount": 25,
-    "topic": "book-worlds"
+    "topic": "book-worlds",
+    "blurb": "YA survival saga",
+    "difficulty": "medium",
+    "audience": "teens"
+  },
+  {
+    "id": "80s-hits",
+    "name": "80s Hits",
+    "questionCount": 25,
+    "topic": "music",
+    "blurb": "Big hair, big hooks",
+    "difficulty": "medium",
+    "audience": "family"
+  },
+  {
+    "id": "90s-pop",
+    "name": "90s Pop",
+    "questionCount": 25,
+    "topic": "music",
+    "blurb": "Pop, grunge, and boy bands",
+    "difficulty": "medium",
+    "audience": "teens"
+  },
+  {
+    "id": "2000s-pop",
+    "name": "2000s Pop",
+    "questionCount": 25,
+    "topic": "music",
+    "blurb": "Y2K pop and pop-punk",
+    "difficulty": "medium",
+    "audience": "teens"
+  },
+  {
+    "id": "movie-musicals",
+    "name": "Movie Musicals",
+    "questionCount": 25,
+    "topic": "music",
+    "blurb": "Songs from the movies",
+    "difficulty": "easy",
+    "audience": "family"
+  },
+  {
+    "id": "nfl",
+    "name": "NFL",
+    "questionCount": 25,
+    "topic": "sports",
+    "blurb": "Pro football basics and legends",
+    "difficulty": "medium",
+    "audience": "family"
+  },
+  {
+    "id": "nba",
+    "name": "NBA",
+    "questionCount": 25,
+    "topic": "sports",
+    "blurb": "Pro hoops knowledge",
+    "difficulty": "medium",
+    "audience": "family"
   }
 ]

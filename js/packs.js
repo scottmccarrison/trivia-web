@@ -128,6 +128,9 @@ export async function loadCategories(url) {
         name: c.name,
         questionCount: Number.isFinite(c.questionCount) ? c.questionCount : 40,
         topic: typeof c.topic === 'string' ? c.topic : '',
+        blurb: typeof c.blurb === 'string' ? c.blurb : '',
+        difficulty: typeof c.difficulty === 'string' ? c.difficulty : '',
+        audience: typeof c.audience === 'string' ? c.audience : '',
       }));
     if (cleaned.length === 0) throw new Error('no valid categories');
     cache = cleaned;
