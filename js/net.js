@@ -140,15 +140,19 @@ export function createNet(opts) {
   function attach() {
     clearTimers();
     detachSocket();
+    /** @type {WebSocket} */
+    let sock;
     try {
-      ws = new WebSocket(buildWsUrl(roomCode));
+      sock = new WebSocket(buildWsUrl(roomCode));
+      ws = sock;
     } catch (e) {
       opts.onError && opts.onError(e);
       scheduleReconnect();
       return;
     }
 
-    ws.addEventListener('open', () => {
+    sock.addEventListener('open', () => {
+      if (sock !== ws) return;
       reconnectAttempts = 0;
       // Identify ourselves; server replies with `welcome`.
       sendRaw({
@@ -165,7 +169,8 @@ export function createNet(opts) {
       emit('open', {});
     });
 
-    ws.addEventListener('message', (e) => {
+    sock.addEventListener('message', (e) => {
+      if (sock !== ws) return;
       let data;
       try {
         data = JSON.parse(e.data);
@@ -206,25 +211,25 @@ export function createNet(opts) {
       emit(data.type, data);
     });
 
-    ws.addEventListener('error', (e) => {
+    sock.addEventListener('error', (e) => {
+      if (sock !== ws) return;
       opts.onError && opts.onError(e);
       emit('error', e);
     });
 
-    ws.addEventListener('close', (e) => {
+    sock.addEventListener('close', (e) => {
+      // Detached socket: ignore (attach() replaced it).
+      if (sock !== ws) return;
       clearTimers();
       if (closedByUser) {
         opts.onClose && opts.onClose(e);
         emit('close', e);
         return;
       }
-      // Never welcomed = bad/unknown room or rejected join. Do not spin (H2).
-      if (!gotWelcome) {
-        giveUp('Room not found');
-        return;
-      }
       opts.onClose && opts.onClose(e);
       emit('close', e);
+      // Transport drop before welcome is not proof the room is missing.
+      // scheduleReconnect gives up after MAX_RECONNECT_NO_WELCOME tries.
       scheduleReconnect();
     });
   }

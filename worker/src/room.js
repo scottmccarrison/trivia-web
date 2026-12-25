@@ -396,12 +396,16 @@ export class Room {
     switch (data.type) {
       case 'hello': {
         if (typeof data.name === 'string' && data.name.trim()) {
-          player.name = sanitizeNickname(data.name, player.name);
-          await this.persistPlayers();
-          this.broadcast({
-            type: 'player_updated',
-            player: this.publicPlayer(player),
-          });
+          if (this.namesLocked()) {
+            this.sendErr(ws, 'name_locked', 'name is locked during the round');
+          } else {
+            player.name = sanitizeNickname(data.name, player.name);
+            await this.persistPlayers();
+            this.broadcast({
+              type: 'player_updated',
+              player: this.publicPlayer(player),
+            });
+          }
         }
         // C2S join_mode (query `?spectate=1` preferred at upgrade). Switch
         // allowed only before the first question so seats stay consistent.
@@ -420,15 +424,7 @@ export class Room {
       }
       case 'set_nickname': {
         // Editable in lobby/ready/funnel until the first question starts.
-        const locked =
-          this.inProgress &&
-          (this.phase === PHASE.COUNTDOWN ||
-            this.phase === PHASE.WAGER ||
-            this.phase === PHASE.QUESTION ||
-            this.phase === PHASE.REVEAL ||
-            this.phase === PHASE.SCOREBOARD ||
-            this.phase === PHASE.GAME_OVER);
-        if (locked) {
+        if (this.namesLocked()) {
           this.sendErr(ws, 'name_locked', 'name is locked during the round');
           break;
         }
@@ -578,13 +574,13 @@ export class Room {
       }
       case 'host_end_game': {
         if (player.id !== this.hostId) break;
+        // Only end once the game has started (not funnel/ready - those would
+        // write a history row for a game nobody played).
         if (
+          this.phase === PHASE.COUNTDOWN ||
           this.phase === PHASE.QUESTION ||
           this.phase === PHASE.REVEAL ||
-          this.phase === PHASE.SCOREBOARD ||
-          this.phase === PHASE.COUNTDOWN ||
-          this.phase === PHASE.FUNNEL ||
-          this.phase === PHASE.READY
+          this.phase === PHASE.SCOREBOARD
         ) {
           await this.enterGameOver();
         }
@@ -1058,9 +1054,10 @@ export class Room {
       payload.questionCount = this.game.questionCount;
     }
     if (this.phase === PHASE.WAGER) {
+      const me = playerId != null ? this.players[playerId] : null;
       payload.wager = {
         endsAt: this.game ? this.game.wagerEndsAt || null : null,
-        maxWager: 500,
+        maxWager: this.wagerMaxFor(me),
       };
     }
     // C1: REVEAL must attach neither `question` nor `entries` to the
@@ -1119,10 +1116,11 @@ export class Room {
       const wagers = (this.game && this.game.wagers) || {};
       const myWager =
         wagers[playerId] != null ? Number(wagers[playerId]) : null;
+      const me = playerId != null ? this.players[playerId] : null;
       send({
         type: 'wager_state',
         endsAt: this.game ? this.game.wagerEndsAt || null : null,
-        maxWager: 500,
+        maxWager: this.wagerMaxFor(me),
         locked: Object.keys(wagers)
           .map(Number)
           .filter((id) => id !== playerId),
@@ -1245,7 +1243,8 @@ export class Room {
   funnelSnapshot() {
     if (!this.funnel) return null;
     const f = this.funnel;
-    const connected = this.connectedPlayers();
+    // Spectators never vote and must not block host Next / status.
+    const connected = this.connectedActivePlayers();
     // Submitted = array present (including empty pass). Maxed = filled the round.
     let waitingFor = 0;
     let lockedCount = 0;
@@ -1677,6 +1676,31 @@ export class Room {
       : DEFAULT_QUESTION_COUNT;
   }
 
+  /**
+   * Names are editable in lobby/ready/funnel until the first question starts.
+   * @returns {boolean}
+   */
+  namesLocked() {
+    return (
+      !!this.inProgress &&
+      (this.phase === PHASE.COUNTDOWN ||
+        this.phase === PHASE.WAGER ||
+        this.phase === PHASE.QUESTION ||
+        this.phase === PHASE.REVEAL ||
+        this.phase === PHASE.SCOREBOARD ||
+        this.phase === PHASE.GAME_OVER)
+    );
+  }
+
+  /**
+   * Final-question wager cap for one player.
+   * @param {any} player
+   * @returns {number}
+   */
+  wagerMaxFor(player) {
+    return Math.max(player && player.score || 0, WAGER_MIN_FLOOR);
+  }
+
   async askQuestion() {
     if (!this.game || !this.questions) return;
     const nextIndex = this.game.questionIndex + 1;
@@ -1945,7 +1969,7 @@ export class Room {
           JSON.stringify({
             type: 'wager_state',
             endsAt: this.game ? this.game.wagerEndsAt || null : null,
-            maxWager: me ? Math.max(me.score || 0, WAGER_MIN_FLOOR) : WAGER_MIN_FLOOR,
+            maxWager: this.wagerMaxFor(me),
             locked: locked.filter((id) => id !== pid),
             myWager,
             done: this.phase !== PHASE.WAGER,

@@ -176,7 +176,9 @@ export function initFunnel(app) {
     // Waiting dots: one per connected player; filled only when maxed.
     if (progressEl) {
       progressEl.innerHTML = '';
-      const roster = (app.state.roster || []).filter((p) => p && p.connected !== false);
+      const roster = (app.state.roster || []).filter(
+        (p) => p && p.connected !== false && !p.isSpectator,
+      );
       const picksFor = (id) => {
         const picks = f.picks && (f.picks[String(id)] || f.picks[id]);
         return Array.isArray(picks) ? picks : null;
