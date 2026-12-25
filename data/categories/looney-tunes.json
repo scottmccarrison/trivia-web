@@ -105,12 +105,14 @@
       "id": "ltn-010",
       "q": "What is the Road Runner's sound?",
       "choices": [
-        "Beep beep only",
+        "Beep beep!",
         "Meep meep!",
-        "Quack",
-        "Roar"
+        "Quack!",
+        "Roar!"
       ],
-      "correct": 1
+      "correct": 0,
+      "confidence": "high",
+      "source": "canon / well-known fact"
     },
     {
       "id": "ltn-011",

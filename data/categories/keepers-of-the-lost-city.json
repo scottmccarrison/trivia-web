@@ -125,14 +125,16 @@
     },
     {
       "id": "kot-012",
-      "q": "What animal companion is important to Sophie early in the series?",
+      "q": "What magical winged creature becomes Sophie's important companion?",
       "choices": [
         "A dragon always",
         "A robot dog",
         "A tiger",
-        "A special pet / Silveny is a later alicorn friend"
+        "An alicorn named Silveny"
       ],
-      "correct": 3
+      "correct": 3,
+      "confidence": "high",
+      "source": "canon / well-known fact"
     },
     {
       "id": "kot-013",
@@ -158,14 +160,16 @@
     },
     {
       "id": "kot-015",
-      "q": "What is a famous elven sport/mode of travel involving leaps?",
+      "q": "What is the famous elven way of traveling between places?",
       "choices": [
-        "Teleport rings",
+        "Teleport rings only",
         "Broomsticks",
-        "Leaplocks / leaping between places",
+        "Leaping through paths",
         "Skateboards"
       ],
-      "correct": 2
+      "correct": 2,
+      "confidence": "high",
+      "source": "canon / well-known fact"
     },
     {
       "id": "kot-016",

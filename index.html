@@ -196,7 +196,17 @@
     <div class="card">
       <h2 id="sb-title" class="title">Scoreboard</h2>
       <div id="sb-answer" class="sb-answer" hidden>
-        <p id="sb-question" class="sb-question"></p>
+        <div class="sb-answer-head">
+          <p id="sb-question" class="sb-question"></p>
+          <div class="q-report-wrap">
+            <button id="btn-q-report" type="button" class="q-report-btn" title="Report a bad question"
+              aria-haspopup="dialog" aria-expanded="false">🐞</button>
+            <div id="q-report-menu" class="q-report-menu hidden" role="menu" aria-label="Report options">
+              <button type="button" class="q-report-opt" data-kind="question">Question is wrong</button>
+              <button type="button" class="q-report-opt" data-kind="answer">Answer is wrong</button>
+            </div>
+          </div>
+        </div>
         <ul id="sb-choices" class="sb-choices"></ul>
         <p id="sb-correct" class="sb-correct"></p>
       </div>
