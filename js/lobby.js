@@ -1,10 +1,9 @@
 /**
  * Lobby overlay: host/join entry is in main; this module owns the lobby
- * roster, nickname edit, ready toggle, and host start controls.
+ * roster, nickname field, ready toggle, and host start controls.
  *
- * Start (host) enters the 3-round category funnel when no category is
- * locked; if a category is already set (host override), the game starts
- * immediately.
+ * Name is set at join and editable in the lobby (blur/Enter commits)
+ * until a round starts. Play again returns here with a full reset.
  */
 
 import { pressFeedback } from './audio.js';
@@ -21,7 +20,33 @@ export function initLobby(app) {
   const btnStart = document.getElementById('btn-start-game');
   const btnForce = document.getElementById('btn-force-start');
   const btnCopy = document.getElementById('btn-copy-link');
-  const btnSaveNick = document.getElementById('btn-save-nick');
+
+  /** True while a pick/game is running — names lock until back in lobby. */
+  function namesLocked() {
+    const phase = app.state.phase || 'lobby';
+    return (
+      phase !== 'lobby' &&
+      phase !== 'ready' &&
+      phase !== 'home' &&
+      phase !== 'nickname'
+    );
+  }
+
+  /**
+   * Commit nickname if changed and still editable.
+   */
+  function commitNick() {
+    if (!nickInput || namesLocked()) return;
+    const name = (nickInput.value || '').trim().slice(0, 16);
+    if (!name) return;
+    const current = app.state.you?.name || '';
+    if (name === current) return;
+    if (app.net && app.net.sendSetNickname(name)) {
+      app.cacheName(name);
+      if (app.state.you) app.state.you.name = name;
+      render();
+    }
+  }
 
   /**
    * Render the live roster with colors, host badge, ready checks, kick.
@@ -88,8 +113,12 @@ export function initLobby(app) {
    */
   function refreshControls() {
     if (codeEl) codeEl.textContent = app.state.roomCode || '----';
-    if (nickInput && document.activeElement !== nickInput) {
-      nickInput.value = app.state.you?.name || app.cachedName() || '';
+    if (nickInput) {
+      if (document.activeElement !== nickInput) {
+        nickInput.value = app.state.you?.name || app.cachedName() || '';
+      }
+      nickInput.disabled = namesLocked();
+      nickInput.placeholder = namesLocked() ? 'Name locked' : 'Your name';
     }
 
     const you = app.state.you || {};
@@ -165,18 +194,20 @@ export function initLobby(app) {
     });
   }
 
-  if (btnSaveNick) {
-    btnSaveNick.addEventListener('click', () => {
-      const name = (nickInput?.value || '').trim().slice(0, 16);
-      if (!name) {
-        app.toast('Name required');
-        return;
+  // Name commits on blur / Enter — no Save button.
+  if (nickInput) {
+    nickInput.addEventListener('blur', commitNick);
+    nickInput.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        commitNick();
+        nickInput.blur();
       }
-      app.net.sendSetNickname(name);
-      app.cacheName(name);
-      if (app.state.you) app.state.you.name = name;
-      render();
     });
+    // Also commit just before Ready so the roster is current.
+    if (btnReady) {
+      btnReady.addEventListener('click', () => commitNick(), true);
+    }
   }
 
   if (statusEl) statusEl.textContent = 'Share the code with friends.';
