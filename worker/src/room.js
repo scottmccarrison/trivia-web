@@ -449,6 +449,8 @@ export class Room {
           type: 'player_updated',
           player: this.publicPlayer(player),
         });
+        // Push canStart so the host Start gate is not roster-UI-only.
+        this.broadcastState();
         break;
       }
       case 'set_question_count': {
