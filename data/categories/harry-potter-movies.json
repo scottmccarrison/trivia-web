@@ -1,0 +1,281 @@
+{
+  "id": "harry-potter-movies",
+  "name": "Harry Potter (Movies)",
+  "questions": [
+    {
+      "id": "hpm-001",
+      "q": "What is the name of the wizard school?",
+      "choices": [
+        "Hogwarts",
+        "Ilvermorny",
+        "Beauxbatons",
+        "Durmstrang"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hpm-002",
+      "q": "What house is Harry sorted into?",
+      "choices": [
+        "Slytherin",
+        "Gryffindor",
+        "Hufflepuff",
+        "Ravenclaw"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hpm-003",
+      "q": "Who are Harry's two best friends?",
+      "choices": [
+        "Draco and Ron",
+        "Hermione and Draco",
+        "Ron and Hermione",
+        "Neville and Luna"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hpm-004",
+      "q": "What is the sport played on broomsticks?",
+      "choices": [
+        "Basketball",
+        "Soccer",
+        "Baseball",
+        "Quidditch"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hpm-005",
+      "q": "Who is the wise headmaster?",
+      "choices": [
+        "Albus Dumbledore",
+        "Severus Snape",
+        "Minerva McGonagall",
+        "Rubeus Hagrid"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hpm-006",
+      "q": "What platform at the train station is famous?",
+      "choices": [
+        "Platform 1",
+        "Platform 9¾",
+        "Platform 7",
+        "Platform 12"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hpm-007",
+      "q": "What is the three-headed dog's name?",
+      "choices": [
+        "Fang",
+        "Crookshanks",
+        "Fluffy",
+        "Hedwig"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hpm-008",
+      "q": "Who is Harry's pet owl?",
+      "choices": [
+        "Errol",
+        "Pigwidgeon",
+        "Crookshanks",
+        "Hedwig"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hpm-009",
+      "q": "What is the magical game ball called?",
+      "choices": [
+        "The Golden Snitch",
+        "The Bludger",
+        "The Quaffle only",
+        "The Nimbus"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hpm-010",
+      "q": "What is one theme?",
+      "choices": [
+        "War only",
+        "Love, courage, and choice",
+        "Taxes",
+        "Silence"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hpm-011",
+      "q": "Would this work for family trivia?",
+      "choices": [
+        "No",
+        "Only adults",
+        "Yes, huge for kids and families",
+        "Only silence"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hpm-012",
+      "q": "What is the dark wizard's name?",
+      "choices": [
+        "Grindelwald only",
+        "Snape",
+        "Draco",
+        "Voldemort"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hpm-013",
+      "q": "What is Hagrid's role?",
+      "choices": [
+        "Keeper of Keys and Grounds / friend",
+        "Headmaster",
+        "Potions master",
+        "Quidditch coach"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hpm-014",
+      "q": "What is one of the four houses?",
+      "choices": [
+        "Platypus",
+        "Hufflepuff",
+        "Thunder",
+        "Shadow"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hpm-015",
+      "q": "Would this be good for a kids movie round?",
+      "choices": [
+        "No",
+        "Only silence",
+        "Yes",
+        "Only war"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hpm-016",
+      "q": "What is the Weasley family known for?",
+      "choices": [
+        "Blond hair",
+        "Green hair",
+        "Blue hair",
+        "Red hair and big warm family"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hpm-017",
+      "q": "What is one of the good messages?",
+      "choices": [
+        "It is our choices who we are",
+        "Be mean",
+        "Quit early",
+        "Ignore friends"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hpm-018",
+      "q": "What is one of the magical objects?",
+      "choices": [
+        "A frying pan",
+        "The Invisibility Cloak",
+        "A bat",
+        "A shoe"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hpm-019",
+      "q": "Would parents love this too?",
+      "choices": [
+        "No",
+        "Only kids",
+        "Yes",
+        "Only silence"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hpm-020",
+      "q": "What is one of the castle vibes?",
+      "choices": [
+        "A mall",
+        "A farm",
+        "A fort",
+        "Hogwarts moving staircases and ghosts"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hpm-021",
+      "q": "Would this be a strong movie category?",
+      "choices": [
+        "Yes",
+        "No",
+        "Only silence",
+        "Only war"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hpm-022",
+      "q": "What is one of the best friendships?",
+      "choices": [
+        "Only rivals",
+        "Harry, Ron, and Hermione",
+        "Only strangers",
+        "Only villains"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hpm-023",
+      "q": "What is one of the famous titles?",
+      "choices": [
+        "The Soup Stone",
+        "The Rock Stone",
+        "The Sorcerer's Stone / The Philosopher's Stone",
+        "The Cake Stone"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hpm-024",
+      "q": "Would this work for mixed ages?",
+      "choices": [
+        "No",
+        "Only silence",
+        "Only war",
+        "Yes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hpm-025",
+      "q": "What is one of the best parts?",
+      "choices": [
+        "Wonder and heroism",
+        "Gore",
+        "Silence",
+        "Taxes"
+      ],
+      "correct": 0
+    }
+  ]
+}

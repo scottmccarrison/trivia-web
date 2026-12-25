@@ -276,6 +276,160 @@
         "Roar"
       ],
       "correct": 0
+    },
+    {
+      "id": "spg-026",
+      "q": "What is the name of SpongeBob's pet snail?",
+      "choices": [
+        "Larry",
+        "Gary",
+        "Spot",
+        "Meowth"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "spg-027",
+      "q": "What is Squidward's instrument?",
+      "choices": [
+        "Trumpet",
+        "Guitar",
+        "Clarinet",
+        "Drums"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "spg-028",
+      "q": "What is one of the jellyfishing tools?",
+      "choices": [
+        "A bat",
+        "A book",
+        "A shoe",
+        "A net"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "spg-029",
+      "q": "Would this work for a kids round?",
+      "choices": [
+        "Yes, extremely popular",
+        "No",
+        "Only adults",
+        "Only silence"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "spg-030",
+      "q": "What is one of the best catchphrases?",
+      "choices": [
+        "Pivot",
+        "I'm ready!",
+        "Bazinga",
+        "Ew David"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "spg-031",
+      "q": "What is one of the Krusty Krab vibes?",
+      "choices": [
+        "A fort",
+        "A farm",
+        "Fast food restaurant comedy",
+        "A mall"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "spg-032",
+      "q": "What is one of Patrick's fun traits?",
+      "choices": [
+        "Mean",
+        "Scary",
+        "Sleepy boss",
+        "Lovable goofball"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "spg-033",
+      "q": "Would parents know SpongeBob too?",
+      "choices": [
+        "Yes",
+        "No",
+        "Only kids",
+        "Only silence"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "spg-034",
+      "q": "What is one of Sandy's hobbies?",
+      "choices": [
+        "Only sleeping",
+        "Karate and inventions",
+        "Only farming",
+        "Only traffic"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "spg-035",
+      "q": "What is one of the best kid messages?",
+      "choices": [
+        "Be mean",
+        "Quit early",
+        "Optimism and friendship",
+        "Ignore friends"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "spg-036",
+      "q": "What is one of the funny villain bits?",
+      "choices": [
+        "Gore",
+        "Silence",
+        "Taxes",
+        "Plankton's tiny schemes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "spg-037",
+      "q": "Would this be great for mixed ages?",
+      "choices": [
+        "Yes",
+        "No",
+        "Only silence",
+        "Only war"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "spg-038",
+      "q": "What is one of the underwater world details?",
+      "choices": [
+        "Space station",
+        "Bikini Bottom life",
+        "Desert camp",
+        "Farm only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "spg-039",
+      "q": "What is one of the best parts?",
+      "choices": [
+        "Silence",
+        "Taxes",
+        "Everyday silliness",
+        "Traffic"
+      ],
+      "correct": 2
     }
   ]
 }

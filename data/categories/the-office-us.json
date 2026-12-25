@@ -276,6 +276,171 @@
         "Warehouse foreman"
       ],
       "correct": 0
+    },
+    {
+      "id": "ofc-026",
+      "q": "What is the name of the company's warehouse in the building?",
+      "choices": [
+        "The Paper Barn",
+        "The Dunder Mifflin warehouse",
+        "Mifflin Mart",
+        "Scranton Storage"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ofc-027",
+      "q": "What is Michael's favorite kind of meeting?",
+      "choices": [
+        "Boring meetings",
+        "Silent meetings",
+        "Fun meetings / parties",
+        "Traffic meetings"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ofc-028",
+      "q": "What is one of the famous pranks on Dwight?",
+      "choices": [
+        "Only cooking",
+        "Only farming",
+        "Only sleeping",
+        "Jell-O stapler / desk gags"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ofc-029",
+      "q": "Would this work for family trivia with clean questions?",
+      "choices": [
+        "Yes for setup/characters",
+        "No",
+        "Only adults",
+        "Only silence"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ofc-030",
+      "q": "What is one of the show's styles?",
+      "choices": [
+        "Horror",
+        "Mockumentary office comedy",
+        "War",
+        "Cooking"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ofc-031",
+      "q": "What is one of the best friendship vibes?",
+      "choices": [
+        "Only rivals",
+        "Only strangers",
+        "Jim and Pam / the office family",
+        "Only villains"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ofc-032",
+      "q": "What is one of the famous party events?",
+      "choices": [
+        "The Oscars",
+        "The Super Bowl",
+        "The Grammys",
+        "The Dundies"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ofc-033",
+      "q": "Would teens like clean Office questions?",
+      "choices": [
+        "Yes",
+        "No",
+        "Only silence",
+        "Only war"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ofc-034",
+      "q": "What is one of the workplace themes?",
+      "choices": [
+        "Space",
+        "Ordinary jobs made funny",
+        "Farming",
+        "Surgery"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ofc-035",
+      "q": "What is one of the best parts?",
+      "choices": [
+        "Gore",
+        "Silence",
+        "Character comedy",
+        "Taxes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ofc-036",
+      "q": "What is one of the Scranton vibes?",
+      "choices": [
+        "Beach resort",
+        "Space station",
+        "Desert camp",
+        "Small-city paper branch life"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ofc-037",
+      "q": "Would this be good for a party round?",
+      "choices": [
+        "Yes",
+        "No",
+        "Only adults",
+        "Only silence"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ofc-038",
+      "q": "What is one of the good messages?",
+      "choices": [
+        "Be mean",
+        "Finding joy with coworkers",
+        "Quit early",
+        "Ignore friends"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ofc-039",
+      "q": "What is one of the famous silly bits?",
+      "choices": [
+        "Silence",
+        "Traffic",
+        "Michael's big personality",
+        "Laundry"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ofc-040",
+      "q": "What is one of the best family notes?",
+      "choices": [
+        "Greed",
+        "Fear",
+        "Meanness",
+        "Laughing at everyday work life"
+      ],
+      "correct": 3
     }
   ]
 }

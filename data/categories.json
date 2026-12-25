@@ -530,7 +530,7 @@
   {
     "id": "the-office-us",
     "name": "The Office (US)",
-    "questionCount": 25,
+    "questionCount": 40,
     "topic": "tv-movies"
   },
   {
@@ -548,7 +548,7 @@
   {
     "id": "avatar-last-airbender",
     "name": "Avatar: The Last Airbender",
-    "questionCount": 25,
+    "questionCount": 40,
     "topic": "tv-movies"
   },
   {
@@ -596,19 +596,19 @@
   {
     "id": "warrior-cats",
     "name": "Warrior Cats",
-    "questionCount": 25,
+    "questionCount": 40,
     "topic": "book-worlds"
   },
   {
     "id": "keepers-of-the-lost-city",
     "name": "Keepers of the Lost City",
-    "questionCount": 25,
+    "questionCount": 40,
     "topic": "book-worlds"
   },
   {
     "id": "wings-of-fire",
     "name": "Wings of Fire",
-    "questionCount": 25,
+    "questionCount": 40,
     "topic": "book-worlds"
   },
   {
@@ -752,7 +752,7 @@
   {
     "id": "scooby-doo",
     "name": "Scooby-Doo",
-    "questionCount": 25,
+    "questionCount": 40,
     "topic": "tv-movies"
   },
   {
@@ -782,13 +782,13 @@
   {
     "id": "miraculous-ladybug",
     "name": "Miraculous Ladybug",
-    "questionCount": 25,
+    "questionCount": 39,
     "topic": "tv-movies"
   },
   {
     "id": "shrek",
     "name": "Shrek",
-    "questionCount": 25,
+    "questionCount": 38,
     "topic": "tv-movies"
   },
   {
@@ -812,13 +812,13 @@
   {
     "id": "pokemon",
     "name": "Pokemon",
-    "questionCount": 25,
+    "questionCount": 38,
     "topic": "tv-movies"
   },
   {
     "id": "narnia",
     "name": "The Chronicles of Narnia",
-    "questionCount": 25,
+    "questionCount": 39,
     "topic": "book-worlds"
   },
   {
@@ -848,7 +848,7 @@
   {
     "id": "spongebob",
     "name": "SpongeBob SquarePants",
-    "questionCount": 25,
+    "questionCount": 39,
     "topic": "tv-movies"
   },
   {
@@ -902,6 +902,30 @@
   {
     "id": "babysitters-club",
     "name": "The Baby-Sitters Club",
+    "questionCount": 25,
+    "topic": "book-worlds"
+  },
+  {
+    "id": "stranger-things",
+    "name": "Stranger Things",
+    "questionCount": 25,
+    "topic": "tv-movies"
+  },
+  {
+    "id": "bad-guys",
+    "name": "The Bad Guys",
+    "questionCount": 25,
+    "topic": "tv-movies"
+  },
+  {
+    "id": "harry-potter-movies",
+    "name": "Harry Potter (Movies)",
+    "questionCount": 25,
+    "topic": "tv-movies"
+  },
+  {
+    "id": "hunger-games",
+    "name": "The Hunger Games",
     "questionCount": 25,
     "topic": "book-worlds"
   }

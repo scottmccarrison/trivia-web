@@ -276,6 +276,160 @@
         "Greed"
       ],
       "correct": 0
+    },
+    {
+      "id": "nrn-026",
+      "q": "What do the children use to enter Narnia the first time?",
+      "choices": [
+        "A car",
+        "A wardrobe",
+        "A train",
+        "A boat"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nrn-027",
+      "q": "Who is the evil queen's weapon sometimes?",
+      "choices": [
+        "A frying pan",
+        "A bat",
+        "A wand / ice magic",
+        "A book"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nrn-028",
+      "q": "What is one of the talking animal types?",
+      "choices": [
+        "Only fish",
+        "Only rocks",
+        "Only plants",
+        "Beavers / fauns / lions"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nrn-029",
+      "q": "What is one of the best adventure parts?",
+      "choices": [
+        "Quests and kings and queens",
+        "Only cooking",
+        "Only laundry",
+        "Only traffic"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nrn-030",
+      "q": "Would this be good for family trivia?",
+      "choices": [
+        "No",
+        "Yes",
+        "Only adults",
+        "Only silence"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nrn-031",
+      "q": "What is one of the famous lines energy?",
+      "choices": [
+        "Only taxes",
+        "Only traffic",
+        "Aslan and the wardrobe world",
+        "Only socks"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nrn-032",
+      "q": "What is one of the good messages?",
+      "choices": [
+        "Be mean",
+        "Quit early",
+        "Ignore friends",
+        "Courage and sacrifice"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nrn-033",
+      "q": "What is one of the kids' roles?",
+      "choices": [
+        "They become kings and queens of Narnia",
+        "They quit",
+        "They sleep",
+        "They farm"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nrn-034",
+      "q": "Would kids know Narnia?",
+      "choices": [
+        "No one",
+        "Many do",
+        "Only adults",
+        "Only silence"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nrn-035",
+      "q": "What is one of the most famous creatures?",
+      "choices": [
+        "A shark",
+        "A robot",
+        "Aslan the lion",
+        "A train"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nrn-036",
+      "q": "What is one of the winter vibes?",
+      "choices": [
+        "Always summer",
+        "Always rain",
+        "Always night",
+        "Always winter under the Witch"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nrn-037",
+      "q": "Would this work for mixed ages?",
+      "choices": [
+        "Yes",
+        "No",
+        "Only silence",
+        "Only war"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nrn-038",
+      "q": "What is one of the themes?",
+      "choices": [
+        "Greed",
+        "Good vs evil with hope",
+        "Fear",
+        "Meanness"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nrn-039",
+      "q": "What is one of the book strengths?",
+      "choices": [
+        "Gore",
+        "Silence",
+        "Classic fantasy imagination",
+        "Traffic"
+      ],
+      "correct": 2
     }
   ]
 }

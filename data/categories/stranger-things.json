@@ -1,0 +1,281 @@
+{
+  "id": "stranger-things",
+  "name": "Stranger Things",
+  "questions": [
+    {
+      "id": "stg-001",
+      "q": "What town is Stranger Things set in?",
+      "choices": [
+        "Hawkins, Indiana",
+        "Derry, Maine",
+        "Sunnydale",
+        "Mystic Falls"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "stg-002",
+      "q": "Who is the girl with special powers?",
+      "choices": [
+        "Max",
+        "Eleven",
+        "Nancy",
+        "Robin"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "stg-003",
+      "q": "What is the name of the alternate dimension / shadow realm?",
+      "choices": [
+        "Narnia",
+        "The Good Place",
+        "The Upside Down",
+        "The Never Zone"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "stg-004",
+      "q": "Who are the main group of friends / kids?",
+      "choices": [
+        "Only Mike",
+        "Only the teens",
+        "Only the adults",
+        "Mike, Dustin, Lucas, and Will"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "stg-005",
+      "q": "What is one theme?",
+      "choices": [
+        "Friendship and courage against scary things",
+        "Cooking",
+        "Farming",
+        "Taxes"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "stg-006",
+      "q": "Would this work for family trivia with mild questions?",
+      "choices": [
+        "No, for toddlers",
+        "Yes for older kids who watch it",
+        "Only adults",
+        "Only silence"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "stg-007",
+      "q": "What is Eleven's favorite food sometimes?",
+      "choices": [
+        "Salad",
+        "Pizza only",
+        "Eggo waffles",
+        "Sushi"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "stg-008",
+      "q": "What is one of the sci-fi vibes?",
+      "choices": [
+        "Only cooking",
+        "Only farming",
+        "Only laundry",
+        "Government labs and monsters"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "stg-009",
+      "q": "Who is the grumpy-but-kind police chief?",
+      "choices": [
+        "Jim Hopper",
+        "Dr. Brenner",
+        "Murray",
+        "Steve"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "stg-010",
+      "q": "What is one of the best parts?",
+      "choices": [
+        "Gore",
+        "Kids vs monsters with heart",
+        "Silence",
+        "Taxes"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "stg-011",
+      "q": "What is one of the 80s details?",
+      "choices": [
+        "Only phones",
+        "Only tablets",
+        "Bikes, walkie-talkies, and arcade vibes",
+        "Only scooters"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "stg-012",
+      "q": "Would teens love a Stranger Things category?",
+      "choices": [
+        "No",
+        "Only silence",
+        "Only war",
+        "Yes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "stg-013",
+      "q": "What is one of the good messages?",
+      "choices": [
+        "Protect your friends",
+        "Be mean",
+        "Quit early",
+        "Ignore friends"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "stg-014",
+      "q": "What is one of the monster ideas?",
+      "choices": [
+        "Only puppies",
+        "Demogorgon / shadowy creatures",
+        "Only flowers",
+        "Only cakes"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "stg-015",
+      "q": "Would this be good for a mixed-age party?",
+      "choices": [
+        "No",
+        "Only babies",
+        "Yes for older kids/up",
+        "Only silence"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "stg-016",
+      "q": "Who is the babysitter-turned-hero teen?",
+      "choices": [
+        "Hopper",
+        "Brenner",
+        "Murray",
+        "Steve Harrington"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "stg-017",
+      "q": "What is one of the fun friendship bits?",
+      "choices": [
+        "The party of friends / D&D vibes",
+        "Only silence",
+        "Only traffic",
+        "Only laundry"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "stg-018",
+      "q": "What is one of the family themes?",
+      "choices": [
+        "Greed",
+        "Siblings and found family",
+        "Fear",
+        "Meanness"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "stg-019",
+      "q": "Would this work for Halloween-ish trivia?",
+      "choices": [
+        "No",
+        "Only adults",
+        "Yes, mild scary-fun",
+        "Only silence"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "stg-020",
+      "q": "What is one of the best parts for fans?",
+      "choices": [
+        "Gore",
+        "Silence",
+        "Taxes",
+        "Big mysteries and cliffhangers"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "stg-021",
+      "q": "What is one of the show's strengths?",
+      "choices": [
+        "Heart under the horror",
+        "Quit early",
+        "Be mean",
+        "Ignore friends"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "stg-022",
+      "q": "Would parents often watch with older kids?",
+      "choices": [
+        "Never",
+        "Some do",
+        "Only babies",
+        "Only silence"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "stg-023",
+      "q": "What is one of the magical girl/guy powers vibe?",
+      "choices": [
+        "Only cooking",
+        "Only farming",
+        "Telekinesis / special abilities",
+        "Only traffic"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "stg-024",
+      "q": "Would this be a cult classic category?",
+      "choices": [
+        "No",
+        "Only silence",
+        "Only war",
+        "Yes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "stg-025",
+      "q": "What is one of the best friend-group notes?",
+      "choices": [
+        "They show up for each other",
+        "Greed",
+        "Fear",
+        "Meanness"
+      ],
+      "correct": 0
+    }
+  ]
+}

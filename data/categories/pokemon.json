@@ -276,6 +276,149 @@
         "Meanness"
       ],
       "correct": 0
+    },
+    {
+      "id": "pkm-026",
+      "q": "What is the starter type trio often?",
+      "choices": [
+        "Ice, Rock, Ghost",
+        "Grass, Fire, Water",
+        "Only water",
+        "Only fire"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pkm-027",
+      "q": "What is one of the famous evolved Pikachu forms?",
+      "choices": [
+        "Pika-two",
+        "Sparky",
+        "Raichu",
+        "Boltchu"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pkm-028",
+      "q": "What is one of the trainer goals?",
+      "choices": [
+        "Quit",
+        "Hide",
+        "Sleep",
+        "Collect badges and help Pokemon"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pkm-029",
+      "q": "What is one of the battle terms?",
+      "choices": [
+        "Moves / types / experience",
+        "Only songs",
+        "Only recipes",
+        "Only socks"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pkm-030",
+      "q": "What is one of the good messages?",
+      "choices": [
+        "Be mean",
+        "Teamwork and caring for Pokemon",
+        "Quit early",
+        "Ignore friends"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pkm-031",
+      "q": "What is one of the fun creatures?",
+      "choices": [
+        "Only goldfish",
+        "Only rocks",
+        "Pikachu / Eevee / Charmander",
+        "Only plants"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pkm-032",
+      "q": "Would adults play this too?",
+      "choices": [
+        "No",
+        "Only kids",
+        "Only silence",
+        "Yes, nostalgia"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pkm-033",
+      "q": "What is one of the show themes?",
+      "choices": [
+        "Adventure and friendship",
+        "Greed",
+        "Fear",
+        "Meanness"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pkm-034",
+      "q": "What is one of the item ideas?",
+      "choices": [
+        "Only buckets",
+        "Poke Balls",
+        "Only shoes",
+        "Only hats"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pkm-035",
+      "q": "Would this be a strong kids category?",
+      "choices": [
+        "No",
+        "Only silence",
+        "Yes",
+        "Only war"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pkm-036",
+      "q": "What is one of the team rocket bits?",
+      "choices": [
+        "Only heroes",
+        "Only coaches",
+        "Only chefs",
+        "Comic villains who try to steal Pokemon"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pkm-037",
+      "q": "What is one of the best parts?",
+      "choices": [
+        "Catching and bonding",
+        "Gore",
+        "Silence",
+        "Taxes"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pkm-038",
+      "q": "What is one of the games/movies vibe?",
+      "choices": [
+        "Only one book",
+        "Huge multimedia franchise",
+        "Only one song",
+        "Only one toy"
+      ],
+      "correct": 1
     }
   ]
 }

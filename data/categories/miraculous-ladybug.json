@@ -276,6 +276,160 @@
         "Meanness"
       ],
       "correct": 0
+    },
+    {
+      "id": "mlb-026",
+      "q": "What is Tikki?",
+      "choices": [
+        "A villain",
+        "Ladybug's kwami helper",
+        "A car",
+        "A boat"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mlb-027",
+      "q": "What is Plagg?",
+      "choices": [
+        "A chef",
+        "A pilot",
+        "Cat Noir's kwami helper",
+        "A judge"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mlb-028",
+      "q": "What is one of the hero tools?",
+      "choices": [
+        "Only shoes",
+        "Only hats",
+        "Only socks",
+        "Yoyo / lucky charm magic"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mlb-029",
+      "q": "Would this work for a kids round?",
+      "choices": [
+        "Yes, huge with kids",
+        "No",
+        "Only adults",
+        "Only silence"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mlb-030",
+      "q": "What is one of the school vibes?",
+      "choices": [
+        "A farm",
+        "French school life with secret hero work",
+        "A fort",
+        "A mall"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mlb-031",
+      "q": "What is one of the best messages?",
+      "choices": [
+        "Be mean",
+        "Quit early",
+        "Courage and responsibility",
+        "Ignore friends"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mlb-032",
+      "q": "Would this be good for girls 8-12?",
+      "choices": [
+        "No",
+        "Only adults",
+        "Only silence",
+        "Yes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mlb-033",
+      "q": "What is one of the team vibes?",
+      "choices": [
+        "Ladybug and Cat Noir partnership",
+        "Only rivals",
+        "Only strangers",
+        "Only villains"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mlb-034",
+      "q": "What is one of the best parts?",
+      "choices": [
+        "Gore",
+        "Secret identity fun",
+        "Fear",
+        "Greed"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mlb-035",
+      "q": "Would parents know this show?",
+      "choices": [
+        "No one",
+        "Only kids",
+        "Many do",
+        "Only silence"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mlb-036",
+      "q": "What is one of the Paris details?",
+      "choices": [
+        "Space",
+        "Desert",
+        "Farm",
+        "Eiffel Tower city adventures"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mlb-037",
+      "q": "What is one of the villain ideas?",
+      "choices": [
+        "People turned into themed villains",
+        "Only robots",
+        "Only sharks",
+        "Only trains"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mlb-038",
+      "q": "Would this work for mixed kids trivia?",
+      "choices": [
+        "No",
+        "Yes",
+        "Only silence",
+        "Only war"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mlb-039",
+      "q": "What is one of the heart points?",
+      "choices": [
+        "Greed",
+        "Fear",
+        "Helping people and being brave",
+        "Meanness"
+      ],
+      "correct": 2
     }
   ]
 }
