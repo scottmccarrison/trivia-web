@@ -1,0 +1,281 @@
+{
+  "id": "schitts-creek",
+  "name": "Schitt's Creek",
+  "questions": [
+    {
+      "id": "scq-001",
+      "q": "What happens to the Rose family at the start?",
+      "choices": [
+        "They lose their fortune",
+        "They win the lottery",
+        "They move to space",
+        "They open a school"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "scq-002",
+      "q": "What town do they have to live in?",
+      "choices": [
+        "Pawnee",
+        "Schitt's Creek",
+        "Stars Hollow",
+        "Springfield"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "scq-003",
+      "q": "Who is the dad of the Rose family?",
+      "choices": [
+        "David Rose",
+        "Stevie",
+        "Johnny Rose",
+        "Roland"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "scq-004",
+      "q": "Who is the mom of the Rose family?",
+      "choices": [
+        "Alexis Rose",
+        "Jocelyn",
+        "Twyla",
+        "Moira Rose"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "scq-005",
+      "q": "Who is the dramatic actress mom?",
+      "choices": [
+        "Moira Rose",
+        "Alexis",
+        "Stevie",
+        "Twyla"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "scq-006",
+      "q": "Which siblings love fashion?",
+      "choices": [
+        "Johnny and Roland",
+        "David and Alexis",
+        "Stevie and Twyla",
+        "Mutt and Patrick"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "scq-007",
+      "q": "Who is the motel clerk who becomes family friend?",
+      "choices": [
+        "Twyla",
+        "Jocelyn",
+        "Stevie Budd",
+        "Mutt"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "scq-008",
+      "q": "What is Johnny's role after moving?",
+      "choices": [
+        "Sleeping",
+        "Hiding",
+        "Quitting",
+        "Trying to rebuild the family business"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "scq-009",
+      "q": "What does David open?",
+      "choices": [
+        "A store called Rose Apothecary",
+        "A pizza shop",
+        "A bank",
+        "A ferry"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "scq-010",
+      "q": "What is Alexis known for saying?",
+      "choices": [
+        "How you doin'",
+        "Ew, David",
+        "No soup for you",
+        "Pivot!"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "scq-011",
+      "q": "What is Moira's accent and vibe?",
+      "choices": [
+        "Boring",
+        "Silent",
+        "Theatrical and dramatic",
+        "Angry only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "scq-012",
+      "q": "What is one theme?",
+      "choices": [
+        "War",
+        "Space",
+        "Traffic",
+        "Family, humility, and community"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "scq-013",
+      "q": "What kind of town is it?",
+      "choices": [
+        "Small and quirky",
+        "Huge city",
+        "Desert island",
+        "Space station"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "scq-014",
+      "q": "Who is the mayor / town figure?",
+      "choices": [
+        "Johnny",
+        "Roland Schitt",
+        "David",
+        "Alexis"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "scq-015",
+      "q": "What is Twyla's job?",
+      "choices": [
+        "Pilot",
+        "Judge",
+        "Cafe waitress",
+        "Coach"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "scq-016",
+      "q": "What do the Roses learn?",
+      "choices": [
+        "To ignore everyone",
+        "To cheat",
+        "To hide",
+        "To care about people over money"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "scq-017",
+      "q": "What is David and Patrick's relationship arc?",
+      "choices": [
+        "They fall in love and get married",
+        "They never meet",
+        "They are rivals",
+        "They are twins"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "scq-018",
+      "q": "What is Alexis' love life often like?",
+      "choices": [
+        "Silent",
+        "Funny misadventures",
+        "Boring",
+        "Violent"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "scq-019",
+      "q": "What is one of the show's strengths?",
+      "choices": [
+        "Gore",
+        "Horror",
+        "Warm comedy and character growth",
+        "Silence"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "scq-020",
+      "q": "What does Moira love?",
+      "choices": [
+        "Laundry",
+        "Farming",
+        "Traffic",
+        "Acting, wigs, and drama"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "scq-021",
+      "q": "What does Johnny try to keep?",
+      "choices": [
+        "Family unity and dignity",
+        "Silence",
+        "Anger",
+        "Greed"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "scq-022",
+      "q": "What is the town's name a joke about?",
+      "choices": [
+        "A car",
+        "A funny small-town name",
+        "A planet",
+        "A dessert"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "scq-023",
+      "q": "Would this work for family trivia?",
+      "choices": [
+        "No, too adult",
+        "No, silent",
+        "Yes with clean character questions",
+        "No, gore"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "scq-024",
+      "q": "What is one reason people love the show?",
+      "choices": [
+        "Fear",
+        "Quitting",
+        "Cheating",
+        "Kindness and funny family bonds"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "scq-025",
+      "q": "Where do they live in town?",
+      "choices": [
+        "At a motel",
+        "A castle",
+        "A spaceship",
+        "A boat"
+      ],
+      "correct": 0
+    }
+  ]
+}

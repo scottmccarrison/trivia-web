@@ -1,0 +1,281 @@
+{
+  "id": "modern-family",
+  "name": "Modern Family",
+  "questions": [
+    {
+      "id": "mdf-001",
+      "q": "What style is Modern Family filmed in?",
+      "choices": [
+        "Mockumentary / talking-head interviews",
+        "Live audience only",
+        "Silent film",
+        "News report"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mdf-002",
+      "q": "Who is the big family patriarch?",
+      "choices": [
+        "Phil Dunphy",
+        "Jay Pritchett",
+        "Cameron",
+        "Mitchell"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mdf-003",
+      "q": "Who is Jay's young wife from Colombia?",
+      "choices": [
+        "Claire",
+        "Haley",
+        "Gloria",
+        "Manny's twin"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mdf-004",
+      "q": "Who is the real-estate dad who loves fun?",
+      "choices": [
+        "Jay",
+        "Cameron",
+        "Luke",
+        "Phil Dunphy"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mdf-005",
+      "q": "Who is Phil's wife / Jay's daughter?",
+      "choices": [
+        "Claire Dunphy",
+        "Gloria",
+        "Haley",
+        "Alex"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mdf-006",
+      "q": "Who is the fun theater dad in a couple with Mitchell?",
+      "choices": [
+        "Jay",
+        "Cameron Tucker",
+        "Phil",
+        "Manny"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mdf-007",
+      "q": "Who is the lawyer son of Jay?",
+      "choices": [
+        "Phil",
+        "Cameron",
+        "Mitchell Pritchett",
+        "Manny"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mdf-008",
+      "q": "Who is the enthusiastic Colombian son?",
+      "choices": [
+        "Luke",
+        "Alex",
+        "Haley",
+        "Manny Delgado"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mdf-009",
+      "q": "Who are Claire and Phil's kids?",
+      "choices": [
+        "Haley, Alex, and Luke",
+        "Only Luke",
+        "Manny and Jay",
+        "Cam and Mitch"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mdf-010",
+      "q": "What is one of Phil's silly skills?",
+      "choices": [
+        "Farming",
+        "Being a fun dad / magic and puns",
+        "Flying",
+        "Boxing"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mdf-011",
+      "q": "What is Gloria known for?",
+      "choices": [
+        "Silence",
+        "Sleeping",
+        "Big personality and love for family",
+        "Fishing"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mdf-012",
+      "q": "What is Cameron's vibe?",
+      "choices": [
+        "Mean",
+        "Cold",
+        "Lazy",
+        "Dramatic and caring"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mdf-013",
+      "q": "What is one theme?",
+      "choices": [
+        "Family love across different kinds of homes",
+        "War",
+        "Space",
+        "Traffic"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mdf-014",
+      "q": "What is Haley known for?",
+      "choices": [
+        "Farming",
+        "Fashion / social life / growing up",
+        "Surgery",
+        "Trucking"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mdf-015",
+      "q": "What is Alex known for?",
+      "choices": [
+        "Being a pirate",
+        "Being a horse",
+        "Being the smart sibling",
+        "Being a plant"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mdf-016",
+      "q": "What is Luke known for?",
+      "choices": [
+        "Being the judge",
+        "Being the coach",
+        "Being the chef",
+        "Being the goofy kid"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mdf-017",
+      "q": "Who is Lily?",
+      "choices": [
+        "Mitch and Cam's daughter",
+        "Jay's dog",
+        "A neighbor",
+        "A teacher"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mdf-018",
+      "q": "What does Jay love?",
+      "choices": [
+        "Silence only",
+        "Dogs / family / quiet control",
+        "Traffic",
+        "Laundry"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mdf-019",
+      "q": "What is a famous family activity type?",
+      "choices": [
+        "Car races",
+        "Space walks",
+        "Holidays and big family meals",
+        "Farming"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mdf-020",
+      "q": "What is one reason people love the show?",
+      "choices": [
+        "Gore",
+        "Horror",
+        "Silence",
+        "Warm laughs about real family messes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mdf-021",
+      "q": "What does Phil often try to be?",
+      "choices": [
+        "The cool dad",
+        "The boss",
+        "The silent one",
+        "The villain"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mdf-022",
+      "q": "What is Claire's competitive side often about?",
+      "choices": [
+        "Sleeping",
+        "Winning / organizing family life",
+        "Fishing",
+        "Hiding"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mdf-023",
+      "q": "What is Manny's interest often?",
+      "choices": [
+        "Trucks",
+        "Boxing",
+        "Romance and poetry vibes / arts",
+        "Farming"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mdf-024",
+      "q": "Would clean Modern Family questions work for families?",
+      "choices": [
+        "No, too adult",
+        "No, silent",
+        "No, war",
+        "Yes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mdf-025",
+      "q": "What is the show's city often?",
+      "choices": [
+        "Los Angeles area",
+        "Chicago",
+        "Miami",
+        "Dallas"
+      ],
+      "correct": 0
+    }
+  ]
+}

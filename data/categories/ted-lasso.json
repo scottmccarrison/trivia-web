@@ -1,0 +1,281 @@
+{
+  "id": "ted-lasso",
+  "name": "Ted Lasso",
+  "questions": [
+    {
+      "id": "tlz-001",
+      "q": "What sport does Ted Lasso coach?",
+      "choices": [
+        "Soccer / football",
+        "Baseball",
+        "Basketball",
+        "Hockey"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tlz-002",
+      "q": "Where does Ted move to coach?",
+      "choices": [
+        "Japan",
+        "England / a Premier League team",
+        "Brazil",
+        "Canada"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tlz-003",
+      "q": "What is Ted's famous quality?",
+      "choices": [
+        "Meanness",
+        "Silence",
+        "Unstoppable optimism and kindness",
+        "Greed"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tlz-004",
+      "q": "What is the team name often?",
+      "choices": [
+        "Wrexham",
+        "Madrid FC",
+        "Bayern",
+        "AFC Richmond"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tlz-005",
+      "q": "Who is the tough club owner?",
+      "choices": [
+        "Rebecca Welton",
+        "Keeley",
+        "Jamie",
+        "Roy"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tlz-006",
+      "q": "Who is the famous grumpy retired player / coach figure?",
+      "choices": [
+        "Jamie Tartt",
+        "Roy Kent",
+        "Nate",
+        "Higgins"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tlz-007",
+      "q": "Who is the flashy young star player?",
+      "choices": [
+        "Roy Kent",
+        "Sam",
+        "Jamie Tartt",
+        "Isaac"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tlz-008",
+      "q": "What is one of Ted's loves?",
+      "choices": [
+        "Traffic",
+        "Laundry",
+        "Taxes",
+        "Biscuits and pep talks"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tlz-009",
+      "q": "Who is the PR/marketing friend?",
+      "choices": [
+        "Keeley Jones",
+        "Rebecca only",
+        "Sharon only",
+        "Flo only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tlz-010",
+      "q": "What is one theme?",
+      "choices": [
+        "War",
+        "Kindness, mental health, and teamwork",
+        "Space",
+        "Horror"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tlz-011",
+      "q": "What does Ted teach with?",
+      "choices": [
+        "Fear",
+        "Greed",
+        "Heart and humor",
+        "Silence"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tlz-012",
+      "q": "What is Nate's arc?",
+      "choices": [
+        "From pirate to king",
+        "From baby to adult",
+        "From plant to tree",
+        "From kit man to coach / complicated path"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tlz-013",
+      "q": "What is Roy's personality?",
+      "choices": [
+        "Gruff exterior, soft heart",
+        "Mean only",
+        "Sleepy",
+        "Empty"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tlz-014",
+      "q": "What is Rebecca's goal early on?",
+      "choices": [
+        "Quit",
+        "Success and personal growth at the club",
+        "Hide",
+        "Sleep"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tlz-015",
+      "q": "What is one reason families love the show?",
+      "choices": [
+        "Gore",
+        "Adult only",
+        "Good-hearted comedy",
+        "Silence"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tlz-016",
+      "q": "What country is Ted from?",
+      "choices": [
+        "France",
+        "Australia",
+        "Egypt",
+        "The United States"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tlz-017",
+      "q": "What does the team learn?",
+      "choices": [
+        "Believe in themselves and each other",
+        "Quit",
+        "Cheat",
+        "Hide"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tlz-018",
+      "q": "What is a famous Ted gesture?",
+      "choices": [
+        "Growling",
+        "Folksy sayings and biscuits",
+        "Silence",
+        "Yelling"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tlz-019",
+      "q": "What is one of the funniest bits?",
+      "choices": [
+        "Boring lectures",
+        "Traffic",
+        "Culture-clash American coach in England",
+        "Laundry"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tlz-020",
+      "q": "What does Keeley do?",
+      "choices": [
+        "Judge",
+        "Doctor",
+        "Pilot",
+        "Marketing and friendship"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tlz-021",
+      "q": "What is a nice message from Ted Lasso?",
+      "choices": [
+        "Be curious, not judgmental",
+        "Be mean",
+        "Quit early",
+        "Ignore people"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tlz-022",
+      "q": "What sport skill is central?",
+      "choices": [
+        "Tennis only",
+        "Team soccer coaching",
+        "Golf only",
+        "Chess"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tlz-023",
+      "q": "Would this work for family trivia?",
+      "choices": [
+        "No, too adult",
+        "No, silent",
+        "Yes, widely loved and clean",
+        "No, gore"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tlz-024",
+      "q": "What is Ted's coaching style?",
+      "choices": [
+        "Cruel",
+        "Absent",
+        "Silent",
+        "Positive and encouraging"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tlz-025",
+      "q": "What is one of the show's heart points?",
+      "choices": [
+        "Mental health and being kind",
+        "Winning at all costs",
+        "Greed",
+        "Fear"
+      ],
+      "correct": 0
+    }
+  ]
+}

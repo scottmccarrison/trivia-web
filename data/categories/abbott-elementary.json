@@ -1,0 +1,281 @@
+{
+  "id": "abbott-elementary",
+  "name": "Abbott Elementary",
+  "questions": [
+    {
+      "id": "abe-001",
+      "q": "What is Abbott Elementary?",
+      "choices": [
+        "A public school sitcom",
+        "A police show",
+        "A space show",
+        "A cooking show"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "abe-002",
+      "q": "Who is the sweet, determined young teacher?",
+      "choices": [
+        "Ava Coleman",
+        "Janine Teagues",
+        "Barbara",
+        "Gregory"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "abe-003",
+      "q": "Who is the veteran teacher mentor figure?",
+      "choices": [
+        "Janine",
+        "Ava",
+        "Barbara Howard",
+        "Jacob"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "abe-004",
+      "q": "Who is the principal with big confidence?",
+      "choices": [
+        "Gregory",
+        "Barbara",
+        "Melissa",
+        "Ava Coleman"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "abe-005",
+      "q": "Who is the substitute / love-interest teacher?",
+      "choices": [
+        "Gregory Eddie",
+        "Jacob",
+        "Mr. Johnson",
+        "Barbara"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "abe-006",
+      "q": "What city is the school in?",
+      "choices": [
+        "Chicago",
+        "Philadelphia",
+        "Austin",
+        "Seattle"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "abe-007",
+      "q": "What is one theme?",
+      "choices": [
+        "War",
+        "Space",
+        "Teachers caring for kids and each other",
+        "Taxes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "abe-008",
+      "q": "Who is the funny history teacher friend?",
+      "choices": [
+        "Gregory",
+        "Johnson",
+        "Ava",
+        "Jacob Hill"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "abe-009",
+      "q": "What does Janine want?",
+      "choices": [
+        "To be a great teacher",
+        "To quit",
+        "To hide",
+        "To sleep"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "abe-010",
+      "q": "What is Barbara known for?",
+      "choices": [
+        "Silence",
+        "Wisdom and kindness",
+        "Greed",
+        "Meanness"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "abe-011",
+      "q": "What is one reason the show is loved?",
+      "choices": [
+        "Gore",
+        "Horror",
+        "Warm humor about real school life",
+        "Silence"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "abe-012",
+      "q": "What is Ava's admin vibe?",
+      "choices": [
+        "Shy",
+        "Sleepy",
+        "Scary",
+        "Bold and hilarious"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "abe-013",
+      "q": "What does Gregory bring?",
+      "choices": [
+        "Care and quiet strength",
+        "Noise",
+        "Greed",
+        "Fear"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "abe-014",
+      "q": "What kind of show format?",
+      "choices": [
+        "Space opera",
+        "Workplace mockumentary",
+        "War drama",
+        "Cooking"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "abe-015",
+      "q": "What do the teachers face?",
+      "choices": [
+        "Alien invasions",
+        "Car races",
+        "Underfunded school challenges with heart",
+        "Farm chores"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "abe-016",
+      "q": "What is one of the funniest dynamics?",
+      "choices": [
+        "Silence",
+        "Traffic",
+        "Laundry",
+        "Staffroom friendship chaos"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "abe-017",
+      "q": "What is Mr. Johnson's vibe?",
+      "choices": [
+        "Odd janitor / mysterious humor",
+        "Principal only",
+        "Coach only",
+        "Judge"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "abe-018",
+      "q": "What is Melissa's role?",
+      "choices": [
+        "Principal only",
+        "Tough Philly teacher friend",
+        "Student",
+        "Doctor"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "abe-019",
+      "q": "What does the show celebrate?",
+      "choices": [
+        "Rich people only",
+        "Space only",
+        "Teachers and public schools",
+        "Crime"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "abe-020",
+      "q": "Would this work for family trivia?",
+      "choices": [
+        "No, too adult",
+        "No, silent",
+        "No, war",
+        "Yes, school-life questions"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "abe-021",
+      "q": "What is one reason for parents to love it?",
+      "choices": [
+        "Kids and teachers as heroes",
+        "Gore",
+        "Fear",
+        "Greed"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "abe-022",
+      "q": "What is Janine's energy?",
+      "choices": [
+        "Mean",
+        "Hopeful and scrappy",
+        "Empty",
+        "Sleepy"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "abe-023",
+      "q": "What is a fun Abbott detail?",
+      "choices": [
+        "Space stations",
+        "Desert camps",
+        "Classroom and staff shenanigans",
+        "Race tracks"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "abe-024",
+      "q": "What city flavor does the show have?",
+      "choices": [
+        "LA beach",
+        "NYC subway",
+        "Miami",
+        "Philly"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "abe-025",
+      "q": "What is the core of the show?",
+      "choices": [
+        "Heart and humor in a school",
+        "Horror",
+        "War",
+        "Silence"
+      ],
+      "correct": 0
+    }
+  ]
+}
