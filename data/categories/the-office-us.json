@@ -18,9 +18,9 @@
       "q": "What city is the Dunder Mifflin branch located in?",
       "choices": [
         "Albany, New York",
-        "Scranton, Pennsylvania",
         "Hartford, Connecticut",
-        "Philadelphia, Pennsylvania"
+        "Philadelphia, Pennsylvania",
+        "Scranton, Pennsylvania"
       ],
       "correct": 1
     },
@@ -28,10 +28,10 @@
       "id": "ofc-003",
       "q": "Who is the regional manager for most of the series?",
       "choices": [
-        "Dwight Schrute",
         "Jim Halpert",
+        "Robert California",
         "Michael Scott",
-        "Robert California"
+        "Dwight Schrute"
       ],
       "correct": 2
     },
@@ -39,10 +39,10 @@
       "id": "ofc-004",
       "q": "What is Dwight Schrute's last name?",
       "choices": [
-        "Schrader",
-        "Schrutee",
         "Scott",
-        "Schrute"
+        "Schrute",
+        "Schrader",
+        "Schrutee"
       ],
       "correct": 3
     },
@@ -62,9 +62,9 @@
       "q": "What is the name of the receptionist at the office?",
       "choices": [
         "Angela Martin",
-        "Pam Beesly",
         "Kelly Kapoor",
-        "Jan Levinson"
+        "Jan Levinson",
+        "Pam Beesly"
       ],
       "correct": 1
     },
@@ -72,10 +72,10 @@
       "id": "ofc-007",
       "q": "What kind of farm does Dwight's family run?",
       "choices": [
-        "A dairy farm",
         "A corn farm",
+        "A horse ranch",
         "A beet farm",
-        "A horse ranch"
+        "A dairy farm"
       ],
       "correct": 2
     },
@@ -83,10 +83,10 @@
       "id": "ofc-008",
       "q": "What is the name of the party planning committee head who loves cats?",
       "choices": [
-        "Phyllis Vance",
-        "Meredith Palmer",
         "Pam Beesly",
-        "Angela Martin"
+        "Angela Martin",
+        "Phyllis Vance",
+        "Meredith Palmer"
       ],
       "correct": 3
     },
@@ -106,9 +106,9 @@
       "q": "What TV show does Dwight claim to be the best at quoting about?",
       "choices": [
         "Star Trek",
-        "Battlestar Galactica",
         "The Simpsons",
-        "Lost"
+        "Lost",
+        "Battlestar Galactica"
       ],
       "correct": 1
     },
@@ -116,10 +116,10 @@
       "id": "ofc-011",
       "q": "What is Kevin Malone's favorite topic besides work?",
       "choices": [
-        "Marathon running",
         "Opera singing",
+        "Gardening",
         "Chili and accounting jokes",
-        "Gardening"
+        "Marathon running"
       ],
       "correct": 2
     },
@@ -127,10 +127,10 @@
       "id": "ofc-012",
       "q": "What is Oscar Martinez known for being very good at?",
       "choices": [
-        "Sales calls",
-        "Party planning",
         "Warehouse work",
-        "Accounting and knowing lots of facts"
+        "Accounting and knowing lots of facts",
+        "Sales calls",
+        "Party planning"
       ],
       "correct": 3
     },
@@ -149,23 +149,21 @@
       "id": "ofc-014",
       "q": "What is the name of the paper company Michael starts after leaving Dunder Mifflin?",
       "choices": [
-        "Michael Scott Paper Company",
         "Schrute Farms Paper",
         "The Paper Company",
-        "Scott & Co"
+        "Scott & Co",
+        "Michael Scott Paper Company"
       ],
-      "correct": 0,
-      "confidence": "high",
-      "source": "canon / well-known fact"
+      "correct": 1
     },
     {
       "id": "ofc-015",
       "q": "What does Michael Scott call his scary workplace nickname for himself?",
       "choices": [
-        "Date Mike",
         "Michael Klump",
+        "Santa Michael",
         "Prison Mike",
-        "Santa Michael"
+        "Date Mike"
       ],
       "correct": 2
     },
@@ -173,10 +171,10 @@
       "id": "ofc-016",
       "q": "What holiday does the office celebrate with a popular pretzel day mention?",
       "choices": [
-        "Halloween only",
-        "Fourth of July",
         "Valentine's Day",
-        "Pretzel Day (part of a work event)"
+        "Pretzel Day (part of a work event)",
+        "Halloween only",
+        "Fourth of July"
       ],
       "correct": 3
     },
@@ -196,9 +194,9 @@
       "q": "What instrument does Andy Bernard like to play and sing with?",
       "choices": [
         "Drums",
-        "Banjo and song (a cappella club)",
         "Violin",
-        "Trumpet"
+        "Trumpet",
+        "Banjo and song (a cappella club)"
       ],
       "correct": 1
     },
@@ -206,10 +204,10 @@
       "id": "ofc-019",
       "q": "What nickname does Andy Bernard use for himself often?",
       "choices": [
-        "Big Tuna",
         "Ace",
+        "Buzz",
         "The Nard Dog",
-        "Buzz"
+        "Big Tuna"
       ],
       "correct": 2
     },
@@ -217,10 +215,10 @@
       "id": "ofc-020",
       "q": "What nickname does Jim get at one point related to a sandwich?",
       "choices": [
-        "Big Gulp",
-        "Ham",
         "Sub Man",
-        "Big Tuna"
+        "Big Tuna",
+        "Big Gulp",
+        "Ham"
       ],
       "correct": 3
     },
@@ -240,9 +238,9 @@
       "q": "What game do coworkers often play involving a stapler and Jell-O?",
       "choices": [
         "A sales contest",
-        "Jim pranks Dwight",
         "Office trivia night",
-        "Dundies only"
+        "Dundies only",
+        "Jim pranks Dwight"
       ],
       "correct": 1
     },
@@ -250,10 +248,10 @@
       "id": "ofc-023",
       "q": "What annual office award show does Michael host?",
       "choices": [
-        "The Officeys",
         "The Mifflins",
+        "The Scranties",
         "The Dundies",
-        "The Scranties"
+        "The Officeys"
       ],
       "correct": 2
     },
@@ -261,10 +259,10 @@
       "id": "ofc-024",
       "q": "What company product does the branch sell?",
       "choices": [
-        "Printers only",
-        "Furniture",
         "Office snacks",
-        "Paper"
+        "Paper",
+        "Printers only",
+        "Furniture"
       ],
       "correct": 3
     },
@@ -284,9 +282,9 @@
       "q": "What is the name of the company's warehouse in the building?",
       "choices": [
         "The Paper Barn",
-        "The Dunder Mifflin warehouse",
         "Mifflin Mart",
-        "Scranton Storage"
+        "Scranton Storage",
+        "The Dunder Mifflin warehouse"
       ],
       "correct": 1
     },
@@ -294,153 +292,153 @@
       "id": "ofc-027",
       "q": "What is Michael's favorite kind of meeting?",
       "choices": [
-        "Boring meetings",
         "Silent meetings",
+        "Traffic meetings",
         "Fun meetings / parties",
-        "Traffic meetings"
+        "Boring meetings"
       ],
       "correct": 2
     },
     {
       "id": "ofc-028",
-      "q": "What is one of the famous pranks on Dwight?",
+      "q": "What is the name of the paper company in The Office?",
       "choices": [
-        "Only cooking",
-        "Only farming",
-        "Only sleeping",
-        "Jell-O stapler / desk gags"
+        "Michael Scott Paper Company",
+        "Dunder Mifflin",
+        "Wernham Hogg",
+        "Sabre only"
       ],
       "correct": 3
     },
     {
       "id": "ofc-029",
-      "q": "Would this work for family trivia with clean questions?",
+      "q": "What city is the US Office set in?",
       "choices": [
-        "Yes for setup/characters",
-        "No",
-        "Only adults",
-        "Only silence"
+        "Scranton, Pennsylvania",
+        "New York City",
+        "Chicago",
+        "Boston"
       ],
       "correct": 0
     },
     {
       "id": "ofc-030",
-      "q": "What is one of the show's styles?",
+      "q": "Who is the regional manager at the start?",
       "choices": [
-        "Horror",
-        "Mockumentary office comedy",
-        "War",
-        "Cooking"
+        "Dwight Schrute",
+        "Jim Halpert",
+        "Ryan Howard",
+        "Michael Scott"
       ],
       "correct": 1
     },
     {
       "id": "ofc-031",
-      "q": "What is one of the best friendship vibes?",
+      "q": "What is Michael's most famous catchphrase?",
       "choices": [
-        "Only rivals",
-        "Only strangers",
-        "Jim and Pam / the office family",
-        "Only villains"
+        "I declare bankruptcy!",
+        "I am Beyonc\u00e9, always.",
+        "That's what she said",
+        "Bears. Beets. Battlestar Galactica."
       ],
       "correct": 2
     },
     {
       "id": "ofc-032",
-      "q": "What is one of the famous party events?",
+      "q": "What is Dwight's famous beet farm?",
       "choices": [
-        "The Oscars",
-        "The Super Bowl",
-        "The Grammys",
-        "The Dundies"
+        "Dwight's Farm",
+        "Schrute Farms",
+        "Schrute Ranch",
+        "Beet Ranch"
       ],
       "correct": 3
     },
     {
       "id": "ofc-033",
-      "q": "Would teens like clean Office questions?",
+      "q": "Who is Dwight's rival / prankster coworker?",
       "choices": [
-        "Yes",
-        "No",
-        "Only silence",
-        "Only war"
+        "Jim Halpert",
+        "Michael Scott",
+        "Andy Bernard",
+        "Stanley Hudson"
       ],
       "correct": 0
     },
     {
       "id": "ofc-034",
-      "q": "What is one of the workplace themes?",
+      "q": "What does Jim do to Dwight often?",
       "choices": [
-        "Space",
-        "Ordinary jobs made funny",
-        "Farming",
-        "Surgery"
+        "Homework",
+        "His taxes",
+        "His laundry",
+        "Pranks"
       ],
       "correct": 1
     },
     {
       "id": "ofc-035",
-      "q": "What is one of the best parts?",
+      "q": "Who is Jim's love interest at the office?",
       "choices": [
-        "Gore",
-        "Silence",
-        "Character comedy",
-        "Taxes"
+        "Karen Filippelli",
+        "Jan Levinson",
+        "Pam Beesly",
+        "Angela Martin"
       ],
       "correct": 2
     },
     {
       "id": "ofc-036",
-      "q": "What is one of the Scranton vibes?",
+      "q": "What is Pam's job at the start?",
       "choices": [
-        "Beach resort",
-        "Space station",
-        "Desert camp",
-        "Small-city paper branch life"
+        "HR",
+        "Receptionist",
+        "Sales",
+        "Accounting"
       ],
       "correct": 3
     },
     {
       "id": "ofc-037",
-      "q": "Would this be good for a party round?",
+      "q": "Who is the quiet accountant who loves cats?",
       "choices": [
-        "Yes",
-        "No",
-        "Only adults",
-        "Only silence"
+        "Angela Martin",
+        "Kevin Malone",
+        "Oscar Martinez",
+        "Phyllis"
       ],
       "correct": 0
     },
     {
       "id": "ofc-038",
-      "q": "What is one of the good messages?",
+      "q": "Who is the accountant known for chili and slow talk?",
       "choices": [
-        "Be mean",
-        "Finding joy with coworkers",
-        "Quit early",
-        "Ignore friends"
+        "Oscar Martinez",
+        "Angela Martin",
+        "Creed Bratton",
+        "Kevin Malone"
       ],
       "correct": 1
     },
     {
       "id": "ofc-039",
-      "q": "What is one of the famous silly bits?",
+      "q": "Who is the smart accountant who is often the voice of reason?",
       "choices": [
-        "Silence",
-        "Traffic",
-        "Michael's big personality",
-        "Laundry"
+        "Angela Martin",
+        "Stanley Hudson",
+        "Oscar Martinez",
+        "Kevin Malone"
       ],
       "correct": 2
     },
     {
       "id": "ofc-040",
-      "q": "What is one of the best family notes?",
+      "q": "Who is the grumpy salesman who loves pretzel day?",
       "choices": [
-        "Greed",
-        "Fear",
-        "Meanness",
-        "Laughing at everyday work life"
+        "Creed Bratton",
+        "Stanley Hudson",
+        "Phyllis Vance",
+        "Andy Bernard"
       ],
       "correct": 3
     }

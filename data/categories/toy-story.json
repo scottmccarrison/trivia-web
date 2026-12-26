@@ -59,17 +59,6 @@
     },
     {
       "id": "toy-006",
-      "q": "What is Bo Peep's classic toy role?",
-      "choices": [
-        "A rocket",
-        "A shepherdess / porcelain figure",
-        "A car",
-        "A drum"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "toy-007",
       "q": "Who is the scary next-door kid in Toy Story 1?",
       "choices": [
         "Andy",
@@ -80,29 +69,7 @@
       "correct": 2
     },
     {
-      "id": "toy-008",
-      "q": "What is Slinky Dog?",
-      "choices": [
-        "A real dog",
-        "A robot",
-        "A fish",
-        "A slinky spring dog toy"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "toy-009",
-      "q": "What do the toys worry about when kids grow up?",
-      "choices": [
-        "Being replaced or forgotten",
-        "Homework",
-        "Traffic",
-        "Laundry"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "toy-010",
+      "id": "toy-007",
       "q": "What is the name of the human boy in Toy Story?",
       "choices": [
         "Sid",
@@ -113,7 +80,7 @@
       "correct": 1
     },
     {
-      "id": "toy-011",
+      "id": "toy-008",
       "q": "What movie is the Toy Story sequel with a daycare?",
       "choices": [
         "Cars",
@@ -124,7 +91,7 @@
       "correct": 2
     },
     {
-      "id": "toy-012",
+      "id": "toy-009",
       "q": "Who is Jessie?",
       "choices": [
         "A space ranger",
@@ -135,7 +102,7 @@
       "correct": 3
     },
     {
-      "id": "toy-013",
+      "id": "toy-010",
       "q": "What is Bullseye?",
       "choices": [
         "Woody's toy horse",
@@ -146,7 +113,7 @@
       "correct": 0
     },
     {
-      "id": "toy-014",
+      "id": "toy-011",
       "q": "What does Buzz think he is at first?",
       "choices": [
         "A cowboy",
@@ -157,18 +124,7 @@
       "correct": 1
     },
     {
-      "id": "toy-015",
-      "q": "What is one Toy Story theme?",
-      "choices": [
-        "Taxes",
-        "Traffic",
-        "Friendship and loyalty",
-        "Sports rules"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "toy-016",
+      "id": "toy-012",
       "q": "What company in the story sells toys?",
       "choices": [
         "Pizza Planet",
@@ -179,7 +135,7 @@
       "correct": 3
     },
     {
-      "id": "toy-017",
+      "id": "toy-013",
       "q": "What is Pizza Planet?",
       "choices": [
         "A fun arcade restaurant in the films",
@@ -190,7 +146,7 @@
       "correct": 0
     },
     {
-      "id": "toy-018",
+      "id": "toy-014",
       "q": "Who is Lotso?",
       "choices": [
         "A dinosaur",
@@ -201,7 +157,7 @@
       "correct": 1
     },
     {
-      "id": "toy-019",
+      "id": "toy-015",
       "q": "What is Forky made from?",
       "choices": [
         "Gold",
@@ -212,7 +168,7 @@
       "correct": 2
     },
     {
-      "id": "toy-020",
+      "id": "toy-016",
       "q": "What does Forky worry about?",
       "choices": [
         "Flying",
@@ -223,18 +179,7 @@
       "correct": 3
     },
     {
-      "id": "toy-021",
-      "q": "What is one of the best lessons?",
-      "choices": [
-        "Being there for friends",
-        "Being sneaky",
-        "Quitting",
-        "Ignoring others"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "toy-022",
+      "id": "toy-017",
       "q": "What are the aliens in Toy Story like?",
       "choices": [
         "Real aliens",
@@ -245,7 +190,7 @@
       "correct": 1
     },
     {
-      "id": "toy-023",
+      "id": "toy-018",
       "q": "Who says 'You've got a friend in me' is tied to the movies?",
       "choices": [
         "Frozen",
@@ -256,7 +201,7 @@
       "correct": 2
     },
     {
-      "id": "toy-024",
+      "id": "toy-019",
       "q": "What is Buzz Lightyear's wing feature?",
       "choices": [
         "Rocket boots",
@@ -267,18 +212,7 @@
       "correct": 3
     },
     {
-      "id": "toy-025",
-      "q": "What is a great thing about Toy Story for kids?",
-      "choices": [
-        "Imagination and friendship",
-        "Gore",
-        "Homework",
-        "Taxes"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "toy-026",
+      "id": "toy-020",
       "q": "What is the daycare called in Toy Story 3?",
       "choices": [
         "Pine Tree Preschool",
@@ -289,7 +223,7 @@
       "correct": 1
     },
     {
-      "id": "toy-027",
+      "id": "toy-021",
       "q": "Who helps the toys escape in Toy Story 3?",
       "choices": [
         "Only Woody",
@@ -300,18 +234,7 @@
       "correct": 2
     },
     {
-      "id": "toy-028",
-      "q": "What does Woody say about being a toy?",
-      "choices": [
-        "Be mean",
-        "Quit",
-        "Sleep",
-        "Being there for your kid / loyalty"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "toy-029",
+      "id": "toy-022",
       "q": "What is the alien claw cult energy?",
       "choices": [
         "The claw chooses / ooooo",
@@ -322,7 +245,7 @@
       "correct": 0
     },
     {
-      "id": "toy-030",
+      "id": "toy-023",
       "q": "What is Bo Peep's role in Toy Story 4?",
       "choices": [
         "A villain",
@@ -333,7 +256,7 @@
       "correct": 1
     },
     {
-      "id": "toy-031",
+      "id": "toy-024",
       "q": "What is Gabby Gabby's wish?",
       "choices": [
         "To be a boat",
@@ -344,7 +267,7 @@
       "correct": 2
     },
     {
-      "id": "toy-032",
+      "id": "toy-025",
       "q": "What is Duke Caboom?",
       "choices": [
         "A nurse toy",
@@ -355,29 +278,7 @@
       "correct": 3
     },
     {
-      "id": "toy-033",
-      "q": "What is one of the films' big ideas?",
-      "choices": [
-        "Growing up and letting go with love",
-        "Greed",
-        "Fear",
-        "Meanness"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "toy-034",
-      "q": "What is one of the best Buzz lines about going beyond?",
-      "choices": [
-        "To infinity and beyond",
-        "Pivot",
-        "Bazinga",
-        "Ew David"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "toy-035",
+      "id": "toy-026",
       "q": "What does Woody always try to do?",
       "choices": [
         "Quit",
@@ -388,18 +289,7 @@
       "correct": 2
     },
     {
-      "id": "toy-036",
-      "q": "What is one of the best songs?",
-      "choices": [
-        "Let It Go",
-        "How Far I'll Go",
-        "Smelly Cat",
-        "You've Got a Friend in Me"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "toy-037",
+      "id": "toy-027",
       "q": "What is Buzz's Spanish mode fun bit?",
       "choices": [
         "Spanish Buzz mode",
@@ -408,39 +298,6 @@
         "Silent Buzz"
       ],
       "correct": 0
-    },
-    {
-      "id": "toy-038",
-      "q": "What is one of the dump / landfill stakes?",
-      "choices": [
-        "Toys go to space",
-        "Toys almost get thrown away",
-        "Toys go fishing",
-        "Toys go skiing"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "toy-039",
-      "q": "What is one of the sweetest friendships?",
-      "choices": [
-        "Shrek and Donkey",
-        "Po and Tigress",
-        "Woody and Buzz",
-        "Hiccup and Toothless"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "toy-040",
-      "q": "What is one of the great kid messages?",
-      "choices": [
-        "Be mean",
-        "Quit early",
-        "Ignore friends",
-        "Love your toys / imagination"
-      ],
-      "correct": 3
     }
   ]
 }

@@ -18,9 +18,9 @@
       "q": "Who is Will's posh cousin?",
       "choices": [
         "Ashley",
+        "Geoffrey",
         "Carlton Banks",
-        "Hilary",
-        "Geoffrey"
+        "Hilary"
       ],
       "correct": 1
     },
@@ -28,10 +28,10 @@
       "id": "fpb-003",
       "q": "Who is Will's uncle who is a judge?",
       "choices": [
+        "Uncle Phil's twin",
         "Uncle Bob",
-        "Uncle Jim",
         "Uncle Phil",
-        "Uncle Phil's twin"
+        "Uncle Jim"
       ],
       "correct": 2
     },
@@ -62,218 +62,218 @@
       "q": "What is Carlton known for loving?",
       "choices": [
         "Skateboarding",
+        "Hockey",
         "Dancing and preppy style",
-        "Farming",
-        "Hockey"
+        "Farming"
       ],
       "correct": 1
     },
     {
       "id": "fpb-007",
-      "q": "What is one of the show's vibes?",
+      "q": "Who is the household butler figure?",
       "choices": [
-        "Horror",
-        "War",
-        "Family comedy and culture clash",
-        "Cooking"
+        "James",
+        "Jeeves only",
+        "Geoffrey",
+        "Alfred"
       ],
       "correct": 2
     },
     {
       "id": "fpb-008",
-      "q": "Who is the household butler figure?",
+      "q": "Where does Will come from at the start?",
       "choices": [
-        "Jeeves only",
-        "Alfred",
-        "James",
-        "Geoffrey"
+        "New York",
+        "Texas",
+        "Florida",
+        "West Philadelphia"
       ],
       "correct": 3
     },
     {
       "id": "fpb-009",
-      "q": "Where does Will come from at the start?",
+      "q": "Who are Ashley and Hilary?",
       "choices": [
-        "West Philadelphia",
-        "New York",
-        "Texas",
-        "Florida"
+        "The Banks kids / family",
+        "Teachers",
+        "Bosses",
+        "Coaches"
       ],
       "correct": 0
     },
     {
       "id": "fpb-010",
-      "q": "Who are Ashley and Hilary?",
+      "q": "What does Will often use in tough times?",
       "choices": [
-        "Teachers",
-        "The Banks kids / family",
-        "Bosses",
-        "Coaches"
+        "Quit",
+        "Cheating",
+        "Humor and heart",
+        "Hide"
       ],
       "correct": 1
     },
     {
       "id": "fpb-011",
-      "q": "What is a famous intro style?",
+      "q": "What kind of show is it?",
       "choices": [
-        "Silent",
-        "News",
-        "Rapping and comedic intro fun",
-        "Sports"
+        "Family sitcom",
+        "Documentary",
+        "Horror",
+        "Cooking"
       ],
       "correct": 2
     },
     {
       "id": "fpb-012",
-      "q": "What does Will often use in tough times?",
+      "q": "What does Will learn living with the Banks?",
       "choices": [
-        "Quit",
-        "Hide",
-        "Cheating",
-        "Humor and heart"
+        "To cheat",
+        "Responsibility and family love",
+        "To quit",
+        "To hide"
       ],
       "correct": 3
     },
     {
       "id": "fpb-013",
-      "q": "What is one theme?",
+      "q": "Where does the family live?",
       "choices": [
-        "Family and growing up",
-        "Space",
-        "Traffic",
-        "Laundry"
+        "A boat",
+        "A farm",
+        "A tent",
+        "A mansion in Bel-Air"
       ],
       "correct": 0
     },
     {
       "id": "fpb-014",
-      "q": "What does Uncle Phil show?",
+      "q": "What is Geoffrey's dry skill?",
       "choices": [
-        "Greed",
-        "Love, guidance, and authority",
-        "Fear",
-        "Silence"
+        "Farming",
+        "Flying",
+        "Boxing",
+        "Witty remarks and butlering"
       ],
       "correct": 1
     },
     {
       "id": "fpb-015",
-      "q": "What is Carlton's famous dance vibe?",
-      "choices": [
-        "Ballet only",
-        "Tap only",
-        "A joyful Carlton dance",
-        "Silent dance"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "fpb-016",
-      "q": "What kind of show is it?",
-      "choices": [
-        "Documentary",
-        "Horror",
-        "Cooking",
-        "Family sitcom"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "fpb-017",
-      "q": "What is one reason it remains loved?",
-      "choices": [
-        "Heart and funny family energy",
-        "Gore",
-        "Silence",
-        "Taxes"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "fpb-018",
-      "q": "What does Will learn living with the Banks?",
-      "choices": [
-        "To quit",
-        "Responsibility and family love",
-        "To hide",
-        "To cheat"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "fpb-019",
-      "q": "What is one fun catchphrase energy?",
-      "choices": [
-        "Silence",
-        "Boredom",
-        "Fresh, funny comebacks",
-        "Laundry"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "fpb-020",
-      "q": "Where does the family live?",
-      "choices": [
-        "A farm",
-        "A boat",
-        "A tent",
-        "A mansion in Bel-Air"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "fpb-021",
-      "q": "What is Geoffrey's dry skill?",
-      "choices": [
-        "Witty remarks and butlering",
-        "Boxing",
-        "Farming",
-        "Flying"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "fpb-022",
-      "q": "Would this work for family trivia?",
-      "choices": [
-        "No, too scary",
-        "Yes, setup and characters",
-        "No, silent",
-        "No, war"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "fpb-023",
       "q": "What is one of Will's big journeys?",
       "choices": [
+        "From Philly kid to family life in Bel-Air",
         "Space only",
         "Cooking only",
-        "From Philly kid to family life in Bel-Air",
         "Taxes only"
       ],
       "correct": 2
     },
     {
-      "id": "fpb-024",
-      "q": "What does the show mix?",
+      "id": "fpb-016",
+      "q": "Who is the friend-rival cousin who loves Tom Jones style vibes?",
       "choices": [
-        "Horror and gore",
-        "Silence",
-        "Traffic",
-        "Comedy and sincere family moments"
+        "Ashley",
+        "Carlton",
+        "Geoffrey",
+        "Nicky"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fpb-017",
+      "q": "What is Will's full name on the show?",
+      "choices": [
+        "Will West",
+        "William Banks",
+        "Will Fresh",
+        "Will Smith (character Will)"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fpb-018",
+      "q": "Where does Will move from?",
+      "choices": [
+        "Brooklyn",
+        "Baltimore",
+        "Chicago",
+        "West Philadelphia"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fpb-019",
+      "q": "Where does Will move to?",
+      "choices": [
+        "Bel Air, California",
+        "Manhattan",
+        "Atlanta",
+        "Miami"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fpb-020",
+      "q": "Who is Will's rich uncle?",
+      "choices": [
+        "Uncle James",
+        "Philip Banks",
+        "Carlton Banks",
+        "Uncle Phil only"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fpb-021",
+      "q": "What is Carlton's famous dance?",
+      "choices": [
+        "The Bel Air Bounce",
+        "The Fresh Dance",
+        "The Carlton is the dance",
+        "The Carlton"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fpb-022",
+      "q": "Who is Will's cousin who loves preppy style?",
+      "choices": [
+        "Ashley Banks",
+        "Nicki",
+        "Hilary Banks",
+        "Carlton Banks"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fpb-023",
+      "q": "Who is the family's butler?",
+      "choices": [
+        "Geoffrey",
+        "Jeeves",
+        "Alfred",
+        "Parker"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fpb-024",
+      "q": "What is the name of the family's last name?",
+      "choices": [
+        "Watson",
+        "Banks",
+        "Smith",
+        "Hill"
       ],
       "correct": 3
     },
     {
       "id": "fpb-025",
-      "q": "Who is the friend-rival cousin who loves Tom Jones style vibes?",
+      "q": "What is the Banks family's address style?",
       "choices": [
-        "Carlton",
-        "Geoffrey",
-        "Nicky",
-        "Ashley"
+        "A mansion in Bel Air",
+        "A farm",
+        "An apartment in Philly",
+        "A beach house"
       ],
       "correct": 0
     }

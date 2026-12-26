@@ -4,441 +4,441 @@
   "questions": [
     {
       "id": "blu-001",
-      "q": "What kind of animal is Bluey?",
+      "q": "What kind of dog is Bluey?",
       "choices": [
-        "A Blue Heeler dog",
-        "A cat",
-        "A horse",
-        "A kangaroo"
+        "A Blue Heeler (Australian Cattle Dog)",
+        "A Golden Retriever",
+        "A Dalmatian",
+        "A Beagle"
       ],
       "correct": 0
     },
     {
       "id": "blu-002",
-      "q": "What country is Bluey from?",
+      "q": "What is Bluey's younger sister's name?",
       "choices": [
-        "Canada",
-        "Australia",
-        "Ireland",
-        "Japan"
+        "Muffin",
+        "Coco",
+        "Chloe",
+        "Bingo"
       ],
       "correct": 1
     },
     {
       "id": "blu-003",
-      "q": "Who is Bluey's younger sister?",
+      "q": "What is Bluey and Bingo's mum's name?",
       "choices": [
-        "Muffin",
-        "Coco",
-        "Bingo",
-        "Chloe"
+        "Wendy",
+        "Frisky",
+        "Chilli",
+        "Trixie"
       ],
       "correct": 2
     },
     {
       "id": "blu-004",
-      "q": "What are Bluey and Bingo's mom's name?",
+      "q": "What is Bluey and Bingo's dad's name?",
       "choices": [
+        "Mort",
+        "Bandit",
         "Stripe",
-        "Wendy",
-        "Aunt Trixie",
-        "Chilli"
+        "Rad"
       ],
       "correct": 3
     },
     {
       "id": "blu-005",
-      "q": "What is Bluey and Bingo's dad's name?",
+      "q": "What country is Bluey set in?",
       "choices": [
-        "Bandit",
-        "Bandito",
-        "Bob",
-        "Jack"
+        "Australia",
+        "Canada",
+        "United Kingdom",
+        "New Zealand"
       ],
       "correct": 0
     },
     {
       "id": "blu-006",
-      "q": "What game do the kids often invent at home?",
+      "q": "What city do the Heelers live in?",
       "choices": [
-        "Only video games",
-        "Imaginative pretend games",
-        "Only chores",
-        "Only homework"
+        "Sydney",
+        "Melbourne",
+        "Perth",
+        "Brisbane"
       ],
       "correct": 1
     },
     {
       "id": "blu-007",
-      "q": "What is the show mostly about?",
+      "q": "What breed is Bandit?",
       "choices": [
-        "Car racing",
-        "Space wars",
-        "Family, play, and imagination",
-        "Cooking contests"
+        "A Kelpie",
+        "A Border Collie",
+        "A Blue Heeler",
+        "A Red Heeler"
       ],
       "correct": 2
     },
     {
       "id": "blu-008",
-      "q": "What breed is Bandit often said to be?",
+      "q": "What breed is Chilli?",
       "choices": [
-        "Poodle",
-        "Beagle",
-        "Dalmatian",
-        "Blue Heeler"
+        "A Dalmatian",
+        "A Red Heeler",
+        "A Blue Heeler",
+        "A Poodle"
       ],
       "correct": 3
     },
     {
       "id": "blu-009",
-      "q": "Where do Bluey and Bingo live?",
+      "q": "What is Bandit's job?",
       "choices": [
-        "Brisbane, Australia (their house/home)",
-        "Paris",
-        "New York",
-        "Cairo"
+        "An archaeologist",
+        "A pilot",
+        "A teacher",
+        "A doctor"
       ],
       "correct": 0
     },
     {
       "id": "blu-010",
-      "q": "What do the kids love to do with their parents?",
+      "q": "Where does Chilli work?",
       "choices": [
-        "Work at an office",
-        "Play games together",
-        "Fly planes",
-        "Farm cattle"
+        "A hospital",
+        "A school",
+        "A bakery",
+        "An airport"
       ],
       "correct": 1
     },
     {
       "id": "blu-011",
-      "q": "What is Muffin's personality like?",
+      "q": "Who is Stripe?",
       "choices": [
-        "She is silent",
-        "She is a teacher",
-        "She can be intense / little cousin energy",
-        "She is a robot"
+        "Bluey's teacher",
+        "The neighbor",
+        "Bandit's brother",
+        "Bandit's dad"
       ],
       "correct": 2
     },
     {
       "id": "blu-012",
-      "q": "What is the name of Bluey's school/early learning place often shown?",
+      "q": "Who is Muffin?",
       "choices": [
-        "A university",
-        "A hospital",
-        "A castle",
-        "Kindergarten / school with friends"
+        "Bluey's neighbor",
+        "Bluey's cousin",
+        "Bluey's sister",
+        "Bluey's teacher"
       ],
       "correct": 3
     },
     {
       "id": "blu-013",
-      "q": "What do the Heeler parents do when kids argue?",
+      "q": "Who is Socks?",
       "choices": [
-        "Help them learn and play kindly",
-        "Send them to the moon",
-        "Ignore them",
-        "Move houses daily"
+        "Bluey's toddler cousin",
+        "Bluey's dog",
+        "Bluey's teacher",
+        "Bluey's uncle"
       ],
       "correct": 0
     },
     {
       "id": "blu-014",
-      "q": "What is one of the best things about the show for kids?",
+      "q": "What is the name of the game where they keep a balloon off the ground?",
       "choices": [
-        "Learning tax codes",
-        "Learning feelings and friendship through play",
-        "Learning to drive",
-        "Learning surgery"
+        "Shadowlands",
+        "Featherwand",
+        "Horsey wedding",
+        "Keepy uppy"
       ],
       "correct": 1
     },
     {
       "id": "blu-015",
-      "q": "Who is Stripe?",
+      "q": "What is Bingo's stuffed toy rabbit called?",
       "choices": [
-        "A teacher",
-        "A dog catcher",
-        "Bandit's brother / uncle figure",
-        "A pilot"
+        "Pom Pom",
+        "Chippy",
+        "Floppy",
+        "Bob Bilby"
       ],
       "correct": 2
     },
     {
       "id": "blu-016",
-      "q": "What do Bluey and Bingo often turn ordinary things into?",
+      "q": "What is the name of the class stuffed animal the kids take home?",
       "choices": [
-        "Homework",
-        "Bills",
-        "Taxes",
-        "Toys and adventures"
+        "Mackenzie",
+        "Bob Bilby",
+        "Floppy",
+        "Socks"
       ],
       "correct": 3
     },
     {
       "id": "blu-017",
-      "q": "What sound is famous from the show's music?",
+      "q": "Who is Bluey's teacher at kindy?",
       "choices": [
-        "Playful xylophone/happy theme",
-        "Heavy metal",
-        "Opera",
-        "Silence"
+        "Calypso",
+        "Chilli",
+        "Wendy",
+        "Trixie"
       ],
       "correct": 0
     },
     {
       "id": "blu-018",
-      "q": "What do the kids learn in many episodes?",
+      "q": "What kind of dog is Mackenzie?",
       "choices": [
-        "How to build rockets",
-        "How to be kind, fair, and brave",
-        "How to invest",
-        "How to cook steak"
+        "A Dalmatian",
+        "A Poodle",
+        "A Chow Chow",
+        "A Border Collie"
       ],
       "correct": 1
     },
     {
       "id": "blu-019",
-      "q": "Who is Coco?",
+      "q": "What kind of dog is Chloe?",
       "choices": [
-        "A robot",
-        "A teacher",
-        "A friend of Bluey",
-        "A chef"
+        "A Beagle",
+        "A Border Collie",
+        "A Dalmatian",
+        "A Poodle"
       ],
       "correct": 2
     },
     {
       "id": "blu-020",
-      "q": "What do families watch the show to feel?",
+      "q": "What kind of dog is Coco?",
       "choices": [
-        "Fear",
-        "Gross-out",
-        "Silence",
-        "Warmth and fun"
+        "A Labrador",
+        "A Poodle",
+        "A Dalmatian",
+        "A Blue Heeler"
       ],
       "correct": 3
     },
     {
       "id": "blu-021",
-      "q": "What is Bingo known for?",
+      "q": "What kind of dog is Judo?",
       "choices": [
-        "Being sweet and thoughtful",
-        "Being a car",
-        "Being a storm",
-        "Being a book"
+        "A Chow Chow",
+        "A Poodle",
+        "A Beagle",
+        "A Kelpie"
       ],
       "correct": 0
     },
     {
       "id": "blu-022",
-      "q": "What are some games they play at home?",
+      "q": "What is the name of the episode where Bingo dreams about the solar system?",
       "choices": [
-        "Only chess",
-        "Keepy uppy, hospital, shops (pretend)",
-        "Only cards",
-        "Only knitting"
+        "Baby Race",
+        "Camping",
+        "The Creek",
+        "Sleepytime"
       ],
       "correct": 1
     },
     {
       "id": "blu-023",
-      "q": "What is Bandit's job sometimes hinted at?",
+      "q": "What is Bluey's catchphrase often?",
       "choices": [
-        "Fire plane pilot",
-        "Prince",
-        "Archaeologist (dad work in episodes)",
-        "Racer"
+        "Crikey!",
+        "G'day mate!",
+        "Wackadoo",
+        "Ta-da!"
       ],
       "correct": 2
     },
     {
       "id": "blu-024",
-      "q": "What does Chilli show the kids often?",
+      "q": "Who is Grandpa Mort?",
       "choices": [
-        "How to mow the lawn only",
-        "How to fix TVs",
-        "How to vote",
-        "Love and patience"
+        "The neighbor",
+        "Chilli's dad",
+        "Bandit's dad",
+        "Bluey's brother"
       ],
       "correct": 3
     },
     {
       "id": "blu-025",
-      "q": "Why is Bluey great for family play?",
+      "q": "What is Bandit's dad's name?",
       "choices": [
-        "It inspires real-world play and kindness",
-        "It teaches secrets",
-        "It is scary",
-        "It is homework only"
+        "Bob",
+        "Mort",
+        "Stripe",
+        "Rad"
       ],
       "correct": 0
     },
     {
       "id": "blu-026",
-      "q": "What game involves keeping a balloon in the air?",
+      "q": "What is the name of Bandit's brother who marries Frisky?",
       "choices": [
-        "Hopscotch",
-        "Keepy uppy",
-        "Hide and seek",
-        "Red light"
+        "Stripe",
+        "Bob",
+        "Mort",
+        "Rad"
       ],
       "correct": 1
     },
     {
       "id": "blu-027",
-      "q": "What is one of Bluey's pretend games?",
+      "q": "What is the house style the Heelers live in?",
       "choices": [
-        "Only homework",
-        "Only cooking",
-        "Shops / hospital / horse groomer",
-        "Only laundry"
+        "An apartment",
+        "A cabin",
+        "A Queenslander",
+        "A cottage"
       ],
       "correct": 2
     },
     {
       "id": "blu-028",
-      "q": "What does Bandit love to do with the kids?",
+      "q": "What is the name of the episode about Bluey learning to walk?",
       "choices": [
-        "Sleep",
-        "Work late",
-        "Hide",
-        "Play imaginative games"
+        "Bike",
+        "Baby Race",
+        "Sleepytime",
+        "Handstand"
       ],
       "correct": 3
     },
     {
       "id": "blu-029",
-      "q": "What is Chilli's caring style?",
+      "q": "What game do the girls play where Bingo freezes people with a feather?",
       "choices": [
-        "Patient and loving",
-        "Mean",
-        "Silent",
-        "Scary"
+        "Featherwand",
+        "Keepy uppy",
+        "Shadowlands",
+        "Hotel"
       ],
       "correct": 0
     },
     {
       "id": "blu-030",
-      "q": "What is one of the show's big feels?",
+      "q": "What is the name of the shy friend who is a Beagle?",
       "choices": [
-        "Gore",
-        "Big emotions handled gently",
-        "Fear",
-        "Greed"
+        "Coco",
+        "Chloe",
+        "Judo",
+        "Honey"
       ],
       "correct": 1
     },
     {
       "id": "blu-031",
-      "q": "What is one of the school friend vibes?",
+      "q": "What is the name of the Kelpie friend in the Army episode?",
       "choices": [
-        "Fighting",
-        "Quitting",
-        "Learning to share and take turns",
-        "Hiding"
+        "Lucky",
+        "Winton",
+        "Rusty",
+        "Jack"
       ],
       "correct": 2
     },
     {
       "id": "blu-032",
-      "q": "What is one of the Heeler family traditions?",
+      "q": "What is the name of the Jack Russell who has trouble sitting still?",
       "choices": [
-        "Only chores",
-        "Only silence",
-        "Only traffic",
-        "Family games and adventures"
+        "Snickers",
+        "Jack",
+        "Rusty",
+        "Mackenzie"
       ],
       "correct": 3
     },
     {
       "id": "blu-033",
-      "q": "What is Bingo's gentle heart about?",
+      "q": "Who created Bluey?",
       "choices": [
-        "Kindness and thoughtfulness",
-        "Meanness",
-        "Greed",
-        "Fear"
+        "Joe Brumm",
+        "Joe Murray",
+        "Antony Partos",
+        "Richard Jeffery"
       ],
       "correct": 0
     },
     {
       "id": "blu-034",
-      "q": "What is one of the episode lessons?",
+      "q": "What is the name of the Heelers' neighbor who is often kind?",
       "choices": [
-        "How to cheat",
-        "How to handle disappointment",
-        "How to quit",
-        "How to hide"
+        "Trixie",
+        "Calypso",
+        "Frisky",
+        "Wendy"
       ],
       "correct": 1
     },
     {
       "id": "blu-035",
-      "q": "What is one of the fun Aussie details?",
+      "q": "What is the name of the stuffed toy that is not Floppy?",
       "choices": [
-        "Only snow",
-        "Only desert",
-        "Australian family life",
-        "Only space"
+        "Chippy",
+        "Socks",
+        "Bob Bilby",
+        "Muffin"
       ],
       "correct": 2
     },
     {
       "id": "blu-036",
-      "q": "What is one of the dad jokes energy?",
+      "q": "In the episode \"Camping\", who is the French-Canadian dog Bluey meets?",
       "choices": [
-        "Silence",
-        "Greed",
-        "Fear",
-        "Bandit's playful humor"
+        "Louis",
+        "Jean-Luc",
+        "Pierre",
+        "Jacques"
       ],
       "correct": 3
     },
     {
       "id": "blu-037",
-      "q": "What is one of the best parts for parents?",
+      "q": "What is the name of the episode where the Heelers almost move house?",
       "choices": [
-        "It feels true to real family play",
-        "Gore",
-        "Taxes",
-        "Traffic"
+        "The Sign",
+        "Ghostbasket",
+        "The Dump",
+        "Curry Quest"
       ],
       "correct": 0
     },
     {
       "id": "blu-038",
-      "q": "What is one of the cousin vibes?",
+      "q": "What instrument does Bandit play badly in \"Musical Statues\" / music time at home?",
       "choices": [
-        "Only strangers",
-        "Muffin and Socks energy",
-        "Only bosses",
-        "Only coaches"
+        "A trumpet",
+        "A violin",
+        "A drum kit",
+        "A keyboard / piano games at home"
       ],
       "correct": 1
     },
     {
       "id": "blu-039",
-      "q": "What is one of the show's heart points?",
+      "q": "What is Bluey's full family name?",
       "choices": [
-        "Be mean",
-        "Quit early",
-        "Love and play matter",
-        "Ignore friends"
+        "Bandit",
+        "Bluey-Blue",
+        "Heeler",
+        "Bingo"
       ],
       "correct": 2
     },
     {
       "id": "blu-040",
-      "q": "What is one of the best reasons to watch?",
+      "q": "What network makes Bluey in Australia?",
       "choices": [
-        "Gore",
-        "Silence",
-        "Taxes",
-        "Warmth and giggles"
+        "Nick Jr.",
+        "ABC Kids",
+        "Cartoon Network",
+        "Disney Channel Australia"
       ],
       "correct": 3
     }

@@ -18,9 +18,9 @@
       "q": "Who are the two siblings who travel in time?",
       "choices": [
         "Katniss and Prim",
-        "Jack and Annie",
         "Dipper and Mabel",
-        "Phineas and Ferb"
+        "Phineas and Ferb",
+        "Jack and Annie"
       ],
       "correct": 1
     },
@@ -28,254 +28,342 @@
       "id": "mth-003",
       "q": "What do they find in the woods?",
       "choices": [
-        "A castle",
         "A spaceship",
+        "A mall",
         "A magic tree house",
-        "A mall"
+        "A castle"
       ],
       "correct": 2
     },
     {
       "id": "mth-004",
-      "q": "What is one theme?",
+      "q": "What does Jack often do?",
       "choices": [
-        "War",
-        "Taxes",
-        "Silence",
-        "Adventure and learning history / science"
+        "Race",
+        "Read and take notes",
+        "Fight",
+        "Cook"
       ],
       "correct": 3
     },
     {
       "id": "mth-005",
-      "q": "What does Jack often do?",
+      "q": "What does Annie often do?",
       "choices": [
-        "Read and take notes",
-        "Fight",
-        "Cook",
-        "Race"
+        "Jump into action with heart",
+        "Sleep",
+        "Quit",
+        "Hide"
       ],
       "correct": 0
     },
     {
       "id": "mth-006",
-      "q": "What does Annie often do?",
+      "q": "Who is Morgan le Fay sometimes involved?",
       "choices": [
-        "Sleep",
-        "Jump into action with heart",
-        "Quit",
-        "Hide"
+        "A coach",
+        "A pilot",
+        "A chef",
+        "A magical helper / librarian figure"
       ],
       "correct": 1
     },
     {
       "id": "mth-007",
-      "q": "Would this work for family trivia?",
+      "q": "What is the tree house filled with?",
       "choices": [
-        "No, too adult",
-        "No, silent",
-        "Yes, perfect for younger kids",
-        "No, war"
+        "Tools",
+        "Books",
+        "Toys only",
+        "Food"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "mth-008",
-      "q": "What is one of the trips?",
+      "q": "Who sends them on missions?",
       "choices": [
-        "Only soccer",
-        "Only laundry",
-        "Only traffic",
-        "Dinosaurs / knights / space / history places"
+        "Morgan le Fay",
+        "Merlin only",
+        "A wizard named Tom",
+        "The Queen"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "mth-009",
-      "q": "Who is Morgan le Fay sometimes involved?",
+      "q": "What is Jack known for?",
       "choices": [
-        "A magical helper / librarian figure",
-        "A coach",
-        "A pilot",
-        "A chef"
+        "Sports",
+        "Cooking",
+        "Sleeping",
+        "Reading and taking notes"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "mth-010",
-      "q": "What is one reason kids love the series?",
+      "q": "What is Annie known for?",
       "choices": [
-        "Gore",
-        "Time travel field trips",
-        "Silence",
-        "Homework"
+        "Being mean",
+        "Being a coach",
+        "Being brave and loving animals",
+        "Being shy"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "mth-011",
-      "q": "What is one good message?",
+      "q": "What do they use to travel?",
       "choices": [
-        "Be mean",
-        "Quit early",
-        "Reading can take you anywhere",
-        "Ignore friends"
+        "A boat",
+        "The magic tree house books / wish for a place and time",
+        "A train",
+        "A car"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "mth-012",
-      "q": "What is one of the fun details?",
+      "q": "What is the name of the first book?",
       "choices": [
-        "They never learn",
-        "They sleep always",
-        "They farm",
-        "They research before they jump in"
+        "Dinosaurs Before Dark",
+        "The Knight at Dawn",
+        "Mummies in the Morning",
+        "Pirates Past Noon"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "mth-013",
-      "q": "Would early readers enjoy this?",
+      "q": "What is the name of the dinosaur book?",
       "choices": [
-        "Yes, great chapter book series",
-        "No",
-        "Only adults",
-        "Only silence"
+        "Dinosaur Dan",
+        "The Dino House",
+        "Before Dark Dinos",
+        "Dinosaurs Before Dark"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "mth-014",
-      "q": "What is one of the first adventures often?",
+      "q": "What is the name of the castle / knight book?",
       "choices": [
-        "Only cooking",
-        "Dinosaurs / knights or similar quests",
-        "Only socks",
-        "Only shoes"
+        "Castle Quest",
+        "The Knight House",
+        "The Knight at Dawn",
+        "Knight School"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "mth-015",
-      "q": "What do they bring from trips?",
+      "q": "What is the name of the Egypt / mummy book?",
       "choices": [
-        "Only guns",
-        "Only cars",
-        "Knowledge / sometimes a little keepsake energy",
-        "Only cakes"
+        "The Pyramid",
+        "Mummies in the Morning",
+        "Mummy Magic",
+        "Egypt House"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "mth-016",
-      "q": "What is one of the best parts?",
+      "q": "What is the name of the pirate book?",
       "choices": [
-        "Gore",
-        "Fear",
-        "Greed",
-        "History and imagination mixed"
+        "Pirates Past Noon",
+        "Pirate Party",
+        "The Pirate House",
+        "Captain Jack"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "mth-017",
-      "q": "What is the tree house filled with?",
+      "q": "What is the name of the dog they sometimes help?",
       "choices": [
-        "Books",
-        "Toys only",
-        "Food",
-        "Tools"
+        "Rin Tin",
+        "Spot",
+        "Blue",
+        "Teddy / a little dog"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "mth-018",
-      "q": "What is one of the travel ideas?",
+      "q": "What is the name of the moon / space book?",
       "choices": [
-        "They walk",
-        "They wish to go somewhere and go",
-        "They drive",
-        "They swim"
+        "The Rocket",
+        "Midnight on the Moon",
+        "Moon Walk",
+        "Space Tree"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "mth-019",
-      "q": "Would this be good for family trivia?",
+      "q": "What is the name of the ninja / Japan book?",
       "choices": [
-        "No",
-        "Only silence",
-        "Yes",
-        "Only war"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "mth-020",
-      "q": "What is one of the sibling dynamics?",
-      "choices": [
-        "They are identical",
-        "They are rivals only",
-        "They are silent",
-        "Jack is careful, Annie is bold"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "mth-021",
-      "q": "What is one of the fun facts style?",
-      "choices": [
-        "Little history/science bits in stories",
-        "Only taxes",
-        "Only traffic",
-        "Only laundry"
+        "Ninja of the Twilight",
+        "Samurai House",
+        "Tokyo Tree",
+        "Ninja Noon"
       ],
       "correct": 0
     },
     {
-      "id": "mth-022",
-      "q": "What is one reason teachers love it?",
+      "id": "mth-020",
+      "q": "What is the name of the dog magic later books?",
       "choices": [
-        "Gore",
-        "Kids excited about reading",
-        "Silence",
-        "Homework"
+        "Jack and Annie Only",
+        "The Morgan Books",
+        "The Queen Books",
+        "Magic Tree House Merlin Missions"
       ],
       "correct": 1
     },
     {
-      "id": "mth-023",
-      "q": "What is one of the magic rules?",
+      "id": "mth-021",
+      "q": "What is the name of the later series with harder missions?",
       "choices": [
-        "A map only",
-        "A coin only",
-        "A book points the way",
-        "A shoe only"
+        "Magic Missions",
+        "Power Missions",
+        "Merlin Missions",
+        "Super Missions"
       ],
       "correct": 2
     },
     {
-      "id": "mth-024",
-      "q": "What is one of the series' strengths?",
+      "id": "mth-022",
+      "q": "What does the tree house look like?",
       "choices": [
-        "Horror",
-        "War",
-        "Silence",
-        "Gentle adventure for kids"
+        "A cave",
+        "A tree house with books inside",
+        "A spaceship",
+        "A castle"
       ],
       "correct": 3
     },
     {
-      "id": "mth-025",
-      "q": "What is one of the best takeaways?",
+      "id": "mth-023",
+      "q": "What is the name of the bookmark / gold medal style?",
       "choices": [
-        "Curiosity is a superpower",
-        "Be mean",
-        "Quit early",
-        "Ignore friends"
+        "They earn medals / find special things",
+        "Money",
+        "Candy",
+        "Toys"
       ],
       "correct": 0
+    },
+    {
+      "id": "mth-024",
+      "q": "What is the name of the famous nonfiction companion series?",
+      "choices": [
+        "Magic Guides",
+        "Jack's Notes",
+        "Fact Trackers",
+        "True Books"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mth-025",
+      "q": "What is the name of Jack's notebook habit?",
+      "choices": [
+        "He sleeps",
+        "He takes notes in a notebook",
+        "He paints",
+        "He sings"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mth-026",
+      "q": "What is the name of Annie's animal habit?",
+      "choices": [
+        "She loves animals / talks to them",
+        "She hates animals",
+        "She only eats",
+        "She only sleeps"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mth-027",
+      "q": "What is the name of the first mission giver?",
+      "choices": [
+        "Merlin",
+        "Jack's dad",
+        "Morgan le Fay",
+        "King Arthur"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mth-028",
+      "q": "What is the name of the famous dog who is a little dog?",
+      "choices": [
+        "Max",
+        "Teddy",
+        "Pal",
+        "Buster"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mth-029",
+      "q": "What is the name of the tree house's magic rule?",
+      "choices": [
+        "Point to a picture and wish",
+        "Snap fingers",
+        "Say a spell",
+        "Ring a bell"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mth-030",
+      "q": "What is the name of the Christmas / holiday book?",
+      "choices": [
+        "Holiday Magic",
+        "Snow Day",
+        "Winter Tree",
+        "Christmas in Camelot"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mth-031",
+      "q": "What is the name of the volcano / Pompeii book?",
+      "choices": [
+        "Fire Mountain",
+        "Ash House",
+        "Vacation Under the Volcano",
+        "Volcano Day"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mth-032",
+      "q": "What is the name of the Titanic book?",
+      "choices": [
+        "Iceberg Ahead",
+        "Tonight on the Titanic",
+        "Ship of Dreams",
+        "The Big Ship"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mth-033",
+      "q": "What is the name of the dragon / China book?",
+      "choices": [
+        "China Tree",
+        "The Dragon House",
+        "Day of the Dragon King",
+        "Dragon Day"
+      ],
+      "correct": 2
     }
   ]
 }

@@ -191,17 +191,6 @@
     },
     {
       "id": "tec-018",
-      "q": "What is a common open-source operating system kernel?",
-      "choices": [
-        "DOS",
-        "macOS",
-        "Linux",
-        "Windows NT"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "tec-019",
       "q": "What type of memory is volatile and used for temporary data?",
       "choices": [
         "RAM",
@@ -212,7 +201,7 @@
       "correct": 0
     },
     {
-      "id": "tec-020",
+      "id": "tec-019",
       "q": "What does AI stand for in technology?",
       "choices": [
         "Automated Interface",
@@ -223,7 +212,7 @@
       "correct": 3
     },
     {
-      "id": "tec-021",
+      "id": "tec-020",
       "q": "What device converts digital data into electrical signals for transmission?",
       "choices": [
         "Repeater",
@@ -234,18 +223,7 @@
       "correct": 3
     },
     {
-      "id": "tec-022",
-      "q": "What is a common file extension for JavaScript files?",
-      "choices": [
-        ".html",
-        ".js",
-        ".python",
-        ".java"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "tec-023",
+      "id": "tec-021",
       "q": "What company created the Android mobile operating system?",
       "choices": [
         "Apple",
@@ -256,7 +234,7 @@
       "correct": 1
     },
     {
-      "id": "tec-024",
+      "id": "tec-022",
       "q": "Which of these was the name of a bug found in April 2014 in the publicly available OpenSSL cryptography library?",
       "choices": [
         "Shellshock",
@@ -267,7 +245,7 @@
       "correct": 1
     },
     {
-      "id": "tec-025",
+      "id": "tec-023",
       "q": "Which of these is not a layer in the OSI model for data communications?",
       "choices": [
         "Connection Layer",
@@ -278,7 +256,7 @@
       "correct": 0
     },
     {
-      "id": "tec-026",
+      "id": "tec-024",
       "q": "The Harvard architecture for micro-controllers added which additional bus?",
       "choices": [
         "Instruction",
@@ -289,7 +267,7 @@
       "correct": 0
     },
     {
-      "id": "tec-027",
+      "id": "tec-025",
       "q": "What does the term USB stand for?",
       "choices": [
         "Universal Simtex Blot",
@@ -300,7 +278,7 @@
       "correct": 2
     },
     {
-      "id": "tec-028",
+      "id": "tec-026",
       "q": "Nvidia's headquarters are based in which Silicon Valley city?",
       "choices": [
         "Palo Alto",
@@ -311,7 +289,7 @@
       "correct": 1
     },
     {
-      "id": "tec-029",
+      "id": "tec-027",
       "q": "Australia, Japan, and Southeast Asia are in which ITU Region?",
       "choices": [
         "Region 1",
@@ -322,7 +300,7 @@
       "correct": 1
     },
     {
-      "id": "tec-030",
+      "id": "tec-028",
       "q": "Lenovo acquired IBM's personal computer division, including the ThinkPad line of laptops and tablets, in what year?",
       "choices": [
         "2005",
@@ -333,7 +311,7 @@
       "correct": 0
     },
     {
-      "id": "tec-031",
+      "id": "tec-029",
       "q": "Linus Torvalds created which of these?",
       "choices": [
         "Linux",
@@ -344,7 +322,7 @@
       "correct": 0
     },
     {
-      "id": "tec-032",
+      "id": "tec-030",
       "q": "What is the name of the process that sends one qubit of information using two bits of classical information?",
       "choices": [
         "Quantum Teleportation",
@@ -355,7 +333,7 @@
       "correct": 0
     },
     {
-      "id": "tec-033",
+      "id": "tec-031",
       "q": "The C programming language was created by this American computer scientist.",
       "choices": [
         "Tim Berners Lee",
@@ -366,7 +344,7 @@
       "correct": 3
     },
     {
-      "id": "tec-034",
+      "id": "tec-032",
       "q": "Who is the founder of Palantir?",
       "choices": [
         "Peter Thiel",
@@ -377,7 +355,7 @@
       "correct": 0
     },
     {
-      "id": "tec-035",
+      "id": "tec-033",
       "q": ".rs is the top-level domain for what country?",
       "choices": [
         "Romania",
@@ -388,7 +366,7 @@
       "correct": 2
     },
     {
-      "id": "tec-036",
+      "id": "tec-034",
       "q": "In web design, what does CSS stand for?",
       "choices": [
         "Counter Strike: Source",
@@ -399,7 +377,7 @@
       "correct": 1
     },
     {
-      "id": "tec-037",
+      "id": "tec-035",
       "q": "In HTML, which non-standard tag used to be be used to make elements scroll across the viewport?",
       "choices": [
         "<scroll></scroll>",
@@ -410,7 +388,7 @@
       "correct": 2
     },
     {
-      "id": "tec-038",
+      "id": "tec-036",
       "q": "The computer OEM manufacturer Clevo, known for its Sager notebook line, is based in which country?",
       "choices": [
         "United States",
@@ -421,7 +399,7 @@
       "correct": 1
     },
     {
-      "id": "tec-039",
+      "id": "tec-037",
       "q": "What is the main CPU is the Sega Mega Drive / Sega Genesis?",
       "choices": [
         "Zilog Z80",
@@ -432,7 +410,7 @@
       "correct": 3
     },
     {
-      "id": "tec-040",
+      "id": "tec-038",
       "q": "The Windows OS was delevoped by which company?",
       "choices": [
         "Apple",

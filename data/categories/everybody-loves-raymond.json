@@ -18,9 +18,9 @@
       "q": "Who is Ray's wife?",
       "choices": [
         "Marie Barone",
-        "Debra Barone",
         "Amy",
-        "Patricia"
+        "Patricia",
+        "Debra Barone"
       ],
       "correct": 1
     },
@@ -28,10 +28,10 @@
       "id": "elr-003",
       "q": "Who is Ray's overbearing mother?",
       "choices": [
-        "Debra",
         "Amy",
+        "Linda",
         "Marie Barone",
-        "Linda"
+        "Debra"
       ],
       "correct": 2
     },
@@ -62,9 +62,9 @@
       "q": "What town is the show set in?",
       "choices": [
         "Scranton",
-        "Long Island, New York",
         "Chicago",
-        "Boston"
+        "Boston",
+        "Long Island, New York"
       ],
       "correct": 1
     },
@@ -72,10 +72,10 @@
       "id": "elr-007",
       "q": "What is Ray's job?",
       "choices": [
-        "Doctor",
         "Pilot",
+        "Baker",
         "Sports writer",
-        "Baker"
+        "Doctor"
       ],
       "correct": 2
     },
@@ -92,83 +92,39 @@
     },
     {
       "id": "elr-009",
-      "q": "What is Marie known for?",
+      "q": "What does Debra often deal with?",
       "choices": [
-        "Critiquing cooking / meddling with love",
-        "Silence",
-        "Farming",
-        "Flying"
+        "Busy family life and Marie's opinions",
+        "Alien invasions",
+        "Car races",
+        "Farming"
       ],
       "correct": 0
     },
     {
       "id": "elr-010",
-      "q": "What is Frank known for?",
+      "q": "Where do the parents live?",
       "choices": [
-        "Singing",
-        "Blunt dad jokes / lazy chair vibes",
-        "Dancing",
-        "Surgery"
+        "In a castle",
+        "In a boat",
+        "In space",
+        "Across the street"
       ],
       "correct": 1
     },
     {
       "id": "elr-011",
-      "q": "What is one theme?",
+      "q": "What is Ray's sport focus often?",
       "choices": [
-        "Space",
-        "War",
-        "Family boundaries and in-law love",
-        "Taxes"
+        "Tennis only",
+        "Chess",
+        "Sports writing about baseball / teams",
+        "Hockey only"
       ],
       "correct": 2
     },
     {
       "id": "elr-012",
-      "q": "What does Debra often deal with?",
-      "choices": [
-        "Alien invasions",
-        "Car races",
-        "Farming",
-        "Busy family life and Marie's opinions"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "elr-013",
-      "q": "What is one reason people love the show?",
-      "choices": [
-        "Relatable family comedy",
-        "Gore",
-        "Horror",
-        "Silence"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "elr-014",
-      "q": "Where do the parents live?",
-      "choices": [
-        "In a castle",
-        "Across the street",
-        "In a boat",
-        "In space"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "elr-015",
-      "q": "What is Ray's sport focus often?",
-      "choices": [
-        "Hockey only",
-        "Tennis only",
-        "Sports writing about baseball / teams",
-        "Chess"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "elr-016",
       "q": "What is Robert's insecurity often about?",
       "choices": [
         "Cooking",
@@ -179,7 +135,7 @@
       "correct": 3
     },
     {
-      "id": "elr-017",
+      "id": "elr-013",
       "q": "What is a classic episode idea?",
       "choices": [
         "In-law dinner / family argument / ball game",
@@ -190,29 +146,29 @@
       "correct": 0
     },
     {
-      "id": "elr-018",
+      "id": "elr-014",
       "q": "What is Marie's cooking reputation?",
       "choices": [
         "She hates cooking",
-        "She believes her cooking is perfect",
         "She only eats out",
-        "She is a chef star"
+        "She is a chef star",
+        "She believes her cooking is perfect"
       ],
       "correct": 1
     },
     {
-      "id": "elr-019",
+      "id": "elr-015",
       "q": "What is Frank's chair?",
       "choices": [
-        "A horse",
         "A boat",
+        "A tractor",
         "His favorite easy chair",
-        "A tractor"
+        "A horse"
       ],
       "correct": 2
     },
     {
-      "id": "elr-020",
+      "id": "elr-016",
       "q": "What does Ray learn often?",
       "choices": [
         "To quit",
@@ -223,57 +179,101 @@
       "correct": 3
     },
     {
-      "id": "elr-021",
-      "q": "What is one of the show's strengths?",
+      "id": "elr-017",
+      "q": "Who plays Ray Barone?",
       "choices": [
-        "Sibling and parent comedy",
-        "Gore",
-        "War",
-        "Silence"
+        "Peter Boyle",
+        "Brad Garrett",
+        "Ray Romano",
+        "Patricia Heaton"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "elr-018",
+      "q": "Who is Ray's lazy brother?",
+      "choices": [
+        "Michael",
+        "Peter",
+        "Robert Barone",
+        "Frank Barone"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "elr-019",
+      "q": "Who is Ray's grumpy father?",
+      "choices": [
+        "Hank",
+        "Robert Barone",
+        "Frank Barone",
+        "Ray Romano"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "elr-020",
+      "q": "What is the family's last name?",
+      "choices": [
+        "Romano",
+        "Heaton",
+        "Garrett",
+        "Barone"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "elr-021",
+      "q": "Where do Ray and Debra live?",
+      "choices": [
+        "In a city high-rise",
+        "In another state",
+        "Across the street from his parents",
+        "On a farm"
       ],
       "correct": 0
     },
     {
       "id": "elr-022",
-      "q": "Who is Amy?",
+      "q": "What sport does Ray cover as a writer?",
       "choices": [
-        "A coach",
-        "Robert's wife / Marie's preferred daughter-in-law energy",
-        "A pilot",
-        "A chef"
+        "Basketball only",
+        "Football only",
+        "Sports / golf often",
+        "Baseball only"
       ],
       "correct": 1
     },
     {
       "id": "elr-023",
-      "q": "Would clean questions work for family trivia?",
+      "q": "Who plays Robert?",
       "choices": [
-        "No, too adult",
-        "No, silent",
-        "Yes",
-        "No, gore"
+        "Phil Rosenthal",
+        "Ray Romano",
+        "Brad Garrett",
+        "Peter Boyle"
       ],
       "correct": 2
     },
     {
       "id": "elr-024",
-      "q": "What is the show's vibe?",
+      "q": "What is Ray's brother's first name?",
       "choices": [
-        "Horror",
-        "Space",
-        "Cooking",
-        "Warm family sitcom"
+        "Frank",
+        "Peter",
+        "Michael",
+        "Robert"
       ],
       "correct": 3
     },
     {
       "id": "elr-025",
-      "q": "What is one funny family theme?",
+      "q": "What is Frank Barone's personality?",
       "choices": [
-        "Loving people even when they drive you nuts",
-        "Ignoring family",
-        "Quitting",
-        "Greed"
+        "Grumpy but loving dad",
+        "Cheerful",
+        "Shy",
+        "Strict teacher"
       ],
       "correct": 0
     }

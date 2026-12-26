@@ -70,17 +70,6 @@
     },
     {
       "id": "pxr-007",
-      "q": "What is the famous Dory line about memory?",
-      "choices": [
-        "Remember everything",
-        "Sleep more",
-        "Just keep swimming",
-        "Run fast"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "pxr-008",
       "q": "In Monsters, Inc., what city is powered by screams (then laughs)?",
       "choices": [
         "Zootopia",
@@ -91,7 +80,7 @@
       "correct": 3
     },
     {
-      "id": "pxr-009",
+      "id": "pxr-008",
       "q": "Who is the big blue monster in Monsters, Inc.?",
       "choices": [
         "Sully / James P. Sullivan",
@@ -102,7 +91,7 @@
       "correct": 0
     },
     {
-      "id": "pxr-010",
+      "id": "pxr-009",
       "q": "What is Mike Wazowski mostly?",
       "choices": [
         "A train",
@@ -113,7 +102,7 @@
       "correct": 1
     },
     {
-      "id": "pxr-011",
+      "id": "pxr-010",
       "q": "In Up, what floats the house?",
       "choices": [
         "Kites",
@@ -124,7 +113,7 @@
       "correct": 2
     },
     {
-      "id": "pxr-012",
+      "id": "pxr-011",
       "q": "What is the old man's name in Up?",
       "choices": [
         "Charles Muntz",
@@ -135,7 +124,7 @@
       "correct": 3
     },
     {
-      "id": "pxr-013",
+      "id": "pxr-012",
       "q": "What kind of dog is Dug in Up?",
       "choices": [
         "A talking dog (collar translates)",
@@ -146,7 +135,7 @@
       "correct": 0
     },
     {
-      "id": "pxr-014",
+      "id": "pxr-013",
       "q": "In The Incredibles, what is the family name?",
       "choices": [
         "Incredibile",
@@ -157,7 +146,7 @@
       "correct": 1
     },
     {
-      "id": "pxr-015",
+      "id": "pxr-014",
       "q": "What is Dash's super speed power?",
       "choices": [
         "Flying",
@@ -168,7 +157,7 @@
       "correct": 2
     },
     {
-      "id": "pxr-016",
+      "id": "pxr-015",
       "q": "In Ratatouille, what does the rat want to be?",
       "choices": [
         "A dancer",
@@ -179,7 +168,7 @@
       "correct": 3
     },
     {
-      "id": "pxr-017",
+      "id": "pxr-016",
       "q": "What city is Ratatouille set in?",
       "choices": [
         "Paris",
@@ -190,18 +179,18 @@
       "correct": 0
     },
     {
-      "id": "pxr-018",
+      "id": "pxr-017",
       "q": "In Coco, what is the Land of the Dead connected to?",
       "choices": [
         "Halloween candy",
-        "Día de los Muertos / family memories",
+        "D\u00eda de los Muertos / family memories",
         "Valentines",
         "Birthdays only"
       ],
       "correct": 1
     },
     {
-      "id": "pxr-019",
+      "id": "pxr-018",
       "q": "What instrument does Miguel want to play in Coco?",
       "choices": [
         "Piano",
@@ -212,7 +201,7 @@
       "correct": 2
     },
     {
-      "id": "pxr-020",
+      "id": "pxr-019",
       "q": "What is the name of the family remembering in Coco?",
       "choices": [
         "The Smiths",
@@ -223,18 +212,7 @@
       "correct": 3
     },
     {
-      "id": "pxr-021",
-      "q": "In Inside Out, which emotion is yellow and joyful?",
-      "choices": [
-        "Joy",
-        "Sadness",
-        "Anger",
-        "Fear"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pxr-022",
+      "id": "pxr-020",
       "q": "What emotion is blue and quiet in Inside Out?",
       "choices": [
         "Anger",
@@ -245,7 +223,7 @@
       "correct": 1
     },
     {
-      "id": "pxr-023",
+      "id": "pxr-021",
       "q": "What car is Lightning McQueen?",
       "choices": [
         "A bus",
@@ -256,7 +234,7 @@
       "correct": 2
     },
     {
-      "id": "pxr-024",
+      "id": "pxr-022",
       "q": "What town does McQueen get stuck in in Cars?",
       "choices": [
         "Motor City",
@@ -267,18 +245,7 @@
       "correct": 3
     },
     {
-      "id": "pxr-025",
-      "q": "What is one common Pixar theme?",
-      "choices": [
-        "Growing up and caring for family/friends",
-        "Stock tips",
-        "Cooking only",
-        "Sports rules"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pxr-031",
+      "id": "pxr-023",
       "q": "In Up, what is the adventure club badge system?",
       "choices": [
         "Space badges",
@@ -289,7 +256,7 @@
       "correct": 2
     },
     {
-      "id": "pxr-032",
+      "id": "pxr-024",
       "q": "In Soul, what does Joe love most?",
       "choices": [
         "Soccer",
@@ -300,7 +267,7 @@
       "correct": 3
     },
     {
-      "id": "pxr-033",
+      "id": "pxr-025",
       "q": "In Soul, what is 22's journey about?",
       "choices": [
         "Finding a reason to live on Earth",
@@ -311,7 +278,7 @@
       "correct": 0
     },
     {
-      "id": "pxr-034",
+      "id": "pxr-026",
       "q": "In Turning Red, what does Mei turn into?",
       "choices": [
         "A wolf",
@@ -322,7 +289,7 @@
       "correct": 1
     },
     {
-      "id": "pxr-035",
+      "id": "pxr-027",
       "q": "In Luca, what do the boys discover on land?",
       "choices": [
         "They are robots",
@@ -333,18 +300,7 @@
       "correct": 2
     },
     {
-      "id": "pxr-036",
-      "q": "In Onward, what are the brothers trying to bring back?",
-      "choices": [
-        "A dog",
-        "A car",
-        "A cake",
-        "Their father (for a day)"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "pxr-037",
+      "id": "pxr-028",
       "q": "In Inside Out 2, which new emotion is often red/anxiety?",
       "choices": [
         "Anxiety",
@@ -355,7 +311,7 @@
       "correct": 0
     },
     {
-      "id": "pxr-038",
+      "id": "pxr-029",
       "q": "In Monsters University, what school do they attend?",
       "choices": [
         "Hogwarts",
@@ -366,29 +322,7 @@
       "correct": 1
     },
     {
-      "id": "pxr-039",
-      "q": "What is one of Pixar's classic themes?",
-      "choices": [
-        "Taxes",
-        "Traffic",
-        "Growing up and belonging",
-        "Laundry"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "pxr-040",
-      "q": "What is one of the best family notes?",
-      "choices": [
-        "Greed",
-        "Fear",
-        "Meanness",
-        "Love and imagination"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "pxr-041",
+      "id": "pxr-030",
       "q": "In Brave, what does Merida want?",
       "choices": [
         "To choose her own path / archery freedom",
@@ -399,7 +333,7 @@
       "correct": 0
     },
     {
-      "id": "pxr-042",
+      "id": "pxr-031",
       "q": "In Brave, what country is the setting?",
       "choices": [
         "Japan",
@@ -408,39 +342,6 @@
         "Brazil"
       ],
       "correct": 1
-    },
-    {
-      "id": "pxr-043",
-      "q": "What is one of the fun food bits in Pixar?",
-      "choices": [
-        "Only salads",
-        "Only soap",
-        "Lots of cozy food moments",
-        "Only rocks"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "pxr-044",
-      "q": "What is one of the best friendship stories?",
-      "choices": [
-        "Only villains",
-        "Only silence",
-        "Only greed",
-        "Woody and Buzz / Marlin and Dory / Joy and Sadness"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "pxr-045",
-      "q": "What is one reason Pixar is great for trivia?",
-      "choices": [
-        "Emotional stories kids remember",
-        "Gore",
-        "Silence",
-        "Taxes"
-      ],
-      "correct": 0
     }
   ]
 }

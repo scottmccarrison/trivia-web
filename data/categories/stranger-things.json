@@ -411,17 +411,6 @@
     },
     {
       "id": "stg-038",
-      "q": "What is the name of the season one title font style vibe?",
-      "choices": [
-        "1950s western",
-        "Modern minimalist",
-        "Cartoon brights",
-        "80s neon / retro thriller"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "stg-039",
       "q": "What is the name of the girl with powers from season two named after a number?",
       "choices": [
         "Nine",
@@ -432,7 +421,7 @@
       "correct": 2
     },
     {
-      "id": "stg-040",
+      "id": "stg-039",
       "q": "What is the name of the boy who goes missing in season one?",
       "choices": [
         "Lucas Sinclair",

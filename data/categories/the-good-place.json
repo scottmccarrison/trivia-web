@@ -18,9 +18,9 @@
       "q": "Who is the main character who ends up there by mistake?",
       "choices": [
         "Chidi Anagonye",
-        "Eleanor Shellstrop",
         "Tahani Al-Jamil",
-        "Jason Mendoza"
+        "Jason Mendoza",
+        "Eleanor Shellstrop"
       ],
       "correct": 1
     },
@@ -28,10 +28,10 @@
       "id": "tgp-003",
       "q": "Who is the ethics professor?",
       "choices": [
-        "Michael",
         "Shawn",
+        "Derek",
         "Chidi Anagonye",
-        "Derek"
+        "Michael"
       ],
       "correct": 2
     },
@@ -39,136 +39,114 @@
       "id": "tgp-004",
       "q": "Who is the architect / boss of the neighborhood?",
       "choices": [
-        "Trevor",
-        "Shawn",
         "Jeff",
-        "Michael"
+        "Michael",
+        "Trevor",
+        "Shawn"
       ],
       "correct": 3
     },
     {
       "id": "tgp-005",
-      "q": "What does Eleanor often love?",
+      "q": "Who is Jason Mendoza's silly personality?",
       "choices": [
-        "Trashy snacks / fun / mischief",
-        "Ethics textbooks",
-        "Silence",
-        "Traffic"
+        "Former DJ / kind but clueless",
+        "Judge",
+        "Professor",
+        "Doctor"
       ],
       "correct": 0
     },
     {
       "id": "tgp-006",
-      "q": "Who is Jason Mendoza's silly personality?",
+      "q": "Who is Tahani known for?",
       "choices": [
-        "Judge",
-        "Former DJ / kind but clueless",
-        "Professor",
-        "Doctor"
+        "Farming",
+        "Boxing",
+        "Trucking",
+        "Fancy parties and charity galas"
       ],
       "correct": 1
     },
     {
       "id": "tgp-007",
-      "q": "Who is Tahani known for?",
+      "q": "What show theme is huge?",
       "choices": [
-        "Farming",
-        "Boxing",
-        "Fancy parties and charity galas",
-        "Trucking"
+        "Cooking",
+        "Sports",
+        "Ethics and being a better person",
+        "Space wars"
       ],
       "correct": 2
     },
     {
       "id": "tgp-008",
-      "q": "What show theme is huge?",
+      "q": "What food does Eleanor obsess over often?",
       "choices": [
-        "Space wars",
-        "Cooking",
-        "Sports",
-        "Ethics and being a better person"
+        "Only ice",
+        "Frozen yogurt / snacks",
+        "Only salad",
+        "Only water"
       ],
       "correct": 3
     },
     {
       "id": "tgp-009",
-      "q": "What food does Eleanor obsess over often?",
+      "q": "What is a Bad Place?",
       "choices": [
-        "Frozen yogurt / snacks",
-        "Only salad",
-        "Only water",
-        "Only ice"
+        "Where bad souls go / a threat in the show",
+        "A mall",
+        "A school",
+        "A park"
       ],
       "correct": 0
     },
     {
       "id": "tgp-010",
-      "q": "What is a Bad Place?",
+      "q": "Who is Janet?",
       "choices": [
-        "A mall",
-        "Where bad souls go / a threat in the show",
-        "A school",
-        "A park"
+        "A coach",
+        "A chef",
+        "A pilot",
+        "A helpful assistant in the neighborhood"
       ],
       "correct": 1
     },
     {
       "id": "tgp-011",
-      "q": "Who is Janet?",
+      "q": "What does Chidi struggle with?",
       "choices": [
-        "A coach",
-        "A chef",
-        "A helpful assistant in the neighborhood",
-        "A pilot"
+        "Running",
+        "Cooking",
+        "Making decisions / overthinking ethics",
+        "Singing"
       ],
       "correct": 2
     },
     {
       "id": "tgp-012",
-      "q": "What does Chidi struggle with?",
+      "q": "What is Michael's role in the neighborhood?",
       "choices": [
-        "Singing",
-        "Running",
-        "Cooking",
-        "Making decisions / overthinking ethics"
+        "Farmer",
+        "Architect / afterlife boss",
+        "Mailman",
+        "Baker"
       ],
       "correct": 3
     },
     {
       "id": "tgp-013",
-      "q": "What is one of the funniest bits?",
+      "q": "What must the characters learn?",
       "choices": [
-        "Moral philosophy jokes and experiments",
-        "Traffic",
-        "Taxes",
-        "Laundry"
+        "To grow and be good to each other",
+        "To quit",
+        "To cheat",
+        "To hide"
       ],
       "correct": 0
     },
     {
       "id": "tgp-014",
-      "q": "What is Michael's role in the neighborhood?",
-      "choices": [
-        "Mailman",
-        "Architect / afterlife boss",
-        "Baker",
-        "Farmer"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "tgp-015",
-      "q": "What must the characters learn?",
-      "choices": [
-        "To quit",
-        "To cheat",
-        "To grow and be good to each other",
-        "To hide"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "tgp-016",
       "q": "What is the show's tone?",
       "choices": [
         "Horror",
@@ -176,54 +154,32 @@
         "Cooking",
         "Funny and thoughtful fantasy-comedy"
       ],
-      "correct": 3
-    },
-    {
-      "id": "tgp-017",
-      "q": "What is a fun language bit?",
-      "choices": [
-        "Swear words replaced by silly ones",
-        "Only math",
-        "Only sports",
-        "Only cars"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "tgp-018",
-      "q": "Who is Shawn?",
-      "choices": [
-        "A teacher",
-        "A Bad Place boss figure",
-        "A baker",
-        "A child"
-      ],
       "correct": 1
     },
     {
-      "id": "tgp-019",
-      "q": "What is a fun fan question?",
+      "id": "tgp-015",
+      "q": "Who is Shawn?",
       "choices": [
-        "What car does Chidi drive",
-        "What sport",
-        "Who is in the Good Place crew?",
-        "What stock"
+        "A baker",
+        "A child",
+        "A Bad Place boss figure",
+        "A teacher"
       ],
       "correct": 2
     },
     {
-      "id": "tgp-020",
+      "id": "tgp-016",
       "q": "What do they do with big ideas?",
       "choices": [
-        "Talk about tax law",
-        "Talk about plumbing",
         "Talk about laundry",
-        "Talk about right and wrong in fun ways"
+        "Talk about right and wrong in fun ways",
+        "Talk about tax law",
+        "Talk about plumbing"
       ],
       "correct": 3
     },
     {
-      "id": "tgp-021",
+      "id": "tgp-017",
       "q": "What is Eleanor's best growth?",
       "choices": [
         "Learning to care about others",
@@ -234,46 +190,90 @@
       "correct": 0
     },
     {
-      "id": "tgp-022",
+      "id": "tgp-018",
       "q": "What is Janet able to do?",
       "choices": [
         "Fly a jet",
-        "Provide items / helpful magic-like service",
         "Bake cakes only",
-        "Box"
+        "Box",
+        "Provide items / helpful magic-like service"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tgp-019",
+      "q": "Where does the story start?",
+      "choices": [
+        "In space",
+        "Underwater",
+        "In a mysterious afterlife neighborhood",
+        "On a farm"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tgp-020",
+      "q": "Who is the main character who wakes up in the afterlife?",
+      "choices": [
+        "Jason Mendoza",
+        "Eleanor Shellstrop",
+        "Chidi Anagonye",
+        "Tahani Al-Jamil"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tgp-021",
+      "q": "What is the neighborhood called?",
+      "choices": [
+        "The Good Place",
+        "The Bad Place",
+        "The Medium Place",
+        "Heaven"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tgp-022",
+      "q": "Who is the moral philosophy professor?",
+      "choices": [
+        "Michael",
+        "Jason",
+        "Shawn",
+        "Chidi Anagonye"
       ],
       "correct": 1
     },
     {
       "id": "tgp-023",
-      "q": "Would this work for family trivia?",
+      "q": "Who is the architect of the neighborhood?",
       "choices": [
-        "No, too adult",
-        "No, silent",
-        "Yes with character/setup questions",
-        "No, gore"
+        "Trevor",
+        "Chidi",
+        "Michael",
+        "Shawn"
       ],
       "correct": 2
     },
     {
       "id": "tgp-024",
-      "q": "What is one of the show's messages?",
+      "q": "Who is the wealthy philanthropist?",
       "choices": [
-        "Never try",
-        "Only money matters",
-        "Ignore friends",
-        "People can improve and help each other"
+        "Vicky",
+        "Tahani Al-Jamil",
+        "Eleanor",
+        "Janet"
       ],
       "correct": 3
     },
     {
       "id": "tgp-025",
-      "q": "Where does the story start?",
+      "q": "Who is the Florida DJ / monk?",
       "choices": [
-        "In a mysterious afterlife neighborhood",
-        "On a farm",
-        "In space",
-        "Underwater"
+        "Jason Mendoza",
+        "Chidi",
+        "Michael",
+        "Tahani"
       ],
       "correct": 0
     }

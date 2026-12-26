@@ -3,7 +3,7 @@
   "name": "Matilda",
   "questions": [
     {
-      "id": "mtd-001",
+      "id": "mat-001",
       "q": "Who wrote Matilda?",
       "choices": [
         "Roald Dahl",
@@ -14,40 +14,40 @@
       "correct": 0
     },
     {
-      "id": "mtd-002",
+      "id": "mat-002",
       "q": "What is Matilda's special talent / power?",
       "choices": [
         "Flying",
-        "Telekinesis / moving things with her mind",
         "Invisibility",
-        "Super strength"
+        "Super strength",
+        "Telekinesis / moving things with her mind"
       ],
       "correct": 1
     },
     {
-      "id": "mtd-003",
+      "id": "mat-003",
       "q": "Who is the kind teacher who loves Matilda?",
       "choices": [
-        "Miss Trunchbull",
         "Miss Frizzle",
+        "Miss Finster",
         "Miss Honey",
-        "Miss Finster"
+        "Miss Trunchbull"
       ],
       "correct": 2
     },
     {
-      "id": "mtd-004",
+      "id": "mat-004",
       "q": "Who is the scary headmistress?",
       "choices": [
-        "Miss Honey",
-        "Miss Frizzle",
         "Miss Piggy",
-        "Miss Trunchbull"
+        "Miss Trunchbull",
+        "Miss Honey",
+        "Miss Frizzle"
       ],
       "correct": 3
     },
     {
-      "id": "mtd-005",
+      "id": "mat-005",
       "q": "What does Matilda love to do?",
       "choices": [
         "Read books",
@@ -58,224 +58,367 @@
       "correct": 0
     },
     {
-      "id": "mtd-006",
+      "id": "mat-006",
       "q": "What are Matilda's parents like at first?",
       "choices": [
         "Perfect",
-        "Not very kind / neglectful of her gifts",
         "Silent",
-        "Royalty"
+        "Royalty",
+        "Not very kind / neglectful of her gifts"
       ],
       "correct": 1
     },
     {
-      "id": "mtd-007",
-      "q": "Would this work for family trivia?",
+      "id": "mat-007",
+      "q": "What is Matilda's special power?",
       "choices": [
-        "No, too adult",
-        "No, silent",
-        "Yes, classic for kids",
-        "No, war"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "mtd-008",
-      "q": "What is one theme?",
-      "choices": [
-        "War",
-        "Taxes",
-        "Silence",
-        "Brains, courage, and kindness win"
+        "Super strength",
+        "Telekinesis / moving things with her mind",
+        "Flying",
+        "Invisibility"
       ],
       "correct": 3
     },
     {
-      "id": "mtd-009",
-      "q": "What is one reason kids love Matilda?",
+      "id": "mat-008",
+      "q": "What is the name of the kind teacher who loves Matilda?",
       "choices": [
-        "A smart kid heroine",
-        "Gore",
-        "Silence",
-        "Homework"
+        "Miss Honey",
+        "Miss Trunchbull",
+        "Miss Wormwood",
+        "Mrs. Phelps"
       ],
       "correct": 0
     },
     {
-      "id": "mtd-010",
-      "q": "What is one good message?",
+      "id": "mat-009",
+      "q": "What is the name of the scary headmistress?",
       "choices": [
-        "Be mean",
-        "Reading and kindness are power",
-        "Quit early",
-        "Ignore friends"
+        "Miss Honey",
+        "Miss Wormwood",
+        "Mrs. Trunch",
+        "Miss Trunchbull"
       ],
       "correct": 1
     },
     {
-      "id": "mtd-011",
-      "q": "What is one of the school vibes?",
+      "id": "mat-010",
+      "q": "What is Miss Trunchbull's favorite punishment?",
       "choices": [
-        "A mall",
-        "A fort",
-        "A tough school with a sweet teacher",
-        "A boat"
+        "No recess",
+        "Lines only",
+        "The Chokey / cruel locks",
+        "Extra homework"
       ],
       "correct": 2
     },
     {
-      "id": "mtd-012",
-      "q": "What is one of the fun pranks / paybacks?",
+      "id": "mat-011",
+      "q": "What is the name of Matilda's parents' attitude toward books?",
       "choices": [
-        "Sleeping",
-        "Farming",
-        "Quitting",
-        "Matilda using her powers cleverly"
+        "They write books",
+        "They do not value reading",
+        "They run a library",
+        "They are teachers"
       ],
       "correct": 3
     },
     {
-      "id": "mtd-013",
-      "q": "Would this be good for girls 8-12 trivia?",
+      "id": "mat-012",
+      "q": "What is the name of the school Matilda attends?",
       "choices": [
-        "Yes, perfect",
-        "No",
-        "Only adults",
-        "Only silence"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "mtd-014",
-      "q": "What is one of the best parts?",
-      "choices": [
-        "Gore",
-        "Justice and heart",
-        "Fear",
-        "Greed"
+        "Primary House",
+        "Trunchbull Academy",
+        "Sunnybrook",
+        "Crunchem Hall"
       ],
       "correct": 1
     },
     {
-      "id": "mtd-015",
-      "q": "Who is Miss Honey's kindness about?",
+      "id": "mat-013",
+      "q": "What is Miss Honey's relationship to Trunchbull?",
       "choices": [
-        "Greed",
-        "Silence",
-        "Caring for students / found family",
-        "Meanness"
+        "Her mother",
+        "Her teacher only",
+        "Trunchbull is her aunt / cruel guardian",
+        "Her sister"
       ],
       "correct": 2
     },
     {
-      "id": "mtd-016",
-      "q": "What is one of the fun details?",
+      "id": "mat-014",
+      "q": "What does Matilda do to get back at her father?",
       "choices": [
-        "Traffic",
-        "Taxes",
-        "Laundry",
-        "Library love and clever plans"
+        "Moves to school",
+        "Pranks with clever tricks",
+        "Runs away",
+        "Calls the police"
       ],
       "correct": 3
     },
     {
-      "id": "mtd-017",
-      "q": "Would parents love it too?",
+      "id": "mat-015",
+      "q": "What is the name of the library where Matilda reads?",
       "choices": [
-        "Yes, beloved family story",
-        "No",
-        "Only kids",
-        "Only silence"
+        "The public library / Mrs. Phelps's library",
+        "The school library only",
+        "Her closet",
+        "The bookstore"
       ],
       "correct": 0
     },
     {
-      "id": "mtd-018",
-      "q": "What is one of the best quotes energy?",
+      "id": "mat-016",
+      "q": "What is the name of the headmistress's house?",
       "choices": [
-        "Quit early",
-        "Don't underestimate kids / books matter",
-        "Be mean",
-        "Ignore friends"
+        "Honey Cottage",
+        "The school",
+        "The library",
+        "Trunchbull's house"
       ],
       "correct": 1
     },
     {
-      "id": "mtd-019",
-      "q": "What is one of the Trunchbull vibes?",
+      "id": "mat-017",
+      "q": "What does Miss Honey live in at first?",
       "choices": [
-        "A friendly coach",
-        "A chef",
-        "Intimidating authority figure in a story",
-        "A pilot"
+        "The school",
+        "A castle",
+        "A tiny cottage",
+        "A mansion"
       ],
       "correct": 2
     },
     {
-      "id": "mtd-020",
-      "q": "Would this work for mixed ages?",
+      "id": "mat-018",
+      "q": "What is the name of the cake-eating punishment scene?",
       "choices": [
-        "No",
-        "Only silence",
-        "Only war",
-        "Yes"
+        "The lines",
+        "Bruce Bogtrotter and the chocolate cake",
+        "The Chokey",
+        "The hammer throw"
       ],
       "correct": 3
     },
     {
-      "id": "mtd-021",
-      "q": "What is one of the story strengths?",
+      "id": "mat-019",
+      "q": "What is the name of the boy forced to eat a giant cake?",
       "choices": [
-        "A child standing up to unfairness",
-        "Greed",
-        "Fear",
-        "Meanness"
+        "Bruce Bogtrotter",
+        "Harry Wormwood",
+        "Nigel",
+        "Lavender"
       ],
       "correct": 0
     },
     {
-      "id": "mtd-022",
-      "q": "What is one of the funniest bits?",
+      "id": "mat-020",
+      "q": "What is Matilda's best friend's name?",
       "choices": [
-        "Silence",
-        "Matilda's calm brilliance",
-        "Taxes",
-        "Traffic"
+        "Honey",
+        "Amanda",
+        "Hortensia",
+        "Lavender"
       ],
       "correct": 1
     },
     {
-      "id": "mtd-023",
-      "q": "What is one of the best parts for kids?",
+      "id": "mat-021",
+      "q": "What kind of school does Matilda go to?",
       "choices": [
-        "Quitting",
-        "Hiding",
-        "Feeling empowered by reading",
-        "Cheating"
+        "A boarding beach school",
+        "A music school",
+        "A strict school with a cruel headmistress",
+        "A magic school"
       ],
       "correct": 2
     },
     {
-      "id": "mtd-024",
-      "q": "Would this be a great book/movie category?",
+      "id": "mat-022",
+      "q": "What is the name of the author who also wrote Charlie and the Chocolate Factory?",
       "choices": [
-        "No",
-        "Only adults",
-        "Only silence",
-        "Yes"
+        "Jeff Kinney",
+        "Roald Dahl",
+        "Judy Blume",
+        "Dav Pilkey"
       ],
       "correct": 3
     },
     {
-      "id": "mtd-025",
-      "q": "What is one of the sweetest friendships?",
+      "id": "mat-023",
+      "q": "What does Matilda use to write on the blackboard with her mind?",
       "choices": [
-        "Matilda and Miss Honey",
-        "Only rivals",
-        "Only strangers",
-        "Only villains"
+        "Chalk",
+        "Ink",
+        "Paint",
+        "Charcoal"
       ],
       "correct": 0
+    },
+    {
+      "id": "mat-024",
+      "q": "What is the name of the movie with the cake scene and Trunchbull?",
+      "choices": [
+        "Matilda the Musical",
+        "The Trunchbull",
+        "Honey",
+        "Matilda"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mat-025",
+      "q": "What is Miss Honey's first name in the book?",
+      "choices": [
+        "Jessica",
+        "Joan",
+        "Jennifer",
+        "Jenny"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mat-026",
+      "q": "What does Matilda do at the end for Miss Honey?",
+      "choices": [
+        "Moves away",
+        "Helps her get her house / freedom",
+        "Leaves school",
+        "Becomes headmistress"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mat-027",
+      "q": "What is the name of the wormwood family business?",
+      "choices": [
+        "Used cars",
+        "Books",
+        "Bakery",
+        "Toys"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mat-028",
+      "q": "What is the name of Matilda's brother?",
+      "choices": [
+        "Mark",
+        "Matthew",
+        "Miles",
+        "Michael"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mat-029",
+      "q": "What is the name of the cruel headmistress's first name?",
+      "choices": [
+        "Alice",
+        "Amelia",
+        "Agatha",
+        "Agnes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mat-030",
+      "q": "What is the name of the school nurse / doctor energy?",
+      "choices": [
+        "A cook",
+        "Miss Honey cares for kids",
+        "A dentist",
+        "A coach"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mat-031",
+      "q": "What is the name of the magic / power Matilda develops?",
+      "choices": [
+        "Telekinesis",
+        "Time travel",
+        "Flying",
+        "Shapeshifting"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mat-032",
+      "q": "What is the name of the book-loving girl genius?",
+      "choices": [
+        "Miss Honey",
+        "Lavender",
+        "Hortensia",
+        "Matilda Wormwood"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mat-033",
+      "q": "What is the name of the scene where Trunchbull throws a girl?",
+      "choices": [
+        "The Chokey",
+        "The lines",
+        "The pigtails hammer throw / Amanda Thripp",
+        "The cake scene"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mat-034",
+      "q": "What is the name of the girl with pigtails who is thrown?",
+      "choices": [
+        "Matilda",
+        "Amanda Thripp",
+        "Lavender",
+        "Hortensia"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mat-035",
+      "q": "What is the name of the movie musical with songs?",
+      "choices": [
+        "Matilda the Musical",
+        "Matilda Sings",
+        "Roald Dahl's Music",
+        "The Trunchbull Songs"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mat-036",
+      "q": "What is the name of the author's other famous chocolate book?",
+      "choices": [
+        "James and the Giant Peach",
+        "The BFG",
+        "Fantastic Mr. Fox",
+        "Charlie and the Chocolate Factory"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mat-037",
+      "q": "What is the name of the kind librarian / library patron?",
+      "choices": [
+        "Mrs. Wormwood",
+        "Mrs. Trunchbull",
+        "Mrs. Phelps",
+        "Mrs. Honey"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mat-038",
+      "q": "What is the name of the parent who sells bad cars?",
+      "choices": [
+        "Mr. Phelps",
+        "Harry Wormwood",
+        "Mr. Honey",
+        "Mr. Trunchbull"
+      ],
+      "correct": 3
     }
   ]
 }

@@ -18,9 +18,9 @@
       "q": "Who is the famous rabbit trickster?",
       "choices": [
         "Daffy Duck",
-        "Bugs Bunny",
         "Tweety",
-        "Sylvester"
+        "Sylvester",
+        "Bugs Bunny"
       ],
       "correct": 1
     },
@@ -28,10 +28,10 @@
       "id": "ltn-003",
       "q": "What is Bugs Bunny's famous line?",
       "choices": [
-        "How you doin'",
         "Bazinga",
+        "Ew, David",
         "What's up, Doc?",
-        "Ew, David"
+        "How you doin'"
       ],
       "correct": 2
     },
@@ -39,10 +39,10 @@
       "id": "ltn-004",
       "q": "Who is the greedy / angry duck?",
       "choices": [
-        "Bugs",
-        "Porky",
         "Taz",
-        "Daffy Duck"
+        "Daffy Duck",
+        "Bugs",
+        "Porky"
       ],
       "correct": 3
     },
@@ -62,9 +62,9 @@
       "q": "Who is the cat always after the bird?",
       "choices": [
         "Tweety",
-        "Sylvester",
         "Taz",
-        "Wile E."
+        "Wile E.",
+        "Sylvester"
       ],
       "correct": 1
     },
@@ -72,10 +72,10 @@
       "id": "ltn-007",
       "q": "Who is the little yellow bird?",
       "choices": [
-        "Road Runner",
         "Daffy",
+        "Bugs",
         "Tweety",
-        "Bugs"
+        "Road Runner"
       ],
       "correct": 2
     },
@@ -83,10 +83,10 @@
       "id": "ltn-008",
       "q": "Who is the slow-speaking rooster?",
       "choices": [
-        "Yosemite Sam",
-        "Bugs",
         "Daffy",
-        "Foghorn Leghorn"
+        "Foghorn Leghorn",
+        "Yosemite Sam",
+        "Bugs"
       ],
       "correct": 3
     },
@@ -105,23 +105,21 @@
       "id": "ltn-010",
       "q": "What is the Road Runner's sound?",
       "choices": [
-        "Beep beep!",
         "Meep meep!",
         "Quack!",
-        "Roar!"
+        "Roar!",
+        "Beep beep!"
       ],
-      "correct": 0,
-      "confidence": "high",
-      "source": "canon / well-known fact"
+      "correct": 1
     },
     {
       "id": "ltn-011",
       "q": "Who is the hunter with the speech pattern?",
       "choices": [
-        "Yosemite Sam",
         "Bugs",
+        "Marvin",
         "Elmer Fudd",
-        "Marvin"
+        "Yosemite Sam"
       ],
       "correct": 2
     },
@@ -129,59 +127,15 @@
       "id": "ltn-012",
       "q": "Who is the little devil who spins?",
       "choices": [
-        "Bugs",
-        "Daffy",
         "Sylvester",
-        "The Tasmanian Devil (Taz)"
+        "The Tasmanian Devil (Taz)",
+        "Bugs",
+        "Daffy"
       ],
       "correct": 3
     },
     {
       "id": "ltn-013",
-      "q": "What is one of the funniest bits?",
-      "choices": [
-        "Cartoon physics and fails",
-        "Silence",
-        "Taxes",
-        "Farming"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "ltn-014",
-      "q": "What is Yosemite Sam known for?",
-      "choices": [
-        "Quiet",
-        "Angry cowboy energy",
-        "Sleepy",
-        "Kind"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "ltn-015",
-      "q": "What is one reason kids love Looney Tunes?",
-      "choices": [
-        "Gore",
-        "Silence",
-        "Funny chases and catchphrases",
-        "Homework"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "ltn-016",
-      "q": "Would this work for family trivia?",
-      "choices": [
-        "No, too adult",
-        "No, silent",
-        "No, war",
-        "Yes, classic and clean"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "ltn-017",
       "q": "Who is Marvin the Martian?",
       "choices": [
         "A space alien with a helmet",
@@ -192,90 +146,134 @@
       "correct": 0
     },
     {
-      "id": "ltn-018",
+      "id": "ltn-014",
       "q": "What is Bugs often doing?",
       "choices": [
         "Sleeping",
-        "Outsmarting hunters and rivals",
         "Farming",
+        "Cooking",
+        "Outsmarting hunters and rivals"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ltn-015",
+      "q": "What is one classic gadget joke?",
+      "choices": [
+        "Only cars",
+        "Only cakes",
+        "ACME products backfire",
+        "Only phones"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ltn-016",
+      "q": "Who says Th-th-th-that's all folks?",
+      "choices": [
+        "Taz",
+        "Porky Pig",
+        "Bugs",
+        "Daffy"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ltn-017",
+      "q": "What kind of shorts are they?",
+      "choices": [
+        "Animated comedy shorts",
+        "Documentary",
+        "News",
         "Cooking"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ltn-018",
+      "q": "What is Bugs Bunny's catchphrase?",
+      "choices": [
+        "Eh, what's cooking?",
+        "That's all folks!",
+        "Howdy, Doc!",
+        "What's up, Doc?"
       ],
       "correct": 1
     },
     {
       "id": "ltn-019",
-      "q": "What is one classic gadget joke?",
+      "q": "What does Daffy Duck often say?",
       "choices": [
-        "Only phones",
-        "Only cars",
-        "ACME products backfire",
-        "Only cakes"
+        "Th-th-th-that's all folks!",
+        "I'tawt I taw a puddy tat!",
+        "You're despicable!",
+        "What's up, Doc?"
       ],
       "correct": 2
     },
     {
       "id": "ltn-020",
-      "q": "What is the tone?",
+      "q": "Who is the hunter who chases Bugs?",
       "choices": [
-        "Horror",
-        "War",
-        "Silence",
-        "Silly cartoon fun"
+        "Taz",
+        "Elmer Fudd",
+        "Yosemite Sam",
+        "Marvin"
       ],
       "correct": 3
     },
     {
       "id": "ltn-021",
-      "q": "Who says Th-th-th-that's all folks?",
+      "q": "What is Taz's full nickname?",
       "choices": [
-        "Porky Pig",
-        "Bugs",
-        "Daffy",
-        "Taz"
+        "The Tasmanian Devil",
+        "The Tornado",
+        "The Whirlwind",
+        "The Devil Dog"
       ],
       "correct": 0
     },
     {
       "id": "ltn-022",
-      "q": "What is a famous pair?",
+      "q": "Who is the stuttering pig?",
       "choices": [
-        "Scooby and Shaggy",
-        "Wile E. Coyote and Road Runner",
-        "Tom and Jerry only",
-        "Chip and Dale"
+        "Petunia Pig",
+        "Pep\u00e9 Le Pew",
+        "Foghorn",
+        "Porky Pig"
       ],
       "correct": 1
     },
     {
       "id": "ltn-023",
-      "q": "What is one good cartoon lesson?",
+      "q": "What does Porky Pig say at the end?",
       "choices": [
-        "Be mean",
-        "Quit early",
-        "Cheaters and bullies usually lose",
-        "Ignore friends"
+        "You're dethpicable!",
+        "Sufferin' succotash!",
+        "Th-th-th-that's all, folks!",
+        "What's up, Doc?"
       ],
       "correct": 2
     },
     {
       "id": "ltn-024",
-      "q": "What kind of shorts are they?",
+      "q": "Who is the singing skunk?",
       "choices": [
-        "Documentary",
-        "News",
-        "Cooking",
-        "Animated comedy shorts"
+        "Foghorn",
+        "Pep\u00e9 Le Pew",
+        "Sylvester",
+        "Tweety"
       ],
       "correct": 3
     },
     {
       "id": "ltn-025",
-      "q": "What is Daffy's rivalry like with Bugs?",
+      "q": "What is Sylvester's catchphrase?",
       "choices": [
-        "Jealousy and funny competition",
-        "Silence",
-        "Farming",
-        "Sleeping"
+        "Sufferin' succotash!",
+        "What's up, Doc?",
+        "Th-th-th-that's all!",
+        "You're despicable!"
       ],
       "correct": 0
     }

@@ -18,9 +18,9 @@
       "q": "Who is the wise ninja master?",
       "choices": [
         "Garmadon",
+        "Zane",
         "Sensei Wu",
-        "Lloyd",
-        "Zane"
+        "Lloyd"
       ],
       "correct": 1
     },
@@ -28,10 +28,10 @@
       "id": "ngj-003",
       "q": "Who is the leader / red ninja of the team?",
       "choices": [
+        "Zane",
         "Jay",
-        "Cole",
         "Kai / the team leads together often",
-        "Zane"
+        "Cole"
       ],
       "correct": 2
     },
@@ -55,229 +55,225 @@
         "Nadakhan",
         "Pythor"
       ],
-      "correct": 0,
-      "confidence": "high",
-      "source": "canon / well-known fact"
+      "correct": 0
     },
     {
       "id": "ngj-006",
       "q": "What do the ninjas fight with?",
       "choices": [
         "Only guns",
+        "Only books",
         "Spinjitzu / elemental powers",
-        "Only cars",
-        "Only books"
+        "Only cars"
       ],
       "correct": 1
     },
     {
       "id": "ngj-007",
-      "q": "What is one theme?",
+      "q": "Who is the ice ninja?",
       "choices": [
-        "War only",
-        "Silence",
-        "Teamwork and courage",
-        "Taxes"
+        "Cole",
+        "Kai",
+        "Zane",
+        "Jay"
       ],
       "correct": 2
     },
     {
       "id": "ngj-008",
-      "q": "Who is the ice ninja?",
+      "q": "Who is the lightning ninja?",
       "choices": [
+        "Zane",
         "Kai",
-        "Jay",
         "Cole",
-        "Zane"
+        "Jay"
       ],
       "correct": 3
     },
     {
       "id": "ngj-009",
-      "q": "Who is the lightning ninja?",
+      "q": "Who is the earth ninja?",
       "choices": [
+        "Cole",
         "Jay",
-        "Zane",
         "Kai",
-        "Cole"
+        "Lloyd"
       ],
       "correct": 0
     },
     {
       "id": "ngj-010",
-      "q": "Who is the earth ninja?",
+      "q": "What is Sensei Wu known for?",
       "choices": [
-        "Jay",
+        "Sleeping",
+        "Cooking",
+        "Wisdom / tea / guidance",
+        "Farming"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ngj-011",
+      "q": "What is Spinjitzu?",
+      "choices": [
+        "A plant",
+        "A cake",
+        "A spinning ninja battle art",
+        "A song"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ngj-012",
+      "q": "Who is Nya?",
+      "choices": [
+        "A coach",
+        "A judge",
+        "A pilot",
+        "A water ninja / team member"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ngj-013",
+      "q": "What is one classic enemy type?",
+      "choices": [
+        "Serpentine / stone warriors / ghosts (cartoon villains)",
+        "Only weather",
+        "Only plants",
+        "Only socks"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ngj-014",
+      "q": "What does Kai want most sometimes?",
+      "choices": [
+        "To sleep",
+        "To hide",
+        "To save his sister / be a hero",
+        "To quit"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ngj-015",
+      "q": "What are the heroes of Ninjago called?",
+      "choices": [
+        "Ninja",
+        "Knights",
+        "Pirates",
+        "Samurai"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ngj-016",
+      "q": "Who is the wise old master of the ninja?",
+      "choices": [
+        "Sensei Kai",
+        "Sensei Wu",
+        "Sensei Garmadon",
+        "Master Lloyd"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ngj-017",
+      "q": "What element is Kai associated with?",
+      "choices": [
+        "Earth",
+        "Ice",
+        "Lightning",
+        "Fire"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ngj-018",
+      "q": "What element is Cole associated with?",
+      "choices": [
+        "Water",
+        "Lightning",
+        "Fire",
+        "Earth"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ngj-019",
+      "q": "What element is Jay associated with?",
+      "choices": [
+        "Lightning",
+        "Ice",
+        "Fire",
+        "Earth"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ngj-020",
+      "q": "What element is Zane associated with?",
+      "choices": [
+        "Lightning",
+        "Ice",
+        "Fire",
+        "Earth"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ngj-021",
+      "q": "What element is Nya associated with?",
+      "choices": [
+        "Ice",
+        "Fire",
+        "Earth",
+        "Water"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ngj-022",
+      "q": "What is the name of the green ninja?",
+      "choices": [
         "Cole",
+        "Jay",
         "Kai",
         "Lloyd"
       ],
       "correct": 1
     },
     {
-      "id": "ngj-011",
-      "q": "What is one fun vehicle type?",
-      "choices": [
-        "Only boats",
-        "Only bikes",
-        "Ninja vehicles / dragons / mechs",
-        "Only trains"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "ngj-012",
-      "q": "What is Sensei Wu known for?",
-      "choices": [
-        "Sleeping",
-        "Farming",
-        "Cooking",
-        "Wisdom / tea / guidance"
-      ],
-      "correct": 3,
-      "confidence": "high",
-      "source": "canon / well-known fact"
-    },
-    {
-      "id": "ngj-013",
-      "q": "Would this work for family trivia?",
-      "choices": [
-        "Yes for kids who love the show",
-        "No, too adult",
-        "No, silent",
-        "No, war"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "ngj-014",
-      "q": "What is one reason kids love Ninjago?",
-      "choices": [
-        "Gore",
-        "Cool ninja action and humor",
-        "Silence",
-        "Homework"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "ngj-015",
-      "q": "What is Spinjitzu?",
-      "choices": [
-        "A cake",
-        "A song",
-        "A spinning ninja battle art",
-        "A plant"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "ngj-016",
-      "q": "What is one good message?",
-      "choices": [
-        "Quit early",
-        "Be mean",
-        "Ignore friends",
-        "Train hard and protect others"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "ngj-017",
-      "q": "Who is Nya?",
-      "choices": [
-        "A water ninja / team member",
-        "A coach",
-        "A judge",
-        "A pilot"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "ngj-018",
-      "q": "What is one classic enemy type?",
-      "choices": [
-        "Only weather",
-        "Serpentine / stone warriors / ghosts (cartoon villains)",
-        "Only plants",
-        "Only socks"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "ngj-019",
-      "q": "What is the team called?",
-      "choices": [
-        "The Police",
-        "The Firefighters",
-        "The ninja / Ninja Force energy",
-        "The Farmers"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "ngj-020",
-      "q": "What is one fun LEGO detail?",
-      "choices": [
-        "It is silent",
-        "It is scary",
-        "It is boring",
-        "The world is built like toys"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "ngj-021",
-      "q": "What does Kai want most sometimes?",
-      "choices": [
-        "To save his sister / be a hero",
-        "To sleep",
-        "To quit",
-        "To hide"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "ngj-022",
-      "q": "What is one of Wu's tools?",
-      "choices": [
-        "A frying pan",
-        "His staff / wisdom",
-        "A bat",
-        "A book"
-      ],
-      "correct": 1
-    },
-    {
       "id": "ngj-023",
-      "q": "Would kids enjoy trivia about this?",
+      "q": "What is the name of the evil father / uncle figure in early seasons?",
       "choices": [
-        "No",
-        "Only adults",
-        "Yes",
-        "Only silence"
+        "Lord Garmadon",
+        "Sensei Wu",
+        "Kryptor",
+        "The Overlord"
       ],
       "correct": 2
     },
     {
       "id": "ngj-024",
-      "q": "What is one of the show's strengths?",
+      "q": "What are the ninja's vehicles often called?",
       "choices": [
-        "Gore",
-        "Fear",
-        "Greed",
-        "Adventure with friendship"
+        "Only planes",
+        "Mecha / elemental vehicles",
+        "Only horses",
+        "Only boats"
       ],
       "correct": 3
     },
     {
       "id": "ngj-025",
-      "q": "What is the elemental team vibe?",
+      "q": "What is the name of the ninja team's home base?",
       "choices": [
-        "Different powers working together",
-        "Only one hero",
-        "No team",
-        "Only robots"
+        "The monastery / Destiny's Bounty ship",
+        "The castle",
+        "The lab",
+        "The school"
       ],
       "correct": 0
     }

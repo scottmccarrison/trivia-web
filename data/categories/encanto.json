@@ -18,9 +18,9 @@
       "q": "What family is Encanto about?",
       "choices": [
         "The Parrs",
+        "The Flynns",
         "The Madrigal family",
-        "The Rivieras",
-        "The Flynns"
+        "The Rivieras"
       ],
       "correct": 1
     },
@@ -28,81 +28,70 @@
       "id": "enc-003",
       "q": "What gift does Mirabel seem to have?",
       "choices": [
+        "Fire",
         "Super speed",
-        "Flying",
         "None at first / she is special another way",
-        "Fire"
+        "Flying"
       ],
       "correct": 2
     },
     {
       "id": "enc-004",
-      "q": "What is the miracle connected to?",
+      "q": "What powers does Luisa have?",
       "choices": [
-        "A ring",
-        "A car",
-        "A cake",
-        "A candle / the family magic"
+        "Invisibility",
+        "Flying",
+        "Fire",
+        "Super strength"
       ],
       "correct": 3
     },
     {
       "id": "enc-005",
-      "q": "What powers does Luisa have?",
+      "q": "What power does Isabela often show?",
       "choices": [
-        "Super strength",
-        "Invisibility",
-        "Flying",
-        "Fire"
+        "Making flowers / plants",
+        "Ice",
+        "Thunder",
+        "Shapeshifting into animals"
       ],
       "correct": 0
     },
     {
       "id": "enc-006",
-      "q": "What power does Isabela often show?",
+      "q": "What is Abuela's role?",
       "choices": [
-        "Ice",
-        "Making flowers / plants",
-        "Thunder",
-        "Shapeshifting into animals"
+        "A dancer",
+        "A baker",
+        "The family matriarch",
+        "A pilot"
       ],
       "correct": 1
     },
     {
       "id": "enc-007",
-      "q": "What is Abuela's role?",
+      "q": "What is the town near the family?",
       "choices": [
-        "A dancer",
-        "A pilot",
-        "The family matriarch",
-        "A baker"
+        "Corona",
+        "Radiator Springs",
+        "Encanto (the protected place)",
+        "Arendelle"
       ],
       "correct": 2
     },
     {
       "id": "enc-008",
-      "q": "What is the town near the family?",
+      "q": "What does Mirabel try to do?",
       "choices": [
-        "Radiator Springs",
-        "Arendelle",
-        "Corona",
-        "Encanto (the protected place)"
+        "Win a race",
+        "Build a car",
+        "Leave forever",
+        "Save the family magic"
       ],
       "correct": 3
     },
     {
       "id": "enc-009",
-      "q": "What does Mirabel try to do?",
-      "choices": [
-        "Save the family magic",
-        "Win a race",
-        "Build a car",
-        "Leave forever"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "enc-010",
       "q": "What gift does Isabela usually show off first?",
       "choices": [
         "Making perfect flowers and plants",
@@ -110,155 +99,120 @@
         "Weather control",
         "Shapeshifting"
       ],
-      "correct": 0,
-      "confidence": "high",
-      "source": "canon / well-known fact"
+      "correct": 0
     },
     {
-      "id": "enc-011",
+      "id": "enc-010",
       "q": "What song is about surface beauty pressure?",
       "choices": [
         "Let It Go",
-        "We Don't Talk About Bruno is different",
+        "You're Welcome",
         "What Else Can I Do?",
-        "You're Welcome"
+        "We Don't Talk About Bruno is different"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "enc-011",
+      "q": "Which song says not to talk about Bruno?",
+      "choices": [
+        "How Far I'll Go",
+        "Let It Go",
+        "We Don't Talk About Bruno",
+        "Try Everything"
       ],
       "correct": 2
     },
     {
       "id": "enc-012",
-      "q": "Which song says not to talk about Bruno?",
+      "q": "Who is Bruno?",
       "choices": [
-        "Let It Go",
-        "Try Everything",
-        "How Far I'll Go",
-        "We Don't Talk About Bruno"
+        "A chef",
+        "A dog",
+        "A coach",
+        "A uncle with visions"
       ],
       "correct": 3
     },
     {
       "id": "enc-013",
-      "q": "Who is Bruno?",
+      "q": "What can Dolores hear?",
       "choices": [
-        "A uncle with visions",
-        "A chef",
-        "A dog",
-        "A coach"
+        "Everything / super hearing",
+        "Colors",
+        "Nothing",
+        "Only music"
       ],
       "correct": 0
     },
     {
       "id": "enc-014",
-      "q": "What is a theme of Encanto?",
+      "q": "What is Camilo's gift?",
       "choices": [
-        "Space races",
-        "Family pressure and being enough",
-        "Car repair",
-        "Sports drafts"
+        "Ice",
+        "Flowers",
+        "Shapeshifting",
+        "Strength"
       ],
       "correct": 1
     },
     {
       "id": "enc-015",
-      "q": "What can Dolores hear?",
+      "q": "What happens when the magic fades?",
       "choices": [
-        "Colors",
-        "Nothing",
-        "Everything / super hearing",
-        "Only music"
+        "The town disappears",
+        "The house flies",
+        "The family must figure it out together",
+        "Everyone sleeps"
       ],
       "correct": 2
     },
     {
       "id": "enc-016",
-      "q": "What is Camilo's gift?",
+      "q": "What is Mirabel's main job in the family early on?",
       "choices": [
-        "Ice",
-        "Strength",
-        "Flowers",
-        "Shapeshifting"
+        "Fighting dragons",
+        "Piloting",
+        "Doctor only",
+        "Helping everyone / being caring"
       ],
       "correct": 3
     },
     {
       "id": "enc-017",
-      "q": "What happens when the magic fades?",
+      "q": "What do the magical gifts represent?",
       "choices": [
-        "The family must figure it out together",
-        "The house flies",
-        "Everyone sleeps",
-        "The town disappears"
+        "Family roles and expectations",
+        "Money only",
+        "Sports",
+        "Cars"
       ],
       "correct": 0
     },
     {
       "id": "enc-018",
-      "q": "What is Mirabel's main job in the family early on?",
+      "q": "What does the house do?",
       "choices": [
-        "Fighting dragons",
-        "Helping everyone / being caring",
-        "Piloting",
-        "Doctor only"
+        "It is a boat",
+        "It is a tent",
+        "It is alive and helps the family (Casita)",
+        "It is a school bus"
       ],
       "correct": 1
     },
     {
       "id": "enc-019",
-      "q": "What do the magical gifts represent?",
+      "q": "What culture inspires Encanto?",
       "choices": [
-        "Money only",
-        "Sports",
-        "Family roles and expectations",
-        "Cars"
+        "Japanese",
+        "Norwegian",
+        "Colombian culture",
+        "Kenyan"
       ],
       "correct": 2
     },
     {
       "id": "enc-020",
-      "q": "What does the house do?",
-      "choices": [
-        "It is a boat",
-        "It is a school bus",
-        "It is a tent",
-        "It is alive and helps the family (Casita)"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "enc-021",
-      "q": "What is one of the best messages?",
-      "choices": [
-        "Every person matters even without a flashy gift",
-        "Cheating wins",
-        "Leave family",
-        "Ignore friends"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "enc-022",
-      "q": "What culture inspires Encanto?",
-      "choices": [
-        "Norwegian",
-        "Colombian culture",
-        "Kenyan",
-        "Japanese"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "enc-023",
-      "q": "What do the kids love about Encanto?",
-      "choices": [
-        "Gore",
-        "Silence",
-        "Songs, color, and family story",
-        "Homework"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "enc-024",
       "q": "What is Pepa's gift?",
       "choices": [
         "Strength",
@@ -269,13 +223,57 @@
       "correct": 3
     },
     {
-      "id": "enc-025",
+      "id": "enc-021",
       "q": "What must Mirabel learn?",
       "choices": [
         "Her worth is not only a gift",
         "To be invisible",
         "To never help",
         "To quit"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "enc-022",
+      "q": "What is Mirabel's last name?",
+      "choices": [
+        "Garcia",
+        "Santos",
+        "Madrigal",
+        "Rivera"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "enc-023",
+      "q": "What gift does Bruno have?",
+      "choices": [
+        "Weather control",
+        "Super strength",
+        "Visions of the future",
+        "Shape-shifting"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "enc-024",
+      "q": "What song do the sisters sing about perfection and change?",
+      "choices": [
+        "We Don't Talk About Bruno",
+        "The Family Madrigal",
+        "Surface Pressure",
+        "What Else Can I Do?"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "enc-025",
+      "q": "What is the name of the town the Madrigals protect?",
+      "choices": [
+        "The Encanto / the mountain town",
+        "Bogota",
+        "Cartagena",
+        "Medellin"
       ],
       "correct": 0
     }

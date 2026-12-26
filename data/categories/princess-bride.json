@@ -3,279 +3,444 @@
   "name": "The Princess Bride",
   "questions": [
     {
-      "id": "pbr-001",
-      "q": "What is the famous opening line style?",
+      "id": "pb-001",
+      "q": "Who is the farm boy turned hero?",
       "choices": [
-        "Grandfather reading a story",
-        "A news report",
-        "A cooking show",
-        "A race call"
+        "Westley",
+        "Fezzik",
+        "Inigo",
+        "Vizzini"
       ],
       "correct": 0
     },
     {
-      "id": "pbr-002",
-      "q": "Who is the farm boy turned hero?",
-      "choices": [
-        "Fezzik",
-        "Westley",
-        "Inigo",
-        "Vizzini"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "pbr-003",
+      "id": "pb-002",
       "q": "Who is the princess / true love?",
       "choices": [
         "Aurora",
         "Jasmine",
-        "Buttercup",
-        "Fiona"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "pbr-004",
-      "q": "Who says Inconceivable!?",
-      "choices": [
-        "Westley",
-        "Fezzik",
-        "Inigo",
-        "Vizzini"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "pbr-005",
-      "q": "Who is the kind giant?",
-      "choices": [
-        "Fezzik",
-        "Inigo",
-        "Westley",
-        "Vizzini"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pbr-006",
-      "q": "Who is the swordsman seeking revenge?",
-      "choices": [
-        "Westley",
-        "Inigo Montoya",
-        "Fezzik",
-        "Humperdinck"
+        "Fiona",
+        "Buttercup"
       ],
       "correct": 1
     },
     {
-      "id": "pbr-007",
+      "id": "pb-003",
+      "q": "Who says Inconceivable!?",
+      "choices": [
+        "Fezzik",
+        "Inigo",
+        "Vizzini",
+        "Westley"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pb-004",
+      "q": "Who is the kind giant?",
+      "choices": [
+        "Vizzini",
+        "Fezzik",
+        "Inigo",
+        "Westley"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pb-005",
+      "q": "Who is the swordsman seeking revenge?",
+      "choices": [
+        "Inigo Montoya",
+        "Westley",
+        "Fezzik",
+        "Humperdinck"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pb-006",
       "q": "What is Inigo's famous speech about?",
       "choices": [
         "Cooking",
         "Farming",
-        "His father / revenge and honor",
-        "Laundry"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "pbr-008",
-      "q": "What is one theme?",
-      "choices": [
-        "War",
-        "Taxes",
-        "Silence",
-        "True love, friendship, and adventure"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "pbr-009",
-      "q": "Would this work for family trivia?",
-      "choices": [
-        "Yes, classic adventure comedy",
-        "No, too adult",
-        "No, silent",
-        "No, war"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pbr-010",
-      "q": "What is one of the famous cliffs / dangers?",
-      "choices": [
-        "The Mall of Shopping",
-        "The Cliffs of Insanity",
-        "The Farm of Crops",
-        "The Road of Traffic"
+        "Laundry",
+        "His father / revenge and honor"
       ],
       "correct": 1
     },
     {
-      "id": "pbr-011",
+      "id": "pb-007",
       "q": "What is Westley's nickname when masked?",
       "choices": [
-        "The Blue Knight",
         "The Red Baron",
+        "The Grey Fox",
         "The Dread Pirate Roberts",
-        "The Grey Fox"
+        "The Blue Knight"
       ],
       "correct": 2
     },
     {
-      "id": "pbr-012",
-      "q": "What is one reason people love it?",
-      "choices": [
-        "Gore",
-        "Silence",
-        "Taxes",
-        "Quotable fairy tale spoof with heart"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "pbr-013",
-      "q": "What is one good message?",
-      "choices": [
-        "Love and loyalty matter",
-        "Be mean",
-        "Quit early",
-        "Ignore friends"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pbr-014",
-      "q": "What is one of the funniest bits?",
-      "choices": [
-        "Silence",
-        "Over-the-top villains and wordplay",
-        "Traffic",
-        "Laundry"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "pbr-015",
+      "id": "pb-008",
       "q": "Who is Prince Humperdinck?",
       "choices": [
-        "The hero",
-        "The giant",
+        "The cook",
         "The scheming prince",
-        "The cook"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "pbr-016",
-      "q": "Would this be good for family game night?",
-      "choices": [
-        "No",
-        "Only adults",
-        "Only silence",
-        "Yes"
+        "The hero",
+        "The giant"
       ],
       "correct": 3
     },
     {
-      "id": "pbr-017",
-      "q": "What is one of the most famous lines?",
+      "id": "pb-009",
+      "q": "Who is the farm boy turned hero in The Princess Bride?",
       "choices": [
-        "As you wish / My name is Inigo Montoya",
-        "Bazinga",
-        "Pivot",
-        "Ew David"
+        "Westley",
+        "Inigo",
+        "Fezzik",
+        "Humperdinck"
       ],
       "correct": 0
     },
     {
-      "id": "pbr-018",
-      "q": "What is one of the story frames?",
+      "id": "pb-010",
+      "q": "Who says \"Inconceivable!\"?",
       "choices": [
-        "A diary",
-        "A grandfather reading to a kid",
-        "A cooking blog",
-        "A sports cast"
+        "Inigo",
+        "Fezzik",
+        "Humperdinck",
+        "Vizzini"
       ],
       "correct": 1
     },
     {
-      "id": "pbr-019",
-      "q": "Would teens like this too?",
+      "id": "pb-011",
+      "q": "Who is the six-fingered man Count?",
       "choices": [
-        "No",
-        "Only babies",
-        "Yes, classic cult favorite",
-        "Only silence"
+        "Count Vizzini",
+        "Count Fezzik",
+        "Count Rugen",
+        "Count Humperdinck"
       ],
       "correct": 2
     },
     {
-      "id": "pbr-020",
-      "q": "What is one of the best parts?",
+      "id": "pb-012",
+      "q": "What does Westley say a lot?",
       "choices": [
-        "Gore",
-        "Fear",
-        "Greed",
-        "Adventure with comedy"
+        "Hello, my name is",
+        "As you wish",
+        "Inconceivable",
+        "Have fun storming the castle"
       ],
       "correct": 3
     },
     {
-      "id": "pbr-021",
-      "q": "What is one of the swamp / pit vibes?",
+      "id": "pb-013",
+      "q": "Who is Miracle Max?",
       "choices": [
-        "The Fire Swamp / dangers of the quest",
-        "A beach party",
-        "A farm day",
-        "A mall trip"
+        "A miracle worker who revives Westley",
+        "A priest",
+        "A coach",
+        "A giant"
       ],
       "correct": 0
     },
     {
-      "id": "pbr-022",
-      "q": "What is one of the sweetest beats?",
+      "id": "pb-014",
+      "q": "Who plays Miracle Max in the movie?",
       "choices": [
-        "Only war",
-        "Westley and Buttercup love story told with jokes",
-        "Only silence",
-        "Only taxes"
+        "Robin Williams",
+        "Steve Martin",
+        "Jack Black",
+        "Billy Crystal"
       ],
       "correct": 1
     },
     {
-      "id": "pbr-023",
-      "q": "Would this work for mixed ages?",
+      "id": "pb-015",
+      "q": "What is the name of the book / story framing device?",
       "choices": [
-        "No",
-        "Only silence",
-        "Yes",
-        "Only war"
+        "A movie only",
+        "A letter",
+        "A grandfather reads the book to a boy",
+        "A diary"
       ],
       "correct": 2
     },
     {
-      "id": "pbr-024",
-      "q": "What is one of the sword fight vibes?",
+      "id": "pb-016",
+      "q": "What is the name of the Cliffs of Insanity?",
       "choices": [
-        "Only cooking",
-        "Only farming",
-        "Only sleeping",
-        "Swashbuckling duels"
+        "A desert",
+        "A giant cliff they climb",
+        "A castle",
+        "A forest"
       ],
       "correct": 3
     },
     {
-      "id": "pbr-025",
-      "q": "What is one of the best takeaways?",
+      "id": "pb-017",
+      "q": "What is the name of the Fire Swamp?",
       "choices": [
-        "Fairy tales can be funny and kind",
-        "Be mean",
-        "Quit early",
-        "Ignore friends"
+        "A dangerous swamp with R.O.U.S.s",
+        "A candy land",
+        "A beach",
+        "A city"
       ],
       "correct": 0
+    },
+    {
+      "id": "pb-018",
+      "q": "What are R.O.U.S.s?",
+      "choices": [
+        "Racing horses",
+        "Royal guards",
+        "Rope snakes",
+        "Rodents Of Unusual Size"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pb-019",
+      "q": "What is the name of the sword fight on the cliffs?",
+      "choices": [
+        "Inigo vs Rugen",
+        "Vizzini vs Westley",
+        "Westley vs Inigo",
+        "Westley vs Fezzik"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pb-020",
+      "q": "Who wins the sword fight on the cliffs?",
+      "choices": [
+        "Rugen",
+        "Westley and Inigo (they respect each other / Westley wins but Inigo survives)",
+        "Fezzik",
+        "Humperdinck"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pb-021",
+      "q": "What is the name of the Battle of Wits?",
+      "choices": [
+        "The poisoned cup scene with Vizzini",
+        "The sword fight",
+        "The fire swamp",
+        "The wedding"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pb-022",
+      "q": "What is the poison called in the Battle of Wits?",
+      "choices": [
+        "Deadly nightshade",
+        "Miracle dust",
+        "Truth serum",
+        "Iocane powder"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pb-023",
+      "q": "Who is Buttercup's true love before the prince?",
+      "choices": [
+        "Fezzik",
+        "Vizzini",
+        "Westley",
+        "Humperdinck"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pb-024",
+      "q": "What is the name of the giant's favorite rhyme style?",
+      "choices": [
+        "Max raps",
+        "Fezzik rhymes",
+        "Inigo poems",
+        "Vizzini songs"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pb-025",
+      "q": "What does Inigo say when he finds Westley mostly dead?",
+      "choices": [
+        "He seeks Miracle Max",
+        "He gives up",
+        "He marries Buttercup",
+        "He becomes a pirate"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pb-026",
+      "q": "What is the name of the swamp creatures?",
+      "choices": [
+        "ROUS rats only",
+        "Fire eels",
+        "Mud dragons",
+        "R.O.U.S.s"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pb-027",
+      "q": "What is the name of the villain's torture machine?",
+      "choices": [
+        "The Rack",
+        "The Needle",
+        "The Machine",
+        "The Pit"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pb-028",
+      "q": "What is the name of the story's famous line about true love?",
+      "choices": [
+        "Winter is coming",
+        "True love / as you wish",
+        "To infinity",
+        "May the odds"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pb-029",
+      "q": "What is the name of the Impressive Clergyman?",
+      "choices": [
+        "The Impressive Clergyman",
+        "The Priest",
+        "The Bishop",
+        "The Pastor"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pb-030",
+      "q": "Who says \"Mawage\"?",
+      "choices": [
+        "Humperdinck",
+        "Westley",
+        "Vizzini",
+        "The Impressive Clergyman"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pb-031",
+      "q": "What is the name of the prince's kingdom?",
+      "choices": [
+        "Arendelle",
+        "Agrabah",
+        "Florin",
+        "Guilder"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pb-032",
+      "q": "What is the neighboring kingdom?",
+      "choices": [
+        "Narnia",
+        "Guilder",
+        "Florin",
+        "Agrabah"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pb-033",
+      "q": "What is the name of the swamp / fire pits?",
+      "choices": [
+        "The Fire Swamp",
+        "The Dark Forest",
+        "The Sand Sea",
+        "The Ice Caves"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pb-034",
+      "q": "What is the name of the famous swordsman's quest?",
+      "choices": [
+        "Find a princess",
+        "Win a race",
+        "Cook a meal",
+        "Kill the six-fingered man"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pb-035",
+      "q": "What is the name of the giant's strength scene?",
+      "choices": [
+        "A race",
+        "A dance",
+        "Fezzik's strength / boulder",
+        "A sword fight"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pb-036",
+      "q": "What is the name of the mostly dead / all dead joke?",
+      "choices": [
+        "The wedding",
+        "Miracle Max's \"mostly dead\" line",
+        "The poison scene",
+        "The fire swamp"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pb-037",
+      "q": "What is the name of the author?",
+      "choices": [
+        "William Goldman",
+        "Rob Reiner",
+        "Cary Elwes",
+        "Mandy Patinkin"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pb-038",
+      "q": "What is the name of the movie director?",
+      "choices": [
+        "Steven Spielberg",
+        "John Hughes",
+        "Wes Anderson",
+        "Rob Reiner"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pb-039",
+      "q": "What is the name of the boy in the framing story?",
+      "choices": [
+        "The son",
+        "The student",
+        "The grandson",
+        "The nephew"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pb-040",
+      "q": "What is the name of the famous sword phrase Inigo says?",
+      "choices": [
+        "Mawage",
+        "Hello. My name is Inigo Montoya. You killed my father. Prepare to die.",
+        "As you wish",
+        "Inconceivable"
+      ],
+      "correct": 3
     }
   ]
 }

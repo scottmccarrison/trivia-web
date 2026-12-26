@@ -103,17 +103,6 @@
     },
     {
       "id": "bbc-010",
-      "q": "What makes their babysitting business easy for parents?",
-      "choices": [
-        "They only babysit on weekends",
-        "They work for free",
-        "They only babysit at the school",
-        "Parents call one number and reach a sitter"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "bbc-011",
       "q": "What is the name of Kristy's younger brother?",
       "choices": [
         "Charlie",
@@ -124,7 +113,7 @@
       "correct": 2
     },
     {
-      "id": "bbc-012",
+      "id": "bbc-011",
       "q": "What is Kristy's last name?",
       "choices": [
         "Kishi",
@@ -135,7 +124,7 @@
       "correct": 3
     },
     {
-      "id": "bbc-013",
+      "id": "bbc-012",
       "q": "What sport does Kristy love and coach?",
       "choices": [
         "Softball / baseball",
@@ -146,7 +135,7 @@
       "correct": 0
     },
     {
-      "id": "bbc-014",
+      "id": "bbc-013",
       "q": "What is the name of the little-kids softball team Kristy coaches?",
       "choices": [
         "Stoneybrook Sluggers",
@@ -157,7 +146,7 @@
       "correct": 1
     },
     {
-      "id": "bbc-015",
+      "id": "bbc-014",
       "q": "Who is Mary Anne's boyfriend from Kentucky?",
       "choices": [
         "Ben Hobart",
@@ -168,7 +157,7 @@
       "correct": 2
     },
     {
-      "id": "bbc-016",
+      "id": "bbc-015",
       "q": "What health condition does Stacey have?",
       "choices": [
         "Migraines",
@@ -179,7 +168,7 @@
       "correct": 3
     },
     {
-      "id": "bbc-017",
+      "id": "bbc-016",
       "q": "What does Claudia love besides art?",
       "choices": [
         "Mystery novels and junk food",
@@ -190,7 +179,7 @@
       "correct": 0
     },
     {
-      "id": "bbc-018",
+      "id": "bbc-017",
       "q": "What is the name of the club notebook used for job notes?",
       "choices": [
         "The job journal",
@@ -201,7 +190,7 @@
       "correct": 1
     },
     {
-      "id": "bbc-019",
+      "id": "bbc-018",
       "q": "Who is Kristy's mother later married to?",
       "choices": [
         "John McGill",
@@ -212,7 +201,7 @@
       "correct": 2
     },
     {
-      "id": "bbc-020",
+      "id": "bbc-019",
       "q": "What is the name of Watson's daughter from Little Sister?",
       "choices": [
         "Claire Pike",
@@ -223,7 +212,7 @@
       "correct": 3
     },
     {
-      "id": "bbc-021",
+      "id": "bbc-020",
       "q": "What is the name of the younger Baby-Sitters Little Sister star?",
       "choices": [
         "Karen Brewer",
@@ -234,7 +223,7 @@
       "correct": 0
     },
     {
-      "id": "bbc-022",
+      "id": "bbc-021",
       "q": "Who is the ballet-loving member who joins the club?",
       "choices": [
         "Dawn Schafer",
@@ -245,7 +234,7 @@
       "correct": 1
     },
     {
-      "id": "bbc-023",
+      "id": "bbc-022",
       "q": "Who is the book-loving member with a big family of siblings?",
       "choices": [
         "Dawn Schafer",
@@ -256,7 +245,7 @@
       "correct": 2
     },
     {
-      "id": "bbc-024",
+      "id": "bbc-023",
       "q": "How many kids are in the Pike family?",
       "choices": [
         "Six",
@@ -267,7 +256,7 @@
       "correct": 3
     },
     {
-      "id": "bbc-025",
+      "id": "bbc-024",
       "q": "What is the name of the middle school the girls attend?",
       "choices": [
         "Stoneybrook Middle School",
@@ -278,7 +267,7 @@
       "correct": 0
     },
     {
-      "id": "bbc-026",
+      "id": "bbc-025",
       "q": "What is Claudia's grandmother's name?",
       "choices": [
         "Nana",
@@ -289,7 +278,7 @@
       "correct": 1
     },
     {
-      "id": "bbc-027",
+      "id": "bbc-026",
       "q": "What are Kristy's two older brothers named?",
       "choices": [
         "Sam and Watson",
@@ -300,7 +289,7 @@
       "correct": 2
     },
     {
-      "id": "bbc-028",
+      "id": "bbc-027",
       "q": "Which brother drives the club to babysitting jobs?",
       "choices": [
         "Watson",
@@ -311,7 +300,7 @@
       "correct": 3
     },
     {
-      "id": "bbc-029",
+      "id": "bbc-028",
       "q": "Who is the associate member who is also a neighbor?",
       "choices": [
         "Shannon Kilbourne",
@@ -322,7 +311,7 @@
       "correct": 0
     },
     {
-      "id": "bbc-030",
+      "id": "bbc-029",
       "q": "Who is the rival who sometimes competes with the club?",
       "choices": [
         "Shannon Kilbourne",
@@ -333,7 +322,7 @@
       "correct": 1
     },
     {
-      "id": "bbc-031",
+      "id": "bbc-030",
       "q": "What city did Stacey live in before Stoneybrook?",
       "choices": [
         "Chicago",
@@ -344,7 +333,7 @@
       "correct": 2
     },
     {
-      "id": "bbc-032",
+      "id": "bbc-031",
       "q": "What is the name of Dawn's younger brother?",
       "choices": [
         "Charlie",
@@ -355,7 +344,7 @@
       "correct": 3
     },
     {
-      "id": "bbc-033",
+      "id": "bbc-032",
       "q": "What is Mary Anne's dad's name?",
       "choices": [
         "Richard Spier",
@@ -366,7 +355,7 @@
       "correct": 0
     },
     {
-      "id": "bbc-034",
+      "id": "bbc-033",
       "q": "What is Kristy's big idea in the first book?",
       "choices": [
         "Move to California",
@@ -377,7 +366,7 @@
       "correct": 1
     },
     {
-      "id": "bbc-035",
+      "id": "bbc-034",
       "q": "What is the first book in the series called?",
       "choices": [
         "Mary Anne Saves the Day",
@@ -388,18 +377,7 @@
       "correct": 2
     },
     {
-      "id": "bbc-036",
-      "q": "What is a common theme of the books?",
-      "choices": [
-        "Horse racing",
-        "Friendship and responsibility",
-        "Space travel",
-        "Mystery novels only"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "bbc-037",
+      "id": "bbc-035",
       "q": "Who has a stepbrother and stepsister after the family changes?",
       "choices": [
         "Kristy (Karen and Andrew Brewer)",
@@ -410,7 +388,7 @@
       "correct": 0
     },
     {
-      "id": "bbc-038",
+      "id": "bbc-036",
       "q": "What kind of drawings often appear in the books?",
       "choices": [
         "Paintings",
@@ -421,7 +399,7 @@
       "correct": 1
     },
     {
-      "id": "bbc-039",
+      "id": "bbc-037",
       "q": "Who is the shyest main club member?",
       "choices": [
         "Stacey McGill",
@@ -432,7 +410,7 @@
       "correct": 2
     },
     {
-      "id": "bbc-040",
+      "id": "bbc-038",
       "q": "What is the name of the Netflix show based on the books?",
       "choices": [
         "The Sitting Club",

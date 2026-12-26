@@ -18,9 +18,9 @@
       "q": "What is the giant friendly forest spirit in My Neighbor Totoro?",
       "choices": [
         "Ponyo",
-        "Totoro",
         "Howl",
-        "Calcifer"
+        "Calcifer",
+        "Totoro"
       ],
       "correct": 1
     },
@@ -28,10 +28,10 @@
       "id": "ghb-003",
       "q": "What kind of creature is Totoro?",
       "choices": [
-        "A dragon",
         "A cat bus only",
+        "A wizard",
         "A forest spirit",
-        "A wizard"
+        "A dragon"
       ],
       "correct": 2
     },
@@ -39,10 +39,10 @@
       "id": "ghb-004",
       "q": "In Spirited Away, what is Chihiro's job in the spirit world?",
       "choices": [
-        "Baking bread",
-        "Flying a plane",
         "Farming",
-        "Working in a bathhouse"
+        "Working in a bathhouse",
+        "Baking bread",
+        "Flying a plane"
       ],
       "correct": 3
     },
@@ -62,9 +62,9 @@
       "q": "In Kiki's Delivery Service, what is Kiki's talent?",
       "choices": [
         "Cooking",
-        "Witch flying / delivery service",
         "Farming",
-        "Boxing"
+        "Boxing",
+        "Witch flying / delivery service"
       ],
       "correct": 1
     },
@@ -72,10 +72,10 @@
       "id": "ghb-007",
       "q": "In Ponyo, what kind of creature is Ponyo?",
       "choices": [
-        "A cat",
         "A bird",
+        "A horse",
         "A goldfish / magical girl fish",
-        "A horse"
+        "A cat"
       ],
       "correct": 2
     },
@@ -83,59 +83,15 @@
       "id": "ghb-008",
       "q": "In Howl's Moving Castle, what is Howl's home?",
       "choices": [
-        "A boat",
-        "A treehouse",
         "A train",
-        "A moving castle"
+        "A moving castle",
+        "A boat",
+        "A treehouse"
       ],
       "correct": 3
     },
     {
       "id": "ghb-009",
-      "q": "What is one theme of Ghibli films?",
-      "choices": [
-        "Wonder, nature, and kindness",
-        "War only",
-        "Taxes",
-        "Silence"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "ghb-010",
-      "q": "Would this work for family trivia?",
-      "choices": [
-        "No, too adult",
-        "Yes, beautiful family films",
-        "No, silent",
-        "No, war"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "ghb-011",
-      "q": "What is one reason people love Ghibli?",
-      "choices": [
-        "Gore",
-        "Silence",
-        "Gentle magic and gorgeous worlds",
-        "Traffic"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "ghb-012",
-      "q": "What is one good message?",
-      "choices": [
-        "Be mean",
-        "Quit early",
-        "Ignore friends",
-        "Respect nature and be brave"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "ghb-013",
       "q": "In Totoro, what is the famous bus?",
       "choices": [
         "The Cat Bus",
@@ -146,29 +102,7 @@
       "correct": 0
     },
     {
-      "id": "ghb-014",
-      "q": "What is one of the food vibes in Ghibli?",
-      "choices": [
-        "Only salads",
-        "Cozy delicious food scenes",
-        "Only soap",
-        "Only rocks"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "ghb-015",
-      "q": "What is one of the best parts?",
-      "choices": [
-        "Gore",
-        "Fear",
-        "Imagination and heart",
-        "Greed"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "ghb-016",
+      "id": "ghb-010",
       "q": "In Princess Mononoke, what is a big theme?",
       "choices": [
         "Cooking contests",
@@ -176,106 +110,337 @@
         "Laundry",
         "Nature vs industry"
       ],
+      "correct": 1
+    },
+    {
+      "id": "ghb-011",
+      "q": "In Kiki, where does she live / deliver?",
+      "choices": [
+        "A fort",
+        "A mall",
+        "A seaside town",
+        "A desert"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ghb-012",
+      "q": "Who co-founded Studio Ghibli?",
+      "choices": [
+        "Akira Kurosawa",
+        "Hayao Miyazaki",
+        "Walt Disney",
+        "Steven Spielberg"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ghb-013",
+      "q": "What is the name of the girl who works in a bathhouse in Spirited Away?",
+      "choices": [
+        "Chihiro",
+        "Satsuki",
+        "Kiki",
+        "Sheeta"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ghb-014",
+      "q": "What is the name of the bathhouse spirit boss?",
+      "choices": [
+        "Zeniba",
+        "No-Face",
+        "Haku",
+        "Yubaba"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ghb-015",
+      "q": "What is the name of the boy who is a river spirit in Spirited Away?",
+      "choices": [
+        "Kamaji",
+        "Lin",
+        "Haku",
+        "No-Face"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ghb-016",
+      "q": "What is the name of the witch delivery girl?",
+      "choices": [
+        "Sheeta",
+        "Kiki",
+        "Satsuki",
+        "Chihiro"
+      ],
       "correct": 3
     },
     {
       "id": "ghb-017",
-      "q": "What is one of the fun spirit ideas?",
+      "q": "What is the name of Kiki's cat?",
       "choices": [
-        "Little soot sprites and spirits",
-        "Only robots",
-        "Only sharks",
-        "Only trains"
+        "Jiji",
+        "Luna",
+        "Kiki is the girl",
+        "Muta"
       ],
       "correct": 0
     },
     {
       "id": "ghb-018",
-      "q": "Would kids enjoy Totoro and Ponyo?",
+      "q": "What is the name of the giant forest spirit in Princess Mononoke?",
       "choices": [
-        "No",
-        "Yes, perfect for kids",
-        "Only adults",
-        "Only silence"
+        "Totoro",
+        "No-Face",
+        "Haku",
+        "The Forest Spirit / Deer God"
       ],
       "correct": 1
     },
     {
       "id": "ghb-019",
-      "q": "What is one of the studio's strengths?",
+      "q": "What is the name of the big friendly forest creature in My Neighbor Totoro?",
       "choices": [
-        "Gore",
-        "Silence",
-        "Strong characters and quiet wonder",
-        "Taxes"
+        "Ponyo",
+        "Porco",
+        "Totoro",
+        "Catbus"
       ],
       "correct": 2
     },
     {
       "id": "ghb-020",
-      "q": "In Kiki, where does she live / deliver?",
+      "q": "What is the name of the bus creature in Totoro?",
       "choices": [
-        "A desert",
-        "A fort",
-        "A mall",
-        "A seaside town"
+        "Moonbus",
+        "Catbus",
+        "Dogbus",
+        "Totoro"
       ],
       "correct": 3
     },
     {
       "id": "ghb-021",
-      "q": "What is one of the best kid takeaways?",
+      "q": "What is the name of the girl in My Neighbor Totoro who is older sister?",
       "choices": [
-        "Kindness and courage",
-        "Be mean",
-        "Quit early",
-        "Ignore friends"
+        "Satsuki",
+        "Mei",
+        "Chihiro",
+        "Kiki"
       ],
       "correct": 0
     },
     {
       "id": "ghb-022",
-      "q": "What is one of the famous Ghibli images?",
+      "q": "What is the name of the younger sister in Totoro?",
       "choices": [
-        "A robot",
-        "Totoro in the rain with an umbrella",
-        "A shark",
-        "A race car"
+        "Satsuki",
+        "Chihiro",
+        "Ponyo",
+        "Mei"
       ],
       "correct": 1
     },
     {
       "id": "ghb-023",
-      "q": "Would this be good for mixed-age trivia?",
+      "q": "What is the name of the girl who is a goldfish in Ponyo?",
       "choices": [
-        "No",
-        "Only adults",
-        "Yes",
-        "Only silence"
+        "Kiki",
+        "San",
+        "Ponyo",
+        "Satsuki"
       ],
       "correct": 2
     },
     {
       "id": "ghb-024",
-      "q": "What is one of the best family notes?",
+      "q": "What is the name of the boy in Ponyo?",
       "choices": [
-        "Greed",
-        "Fear",
-        "Meanness",
-        "Cozy adventure and heart"
+        "Sota",
+        "Sosuke",
+        "Satsuke",
+        "Sasuke"
       ],
       "correct": 3
     },
     {
       "id": "ghb-025",
-      "q": "What is one of the film vibes?",
+      "q": "What is the name of the warrior princess in Princess Mononoke?",
       "choices": [
-        "Soft fantasy adventure",
-        "Horror",
-        "War",
-        "Cooking"
+        "San",
+        "Chihiro",
+        "Kiki",
+        "Nausica\u00e4"
       ],
       "correct": 0
+    },
+    {
+      "id": "ghb-026",
+      "q": "What is the name of the ironworks leader in Mononoke?",
+      "choices": [
+        "San",
+        "Ashitaka",
+        "Moro",
+        "Lady Eboshi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ghb-027",
+      "q": "What is the name of the cursed prince in Mononoke?",
+      "choices": [
+        "Haku",
+        "Howl",
+        "Ashitaka",
+        "San"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ghb-028",
+      "q": "What is the name of the moving castle wizard?",
+      "choices": [
+        "Suliman",
+        "Howl",
+        "Calcifer",
+        "Turnip Head"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ghb-029",
+      "q": "What is the name of the fire demon in Howl's Moving Castle?",
+      "choices": [
+        "Calcifer",
+        "Howl",
+        "Markl",
+        "Suliman"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ghb-030",
+      "q": "What is the name of the hat maker in Howl's Moving Castle?",
+      "choices": [
+        "Howl",
+        "Lettie",
+        "Martha",
+        "Sophie"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ghb-031",
+      "q": "What is the name of the flying castle?",
+      "choices": [
+        "The Forest Spirit",
+        "The Catbus",
+        "Howl's Moving Castle",
+        "The Bathhouse"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ghb-032",
+      "q": "What is the name of the WWII pig pilot film?",
+      "choices": [
+        "My Neighbor Totoro",
+        "Porco Rosso",
+        "The Wind Rises",
+        "Grave of the Fireflies"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ghb-033",
+      "q": "What is the name of the plane designer film?",
+      "choices": [
+        "The Wind Rises",
+        "Porco Rosso",
+        "Kiki",
+        "Ponyo"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ghb-034",
+      "q": "What is the name of the sad war story with siblings?",
+      "choices": [
+        "The Wind Rises",
+        "Mononoke",
+        "Totoro",
+        "Grave of the Fireflies"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ghb-035",
+      "q": "What is the name of the valley of the wind girl?",
+      "choices": [
+        "Chihiro",
+        "Kiki",
+        "Nausica\u00e4",
+        "San"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ghb-036",
+      "q": "What is the name of the bathhouse train scene spirit?",
+      "choices": [
+        "Lin",
+        "No-Face",
+        "Haku",
+        "Yubaba"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ghb-037",
+      "q": "What is the name of the girl who loses her name in Spirited Away?",
+      "choices": [
+        "Chihiro",
+        "Yubaba",
+        "San",
+        "Lin"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ghb-038",
+      "q": "What is the name of the dragon form of Haku?",
+      "choices": [
+        "A sea serpent",
+        "A bird",
+        "A wolf",
+        "A river dragon"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ghb-039",
+      "q": "What is the name of the paper birds / magic in Howl?",
+      "choices": [
+        "Bathhouse doors",
+        "Forest seeds",
+        "Howl's contracts / paper people",
+        "Catbus tickets"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ghb-040",
+      "q": "What is the name of the studio's mascot-ish big creature?",
+      "choices": [
+        "Catbus",
+        "Totoro",
+        "Ponyo",
+        "Calcifer"
+      ],
+      "correct": 3
     }
   ]
 }

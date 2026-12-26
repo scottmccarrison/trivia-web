@@ -50,7 +50,7 @@
   {
     "id": "vietnam-war",
     "name": "Vietnam War",
-    "questionCount": 40,
+    "questionCount": 39,
     "topic": "us-history"
   },
   {
@@ -140,7 +140,7 @@
   {
     "id": "european-history",
     "name": "European History",
-    "questionCount": 39,
+    "questionCount": 38,
     "topic": "world"
   },
   {
@@ -194,7 +194,7 @@
   {
     "id": "physics",
     "name": "Physics",
-    "questionCount": 36,
+    "questionCount": 35,
     "topic": "science-nature"
   },
   {
@@ -206,7 +206,7 @@
   {
     "id": "technology",
     "name": "Technology",
-    "questionCount": 40,
+    "questionCount": 38,
     "topic": "science-nature"
   },
   {
@@ -224,7 +224,7 @@
   {
     "id": "dinosaurs",
     "name": "Dinosaurs",
-    "questionCount": 40,
+    "questionCount": 39,
     "topic": "science-nature"
   },
   {
@@ -266,7 +266,7 @@
   {
     "id": "comics",
     "name": "Comics",
-    "questionCount": 66,
+    "questionCount": 65,
     "topic": "entertainment"
   },
   {
@@ -562,7 +562,7 @@
   {
     "id": "avatar-last-airbender",
     "name": "Avatar: The Last Airbender",
-    "questionCount": 40,
+    "questionCount": 39,
     "topic": "tv-movies",
     "difficulty": "medium",
     "audience": "family"
@@ -570,7 +570,7 @@
   {
     "id": "disney-classics",
     "name": "Disney Classics",
-    "questionCount": 40,
+    "questionCount": 37,
     "topic": "tv-movies",
     "difficulty": "easy",
     "audience": "family"
@@ -578,7 +578,7 @@
   {
     "id": "pixar",
     "name": "Pixar",
-    "questionCount": 40,
+    "questionCount": 31,
     "topic": "tv-movies",
     "difficulty": "easy",
     "audience": "family"
@@ -586,7 +586,7 @@
   {
     "id": "frozen",
     "name": "Frozen",
-    "questionCount": 40,
+    "questionCount": 27,
     "topic": "tv-movies",
     "difficulty": "easy",
     "audience": "kids"
@@ -610,7 +610,7 @@
   {
     "id": "toy-story",
     "name": "Toy Story",
-    "questionCount": 40,
+    "questionCount": 27,
     "topic": "tv-movies",
     "difficulty": "easy",
     "audience": "family"
@@ -618,7 +618,7 @@
   {
     "id": "percy-jackson",
     "name": "Percy Jackson",
-    "questionCount": 45,
+    "questionCount": 32,
     "topic": "book-worlds",
     "difficulty": "medium",
     "audience": "teens"
@@ -634,7 +634,7 @@
   {
     "id": "keepers-of-the-lost-city",
     "name": "Keepers of the Lost City",
-    "questionCount": 40,
+    "questionCount": 38,
     "topic": "book-worlds",
     "difficulty": "medium",
     "audience": "teens"
@@ -642,7 +642,7 @@
   {
     "id": "wings-of-fire",
     "name": "Wings of Fire",
-    "questionCount": 40,
+    "questionCount": 39,
     "topic": "book-worlds",
     "difficulty": "medium",
     "audience": "teens"
@@ -796,7 +796,7 @@
   {
     "id": "scooby-doo",
     "name": "Scooby-Doo",
-    "questionCount": 40,
+    "questionCount": 35,
     "topic": "tv-movies",
     "difficulty": "easy",
     "audience": "kids"
@@ -830,7 +830,7 @@
   {
     "id": "miraculous-ladybug",
     "name": "Miraculous Ladybug",
-    "questionCount": 39,
+    "questionCount": 38,
     "topic": "tv-movies",
     "difficulty": "easy",
     "audience": "kids"
@@ -838,7 +838,7 @@
   {
     "id": "shrek",
     "name": "Shrek",
-    "questionCount": 38,
+    "questionCount": 34,
     "topic": "tv-movies",
     "difficulty": "medium",
     "audience": "family"
@@ -846,13 +846,13 @@
   {
     "id": "despicable-me",
     "name": "Despicable Me / Minions",
-    "questionCount": 25,
+    "questionCount": 36,
     "topic": "tv-movies"
   },
   {
     "id": "kung-fu-panda",
     "name": "Kung Fu Panda",
-    "questionCount": 25,
+    "questionCount": 37,
     "topic": "tv-movies",
     "difficulty": "medium",
     "audience": "kids"
@@ -860,7 +860,7 @@
   {
     "id": "how-to-train-your-dragon",
     "name": "How to Train Your Dragon",
-    "questionCount": 25,
+    "questionCount": 37,
     "topic": "tv-movies",
     "difficulty": "medium",
     "audience": "family"
@@ -876,7 +876,7 @@
   {
     "id": "narnia",
     "name": "The Chronicles of Narnia",
-    "questionCount": 39,
+    "questionCount": 36,
     "topic": "book-worlds",
     "difficulty": "medium",
     "audience": "family"
@@ -884,13 +884,13 @@
   {
     "id": "series-of-unfortunate-events",
     "name": "A Series of Unfortunate Events",
-    "questionCount": 25,
+    "questionCount": 39,
     "topic": "book-worlds"
   },
   {
     "id": "magic-tree-house",
     "name": "Magic Tree House",
-    "questionCount": 25,
+    "questionCount": 33,
     "topic": "book-worlds",
     "difficulty": "easy",
     "audience": "kids"
@@ -898,7 +898,7 @@
   {
     "id": "dork-diaries",
     "name": "Dork Diaries",
-    "questionCount": 25,
+    "questionCount": 38,
     "topic": "book-worlds"
   },
   {
@@ -920,7 +920,7 @@
   {
     "id": "tom-and-jerry",
     "name": "Tom and Jerry",
-    "questionCount": 25,
+    "questionCount": 38,
     "topic": "tv-movies",
     "difficulty": "easy",
     "audience": "kids"
@@ -928,7 +928,7 @@
   {
     "id": "my-little-pony",
     "name": "My Little Pony",
-    "questionCount": 25,
+    "questionCount": 39,
     "topic": "tv-movies",
     "difficulty": "easy",
     "audience": "kids"
@@ -936,7 +936,7 @@
   {
     "id": "studio-ghibli",
     "name": "Studio Ghibli",
-    "questionCount": 25,
+    "questionCount": 40,
     "topic": "tv-movies",
     "difficulty": "medium",
     "audience": "family"
@@ -944,7 +944,7 @@
   {
     "id": "paddington",
     "name": "Paddington",
-    "questionCount": 25,
+    "questionCount": 39,
     "topic": "tv-movies",
     "difficulty": "easy",
     "audience": "kids"
@@ -952,7 +952,7 @@
   {
     "id": "matilda",
     "name": "Matilda",
-    "questionCount": 25,
+    "questionCount": 38,
     "topic": "tv-movies",
     "difficulty": "easy",
     "audience": "kids"
@@ -960,7 +960,7 @@
   {
     "id": "willy-wonka",
     "name": "Willy Wonka",
-    "questionCount": 25,
+    "questionCount": 39,
     "topic": "tv-movies",
     "difficulty": "easy",
     "audience": "kids"
@@ -968,25 +968,25 @@
   {
     "id": "princess-bride",
     "name": "The Princess Bride",
-    "questionCount": 25,
+    "questionCount": 40,
     "topic": "tv-movies"
   },
   {
     "id": "geronimo-stilton",
     "name": "Geronimo Stilton",
-    "questionCount": 25,
+    "questionCount": 36,
     "topic": "book-worlds"
   },
   {
     "id": "babysitters-club",
     "name": "The Baby-Sitters Club",
-    "questionCount": 40,
+    "questionCount": 38,
     "topic": "book-worlds"
   },
   {
     "id": "stranger-things",
     "name": "Stranger Things",
-    "questionCount": 40,
+    "questionCount": 39,
     "topic": "tv-movies",
     "difficulty": "medium",
     "audience": "teens"
@@ -994,7 +994,7 @@
   {
     "id": "bad-guys",
     "name": "The Bad Guys",
-    "questionCount": 25,
+    "questionCount": 39,
     "topic": "tv-movies"
   },
   {
@@ -1064,7 +1064,7 @@
   {
     "id": "hamilton",
     "name": "Hamilton (Musical)",
-    "questionCount": 40,
+    "questionCount": 36,
     "topic": "music",
     "difficulty": "medium",
     "audience": "family"

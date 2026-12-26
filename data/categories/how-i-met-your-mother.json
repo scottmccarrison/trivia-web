@@ -18,9 +18,9 @@
       "q": "Who is Ted's best friend / lawyer?",
       "choices": [
         "Barney",
-        "Marshall Eriksen",
         "Lily",
-        "Robin"
+        "Robin",
+        "Marshall Eriksen"
       ],
       "correct": 1
     },
@@ -28,10 +28,10 @@
       "id": "him-003",
       "q": "Who is Marshall's wife / kindergarten teacher?",
       "choices": [
-        "Robin",
         "Tracy",
+        "Nora",
         "Lily Aldrin",
-        "Nora"
+        "Robin"
       ],
       "correct": 2
     },
@@ -39,10 +39,10 @@
       "id": "him-004",
       "q": "Who is the Canadian news reporter friend?",
       "choices": [
-        "Lily",
-        "Tracy",
         "Nora",
-        "Robin Scherbatsky"
+        "Robin Scherbatsky",
+        "Lily",
+        "Tracy"
       ],
       "correct": 3
     },
@@ -62,9 +62,9 @@
       "q": "What is Barney's famous line energy?",
       "choices": [
         "How you doin'",
-        "Legend... wait for it... dary / suits",
         "Bazinga",
-        "Pivot!"
+        "Pivot!",
+        "Legend... wait for it... dary / suits"
       ],
       "correct": 1
     },
@@ -72,10 +72,10 @@
       "id": "him-007",
       "q": "What is the group's favorite bar?",
       "choices": [
-        "Central Perk",
         "Monk's Cafe",
+        "The Peach Pit",
         "MacLaren's Pub",
-        "The Peach Pit"
+        "Central Perk"
       ],
       "correct": 2
     },
@@ -83,10 +83,10 @@
       "id": "him-008",
       "q": "What city is the show set in?",
       "choices": [
-        "Chicago",
-        "Seattle",
         "Miami",
-        "New York City"
+        "New York City",
+        "Chicago",
+        "Seattle"
       ],
       "correct": 3
     },
@@ -106,124 +106,80 @@
       "q": "What is Lily's passion?",
       "choices": [
         "Surgery",
-        "Art and teaching",
         "Trucking",
-        "Flying"
+        "Flying",
+        "Art and teaching"
       ],
       "correct": 1
     },
     {
       "id": "him-011",
-      "q": "What is one theme?",
+      "q": "What is Ted's job?",
       "choices": [
-        "War",
-        "Space",
-        "Friendship and finding love over time",
-        "Taxes"
+        "Baker",
+        "Pilot",
+        "Architect",
+        "Doctor"
       ],
       "correct": 2
     },
     {
       "id": "him-012",
-      "q": "What is Ted's job?",
+      "q": "Who is Tracy / the mother?",
       "choices": [
-        "Doctor",
-        "Baker",
-        "Pilot",
-        "Architect"
+        "Barney",
+        "The woman in the long story's title",
+        "Lily",
+        "Robin"
       ],
       "correct": 3
     },
     {
       "id": "him-013",
-      "q": "What is a famous blue item in the show?",
+      "q": "What is one of Barney's loves?",
       "choices": [
-        "The blue French horn",
-        "A blue car",
-        "A blue hat",
-        "A blue guitar"
+        "Suits and elaborate schemes",
+        "Farming",
+        "Cooking",
+        "Laundry"
       ],
       "correct": 0
     },
     {
       "id": "him-014",
-      "q": "What is a famous umbrella/icon?",
+      "q": "What is Marshall known for being?",
       "choices": [
-        "A red shoe",
-        "The yellow umbrella",
-        "A green plant",
-        "A black cat"
+        "Mean",
+        "Silent",
+        "Cold",
+        "Loyal and goofy"
       ],
       "correct": 1
     },
     {
       "id": "him-015",
-      "q": "Who is Tracy / the mother?",
+      "q": "What does the show use as a storytelling device?",
       "choices": [
-        "Lily",
-        "Robin",
-        "The woman in the long story's title",
-        "Barney"
+        "News",
+        "Cooking",
+        "Future Ted telling the story",
+        "Space logs"
       ],
       "correct": 2
     },
     {
       "id": "him-016",
-      "q": "What is one of Barney's loves?",
+      "q": "What is Robin's job?",
       "choices": [
-        "Farming",
-        "Cooking",
-        "Laundry",
-        "Suits and elaborate schemes"
+        "Coach",
+        "Journalist / news reporter",
+        "Chef",
+        "Judge"
       ],
       "correct": 3
     },
     {
       "id": "him-017",
-      "q": "What is Marshall known for being?",
-      "choices": [
-        "Loyal and goofy",
-        "Mean",
-        "Silent",
-        "Cold"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "him-018",
-      "q": "What is one reason people love the show?",
-      "choices": [
-        "Gore",
-        "Friend group comedy and heart",
-        "Horror",
-        "Silence"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "him-019",
-      "q": "What does the show use as a storytelling device?",
-      "choices": [
-        "Space logs",
-        "News",
-        "Future Ted telling the story",
-        "Cooking"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "him-020",
-      "q": "What is Robin's job?",
-      "choices": [
-        "Chef",
-        "Judge",
-        "Coach",
-        "Journalist / news reporter"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "him-021",
       "q": "What is a classic episode type?",
       "choices": [
         "Big city friend adventures / flash-forwards",
@@ -234,29 +190,7 @@
       "correct": 0
     },
     {
-      "id": "him-022",
-      "q": "Would clean HIMYM questions work for families?",
-      "choices": [
-        "No, impossible",
-        "Yes for setup and characters",
-        "No, silent",
-        "No, war"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "him-023",
-      "q": "What is one good friendship message?",
-      "choices": [
-        "Quit often",
-        "Ignore friends",
-        "Show up for your people",
-        "Cheat"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "him-024",
+      "id": "him-018",
       "q": "Who is Ranjit?",
       "choices": [
         "A boss",
@@ -264,16 +198,82 @@
         "A pilot",
         "Their favorite driver / friend"
       ],
+      "correct": 1
+    },
+    {
+      "id": "him-019",
+      "q": "What is the show's full title about?",
+      "choices": [
+        "How to farm",
+        "How to race",
+        "How Ted met the mother of his kids",
+        "How to cook"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "him-020",
+      "q": "What is the narrator of the show?",
+      "choices": [
+        "Robin Scherbatsky",
+        "Ted Mosby",
+        "Barney Stinson",
+        "Marshall Eriksen"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "him-021",
+      "q": "What is the name of the group's favorite bar?",
+      "choices": [
+        "MacLaren's",
+        "Puzzles",
+        "The Hoser Hut",
+        "McGee's"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "him-022",
+      "q": "Who is the suit-loving legend?",
+      "choices": [
+        "Ted Mosby",
+        "Marshall Eriksen",
+        "Robin",
+        "Barney Stinson"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "him-023",
+      "q": "What is Barney's famous catchphrase?",
+      "choices": [
+        "Challenge accepted is also his",
+        "High five!",
+        "Legendary! / Suit up!",
+        "How I met your mother"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "him-024",
+      "q": "Who is Ted's best friend and lawyer roommate?",
+      "choices": [
+        "Robin",
+        "Marshall Eriksen",
+        "Barney Stinson",
+        "Lily Aldrin"
+      ],
       "correct": 3
     },
     {
       "id": "him-025",
-      "q": "What is the show's full title about?",
+      "q": "Who is the Canadian pop star / journalist?",
       "choices": [
-        "How Ted met the mother of his kids",
-        "How to cook",
-        "How to farm",
-        "How to race"
+        "Robin Scherbatsky",
+        "Lily Aldrin",
+        "Tracy",
+        "Victoria"
       ],
       "correct": 0
     }

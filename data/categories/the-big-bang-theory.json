@@ -3,7 +3,7 @@
   "name": "The Big Bang Theory",
   "questions": [
     {
-      "id": "bbt-001",
+      "id": "tbbt-001",
       "q": "Who is the theoretical physicist / main genius?",
       "choices": [
         "Sheldon Cooper",
@@ -11,34 +11,32 @@
         "Howard Wolowitz",
         "Raj Koothrappali"
       ],
-      "correct": 0,
-      "confidence": "high",
-      "source": "canon / well-known fact"
+      "correct": 0
     },
     {
-      "id": "bbt-002",
+      "id": "tbbt-002",
       "q": "Who is Sheldon's roommate / neighbor friend?",
       "choices": [
         "Penny",
+        "Raj",
         "Leonard Hofstadter",
-        "Howard",
-        "Raj"
+        "Howard"
       ],
       "correct": 1
     },
     {
-      "id": "bbt-003",
+      "id": "tbbt-003",
       "q": "Who is the waitress / actress neighbor?",
       "choices": [
+        "Beverly",
         "Bernadette",
-        "Amy",
         "Penny",
-        "Beverly"
+        "Amy"
       ],
       "correct": 2
     },
     {
-      "id": "bbt-004",
+      "id": "tbbt-004",
       "q": "What university do the scientists work at?",
       "choices": [
         "MIT",
@@ -49,7 +47,7 @@
       "correct": 3
     },
     {
-      "id": "bbt-005",
+      "id": "tbbt-005",
       "q": "Who is the engineer / friend who goes to space?",
       "choices": [
         "Howard Wolowitz",
@@ -60,29 +58,29 @@
       "correct": 0
     },
     {
-      "id": "bbt-006",
+      "id": "tbbt-006",
       "q": "Who is the astrophysicist friend from India?",
       "choices": [
         "Howard",
+        "Barry",
         "Raj Koothrappali",
-        "Sheldon",
-        "Barry"
+        "Sheldon"
       ],
       "correct": 1
     },
     {
-      "id": "bbt-007",
+      "id": "tbbt-007",
       "q": "Who becomes Sheldon's girlfriend / neurobiologist?",
       "choices": [
+        "Leslie",
         "Penny",
-        "Bernadette",
         "Amy Farrah Fowler",
-        "Leslie"
+        "Bernadette"
       ],
       "correct": 2
     },
     {
-      "id": "bbt-008",
+      "id": "tbbt-008",
       "q": "Who is Howard's wife / microbiologist?",
       "choices": [
         "Penny",
@@ -93,7 +91,7 @@
       "correct": 3
     },
     {
-      "id": "bbt-009",
+      "id": "tbbt-009",
       "q": "What do the guys love besides science?",
       "choices": [
         "Comic books and geek culture",
@@ -104,29 +102,29 @@
       "correct": 0
     },
     {
-      "id": "bbt-010",
+      "id": "tbbt-010",
       "q": "What is Sheldon's famous seat?",
       "choices": [
         "The window",
+        "The stairs",
         "His spot on the couch",
-        "The floor",
-        "The stairs"
+        "The floor"
       ],
       "correct": 1
     },
     {
-      "id": "bbt-011",
+      "id": "tbbt-011",
       "q": "What is Sheldon's famous catchphrase about knocking?",
       "choices": [
+        "Pivot!",
         "Bazinga only",
-        "Hello, Newman",
         "Knock knock knock [name] three times",
-        "Pivot!"
+        "Hello, Newman"
       ],
       "correct": 2
     },
     {
-      "id": "bbt-012",
+      "id": "tbbt-012",
       "q": "What word does Sheldon often yell?",
       "choices": [
         "Cowabunga",
@@ -137,7 +135,7 @@
       "correct": 3
     },
     {
-      "id": "bbt-013",
+      "id": "tbbt-013",
       "q": "What board game / hobby do they often play?",
       "choices": [
         "Games / video games / Halo-ish fun",
@@ -148,134 +146,134 @@
       "correct": 0
     },
     {
-      "id": "bbt-014",
-      "q": "What is Leonard's health / personality vibe?",
-      "choices": [
-        "Mean",
-        "Nice guy with asthma / reasonable friend",
-        "Robot",
-        "Silent"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "bbt-015",
+      "id": "tbbt-014",
       "q": "What is Penny's job early on?",
       "choices": [
-        "Doctor",
         "Judge",
-        "Waitress / aspiring actress",
-        "Pilot"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "bbt-016",
-      "q": "What is Howard's famous outfit vibe?",
-      "choices": [
-        "Overalls",
-        "Clown suit",
-        "Space suit always",
-        "Turtleneck / belt-buckle / fancy scarves"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "bbt-017",
-      "q": "What is one theme of the show?",
-      "choices": [
-        "Friendship and growing into adulthood",
-        "War",
-        "Farming",
-        "Taxes"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "bbt-018",
-      "q": "Who is Sheldon's mom?",
-      "choices": [
-        "Beverly",
-        "Mary Cooper",
-        "Mrs. Wolowitz",
-        "Aunt May"
+        "Pilot",
+        "Doctor",
+        "Waitress / aspiring actress"
       ],
       "correct": 1
     },
     {
-      "id": "bbt-019",
-      "q": "What does Sheldon struggle with socially?",
+      "id": "tbbt-015",
+      "q": "Who is Sheldon's mom?",
       "choices": [
-        "Math",
-        "Cooking",
-        "Social rules / sarcasm / flexibility",
-        "Running"
+        "Mrs. Wolowitz",
+        "Aunt May",
+        "Mary Cooper",
+        "Beverly"
       ],
       "correct": 2
     },
     {
-      "id": "bbt-020",
-      "q": "What is a famous job location?",
+      "id": "tbbt-016",
+      "q": "What does Sheldon struggle with socially?",
       "choices": [
-        "A farm",
-        "A mall",
-        "A boat",
-        "The university lab / apartments across the hall"
+        "Social rules / sarcasm / flexibility",
+        "Cooking",
+        "Math",
+        "Running"
       ],
       "correct": 3
     },
     {
-      "id": "bbt-021",
+      "id": "tbbt-017",
       "q": "What is Bernadette's voice known for?",
       "choices": [
         "A surprisingly fierce / high voice",
-        "Whispering only",
         "Silent",
-        "Yelling only"
+        "Yelling only",
+        "Whispering only"
       ],
       "correct": 0
     },
     {
-      "id": "bbt-022",
+      "id": "tbbt-018",
       "q": "What does Raj sometimes do early on?",
       "choices": [
-        "Quit science",
+        "Stop eating",
         "Struggle to talk to women without alcohol (later grows)",
-        "Leave the show",
-        "Stop eating"
+        "Quit science",
+        "Leave the show"
       ],
       "correct": 1
     },
     {
-      "id": "bbt-023",
-      "q": "What is one reason people love the show?",
+      "id": "tbbt-019",
+      "q": "What is the apartment number often?",
       "choices": [
-        "Gore",
-        "War",
-        "Geek jokes and friendships",
-        "Silence"
+        "99",
+        "12",
+        "Apartment 4A / 4B hallway",
+        "1A"
       ],
       "correct": 2
     },
     {
-      "id": "bbt-024",
-      "q": "What is the apartment number often?",
+      "id": "tbbt-020",
+      "q": "What is Penny's job at the Cheesecake Factory?",
       "choices": [
-        "1A",
-        "99",
-        "12",
-        "Apartment 4A / 4B hallway"
+        "Waitress",
+        "Chef",
+        "Manager",
+        "Host"
       ],
       "correct": 3
     },
     {
-      "id": "bbt-025",
-      "q": "Would family trivia work with clean BBT questions?",
+      "id": "tbbt-021",
+      "q": "Who is the aerospace engineer in the friend group?",
       "choices": [
-        "Yes for characters and setup",
-        "No, impossible",
-        "No, silent",
-        "No, war"
+        "Howard Wolowitz",
+        "Leonard Hofstadter",
+        "Raj Koothrappali",
+        "Sheldon Cooper"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tbbt-022",
+      "q": "What is Raj's field?",
+      "choices": [
+        "Geology",
+        "Astrophysics",
+        "Engineering",
+        "Experimental physics"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tbbt-023",
+      "q": "What is Sheldon's field?",
+      "choices": [
+        "Geology",
+        "Biology",
+        "Theoretical physics",
+        "Engineering"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tbbt-024",
+      "q": "What is Howard's job?",
+      "choices": [
+        "Geologist",
+        "Aerospace engineer",
+        "Theoretical physicist",
+        "Experimental physicist"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tbbt-025",
+      "q": "What is Bernadette's field?",
+      "choices": [
+        "Microbiology",
+        "Physics",
+        "Engineering",
+        "Law"
       ],
       "correct": 0
     }

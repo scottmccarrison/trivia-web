@@ -3,7 +3,7 @@
   "name": "Geronimo Stilton",
   "questions": [
     {
-      "id": "gst-001",
+      "id": "ger-001",
       "q": "Who is the famous mouse author character?",
       "choices": [
         "Geronimo Stilton",
@@ -14,268 +14,389 @@
       "correct": 0
     },
     {
-      "id": "gst-002",
+      "id": "ger-002",
       "q": "What is Geronimo's job?",
       "choices": [
         "Pilot",
-        "Newspaper editor / writer",
         "Chef",
-        "Judge"
+        "Judge",
+        "Newspaper editor / writer"
       ],
       "correct": 1
     },
     {
-      "id": "gst-003",
-      "q": "What is one theme?",
-      "choices": [
-        "War",
-        "Taxes",
-        "Adventure, family, and humor",
-        "Silence"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "gst-004",
-      "q": "Would this work for family trivia?",
-      "choices": [
-        "No, too adult",
-        "No, silent",
-        "No, war",
-        "Yes, great for kids"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "gst-005",
-      "q": "What is one of the book styles?",
-      "choices": [
-        "Colorful fonts and fun layouts",
-        "Only silence",
-        "Only maps",
-        "Only recipes"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "gst-006",
-      "q": "Who is Geronimo's adventurous relative sometimes?",
-      "choices": [
-        "Only strangers",
-        "Thea Stilton / Trap / Benjamin energy",
-        "Only robots",
-        "Only horses"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "gst-007",
-      "q": "What is one reason kids love the series?",
-      "choices": [
-        "Gore",
-        "Silence",
-        "Funny mouse adventures",
-        "Homework"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "gst-008",
-      "q": "What is one good message?",
-      "choices": [
-        "Be mean",
-        "Quit early",
-        "Ignore friends",
-        "Curiosity and family"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "gst-009",
+      "id": "ger-003",
       "q": "Where do the stories often start?",
       "choices": [
+        "A moon",
         "Mouse Island / New Mouse City",
         "A fort",
-        "A desert",
-        "A moon"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "gst-010",
-      "q": "Would this be good for early readers trivia?",
-      "choices": [
-        "No",
-        "Yes",
-        "Only adults",
-        "Only silence"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "gst-011",
-      "q": "What is one of the funniest bits?",
-      "choices": [
-        "Gore",
-        "Taxes",
-        "Geronimo's nervous adventures",
-        "Traffic"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "gst-012",
-      "q": "What is one of the book strengths?",
-      "choices": [
-        "Silence",
-        "Fear",
-        "Greed",
-        "Silly stories that hook readers"
+        "A desert"
       ],
       "correct": 3
     },
     {
-      "id": "gst-013",
-      "q": "Would kids know this series?",
+      "id": "ger-004",
+      "q": "What is Geronimo Stilton's job?",
       "choices": [
-        "Many do",
-        "No one",
-        "Only adults",
-        "Only silence"
+        "He is a newspaper editor / author mouse",
+        "He is a baker",
+        "He is a detective only",
+        "He is a teacher"
       ],
       "correct": 0
     },
     {
-      "id": "gst-014",
-      "q": "What is one of the adventure types?",
+      "id": "ger-005",
+      "q": "What kind of animal is Geronimo Stilton?",
       "choices": [
-        "Only cooking",
-        "Treasure / mystery / travel",
-        "Only farming",
-        "Only laundry"
+        "A rat",
+        "A hamster",
+        "A rabbit",
+        "A mouse"
       ],
       "correct": 1
     },
     {
-      "id": "gst-015",
-      "q": "What is one of the best parts?",
+      "id": "ger-006",
+      "q": "Where do the Stilton family stories often begin?",
       "choices": [
-        "Greed",
-        "Fear",
-        "Friendship and laughs",
-        "Meanness"
+        "Rat Town",
+        "Cheeseville",
+        "New Mouse City",
+        "Mouseburg"
       ],
       "correct": 2
     },
     {
-      "id": "gst-016",
-      "q": "Would this work for family night?",
+      "id": "ger-007",
+      "q": "What is the name of Geronimo's sister who is adventurous?",
       "choices": [
-        "No",
-        "Only silence",
-        "Only war",
-        "Yes"
+        "Pandora",
+        "Thea Stilton",
+        "Trap Stilton",
+        "Benjamin"
       ],
       "correct": 3
     },
     {
-      "id": "gst-017",
-      "q": "What is one of the visual fun details?",
+      "id": "ger-008",
+      "q": "What is the name of Geronimo's nephew?",
       "choices": [
-        "Special fonts and illustrations",
-        "Only black text",
-        "Only silence",
-        "Only photos"
+        "Benjamin",
+        "Trap",
+        "Thea",
+        "William"
       ],
       "correct": 0
     },
     {
-      "id": "gst-018",
-      "q": "What is one of the character vibes?",
+      "id": "ger-009",
+      "q": "What is the name of Geronimo's cousin who is a bit of a trickster?",
       "choices": [
-        "A shark",
-        "A reluctant hero mouse",
-        "A robot",
-        "A plant"
+        "Thea Stilton",
+        "Benjamin",
+        "Bruce",
+        "Trap Stilton"
       ],
       "correct": 1
     },
     {
-      "id": "gst-019",
-      "q": "Would this fit Book Worlds?",
+      "id": "ger-010",
+      "q": "What does Geronimo often say he prefers over adventures?",
       "choices": [
-        "No",
-        "Only adults",
-        "Yes",
-        "Only silence"
+        "Racing cars",
+        "Mountain climbing",
+        "Staying home with a good book and cheese",
+        "Skydiving"
       ],
       "correct": 2
     },
     {
-      "id": "gst-020",
-      "q": "What is one of the takeaways?",
+      "id": "ger-011",
+      "q": "What is the name of the Stilton family newspaper?",
       "choices": [
-        "Quit early",
-        "Be mean",
-        "Ignore friends",
-        "Reading is an adventure"
+        "The Whisker",
+        "The Rodent's Gazette",
+        "The Daily Cheese",
+        "The Mouse Times"
       ],
       "correct": 3
     },
     {
-      "id": "gst-021",
-      "q": "What is one of the series' strengths?",
+      "id": "ger-012",
+      "q": "What are the books full of besides the story?",
       "choices": [
-        "Kid-friendly humor and heart",
-        "Gore",
-        "Silence",
-        "Taxes"
+        "Colorful fonts, maps, and pictures",
+        "Recipes only",
+        "Blank pages",
+        "Maps only"
       ],
       "correct": 0
     },
     {
-      "id": "gst-022",
-      "q": "What is one of the travel books vibe?",
+      "id": "ger-013",
+      "q": "What is Thea known for besides adventure?",
       "choices": [
-        "Only farm",
-        "World adventures with laughs",
-        "Only mall",
-        "Only boat"
+        "Being shy",
+        "Being a chef",
+        "Being a teacher",
+        "Being sporty and brave"
       ],
       "correct": 1
     },
     {
-      "id": "gst-023",
-      "q": "Would this be fun for girls and boys?",
+      "id": "ger-014",
+      "q": "What is Benjamin known for?",
       "choices": [
-        "No",
-        "Only adults",
-        "Yes",
-        "Only silence"
+        "Being a chef",
+        "Being a coach",
+        "Being a curious young mouse",
+        "Being a villain"
       ],
       "correct": 2
     },
     {
-      "id": "gst-024",
-      "q": "What is one of the best kid lessons?",
+      "id": "ger-015",
+      "q": "What country / city feel do the Stilton books often have?",
       "choices": [
-        "Be mean",
-        "Quit",
-        "Hide",
-        "Family helps each other"
+        "The Wild West",
+        "Italian / New Mouse City with European flair",
+        "Tokyo",
+        "Paris only"
       ],
       "correct": 3
     },
     {
-      "id": "gst-025",
-      "q": "What is one of the fun details?",
+      "id": "ger-016",
+      "q": "Who is the author of the Geronimo Stilton series?",
       "choices": [
-        "Mouse-sized world jokes",
-        "Only silence",
-        "Only traffic",
-        "Only socks"
+        "Elisabetta Dami",
+        "Jeff Kinney",
+        "Dav Pilkey",
+        "Ann M. Martin"
       ],
       "correct": 0
+    },
+    {
+      "id": "ger-017",
+      "q": "What is Geronimo afraid of in many stories?",
+      "choices": [
+        "Cheese",
+        "Mice",
+        "Books",
+        "Danger and adventure"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ger-018",
+      "q": "What is the name of the Stilton family friend who is a detective sometimes?",
+      "choices": [
+        "Hercule",
+        "Watson",
+        "Pandora / various pals",
+        "Sherlock"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ger-019",
+      "q": "What is the name of the book series spinoff starring Thea and friends?",
+      "choices": [
+        "Mouse Girls",
+        "Thea Stilton",
+        "Thea Adventures",
+        "Geronimo Jr."
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ger-020",
+      "q": "What do the Stilton books teach about friendship?",
+      "choices": [
+        "Helping each other through adventures",
+        "Winning at all costs",
+        "Staying home only",
+        "Never trusting anyone"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ger-021",
+      "q": "What is Geronimo's favorite snack often?",
+      "choices": [
+        "Chocolate",
+        "Pizza",
+        "Apples",
+        "Cheese"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ger-022",
+      "q": "What is the name of the city where the Gazette is published?",
+      "choices": [
+        "Gouda City",
+        "Cheddar Bay",
+        "New Mouse City",
+        "Old Mouse Town"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ger-023",
+      "q": "What is the name of the secret / special agent energy of Thea?",
+      "choices": [
+        "She is a coach",
+        "She runs missions with a team",
+        "She is a baker",
+        "She is a librarian"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ger-024",
+      "q": "What is the name of the time-travel related villain group sometimes?",
+      "choices": [
+        "Team Gouda",
+        "The Whiskers",
+        "The Cheddar Club",
+        "The Pirate Cats"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ger-025",
+      "q": "What is the format of the Geronimo books?",
+      "choices": [
+        "Plays",
+        "Newspaper only",
+        "Illustrated chapter books with fun type",
+        "Poetry"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ger-026",
+      "q": "What is the name of the young readers who love these books often?",
+      "choices": [
+        "Kids who like funny illustrated adventures",
+        "Teens only",
+        "Adults only",
+        "Toddlers only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ger-027",
+      "q": "What does Trap often do to Geronimo?",
+      "choices": [
+        "Teach him to bake",
+        "Give him cheese",
+        "Ignore him",
+        "Drag him into adventures"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ger-028",
+      "q": "What is the name of the Stilton family home city landmark style?",
+      "choices": [
+        "Castle of stone only",
+        "Underwater city",
+        "New Mouse City landmarks",
+        "Space station"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ger-029",
+      "q": "What is the name of the mouse who writes the stories as if he is the author?",
+      "choices": [
+        "Geronimo Stilton",
+        "Thea Stilton",
+        "Trap Stilton",
+        "Benjamin Stilton"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ger-030",
+      "q": "What is the name of the spinoff about the Thea Sisters at a school?",
+      "choices": [
+        "Mouse Academy",
+        "Stilton School",
+        "Thea Prep",
+        "Thea Stilton and the Thea Sisters"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ger-031",
+      "q": "What is the name of the Thea Sisters school?",
+      "choices": [
+        "Gouda Prep",
+        "New Mouse High",
+        "Mouseford Academy",
+        "Stilton Academy"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ger-032",
+      "q": "What sport is Thea often good at?",
+      "choices": [
+        "Baking",
+        "Adventure sports and teamwork",
+        "Chess only",
+        "Golf only"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ger-033",
+      "q": "What is the name of the cheese-loving family?",
+      "choices": [
+        "The Stiltons",
+        "The Cheddars",
+        "The Bries",
+        "The Goudas"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ger-034",
+      "q": "What is the name of the newspaper headline style in the books?",
+      "choices": [
+        "Plain black text only",
+        "Handwritten only",
+        "Tiny print only",
+        "Big bold colorful type"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ger-035",
+      "q": "What is Benjamin's relationship to Geronimo?",
+      "choices": [
+        "His cousin",
+        "His uncle",
+        "His nephew",
+        "His brother"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ger-036",
+      "q": "What is Trap's relationship to Geronimo?",
+      "choices": [
+        "His uncle",
+        "His cousin",
+        "His brother",
+        "His nephew"
+      ],
+      "correct": 3
     }
   ]
 }

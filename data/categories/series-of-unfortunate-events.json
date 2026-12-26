@@ -3,7 +3,7 @@
   "name": "A Series of Unfortunate Events",
   "questions": [
     {
-      "id": "aou-001",
+      "id": "asoue-001",
       "q": "Who wrote A Series of Unfortunate Events?",
       "choices": [
         "Lemony Snicket (Daniel Handler)",
@@ -14,40 +14,40 @@
       "correct": 0
     },
     {
-      "id": "aou-002",
+      "id": "asoue-002",
       "q": "What are the three siblings' names?",
       "choices": [
         "Only Violet",
-        "Violet, Klaus, and Sunny Baudelaire",
         "Katniss and Prim",
-        "Harry and Ron"
+        "Harry and Ron",
+        "Violet, Klaus, and Sunny Baudelaire"
       ],
       "correct": 1
     },
     {
-      "id": "aou-003",
+      "id": "asoue-003",
       "q": "What is Violet known for?",
       "choices": [
-        "Cooking",
         "Flying",
+        "Farming",
         "Inventing / mechanical skill",
-        "Farming"
+        "Cooking"
       ],
       "correct": 2
     },
     {
-      "id": "aou-004",
+      "id": "asoue-004",
       "q": "What is Klaus known for?",
       "choices": [
-        "Boxing",
-        "Singing",
         "Farming",
-        "Reading and research"
+        "Reading and research",
+        "Boxing",
+        "Singing"
       ],
       "correct": 3
     },
     {
-      "id": "aou-005",
+      "id": "asoue-005",
       "q": "What is Sunny known for?",
       "choices": [
         "Being a baby with surprising bites / skills",
@@ -58,161 +58,51 @@
       "correct": 0
     },
     {
-      "id": "aou-006",
+      "id": "asoue-006",
       "q": "Who is the terrible villain count?",
       "choices": [
         "Count Chocula",
-        "Count Olaf",
         "Dracula",
-        "Voldemort"
+        "Voldemort",
+        "Count Olaf"
       ],
       "correct": 1
     },
     {
-      "id": "aou-007",
-      "q": "What is one theme?",
-      "choices": [
-        "War",
-        "Silence",
-        "Cleverness in hard times / sibling love",
-        "Taxes"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "aou-008",
-      "q": "What is one reason kids love the books?",
-      "choices": [
-        "Gore",
-        "Silence",
-        "Homework",
-        "Mystery and dark comedy style"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "aou-009",
-      "q": "Would this work for family trivia?",
-      "choices": [
-        "Yes with setup questions",
-        "No, too adult",
-        "No, silent",
-        "No, war"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "aou-010",
+      "id": "asoue-007",
       "q": "What do the Baudelaires face?",
       "choices": [
-        "Easy wins",
-        "Misfortune and ordeals with brains and heart",
         "Farming",
-        "Cooking"
+        "Cooking",
+        "Misfortune and ordeals with brains and heart",
+        "Easy wins"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
-      "id": "aou-011",
+      "id": "asoue-008",
       "q": "What is Olaf known for?",
       "choices": [
-        "Kindness",
-        "Sleeping",
+        "Farming",
         "Disguises and scheming",
-        "Farming"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "aou-012",
-      "q": "What is one of the series' styles?",
-      "choices": [
-        "Only silence",
-        "Only sports",
-        "Only traffic",
-        "Goofy gloom / wordplay"
+        "Kindness",
+        "Sleeping"
       ],
       "correct": 3
     },
     {
-      "id": "aou-013",
-      "q": "What is one good message?",
-      "choices": [
-        "Use your gifts and stick together",
-        "Quit early",
-        "Be mean",
-        "Ignore friends"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "aou-014",
-      "q": "What is one of the settings?",
-      "choices": [
-        "Beach resort",
-        "Gloomy mansions / schools / villages",
-        "Space station",
-        "Mall"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "aou-015",
+      "id": "asoue-009",
       "q": "Who is Mr. Poe?",
       "choices": [
+        "The banker who helps (sometimes poorly)",
         "A coach",
         "A pilot",
-        "The banker who helps (sometimes poorly)",
         "A chef"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "aou-016",
-      "q": "What is one of the fun word bits?",
-      "choices": [
-        "Only silence",
-        "Only taxes",
-        "Only socks",
-        "Definitions and asides explained"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "aou-017",
-      "q": "Would older kids like this?",
-      "choices": [
-        "Yes, middle grade favorite",
-        "No",
-        "Only babies",
-        "Only silence"
       ],
       "correct": 0
     },
     {
-      "id": "aou-018",
-      "q": "What is one of the sibling strengths?",
-      "choices": [
-        "None",
-        "Each child has a special skill",
-        "Only luck",
-        "Only money"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "aou-019",
-      "q": "What is one of the best parts?",
-      "choices": [
-        "Gore",
-        "Fear",
-        "Solving problems under pressure",
-        "Greed"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "aou-020",
+      "id": "asoue-010",
       "q": "What is Sunny's baby talk often like?",
       "choices": [
         "Silent",
@@ -220,62 +110,326 @@
         "Opera",
         "Expressive bites / sounds"
       ],
-      "correct": 3
-    },
-    {
-      "id": "aou-021",
-      "q": "What is one reason teachers use it?",
-      "choices": [
-        "Themes of resilience and reading",
-        "Gore",
-        "Silence",
-        "Taxes"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "aou-022",
-      "q": "What is Count Olaf's goal?",
-      "choices": [
-        "To help",
-        "To steal the fortune",
-        "To sleep",
-        "To farm"
-      ],
       "correct": 1
     },
     {
-      "id": "aou-023",
-      "q": "Would this work for a family game?",
+      "id": "asoue-011",
+      "q": "What is Count Olaf's goal?",
       "choices": [
-        "No",
-        "Only adults",
-        "Yes with clean questions",
-        "Only silence"
+        "To sleep",
+        "To farm",
+        "To steal the fortune",
+        "To help"
       ],
       "correct": 2
     },
     {
-      "id": "aou-024",
-      "q": "What is one of the most famous book titles?",
+      "id": "asoue-012",
+      "q": "What are the names of the three Baudelaire orphans?",
       "choices": [
-        "The Happy Ending",
-        "The Easy Day",
-        "The Quiet House",
-        "The Bad Beginning"
+        "The Snickets",
+        "Violet, Klaus, and Sunny",
+        "Violet, Klaus, and Sunny Baudelaire",
+        "Violet, Sunny, and Klaus"
       ],
       "correct": 3
     },
     {
-      "id": "aou-025",
-      "q": "What is one of the best takeaways?",
+      "id": "asoue-013",
+      "q": "What is Violet's talent?",
       "choices": [
-        "Knowledge and love matter",
-        "Be mean",
-        "Quit early",
-        "Ignore friends"
+        "Inventing",
+        "Reading",
+        "Biting",
+        "Singing"
       ],
       "correct": 0
+    },
+    {
+      "id": "asoue-014",
+      "q": "What is Klaus's talent?",
+      "choices": [
+        "Inventing",
+        "Biting",
+        "Running",
+        "Reading and research"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "asoue-015",
+      "q": "What is Sunny's talent (the baby)?",
+      "choices": [
+        "Reading",
+        "Cooking",
+        "Biting with very sharp teeth",
+        "Inventing"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "asoue-016",
+      "q": "Who is the villain who wants their fortune?",
+      "choices": [
+        "Mr. Poe",
+        "Count Olaf",
+        "Uncle Monty",
+        "Aunt Josephine"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "asoue-017",
+      "q": "What is Count Olaf's famous disguise style?",
+      "choices": [
+        "Obvious disguises that somehow fool adults",
+        "Invisible cloaks",
+        "Magic spells",
+        "Perfect masks"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "asoue-018",
+      "q": "What is the name of the banker / family friend?",
+      "choices": [
+        "Mr. Poe is the banker",
+        "Uncle Monty",
+        "Sir",
+        "Mr. Poe"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "asoue-019",
+      "q": "What is the name of the first guardian who loves reptiles?",
+      "choices": [
+        "Count Olaf",
+        "Sir",
+        "Uncle Monty",
+        "Aunt Josephine"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "asoue-020",
+      "q": "What is the name of the aunt who is afraid of everything?",
+      "choices": [
+        "Aunt Julie",
+        "Aunt Josephine",
+        "Aunt Josephine is the lake aunt",
+        "Aunt Spats"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "asoue-021",
+      "q": "What is the name of the secret organization?",
+      "choices": [
+        "The Baudelaire Club",
+        "The Snicket Society",
+        "The Olaf Order",
+        "V.F.D."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "asoue-022",
+      "q": "What does V.F.D. stand for in the books?",
+      "choices": [
+        "Villain Fighting Dept",
+        "Violet Family Dept",
+        "Volunteer Fire Department / secret society",
+        "Very Fine Detectives"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "asoue-023",
+      "q": "What is the name of the author character who narrates?",
+      "choices": [
+        "Mr. Poe",
+        "Lemony Snicket",
+        "Daniel Handler",
+        "Count Olaf"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "asoue-024",
+      "q": "What is the name of Count Olaf's tattoo?",
+      "choices": [
+        "An eye",
+        "A snake",
+        "A bird",
+        "A flower"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "asoue-025",
+      "q": "What is the name of the eye tattoo meaning?",
+      "choices": [
+        "A pirate mark",
+        "A birthmark",
+        "A sticker",
+        "Olaf / the fire / V.F.D. mysteries"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "asoue-026",
+      "q": "What is the name of the school with the terrible cafeteria?",
+      "choices": [
+        "Olaf School",
+        "Sunny Prep",
+        "Prufrock Preparatory School",
+        "Baudelaire Academy"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "asoue-027",
+      "q": "What is the name of the island / carnival danger?",
+      "choices": [
+        "Candy island",
+        "Carnival / The Grim Grotto / island books",
+        "Space island",
+        "Dino island"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "asoue-028",
+      "q": "What is the name of the submarine book?",
+      "choices": [
+        "The Grim Grotto",
+        "The Slippery Slope",
+        "The End",
+        "The Vile Village"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "asoue-029",
+      "q": "What is the name of the village book where they are almost burned?",
+      "choices": [
+        "The Slippery Slope",
+        "The Carnivorous Carnival",
+        "The Austere Academy",
+        "The Vile Village"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "asoue-030",
+      "q": "What is the name of the mountain / slope book?",
+      "choices": [
+        "The End",
+        "The Penultimate Peril",
+        "The Slippery Slope",
+        "The Vile Village"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "asoue-031",
+      "q": "What is the name of the final book?",
+      "choices": [
+        "The End of Olaf",
+        "The End",
+        "The Beginning",
+        "The Last"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "asoue-032",
+      "q": "What is the name of the carnival book?",
+      "choices": [
+        "The Carnivorous Carnival",
+        "The Freaky Carnival",
+        "The Circus",
+        "The Show"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "asoue-033",
+      "q": "What is the name of the hotel / penthouse book?",
+      "choices": [
+        "The Hotel Olaf",
+        "The Last Resort",
+        "The Vile Hotel",
+        "The Penultimate Peril"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "asoue-034",
+      "q": "What is the name of the mill / hospital book?",
+      "choices": [
+        "The Hostile Hotel",
+        "The Hospital Hill",
+        "The Hostile Hospital",
+        "The Hospital of Doom"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "asoue-035",
+      "q": "What is the name of the elevator / building book?",
+      "choices": [
+        "The Building",
+        "The Ersatz Elevator",
+        "The Endless Elevator",
+        "The Elevator"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "asoue-036",
+      "q": "What is the name of the window / house book?",
+      "choices": [
+        "The Wide Window",
+        "The Wobbly Window",
+        "The Window",
+        "The House"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "asoue-037",
+      "q": "What is the name of the reptile room?",
+      "choices": [
+        "The Snake Room",
+        "The Animal Room",
+        "The Lizard Lab",
+        "The Reptile Room"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "asoue-038",
+      "q": "What is the name of the first book?",
+      "choices": [
+        "The Wide Window",
+        "The Miserable Mill",
+        "The Bad Beginning",
+        "The Reptile Room"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "asoue-039",
+      "q": "What is the name of the second book?",
+      "choices": [
+        "The Ersatz Elevator",
+        "The Reptile Room",
+        "The Bad Beginning",
+        "The Austere Academy"
+      ],
+      "correct": 3
     }
   ]
 }

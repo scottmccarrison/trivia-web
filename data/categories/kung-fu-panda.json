@@ -18,9 +18,9 @@
       "q": "What is Po's favorite food?",
       "choices": [
         "Salad",
-        "Noodles / dumplings",
         "Soap",
-        "Rocks"
+        "Rocks",
+        "Noodles / dumplings"
       ],
       "correct": 1
     },
@@ -28,10 +28,10 @@
       "id": "kfp-003",
       "q": "Who is the wise red panda master?",
       "choices": [
-        "Oogway",
         "Tigress",
+        "Mantis",
         "Master Shifu",
-        "Mantis"
+        "Oogway"
       ],
       "correct": 2
     },
@@ -39,10 +39,10 @@
       "id": "kfp-004",
       "q": "Who is the wise tortoise master?",
       "choices": [
-        "Shifu",
-        "Po",
         "Crane",
-        "Master Oogway"
+        "Master Oogway",
+        "Shifu",
+        "Po"
       ],
       "correct": 3
     },
@@ -62,220 +62,352 @@
       "q": "Who is the fierce tiger warrior?",
       "choices": [
         "Viper",
-        "Tigress",
         "Crane",
-        "Monkey"
+        "Monkey",
+        "Tigress"
       ],
       "correct": 1
     },
     {
       "id": "kfp-007",
-      "q": "What is one theme?",
+      "q": "Who is the villain snow leopard in the first film?",
       "choices": [
-        "War",
-        "Taxes",
-        "Believing in yourself / training hard",
-        "Silence"
+        "Chameleon",
+        "Shen",
+        "Tai Lung",
+        "Kai"
       ],
       "correct": 2
     },
     {
       "id": "kfp-008",
-      "q": "Who is the villain snow leopard in the first film?",
+      "q": "What is the Dragon Warrior idea?",
       "choices": [
-        "Kai",
-        "Chameleon",
-        "Shen",
-        "Tai Lung"
+        "A farmer",
+        "A chosen kung fu hero",
+        "A chef title",
+        "A pilot"
       ],
       "correct": 3
     },
     {
       "id": "kfp-009",
-      "q": "What is the Dragon Warrior idea?",
-      "choices": [
-        "A chosen kung fu hero",
-        "A chef title",
-        "A pilot",
-        "A farmer"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "kfp-010",
-      "q": "Would this work for family trivia?",
-      "choices": [
-        "No, too adult",
-        "Yes, beloved by kids",
-        "No, silent",
-        "No, war"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "kfp-011",
-      "q": "What is one of Po's qualities?",
-      "choices": [
-        "Silence",
-        "Meanness",
-        "Big heart and humor",
-        "Sleeping"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "kfp-012",
-      "q": "What is one fun action style?",
-      "choices": [
-        "Only soccer",
-        "Only golf",
-        "Only tennis",
-        "Wushu / animated kung fu"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "kfp-013",
-      "q": "What is one good message?",
-      "choices": [
-        "There is no secret ingredient / be yourself",
-        "Quit early",
-        "Be mean",
-        "Ignore friends"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "kfp-014",
       "q": "Who is Master Oogway known for?",
       "choices": [
         "Jokes",
-        "Wisdom and calm quotes",
         "Sleeping",
-        "Farming"
+        "Farming",
+        "Wisdom and calm quotes"
       ],
       "correct": 1
     },
     {
-      "id": "kfp-015",
+      "id": "kfp-010",
       "q": "What is the Jade Palace?",
       "choices": [
-        "A mall",
         "A farm",
+        "A boat",
         "Where the kung fu masters train",
-        "A boat"
+        "A mall"
       ],
       "correct": 2
     },
     {
-      "id": "kfp-016",
-      "q": "What is one of the Furious Five?",
-      "choices": [
-        "Only Po",
-        "Only Oogway",
-        "Only Shifu",
-        "Tigress, Monkey, Viper, Crane, Mantis"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "kfp-017",
-      "q": "What is Po's dad's noodle shop vibe?",
-      "choices": [
-        "A cozy family noodle shop",
-        "A bank",
-        "A school",
-        "A fort"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "kfp-018",
-      "q": "What is one reason people love the movie?",
-      "choices": [
-        "Gore",
-        "Funny hero journey",
-        "Silence",
-        "Taxes"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "kfp-019",
-      "q": "Would girls and boys both like this?",
-      "choices": [
-        "No",
-        "Only adults",
-        "Yes, action and heart",
-        "Only silence"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "kfp-020",
+      "id": "kfp-011",
       "q": "What is one of Shifu's early doubts?",
       "choices": [
+        "Whether Po can be the hero",
         "Who to cook for",
         "Where to sleep",
-        "What to farm",
-        "Whether Po can be the hero"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "kfp-021",
-      "q": "What is one of the movie's best parts?",
-      "choices": [
-        "Training montages and friendship",
-        "Gore",
-        "Fear",
-        "Greed"
+        "What to farm"
       ],
       "correct": 0
     },
     {
-      "id": "kfp-022",
+      "id": "kfp-012",
       "q": "What is Po's skill growth?",
       "choices": [
         "Quit",
-        "From noodle fan to Dragon Warrior",
         "Hide",
-        "Sleep"
+        "Sleep",
+        "From noodle fan to Dragon Warrior"
       ],
       "correct": 1
     },
     {
-      "id": "kfp-023",
-      "q": "What is one of the funny Po habits?",
+      "id": "kfp-013",
+      "q": "What is the main character's name in Kung Fu Panda?",
       "choices": [
-        "Silence",
-        "Taxes",
-        "Food thinking / accidental awesomeness",
-        "Traffic"
+        "Shifu",
+        "Tai Lung",
+        "Po",
+        "Tigress"
       ],
       "correct": 2
     },
     {
-      "id": "kfp-024",
-      "q": "Would this be good for trivia night?",
+      "id": "kfp-014",
+      "q": "What kind of animal is Po?",
       "choices": [
-        "No",
-        "Only silence",
-        "Only war",
-        "Yes, quotable and fun"
+        "A crane",
+        "A panda",
+        "A tiger",
+        "A monkey"
       ],
       "correct": 3
     },
     {
-      "id": "kfp-025",
-      "q": "What is one of the franchise's later ideas?",
+      "id": "kfp-015",
+      "q": "What is Po's dream job before he is chosen?",
       "choices": [
-        "More adventures / new villains / family themes",
-        "Only cooking",
-        "Only farming",
-        "Only sleep"
+        "Dragon Warrior / kung fu hero",
+        "Baker",
+        "Doctor",
+        "Teacher"
       ],
       "correct": 0
+    },
+    {
+      "id": "kfp-016",
+      "q": "Who is Po's father figure / noodle shop dad?",
+      "choices": [
+        "Shifu",
+        "Oogway",
+        "Tigress",
+        "Mr. Ping"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kfp-017",
+      "q": "What does Mr. Ping sell?",
+      "choices": [
+        "Bread",
+        "Sushi",
+        "Noodles",
+        "Pizza"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kfp-018",
+      "q": "Who is the wise old turtle master?",
+      "choices": [
+        "Tai Lung",
+        "Oogway",
+        "Shifu",
+        "Po"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "kfp-019",
+      "q": "Who is the red panda master who trains Po?",
+      "choices": [
+        "Shifu",
+        "Oogway",
+        "Tigress",
+        "Crane"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kfp-020",
+      "q": "Who is the fierce tiger in the Furious Five?",
+      "choices": [
+        "Viper",
+        "Mantis",
+        "Crane",
+        "Tigress"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kfp-021",
+      "q": "Who is the monkey in the Furious Five?",
+      "choices": [
+        "Crane",
+        "Viper",
+        "Monkey",
+        "Mantis"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kfp-022",
+      "q": "Who is the snake in the Furious Five?",
+      "choices": [
+        "Monkey",
+        "Viper",
+        "Tigress",
+        "Mantis"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "kfp-023",
+      "q": "Who is the crane in the Furious Five?",
+      "choices": [
+        "Crane",
+        "Viper",
+        "Monkey",
+        "Mantis"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kfp-024",
+      "q": "Who is the tiny insect kung fu master?",
+      "choices": [
+        "Crane",
+        "Viper",
+        "Tigress",
+        "Mantis"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kfp-025",
+      "q": "What is the name of the legendary dragon scroll?",
+      "choices": [
+        "The Jade Scroll",
+        "The Noodle Scroll",
+        "The Dragon Scroll",
+        "The Peach Scroll"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kfp-026",
+      "q": "What is the name of the villain snow leopard in the first film?",
+      "choices": [
+        "Chameleon",
+        "Tai Lung",
+        "Kai",
+        "Lord Shen"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "kfp-027",
+      "q": "What is the name of the evil peacock villain in Kung Fu Panda 2?",
+      "choices": [
+        "Lord Shen",
+        "Tai Lung",
+        "Kai",
+        "Oogway"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kfp-028",
+      "q": "What is the name of the villain in Kung Fu Panda 3?",
+      "choices": [
+        "Tai Lung",
+        "Lord Shen",
+        "Shifu",
+        "Kai"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kfp-029",
+      "q": "What is the name of the panda village / panda family?",
+      "choices": [
+        "The Jade Palace",
+        "The Valley of Peace",
+        "The panda village",
+        "The noodle shop"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kfp-030",
+      "q": "What is the name of the city / valley where Po lives?",
+      "choices": [
+        "The Spirit Realm",
+        "The Valley of Peace",
+        "Gongmen City",
+        "The Panda Village"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "kfp-031",
+      "q": "What is the name of Po's secret to kung fu?",
+      "choices": [
+        "His love of food and heart / be yourself",
+        "Super strength",
+        "Flying",
+        "Invisibility"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kfp-032",
+      "q": "What is the name of the Furious Five as a team?",
+      "choices": [
+        "The Dragon Five",
+        "The Kung Fu Five",
+        "The Jade Five",
+        "The Furious Five"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kfp-033",
+      "q": "What is the name of the palace where they train?",
+      "choices": [
+        "The Tiger Palace",
+        "The Noodle Palace",
+        "The Jade Palace",
+        "The Dragon Palace"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kfp-034",
+      "q": "What is the name of the dumpling / noodle training scene style?",
+      "choices": [
+        "Chopstick dumpling training",
+        "Sword training",
+        "Archery",
+        "Cooking only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kfp-035",
+      "q": "What is the name of the spirit realm / afterlife in KFP 3?",
+      "choices": [
+        "The Dragon Realm",
+        "The Jade Realm",
+        "The Panda Realm",
+        "The Spirit Realm"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kfp-036",
+      "q": "What is the name of Po's long-lost father?",
+      "choices": [
+        "Oogway",
+        "Shifu",
+        "Li Shan",
+        "Mr. Ping"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kfp-037",
+      "q": "What is the name of the goose who raised Po?",
+      "choices": [
+        "Oogway",
+        "Mr. Ping",
+        "Li Shan",
+        "Shifu"
+      ],
+      "correct": 3
     }
   ]
 }

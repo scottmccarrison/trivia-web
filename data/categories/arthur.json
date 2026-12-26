@@ -18,9 +18,9 @@
       "q": "What is Arthur's little sister's name?",
       "choices": [
         "Muffy",
+        "Francine",
         "D.W. (Dora Winifred)",
-        "Buster",
-        "Francine"
+        "Buster"
       ],
       "correct": 1
     },
@@ -28,10 +28,10 @@
       "id": "art-003",
       "q": "Who is Arthur's best friend / bunny?",
       "choices": [
+        "The Brain",
         "Binky",
-        "George",
         "Buster Baxter",
-        "The Brain"
+        "George"
       ],
       "correct": 2
     },
@@ -62,9 +62,9 @@
       "q": "What does Arthur love to do?",
       "choices": [
         "Surgery",
+        "Farming",
         "Read books / learn and have adventures",
-        "Flying",
-        "Farming"
+        "Flying"
       ],
       "correct": 1
     },
@@ -72,10 +72,10 @@
       "id": "art-007",
       "q": "Who is the tough but soft friend?",
       "choices": [
+        "Muffy",
         "Buster",
-        "Francine",
         "Binky Barnes",
-        "Muffy"
+        "Francine"
       ],
       "correct": 2
     },
@@ -103,177 +103,177 @@
     },
     {
       "id": "art-010",
-      "q": "What is one theme?",
+      "q": "What is D.W. known for?",
       "choices": [
-        "War",
-        "Kindness, school life, and growing up",
-        "Space",
-        "Taxes"
+        "Being a coach",
+        "Being a chef",
+        "Being a little sister with big opinions",
+        "Being a pilot"
       ],
       "correct": 1
     },
     {
       "id": "art-011",
-      "q": "What is D.W. known for?",
+      "q": "Who is Muffy?",
       "choices": [
-        "Being a coach",
-        "Being a pilot",
-        "Being a little sister with big opinions",
-        "Being a chef"
+        "A boat",
+        "A coach",
+        "A fancy friend",
+        "A plant"
       ],
       "correct": 2
     },
     {
       "id": "art-012",
-      "q": "What is one reason families love Arthur?",
+      "q": "What is the show's style?",
       "choices": [
-        "Gore",
+        "Live cop show",
         "Horror",
-        "Silence",
-        "Gentle lessons and friendship"
+        "Cooking",
+        "Animated kids series based on books"
       ],
       "correct": 3
     },
     {
       "id": "art-013",
-      "q": "Who is Francine?",
+      "q": "What is one classic Arthur story idea?",
       "choices": [
-        "A sporty friend",
-        "A dog",
-        "A horse",
-        "A robot"
+        "A heist",
+        "A war",
+        "A race",
+        "A small kid problem solved with heart"
       ],
       "correct": 0
     },
     {
       "id": "art-014",
-      "q": "Who is Muffy?",
+      "q": "What is Arthur's last name?",
       "choices": [
-        "A coach",
-        "A fancy friend",
-        "A plant",
-        "A boat"
+        "Ratburn",
+        "Barnes",
+        "Reed",
+        "Read"
       ],
       "correct": 1
     },
     {
       "id": "art-015",
-      "q": "Would this work for family trivia?",
-      "choices": [
-        "No, too adult",
-        "No, silent",
-        "Yes, perfect for kids",
-        "No, war"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "art-016",
-      "q": "What is one of Arthur's big feelings often?",
-      "choices": [
-        "Anger only",
-        "Fear only",
-        "Greed",
-        "Learning to do the right thing"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "art-017",
-      "q": "What is Buster known for?",
-      "choices": [
-        "Quirky interests and friendship",
-        "Silence",
-        "Meanness",
-        "Sleeping"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "art-018",
-      "q": "What is one fun school topic?",
-      "choices": [
-        "Space war",
-        "Homework, friends, and family problems",
-        "Taxes",
-        "Traffic"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "art-019",
-      "q": "What is the show's style?",
-      "choices": [
-        "Live cop show",
-        "Horror",
-        "Animated kids series based on books",
-        "Cooking"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "art-020",
-      "q": "What is one good message?",
-      "choices": [
-        "Be sneaky",
-        "Quit often",
-        "Ignore people",
-        "Listen and be kind"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "art-021",
-      "q": "Who is George?",
-      "choices": [
-        "A friend with a funny bear puppet energy",
-        "A shark",
-        "A boat",
-        "A plant"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "art-022",
-      "q": "What is Arthur's mom/dad vibe?",
-      "choices": [
-        "Mean",
-        "Supportive parents",
-        "Absent",
-        "Scary"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "art-023",
-      "q": "What is one classic Arthur story idea?",
-      "choices": [
-        "A war",
-        "A heist",
-        "A small kid problem solved with heart",
-        "A race"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "art-024",
-      "q": "What is Arthur's last name?",
-      "choices": [
-        "Reed",
-        "Ratburn",
-        "Barnes",
-        "Read"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "art-025",
       "q": "What is Pal?",
       "choices": [
         "Arthur's dog",
         "Arthur's teacher",
         "Arthur's coach",
         "Arthur's boat"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "art-016",
+      "q": "What animal is Arthur Read?",
+      "choices": [
+        "A cat",
+        "An aardvark",
+        "A rabbit",
+        "A bear"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "art-017",
+      "q": "Who is Arthur's best friend?",
+      "choices": [
+        "Muffy Crosswire",
+        "Francine Frensky",
+        "The Brain",
+        "Buster Baxter"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "art-018",
+      "q": "What is the name of Arthur's school?",
+      "choices": [
+        "Third Grade Academy",
+        "Read Elementary",
+        "Elwood City High",
+        "Lakewood Elementary"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "art-019",
+      "q": "What city is Arthur set in?",
+      "choices": [
+        "Elwood City",
+        "Springfield",
+        "Brookvale",
+        "Maplewood"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "art-020",
+      "q": "What does Arthur wear often?",
+      "choices": [
+        "A green vest",
+        "Glasses and a yellow sweater",
+        "A red hat",
+        "A blue cape"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "art-021",
+      "q": "Who is the smart classmate nicknamed The Brain?",
+      "choices": [
+        "Binky Barnes",
+        "Buster Baxter",
+        "George Lundgren",
+        "Alan Powers"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "art-022",
+      "q": "Who is the tough kid who is secretly soft?",
+      "choices": [
+        "Francine",
+        "Muffy",
+        "Buster Baxter",
+        "Binky Barnes"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "art-023",
+      "q": "Who is the fashion-loving friend?",
+      "choices": [
+        "Muffy Crosswire",
+        "Francine Frensky",
+        "D.W.",
+        "Sue Ellen"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "art-024",
+      "q": "Who is Arthur's dog?",
+      "choices": [
+        "Buster",
+        "Pal",
+        "Katy",
+        "Snowy"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "art-025",
+      "q": "What is D.W.'s full name?",
+      "choices": [
+        "Dora Winifred Read",
+        "Daisy Wilhelmina",
+        "Dorothy Anne",
+        "Dana Wilma"
       ],
       "correct": 0
     }

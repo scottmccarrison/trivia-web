@@ -18,9 +18,9 @@
       "q": "What is the main character's name?",
       "choices": [
         "Rowley Jefferson",
-        "Greg Heffley",
         "Rodrick Heffley",
-        "Manny Heffley"
+        "Manny Heffley",
+        "Greg Heffley"
       ],
       "correct": 1
     },
@@ -28,10 +28,10 @@
       "id": "wim-003",
       "q": "Who is Greg's best friend?",
       "choices": [
-        "Rodrick",
         "Manny",
+        "Chirag",
         "Rowley Jefferson",
-        "Chirag"
+        "Rodrick"
       ],
       "correct": 2
     },
@@ -39,10 +39,10 @@
       "id": "wim-004",
       "q": "Who is Greg's older brother who loves drums?",
       "choices": [
-        "Rowley",
-        "Manny",
         "Frank",
-        "Rodrick"
+        "Rodrick",
+        "Rowley",
+        "Manny"
       ],
       "correct": 3
     },
@@ -62,9 +62,9 @@
       "q": "What diary does Greg keep?",
       "choices": [
         "A recipe book",
-        "A journal/diary with drawings",
         "A car log",
-        "A sports almanac"
+        "A sports almanac",
+        "A journal/diary with drawings"
       ],
       "correct": 1
     },
@@ -72,10 +72,10 @@
       "id": "wim-007",
       "q": "What is Rodrick's band called?",
       "choices": [
-        "The Wimpy Kids",
         "Rod Rock",
-        "Löded Diper",
-        "Diary Band"
+        "Diary Band",
+        "L\u00f6ded Diper",
+        "The Wimpy Kids"
       ],
       "correct": 2
     },
@@ -83,10 +83,10 @@
       "id": "wim-008",
       "q": "What is Greg's dad's name?",
       "choices": [
-        "Gary",
-        "Bill",
         "Hank",
-        "Frank"
+        "Frank",
+        "Gary",
+        "Bill"
       ],
       "correct": 3
     },
@@ -106,9 +106,9 @@
       "q": "Where do the Heffleys live?",
       "choices": [
         "A castle",
-        "A typical suburban house/town",
         "A space station",
-        "A farm"
+        "A farm",
+        "A typical suburban house/town"
       ],
       "correct": 1
     },
@@ -116,10 +116,10 @@
       "id": "wim-011",
       "q": "What does Greg try to avoid?",
       "choices": [
-        "Snacks",
         "Comics",
+        "Games",
         "Embarrassment / hard work / exercise",
-        "Games"
+        "Snacks"
       ],
       "correct": 2
     },
@@ -127,10 +127,10 @@
       "id": "wim-012",
       "q": "What is Rowley like?",
       "choices": [
-        "Mean",
-        "Silent robot",
         "A shark",
-        "Friendly and a bit goofy"
+        "Friendly and a bit goofy",
+        "Mean",
+        "Silent robot"
       ],
       "correct": 3
     },
@@ -150,9 +150,9 @@
       "q": "What format are the books in?",
       "choices": [
         "Poetry only",
-        "Diary entries + cartoons/drawings",
         "Maps only",
-        "Recipes"
+        "Recipes",
+        "Diary entries + cartoons/drawings"
       ],
       "correct": 1
     },
@@ -160,10 +160,10 @@
       "id": "wim-015",
       "q": "What is one of Greg's schemes usually?",
       "choices": [
-        "A serious war",
         "A space mission",
+        "A heist",
         "A funny plan that backfires",
-        "A heist"
+        "A serious war"
       ],
       "correct": 2
     },
@@ -171,10 +171,10 @@
       "id": "wim-016",
       "q": "Who is Fregley?",
       "choices": [
-        "A teacher",
-        "A dog",
         "A coach",
-        "An odd classmate"
+        "An odd classmate",
+        "A teacher",
+        "A dog"
       ],
       "correct": 3
     },
@@ -194,86 +194,86 @@
       "q": "What holiday/vacation disasters often happen?",
       "choices": [
         "Space trips",
-        "Family trips and mishaps",
         "Safari only",
-        "None"
+        "None",
+        "Family trips and mishaps"
       ],
       "correct": 1
     },
     {
       "id": "wim-019",
-      "q": "What is one reason kids love the books?",
+      "q": "Who is Chirag?",
       "choices": [
-        "Gore",
-        "Taxes",
-        "Relatable school humor and drawings",
-        "Cooking"
+        "A coach",
+        "A band",
+        "A classmate",
+        "A pet"
       ],
       "correct": 2
     },
     {
       "id": "wim-020",
-      "q": "Who is Chirag?",
+      "q": "What does Greg write about a lot?",
       "choices": [
-        "A pet",
-        "A coach",
-        "A band",
-        "A classmate"
+        "History dates",
+        "School life and family",
+        "Space law",
+        "Car repair"
       ],
       "correct": 3
     },
     {
       "id": "wim-021",
-      "q": "What does Greg write about a lot?",
+      "q": "What is Manny known for?",
       "choices": [
-        "School life and family",
-        "Space law",
-        "Car repair",
-        "History dates"
+        "Being the youngest / cute but tricky",
+        "Being a giant",
+        "Being a robot",
+        "Being a chef"
       ],
       "correct": 0
     },
     {
       "id": "wim-022",
-      "q": "What is Manny known for?",
+      "q": "What is Rowley's family like?",
       "choices": [
-        "Being a giant",
-        "Being the youngest / cute but tricky",
-        "Being a robot",
-        "Being a chef"
+        "Pirates",
+        "Aliens",
+        "Farmers only",
+        "Nice suburban family"
       ],
       "correct": 1
     },
     {
       "id": "wim-023",
-      "q": "What is Rowley's family like?",
+      "q": "What does Greg want to be when he grows up (often silly dreams)?",
       "choices": [
-        "Pirates",
-        "Aliens",
-        "Nice suburban family",
-        "Farmers only"
+        "A traffic cone",
+        "A rock",
+        "Rich and famous / not embarrassing",
+        "A lobster"
       ],
       "correct": 2
     },
     {
       "id": "wim-024",
-      "q": "What does Greg want to be when he grows up (often silly dreams)?",
+      "q": "What kind of humor do the books have?",
       "choices": [
-        "A lobster",
-        "A traffic cone",
-        "A rock",
-        "Rich and famous / not embarrassing"
+        "Adult only",
+        "Family-friendly slapstick and kid life",
+        "Horror",
+        "True crime"
       ],
       "correct": 3
     },
     {
       "id": "wim-025",
-      "q": "What kind of humor do the books have?",
+      "q": "What is the name of Greg's middle school?",
       "choices": [
-        "Family-friendly slapstick and kid life",
-        "Horror",
-        "True crime",
-        "Adult only"
+        "Westmore Middle School",
+        "Cheese Touch Academy",
+        "Rowley Prep",
+        "Heffley Middle"
       ],
       "correct": 0
     }

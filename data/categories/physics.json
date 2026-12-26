@@ -103,17 +103,6 @@
     },
     {
       "id": "phy-010",
-      "q": "What type of energy does a moving object have?",
-      "choices": [
-        "Thermal energy",
-        "Kinetic energy",
-        "Potential energy",
-        "Chemical energy"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "phy-011",
       "q": "What is the unit of power?",
       "choices": [
         "Pascal",
@@ -124,7 +113,7 @@
       "correct": 3
     },
     {
-      "id": "phy-012",
+      "id": "phy-011",
       "q": "What law states that every action has an equal and opposite reaction?",
       "choices": [
         "Law of inertia",
@@ -135,7 +124,7 @@
       "correct": 2
     },
     {
-      "id": "phy-013",
+      "id": "phy-012",
       "q": "What is the acceleration due to gravity on Earth approximately?",
       "choices": [
         "9.8 m/s",
@@ -146,7 +135,7 @@
       "correct": 1
     },
     {
-      "id": "phy-014",
+      "id": "phy-013",
       "q": "What phenomenon splits white light into a spectrum?",
       "choices": [
         "Dispersion",
@@ -157,7 +146,7 @@
       "correct": 0
     },
     {
-      "id": "phy-015",
+      "id": "phy-014",
       "q": "What is the unit of frequency?",
       "choices": [
         "Hertz",
@@ -168,7 +157,7 @@
       "correct": 0
     },
     {
-      "id": "phy-016",
+      "id": "phy-015",
       "q": "Which company was established on April 1st, 1976 by Steve Jobs, Steve Wozniak and Ronald Wayne?",
       "choices": [
         "Microsoft",
@@ -179,7 +168,7 @@
       "correct": 2
     },
     {
-      "id": "phy-017",
+      "id": "phy-016",
       "q": "What internet protocol was documented in RFC 1459?",
       "choices": [
         "HTTP",
@@ -190,7 +179,7 @@
       "correct": 3
     },
     {
-      "id": "phy-018",
+      "id": "phy-017",
       "q": "Which of the following physical typologies are used with Ethernet Networks?",
       "choices": [
         "Ring",
@@ -201,7 +190,7 @@
       "correct": 2
     },
     {
-      "id": "phy-019",
+      "id": "phy-018",
       "q": "Which internet company began life as an online bookstore called 'Cadabra'?",
       "choices": [
         "Amazon",
@@ -212,7 +201,7 @@
       "correct": 0
     },
     {
-      "id": "phy-021",
+      "id": "phy-019",
       "q": "The name of technology company HP stands for what?",
       "choices": [
         "Howard Packmann",
@@ -223,7 +212,7 @@
       "correct": 3
     },
     {
-      "id": "phy-022",
+      "id": "phy-020",
       "q": "What was the name of the first Bulgarian personal computer?",
       "choices": [
         "IMKO-1",
@@ -234,7 +223,7 @@
       "correct": 0
     },
     {
-      "id": "phy-023",
+      "id": "phy-021",
       "q": "What language does Node.js use?",
       "choices": [
         "Java",
@@ -245,7 +234,7 @@
       "correct": 2
     },
     {
-      "id": "phy-024",
+      "id": "phy-022",
       "q": "In \"Hexadecimal\", what color would be displayed from the color code? \"#00FF00\"?",
       "choices": [
         "Red",
@@ -256,7 +245,7 @@
       "correct": 1
     },
     {
-      "id": "phy-025",
+      "id": "phy-023",
       "q": "What is the number of keys on a standard Windows Keyboard?",
       "choices": [
         "64",
@@ -267,7 +256,7 @@
       "correct": 2
     },
     {
-      "id": "phy-028",
+      "id": "phy-024",
       "q": "What programming language was GitHub written in?",
       "choices": [
         "Ruby",
@@ -278,7 +267,7 @@
       "correct": 0
     },
     {
-      "id": "phy-029",
+      "id": "phy-025",
       "q": "Released in 2001, the first edition of Apple's Mac OS X operating system (version 10.0) was given what animal code name?",
       "choices": [
         "Puma",
@@ -289,7 +278,7 @@
       "correct": 3
     },
     {
-      "id": "phy-030",
+      "id": "phy-026",
       "q": "The teapot often seen in many 3D modeling applications is called what?",
       "choices": [
         "Pixar Teapot",
@@ -300,7 +289,7 @@
       "correct": 1
     },
     {
-      "id": "phy-031",
+      "id": "phy-027",
       "q": "Which programming language was developed by Sun Microsystems in 1995?",
       "choices": [
         "Python",
@@ -311,7 +300,7 @@
       "correct": 2
     },
     {
-      "id": "phy-032",
+      "id": "phy-028",
       "q": "What was the first company to use the term \"Golden Master\"?",
       "choices": [
         "Apple",
@@ -322,7 +311,7 @@
       "correct": 0
     },
     {
-      "id": "phy-033",
+      "id": "phy-029",
       "q": "Which of the following is the oldest of these computers by release date?",
       "choices": [
         "Commodore 64",
@@ -333,7 +322,7 @@
       "correct": 1
     },
     {
-      "id": "phy-034",
+      "id": "phy-030",
       "q": "In any programming language, what is the most common way to iterate through an array?",
       "choices": [
         "'If' Statements",
@@ -344,7 +333,7 @@
       "correct": 2
     },
     {
-      "id": "phy-035",
+      "id": "phy-031",
       "q": "Which of these is not a key value of Agile software development?",
       "choices": [
         "Individuals and interactions",
@@ -355,7 +344,7 @@
       "correct": 3
     },
     {
-      "id": "phy-036",
+      "id": "phy-032",
       "q": "In computing, how many bits are in a nibble?",
       "choices": [
         "4",
@@ -366,7 +355,7 @@
       "correct": 0
     },
     {
-      "id": "phy-037",
+      "id": "phy-033",
       "q": "Which of these Cherry MX mechanical keyboard switches is both tactile and clicky?",
       "choices": [
         "Cherry MX Black",
@@ -377,7 +366,7 @@
       "correct": 2
     },
     {
-      "id": "phy-038",
+      "id": "phy-034",
       "q": "In computing terms, typically what does CLI stand for?",
       "choices": [
         "Common Language Input",
@@ -388,7 +377,7 @@
       "correct": 1
     },
     {
-      "id": "phy-039",
+      "id": "phy-035",
       "q": "Which computer hardware device provides an interface for all other connected devices to communicate?",
       "choices": [
         "Motherboard",

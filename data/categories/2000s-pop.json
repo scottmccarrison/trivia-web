@@ -18,9 +18,9 @@
       "q": "What talent show created Kelly Clarkson's career?",
       "choices": [
         "The X Factor",
-        "American Idol",
         "The Voice",
-        "America's Got Talent"
+        "America's Got Talent",
+        "American Idol"
       ],
       "correct": 1
     },
@@ -28,10 +28,10 @@
       "id": "zro-003",
       "q": "Who sang Since U Been Gone?",
       "choices": [
-        "Pink",
         "Avril Lavigne",
+        "Fergie",
         "Kelly Clarkson",
-        "Fergie"
+        "Pink"
       ],
       "correct": 2
     },
@@ -39,10 +39,10 @@
       "id": "zro-004",
       "q": "What band sang Mr. Brightside?",
       "choices": [
-        "Coldplay",
-        "Franz Ferdinand",
         "Arctic Monkeys",
-        "The Killers"
+        "The Killers",
+        "Coldplay",
+        "Franz Ferdinand"
       ],
       "correct": 3
     },
@@ -50,7 +50,7 @@
       "id": "zro-005",
       "q": "Who sang Crazy in Love (early 2000s)?",
       "choices": [
-        "Beyoncé",
+        "Beyonc\u00e9",
         "Rihanna",
         "Alicia Keys",
         "Jennifer Lopez"
@@ -62,9 +62,9 @@
       "q": "What band sang Yellow / Clocks era?",
       "choices": [
         "Radiohead",
-        "Coldplay",
         "Keane",
-        "Snow Patrol"
+        "Snow Patrol",
+        "Coldplay"
       ],
       "correct": 1
     },
@@ -72,10 +72,10 @@
       "id": "zro-007",
       "q": "Who sang Hollaback Girl?",
       "choices": [
-        "Fergie",
         "Nelly Furtado",
+        "Pink",
         "Gwen Stefani",
-        "Pink"
+        "Fergie"
       ],
       "correct": 2
     },
@@ -83,10 +83,10 @@
       "id": "zro-008",
       "q": "What boy band sang Year 3000 / 2000s pop-rock?",
       "choices": [
-        "McFly",
-        "One Direction",
         "Jonas Brothers",
-        "Busted"
+        "Busted",
+        "McFly",
+        "One Direction"
       ],
       "correct": 3
     },
@@ -94,7 +94,7 @@
       "id": "zro-009",
       "q": "Who sang Irreplaceable?",
       "choices": [
-        "Beyoncé",
+        "Beyonc\u00e9",
         "Rihanna",
         "Alicia Keys",
         "Mary J. Blige"
@@ -106,9 +106,9 @@
       "q": "What band sang Sugar, We're Goin Down?",
       "choices": [
         "Panic! At the Disco",
-        "Fall Out Boy",
         "My Chemical Romance",
-        "Paramore"
+        "Paramore",
+        "Fall Out Boy"
       ],
       "correct": 1
     },
@@ -116,10 +116,10 @@
       "id": "zro-011",
       "q": "Who sang Just the Way You Are / Grenade (early 2010s-ish pop)",
       "choices": [
-        "Jason Mraz",
         "Ne-Yo",
+        "Usher",
         "Bruno Mars",
-        "Usher"
+        "Jason Mraz"
       ],
       "correct": 2
     },
@@ -127,10 +127,10 @@
       "id": "zro-012",
       "q": "What pop star sang Poker Face?",
       "choices": [
-        "Katy Perry",
-        "Rihanna",
         "Ke$ha",
-        "Lady Gaga"
+        "Lady Gaga",
+        "Katy Perry",
+        "Rihanna"
       ],
       "correct": 3
     },
@@ -150,9 +150,9 @@
       "q": "What group sang I Gotta Feeling?",
       "choices": [
         "LMFAO",
-        "The Black Eyed Peas",
         "Far East Movement",
-        "Maroon 5"
+        "Maroon 5",
+        "The Black Eyed Peas"
       ],
       "correct": 1
     },
@@ -160,10 +160,10 @@
       "id": "zro-015",
       "q": "Who sang Rehab / Valerie era pop/soul?",
       "choices": [
-        "Adele",
         "Joss Stone",
+        "Duffy",
         "Amy Winehouse",
-        "Duffy"
+        "Adele"
       ],
       "correct": 2
     },
@@ -171,10 +171,10 @@
       "id": "zro-016",
       "q": "What band sang Viva La Vida?",
       "choices": [
-        "Keane",
-        "Snow Patrol",
         "The Killers",
-        "Coldplay"
+        "Coldplay",
+        "Keane",
+        "Snow Patrol"
       ],
       "correct": 3
     },
@@ -183,7 +183,7 @@
       "q": "Who sang Umbrella?",
       "choices": [
         "Rihanna",
-        "Beyoncé",
+        "Beyonc\u00e9",
         "Alicia Keys",
         "Ciara"
       ],
@@ -194,9 +194,9 @@
       "q": "What girl group had Wannabe-adjacent 2000s pop with Mama/Whole Again (1999-2001)?",
       "choices": [
         "Girls Aloud",
-        "Atomic Kitten",
         "Sugababes",
-        "Destiny's Child"
+        "Destiny's Child",
+        "Atomic Kitten"
       ],
       "correct": 1
     },
@@ -204,10 +204,10 @@
       "id": "zro-019",
       "q": "Who sang Tik Tok (late 2000s)?",
       "choices": [
-        "Lady Gaga",
         "Katy Perry",
+        "Rihanna",
         "Ke$ha",
-        "Rihanna"
+        "Lady Gaga"
       ],
       "correct": 2
     },
@@ -215,10 +215,10 @@
       "id": "zro-020",
       "q": "What pop-punk band sang Misery Business?",
       "choices": [
-        "Fall Out Boy",
-        "Panic! At the Disco",
         "All Time Low",
-        "Paramore"
+        "Paramore",
+        "Fall Out Boy",
+        "Panic! At the Disco"
       ],
       "correct": 3
     },
@@ -238,9 +238,9 @@
       "q": "What band sang I Write Sins Not Tragedies?",
       "choices": [
         "Fall Out Boy",
-        "Panic! At the Disco",
         "My Chemical Romance",
-        "The Used"
+        "The Used",
+        "Panic! At the Disco"
       ],
       "correct": 1
     },
@@ -248,10 +248,10 @@
       "id": "zro-023",
       "q": "Who was the pop princess of ...Baby One More Time era into 2000s tours?",
       "choices": [
-        "Christina Aguilera",
-        "Beyoncé",
+        "Beyonc\u00e9",
+        "Jessica Simpson",
         "Britney Spears",
-        "Jessica Simpson"
+        "Christina Aguilera"
       ],
       "correct": 2
     },
@@ -259,21 +259,21 @@
       "id": "zro-024",
       "q": "What Canadian pop singer sang Complicated as a teen star?",
       "choices": [
-        "Alanis Morissette",
-        "Shawn Mendes",
         "Justin Bieber",
-        "Avril Lavigne"
+        "Avril Lavigne",
+        "Alanis Morissette",
+        "Shawn Mendes"
       ],
       "correct": 3
     },
     {
       "id": "zro-025",
-      "q": "What is a common 2000s pop sound?",
+      "q": "Which singer is known for \"Since U Been Gone\"?",
       "choices": [
-        "Auto-tune dance pop / pop-punk",
-        "Only baroque",
-        "Only opera",
-        "Only bluegrass"
+        "Kelly Clarkson",
+        "Avril Lavigne",
+        "Pink",
+        "Beyonc\u00e9"
       ],
       "correct": 0
     }

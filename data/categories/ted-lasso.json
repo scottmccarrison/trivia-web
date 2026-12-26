@@ -18,124 +18,80 @@
       "q": "Where does Ted move to coach?",
       "choices": [
         "Japan",
-        "England / a Premier League team",
         "Brazil",
-        "Canada"
+        "Canada",
+        "England / a Premier League team"
       ],
       "correct": 1
     },
     {
       "id": "tlz-003",
-      "q": "What is Ted's famous quality?",
+      "q": "What is the team name often?",
       "choices": [
-        "Meanness",
-        "Silence",
-        "Unstoppable optimism and kindness",
-        "Greed"
+        "Madrid FC",
+        "Bayern",
+        "AFC Richmond",
+        "Wrexham"
       ],
       "correct": 2
     },
     {
       "id": "tlz-004",
-      "q": "What is the team name often?",
+      "q": "Who is the tough club owner?",
       "choices": [
-        "Wrexham",
-        "Madrid FC",
-        "Bayern",
-        "AFC Richmond"
+        "Roy",
+        "Rebecca Welton",
+        "Keeley",
+        "Jamie"
       ],
       "correct": 3
     },
     {
       "id": "tlz-005",
-      "q": "Who is the tough club owner?",
+      "q": "Who is the famous grumpy retired player / coach figure?",
       "choices": [
-        "Rebecca Welton",
-        "Keeley",
-        "Jamie",
-        "Roy"
+        "Roy Kent",
+        "Jamie Tartt",
+        "Nate",
+        "Higgins"
       ],
       "correct": 0
     },
     {
       "id": "tlz-006",
-      "q": "Who is the famous grumpy retired player / coach figure?",
+      "q": "Who is the flashy young star player?",
       "choices": [
-        "Jamie Tartt",
         "Roy Kent",
-        "Nate",
-        "Higgins"
+        "Sam",
+        "Isaac",
+        "Jamie Tartt"
       ],
       "correct": 1
     },
     {
       "id": "tlz-007",
-      "q": "Who is the flashy young star player?",
+      "q": "Who is the PR/marketing friend?",
       "choices": [
-        "Roy Kent",
-        "Sam",
-        "Jamie Tartt",
-        "Isaac"
+        "Sharon only",
+        "Flo only",
+        "Keeley Jones",
+        "Rebecca only"
       ],
       "correct": 2
     },
     {
       "id": "tlz-008",
-      "q": "What is one of Ted's loves?",
+      "q": "What is Nate's arc?",
       "choices": [
-        "Traffic",
-        "Laundry",
-        "Taxes",
-        "Biscuits and pep talks"
+        "From plant to tree",
+        "From kit man to coach / complicated path",
+        "From pirate to king",
+        "From baby to adult"
       ],
       "correct": 3
     },
     {
       "id": "tlz-009",
-      "q": "Who is the PR/marketing friend?",
-      "choices": [
-        "Keeley Jones",
-        "Rebecca only",
-        "Sharon only",
-        "Flo only"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "tlz-010",
-      "q": "What is one theme?",
-      "choices": [
-        "War",
-        "Kindness, mental health, and teamwork",
-        "Space",
-        "Horror"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "tlz-011",
-      "q": "What does Ted teach with?",
-      "choices": [
-        "Fear",
-        "Greed",
-        "Heart and humor",
-        "Silence"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "tlz-012",
-      "q": "What is Nate's arc?",
-      "choices": [
-        "From pirate to king",
-        "From baby to adult",
-        "From plant to tree",
-        "From kit man to coach / complicated path"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "tlz-013",
       "q": "What is Roy's personality?",
       "choices": [
         "Gruff exterior, soft heart",
@@ -146,134 +102,178 @@
       "correct": 0
     },
     {
-      "id": "tlz-014",
+      "id": "tlz-010",
       "q": "What is Rebecca's goal early on?",
       "choices": [
         "Quit",
-        "Success and personal growth at the club",
         "Hide",
-        "Sleep"
+        "Sleep",
+        "Success and personal growth at the club"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tlz-011",
+      "q": "What country is Ted from?",
+      "choices": [
+        "Australia",
+        "Egypt",
+        "The United States",
+        "France"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tlz-012",
+      "q": "What does the team learn?",
+      "choices": [
+        "Hide",
+        "Believe in themselves and each other",
+        "Quit",
+        "Cheat"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tlz-013",
+      "q": "What does Keeley do?",
+      "choices": [
+        "Marketing and friendship",
+        "Judge",
+        "Doctor",
+        "Pilot"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tlz-014",
+      "q": "What sport skill is central?",
+      "choices": [
+        "Tennis only",
+        "Golf only",
+        "Chess",
+        "Team soccer coaching"
       ],
       "correct": 1
     },
     {
       "id": "tlz-015",
-      "q": "What is one reason families love the show?",
+      "q": "What is Ted's coaching style?",
       "choices": [
-        "Gore",
-        "Adult only",
-        "Good-hearted comedy",
-        "Silence"
+        "Absent",
+        "Silent",
+        "Positive and encouraging",
+        "Cruel"
       ],
       "correct": 2
     },
     {
       "id": "tlz-016",
-      "q": "What country is Ted from?",
+      "q": "What country does Ted move to for coaching?",
       "choices": [
         "France",
-        "Australia",
-        "Egypt",
-        "The United States"
+        "England",
+        "Spain",
+        "Germany"
       ],
       "correct": 3
     },
     {
       "id": "tlz-017",
-      "q": "What does the team learn?",
+      "q": "What is the name of the English football club Ted coaches?",
       "choices": [
-        "Believe in themselves and each other",
-        "Quit",
-        "Cheat",
-        "Hide"
+        "AFC Richmond",
+        "Manchester United",
+        "West Ham",
+        "Chelsea"
       ],
       "correct": 0
     },
     {
       "id": "tlz-018",
-      "q": "What is a famous Ted gesture?",
+      "q": "What is Ted's home state?",
       "choices": [
-        "Growling",
-        "Folksy sayings and biscuits",
-        "Silence",
-        "Yelling"
+        "Texas",
+        "California",
+        "New York",
+        "Kansas"
       ],
       "correct": 1
     },
     {
       "id": "tlz-019",
-      "q": "What is one of the funniest bits?",
+      "q": "Who is the club owner?",
       "choices": [
-        "Boring lectures",
-        "Traffic",
-        "Culture-clash American coach in England",
-        "Laundry"
+        "Hannah Waddingham",
+        "Rupert",
+        "Rebecca Welton",
+        "Keeley Jones"
       ],
       "correct": 2
     },
     {
       "id": "tlz-020",
-      "q": "What does Keeley do?",
+      "q": "What is the name of the grumpy veteran player?",
       "choices": [
-        "Judge",
-        "Doctor",
-        "Pilot",
-        "Marketing and friendship"
+        "Coach Beard",
+        "Roy Kent",
+        "Jamie Tartt",
+        "Sam Obisanya"
       ],
       "correct": 3
     },
     {
       "id": "tlz-021",
-      "q": "What is a nice message from Ted Lasso?",
+      "q": "Who is Ted's assistant coach and best friend?",
       "choices": [
-        "Be curious, not judgmental",
-        "Be mean",
-        "Quit early",
-        "Ignore people"
+        "Coach Beard",
+        "Roy Kent",
+        "Nate",
+        "Higgins"
       ],
       "correct": 0
     },
     {
       "id": "tlz-022",
-      "q": "What sport skill is central?",
+      "q": "What is Jamie Tartt known for?",
       "choices": [
-        "Tennis only",
-        "Team soccer coaching",
-        "Golf only",
-        "Chess"
+        "Being a goalkeeper",
+        "Being a coach",
+        "Being the owner",
+        "Being a flashy striker"
       ],
       "correct": 1
     },
     {
       "id": "tlz-023",
-      "q": "Would this work for family trivia?",
+      "q": "What is the name of the team's kit sponsor in early seasons?",
       "choices": [
-        "No, too adult",
-        "No, silent",
-        "Yes, widely loved and clean",
-        "No, gore"
+        "Only a logo",
+        "A bank",
+        "The dog food / later brands",
+        "None"
       ],
       "correct": 2
     },
     {
       "id": "tlz-024",
-      "q": "What is Ted's coaching style?",
+      "q": "What pastry does Ted love?",
       "choices": [
-        "Cruel",
-        "Absent",
-        "Silent",
-        "Positive and encouraging"
+        "Scone",
+        "Biscuits with the boss",
+        "Croissant",
+        "Donut"
       ],
       "correct": 3
     },
     {
       "id": "tlz-025",
-      "q": "What is one of the show's heart points?",
+      "q": "What is the name of the show's streaming home?",
       "choices": [
-        "Mental health and being kind",
-        "Winning at all costs",
-        "Greed",
-        "Fear"
+        "Apple TV+",
+        "Netflix",
+        "Hulu",
+        "Disney+"
       ],
       "correct": 0
     }

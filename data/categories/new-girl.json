@@ -39,10 +39,10 @@
       "id": "ngl-004",
       "q": "Who is Jess' best friend model-ish?",
       "choices": [
-        "Jess' sister",
-        "A teacher",
         "A coach",
-        "Cece"
+        "Cece",
+        "Jess' sister",
+        "A teacher"
       ],
       "correct": 3
     },
@@ -59,127 +59,83 @@
     },
     {
       "id": "ngl-006",
-      "q": "What is Jess' job?",
+      "q": "What is Nick's job?",
       "choices": [
         "Doctor",
-        "Teacher / musician energy",
-        "Pilot",
+        "Bartender / writer attempts",
+        "Farmer",
         "Judge"
       ],
       "correct": 1
     },
     {
       "id": "ngl-007",
-      "q": "What is Nick's job?",
+      "q": "What is Schmidt known for saying?",
       "choices": [
-        "Doctor",
-        "Farmer",
-        "Bartender / writer attempts",
-        "Judge"
+        "How you doin'",
+        "Pivot",
+        "Schmidt-isms / fancy self",
+        "Ew David"
       ],
       "correct": 2
     },
     {
       "id": "ngl-008",
-      "q": "What is Schmidt known for saying?",
+      "q": "Where do they live?",
       "choices": [
-        "How you doin'",
-        "Pivot",
-        "Ew David",
-        "Schmidt-isms / fancy self"
+        "A boat",
+        "A loft apartment",
+        "A castle",
+        "A farm"
       ],
       "correct": 3
     },
     {
       "id": "ngl-009",
-      "q": "What is one theme?",
+      "q": "Who is Coach?",
       "choices": [
-        "Friendship and found family in a loft",
-        "War",
-        "Space",
-        "Taxes"
+        "A coach / roommate friend",
+        "A pilot",
+        "A chef",
+        "A judge"
       ],
       "correct": 0
     },
     {
       "id": "ngl-010",
-      "q": "Where do they live?",
+      "q": "What is Jess' personality?",
       "choices": [
-        "A castle",
-        "A loft apartment",
-        "A farm",
-        "A boat"
+        "Mean",
+        "Quirky, kind, and upbeat",
+        "Cold",
+        "Silent"
       ],
       "correct": 1
     },
     {
       "id": "ngl-011",
-      "q": "What is one of the funniest energy types?",
+      "q": "What does Nick often do?",
       "choices": [
-        "Horror",
-        "Silence",
-        "Messy roommate adventures",
-        "Cooking"
+        "Win always",
+        "Sleep always",
+        "Get into stubborn silly messes",
+        "Fly jets"
       ],
       "correct": 2
     },
     {
       "id": "ngl-012",
-      "q": "Who is Coach?",
+      "q": "What is Cece's world like?",
       "choices": [
-        "A pilot",
-        "A chef",
-        "A judge",
-        "A coach / roommate friend"
+        "Space",
+        "Fashion and friendship",
+        "Farming",
+        "Trucking"
       ],
       "correct": 3
     },
     {
       "id": "ngl-013",
-      "q": "What is Jess' personality?",
-      "choices": [
-        "Quirky, kind, and upbeat",
-        "Mean",
-        "Cold",
-        "Silent"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "ngl-014",
-      "q": "What does Nick often do?",
-      "choices": [
-        "Win always",
-        "Get into stubborn silly messes",
-        "Sleep always",
-        "Fly jets"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "ngl-015",
-      "q": "What is Cece's world like?",
-      "choices": [
-        "Farming",
-        "Trucking",
-        "Fashion and friendship",
-        "Space"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "ngl-016",
-      "q": "What is one reason people love New Girl?",
-      "choices": [
-        "Gore",
-        "Silence",
-        "Traffic",
-        "Warm comedy and friendships"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "ngl-017",
       "q": "What is Winston's competitive streak about?",
       "choices": [
         "Games and being the best",
@@ -190,90 +146,134 @@
       "correct": 0
     },
     {
-      "id": "ngl-018",
-      "q": "What is Schmidt's work vibe?",
+      "id": "ngl-014",
+      "q": "What does the loft group learn?",
       "choices": [
-        "Farmer",
-        "Office / marketing-ish",
-        "Firefighter",
-        "Pirate"
+        "To hide",
+        "To quit",
+        "To grow up a little while having fun",
+        "To cheat"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ngl-015",
+      "q": "What is one of Jess' loves?",
+      "choices": [
+        "Only sports",
+        "Only taxes",
+        "Only cars",
+        "Music and teaching"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ngl-016",
+      "q": "Who is the loft's group really?",
+      "choices": [
+        "Enemies",
+        "Coaches",
+        "A found family of friends",
+        "Strangers"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ngl-017",
+      "q": "Who is the main character who moves into the apartment?",
+      "choices": [
+        "Jessica \"Jess\" Day",
+        "Winston Bishop",
+        "Nick Miller",
+        "Cece Parekh"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ngl-018",
+      "q": "Who are the three male roommates?",
+      "choices": [
+        "Schmidt, Nick, and Paul",
+        "Nick, Schmidt, and Coach",
+        "Winston, Nick, and Robby",
+        "Nick, Schmidt, and Winston"
       ],
       "correct": 1
     },
     {
       "id": "ngl-019",
-      "q": "What does the loft group learn?",
+      "q": "What is Jess's job?",
       "choices": [
-        "To quit",
-        "To hide",
-        "To grow up a little while having fun",
-        "To cheat"
+        "Chef",
+        "Doctor",
+        "Teacher",
+        "Lawyer"
       ],
       "correct": 2
     },
     {
       "id": "ngl-020",
-      "q": "What is a fun game/episode type?",
+      "q": "What is Schmidt known for?",
       "choices": [
-        "Boring lectures",
-        "Traffic reports",
-        "Laundry",
-        "True American / loft antics"
+        "Sports",
+        "Science",
+        "Cooking",
+        "Fancy grooming and confidence"
       ],
       "correct": 3
     },
     {
       "id": "ngl-021",
-      "q": "Would family trivia work with clean New Girl questions?",
+      "q": "What is Winston's hobby / skill?",
       "choices": [
-        "Yes for characters and setup",
-        "No, impossible",
-        "No, silent",
-        "No, war"
+        "Painting",
+        "Farming",
+        "Pranks and being competitive",
+        "Cooking"
       ],
       "correct": 0
     },
     {
       "id": "ngl-022",
-      "q": "What is one of Jess' loves?",
+      "q": "Who is Jess's model best friend?",
       "choices": [
-        "Only sports",
-        "Music and teaching",
-        "Only cars",
-        "Only taxes"
+        "Elizabeth",
+        "Jess",
+        "Cece Parekh",
+        "Reagan"
       ],
       "correct": 1
     },
     {
       "id": "ngl-023",
-      "q": "What is Nick's famous stubborn vibe?",
+      "q": "What is Schmidt's last name?",
       "choices": [
-        "Perfect",
-        "Robot",
-        "Reluctant but lovable",
-        "Shark"
+        "Winston",
+        "Miller",
+        "Schmidt",
+        "Bishop"
       ],
       "correct": 2
     },
     {
       "id": "ngl-024",
-      "q": "What is one good message?",
+      "q": "What is Winston's last name?",
       "choices": [
-        "Ignore everyone",
-        "Quit often",
-        "Cheating is fine",
-        "Friends can be family"
+        "Day",
+        "Bishop",
+        "Miller",
+        "Schmidt"
       ],
       "correct": 3
     },
     {
       "id": "ngl-025",
-      "q": "Who is the loft's group really?",
+      "q": "What is Cece's job?",
       "choices": [
-        "A found family of friends",
-        "Enemies",
-        "Strangers",
-        "Coaches"
+        "Model",
+        "Teacher",
+        "Doctor",
+        "Lawyer"
       ],
       "correct": 0
     }
