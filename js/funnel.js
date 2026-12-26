@@ -240,12 +240,9 @@ export function initFunnel(app) {
   function myPicks() {
     const f = app.state.funnel;
     if (!f) return [];
-    // Server sends only this player's picks (`myPicks`). Never read other
-    // players' lists — they are no longer on the wire.
+    // Local click state first so the tile updates immediately.
     if (Array.isArray(f.myPicks)) return f.myPicks.slice();
-    if (!f.picks) return [];
-    const list = f.picks[String(app.state.playerId)] || f.picks[app.state.playerId] || [];
-    return Array.isArray(list) ? list.slice() : [];
+    return [];
   }
 
   /**
@@ -578,9 +575,9 @@ export function initFunnel(app) {
     }
     // Remember last picks for the "Recent" strip (device-local).
     if (mine.length) pushRecent(mine[mine.length - 1]);
-    // Optimistic; funnel_state will confirm.
-    if (!app.state.funnel.picks) app.state.funnel.picks = {};
-    app.state.funnel.picks[String(app.state.playerId)] = mine.slice();
+    // Optimistic: write myPicks (the only field the UI reads).
+    // funnel_state will confirm. Never touch other players' lists.
+    app.state.funnel.myPicks = mine.slice();
     render();
   }
 
