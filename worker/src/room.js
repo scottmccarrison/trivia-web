@@ -1252,14 +1252,17 @@ export class Room {
       playerId != null && Array.isArray(f.picks[String(playerId)])
         ? f.picks[String(playerId)].slice()
         : [];
+    // Vote counts stay hidden until the round is over (everyone maxed or done).
+    // Same visibility for host and players.
+    const roundOver = !!f.done || this.allConnectedFunnelMaxed();
     return {
       round: f.round,
       maxPicks: f.maxPicks,
       categoryIds: f.categoryIds.slice(),
       // Viewer-only picks. Never ship the full playerId → picks map.
       myPicks: my,
-      // Aggregates only (final-round vote counts).
-      counts: countPicks(f.picks),
+      counts: roundOver ? countPicks(f.picks) : {},
+      roundOver,
       endsAt: f.endsAt,
       done: !!f.done,
       winner: f.winner || undefined,
@@ -1478,11 +1481,11 @@ export class Room {
       f.r1Picks = Object.fromEntries(
         Object.entries(f.picks).map(([k, v]) => [k, v.slice()])
       );
-      // Shortlist R2 = unique categories picked in R1; fallback to all.
-      const shortlist = uniquePickedIds(f.r1Picks);
+      // R2 stays on the full catalog. The R1 shortlist is not shown until
+      // after this round is over (it becomes the R3 finalist list).
       f.round = 2;
       f.maxPicks = FUNNEL_MAX_PICKS[2];
-      f.categoryIds = shortlist.length ? shortlist : this.categoryIdsSync().slice();
+      f.categoryIds = this.categoryIdsSync().slice();
       f.picks = {};
       f.endsAt = Date.now() + TIMING.FUNNEL_ROUND_MS;
       await this.state.storage.put('funnel', f);
