@@ -259,7 +259,7 @@ export function initFunnel(app) {
     if (titleEl) titleEl.textContent = `Category · Round ${round}/3`;
     if (hintEl) {
       if (round === 3) hintEl.textContent = 'pick exactly 1 — this is the final vote';
-      else if (round === 2) hintEl.textContent = `pick up to ${max} from the shortlist`;
+      else if (round === 2) hintEl.textContent = `pick up to ${max} categories`;
       else hintEl.textContent = `pick up to ${max} categories`;
     }
     if (counterEl) {
@@ -268,61 +268,25 @@ export function initFunnel(app) {
         : `${mine.length}/${max} selected`;
     }
 
-    // Waiting dots: one per connected player; filled only when maxed.
-    if (progressEl) {
-      progressEl.innerHTML = '';
-      const roster = (app.state.roster || []).filter(
-        (p) => p && p.connected !== false && !p.isSpectator,
-      );
-      // Others appear only as locked/maxed — never their category lists.
-      const lockedSet = new Set((f.lockedIds || []).map(String));
-      const maxedSet = new Set((f.maxedIds || []).map(String));
-      const isMaxed = (id) => maxedSet.has(String(id));
-      for (const p of roster) {
-        const dot = document.createElement('span');
-        dot.className = 'funnel-dot';
-        if (isMaxed(p.id)) dot.classList.add('is-locked');
-        if (p.id === app.state.playerId) dot.classList.add('is-you');
-        const me = p.id === app.state.playerId;
-        const detail = me
-          ? `${mine.length}/${max} picks${mine.length >= max ? ' (done)' : ''}`
-          : isMaxed(p.id)
-            ? 'done'
-            : lockedSet.has(String(p.id))
-              ? 'picked'
-              : 'waiting';
-        dot.title = `${p.name} · ${detail}`;
-        progressEl.appendChild(dot);
-      }
-
-      // "Everyone picked" = every connected player MAXED this round (host Next).
-      let maxedN = Number(f.maxedCount);
-      if (!Number.isFinite(maxedN)) {
-        maxedN = roster.filter((p) => isMaxed(p.id)).length;
-      }
-      const total = Number.isFinite(Number(f.connectedCount))
-        ? Number(f.connectedCount)
-        : roster.length;
-      const stillPicking = Math.max(0, total - maxedN);
-
-      if (statusEl) {
-        if (f.done) {
-          statusEl.textContent = f.winner
-            ? `Winner: ${displayName(f.winner)}`
-            : 'Done';
-        } else if (total === 0) {
-          statusEl.textContent = 'Waiting for players…';
-        } else if (stillPicking > 0) {
-          statusEl.textContent = `Waiting for ${stillPicking} to finish picks (${maxedN}/${total} maxed)`;
-        } else {
-          statusEl.textContent = `Everyone picked (${maxedN}/${total}) — host can Next`;
-        }
+    // Same visibility for everyone (including host): no per-player pick
+    // status until the round is over.
+    if (progressEl) progressEl.innerHTML = '';
+    if (statusEl) {
+      if (f.done) {
+        statusEl.textContent = f.winner
+          ? `Winner: ${displayName(f.winner)}`
+          : 'Done';
+      } else if (f.roundOver) {
+        statusEl.textContent = 'Everyone finished this round — host can Next';
+      } else {
+        statusEl.textContent = 'Pick in secret — you will see results when the round ends';
       }
     }
 
     // Category chips / radio rows.
     gridEl.innerHTML = '';
-    const counts = f.counts || {};
+    // Counts only after the round is over (same for host and players).
+    const counts = f.roundOver ? (f.counts || {}) : {};
     const isFinal = round === 3;
     const q = searchQuery();
 
@@ -346,9 +310,9 @@ export function initFunnel(app) {
       name.className = 'cat-name';
       name.textContent = displayName(id);
 
-      // R3 only: show vote counts. Category name alone is enough in R1/R2.
+      // Vote counts only after the round is over. Never while people are picking.
       btn.appendChild(name);
-      if (isFinal) {
+      if (isFinal && f.roundOver) {
         const meta = document.createElement('span');
         meta.className = 'cat-count';
         const n = Number(counts[id]) || 0;
