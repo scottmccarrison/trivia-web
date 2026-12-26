@@ -347,6 +347,20 @@ const app = {
 
 // Screen modules (wired after DOM ready)
 const lobby = initLobby(app);
+/**
+ * Normalize a funnel snapshot. Picks are private: keep only `myPicks`
+ * for this client. Drop any full playerId → picks map if present.
+ * @param {any} snap
+ * @returns {any}
+ */
+function sanitizeFunnel(snap) {
+  if (!snap || typeof snap !== 'object') return snap;
+  const out = { ...snap };
+  delete out.picks;
+  if (!Array.isArray(out.myPicks)) out.myPicks = [];
+  return out;
+}
+
 const funnel = initFunnel(app);
 const category = initCategory(app);
 const game = initGame(app);
@@ -391,7 +405,7 @@ function handleMessage(data) {
         cacheResume(app.state.roomCode, data.resumeToken);
       }
       if (data.category) app.state.selectedCategory = data.category;
-      if (data.funnel) app.state.funnel = data.funnel;
+      if (data.funnel) app.state.funnel = sanitizeFunnel(data.funnel);
       if (Number.isFinite(Number(data.questionCount))) {
         app.state.questionCount = Number(data.questionCount);
       }
@@ -421,7 +435,7 @@ function handleMessage(data) {
         scoreboard.showFinal({ finalStandings: data.finalStandings });
       } else if (data.funnel || data.phase === 'funnel') {
         // Restore funnel overlay after reconnect / resume.
-        app.state.funnel = data.funnel || app.state.funnel;
+        app.state.funnel = sanitizeFunnel(data.funnel || app.state.funnel);
         funnel.load().then(() => {
           funnel.render();
           app.showOverlay('funnel');
@@ -455,7 +469,7 @@ function handleMessage(data) {
       if (data.hostId !== undefined) app.state.hostId = data.hostId;
       app.state.isHost = app.isSelfHost();
       if (data.category) app.state.selectedCategory = data.category;
-      if (data.funnel) app.state.funnel = data.funnel;
+      if (data.funnel) app.state.funnel = sanitizeFunnel(data.funnel);
       if (Number.isFinite(Number(data.questionCount))) {
         app.state.questionCount = Number(data.questionCount);
       }
@@ -484,7 +498,7 @@ function handleMessage(data) {
         // Prefer reveal UX; placeholder if question_result is not present (M4).
         game.showReveal(data.question_result || data);
       } else if (data.funnel || data.phase === 'funnel') {
-        app.state.funnel = data.funnel || app.state.funnel;
+        app.state.funnel = sanitizeFunnel(data.funnel || app.state.funnel);
         funnel.load().then(() => {
           funnel.render();
           app.showOverlay('funnel');
@@ -570,10 +584,11 @@ function handleMessage(data) {
       break;
     }
 
+
     case 'funnel_state': {
       // Standalone funnel snapshot (also nested on welcome/state as `funnel`).
       // Drop the type tag; funnel.js reads app.state.funnel fields directly.
-      const snap = { ...data };
+      const snap = sanitizeFunnel({ ...data });
       delete snap.type;
       app.state.funnel = snap;
       funnel.load().then(() => {
@@ -722,7 +737,7 @@ function routePhase(phase, data) {
       break;
     case 'funnel':
       // Prefer a payload funnel; else keep whatever is already in state.
-      if (data?.funnel) app.state.funnel = data.funnel;
+      if (data?.funnel) app.state.funnel = sanitizeFunnel(data.funnel);
       if (app.state.funnel) {
         funnel.load().then(() => {
           funnel.render();
