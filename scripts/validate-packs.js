@@ -47,6 +47,20 @@ function readJson(file, label) {
 
 const norm = (s) => s.trim().replace(/\s+/g, ' ').toLowerCase();
 
+// Meta stems: vibes, "would this work", "one of the best/famous/themes".
+const META_Q_RE =
+  /^(Would|Is this|Does this|Could this|Should this)\b|good for (family|kids|teens|YA|trivia|a |mixed|middle)|work for (family|kids|teens|YA|trivia|a |mixed)|^What is (one |a |the )?(of the )?(theme|themes|good message|message|messages|famous|best|fun|reason|strength|strengths|takeaway|vibe|vibes|part|parts|common|nice|cool|great|sweetest|iconic|memorable)|^What is one of the|^What (do kids|do people|do fans|do girls|do boys|do parents) (love|like|enjoy)/i;
+
+// "How do audiences feel about the show" type — not story facts.
+const META_Q_RE_BONUS =
+  /\b(show|series|books?) (is|are|has|have) (great|good|best|famous|loved)|\bfor (kids|families|parents|trivia|a party)\b|\bbest (part|thing|reason)s?\b/i;
+const META_ANSWER_RE =
+  /learning (feelings|friendship|kindness)|warmth (and|&) fun|big emotions|family (play|games and adventures)|for kids|inspire|vibes?|energy$|heart points?|lesson[s]? about/i;
+
+// Junk distractors that no one would seriously choose.
+const BAD_DISTRACTOR_RE =
+  /^(Only (chores|homework|laundry|video games|chess|cards|knitting|strangers|bosses|coaches)|Learning tax codes|How to (cheat|quit|hide|drive|invest|build rockets)|A robot|A car|A book|A storm|Gore|Taxes|Traffic|Silence|Greed|Meanness|Fear|Quitting|Hiding|Fighting|Be mean|Quit early|Ignore friends|Stay home only|Never trust anyone)/i;
+
 function validateQuestion(q, idx, label, seenIds, seenQ) {
   const where = `${label} question[${idx}]${q && q.id ? ` (${q.id})` : ''}`;
   if (!q || typeof q !== 'object' || Array.isArray(q)) {
@@ -70,6 +84,13 @@ function validateQuestion(q, idx, label, seenIds, seenQ) {
     } else {
       seenQ.set(key, q.id || `index ${idx}`);
     }
+    // Empirical check: the stem must ask for a fact, not a vibe/meta opinion.
+    if (META_Q_RE.test(q.q.trim()) || META_Q_RE_BONUS.test(q.q.trim())) {
+      err(`${where}: meta/non-factual question (ask for a specific fact)`);
+    }
+    if (META_ANSWER_RE.test(q.q.trim())) {
+      err(`${where}: question asks about the show/pack itself, not story facts`);
+    }
   }
 
   if (!Array.isArray(q.choices)) {
@@ -86,6 +107,19 @@ function validateQuestion(q, idx, label, seenIds, seenQ) {
     const normChoices = q.choices.filter((c) => typeof c === 'string').map(norm);
     if (new Set(normChoices).size !== normChoices.length) {
       err(`${where}: choices are not unique (case/whitespace-insensitive)`);
+    }
+    // Distractors must be plausible answers, not joke/vibe filler.
+    for (let i = 0; i < q.choices.length; i++) {
+      const c = q.choices[i];
+      if (typeof c !== 'string') continue;
+      if (i === q.correct) continue;
+      if (BAD_DISTRACTOR_RE.test(c.trim())) {
+        err(`${where}: choices[${i}] is an implausible distractor ("${c}")`);
+      }
+    }
+    const correctText = typeof q.choices[q.correct] === 'string' ? q.choices[q.correct] : '';
+    if (META_ANSWER_RE.test(correctText)) {
+      err(`${where}: correct answer is meta/opinion, not a concrete fact`);
     }
   }
 
