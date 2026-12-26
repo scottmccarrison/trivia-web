@@ -1026,7 +1026,7 @@ export class Room {
       payload.canStart = canStart;
     }
     if (this.phase === PHASE.FUNNEL && this.funnel) {
-      payload.funnel = this.funnelSnapshot();
+      payload.funnel = this.funnelSnapshot(playerId);
     }
     if (this.phase === PHASE.COUNTDOWN && this.game) {
       payload.endsAt = this.game.countdownEndsAt;
@@ -1075,7 +1075,7 @@ export class Room {
       }
     };
     if (this.phase === PHASE.FUNNEL && this.funnel) {
-      send({ type: 'funnel_state', ...this.funnelSnapshot() });
+      send({ type: 'funnel_state', ...this.funnelSnapshot(playerId) });
     }
     if (this.phase === PHASE.QUESTION && this.game && this.questions) {
       const q = this.questions[this.game.questionIndex];
@@ -1219,8 +1219,13 @@ export class Room {
     };
   }
 
-  /** Public funnel payload for funnel_state / snapshots. */
-  funnelSnapshot() {
+  /**
+   * Public funnel payload for one receiver.
+   * Picks are private: each socket only gets `myPicks` (like `wager_state`
+   * only sends `myWager`). Others appear only as locked/maxed ids.
+   * @param {number|null} playerId
+   */
+  funnelSnapshot(playerId = null) {
     if (!this.funnel) return null;
     const f = this.funnel;
     // Spectators never vote and must not block host Next / status.
@@ -1229,23 +1234,31 @@ export class Room {
     let waitingFor = 0;
     let lockedCount = 0;
     let maxedCount = 0;
+    const lockedIds = [];
+    const maxedIds = [];
     for (const p of connected) {
       const picks = f.picks[String(p.id)];
       if (!Array.isArray(picks)) waitingFor += 1;
       else {
         lockedCount += 1;
-        if (picks.length >= (f.maxPicks || 0)) maxedCount += 1;
+        lockedIds.push(String(p.id));
+        if (picks.length >= (f.maxPicks || 0)) {
+          maxedCount += 1;
+          maxedIds.push(String(p.id));
+        }
       }
     }
+    const my =
+      playerId != null && Array.isArray(f.picks[String(playerId)])
+        ? f.picks[String(playerId)].slice()
+        : [];
     return {
       round: f.round,
       maxPicks: f.maxPicks,
       categoryIds: f.categoryIds.slice(),
-      picks: Object.fromEntries(
-        Object.entries(f.picks)
-          .filter(([, v]) => Array.isArray(v))
-          .map(([k, v]) => [String(k), v.slice()])
-      ),
+      // Viewer-only picks. Never ship the full playerId → picks map.
+      myPicks: my,
+      // Aggregates only (final-round vote counts).
       counts: countPicks(f.picks),
       endsAt: f.endsAt,
       done: !!f.done,
@@ -1254,16 +1267,26 @@ export class Room {
       maxedCount,
       waitingFor,
       connectedCount: connected.length,
+      lockedIds,
+      maxedIds,
       // Host Next unlocks only when every active player has maxed (or timer).
       canAdvance: this.allConnectedFunnelMaxed(),
     };
   }
 
-  /** Broadcast the current funnel state to every socket. */
+  /** Per-socket funnel_state (private picks), like broadcastWagerState. */
   broadcastFunnelState() {
-    const snap = this.funnelSnapshot();
-    if (!snap) return;
-    this.broadcast({ type: 'funnel_state', ...snap });
+    if (!this.funnel) return;
+    for (const ws of this.state.getWebSockets()) {
+      const m = ws.deserializeAttachment() || {};
+      const snap = this.funnelSnapshot(m.playerId);
+      if (!snap) continue;
+      try {
+        ws.send(JSON.stringify({ type: 'funnel_state', ...snap }));
+      } catch {
+        /* ignore */
+      }
+    }
   }
 
   /**
