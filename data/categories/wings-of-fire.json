@@ -147,17 +147,6 @@
     },
     {
       "id": "wof-014",
-      "q": "What do young dragons care about besides prophecy?",
-      "choices": [
-        "Taxes",
-        "Driving",
-        "Golf",
-        "Friendship and finding where they fit"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "wof-015",
       "q": "What is the first book title?",
       "choices": [
         "The Hidden Kingdom",
@@ -168,7 +157,7 @@
       "correct": 2
     },
     {
-      "id": "wof-016",
+      "id": "wof-015",
       "q": "How many dragonets are in the prophecy?",
       "choices": [
         "One",
@@ -179,7 +168,7 @@
       "correct": 3
     },
     {
-      "id": "wof-017",
+      "id": "wof-016",
       "q": "What is a RainWing's special look?",
       "choices": [
         "Scales change color",
@@ -190,7 +179,7 @@
       "correct": 0
     },
     {
-      "id": "wof-018",
+      "id": "wof-017",
       "q": "What is scavenger in dragon slang often?",
       "choices": [
         "A fish",
@@ -201,7 +190,7 @@
       "correct": 1
     },
     {
-      "id": "wof-019",
+      "id": "wof-018",
       "q": "What do dragons treasure sometimes?",
       "choices": [
         "Milk",
@@ -212,7 +201,7 @@
       "correct": 2
     },
     {
-      "id": "wof-020",
+      "id": "wof-019",
       "q": "What is Pantala?",
       "choices": [
         "A boat",
@@ -223,7 +212,7 @@
       "correct": 3
     },
     {
-      "id": "wof-021",
+      "id": "wof-020",
       "q": "What theme runs through the books?",
       "choices": [
         "Chosen family and peace",
@@ -234,7 +223,7 @@
       "correct": 0
     },
     {
-      "id": "wof-022",
+      "id": "wof-021",
       "q": "What is an animus dragon in lore?",
       "choices": [
         "A baker dragon",
@@ -245,7 +234,7 @@
       "correct": 1
     },
     {
-      "id": "wof-023",
+      "id": "wof-022",
       "q": "Who would love Wings of Fire?",
       "choices": [
         "Only babies",
@@ -256,7 +245,7 @@
       "correct": 2
     },
     {
-      "id": "wof-024",
+      "id": "wof-023",
       "q": "Who wrote Wings of Fire?",
       "choices": [
         "Suzanne Collins",
@@ -267,7 +256,7 @@
       "correct": 3
     },
     {
-      "id": "wof-025",
+      "id": "wof-024",
       "q": "What are the main characters of Wings of Fire?",
       "choices": [
         "Dragons",
@@ -278,7 +267,7 @@
       "correct": 0
     },
     {
-      "id": "wof-026",
+      "id": "wof-025",
       "q": "What is the dragon homeland continent often called?",
       "choices": [
         "Pantala",
@@ -289,7 +278,7 @@
       "correct": 1
     },
     {
-      "id": "wof-027",
+      "id": "wof-026",
       "q": "What is the second continent in later arcs?",
       "choices": [
         "Arcadia",
@@ -300,7 +289,7 @@
       "correct": 2
     },
     {
-      "id": "wof-028",
+      "id": "wof-027",
       "q": "What is a SeaWing's element?",
       "choices": [
         "Sand",
@@ -311,7 +300,7 @@
       "correct": 3
     },
     {
-      "id": "wof-029",
+      "id": "wof-028",
       "q": "What is a SandWing's home like?",
       "choices": [
         "Desert",
@@ -322,7 +311,7 @@
       "correct": 0
     },
     {
-      "id": "wof-030",
+      "id": "wof-029",
       "q": "What is an IceWing's home like?",
       "choices": [
         "Desert",
@@ -333,7 +322,7 @@
       "correct": 1
     },
     {
-      "id": "wof-031",
+      "id": "wof-030",
       "q": "What is a SkyWing's home like?",
       "choices": [
         "Caves under a city",
@@ -344,7 +333,7 @@
       "correct": 2
     },
     {
-      "id": "wof-032",
+      "id": "wof-031",
       "q": "What is a MudWing's home like?",
       "choices": [
         "Sky islands",
@@ -355,7 +344,7 @@
       "correct": 3
     },
     {
-      "id": "wof-033",
+      "id": "wof-032",
       "q": "What is a LeafWing / Pantalan tribe tied to?",
       "choices": [
         "Leaves / trees and plants",
@@ -366,7 +355,7 @@
       "correct": 0
     },
     {
-      "id": "wof-034",
+      "id": "wof-033",
       "q": "What is a HiveWing / SilkWing era?",
       "choices": [
         "Pyrrhia tribes only",
@@ -377,7 +366,7 @@
       "correct": 1
     },
     {
-      "id": "wof-035",
+      "id": "wof-034",
       "q": "What is the name of the first arc prophecy?",
       "choices": [
         "The Lost Heir Prophecy",
@@ -388,7 +377,7 @@
       "correct": 2
     },
     {
-      "id": "wof-036",
+      "id": "wof-035",
       "q": "What are the five dragonets of the prophecy sometimes called?",
       "choices": [
         "The Brightest Night crew",
@@ -399,7 +388,7 @@
       "correct": 3
     },
     {
-      "id": "wof-037",
+      "id": "wof-036",
       "q": "Who is the RainWing dragonet in the main five?",
       "choices": [
         "Glory",
@@ -410,7 +399,7 @@
       "correct": 0
     },
     {
-      "id": "wof-038",
+      "id": "wof-037",
       "q": "Who is the SeaWing dragonet?",
       "choices": [
         "Glory",
@@ -421,7 +410,7 @@
       "correct": 1
     },
     {
-      "id": "wof-039",
+      "id": "wof-038",
       "q": "Who is the MudWing dragonet?",
       "choices": [
         "Starflight",
@@ -432,7 +421,7 @@
       "correct": 2
     },
     {
-      "id": "wof-040",
+      "id": "wof-039",
       "q": "Who is the NightWing dragonet?",
       "choices": [
         "Glory",

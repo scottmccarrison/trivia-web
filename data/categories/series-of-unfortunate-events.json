@@ -224,17 +224,6 @@
     },
     {
       "id": "asoue-021",
-      "q": "What is the name of the lake house?",
-      "choices": [
-        "Lake Lachrymose",
-        "Lake Lagrimosa",
-        "Lake Lachrymose",
-        "Lake Olaf"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "asoue-022",
       "q": "What is the name of the secret organization?",
       "choices": [
         "The Baudelaire Club",
@@ -245,7 +234,7 @@
       "correct": 1
     },
     {
-      "id": "asoue-023",
+      "id": "asoue-022",
       "q": "What does V.F.D. stand for in the books?",
       "choices": [
         "Villain Fighting Dept",
@@ -256,7 +245,7 @@
       "correct": 2
     },
     {
-      "id": "asoue-024",
+      "id": "asoue-023",
       "q": "What is the name of the author character who narrates?",
       "choices": [
         "Mr. Poe",
@@ -267,7 +256,7 @@
       "correct": 3
     },
     {
-      "id": "asoue-025",
+      "id": "asoue-024",
       "q": "What is the name of Count Olaf's tattoo?",
       "choices": [
         "An eye",
@@ -278,7 +267,7 @@
       "correct": 0
     },
     {
-      "id": "asoue-026",
+      "id": "asoue-025",
       "q": "What is the name of the eye tattoo meaning?",
       "choices": [
         "A pirate mark",
@@ -289,7 +278,7 @@
       "correct": 1
     },
     {
-      "id": "asoue-027",
+      "id": "asoue-026",
       "q": "What is the name of the school with the terrible cafeteria?",
       "choices": [
         "Olaf School",
@@ -300,7 +289,7 @@
       "correct": 2
     },
     {
-      "id": "asoue-028",
+      "id": "asoue-027",
       "q": "What is the name of the island / carnival danger?",
       "choices": [
         "Candy island",
@@ -311,7 +300,7 @@
       "correct": 3
     },
     {
-      "id": "asoue-029",
+      "id": "asoue-028",
       "q": "What is the name of the submarine book?",
       "choices": [
         "The Grim Grotto",
@@ -322,7 +311,7 @@
       "correct": 0
     },
     {
-      "id": "asoue-030",
+      "id": "asoue-029",
       "q": "What is the name of the village book where they are almost burned?",
       "choices": [
         "The Slippery Slope",
@@ -333,7 +322,7 @@
       "correct": 1
     },
     {
-      "id": "asoue-031",
+      "id": "asoue-030",
       "q": "What is the name of the mountain / slope book?",
       "choices": [
         "The End",
@@ -344,7 +333,7 @@
       "correct": 2
     },
     {
-      "id": "asoue-032",
+      "id": "asoue-031",
       "q": "What is the name of the final book?",
       "choices": [
         "The End of Olaf",
@@ -355,7 +344,7 @@
       "correct": 3
     },
     {
-      "id": "asoue-033",
+      "id": "asoue-032",
       "q": "What is the name of the carnival book?",
       "choices": [
         "The Carnivorous Carnival",
@@ -366,7 +355,7 @@
       "correct": 0
     },
     {
-      "id": "asoue-034",
+      "id": "asoue-033",
       "q": "What is the name of the hotel / penthouse book?",
       "choices": [
         "The Hotel Olaf",
@@ -377,7 +366,7 @@
       "correct": 1
     },
     {
-      "id": "asoue-035",
+      "id": "asoue-034",
       "q": "What is the name of the mill / hospital book?",
       "choices": [
         "The Hostile Hotel",
@@ -388,7 +377,7 @@
       "correct": 2
     },
     {
-      "id": "asoue-036",
+      "id": "asoue-035",
       "q": "What is the name of the elevator / building book?",
       "choices": [
         "The Building",
@@ -399,7 +388,7 @@
       "correct": 3
     },
     {
-      "id": "asoue-037",
+      "id": "asoue-036",
       "q": "What is the name of the window / house book?",
       "choices": [
         "The Wide Window",
@@ -410,7 +399,7 @@
       "correct": 0
     },
     {
-      "id": "asoue-038",
+      "id": "asoue-037",
       "q": "What is the name of the reptile room?",
       "choices": [
         "The Snake Room",
@@ -421,7 +410,7 @@
       "correct": 1
     },
     {
-      "id": "asoue-039",
+      "id": "asoue-038",
       "q": "What is the name of the first book?",
       "choices": [
         "The Wide Window",
@@ -432,7 +421,7 @@
       "correct": 2
     },
     {
-      "id": "asoue-040",
+      "id": "asoue-039",
       "q": "What is the name of the second book?",
       "choices": [
         "The Ersatz Elevator",

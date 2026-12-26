@@ -407,19 +407,6 @@
     },
     {
       "id": "ham-032",
-      "q": "What is a famous Hamilton quote/vibe about writing?",
-      "choices": [
-        "Talk less",
-        "Wait for it",
-        "One last time",
-        "I write like I am running out of time"
-      ],
-      "correct": 3,
-      "confidence": "high",
-      "source": "musical canon / public performance"
-    },
-    {
-      "id": "ham-033",
       "q": "What is the show's mix of styles known for?",
       "choices": [
         "History told through hip-hop and theater",
@@ -432,7 +419,7 @@
       "source": "musical canon / public performance"
     },
     {
-      "id": "ham-034",
+      "id": "ham-033",
       "q": "What song deals with Hamilton stepping away from politics?",
       "choices": [
         "My Shot",
@@ -445,7 +432,7 @@
       "source": "musical canon / public performance"
     },
     {
-      "id": "ham-035",
+      "id": "ham-034",
       "q": "Who succeeds Washington as president in history and the show's context?",
       "choices": [
         "Thomas Jefferson",
@@ -458,7 +445,7 @@
       "source": "musical canon / public performance"
     },
     {
-      "id": "ham-036",
+      "id": "ham-035",
       "q": "What is a duel in the musical about?",
       "choices": [
         "A dance battle",
@@ -471,20 +458,7 @@
       "source": "musical canon / public performance"
     },
     {
-      "id": "ham-037",
-      "q": "What is the famous last-line theme of the show?",
-      "choices": [
-        "Who lives, who dies, who tells your story",
-        "Talk less, smile more",
-        "Wait for it",
-        "The room where it happens"
-      ],
-      "correct": 0,
-      "confidence": "high",
-      "source": "musical canon / public performance"
-    },
-    {
-      "id": "ham-038",
+      "id": "ham-036",
       "q": "What Broadway milestone is Hamilton famous for?",
       "choices": [
         "First silent show",
@@ -493,32 +467,6 @@
         "Only a jazz club piece"
       ],
       "correct": 1,
-      "confidence": "high",
-      "source": "musical canon / public performance"
-    },
-    {
-      "id": "ham-039",
-      "q": "Would this work for family trivia?",
-      "choices": [
-        "No",
-        "Only silence",
-        "Yes for fans of the musical and history",
-        "Only war"
-      ],
-      "correct": 2,
-      "confidence": "high",
-      "source": "musical canon / public performance"
-    },
-    {
-      "id": "ham-040",
-      "q": "What is one reason Hamilton is great for trivia?",
-      "choices": [
-        "Gore",
-        "Silence",
-        "Taxes",
-        "Memorable songs and history mash-up"
-      ],
-      "correct": 3,
       "confidence": "high",
       "source": "musical canon / public performance"
     }

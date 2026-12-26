@@ -92,17 +92,6 @@
     },
     {
       "id": "kfp-009",
-      "q": "What is one of Po's qualities?",
-      "choices": [
-        "Big heart and humor",
-        "Silence",
-        "Meanness",
-        "Sleeping"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "kfp-010",
       "q": "Who is Master Oogway known for?",
       "choices": [
         "Jokes",
@@ -113,7 +102,7 @@
       "correct": 1
     },
     {
-      "id": "kfp-011",
+      "id": "kfp-010",
       "q": "What is the Jade Palace?",
       "choices": [
         "A farm",
@@ -124,18 +113,7 @@
       "correct": 2
     },
     {
-      "id": "kfp-012",
-      "q": "What is Po's dad's noodle shop vibe?",
-      "choices": [
-        "A fort",
-        "A cozy family noodle shop",
-        "A bank",
-        "A school"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "kfp-013",
+      "id": "kfp-011",
       "q": "What is one of Shifu's early doubts?",
       "choices": [
         "Whether Po can be the hero",
@@ -146,7 +124,7 @@
       "correct": 0
     },
     {
-      "id": "kfp-014",
+      "id": "kfp-012",
       "q": "What is Po's skill growth?",
       "choices": [
         "Quit",
@@ -157,7 +135,7 @@
       "correct": 1
     },
     {
-      "id": "kfp-015",
+      "id": "kfp-013",
       "q": "What is the main character's name in Kung Fu Panda?",
       "choices": [
         "Shifu",
@@ -168,7 +146,7 @@
       "correct": 2
     },
     {
-      "id": "kfp-016",
+      "id": "kfp-014",
       "q": "What kind of animal is Po?",
       "choices": [
         "A crane",
@@ -179,7 +157,7 @@
       "correct": 3
     },
     {
-      "id": "kfp-017",
+      "id": "kfp-015",
       "q": "What is Po's dream job before he is chosen?",
       "choices": [
         "Dragon Warrior / kung fu hero",
@@ -190,7 +168,7 @@
       "correct": 0
     },
     {
-      "id": "kfp-018",
+      "id": "kfp-016",
       "q": "Who is Po's father figure / noodle shop dad?",
       "choices": [
         "Shifu",
@@ -201,7 +179,7 @@
       "correct": 1
     },
     {
-      "id": "kfp-019",
+      "id": "kfp-017",
       "q": "What does Mr. Ping sell?",
       "choices": [
         "Bread",
@@ -212,7 +190,7 @@
       "correct": 2
     },
     {
-      "id": "kfp-020",
+      "id": "kfp-018",
       "q": "Who is the wise old turtle master?",
       "choices": [
         "Tai Lung",
@@ -223,7 +201,7 @@
       "correct": 3
     },
     {
-      "id": "kfp-021",
+      "id": "kfp-019",
       "q": "Who is the red panda master who trains Po?",
       "choices": [
         "Shifu",
@@ -234,7 +212,7 @@
       "correct": 0
     },
     {
-      "id": "kfp-022",
+      "id": "kfp-020",
       "q": "Who is the fierce tiger in the Furious Five?",
       "choices": [
         "Viper",
@@ -245,7 +223,7 @@
       "correct": 1
     },
     {
-      "id": "kfp-023",
+      "id": "kfp-021",
       "q": "Who is the monkey in the Furious Five?",
       "choices": [
         "Crane",
@@ -256,7 +234,7 @@
       "correct": 2
     },
     {
-      "id": "kfp-024",
+      "id": "kfp-022",
       "q": "Who is the snake in the Furious Five?",
       "choices": [
         "Monkey",
@@ -267,7 +245,7 @@
       "correct": 3
     },
     {
-      "id": "kfp-025",
+      "id": "kfp-023",
       "q": "Who is the crane in the Furious Five?",
       "choices": [
         "Crane",
@@ -278,7 +256,7 @@
       "correct": 0
     },
     {
-      "id": "kfp-026",
+      "id": "kfp-024",
       "q": "Who is the tiny insect kung fu master?",
       "choices": [
         "Crane",
@@ -289,7 +267,7 @@
       "correct": 1
     },
     {
-      "id": "kfp-027",
+      "id": "kfp-025",
       "q": "What is the name of the legendary dragon scroll?",
       "choices": [
         "The Jade Scroll",
@@ -300,7 +278,7 @@
       "correct": 2
     },
     {
-      "id": "kfp-028",
+      "id": "kfp-026",
       "q": "What is the name of the villain snow leopard in the first film?",
       "choices": [
         "Chameleon",
@@ -311,7 +289,7 @@
       "correct": 3
     },
     {
-      "id": "kfp-029",
+      "id": "kfp-027",
       "q": "What is the name of the evil peacock villain in Kung Fu Panda 2?",
       "choices": [
         "Lord Shen",
@@ -322,7 +300,7 @@
       "correct": 0
     },
     {
-      "id": "kfp-030",
+      "id": "kfp-028",
       "q": "What is the name of the villain in Kung Fu Panda 3?",
       "choices": [
         "Tai Lung",
@@ -333,7 +311,7 @@
       "correct": 1
     },
     {
-      "id": "kfp-031",
+      "id": "kfp-029",
       "q": "What is the name of the panda village / panda family?",
       "choices": [
         "The Jade Palace",
@@ -344,7 +322,7 @@
       "correct": 2
     },
     {
-      "id": "kfp-032",
+      "id": "kfp-030",
       "q": "What is the name of the city / valley where Po lives?",
       "choices": [
         "The Spirit Realm",
@@ -355,7 +333,7 @@
       "correct": 3
     },
     {
-      "id": "kfp-033",
+      "id": "kfp-031",
       "q": "What is the name of Po's secret to kung fu?",
       "choices": [
         "His love of food and heart / be yourself",
@@ -366,7 +344,7 @@
       "correct": 0
     },
     {
-      "id": "kfp-034",
+      "id": "kfp-032",
       "q": "What is the name of the Furious Five as a team?",
       "choices": [
         "The Dragon Five",
@@ -377,7 +355,7 @@
       "correct": 1
     },
     {
-      "id": "kfp-035",
+      "id": "kfp-033",
       "q": "What is the name of the palace where they train?",
       "choices": [
         "The Tiger Palace",
@@ -388,18 +366,7 @@
       "correct": 2
     },
     {
-      "id": "kfp-036",
-      "q": "What is the name of the famous quote \"There is no secret ingredient\" vibe?",
-      "choices": [
-        "Only speed",
-        "The secret is there is no secret",
-        "Always use magic",
-        "Only strength"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "kfp-037",
+      "id": "kfp-034",
       "q": "What is the name of the dumpling / noodle training scene style?",
       "choices": [
         "Chopstick dumpling training",
@@ -410,7 +377,7 @@
       "correct": 0
     },
     {
-      "id": "kfp-038",
+      "id": "kfp-035",
       "q": "What is the name of the spirit realm / afterlife in KFP 3?",
       "choices": [
         "The Dragon Realm",
@@ -421,7 +388,7 @@
       "correct": 1
     },
     {
-      "id": "kfp-039",
+      "id": "kfp-036",
       "q": "What is the name of Po's long-lost father?",
       "choices": [
         "Oogway",
@@ -432,7 +399,7 @@
       "correct": 2
     },
     {
-      "id": "kfp-040",
+      "id": "kfp-037",
       "q": "What is the name of the goose who raised Po?",
       "choices": [
         "Oogway",

@@ -147,17 +147,6 @@
     },
     {
       "id": "mlp-014",
-      "q": "What is one of Fluttershy's heart points?",
-      "choices": [
-        "Meanness",
-        "Greed",
-        "Fear",
-        "Gentle courage with animals"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "mlp-015",
       "q": "What is the name of the show with friendship ponies?",
       "choices": [
         "Pony Power",
@@ -168,7 +157,7 @@
       "correct": 2
     },
     {
-      "id": "mlp-016",
+      "id": "mlp-015",
       "q": "What is the name of the purple unicorn who studies friendship?",
       "choices": [
         "Rarity",
@@ -179,7 +168,7 @@
       "correct": 3
     },
     {
-      "id": "mlp-017",
+      "id": "mlp-016",
       "q": "What is Twilight's assistant / baby dragon?",
       "choices": [
         "Spike",
@@ -190,7 +179,7 @@
       "correct": 0
     },
     {
-      "id": "mlp-018",
+      "id": "mlp-017",
       "q": "What is the name of the athletic Pegasus who loves to fly fast?",
       "choices": [
         "Fluttershy",
@@ -201,7 +190,7 @@
       "correct": 1
     },
     {
-      "id": "mlp-019",
+      "id": "mlp-018",
       "q": "What is the name of the shy Pegasus who loves animals?",
       "choices": [
         "Pinkie Pie",
@@ -212,7 +201,7 @@
       "correct": 2
     },
     {
-      "id": "mlp-020",
+      "id": "mlp-019",
       "q": "What is the name of the party-loving pink pony?",
       "choices": [
         "Applejack",
@@ -223,7 +212,7 @@
       "correct": 3
     },
     {
-      "id": "mlp-021",
+      "id": "mlp-020",
       "q": "What is the name of the fashion unicorn?",
       "choices": [
         "Rarity",
@@ -234,7 +223,7 @@
       "correct": 0
     },
     {
-      "id": "mlp-022",
+      "id": "mlp-021",
       "q": "What is the name of the hardworking Earth pony on a farm?",
       "choices": [
         "Pinkie Pie",
@@ -245,7 +234,7 @@
       "correct": 1
     },
     {
-      "id": "mlp-023",
+      "id": "mlp-022",
       "q": "What is the name of the town where many live?",
       "choices": [
         "Cloudsdale",
@@ -256,7 +245,7 @@
       "correct": 2
     },
     {
-      "id": "mlp-024",
+      "id": "mlp-023",
       "q": "What is the name of the princess unicorn who is Twilight's mentor?",
       "choices": [
         "Princess Twilight",
@@ -267,7 +256,7 @@
       "correct": 3
     },
     {
-      "id": "mlp-025",
+      "id": "mlp-024",
       "q": "What is the name of the night princess?",
       "choices": [
         "Princess Luna",
@@ -278,7 +267,7 @@
       "correct": 0
     },
     {
-      "id": "mlp-026",
+      "id": "mlp-025",
       "q": "What is the name of the Crystal Empire princess?",
       "choices": [
         "Princess Luna",
@@ -289,7 +278,7 @@
       "correct": 1
     },
     {
-      "id": "mlp-027",
+      "id": "mlp-026",
       "q": "What is the name of the magic school / castle?",
       "choices": [
         "Pony School",
@@ -300,7 +289,7 @@
       "correct": 2
     },
     {
-      "id": "mlp-028",
+      "id": "mlp-027",
       "q": "What is the name of the villain who wants to take over Equestria?",
       "choices": [
         "Spike",
@@ -311,7 +300,7 @@
       "correct": 3
     },
     {
-      "id": "mlp-029",
+      "id": "mlp-028",
       "q": "What is the name of the chaos spirit turned friend?",
       "choices": [
         "Discord",
@@ -322,7 +311,7 @@
       "correct": 0
     },
     {
-      "id": "mlp-030",
+      "id": "mlp-029",
       "q": "What is the name of the changeling queen?",
       "choices": [
         "Princess Luna",
@@ -333,7 +322,7 @@
       "correct": 1
     },
     {
-      "id": "mlp-031",
+      "id": "mlp-030",
       "q": "What is the name of the show's main theme / song style?",
       "choices": [
         "Power is magic",
@@ -344,7 +333,7 @@
       "correct": 2
     },
     {
-      "id": "mlp-032",
+      "id": "mlp-031",
       "q": "What is the name of Twilight's special talent?",
       "choices": [
         "Farming",
@@ -355,7 +344,7 @@
       "correct": 3
     },
     {
-      "id": "mlp-033",
+      "id": "mlp-032",
       "q": "What is the name of Applejack's family farm?",
       "choices": [
         "Sweet Apple Acres",
@@ -366,7 +355,7 @@
       "correct": 0
     },
     {
-      "id": "mlp-034",
+      "id": "mlp-033",
       "q": "What is the name of Pinkie Pie's bakery?",
       "choices": [
         "Sweet Apple Acres",
@@ -377,7 +366,7 @@
       "correct": 1
     },
     {
-      "id": "mlp-035",
+      "id": "mlp-034",
       "q": "What is the name of Rarity's shop?",
       "choices": [
         "Sweet Apple Acres",
@@ -388,7 +377,7 @@
       "correct": 2
     },
     {
-      "id": "mlp-036",
+      "id": "mlp-035",
       "q": "What is the name of the school in Equestria Girls?",
       "choices": [
         "Equestria High",
@@ -399,7 +388,7 @@
       "correct": 3
     },
     {
-      "id": "mlp-037",
+      "id": "mlp-036",
       "q": "What is the name of the dragon who is a mail / assistant?",
       "choices": [
         "Spike",
@@ -410,7 +399,7 @@
       "correct": 0
     },
     {
-      "id": "mlp-038",
+      "id": "mlp-037",
       "q": "What is the name of the six main friends?",
       "choices": [
         "The Pony Pack",
@@ -421,7 +410,7 @@
       "correct": 1
     },
     {
-      "id": "mlp-039",
+      "id": "mlp-038",
       "q": "What is the name of the Pegasus cloud city?",
       "choices": [
         "Skyville",
@@ -432,7 +421,7 @@
       "correct": 2
     },
     {
-      "id": "mlp-040",
+      "id": "mlp-039",
       "q": "What is the name of the Earth pony / unicorn / Pegasus types?",
       "choices": [
         "Only dragons",

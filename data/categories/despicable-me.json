@@ -48,17 +48,6 @@
     },
     {
       "id": "dgm-005",
-      "q": "What sound do Minions often make?",
-      "choices": [
-        "Banana / playful gibberish",
-        "Silence",
-        "Opera",
-        "Only English"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "dgm-006",
       "q": "Who is the rival villain with a vector?",
       "choices": [
         "Gru",
@@ -69,7 +58,7 @@
       "correct": 1
     },
     {
-      "id": "dgm-007",
+      "id": "dgm-006",
       "q": "What is Gru's job later?",
       "choices": [
         "Farmer",
@@ -80,7 +69,7 @@
       "correct": 2
     },
     {
-      "id": "dgm-008",
+      "id": "dgm-007",
       "q": "What is Lucy's role?",
       "choices": [
         "A pilot",
@@ -91,7 +80,7 @@
       "correct": 3
     },
     {
-      "id": "dgm-009",
+      "id": "dgm-008",
       "q": "What do Minions wear?",
       "choices": [
         "Blue overalls / goggles",
@@ -102,7 +91,7 @@
       "correct": 0
     },
     {
-      "id": "dgm-010",
+      "id": "dgm-009",
       "q": "What is one of Agnes' sayings?",
       "choices": [
         "Bazinga",
@@ -113,7 +102,7 @@
       "correct": 1
     },
     {
-      "id": "dgm-011",
+      "id": "dgm-010",
       "q": "What is the girls' last name connection?",
       "choices": [
         "They are strangers",
@@ -124,7 +113,7 @@
       "correct": 2
     },
     {
-      "id": "dgm-012",
+      "id": "dgm-011",
       "q": "What is Vector known for?",
       "choices": [
         "Being a plant",
@@ -135,7 +124,7 @@
       "correct": 3
     },
     {
-      "id": "dgm-013",
+      "id": "dgm-012",
       "q": "What color are the Minions?",
       "choices": [
         "Yellow",
@@ -146,18 +135,7 @@
       "correct": 0
     },
     {
-      "id": "dgm-014",
-      "q": "What is one of Gru's best growths?",
-      "choices": [
-        "Quitting",
-        "Hiding",
-        "Cheating",
-        "From villainy to dad life"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "dgm-015",
+      "id": "dgm-013",
       "q": "Who is the reformed supervillain dad in Despicable Me?",
       "choices": [
         "Dr. Nefario",
@@ -168,7 +146,7 @@
       "correct": 2
     },
     {
-      "id": "dgm-016",
+      "id": "dgm-014",
       "q": "What are Gru's little helpers called?",
       "choices": [
         "Helpers",
@@ -179,7 +157,7 @@
       "correct": 3
     },
     {
-      "id": "dgm-017",
+      "id": "dgm-015",
       "q": "Who is Gru's partner / agent wife?",
       "choices": [
         "Lucy Wilde",
@@ -190,7 +168,7 @@
       "correct": 0
     },
     {
-      "id": "dgm-018",
+      "id": "dgm-016",
       "q": "What is Gru's job after he turns good?",
       "choices": [
         "Baker",
@@ -201,7 +179,7 @@
       "correct": 1
     },
     {
-      "id": "dgm-019",
+      "id": "dgm-017",
       "q": "Who is the rival villain with a vector theme?",
       "choices": [
         "El Macho",
@@ -212,7 +190,7 @@
       "correct": 2
     },
     {
-      "id": "dgm-020",
+      "id": "dgm-018",
       "q": "What is the name of the villain in Despicable Me 2?",
       "choices": [
         "Wild Knuckles",
@@ -223,7 +201,7 @@
       "correct": 3
     },
     {
-      "id": "dgm-021",
+      "id": "dgm-019",
       "q": "What is the name of the 80s-themed villain in Despicable Me 3?",
       "choices": [
         "Balthazar Bratt",
@@ -234,7 +212,7 @@
       "correct": 0
     },
     {
-      "id": "dgm-022",
+      "id": "dgm-020",
       "q": "What is the name of the Minions' own movie?",
       "choices": [
         "Despicable Me",
@@ -245,7 +223,7 @@
       "correct": 1
     },
     {
-      "id": "dgm-023",
+      "id": "dgm-021",
       "q": "What is the name of the Minions' prequel villain?",
       "choices": [
         "El Macho",
@@ -256,7 +234,7 @@
       "correct": 2
     },
     {
-      "id": "dgm-024",
+      "id": "dgm-022",
       "q": "What do Minions love to eat?",
       "choices": [
         "Tacos",
@@ -267,7 +245,7 @@
       "correct": 3
     },
     {
-      "id": "dgm-025",
+      "id": "dgm-023",
       "q": "What do Minions speak?",
       "choices": [
         "Minionese / gibberish with some words",
@@ -278,7 +256,7 @@
       "correct": 0
     },
     {
-      "id": "dgm-026",
+      "id": "dgm-024",
       "q": "What is Gru's house / lair style?",
       "choices": [
         "A spaceship",
@@ -289,18 +267,7 @@
       "correct": 1
     },
     {
-      "id": "dgm-027",
-      "q": "What is the name of the girls' school vibe?",
-      "choices": [
-        "Culinary school",
-        "Wizard school",
-        "The girls go to school / dance",
-        "Space camp"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "dgm-028",
+      "id": "dgm-025",
       "q": "What is the name of the shrink ray gadget?",
       "choices": [
         "The Jelly Gun",
@@ -311,7 +278,7 @@
       "correct": 3
     },
     {
-      "id": "dgm-029",
+      "id": "dgm-026",
       "q": "What is the name of Gru's scientist / old partner?",
       "choices": [
         "Dr. Nefario",
@@ -322,7 +289,7 @@
       "correct": 0
     },
     {
-      "id": "dgm-030",
+      "id": "dgm-027",
       "q": "What is the name of the girls' unicorn toy obsession?",
       "choices": [
         "Sparkle horse",
@@ -333,7 +300,7 @@
       "correct": 1
     },
     {
-      "id": "dgm-031",
+      "id": "dgm-028",
       "q": "What is the name of the Agnes line about fluffy?",
       "choices": [
         "It's so shiny!",
@@ -344,7 +311,7 @@
       "correct": 2
     },
     {
-      "id": "dgm-032",
+      "id": "dgm-029",
       "q": "What is the name of the AVL / secret agent organization?",
       "choices": [
         "The League",
@@ -355,7 +322,7 @@
       "correct": 3
     },
     {
-      "id": "dgm-033",
+      "id": "dgm-030",
       "q": "What is the name of the Minions' overalls?",
       "choices": [
         "Blue overalls",
@@ -366,7 +333,7 @@
       "correct": 0
     },
     {
-      "id": "dgm-034",
+      "id": "dgm-031",
       "q": "What is the name of the Minions' goggles?",
       "choices": [
         "Sunglasses",
@@ -377,18 +344,7 @@
       "correct": 1
     },
     {
-      "id": "dgm-035",
-      "q": "What is the name of Gru's accent / origin vibe?",
-      "choices": [
-        "New York",
-        "London",
-        "Eastern European-ish accent / fictional",
-        "Texas"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "dgm-036",
+      "id": "dgm-032",
       "q": "What is the name of the family theme?",
       "choices": [
         "Loneliness",
@@ -399,7 +355,7 @@
       "correct": 3
     },
     {
-      "id": "dgm-037",
+      "id": "dgm-033",
       "q": "What is the name of the girls' last name after adoption?",
       "choices": [
         "Gru",
@@ -410,7 +366,7 @@
       "correct": 0
     },
     {
-      "id": "dgm-038",
+      "id": "dgm-034",
       "q": "What is the name of the Minion who is two-eyed and leader-ish?",
       "choices": [
         "Bob",
@@ -421,7 +377,7 @@
       "correct": 1
     },
     {
-      "id": "dgm-039",
+      "id": "dgm-035",
       "q": "What is the name of the tiny Minion with two eyes / short?",
       "choices": [
         "Stuart",
@@ -432,7 +388,7 @@
       "correct": 2
     },
     {
-      "id": "dgm-040",
+      "id": "dgm-036",
       "q": "What is the name of the one-eyed tall-ish Minion?",
       "choices": [
         "Dave",

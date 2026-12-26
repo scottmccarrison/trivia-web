@@ -18,9 +18,9 @@
       "q": "What is Moana's island called?",
       "choices": [
         "Agrabah",
-        "Motunui",
         "Arendelle",
-        "Neverland"
+        "Neverland",
+        "Motunui"
       ],
       "correct": 1
     },
@@ -28,10 +28,10 @@
       "id": "mna-003",
       "q": "What is the name of the demigod she teams up with?",
       "choices": [
-        "Tom",
         "Heihei",
+        "Tamatoa",
         "Maui",
-        "Tamatoa"
+        "Tom"
       ],
       "correct": 2
     },
@@ -39,10 +39,10 @@
       "id": "mna-004",
       "q": "What does Maui use as a weapon/tool?",
       "choices": [
-        "A hammer",
-        "A bow",
         "A paintbrush",
-        "A magical fish hook"
+        "A magical fish hook",
+        "A hammer",
+        "A bow"
       ],
       "correct": 3
     },
@@ -62,9 +62,9 @@
       "q": "What kind of pet is Pua?",
       "choices": [
         "A dog",
-        "A pig",
         "A cat",
-        "A horse"
+        "A horse",
+        "A pig"
       ],
       "correct": 1
     },
@@ -72,10 +72,10 @@
       "id": "mna-007",
       "q": "What does Moana sail to save her island?",
       "choices": [
-        "A train",
         "A rocket",
+        "A horse",
         "The ocean / wayfinding voyage",
-        "A horse"
+        "A train"
       ],
       "correct": 2
     },
@@ -83,16 +83,16 @@
       "id": "mna-008",
       "q": "What restores the heart of Te Fiti?",
       "choices": [
-        "A magic hat",
-        "A golden apple",
         "A red shoe",
-        "The heart stone returned"
+        "The heart stone returned",
+        "A magic hat",
+        "A golden apple"
       ],
       "correct": 3
     },
     {
       "id": "mna-009",
-      "q": "What is Te Kā's connection to the story?",
+      "q": "What is Te K\u0101's connection to the story?",
       "choices": [
         "A lava / fiery antagonist tied to Te Fiti",
         "A bakery",
@@ -106,69 +106,47 @@
       "q": "What do the people of Motunui love at the start?",
       "choices": [
         "Space travel",
-        "Their island life (and not voyaging at first)",
         "City clubs",
-        "Skiing"
+        "Skiing",
+        "Their island life (and not voyaging at first)"
       ],
       "correct": 1
     },
     {
       "id": "mna-011",
-      "q": "Who helps Moana learn wayfinding?",
+      "q": "What does Maui sing about?",
       "choices": [
-        "A robot",
-        "A dragon",
-        "Maui and her ancestors' voyaging spirit",
-        "A snowman"
+        "Just Keep Swimming",
+        "A Whole New World",
+        "You're Welcome",
+        "Let It Go"
       ],
       "correct": 2
     },
     {
       "id": "mna-012",
-      "q": "What is a theme of Moana?",
+      "q": "What is the ocean like toward Moana?",
       "choices": [
-        "Winning a race",
-        "Fixing cars",
-        "Homework",
-        "Finding who you are and being brave"
+        "It is invisible",
+        "It seems alive / helps her",
+        "It is frozen",
+        "It is dry"
       ],
       "correct": 3
     },
     {
       "id": "mna-013",
-      "q": "What does Maui sing about?",
+      "q": "What is Moana's role in her village?",
       "choices": [
-        "You're Welcome",
-        "Let It Go",
-        "Just Keep Swimming",
-        "A Whole New World"
+        "Chief's daughter / future leader",
+        "Jester",
+        "Cook only",
+        "Farmer only"
       ],
       "correct": 0
     },
     {
       "id": "mna-014",
-      "q": "What is the ocean like toward Moana?",
-      "choices": [
-        "It is frozen",
-        "It seems alive / helps her",
-        "It is dry",
-        "It is invisible"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "mna-015",
-      "q": "What is Moana's role in her village?",
-      "choices": [
-        "Jester",
-        "Cook only",
-        "Chief's daughter / future leader",
-        "Farmer only"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "mna-016",
       "q": "What voyage tradition is important?",
       "choices": [
         "Train hopping",
@@ -176,104 +154,126 @@
         "Space jumping",
         "Polynesian wayfinding / voyaging"
       ],
+      "correct": 1
+    },
+    {
+      "id": "mna-015",
+      "q": "Who is Gramma Tala?",
+      "choices": [
+        "A teacher at school",
+        "A pirate",
+        "Moana's wise grandmother",
+        "A pet"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mna-016",
+      "q": "What does Moana want to do beyond the reef?",
+      "choices": [
+        "Build a mall",
+        "Sail / explore to save her home",
+        "Stay inside forever",
+        "Move to ice"
+      ],
       "correct": 3
     },
     {
       "id": "mna-017",
-      "q": "Who is Gramma Tala?",
+      "q": "What animal often provides comic relief?",
       "choices": [
-        "Moana's wise grandmother",
-        "A pet",
-        "A teacher at school",
-        "A pirate"
+        "Heihei the chicken",
+        "A shark",
+        "A bear",
+        "A wolf"
       ],
       "correct": 0
     },
     {
       "id": "mna-018",
-      "q": "What does Moana want to do beyond the reef?",
+      "q": "What is Maui's famous line when he helps?",
       "choices": [
-        "Stay inside forever",
-        "Sail / explore to save her home",
-        "Move to ice",
-        "Build a mall"
+        "Thank U Next",
+        "See ya",
+        "My bad",
+        "You're Welcome"
       ],
       "correct": 1
     },
     {
       "id": "mna-019",
-      "q": "What is Te Fiti's connection?",
+      "q": "What culture inspires Moana's world?",
       "choices": [
-        "A car",
-        "A phone",
-        "A life-giving island goddess / heart",
-        "A cake"
+        "Cowboy",
+        "Medieval knight",
+        "Polynesian Pacific Islander culture",
+        "Viking only"
       ],
       "correct": 2
     },
     {
       "id": "mna-020",
-      "q": "What animal often provides comic relief?",
+      "q": "What does Moana learn about leadership?",
       "choices": [
-        "A shark",
-        "A bear",
-        "A wolf",
-        "Heihei the chicken"
+        "To quit",
+        "To trust herself and her people",
+        "To hide",
+        "To cheat"
       ],
       "correct": 3
     },
     {
       "id": "mna-021",
-      "q": "What is Maui's famous line when he helps?",
+      "q": "What is the name of Moana's grandmother?",
       "choices": [
-        "You're Welcome",
-        "Thank U Next",
-        "See ya",
-        "My bad"
+        "Gramma Tala",
+        "Gramma Nana",
+        "Auntie Sina",
+        "Mama Motunui"
       ],
       "correct": 0
     },
     {
       "id": "mna-022",
-      "q": "What must Moana restore?",
+      "q": "What does Moana restore to Te Fiti at the end?",
       "choices": [
-        "A toy",
-        "The heart of Te Fiti",
-        "A book",
-        "A shoe"
+        "Her flower",
+        "Her island",
+        "Her fish hook",
+        "Her heart"
       ],
       "correct": 1
     },
     {
       "id": "mna-023",
-      "q": "What culture inspires Moana's world?",
+      "q": "What is the name of the ocean that helps Moana?",
       "choices": [
-        "Viking only",
-        "Cowboy",
-        "Polynesian Pacific Islander culture",
-        "Medieval knight"
+        "The Indian Ocean",
+        "The Arctic Ocean",
+        "The Pacific Ocean",
+        "The Atlantic Ocean"
       ],
       "correct": 2
     },
     {
       "id": "mna-024",
-      "q": "What is a fun part of Moana for kids?",
+      "q": "What is Maui's magical hook used for?",
       "choices": [
-        "Scary monsters only",
-        "Homework",
-        "Taxes",
-        "Brave adventure and songs"
+        "Flying only",
+        "Shapeshifting and strength",
+        "Cooking",
+        "Fishing only"
       ],
       "correct": 3
     },
     {
       "id": "mna-025",
-      "q": "What does Moana learn about leadership?",
+      "q": "Who is Te Fiti?",
       "choices": [
-        "To trust herself and her people",
-        "To hide",
-        "To cheat",
-        "To quit"
+        "A life-giving island goddess",
+        "A lava monster only",
+        "A sailor",
+        "A chief"
       ],
       "correct": 0
     }

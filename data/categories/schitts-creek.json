@@ -3,7 +3,7 @@
   "name": "Schitt's Creek",
   "questions": [
     {
-      "id": "scq-001",
+      "id": "sct-001",
       "q": "What happens to the Rose family at the start?",
       "choices": [
         "They lose their fortune",
@@ -14,7 +14,7 @@
       "correct": 0
     },
     {
-      "id": "scq-002",
+      "id": "sct-002",
       "q": "What town do they have to live in?",
       "choices": [
         "Pawnee",
@@ -25,7 +25,7 @@
       "correct": 1
     },
     {
-      "id": "scq-003",
+      "id": "sct-003",
       "q": "Who is the dad of the Rose family?",
       "choices": [
         "David Rose",
@@ -36,18 +36,18 @@
       "correct": 2
     },
     {
-      "id": "scq-004",
+      "id": "sct-004",
       "q": "Who is the mom of the Rose family?",
       "choices": [
-        "Alexis Rose",
-        "Jocelyn",
         "Twyla",
-        "Moira Rose"
+        "Moira Rose",
+        "Alexis Rose",
+        "Jocelyn"
       ],
       "correct": 3
     },
     {
-      "id": "scq-005",
+      "id": "sct-005",
       "q": "Who is the dramatic actress mom?",
       "choices": [
         "Moira Rose",
@@ -58,7 +58,7 @@
       "correct": 0
     },
     {
-      "id": "scq-006",
+      "id": "sct-006",
       "q": "Which siblings love fashion?",
       "choices": [
         "Johnny and Roland",
@@ -69,7 +69,7 @@
       "correct": 1
     },
     {
-      "id": "scq-007",
+      "id": "sct-007",
       "q": "Who is the motel clerk who becomes family friend?",
       "choices": [
         "Twyla",
@@ -80,200 +80,200 @@
       "correct": 2
     },
     {
-      "id": "scq-008",
-      "q": "What is Johnny's role after moving?",
+      "id": "sct-008",
+      "q": "What does David open?",
       "choices": [
-        "Sleeping",
-        "Hiding",
-        "Quitting",
-        "Trying to rebuild the family business"
+        "A ferry",
+        "A store called Rose Apothecary",
+        "A pizza shop",
+        "A bank"
       ],
       "correct": 3
     },
     {
-      "id": "scq-009",
-      "q": "What does David open?",
+      "id": "sct-009",
+      "q": "What is Alexis known for saying?",
       "choices": [
-        "A store called Rose Apothecary",
-        "A pizza shop",
-        "A bank",
-        "A ferry"
+        "Ew, David",
+        "How you doin'",
+        "No soup for you",
+        "Pivot!"
       ],
       "correct": 0
     },
     {
-      "id": "scq-010",
-      "q": "What is Alexis known for saying?",
+      "id": "sct-010",
+      "q": "What kind of town is it?",
       "choices": [
-        "How you doin'",
-        "Ew, David",
-        "No soup for you",
-        "Pivot!"
+        "Desert island",
+        "Huge city",
+        "Small and quirky",
+        "Space station"
       ],
       "correct": 1
     },
     {
-      "id": "scq-011",
-      "q": "What is Moira's accent and vibe?",
+      "id": "sct-011",
+      "q": "Who is the mayor / town figure?",
       "choices": [
-        "Boring",
-        "Silent",
-        "Theatrical and dramatic",
-        "Angry only"
+        "Johnny",
+        "Alexis",
+        "David",
+        "Roland Schitt"
       ],
       "correct": 2
     },
     {
-      "id": "scq-012",
-      "q": "What is one theme?",
-      "choices": [
-        "War",
-        "Space",
-        "Traffic",
-        "Family, humility, and community"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "scq-013",
-      "q": "What kind of town is it?",
-      "choices": [
-        "Small and quirky",
-        "Huge city",
-        "Desert island",
-        "Space station"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "scq-014",
-      "q": "Who is the mayor / town figure?",
-      "choices": [
-        "Johnny",
-        "Roland Schitt",
-        "David",
-        "Alexis"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "scq-015",
+      "id": "sct-012",
       "q": "What is Twyla's job?",
       "choices": [
         "Pilot",
         "Judge",
-        "Cafe waitress",
-        "Coach"
+        "Coach",
+        "Cafe waitress"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
-      "id": "scq-016",
+      "id": "sct-013",
       "q": "What do the Roses learn?",
       "choices": [
-        "To ignore everyone",
         "To cheat",
+        "To ignore everyone",
         "To hide",
         "To care about people over money"
       ],
-      "correct": 3
-    },
-    {
-      "id": "scq-017",
-      "q": "What is David and Patrick's relationship arc?",
-      "choices": [
-        "They fall in love and get married",
-        "They never meet",
-        "They are rivals",
-        "They are twins"
-      ],
       "correct": 0
     },
     {
-      "id": "scq-018",
+      "id": "sct-014",
+      "q": "What is David and Patrick's relationship arc?",
+      "choices": [
+        "They are rivals",
+        "They never meet",
+        "They fall in love and get married",
+        "They are twins"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "sct-015",
       "q": "What is Alexis' love life often like?",
       "choices": [
         "Silent",
-        "Funny misadventures",
+        "Violent",
         "Boring",
-        "Violent"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "scq-019",
-      "q": "What is one of the show's strengths?",
-      "choices": [
-        "Gore",
-        "Horror",
-        "Warm comedy and character growth",
-        "Silence"
+        "Funny misadventures"
       ],
       "correct": 2
     },
     {
-      "id": "scq-020",
-      "q": "What does Moira love?",
+      "id": "sct-016",
+      "q": "Where do they live in town?",
       "choices": [
-        "Laundry",
-        "Farming",
-        "Traffic",
-        "Acting, wigs, and drama"
+        "A castle",
+        "A spaceship",
+        "A boat",
+        "At a motel"
       ],
       "correct": 3
     },
     {
-      "id": "scq-021",
-      "q": "What does Johnny try to keep?",
+      "id": "sct-017",
+      "q": "What is the Rose family's last name?",
       "choices": [
-        "Family unity and dignity",
-        "Silence",
-        "Anger",
-        "Greed"
+        "Dust",
+        "Schitt",
+        "Bloom",
+        "Rose"
       ],
       "correct": 0
     },
     {
-      "id": "scq-022",
-      "q": "What is the town's name a joke about?",
+      "id": "sct-018",
+      "q": "What is the name of the town they are forced to live in?",
       "choices": [
-        "A car",
-        "A funny small-town name",
-        "A planet",
-        "A dessert"
+        "Elmwood",
+        "Rose Creek",
+        "Schitt's Creek",
+        "Maplewood"
       ],
       "correct": 1
     },
     {
-      "id": "scq-023",
-      "q": "Would this work for family trivia?",
+      "id": "sct-019",
+      "q": "Who is the family patriarch?",
       "choices": [
-        "No, too adult",
-        "No, silent",
-        "Yes with clean character questions",
-        "No, gore"
+        "David Rose",
+        "Alexis's dad is Johnny",
+        "Eugene Levy",
+        "Johnny Rose"
       ],
       "correct": 2
     },
     {
-      "id": "scq-024",
-      "q": "What is one reason people love the show?",
+      "id": "sct-020",
+      "q": "Who is the former soap star mother?",
       "choices": [
-        "Fear",
-        "Quitting",
-        "Cheating",
-        "Kindness and funny family bonds"
+        "Alexis Rose",
+        "Twyla",
+        "Jocelyn",
+        "Moira Rose"
       ],
       "correct": 3
     },
     {
-      "id": "scq-025",
-      "q": "Where do they live in town?",
+      "id": "sct-021",
+      "q": "Who is the fashion-obsessed son?",
       "choices": [
-        "At a motel",
-        "A castle",
-        "A spaceship",
-        "A boat"
+        "Stevie",
+        "Johnny Rose",
+        "Alexis",
+        "David Rose"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "sct-022",
+      "q": "Who is the socialite daughter?",
+      "choices": [
+        "Twyla",
+        "Moira Rose",
+        "Alexis Rose",
+        "Stevie"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "sct-023",
+      "q": "Who runs the motel?",
+      "choices": [
+        "Twyla",
+        "Johnny",
+        "Roland",
+        "Stevie Budd"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "sct-024",
+      "q": "What is the motel called?",
+      "choices": [
+        "The Schitt Motel",
+        "The Creek Inn",
+        "The Rose Motel",
+        "The Rosebud Motel"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "sct-025",
+      "q": "What is David's store called?",
+      "choices": [
+        "Rose Apothecary",
+        "The Rose Shop",
+        "General Store",
+        "The Creek Store"
       ],
       "correct": 0
     }

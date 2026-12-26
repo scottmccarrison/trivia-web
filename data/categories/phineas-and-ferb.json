@@ -18,9 +18,9 @@
       "q": "What is the sister who tries to bust them?",
       "choices": [
         "Isabella",
-        "Candace",
         "Stacy",
-        "Vanessa"
+        "Vanessa",
+        "Candace"
       ],
       "correct": 1
     },
@@ -28,10 +28,10 @@
       "id": "pnf-003",
       "q": "What is the pet platypus's secret?",
       "choices": [
-        "He can fly",
         "He is a robot",
+        "He is a prince",
         "He is a secret agent (Perry)",
-        "He is a prince"
+        "He can fly"
       ],
       "correct": 2
     },
@@ -39,10 +39,10 @@
       "id": "pnf-004",
       "q": "What do the boys do on summer days?",
       "choices": [
-        "Sleep all day",
-        "Farm chores",
         "Homework only",
-        "Build huge inventions / big ideas"
+        "Build huge inventions / big ideas",
+        "Sleep all day",
+        "Farm chores"
       ],
       "correct": 3
     },
@@ -62,9 +62,9 @@
       "q": "What is Dr. Doofenshmirtz's role?",
       "choices": [
         "Teacher",
-        "Silly villain with -inator inventions",
         "Coach",
-        "Judge"
+        "Judge",
+        "Silly villain with -inator inventions"
       ],
       "correct": 1
     },
@@ -72,59 +72,37 @@
       "id": "pnf-007",
       "q": "What is Perry's agent name?",
       "choices": [
-        "Agent F",
         "Agent X",
+        "Agent C",
         "Agent P",
-        "Agent C"
+        "Agent F"
       ],
       "correct": 2
     },
     {
       "id": "pnf-008",
-      "q": "What is one theme?",
+      "q": "What is Candace's goal often?",
       "choices": [
-        "War",
-        "Space",
-        "Taxes",
-        "Creativity and brotherly teamwork"
+        "To farm",
+        "To bust her brothers to Mom",
+        "To join them",
+        "To sleep"
       ],
       "correct": 3
     },
     {
       "id": "pnf-009",
-      "q": "What is Candace's goal often?",
+      "q": "Where do they live?",
       "choices": [
-        "To bust her brothers to Mom",
-        "To join them",
-        "To sleep",
-        "To farm"
+        "A suburban town",
+        "A castle",
+        "A boat",
+        "A space station"
       ],
       "correct": 0
     },
     {
       "id": "pnf-010",
-      "q": "What is one fun song vibe?",
-      "choices": [
-        "Silence",
-        "Catchy musical numbers",
-        "Opera only",
-        "News"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "pnf-011",
-      "q": "Where do they live?",
-      "choices": [
-        "A castle",
-        "A boat",
-        "A suburban town",
-        "A space station"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "pnf-012",
       "q": "What is Ferb like?",
       "choices": [
         "Loud and mean",
@@ -132,148 +110,170 @@
         "Sleepy",
         "Quiet and brilliant"
       ],
+      "correct": 1
+    },
+    {
+      "id": "pnf-011",
+      "q": "Who is Baljeet?",
+      "choices": [
+        "A pilot",
+        "A chef",
+        "A smart friend of the boys",
+        "A coach"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pnf-012",
+      "q": "What does Doofenshmirtz often yell?",
+      "choices": [
+        "Ew David",
+        "Behold! / curse you Perry the Platypus",
+        "Bazinga",
+        "Pivot"
+      ],
       "correct": 3
     },
     {
       "id": "pnf-013",
-      "q": "What is one reason kids love the show?",
+      "q": "What is Perry's double life?",
       "choices": [
-        "Inventions and funny songs",
-        "Gore",
-        "Silence",
-        "Homework"
+        "Pet at home / secret agent",
+        "Chef",
+        "Pilot",
+        "Farmer"
       ],
       "correct": 0
     },
     {
       "id": "pnf-014",
-      "q": "Who is Baljeet?",
+      "q": "What is Candace's friend's name?",
       "choices": [
-        "A coach",
-        "A smart friend of the boys",
-        "A pilot",
-        "A chef"
+        "Isabella",
+        "Vanessa",
+        "Suzy",
+        "Stacy"
       ],
       "correct": 1
     },
     {
       "id": "pnf-015",
-      "q": "Who is Buford?",
+      "q": "What kind of show is it?",
       "choices": [
-        "A teacher",
-        "A judge",
-        "A tough friend / bully with heart",
-        "A robot"
+        "War",
+        "Cooking",
+        "Animated comedy / adventure",
+        "Horror"
       ],
       "correct": 2
     },
     {
       "id": "pnf-016",
-      "q": "What does Doofenshmirtz often yell?",
+      "q": "What is Ferb's most famous trait?",
       "choices": [
-        "Bazinga",
-        "Pivot",
-        "Ew David",
-        "Behold! / curse you Perry the Platypus"
+        "Farming",
+        "Few words, big genius",
+        "Talking nonstop",
+        "Sleeping"
       ],
       "correct": 3
     },
     {
       "id": "pnf-017",
-      "q": "What is one of the boy's classic builds?",
+      "q": "What is Phineas and Ferb's last name?",
       "choices": [
-        "A rollercoaster / big summer project",
-        "A sandwich",
-        "A sock",
-        "A shoe"
+        "Flynn-Fletcher",
+        "Flynn",
+        "Fletcher",
+        "Phineas-Ferb"
       ],
       "correct": 0
     },
     {
       "id": "pnf-018",
-      "q": "Would this work for family trivia?",
+      "q": "What is Perry's species?",
       "choices": [
-        "No, too adult",
-        "Yes, perfect for kids",
-        "No, silent",
-        "No, war"
+        "A beaver",
+        "An otter",
+        "A duck",
+        "A platypus"
       ],
       "correct": 1
     },
     {
       "id": "pnf-019",
-      "q": "What is one of the show's messages?",
+      "q": "What is the name of Doofenshmirtz's company?",
       "choices": [
-        "Quit often",
-        "Be mean",
-        "Think big and help each other",
-        "Ignore friends"
+        "Inator Co.",
+        "Bad Guy LLC",
+        "Doofenshmirtz Evil Incorporated",
+        "Evil Inc."
       ],
       "correct": 2
     },
     {
       "id": "pnf-020",
-      "q": "What is Perry's double life?",
+      "q": "What is Candace's obsession?",
       "choices": [
-        "Chef",
-        "Pilot",
-        "Farmer",
-        "Pet at home / secret agent"
+        "Soccer",
+        "Busting her brothers to Mom",
+        "Dancing",
+        "Cooking"
       ],
       "correct": 3
     },
     {
       "id": "pnf-021",
-      "q": "What is Candace's friend's name?",
+      "q": "What is the name of the boys' mom?",
       "choices": [
-        "Stacy",
-        "Isabella",
-        "Vanessa",
-        "Suzy"
+        "Linda Flynn-Fletcher",
+        "Linda Fletcher",
+        "Mom Doofenshmirtz",
+        "Isabella"
       ],
       "correct": 0
     },
     {
       "id": "pnf-022",
-      "q": "What is a fun detail?",
+      "q": "What is the name of the boys' dad?",
       "choices": [
-        "They are horses",
-        "Every invention somehow disappears before Mom sees",
-        "They are boats",
-        "They are plants"
+        "Frank Flynn",
+        "Carl Fletcher",
+        "Ferb Dad",
+        "Lawrence Fletcher"
       ],
       "correct": 1
     },
     {
       "id": "pnf-023",
-      "q": "What kind of show is it?",
+      "q": "What is Isabella's catchphrase?",
       "choices": [
-        "Horror",
-        "War",
-        "Animated comedy / adventure",
-        "Cooking"
+        "Howdy!",
+        "Hey guys!",
+        "Whatcha doin'?",
+        "What's up?"
       ],
       "correct": 2
     },
     {
       "id": "pnf-024",
-      "q": "What is Ferb's most famous trait?",
+      "q": "What is the name of the fireside girls troop?",
       "choices": [
-        "Talking nonstop",
-        "Sleeping",
-        "Farming",
-        "Few words, big genius"
+        "The Summer Club",
+        "Troop 46231",
+        "Troop 1",
+        "The Isabellas"
       ],
       "correct": 3
     },
     {
       "id": "pnf-025",
-      "q": "What is one of the best family notes?",
+      "q": "What does Buford often do?",
       "choices": [
-        "Fun without being mean-spirited",
-        "Gore",
-        "Fear",
-        "Greed"
+        "Tough kid with a soft side",
+        "Dance",
+        "Paint",
+        "Study"
       ],
       "correct": 0
     }

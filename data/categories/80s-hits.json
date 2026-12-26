@@ -18,9 +18,9 @@
       "q": "Who sang Like a Virgin in the 80s?",
       "choices": [
         "Cyndi Lauper",
-        "Madonna",
         "Pat Benatar",
-        "Tina Turner"
+        "Tina Turner",
+        "Madonna"
       ],
       "correct": 1
     },
@@ -28,10 +28,10 @@
       "id": "eig-003",
       "q": "What band sang Don't Stop Believin'?",
       "choices": [
-        "REO Speedwagon",
         "Foreigner",
+        "Boston",
         "Journey",
-        "Boston"
+        "REO Speedwagon"
       ],
       "correct": 2
     },
@@ -39,10 +39,10 @@
       "id": "eig-004",
       "q": "Who is the Purple Rain superstar?",
       "choices": [
-        "Michael Jackson",
-        "David Bowie",
         "Sting",
-        "Prince"
+        "Prince",
+        "Michael Jackson",
+        "David Bowie"
       ],
       "correct": 3
     },
@@ -62,9 +62,9 @@
       "q": "Who sang Girls Just Want to Have Fun?",
       "choices": [
         "Madonna",
-        "Cyndi Lauper",
         "Tiffany",
-        "Bon Jovi"
+        "Bon Jovi",
+        "Cyndi Lauper"
       ],
       "correct": 1
     },
@@ -72,10 +72,10 @@
       "id": "eig-007",
       "q": "What MTV launch decade made music videos huge?",
       "choices": [
-        "The 1970s",
         "The 1990s",
+        "The 1960s",
         "The 1980s",
-        "The 1960s"
+        "The 1970s"
       ],
       "correct": 2
     },
@@ -83,10 +83,10 @@
       "id": "eig-008",
       "q": "Who sang Billie Jean?",
       "choices": [
-        "Prince",
-        "Whitney Houston",
         "George Michael",
-        "Michael Jackson"
+        "Michael Jackson",
+        "Prince",
+        "Whitney Houston"
       ],
       "correct": 3
     },
@@ -106,9 +106,9 @@
       "q": "Who sang I Wanna Dance with Somebody?",
       "choices": [
         "Tina Turner",
-        "Whitney Houston",
         "Gloria Estefan",
-        "Madonna"
+        "Madonna",
+        "Whitney Houston"
       ],
       "correct": 1
     },
@@ -116,10 +116,10 @@
       "id": "eig-011",
       "q": "What band sang Sweet Child O' Mine (late 80s)?",
       "choices": [
-        "Aerosmith",
-        "Mötley Crüe",
+        "M\u00f6tley Cr\u00fce",
+        "Metallica",
         "Guns N' Roses",
-        "Metallica"
+        "Aerosmith"
       ],
       "correct": 2
     },
@@ -127,10 +127,10 @@
       "id": "eig-012",
       "q": "Who sang Faith?",
       "choices": [
-        "Phil Collins",
-        "Rick Astley",
         "Sting",
-        "George Michael"
+        "George Michael",
+        "Phil Collins",
+        "Rick Astley"
       ],
       "correct": 3
     },
@@ -150,9 +150,9 @@
       "q": "Who sang Never Gonna Give You Up?",
       "choices": [
         "Alphavilla",
-        "Rick Astley",
         "Modern Talking",
-        "Milli Vanilli"
+        "Milli Vanilli",
+        "Rick Astley"
       ],
       "correct": 1
     },
@@ -160,10 +160,10 @@
       "id": "eig-015",
       "q": "What band sang Africa?",
       "choices": [
-        "Journey",
         "Chicago",
+        "Kansas",
         "Toto",
-        "Kansas"
+        "Journey"
       ],
       "correct": 2
     },
@@ -171,10 +171,10 @@
       "id": "eig-016",
       "q": "Who sang Walking on Sunshine (80s hit)?",
       "choices": [
-        "The Bangles",
-        "The Go-Go's",
         "Heart",
-        "Katrina and the Waves"
+        "Katrina and the Waves",
+        "The Bangles",
+        "The Go-Go's"
       ],
       "correct": 3
     },
@@ -194,9 +194,9 @@
       "q": "Who sang Time After Time?",
       "choices": [
         "Madonna",
-        "Cyndi Lauper",
         "Pat Benatar",
-        "Kim Carnes"
+        "Kim Carnes",
+        "Cyndi Lauper"
       ],
       "correct": 1
     },
@@ -204,10 +204,10 @@
       "id": "eig-019",
       "q": "What band sang Should I Stay or Should I Go (80s hit)?",
       "choices": [
-        "The Ramones",
         "The Pretenders",
+        "Blondie",
         "The Clash",
-        "Blondie"
+        "The Ramones"
       ],
       "correct": 2
     },
@@ -215,10 +215,10 @@
       "id": "eig-020",
       "q": "Who sang Flashdance... What a Feeling?",
       "choices": [
-        "Laura Branigan",
-        "Sheena Easton",
         "Tina Turner",
-        "Irene Cara"
+        "Irene Cara",
+        "Laura Branigan",
+        "Sheena Easton"
       ],
       "correct": 3
     },
@@ -238,9 +238,9 @@
       "q": "Who sang Manic Monday (80s hit by The Bangles)",
       "choices": [
         "The Go-Go's",
-        "The Bangles",
         "Heart",
-        "Heart (duo)"
+        "Heart (duo)",
+        "The Bangles"
       ],
       "correct": 1
     },
@@ -248,10 +248,10 @@
       "id": "eig-023",
       "q": "What synth-pop duo sang West End Girls?",
       "choices": [
-        "Yazoo",
         "Erasure",
+        "OMD",
         "Pet Shop Boys",
-        "OMD"
+        "Yazoo"
       ],
       "correct": 2
     },
@@ -259,21 +259,21 @@
       "id": "eig-024",
       "q": "Who sang Alone?",
       "choices": [
-        "Pat Benatar",
-        "Bonnie Tyler",
         "Tina Turner",
-        "Heart"
+        "Heart",
+        "Pat Benatar",
+        "Bonnie Tyler"
       ],
       "correct": 3
     },
     {
       "id": "eig-025",
-      "q": "What is a famous 80s dance style seen in music videos?",
+      "q": "Who sang \"Take On Me\"?",
       "choices": [
-        "Breakdancing / big hair glam",
-        "Salsa only",
-        "Ballet only",
-        "Tap only"
+        "a-ha",
+        "Duran Duran",
+        "Tears for Fears",
+        "Wham!"
       ],
       "correct": 0
     }

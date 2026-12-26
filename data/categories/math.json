@@ -3,8 +3,8 @@
   "name": "Math",
   "questions": [
     {
-      "id": "mth-001",
-      "q": "What is 7 × 8?",
+      "id": "mth2-001",
+      "q": "What is 7 \u00d7 8?",
       "choices": [
         "56",
         "54",
@@ -14,40 +14,40 @@
       "correct": 0
     },
     {
-      "id": "mth-002",
+      "id": "mth2-002",
       "q": "What is the square root of 81?",
       "choices": [
         "8",
-        "9",
         "7",
-        "11"
+        "11",
+        "9"
       ],
       "correct": 1
     },
     {
-      "id": "mth-003",
+      "id": "mth2-003",
       "q": "How many degrees are in a right angle?",
       "choices": [
-        "45",
         "180",
+        "60",
         "90",
-        "60"
+        "45"
       ],
       "correct": 2
     },
     {
-      "id": "mth-004",
+      "id": "mth2-004",
       "q": "What is 15% of 200?",
       "choices": [
-        "15",
-        "25",
         "35",
-        "30"
+        "30",
+        "15",
+        "25"
       ],
       "correct": 3
     },
     {
-      "id": "mth-005",
+      "id": "mth2-005",
       "q": "What is the value of pi to two decimal places?",
       "choices": [
         "3.14",
@@ -58,40 +58,40 @@
       "correct": 0
     },
     {
-      "id": "mth-006",
+      "id": "mth2-006",
       "q": "What is 12 + 15?",
       "choices": [
         "25",
-        "27",
         "28",
-        "26"
+        "26",
+        "27"
       ],
       "correct": 1
     },
     {
-      "id": "mth-007",
+      "id": "mth2-007",
       "q": "Which number is prime?",
       "choices": [
-        "15",
         "21",
+        "27",
         "17",
-        "27"
+        "15"
       ],
       "correct": 2
     },
     {
-      "id": "mth-008",
-      "q": "What is 100 ÷ 4?",
+      "id": "mth2-008",
+      "q": "What is 100 \u00f7 4?",
       "choices": [
-        "20",
-        "30",
         "50",
-        "25"
+        "25",
+        "20",
+        "30"
       ],
       "correct": 3
     },
     {
-      "id": "mth-009",
+      "id": "mth2-009",
       "q": "What is the area of a square with side length 5?",
       "choices": [
         "25",
@@ -102,40 +102,40 @@
       "correct": 0
     },
     {
-      "id": "mth-010",
+      "id": "mth2-010",
       "q": "What is 2^5 (2 to the fifth power)?",
       "choices": [
         "16",
-        "32",
         "25",
-        "64"
+        "64",
+        "32"
       ],
       "correct": 1
     },
     {
-      "id": "mth-011",
+      "id": "mth2-011",
       "q": "What is the sum of angles in a triangle?",
       "choices": [
-        "90 degrees",
         "360 degrees",
+        "270 degrees",
         "180 degrees",
-        "270 degrees"
+        "90 degrees"
       ],
       "correct": 2
     },
     {
-      "id": "mth-012",
-      "q": "What is 9 × 9?",
+      "id": "mth2-012",
+      "q": "What is 9 \u00d7 9?",
       "choices": [
-        "72",
-        "99",
         "88",
-        "81"
+        "81",
+        "72",
+        "99"
       ],
       "correct": 3
     },
     {
-      "id": "mth-013",
+      "id": "mth2-013",
       "q": "What is the next prime after 7?",
       "choices": [
         "11",
@@ -146,40 +146,40 @@
       "correct": 0
     },
     {
-      "id": "mth-014",
+      "id": "mth2-014",
       "q": "What is 0.5 as a fraction?",
       "choices": [
         "1/3",
-        "1/2",
         "2/3",
-        "1/4"
+        "1/4",
+        "1/2"
       ],
       "correct": 1
     },
     {
-      "id": "mth-015",
+      "id": "mth2-015",
       "q": "What is the perimeter of a rectangle with length 4 and width 3?",
       "choices": [
-        "12",
         "10",
+        "7",
         "14",
-        "7"
+        "12"
       ],
       "correct": 2
     },
     {
-      "id": "mth-016",
+      "id": "mth2-016",
       "q": "What is 20% of 50?",
       "choices": [
-        "5",
-        "15",
         "20",
-        "10"
+        "10",
+        "5",
+        "15"
       ],
       "correct": 3
     },
     {
-      "id": "mth-017",
+      "id": "mth2-017",
       "q": "What is the cube of 3?",
       "choices": [
         "27",
@@ -190,90 +190,90 @@
       "correct": 0
     },
     {
-      "id": "mth-018",
+      "id": "mth2-018",
       "q": "How many minutes are in 2.5 hours?",
       "choices": [
         "125",
-        "150",
         "100",
-        "130"
+        "130",
+        "150"
       ],
       "correct": 1
     },
     {
-      "id": "mth-019",
-      "q": "What is the greatest common factor of 12 and 18?",
+      "id": "mth2-019",
+      "q": "What is 1/4 + 1/4?",
       "choices": [
-        "3",
-        "9",
-        "6",
-        "12"
+        "2/8 only",
+        "1",
+        "1/2",
+        "1/8"
       ],
       "correct": 2
     },
     {
-      "id": "mth-020",
-      "q": "What is 1/4 + 1/4?",
+      "id": "mth2-020",
+      "q": "What is the slope of a horizontal line?",
       "choices": [
-        "1/8",
-        "2/8 only",
+        "Infinity",
+        "0",
         "1",
-        "1/2"
+        "Undefined"
       ],
       "correct": 3
     },
     {
-      "id": "mth-021",
-      "q": "What is the slope of a horizontal line?",
+      "id": "mth2-021",
+      "q": "What is 11^2?",
       "choices": [
-        "0",
-        "1",
-        "Undefined",
-        "Infinity"
+        "121",
+        "111",
+        "132",
+        "101"
       ],
       "correct": 0
     },
     {
-      "id": "mth-022",
-      "q": "What is 11^2?",
-      "choices": [
-        "111",
-        "121",
-        "132",
-        "101"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "mth-023",
+      "id": "mth2-022",
       "q": "What is the median of 3, 5, 7?",
       "choices": [
         "3",
         "7",
-        "5",
-        "4"
+        "4",
+        "5"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mth2-023",
+      "q": "What is 1000 - 375?",
+      "choices": [
+        "525",
+        "725",
+        "625",
+        "675"
       ],
       "correct": 2
     },
     {
-      "id": "mth-024",
-      "q": "What is 1000 - 375?",
+      "id": "mth2-024",
+      "q": "What is the name of a polygon with 8 sides?",
       "choices": [
-        "675",
-        "525",
-        "725",
-        "625"
+        "Pentagon",
+        "Octagon",
+        "Hexagon",
+        "Decagon"
       ],
       "correct": 3
     },
     {
-      "id": "mth-025",
-      "q": "What is the name of a polygon with 8 sides?",
+      "id": "mth2-025",
+      "q": "What is the value of pi rounded to two decimals?",
       "choices": [
-        "Octagon",
-        "Hexagon",
-        "Decagon",
-        "Pentagon"
+        "3.14",
+        "3.15",
+        "3.12",
+        "3.16"
       ],
       "correct": 0
     }

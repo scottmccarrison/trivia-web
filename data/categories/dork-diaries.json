@@ -37,17 +37,6 @@
     },
     {
       "id": "dd-004",
-      "q": "What is Nikki's big worry often?",
-      "choices": [
-        "Farming",
-        "Fitting in / school life",
-        "Taxes",
-        "Traffic"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "dd-005",
       "q": "Who are Nikki's best friends?",
       "choices": [
         "Chloe and Zoey",
@@ -58,7 +47,7 @@
       "correct": 0
     },
     {
-      "id": "dd-006",
+      "id": "dd-005",
       "q": "Who is Brandon?",
       "choices": [
         "A coach",
@@ -69,7 +58,7 @@
       "correct": 1
     },
     {
-      "id": "dd-007",
+      "id": "dd-006",
       "q": "What is one of Nikki's talents?",
       "choices": [
         "Flying",
@@ -80,7 +69,7 @@
       "correct": 2
     },
     {
-      "id": "dd-008",
+      "id": "dd-007",
       "q": "What is the book design like?",
       "choices": [
         "A cookbook",
@@ -91,7 +80,7 @@
       "correct": 3
     },
     {
-      "id": "dd-009",
+      "id": "dd-008",
       "q": "What is the main character's name?",
       "choices": [
         "Nikki Maxwell",
@@ -102,7 +91,7 @@
       "correct": 0
     },
     {
-      "id": "dd-010",
+      "id": "dd-009",
       "q": "What is Nikki's big social worry?",
       "choices": [
         "Homework only",
@@ -113,7 +102,7 @@
       "correct": 1
     },
     {
-      "id": "dd-011",
+      "id": "dd-010",
       "q": "What is the name of the boy Nikki has a crush on?",
       "choices": [
         "Blake",
@@ -124,7 +113,7 @@
       "correct": 2
     },
     {
-      "id": "dd-012",
+      "id": "dd-011",
       "q": "What is Nikki's talent?",
       "choices": [
         "Chess",
@@ -135,7 +124,7 @@
       "correct": 3
     },
     {
-      "id": "dd-013",
+      "id": "dd-012",
       "q": "What is the name of Nikki's rival?",
       "choices": [
         "MacKenzie Hollister",
@@ -146,7 +135,7 @@
       "correct": 0
     },
     {
-      "id": "dd-014",
+      "id": "dd-013",
       "q": "What is the name of the school?",
       "choices": [
         "WCD Middle",
@@ -157,7 +146,7 @@
       "correct": 1
     },
     {
-      "id": "dd-015",
+      "id": "dd-014",
       "q": "What does Nikki's dad do?",
       "choices": [
         "Doctor",
@@ -168,18 +157,7 @@
       "correct": 2
     },
     {
-      "id": "dd-016",
-      "q": "What is the name of the bug business vibe?",
-      "choices": [
-        "Roach Co",
-        "Maxwell Pest Control",
-        "Bug Busters",
-        "Dork Bugs"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "dd-017",
+      "id": "dd-015",
       "q": "What is the name of Nikki's little sister?",
       "choices": [
         "Brianna",
@@ -190,7 +168,7 @@
       "correct": 0
     },
     {
-      "id": "dd-018",
+      "id": "dd-016",
       "q": "What is the name of the diary brand style?",
       "choices": [
         "Diary of a Wimpy Kid",
@@ -201,7 +179,7 @@
       "correct": 1
     },
     {
-      "id": "dd-019",
+      "id": "dd-017",
       "q": "What is the name of the book cover style?",
       "choices": [
         "Newspaper",
@@ -212,7 +190,7 @@
       "correct": 2
     },
     {
-      "id": "dd-020",
+      "id": "dd-018",
       "q": "What is the name of the mean girl style?",
       "choices": [
         "She is a teacher",
@@ -223,7 +201,7 @@
       "correct": 3
     },
     {
-      "id": "dd-021",
+      "id": "dd-019",
       "q": "What is the name of Nikki's first big event often?",
       "choices": [
         "School dances / contests / social events",
@@ -234,7 +212,7 @@
       "correct": 0
     },
     {
-      "id": "dd-022",
+      "id": "dd-020",
       "q": "What is the name of the band / music energy?",
       "choices": [
         "A football team",
@@ -245,7 +223,7 @@
       "correct": 1
     },
     {
-      "id": "dd-023",
+      "id": "dd-021",
       "q": "What is the name of the art show / contest energy?",
       "choices": [
         "Science fairs only",
@@ -256,7 +234,7 @@
       "correct": 2
     },
     {
-      "id": "dd-024",
+      "id": "dd-022",
       "q": "What is the name of the diary's secret worry style?",
       "choices": [
         "Time travel",
@@ -267,7 +245,7 @@
       "correct": 3
     },
     {
-      "id": "dd-025",
+      "id": "dd-023",
       "q": "What is the name of the series format readers love?",
       "choices": [
         "Funny diary + drawings",
@@ -278,7 +256,7 @@
       "correct": 0
     },
     {
-      "id": "dd-026",
+      "id": "dd-024",
       "q": "What is the name of Brandon's personality?",
       "choices": [
         "Mean",
@@ -289,7 +267,7 @@
       "correct": 1
     },
     {
-      "id": "dd-027",
+      "id": "dd-025",
       "q": "What is the name of the school mean girl group?",
       "choices": [
         "The Book Club",
@@ -300,7 +278,7 @@
       "correct": 2
     },
     {
-      "id": "dd-028",
+      "id": "dd-026",
       "q": "What is the name of the family minivan / car energy?",
       "choices": [
         "A train",
@@ -311,7 +289,7 @@
       "correct": 3
     },
     {
-      "id": "dd-029",
+      "id": "dd-027",
       "q": "What is the name of the book series for middle schoolers?",
       "choices": [
         "Dork Diaries",
@@ -322,7 +300,7 @@
       "correct": 0
     },
     {
-      "id": "dd-030",
+      "id": "dd-028",
       "q": "What is the name of the author's daughter who helps?",
       "choices": [
         "Nope",
@@ -333,7 +311,7 @@
       "correct": 1
     },
     {
-      "id": "dd-031",
+      "id": "dd-029",
       "q": "What is the name of the diary date / entry style?",
       "choices": [
         "Only letters",
@@ -344,7 +322,7 @@
       "correct": 2
     },
     {
-      "id": "dd-032",
+      "id": "dd-030",
       "q": "What is the name of the fashion / style interest?",
       "choices": [
         "Armor",
@@ -355,7 +333,7 @@
       "correct": 3
     },
     {
-      "id": "dd-033",
+      "id": "dd-031",
       "q": "What is the name of the crush storyline style?",
       "choices": [
         "Awkward crush moments",
@@ -366,7 +344,7 @@
       "correct": 0
     },
     {
-      "id": "dd-034",
+      "id": "dd-032",
       "q": "What is the name of the father's job jokes?",
       "choices": [
         "Astronaut jokes",
@@ -377,7 +355,7 @@
       "correct": 1
     },
     {
-      "id": "dd-035",
+      "id": "dd-033",
       "q": "What is the name of the pet / animal energy?",
       "choices": [
         "A horse",
@@ -388,7 +366,7 @@
       "correct": 2
     },
     {
-      "id": "dd-036",
+      "id": "dd-034",
       "q": "What is the name of the school newspaper / blog energy?",
       "choices": [
         "Dino news",
@@ -399,7 +377,7 @@
       "correct": 3
     },
     {
-      "id": "dd-037",
+      "id": "dd-035",
       "q": "What is the name of the series' humor style?",
       "choices": [
         "Relatable school diary humor",
@@ -410,7 +388,7 @@
       "correct": 0
     },
     {
-      "id": "dd-038",
+      "id": "dd-036",
       "q": "What is the name of the book #1?",
       "choices": [
         "Dork Diaries 1",
@@ -421,7 +399,7 @@
       "correct": 1
     },
     {
-      "id": "dd-039",
+      "id": "dd-037",
       "q": "What is the name of the diary she actually writes in?",
       "choices": [
         "A blog only",
@@ -432,7 +410,7 @@
       "correct": 2
     },
     {
-      "id": "dd-040",
+      "id": "dd-038",
       "q": "What is the name of the sibling who is little and funny?",
       "choices": [
         "Chloe",

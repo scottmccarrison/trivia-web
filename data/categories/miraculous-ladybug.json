@@ -180,17 +180,6 @@
     },
     {
       "id": "mlb-017",
-      "q": "What is Tikki?",
-      "choices": [
-        "Ladybug's kwami helper",
-        "A villain",
-        "A car",
-        "A boat"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "mlb-018",
       "q": "What is Plagg?",
       "choices": [
         "A chef",
@@ -201,7 +190,7 @@
       "correct": 1
     },
     {
-      "id": "mlb-019",
+      "id": "mlb-018",
       "q": "What city is Miraculous Ladybug set in?",
       "choices": [
         "New York",
@@ -212,7 +201,7 @@
       "correct": 2
     },
     {
-      "id": "mlb-020",
+      "id": "mlb-019",
       "q": "What is Marinette's superhero name?",
       "choices": [
         "Queen Bee",
@@ -223,7 +212,7 @@
       "correct": 3
     },
     {
-      "id": "mlb-021",
+      "id": "mlb-020",
       "q": "What is Adrien's superhero name?",
       "choices": [
         "Cat Noir",
@@ -234,7 +223,7 @@
       "correct": 0
     },
     {
-      "id": "mlb-022",
+      "id": "mlb-021",
       "q": "What is the name of the main villain who is a fashion designer?",
       "choices": [
         "Shadow Moth",
@@ -245,7 +234,7 @@
       "correct": 1
     },
     {
-      "id": "mlb-023",
+      "id": "mlb-022",
       "q": "What are the magical jewels the heroes use called?",
       "choices": [
         "Kwamis",
@@ -256,7 +245,7 @@
       "correct": 2
     },
     {
-      "id": "mlb-024",
+      "id": "mlb-023",
       "q": "What are the magical creatures who help the heroes called?",
       "choices": [
         "Pixies",
@@ -267,7 +256,7 @@
       "correct": 3
     },
     {
-      "id": "mlb-025",
+      "id": "mlb-024",
       "q": "Who is Ladybug's kwami?",
       "choices": [
         "Tikki",
@@ -278,7 +267,7 @@
       "correct": 0
     },
     {
-      "id": "mlb-026",
+      "id": "mlb-025",
       "q": "What does Ladybug say when she purifies an akuma?",
       "choices": [
         "Miraculous Ladybug!",
@@ -289,7 +278,7 @@
       "correct": 1
     },
     {
-      "id": "mlb-027",
+      "id": "mlb-026",
       "q": "What is the name of the butterfly villain's targets called?",
       "choices": [
         "Shadow bats",
@@ -300,7 +289,7 @@
       "correct": 2
     },
     {
-      "id": "mlb-028",
+      "id": "mlb-027",
       "q": "Who is Marinette's best friend who runs a blog?",
       "choices": [
         "Juleka",
@@ -311,7 +300,7 @@
       "correct": 3
     },
     {
-      "id": "mlb-029",
+      "id": "mlb-028",
       "q": "What is the name of the classmate who is often mean and rich?",
       "choices": [
         "Chloe Bourgeois",
@@ -322,7 +311,7 @@
       "correct": 0
     },
     {
-      "id": "mlb-030",
+      "id": "mlb-029",
       "q": "What is Adrien's father's job?",
       "choices": [
         "A baker",
@@ -333,7 +322,7 @@
       "correct": 1
     },
     {
-      "id": "mlb-031",
+      "id": "mlb-030",
       "q": "What is the name of the Guardian of the Miraculouses?",
       "choices": [
         "Tomoe",
@@ -344,7 +333,7 @@
       "correct": 2
     },
     {
-      "id": "mlb-032",
+      "id": "mlb-031",
       "q": "What animal does the Cat Miraculous represent?",
       "choices": [
         "A turtle",
@@ -355,7 +344,7 @@
       "correct": 3
     },
     {
-      "id": "mlb-033",
+      "id": "mlb-032",
       "q": "What animal does the Ladybug Miraculous represent?",
       "choices": [
         "A ladybug",
@@ -366,7 +355,7 @@
       "correct": 0
     },
     {
-      "id": "mlb-034",
+      "id": "mlb-033",
       "q": "What is the name of the fox hero who is Alya's alter ego?",
       "choices": [
         "Queen Bee",
@@ -377,7 +366,7 @@
       "correct": 1
     },
     {
-      "id": "mlb-035",
+      "id": "mlb-034",
       "q": "What is the name of Chloe's hero form when she gets a Miraculous?",
       "choices": [
         "Rena Rouge",
@@ -388,7 +377,7 @@
       "correct": 2
     },
     {
-      "id": "mlb-036",
+      "id": "mlb-035",
       "q": "What is the name of the turtle hero who is Nino?",
       "choices": [
         "Pegasus",
@@ -399,7 +388,7 @@
       "correct": 3
     },
     {
-      "id": "mlb-037",
+      "id": "mlb-036",
       "q": "What is the name of the snake hero with a second chance power?",
       "choices": [
         "Viperion",
@@ -410,7 +399,7 @@
       "correct": 0
     },
     {
-      "id": "mlb-038",
+      "id": "mlb-037",
       "q": "What power does Cat Noir use to destroy things?",
       "choices": [
         "Lucky Charm",
@@ -421,7 +410,7 @@
       "correct": 1
     },
     {
-      "id": "mlb-039",
+      "id": "mlb-038",
       "q": "What power does Ladybug use to summon an object?",
       "choices": [
         "Akumatize",

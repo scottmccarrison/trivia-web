@@ -18,9 +18,9 @@
       "q": "Who is the talented detective captain?",
       "choices": [
         "Jake Peralta",
+        "Charles Boyle",
         "Raymond Holt",
-        "Terry Jeffords",
-        "Charles Boyle"
+        "Terry Jeffords"
       ],
       "correct": 1
     },
@@ -28,10 +28,10 @@
       "id": "b99-003",
       "q": "Who is the goofy star detective?",
       "choices": [
+        "Gina",
         "Rosa Diaz",
-        "Amy Santiago",
         "Jake Peralta",
-        "Gina"
+        "Amy Santiago"
       ],
       "correct": 2
     },
@@ -59,127 +59,61 @@
     },
     {
       "id": "b99-006",
-      "q": "Who is the tough detective with a mysterious vibe?",
+      "q": "Who is the sergeant / strong dad figure?",
       "choices": [
-        "Amy",
-        "Rosa Diaz",
-        "Gina",
-        "Scully"
+        "Boyle",
+        "Pimento",
+        "Holt",
+        "Terry Jeffords"
       ],
       "correct": 1
     },
     {
       "id": "b99-007",
-      "q": "Who is the sergeant / strong dad figure?",
+      "q": "Who is Jake's food-loving best friend?",
       "choices": [
+        "Charles Boyle",
+        "Terry",
         "Holt",
-        "Boyle",
-        "Terry Jeffords",
-        "Pimento"
+        "Scully"
       ],
       "correct": 2
     },
     {
       "id": "b99-008",
-      "q": "Who is Jake's food-loving best friend?",
+      "q": "Who is the sassy admin / friend?",
       "choices": [
-        "Terry",
-        "Holt",
-        "Scully",
-        "Charles Boyle"
+        "Kevin",
+        "Gina Linetti",
+        "Rosa",
+        "Amy"
       ],
       "correct": 3
     },
     {
       "id": "b99-009",
-      "q": "Who is the sassy admin / friend?",
+      "q": "What is Boyle's role in the squad?",
       "choices": [
-        "Gina Linetti",
-        "Rosa",
-        "Amy",
-        "Kevin"
+        "Mayor",
+        "Captain",
+        "Chef only",
+        "Detective / foodie friend"
       ],
       "correct": 0
     },
     {
       "id": "b99-010",
-      "q": "What does Holt often show in a deadpan way?",
+      "q": "What is Jake and Amy's relationship arc?",
       "choices": [
-        "Silliness",
-        "Stoic discipline and honor",
-        "Fear",
-        "Laziness"
+        "They are twins",
+        "They are rivals only",
+        "They never meet",
+        "They fall in love / get married"
       ],
       "correct": 1
     },
     {
       "id": "b99-011",
-      "q": "What is a famous episode tradition?",
-      "choices": [
-        "Tax day",
-        "Car wash",
-        "Halloween heist",
-        "Farm day"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "b99-012",
-      "q": "What is Terry known for loving besides police work?",
-      "choices": [
-        "Traffic",
-        "Laundry",
-        "Golf",
-        "Yogurt / fitness / family"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "b99-013",
-      "q": "What is one of the show's values?",
-      "choices": [
-        "Friendship and doing the right thing",
-        "Cheating",
-        "Quitting",
-        "Greed"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "b99-014",
-      "q": "What is Rosa's secret soft side?",
-      "choices": [
-        "Mean forever",
-        "Loyal friend",
-        "A robot",
-        "A shark"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "b99-015",
-      "q": "What is Boyle's role in the squad?",
-      "choices": [
-        "Captain",
-        "Mayor",
-        "Detective / foodie friend",
-        "Chef only"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "b99-016",
-      "q": "What is Jake and Amy's relationship arc?",
-      "choices": [
-        "They never meet",
-        "They are twins",
-        "They are rivals only",
-        "They fall in love / get married"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "b99-017",
       "q": "What is the precinct's name often?",
       "choices": [
         "99th precinct",
@@ -187,93 +121,159 @@
         "12th",
         "100th"
       ],
+      "correct": 2
+    },
+    {
+      "id": "b99-012",
+      "q": "Who is Kevin?",
+      "choices": [
+        "A mayor",
+        "Holt's husband",
+        "A rookie",
+        "A criminal"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "b99-013",
+      "q": "What kind of show is it?",
+      "choices": [
+        "Documentary",
+        "Horror",
+        "Cooking",
+        "Cop workplace comedy"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "b99-014",
+      "q": "What does Jake love as a hobby?",
+      "choices": [
+        "Farming",
+        "Fishing only",
+        "Knitting",
+        "Pop culture and fun"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "b99-015",
+      "q": "What city is Brooklyn Nine-Nine set in?",
+      "choices": [
+        "Chicago",
+        "Boston",
+        "New York City",
+        "Los Angeles"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "b99-016",
+      "q": "What is Jake Peralta's job?",
+      "choices": [
+        "Detective",
+        "Doctor",
+        "Captain",
+        "Lawyer"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "b99-017",
+      "q": "Who is the captain at the start?",
+      "choices": [
+        "Captain Raymond Holt",
+        "Sergeant Terry",
+        "Hitchcock",
+        "Captain Wuntch"
+      ],
       "correct": 0
     },
     {
       "id": "b99-018",
-      "q": "Who is Kevin?",
+      "q": "What is Jake's favorite movie?",
       "choices": [
-        "A rookie",
-        "Holt's husband",
-        "A criminal",
-        "A mayor"
+        "Star Wars",
+        "Die Hard",
+        "Die Hard 2",
+        "The Terminator"
       ],
       "correct": 1
     },
     {
       "id": "b99-019",
-      "q": "What kind of show is it?",
+      "q": "Who is Jake's best friend / fellow detective?",
       "choices": [
-        "Horror",
-        "Documentary",
-        "Cop workplace comedy",
-        "Cooking"
+        "Terry Jeffords",
+        "Amy Santiago",
+        "Charles Boyle",
+        "Rosa Diaz"
       ],
       "correct": 2
     },
     {
       "id": "b99-020",
-      "q": "What is one reason families like it?",
+      "q": "Who is the smart, rule-following detective Jake loves?",
       "choices": [
-        "Gore",
-        "Adult only",
-        "Silence",
-        "Found-family team with heart"
+        "Amy Santiago",
+        "Hitchcock",
+        "Rosa Diaz",
+        "Scully"
       ],
       "correct": 3
     },
     {
       "id": "b99-021",
-      "q": "What does Holt treat his squad with?",
+      "q": "Who is the tough detective with a secret soft side?",
       "choices": [
-        "Respect",
-        "Scorn",
-        "Fear",
-        "Silence"
+        "Rosa Diaz",
+        "Gina Linetti",
+        "Terry Jeffords",
+        "Amy Santiago"
       ],
       "correct": 0
     },
     {
       "id": "b99-022",
-      "q": "What is a fun recurring bit?",
+      "q": "Who is the sergeant who loves yogurt and his family?",
       "choices": [
-        "Boring meetings only",
-        "Halloween heist competition",
-        "Traffic reports",
-        "Laundry day"
+        "Charles",
+        "Terry Jeffords",
+        "Captain Holt",
+        "Jake"
       ],
       "correct": 1
     },
     {
       "id": "b99-023",
-      "q": "What does Jake love as a hobby?",
+      "q": "What is the name of the precinct?",
       "choices": [
-        "Knitting",
-        "Farming",
-        "Pop culture and fun",
-        "Fishing only"
+        "12th Precinct",
+        "1st Precinct",
+        "99th Precinct",
+        "88th Precinct"
       ],
       "correct": 2
     },
     {
       "id": "b99-024",
-      "q": "What is Scully/Hitchcock's vibe?",
+      "q": "What is Rosa's last name?",
       "choices": [
-        "Superheroes",
-        "Aliens",
-        "Athletes",
-        "Older detectives who are lazy/silly"
+        "Peralta",
+        "Diaz",
+        "Santiago",
+        "Linetti"
       ],
       "correct": 3
     },
     {
       "id": "b99-025",
-      "q": "Would this work for family trivia?",
+      "q": "What is Charles Boyle's food obsession?",
       "choices": [
-        "Yes, clean jokes and character facts",
-        "No, too scary",
-        "No, romance only",
-        "No, silent"
+        "Food and cooking",
+        "Sports",
+        "Cars",
+        "Science"
       ],
       "correct": 0
     }

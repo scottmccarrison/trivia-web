@@ -125,17 +125,6 @@
     },
     {
       "id": "scb-012",
-      "q": "What is one classic chase scene vibe?",
-      "choices": [
-        "Traffic",
-        "Hallway doors / funny music",
-        "Space battle",
-        "Farm work"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "scb-013",
       "q": "Who is always hungry alongside Scooby?",
       "choices": [
         "Shaggy",
@@ -146,7 +135,7 @@
       "correct": 0
     },
     {
-      "id": "scb-014",
+      "id": "scb-013",
       "q": "What does Fred love?",
       "choices": [
         "Cooking",
@@ -157,7 +146,7 @@
       "correct": 1
     },
     {
-      "id": "scb-015",
+      "id": "scb-014",
       "q": "What is a typical episode ending?",
       "choices": [
         "They sleep",
@@ -168,18 +157,7 @@
       "correct": 2
     },
     {
-      "id": "scb-016",
-      "q": "What city/town vibe do they visit?",
-      "choices": [
-        "A mall always",
-        "Mystery locations / spooky places",
-        "A farm always",
-        "Space"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "scb-017",
+      "id": "scb-015",
       "q": "What is Daphne often known for?",
       "choices": [
         "Brave and stylish",
@@ -190,7 +168,7 @@
       "correct": 0
     },
     {
-      "id": "scb-018",
+      "id": "scb-016",
       "q": "What is Velma's big skill?",
       "choices": [
         "Cooking",
@@ -201,18 +179,7 @@
       "correct": 1
     },
     {
-      "id": "scb-019",
-      "q": "What is Scooby's full name vibe?",
-      "choices": [
-        "Scooby-Doo-Do",
-        "Scooby-Blue",
-        "Scooby-Doo",
-        "Scooby-Don't"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "scb-020",
+      "id": "scb-017",
       "q": "What color is the Mystery Machine mostly?",
       "choices": [
         "All yellow",
@@ -223,7 +190,7 @@
       "correct": 3
     },
     {
-      "id": "scb-021",
+      "id": "scb-018",
       "q": "Who often says Jinkies!?",
       "choices": [
         "Velma",
@@ -234,7 +201,7 @@
       "correct": 0
     },
     {
-      "id": "scb-022",
+      "id": "scb-019",
       "q": "What does Fred love to build?",
       "choices": [
         "Cakes",
@@ -245,7 +212,7 @@
       "correct": 1
     },
     {
-      "id": "scb-023",
+      "id": "scb-020",
       "q": "What is the name of the dog who solves mysteries?",
       "choices": [
         "Blue",
@@ -256,7 +223,7 @@
       "correct": 2
     },
     {
-      "id": "scb-024",
+      "id": "scb-021",
       "q": "What kind of dog is Scooby-Doo?",
       "choices": [
         "A bulldog",
@@ -267,7 +234,7 @@
       "correct": 3
     },
     {
-      "id": "scb-025",
+      "id": "scb-022",
       "q": "What is Scooby's best friend's name?",
       "choices": [
         "Shaggy",
@@ -278,7 +245,7 @@
       "correct": 0
     },
     {
-      "id": "scb-026",
+      "id": "scb-023",
       "q": "What does Scooby say as a catchphrase?",
       "choices": [
         "Ruh-roh!",
@@ -289,7 +256,7 @@
       "correct": 1
     },
     {
-      "id": "scb-027",
+      "id": "scb-024",
       "q": "What does Shaggy often say when scared?",
       "choices": [
         "Jeepers!",
@@ -300,7 +267,7 @@
       "correct": 2
     },
     {
-      "id": "scb-028",
+      "id": "scb-025",
       "q": "What does Velma often say when she loses something?",
       "choices": [
         "Ruh-roh!",
@@ -311,7 +278,7 @@
       "correct": 3
     },
     {
-      "id": "scb-029",
+      "id": "scb-026",
       "q": "What does Daphne often say?",
       "choices": [
         "Jeepers!",
@@ -322,7 +289,7 @@
       "correct": 0
     },
     {
-      "id": "scb-030",
+      "id": "scb-027",
       "q": "Who is the leader of Mystery Inc. who drives the van?",
       "choices": [
         "Shaggy",
@@ -333,7 +300,7 @@
       "correct": 1
     },
     {
-      "id": "scb-031",
+      "id": "scb-028",
       "q": "What is the name of the gang's van?",
       "choices": [
         "The Ghost Bus",
@@ -344,7 +311,7 @@
       "correct": 2
     },
     {
-      "id": "scb-032",
+      "id": "scb-029",
       "q": "What is Scooby's favorite treat?",
       "choices": [
         "Ice cream",
@@ -355,18 +322,7 @@
       "correct": 3
     },
     {
-      "id": "scb-033",
-      "q": "What do the gang usually discover the ghost really is?",
-      "choices": [
-        "A person in a costume",
-        "A real ghost",
-        "A robot",
-        "An alien"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "scb-034",
+      "id": "scb-030",
       "q": "What is Shaggy's favorite hobby besides eating?",
       "choices": [
         "Dancing",
@@ -377,7 +333,7 @@
       "correct": 1
     },
     {
-      "id": "scb-035",
+      "id": "scb-031",
       "q": "What is Daphne known for besides being fashionable?",
       "choices": [
         "Science",
@@ -388,7 +344,7 @@
       "correct": 2
     },
     {
-      "id": "scb-036",
+      "id": "scb-032",
       "q": "What is Velma known for?",
       "choices": [
         "Sports",
@@ -399,18 +355,7 @@
       "correct": 3
     },
     {
-      "id": "scb-037",
-      "q": "What is Fred known for?",
-      "choices": [
-        "Traps and leadership",
-        "Singing",
-        "Cooking",
-        "Hiding"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "scb-038",
+      "id": "scb-033",
       "q": "What is the name of Scooby's nephew who is tiny and brave?",
       "choices": [
         "Scooby-Dum",
@@ -421,7 +366,7 @@
       "correct": 1
     },
     {
-      "id": "scb-039",
+      "id": "scb-034",
       "q": "What is the name of the villain-who-is-in-a-costume style of the show?",
       "choices": [
         "Space opera",
@@ -432,7 +377,7 @@
       "correct": 2
     },
     {
-      "id": "scb-040",
+      "id": "scb-035",
       "q": "What is the name of the 1969 TV show?",
       "choices": [
         "Mystery Inc.",

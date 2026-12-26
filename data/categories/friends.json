@@ -18,9 +18,9 @@
       "q": "What is the name of the coffee shop they hang out in?",
       "choices": [
         "The Grind",
-        "Central Perk",
         "Monk's Cafe",
-        "Luke's"
+        "Luke's",
+        "Central Perk"
       ],
       "correct": 1
     },
@@ -28,23 +28,21 @@
       "id": "frd-003",
       "q": "Who is Joey's roommate in early seasons?",
       "choices": [
-        "Ross",
         "Monica",
+        "Rachel",
         "Chandler",
-        "Rachel"
+        "Ross"
       ],
-      "correct": 2,
-      "confidence": "high",
-      "source": "canon / well-known fact"
+      "correct": 2
     },
     {
       "id": "frd-004",
       "q": "What is Ross Geller's job?",
       "choices": [
-        "Chef",
-        "Actor",
         "Policeman",
-        "Paleontologist / museum scientist"
+        "Paleontologist / museum scientist",
+        "Chef",
+        "Actor"
       ],
       "correct": 3
     },
@@ -64,9 +62,9 @@
       "q": "Who is Chandler Bing's best friend / roommate sometimes?",
       "choices": [
         "Ross only",
-        "Joey Tribbiani",
         "Phoebe",
-        "Gunther"
+        "Gunther",
+        "Joey Tribbiani"
       ],
       "correct": 1
     },
@@ -74,10 +72,10 @@
       "id": "frd-007",
       "q": "What is Joey Tribbiani's job?",
       "choices": [
-        "Lawyer",
         "Doctor",
+        "Chef",
         "Actor",
-        "Chef"
+        "Lawyer"
       ],
       "correct": 2
     },
@@ -85,10 +83,10 @@
       "id": "frd-008",
       "q": "What is Joey's famous food love?",
       "choices": [
-        "Sushi only",
-        "Salad",
         "Soup",
-        "Pizza / sandwiches"
+        "Pizza / sandwiches",
+        "Sushi only",
+        "Salad"
       ],
       "correct": 3
     },
@@ -108,9 +106,9 @@
       "q": "What is Phoebe Buffay's quirky talent?",
       "choices": [
         "Cooking",
-        "Singing and guitar",
         "Boxing",
-        "Surgery"
+        "Surgery",
+        "Singing and guitar"
       ],
       "correct": 1
     },
@@ -118,10 +116,10 @@
       "id": "frd-011",
       "q": "What is one of Phoebe's famous songs?",
       "choices": [
-        "Yellow Submarine",
         "Let It Go",
+        "Happy Birthday",
         "Smelly Cat",
-        "Happy Birthday"
+        "Yellow Submarine"
       ],
       "correct": 2
     },
@@ -129,10 +127,10 @@
       "id": "frd-012",
       "q": "Who is Monica's high-school crush / first love arc?",
       "choices": [
-        "Gunther",
-        "Mike",
         "Barry",
-        "Richard Burke"
+        "Richard Burke",
+        "Gunther",
+        "Mike"
       ],
       "correct": 3
     },
@@ -152,9 +150,9 @@
       "q": "What city is Friends set in?",
       "choices": [
         "Los Angeles",
-        "New York City",
         "Chicago",
-        "Boston"
+        "Boston",
+        "New York City"
       ],
       "correct": 1
     },
@@ -162,10 +160,10 @@
       "id": "frd-015",
       "q": "What does Ross famously say on a break argument?",
       "choices": [
-        "Pivot",
         "How you doin'",
+        "Oh. My. God.",
         "They were on a break",
-        "Oh. My. God."
+        "Pivot"
       ],
       "correct": 2
     },
@@ -173,10 +171,10 @@
       "id": "frd-016",
       "q": "What does Ross yell when moving a couch?",
       "choices": [
-        "Couch!",
-        "Lift!",
         "Help!",
-        "Pivot!"
+        "Pivot!",
+        "Couch!",
+        "Lift!"
       ],
       "correct": 3
     },
@@ -196,9 +194,9 @@
       "q": "Who is Gunther?",
       "choices": [
         "A doctor",
-        "The coffee shop manager",
         "A lawyer",
-        "A pilot"
+        "A pilot",
+        "The coffee shop manager"
       ],
       "correct": 1
     },
@@ -206,10 +204,10 @@
       "id": "frd-019",
       "q": "What is the group's favorite couch spot?",
       "choices": [
-        "A bus",
         "A train",
+        "A boat",
         "The orange couch at Central Perk",
-        "A boat"
+        "A bus"
       ],
       "correct": 2
     },
@@ -217,10 +215,10 @@
       "id": "frd-020",
       "q": "What is Chandler's job?",
       "choices": [
-        "Firefighter",
-        "Baker",
         "Astronaut",
-        "Statistical analysis / office work"
+        "Statistical analysis / office work",
+        "Firefighter",
+        "Baker"
       ],
       "correct": 3
     },
@@ -240,42 +238,42 @@
       "q": "Who is Mike Hannigan?",
       "choices": [
         "Monica's dad",
-        "Phoebe's love interest / husband",
         "Joey's twin",
-        "A chef"
+        "A chef",
+        "Phoebe's love interest / husband"
       ],
       "correct": 1
     },
     {
       "id": "frd-023",
-      "q": "What is one theme of Friends?",
+      "q": "What is Monica's apartment number often associated with the gang?",
       "choices": [
-        "War",
-        "Farming",
-        "Friendship and growing up in the city",
-        "Space"
+        "House 1",
+        "Floor 100",
+        "Apartment 20 / the purple apartment",
+        "Apartment 99"
       ],
       "correct": 2
     },
     {
       "id": "frd-024",
-      "q": "What is Monica's apartment number often associated with the gang?",
+      "q": "What do the friends do together a lot?",
       "choices": [
-        "Apartment 99",
-        "House 1",
-        "Floor 100",
-        "Apartment 20 / the purple apartment"
+        "Build cars",
+        "Eat, talk, and help each other",
+        "Hide",
+        "Fight wars"
       ],
       "correct": 3
     },
     {
       "id": "frd-025",
-      "q": "What do the friends do together a lot?",
+      "q": "What is the name of the coffee shop the friends hang out in?",
       "choices": [
-        "Eat, talk, and help each other",
-        "Hide",
-        "Fight wars",
-        "Build cars"
+        "Central Perk",
+        "The Daily Grind",
+        "Java Joe's",
+        "Perk Place"
       ],
       "correct": 0
     }

@@ -70,17 +70,6 @@
     },
     {
       "id": "tjy-007",
-      "q": "What is Jerry known for?",
-      "choices": [
-        "Quitting",
-        "Hiding",
-        "Outsmarting Tom",
-        "Sleeping"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "tjy-008",
       "q": "Who is the angry owner sometimes?",
       "choices": [
         "A horse",
@@ -91,7 +80,7 @@
       "correct": 3
     },
     {
-      "id": "tjy-009",
+      "id": "tjy-008",
       "q": "Who is the cat in Tom and Jerry?",
       "choices": [
         "Tom",
@@ -102,7 +91,7 @@
       "correct": 0
     },
     {
-      "id": "tjy-010",
+      "id": "tjy-009",
       "q": "Who is the mouse in Tom and Jerry?",
       "choices": [
         "Tom",
@@ -113,7 +102,7 @@
       "correct": 1
     },
     {
-      "id": "tjy-011",
+      "id": "tjy-010",
       "q": "What is the classic dynamic of the show?",
       "choices": [
         "Two mice friends",
@@ -124,7 +113,7 @@
       "correct": 2
     },
     {
-      "id": "tjy-012",
+      "id": "tjy-011",
       "q": "What is Tom always trying to do?",
       "choices": [
         "Garden",
@@ -135,7 +124,7 @@
       "correct": 3
     },
     {
-      "id": "tjy-013",
+      "id": "tjy-012",
       "q": "What is Jerry always doing?",
       "choices": [
         "Outsmarting Tom",
@@ -146,7 +135,7 @@
       "correct": 0
     },
     {
-      "id": "tjy-014",
+      "id": "tjy-013",
       "q": "What is the name of Spike's puppy / son?",
       "choices": [
         "Rex",
@@ -157,7 +146,7 @@
       "correct": 1
     },
     {
-      "id": "tjy-015",
+      "id": "tjy-014",
       "q": "Who is the tiny mouse in a diaper sometimes?",
       "choices": [
         "Jerry's cousin",
@@ -168,7 +157,7 @@
       "correct": 2
     },
     {
-      "id": "tjy-016",
+      "id": "tjy-015",
       "q": "What is the name of Tom's alley cat rival sometimes?",
       "choices": [
         "Nibbles",
@@ -179,7 +168,7 @@
       "correct": 3
     },
     {
-      "id": "tjy-017",
+      "id": "tjy-016",
       "q": "What is the name of the house owner who is often angry?",
       "choices": [
         "The owner / Mammy Two Shoes era",
@@ -190,7 +179,7 @@
       "correct": 0
     },
     {
-      "id": "tjy-018",
+      "id": "tjy-017",
       "q": "What is the classic episode style?",
       "choices": [
         "Slow drama",
@@ -201,7 +190,7 @@
       "correct": 1
     },
     {
-      "id": "tjy-019",
+      "id": "tjy-018",
       "q": "What studio made Tom and Jerry?",
       "choices": [
         "Warner Bros.",
@@ -212,7 +201,7 @@
       "correct": 2
     },
     {
-      "id": "tjy-020",
+      "id": "tjy-019",
       "q": "What is the name of the famous chase music style?",
       "choices": [
         "Opera only",
@@ -223,7 +212,7 @@
       "correct": 3
     },
     {
-      "id": "tjy-021",
+      "id": "tjy-020",
       "q": "What is the name of the swimming pool / beach chaos episode style?",
       "choices": [
         "Summer gags",
@@ -234,7 +223,7 @@
       "correct": 0
     },
     {
-      "id": "tjy-022",
+      "id": "tjy-021",
       "q": "What is Tom's species?",
       "choices": [
         "A dog",
@@ -245,7 +234,7 @@
       "correct": 1
     },
     {
-      "id": "tjy-023",
+      "id": "tjy-022",
       "q": "What is Jerry's species?",
       "choices": [
         "A hamster",
@@ -256,7 +245,7 @@
       "correct": 2
     },
     {
-      "id": "tjy-024",
+      "id": "tjy-023",
       "q": "What is the name of the famous dog who gets involved?",
       "choices": [
         "Pluto",
@@ -267,7 +256,7 @@
       "correct": 3
     },
     {
-      "id": "tjy-025",
+      "id": "tjy-024",
       "q": "What is the name of Tom's singing / piano mishaps style?",
       "choices": [
         "Music mishaps",
@@ -278,7 +267,7 @@
       "correct": 0
     },
     {
-      "id": "tjy-026",
+      "id": "tjy-025",
       "q": "What is the name of the famous cartoon short style?",
       "choices": [
         "Full movies only",
@@ -289,7 +278,7 @@
       "correct": 1
     },
     {
-      "id": "tjy-027",
+      "id": "tjy-026",
       "q": "What is the name of the chase with a mouse hole?",
       "choices": [
         "The race track",
@@ -300,7 +289,7 @@
       "correct": 2
     },
     {
-      "id": "tjy-028",
+      "id": "tjy-027",
       "q": "What is the name of the ice skating / holiday episode style?",
       "choices": [
         "Halloween only",
@@ -311,7 +300,7 @@
       "correct": 3
     },
     {
-      "id": "tjy-029",
+      "id": "tjy-028",
       "q": "What is the name of the bulldog's son who is small?",
       "choices": [
         "Tyke",
@@ -322,7 +311,7 @@
       "correct": 0
     },
     {
-      "id": "tjy-030",
+      "id": "tjy-029",
       "q": "What is the name of the famous vacuum / gadget gags?",
       "choices": [
         "Space lasers",
@@ -333,7 +322,7 @@
       "correct": 1
     },
     {
-      "id": "tjy-031",
+      "id": "tjy-030",
       "q": "What is the name of the Tom and Jerry style of humor?",
       "choices": [
         "Horror",
@@ -344,7 +333,7 @@
       "correct": 2
     },
     {
-      "id": "tjy-032",
+      "id": "tjy-031",
       "q": "What is the name of the movie / feature sometimes?",
       "choices": [
         "The Chase",
@@ -355,7 +344,7 @@
       "correct": 3
     },
     {
-      "id": "tjy-033",
+      "id": "tjy-032",
       "q": "What is the name of the series set in a city hotel / movie?",
       "choices": [
         "Tom and Jerry (2021)",
@@ -366,7 +355,7 @@
       "correct": 0
     },
     {
-      "id": "tjy-034",
+      "id": "tjy-033",
       "q": "What is the name of the classic catchphrase-less style?",
       "choices": [
         "Lots of dialogue",
@@ -377,7 +366,7 @@
       "correct": 1
     },
     {
-      "id": "tjy-035",
+      "id": "tjy-034",
       "q": "What is the name of the mouse who wins most chases?",
       "choices": [
         "Spike",
@@ -388,7 +377,7 @@
       "correct": 2
     },
     {
-      "id": "tjy-036",
+      "id": "tjy-035",
       "q": "What is the name of the cat who never gives up?",
       "choices": [
         "Nibbles",
@@ -399,7 +388,7 @@
       "correct": 3
     },
     {
-      "id": "tjy-037",
+      "id": "tjy-036",
       "q": "What is the name of the famous piano / falling chandelier gags?",
       "choices": [
         "Household destruction gags",
@@ -410,7 +399,7 @@
       "correct": 0
     },
     {
-      "id": "tjy-038",
+      "id": "tjy-037",
       "q": "What is the name of the occasional cat gang?",
       "choices": [
         "The dog pack",
@@ -421,18 +410,7 @@
       "correct": 1
     },
     {
-      "id": "tjy-039",
-      "q": "What is the name of the TV show history vibe?",
-      "choices": [
-        "1920s silent",
-        "2000s anime",
-        "Classic cartoon shorts from the mid-1900s",
-        "2020s only"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "tjy-040",
+      "id": "tjy-038",
       "q": "What is the name of the famous droopy dog in the same universe?",
       "choices": [
         "Tyke",

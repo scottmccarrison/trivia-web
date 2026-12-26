@@ -18,9 +18,9 @@
       "q": "Who is the main doctor / narrator?",
       "choices": [
         "Turk",
+        "Elliot",
         "J.D. (John Dorian)",
-        "Dr. Cox",
-        "Elliot"
+        "Dr. Cox"
       ],
       "correct": 1
     },
@@ -28,10 +28,10 @@
       "id": "scr-003",
       "q": "Who is J.D.'s surgeon best friend?",
       "choices": [
+        "Todd",
         "Cox",
-        "Kelso",
         "Chris Turk",
-        "Todd"
+        "Kelso"
       ],
       "correct": 2
     },
@@ -62,9 +62,9 @@
       "q": "Who is the gruff attending doctor?",
       "choices": [
         "Kelso",
+        "The Janitor",
         "Dr. Perry Cox",
-        "Ted",
-        "The Janitor"
+        "Ted"
       ],
       "correct": 1
     },
@@ -72,10 +72,10 @@
       "id": "scr-007",
       "q": "Who is the hospital chief / bald boss?",
       "choices": [
+        "Turk",
         "Cox",
-        "J.D.",
         "Dr. Bob Kelso",
-        "Turk"
+        "J.D."
       ],
       "correct": 2
     },
@@ -103,177 +103,177 @@
     },
     {
       "id": "scr-010",
-      "q": "What is one theme?",
+      "q": "What is Turk and Carla's relationship arc?",
       "choices": [
-        "War",
-        "Friendship and growing up in medicine",
-        "Space",
-        "Taxes"
+        "They never meet",
+        "They are twins",
+        "They fall in love / marry",
+        "They are rivals"
       ],
       "correct": 1
     },
     {
       "id": "scr-011",
-      "q": "What is Turk and Carla's relationship arc?",
+      "q": "What does Dr. Cox often call J.D.?",
       "choices": [
-        "They never meet",
-        "They are rivals",
-        "They fall in love / marry",
-        "They are twins"
+        "Girl's names / silly nicknames",
+        "Captain",
+        "Chef",
+        "Your Majesty"
       ],
       "correct": 2
     },
     {
       "id": "scr-012",
-      "q": "What is one reason people love Scrubs?",
+      "q": "What is Elliot's career focus?",
       "choices": [
-        "Gore",
-        "Silence",
-        "Horror",
-        "Heart with silly comedy"
+        "Trucking",
+        "Doctor / medicine with confidence growth",
+        "Acting",
+        "Farming"
       ],
       "correct": 3
     },
     {
       "id": "scr-013",
-      "q": "What is Ted's vibe?",
+      "q": "Who is the Todd?",
       "choices": [
-        "Sad lawyer / office jokes",
-        "Surgeon star",
-        "Pilot",
-        "Coach"
+        "A judge",
+        "A janitor",
+        "A pilot",
+        "A bro surgeon with catchphrases"
       ],
       "correct": 0
     },
     {
       "id": "scr-014",
-      "q": "What does Dr. Cox often call J.D.?",
+      "q": "What do the doctors learn?",
       "choices": [
-        "Captain",
-        "Girl's names / silly nicknames",
-        "Chef",
-        "Your Majesty"
+        "To hide",
+        "To cheat",
+        "To quit",
+        "How to care for patients and each other"
       ],
       "correct": 1
     },
     {
       "id": "scr-015",
-      "q": "What is Elliot's career focus?",
+      "q": "What is Sacred Heart?",
       "choices": [
-        "Acting",
-        "Farming",
-        "Doctor / medicine with confidence growth",
-        "Trucking"
+        "The hospital",
+        "A mall",
+        "A school",
+        "A boat"
       ],
       "correct": 2
     },
     {
       "id": "scr-016",
-      "q": "What is one of the show's styles?",
+      "q": "What is J.D. and Turk's friendship known as?",
       "choices": [
-        "Space opera",
-        "War",
-        "Cooking",
-        "Fantasy cutaways / voiceover"
+        "Strangers",
+        "Best friends / bromance",
+        "Rivals",
+        "Enemies"
       ],
       "correct": 3
     },
     {
       "id": "scr-017",
-      "q": "Who is the Todd?",
+      "q": "What kind of show is Scrubs?",
       "choices": [
-        "A bro surgeon with catchphrases",
-        "A janitor",
-        "A judge",
-        "A pilot"
+        "Cooking",
+        "Horror",
+        "Sports",
+        "Medical comedy-drama"
       ],
       "correct": 0
     },
     {
       "id": "scr-018",
-      "q": "What do the doctors learn?",
+      "q": "What is one of Cox's soft sides?",
       "choices": [
-        "To quit",
-        "How to care for patients and each other",
-        "To hide",
-        "To cheat"
+        "He is a robot",
+        "He is a plant",
+        "He is empty",
+        "He cares under the yelling"
       ],
       "correct": 1
     },
     {
       "id": "scr-019",
-      "q": "Would this work for family trivia?",
-      "choices": [
-        "No, too adult",
-        "No, silent",
-        "Yes with setup questions",
-        "No, war"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "scr-020",
-      "q": "What is Sacred Heart?",
-      "choices": [
-        "A mall",
-        "A school",
-        "A boat",
-        "The hospital"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "scr-021",
-      "q": "What is J.D. and Turk's friendship known as?",
-      "choices": [
-        "Best friends / bromance",
-        "Rivals",
-        "Enemies",
-        "Strangers"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "scr-022",
-      "q": "What is one good message?",
-      "choices": [
-        "Be mean",
-        "Kindness matters in hard jobs",
-        "Quit early",
-        "Ignore people"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "scr-023",
-      "q": "What kind of show is Scrubs?",
-      "choices": [
-        "Horror",
-        "Cooking",
-        "Medical comedy-drama",
-        "Sports"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "scr-024",
-      "q": "What is one of Cox's soft sides?",
-      "choices": [
-        "He is empty",
-        "He is a robot",
-        "He is a plant",
-        "He cares under the yelling"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "scr-025",
       "q": "Who is Laverne?",
       "choices": [
         "A nurse with dry humor",
         "A pilot",
         "A judge",
         "A coach"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "scr-020",
+      "q": "What hospital do the characters work at?",
+      "choices": [
+        "City Medical",
+        "Sacred Heart",
+        "Mercy General",
+        "St. Eligius"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "scr-021",
+      "q": "What is J.D.'s last name?",
+      "choices": [
+        "Turk",
+        "Perry",
+        "Reid",
+        "Dorian"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "scr-022",
+      "q": "What is the name of J.D.'s best friend?",
+      "choices": [
+        "Janitor",
+        "Kelso",
+        "Cox",
+        "Turk"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "scr-023",
+      "q": "Who is the chief of medicine at the start?",
+      "choices": [
+        "Bob Kelso",
+        "Perry Cox",
+        "John Dorian",
+        "Chris Turk"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "scr-024",
+      "q": "What is Elliot's job?",
+      "choices": [
+        "A receptionist",
+        "A doctor / intern then attending",
+        "A nurse",
+        "A surgeon only"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "scr-025",
+      "q": "What is the Janitor's role at the hospital?",
+      "choices": [
+        "Hospital janitor",
+        "Chief of medicine",
+        "Surgeon",
+        "Receptionist"
       ],
       "correct": 0
     }

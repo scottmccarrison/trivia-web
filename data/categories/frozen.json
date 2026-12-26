@@ -81,17 +81,6 @@
     },
     {
       "id": "frz-008",
-      "q": "What does Olaf love?",
-      "choices": [
-        "Snowstorms",
-        "Silence",
-        "Math",
-        "Warm hugs / summer"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "frz-009",
       "q": "What power does Elsa have?",
       "choices": [
         "Ice and snow magic",
@@ -102,7 +91,7 @@
       "correct": 0
     },
     {
-      "id": "frz-010",
+      "id": "frz-009",
       "q": "What song is Elsa famous for singing?",
       "choices": [
         "Just Keep Swimming",
@@ -113,7 +102,7 @@
       "correct": 1
     },
     {
-      "id": "frz-011",
+      "id": "frz-010",
       "q": "Who is the villain with a sneaky plan?",
       "choices": [
         "Kristoff",
@@ -124,18 +113,7 @@
       "correct": 2
     },
     {
-      "id": "frz-012",
-      "q": "What does Anna often show?",
-      "choices": [
-        "Greed",
-        "Laziness",
-        "Jealousy of snow",
-        "Loyalty and love for Elsa"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "frz-013",
+      "id": "frz-011",
       "q": "What is the name of the snow monster Elsa creates?",
       "choices": [
         "Marshmallow",
@@ -146,7 +124,7 @@
       "correct": 0
     },
     {
-      "id": "frz-014",
+      "id": "frz-012",
       "q": "What is the main sister theme?",
       "choices": [
         "Car racing",
@@ -157,7 +135,7 @@
       "correct": 1
     },
     {
-      "id": "frz-015",
+      "id": "frz-013",
       "q": "What do the trolls help with?",
       "choices": [
         "Cooking",
@@ -168,7 +146,7 @@
       "correct": 2
     },
     {
-      "id": "frz-016",
+      "id": "frz-014",
       "q": "What does Elsa build out of ice?",
       "choices": [
         "A sandcastle",
@@ -179,7 +157,7 @@
       "correct": 3
     },
     {
-      "id": "frz-017",
+      "id": "frz-015",
       "q": "What season is dangerous in Arendelle's story?",
       "choices": [
         "A magical winter",
@@ -190,7 +168,7 @@
       "correct": 0
     },
     {
-      "id": "frz-018",
+      "id": "frz-016",
       "q": "Who does Anna think she can marry quickly at first?",
       "choices": [
         "Kristoff",
@@ -201,7 +179,7 @@
       "correct": 1
     },
     {
-      "id": "frz-019",
+      "id": "frz-017",
       "q": "What is Kristoff's relationship to Sven?",
       "choices": [
         "Enemy",
@@ -212,7 +190,7 @@
       "correct": 2
     },
     {
-      "id": "frz-020",
+      "id": "frz-018",
       "q": "What does Elsa try to protect people from at first?",
       "choices": [
         "A dragon",
@@ -223,18 +201,7 @@
       "correct": 3
     },
     {
-      "id": "frz-021",
-      "q": "What is one of the film's big messages?",
-      "choices": [
-        "True love can be between sisters",
-        "Money is everything",
-        "Never help others",
-        "Always hide"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "frz-022",
+      "id": "frz-019",
       "q": "What is the name of the second film?",
       "choices": [
         "Frozen Forever",
@@ -245,18 +212,7 @@
       "correct": 1
     },
     {
-      "id": "frz-023",
-      "q": "What does Olaf dream about?",
-      "choices": [
-        "School",
-        "Driving",
-        "Summer",
-        "Taxes"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "frz-024",
+      "id": "frz-020",
       "q": "Where do the sisters grow up?",
       "choices": [
         "Narnia",
@@ -267,7 +223,7 @@
       "correct": 3
     },
     {
-      "id": "frz-025",
+      "id": "frz-021",
       "q": "What kind of adventure is Frozen?",
       "choices": [
         "Fantasy family adventure",
@@ -278,7 +234,7 @@
       "correct": 0
     },
     {
-      "id": "frz-026",
+      "id": "frz-022",
       "q": "What is the name of the enchanted forest in Frozen II?",
       "choices": [
         "The Dark Woods",
@@ -289,7 +245,7 @@
       "correct": 1
     },
     {
-      "id": "frz-027",
+      "id": "frz-023",
       "q": "What spirit does Elsa meet that is a horse?",
       "choices": [
         "A unicorn",
@@ -300,7 +256,7 @@
       "correct": 2
     },
     {
-      "id": "frz-028",
+      "id": "frz-024",
       "q": "What is the name of the kingdom's neighboring group in Frozen II?",
       "choices": [
         "The Arendellians",
@@ -311,7 +267,7 @@
       "correct": 3
     },
     {
-      "id": "frz-029",
+      "id": "frz-025",
       "q": "What lullaby does Anna and Elsa's mom sing?",
       "choices": [
         "All Is Found",
@@ -322,7 +278,7 @@
       "correct": 0
     },
     {
-      "id": "frz-030",
+      "id": "frz-026",
       "q": "What does Olaf wonder about in Frozen II?",
       "choices": [
         "How to race",
@@ -333,7 +289,7 @@
       "correct": 1
     },
     {
-      "id": "frz-031",
+      "id": "frz-027",
       "q": "What is Kristoff trying to do in Frozen II?",
       "choices": [
         "Quit",
@@ -342,105 +298,6 @@
         "Sleep"
       ],
       "correct": 2
-    },
-    {
-      "id": "frz-032",
-      "q": "What is one of Elsa's powers moments?",
-      "choices": [
-        "Fire balls",
-        "Flying only",
-        "Invisibility",
-        "Creating ice magic / snow queen energy"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "frz-033",
-      "q": "What is one of Anna's strengths?",
-      "choices": [
-        "Love and determination",
-        "Silence",
-        "Meanness",
-        "Greed"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "frz-034",
-      "q": "What is one of the best songs from Frozen II?",
-      "choices": [
-        "Smelly Cat",
-        "Into the Unknown",
-        "You're Welcome",
-        "What's up Doc"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "frz-035",
-      "q": "What is one of the trolls' gifts?",
-      "choices": [
-        "Cars",
-        "Boats",
-        "Magic and care",
-        "Cakes"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "frz-036",
-      "q": "What is one of the fun snowman bits?",
-      "choices": [
-        "A snowball fight only",
-        "A sled only",
-        "A ski only",
-        "Olaf's summer dream"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "frz-037",
-      "q": "What is one of the castle vibes?",
-      "choices": [
-        "Arendelle's royal castle",
-        "A tent",
-        "A farm",
-        "A mall"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "frz-038",
-      "q": "What is one of the good messages?",
-      "choices": [
-        "Greed",
-        "Sisterhood and being true",
-        "Fear",
-        "Meanness"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "frz-039",
-      "q": "What is one of the adventure stakes?",
-      "choices": [
-        "Winning a race",
-        "Baking",
-        "Saving Arendelle and nature magic",
-        "Laundry"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "frz-040",
-      "q": "What is one of the best family notes?",
-      "choices": [
-        "Quit early",
-        "Be mean",
-        "Ignore friends",
-        "Love and courage together"
-      ],
-      "correct": 3
     }
   ]
 }

@@ -92,17 +92,6 @@
     },
     {
       "id": "hty-009",
-      "q": "Who is Snotlout?",
-      "choices": [
-        "A cocky Viking teen",
-        "A shark",
-        "A robot",
-        "A plant"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "hty-010",
       "q": "What is Berk like?",
       "choices": [
         "A desert",
@@ -113,7 +102,7 @@
       "correct": 1
     },
     {
-      "id": "hty-011",
+      "id": "hty-010",
       "q": "What does Hiccup make for Toothless?",
       "choices": [
         "A cake",
@@ -124,7 +113,7 @@
       "correct": 2
     },
     {
-      "id": "hty-012",
+      "id": "hty-011",
       "q": "Who is Fishlegs?",
       "choices": [
         "A pilot",
@@ -135,7 +124,7 @@
       "correct": 3
     },
     {
-      "id": "hty-013",
+      "id": "hty-012",
       "q": "What is one of Stoick's big fears?",
       "choices": [
         "Dragons hurting his people (then changes)",
@@ -146,18 +135,7 @@
       "correct": 0
     },
     {
-      "id": "hty-014",
-      "q": "What is the book/film franchise about?",
-      "choices": [
-        "Space",
-        "Taxes",
-        "Traffic",
-        "Vikings and dragons becoming friends"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "hty-015",
+      "id": "hty-013",
       "q": "What is the hero's name in How to Train Your Dragon?",
       "choices": [
         "Stoick",
@@ -168,7 +146,7 @@
       "correct": 2
     },
     {
-      "id": "hty-016",
+      "id": "hty-014",
       "q": "What is the Viking island called?",
       "choices": [
         "Rivendell",
@@ -179,7 +157,7 @@
       "correct": 3
     },
     {
-      "id": "hty-017",
+      "id": "hty-015",
       "q": "Who is the blacksmith / mentor?",
       "choices": [
         "Gobber",
@@ -190,7 +168,7 @@
       "correct": 0
     },
     {
-      "id": "hty-018",
+      "id": "hty-016",
       "q": "Who is the cocky Viking teen rival?",
       "choices": [
         "Fishlegs",
@@ -201,7 +179,7 @@
       "correct": 1
     },
     {
-      "id": "hty-019",
+      "id": "hty-017",
       "q": "Who is the dragon-loving nerd friend?",
       "choices": [
         "Ruffnut",
@@ -212,7 +190,7 @@
       "correct": 2
     },
     {
-      "id": "hty-020",
+      "id": "hty-018",
       "q": "What are the twin Vikings called?",
       "choices": [
         "Bucket and Muck",
@@ -223,7 +201,7 @@
       "correct": 3
     },
     {
-      "id": "hty-021",
+      "id": "hty-019",
       "q": "What is the dragon training arena / school style?",
       "choices": [
         "Dragon Training",
@@ -234,7 +212,7 @@
       "correct": 0
     },
     {
-      "id": "hty-022",
+      "id": "hty-020",
       "q": "What is the name of the giant dragon villain in film 2?",
       "choices": [
         "The Red Death",
@@ -245,7 +223,7 @@
       "correct": 1
     },
     {
-      "id": "hty-023",
+      "id": "hty-021",
       "q": "What is the big nest queen dragon in film 1?",
       "choices": [
         "The Screaming Death",
@@ -256,7 +234,7 @@
       "correct": 2
     },
     {
-      "id": "hty-024",
+      "id": "hty-022",
       "q": "What is the name of the white dragon Toothless likes?",
       "choices": [
         "Cloudjumper",
@@ -267,7 +245,7 @@
       "correct": 3
     },
     {
-      "id": "hty-025",
+      "id": "hty-023",
       "q": "What is the name of the dragon who is a sheep-eating big one?",
       "choices": [
         "Gronckle / Meatlug",
@@ -278,7 +256,7 @@
       "correct": 0
     },
     {
-      "id": "hty-026",
+      "id": "hty-024",
       "q": "What is the name of Astrid's dragon?",
       "choices": [
         "Toothless",
@@ -289,7 +267,7 @@
       "correct": 1
     },
     {
-      "id": "hty-027",
+      "id": "hty-025",
       "q": "What is the name of Snotlout's dragon?",
       "choices": [
         "Stormfly",
@@ -300,7 +278,7 @@
       "correct": 2
     },
     {
-      "id": "hty-028",
+      "id": "hty-026",
       "q": "What is the name of Fishlegs's dragon?",
       "choices": [
         "Stormfly",
@@ -311,7 +289,7 @@
       "correct": 3
     },
     {
-      "id": "hty-029",
+      "id": "hty-027",
       "q": "What is the name of the dragon species that is tiny and cute?",
       "choices": [
         "Terrible Terror",
@@ -322,18 +300,7 @@
       "correct": 0
     },
     {
-      "id": "hty-030",
-      "q": "What is the name of the Viking god / afterlife vibe?",
-      "choices": [
-        "Olympus",
-        "Heaven only",
-        "The Force",
-        "Valhalla / Viking beliefs"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "hty-031",
+      "id": "hty-028",
       "q": "What is the name of the dragon manual / book?",
       "choices": [
         "The Viking Code",
@@ -344,7 +311,7 @@
       "correct": 2
     },
     {
-      "id": "hty-032",
+      "id": "hty-029",
       "q": "What is the name of the flying scene style kids love?",
       "choices": [
         "Walking",
@@ -355,7 +322,7 @@
       "correct": 3
     },
     {
-      "id": "hty-033",
+      "id": "hty-030",
       "q": "What is the name of the film's theme about understanding?",
       "choices": [
         "Understanding over fear",
@@ -366,7 +333,7 @@
       "correct": 0
     },
     {
-      "id": "hty-034",
+      "id": "hty-031",
       "q": "What is the name of the third film?",
       "choices": [
         "How to Train Your Dragon 3",
@@ -377,7 +344,7 @@
       "correct": 1
     },
     {
-      "id": "hty-035",
+      "id": "hty-032",
       "q": "What is the name of the hidden dragon world?",
       "choices": [
         "New Berk",
@@ -388,7 +355,7 @@
       "correct": 2
     },
     {
-      "id": "hty-036",
+      "id": "hty-033",
       "q": "What is the name of the villain who hunts dragons?",
       "choices": [
         "Gobber",
@@ -399,7 +366,7 @@
       "correct": 3
     },
     {
-      "id": "hty-037",
+      "id": "hty-034",
       "q": "What is the name of the villain of film 2?",
       "choices": [
         "Drago Bludvist",
@@ -410,7 +377,7 @@
       "correct": 0
     },
     {
-      "id": "hty-038",
+      "id": "hty-035",
       "q": "What is the name of Hiccup's mom?",
       "choices": [
         "Astrid",
@@ -421,7 +388,7 @@
       "correct": 1
     },
     {
-      "id": "hty-039",
+      "id": "hty-036",
       "q": "What is the name of the dragon riders as a team?",
       "choices": [
         "The Berk Club",
@@ -432,7 +399,7 @@
       "correct": 2
     },
     {
-      "id": "hty-040",
+      "id": "hty-037",
       "q": "What is the name of the sheep / yak farm on Berk?",
       "choices": [
         "The great hall",

@@ -18,168 +18,102 @@
       "q": "What movie has the song Supercalifragilisticexpialidocious?",
       "choices": [
         "Sound of Music",
+        "Encanto",
         "Mary Poppins",
-        "Grease",
-        "Encanto"
+        "Grease"
       ],
       "correct": 1
     },
     {
       "id": "mus-003",
-      "q": "What is the Sound of Music's famous mountain-singing vibe?",
+      "q": "What movie has You're the One That I Want?",
       "choices": [
-        "Summer Nights",
-        "You're the One That I Want",
-        "The hills are alive / Do-Re-Mi",
-        "Part of Your World"
+        "Grease",
+        "Hairspray",
+        "Mamma Mia!",
+        "Chicago"
       ],
       "correct": 2
     },
     {
       "id": "mus-004",
-      "q": "What movie has You're the One That I Want?",
+      "q": "What Disney movie has A Whole New World?",
       "choices": [
-        "Hairspray",
-        "Mamma Mia!",
-        "Chicago",
-        "Grease"
+        "Hercules",
+        "Aladdin",
+        "Mulan",
+        "Pocahontas"
       ],
       "correct": 3
     },
     {
       "id": "mus-005",
-      "q": "What is a famous song from The Little Mermaid?",
+      "q": "What movie has Do You Want to Build a Snowman?",
       "choices": [
-        "Part of Your World",
-        "Colors of the Wind",
-        "Reflection",
-        "Go the Distance"
+        "Tangled",
+        "Moana",
+        "Encanto",
+        "Frozen"
       ],
       "correct": 0
     },
     {
       "id": "mus-006",
-      "q": "What Disney movie has A Whole New World?",
+      "q": "What movie has Be Our Guest?",
       "choices": [
-        "Mulan",
+        "Cinderella",
+        "Little Mermaid",
         "Aladdin",
-        "Pocahontas",
-        "Hercules"
+        "Beauty and the Beast"
       ],
       "correct": 1
     },
     {
       "id": "mus-007",
-      "q": "What movie has Do You Want to Build a Snowman?",
+      "q": "What musical features the Hamilton stage story?",
       "choices": [
-        "Moana",
-        "Tangled",
-        "Frozen",
-        "Encanto"
+        "Hamilton",
+        "Wicked",
+        "Les Mis\u00e9rables",
+        "Phantom"
       ],
       "correct": 2
     },
     {
       "id": "mus-008",
-      "q": "What is a famous song from Moana?",
+      "q": "What movie has the song Do-Re-Mi?",
       "choices": [
-        "Let It Go",
-        "Reflection",
-        "Go the Distance",
-        "How Far I'll Go / You're Welcome"
+        "Annie (2014)",
+        "The Sound of Music",
+        "Annie",
+        "Matilda"
       ],
       "correct": 3
     },
     {
       "id": "mus-009",
-      "q": "What movie has Be Our Guest?",
+      "q": "What movie has Hakuna Matata?",
       "choices": [
-        "Beauty and the Beast",
-        "Aladdin",
-        "Cinderella",
-        "Little Mermaid"
+        "Tarzan",
+        "Madagascar",
+        "Hercules",
+        "The Lion King"
       ],
       "correct": 0
     },
     {
       "id": "mus-010",
-      "q": "What musical features the Hamilton stage story?",
+      "q": "What movie has We Don't Talk About Bruno?",
       "choices": [
-        "Wicked",
-        "Hamilton",
-        "Les Misérables",
-        "Phantom"
+        "Moana",
+        "Frozen II",
+        "Coco",
+        "Encanto"
       ],
       "correct": 1
     },
     {
       "id": "mus-011",
-      "q": "What is a famous Wicked song?",
-      "choices": [
-        "Let It Go",
-        "Supercaliffragilistic",
-        "Defying Gravity",
-        "Summer Nights"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "mus-012",
-      "q": "What movie has the song Do-Re-Mi?",
-      "choices": [
-        "Annie",
-        "Matilda",
-        "Annie (2014)",
-        "The Sound of Music"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "mus-013",
-      "q": "What movie has Hakuna Matata?",
-      "choices": [
-        "The Lion King",
-        "Madagascar",
-        "Tarzan",
-        "Hercules"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "mus-014",
-      "q": "What is a famous Les Misérables song?",
-      "choices": [
-        "Defying Gravity",
-        "I Dreamed a Dream",
-        "Part of Your World",
-        "You're Welcome"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "mus-015",
-      "q": "What movie has We Don't Talk About Bruno?",
-      "choices": [
-        "Coco",
-        "Moana",
-        "Encanto",
-        "Frozen II"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "mus-016",
-      "q": "What is a famous Grease song?",
-      "choices": [
-        "Let It Go",
-        "A Whole New World",
-        "Reflection",
-        "Summer Nights"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "mus-017",
       "q": "What musical is about a nanny in London?",
       "choices": [
         "Mary Poppins",
@@ -187,93 +121,159 @@
         "Cabaret",
         "Rent"
       ],
+      "correct": 2
+    },
+    {
+      "id": "mus-012",
+      "q": "What movie has Go the Distance?",
+      "choices": [
+        "Pocahontas",
+        "Hercules",
+        "Mulan",
+        "Tarzan"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mus-013",
+      "q": "What movie has Colors of the Wind?",
+      "choices": [
+        "Brave",
+        "Mulan",
+        "Moana",
+        "Pocahontas"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mus-014",
+      "q": "What movie musical family story has Mamma Mia ABBA songs?",
+      "choices": [
+        "Chicago",
+        "Hairspray",
+        "Grease",
+        "Mamma Mia!"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mus-015",
+      "q": "What is the name of the fairy tale princess who talks to animals and sings \"I Won't Say I'm in Love\"?",
+      "choices": [
+        "Megara / Meg in Hercules",
+        "Ariel",
+        "Belle",
+        "Jasmine"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mus-016",
+      "q": "Who sings \"Let It Go\"?",
+      "choices": [
+        "Moana",
+        "Elsa",
+        "Anna",
+        "Rapunzel"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mus-017",
+      "q": "What is the name of the candy man in Willy Wonka?",
+      "choices": [
+        "Grandpa Joe",
+        "Charlie",
+        "Augustus",
+        "Willy Wonka"
+      ],
       "correct": 0
     },
     {
       "id": "mus-018",
-      "q": "What is a classic animated musical habit?",
+      "q": "What is the name of the nanny with a magic umbrella?",
       "choices": [
-        "Silence",
-        "Big songs that move the story",
-        "Only dialogue",
-        "Only action"
+        "Annie",
+        "Eliza",
+        "Maria",
+        "Mary Poppins"
       ],
       "correct": 1
     },
     {
       "id": "mus-019",
-      "q": "What movie has Go the Distance?",
+      "q": "Who sings \"Supercalifragilisticexpialidocious\"?",
       "choices": [
-        "Mulan",
-        "Tarzan",
-        "Hercules",
-        "Pocahontas"
+        "Mary Poppins and Bert",
+        "Annie and Daddy Warbucks",
+        "Elsa and Anna",
+        "Belle and Beast"
       ],
       "correct": 2
     },
     {
       "id": "mus-020",
-      "q": "What movie has Colors of the Wind?",
+      "q": "What is the name of the orphan who sings \"Tomorrow\"?",
       "choices": [
-        "Mulan",
-        "Brave",
-        "Moana",
-        "Pocahontas"
+        "Dorothy",
+        "Annie",
+        "Matilda",
+        "Pippi"
       ],
       "correct": 3
     },
     {
       "id": "mus-021",
-      "q": "What is a famous Annie song?",
+      "q": "What is the name of the high school in High School Musical?",
       "choices": [
-        "Tomorrow",
-        "Let It Go",
-        "Defying Gravity",
-        "Summer Nights"
+        "North High",
+        "West High",
+        "Central High",
+        "East High"
       ],
       "correct": 0
     },
     {
       "id": "mus-022",
-      "q": "What movie musical family story has Mamma Mia ABBA songs?",
+      "q": "What is the name of the Greek hero in the Disney musical Hercules?",
       "choices": [
-        "Grease",
-        "Mamma Mia!",
-        "Chicago",
-        "Hairspray"
+        "Perseus",
+        "Achilles",
+        "Zeus",
+        "Hercules"
       ],
       "correct": 1
     },
     {
       "id": "mus-023",
-      "q": "Would this work for family trivia?",
+      "q": "What show is about cats singing on a stage?",
       "choices": [
-        "No",
-        "Only adults",
-        "Yes, many know these songs",
-        "Only silence"
+        "Cats",
+        "Dogs",
+        "Mice",
+        "Bats"
       ],
       "correct": 2
     },
     {
       "id": "mus-024",
-      "q": "What is a great musical trivia angle?",
+      "q": "What is the name of the opera-style musical about a phantom?",
       "choices": [
-        "Only scores",
-        "Only lyrics",
-        "Only dances",
-        "Name the movie from the song"
+        "The Music Man",
+        "The Phantom of the Opera",
+        "The Ghost",
+        "The Mask"
       ],
       "correct": 3
     },
     {
       "id": "mus-025",
-      "q": "What is one of the best reasons this lane is fun?",
+      "q": "What is the name of the Disney movie with \"A Whole New World\"?",
       "choices": [
-        "Music crosses ages",
-        "Gore",
-        "Silence",
-        "Taxes"
+        "Aladdin",
+        "Frozen",
+        "Moana",
+        "Tangled"
       ],
       "correct": 0
     }

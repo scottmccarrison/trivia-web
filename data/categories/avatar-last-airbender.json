@@ -147,17 +147,6 @@
     },
     {
       "id": "atg-014",
-      "q": "What is one big theme?",
-      "choices": [
-        "Taxes",
-        "Traffic",
-        "Cooking",
-        "Responsibility and friendship"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "atg-015",
       "q": "What is the Dai Li?",
       "choices": [
         "A tea shop",
@@ -168,7 +157,7 @@
       "correct": 2
     },
     {
-      "id": "atg-016",
+      "id": "atg-015",
       "q": "Where do the Water Tribes live?",
       "choices": [
         "Moon",
@@ -179,7 +168,7 @@
       "correct": 3
     },
     {
-      "id": "atg-017",
+      "id": "atg-016",
       "q": "What is Sozin's Comet?",
       "choices": [
         "A comet that boosts firebending",
@@ -190,7 +179,7 @@
       "correct": 0
     },
     {
-      "id": "atg-018",
+      "id": "atg-017",
       "q": "What is Aang's animal companion for flying?",
       "choices": [
         "Naga",
@@ -201,7 +190,7 @@
       "correct": 1
     },
     {
-      "id": "atg-019",
+      "id": "atg-018",
       "q": "What is Ba Sing Se?",
       "choices": [
         "A rocket",
@@ -212,7 +201,7 @@
       "correct": 2
     },
     {
-      "id": "atg-020",
+      "id": "atg-019",
       "q": "What does Sokka often use in fights?",
       "choices": [
         "A frying pan",
@@ -223,7 +212,7 @@
       "correct": 3
     },
     {
-      "id": "atg-021",
+      "id": "atg-020",
       "q": "What is Iroh's favorite thing often?",
       "choices": [
         "Tea",
@@ -234,7 +223,7 @@
       "correct": 0
     },
     {
-      "id": "atg-022",
+      "id": "atg-021",
       "q": "What must Aang master?",
       "choices": [
         "Only fire",
@@ -245,7 +234,7 @@
       "correct": 1
     },
     {
-      "id": "atg-023",
+      "id": "atg-022",
       "q": "Why do kids love Avatar?",
       "choices": [
         "Adult themes",
@@ -256,7 +245,7 @@
       "correct": 2
     },
     {
-      "id": "atg-024",
+      "id": "atg-023",
       "q": "What is Aang's animal guide / flying bison?",
       "choices": [
         "Falkor",
@@ -267,7 +256,7 @@
       "correct": 3
     },
     {
-      "id": "atg-025",
+      "id": "atg-024",
       "q": "Who is the wise uncle?",
       "choices": [
         "Iroh",
@@ -278,7 +267,7 @@
       "correct": 0
     },
     {
-      "id": "atg-026",
+      "id": "atg-025",
       "q": "What is the name of the last Airbender?",
       "choices": [
         "Zuko",
@@ -289,7 +278,7 @@
       "correct": 1
     },
     {
-      "id": "atg-027",
+      "id": "atg-026",
       "q": "What are the four nations?",
       "choices": [
         "North, South, East, West",
@@ -300,7 +289,7 @@
       "correct": 2
     },
     {
-      "id": "atg-028",
+      "id": "atg-027",
       "q": "What element does Aang bend?",
       "choices": [
         "Earth",
@@ -311,7 +300,7 @@
       "correct": 3
     },
     {
-      "id": "atg-029",
+      "id": "atg-028",
       "q": "What element does Katara bend?",
       "choices": [
         "Water",
@@ -322,7 +311,7 @@
       "correct": 0
     },
     {
-      "id": "atg-030",
+      "id": "atg-029",
       "q": "What element does Toph bend?",
       "choices": [
         "Water",
@@ -333,7 +322,7 @@
       "correct": 1
     },
     {
-      "id": "atg-031",
+      "id": "atg-030",
       "q": "What element does Zuko bend?",
       "choices": [
         "Water",
@@ -344,7 +333,7 @@
       "correct": 2
     },
     {
-      "id": "atg-032",
+      "id": "atg-031",
       "q": "What is the name of the flying bison?",
       "choices": [
         "Oogi",
@@ -355,7 +344,7 @@
       "correct": 3
     },
     {
-      "id": "atg-033",
+      "id": "atg-032",
       "q": "What is the name of Aang's winged lemur?",
       "choices": [
         "Momo",
@@ -366,7 +355,7 @@
       "correct": 0
     },
     {
-      "id": "atg-034",
+      "id": "atg-033",
       "q": "What is the name of the Fire Nation prince who hunts Aang?",
       "choices": [
         "Ozai",
@@ -377,7 +366,7 @@
       "correct": 1
     },
     {
-      "id": "atg-035",
+      "id": "atg-034",
       "q": "What is the name of the water tribe siblings?",
       "choices": [
         "Aang and Gyatso",
@@ -388,7 +377,7 @@
       "correct": 2
     },
     {
-      "id": "atg-036",
+      "id": "atg-035",
       "q": "What is the name of the show's big bad Fire Lord?",
       "choices": [
         "Bumi",
@@ -399,7 +388,7 @@
       "correct": 3
     },
     {
-      "id": "atg-037",
+      "id": "atg-036",
       "q": "What is the name of the spirit world creature / koi fish?",
       "choices": [
         "The Moon and Ocean spirits / Tui and La",
@@ -410,7 +399,7 @@
       "correct": 0
     },
     {
-      "id": "atg-038",
+      "id": "atg-037",
       "q": "What is the name of the library owl spirit?",
       "choices": [
         "Koh",
@@ -421,7 +410,7 @@
       "correct": 1
     },
     {
-      "id": "atg-039",
+      "id": "atg-038",
       "q": "What is the name of Aang's past-life avatar mentor?",
       "choices": [
         "Avatar Kuruk",
@@ -432,7 +421,7 @@
       "correct": 2
     },
     {
-      "id": "atg-040",
+      "id": "atg-039",
       "q": "What is the name of the earth kingdom city with walls?",
       "choices": [
         "Kyoshi Island",

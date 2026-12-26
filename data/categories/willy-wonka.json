@@ -279,17 +279,6 @@
     },
     {
       "id": "won-026",
-      "q": "What is the name of the golden goose / egg room vibe?",
-      "choices": [
-        "The TV room",
-        "The nut room",
-        "The inventing room",
-        "The Chocolate Room / golden goose eggs"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "won-027",
       "q": "What is the name of the squirrel room?",
       "choices": [
         "The Forest Room",
@@ -300,7 +289,7 @@
       "correct": 2
     },
     {
-      "id": "won-028",
+      "id": "won-027",
       "q": "What happens to Veruca in the nut room?",
       "choices": [
         "She becomes a squirrel",
@@ -311,7 +300,7 @@
       "correct": 3
     },
     {
-      "id": "won-029",
+      "id": "won-028",
       "q": "What is the name of the famous chocolate bar Charlie finds?",
       "choices": [
         "A Wonka bar",
@@ -322,7 +311,7 @@
       "correct": 0
     },
     {
-      "id": "won-030",
+      "id": "won-029",
       "q": "What is the name of Charlie's grandparents who share a bed?",
       "choices": [
         "Only Grandpa George",
@@ -333,7 +322,7 @@
       "correct": 1
     },
     {
-      "id": "won-031",
+      "id": "won-030",
       "q": "What is the name of the city where the factory is?",
       "choices": [
         "New York",
@@ -344,7 +333,7 @@
       "correct": 2
     },
     {
-      "id": "won-032",
+      "id": "won-031",
       "q": "What is the name of the 1971 movie Wonka actor who is iconic?",
       "choices": [
         "Willy Wonka actor 3",
@@ -355,7 +344,7 @@
       "correct": 3
     },
     {
-      "id": "won-033",
+      "id": "won-032",
       "q": "What is the name of the 2023 movie about young Wonka?",
       "choices": [
         "Wonka",
@@ -366,7 +355,7 @@
       "correct": 0
     },
     {
-      "id": "won-034",
+      "id": "won-033",
       "q": "Who plays young Wonka in the 2023 film?",
       "choices": [
         "Gene Wilder",
@@ -377,7 +366,7 @@
       "correct": 1
     },
     {
-      "id": "won-035",
+      "id": "won-034",
       "q": "What is the name of the TV / media machine room?",
       "choices": [
         "The Nut Room",
@@ -388,7 +377,7 @@
       "correct": 2
     },
     {
-      "id": "won-036",
+      "id": "won-035",
       "q": "What is the name of the chewing gum meal invention?",
       "choices": [
         "Magic gum",
@@ -399,7 +388,7 @@
       "correct": 3
     },
     {
-      "id": "won-037",
+      "id": "won-036",
       "q": "What is the name of the famous chocolate river?",
       "choices": [
         "The Chocolate River",
@@ -410,7 +399,7 @@
       "correct": 0
     },
     {
-      "id": "won-038",
+      "id": "won-037",
       "q": "What is the name of the boat on the chocolate river?",
       "choices": [
         "The chocolate train",
@@ -421,7 +410,7 @@
       "correct": 1
     },
     {
-      "id": "won-039",
+      "id": "won-038",
       "q": "What is the name of the bad kid who is a big TV fan?",
       "choices": [
         "Veruca Salt",
@@ -432,7 +421,7 @@
       "correct": 2
     },
     {
-      "id": "won-040",
+      "id": "won-039",
       "q": "What is the name of the bad kid who chews gum constantly?",
       "choices": [
         "Mike Teavee",

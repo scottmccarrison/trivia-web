@@ -136,17 +136,6 @@
     },
     {
       "id": "pjo-013",
-      "q": "What is Annabeth's fatal flaw often discussed?",
-      "choices": [
-        "Hubris / fatal pride",
-        "Loyalty only",
-        "Greed",
-        "Fear of water"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pjo-014",
       "q": "What Roman name for the demigod camp appears later in the series?",
       "choices": [
         "Camp Mars",
@@ -157,7 +146,7 @@
       "correct": 1
     },
     {
-      "id": "pjo-015",
+      "id": "pjo-014",
       "q": "Who is Percy's mom?",
       "choices": [
         "Annabeth Jackson",
@@ -168,7 +157,7 @@
       "correct": 2
     },
     {
-      "id": "pjo-016",
+      "id": "pjo-015",
       "q": "What kind of school does Percy often get kicked out of before camp?",
       "choices": [
         "A music school",
@@ -179,7 +168,7 @@
       "correct": 3
     },
     {
-      "id": "pjo-017",
+      "id": "pjo-016",
       "q": "What mythical creature is half man, half horse?",
       "choices": [
         "Centaur",
@@ -190,7 +179,7 @@
       "correct": 0
     },
     {
-      "id": "pjo-018",
+      "id": "pjo-017",
       "q": "What god is known as the god of war and is often an antagonist?",
       "choices": [
         "Hermes",
@@ -201,7 +190,7 @@
       "correct": 1
     },
     {
-      "id": "pjo-019",
+      "id": "pjo-018",
       "q": "What do demigods call mortal humans who do not know about the gods?",
       "choices": [
         "Mist walkers",
@@ -212,7 +201,7 @@
       "correct": 2
     },
     {
-      "id": "pjo-020",
+      "id": "pjo-019",
       "q": "What is the magical veil that hides monsters from mortals called?",
       "choices": [
         "The Fog of Zeus",
@@ -223,7 +212,7 @@
       "correct": 3
     },
     {
-      "id": "pjo-021",
+      "id": "pjo-020",
       "q": "Who is the activities director at Camp Half-Blood who is a centaur?",
       "choices": [
         "Chiron",
@@ -234,7 +223,7 @@
       "correct": 0
     },
     {
-      "id": "pjo-022",
+      "id": "pjo-021",
       "q": "What is the name of the Oracle at Camp Half-Blood who speaks prophecies?",
       "choices": [
         "The Sphinx only",
@@ -245,7 +234,7 @@
       "correct": 1
     },
     {
-      "id": "pjo-023",
+      "id": "pjo-022",
       "q": "What element does Percy often control when he is upset?",
       "choices": [
         "Fire",
@@ -256,7 +245,7 @@
       "correct": 2
     },
     {
-      "id": "pjo-024",
+      "id": "pjo-023",
       "q": "What is the name of the titan who is a major villain in the series?",
       "choices": [
         "Typhon",
@@ -267,7 +256,7 @@
       "correct": 3
     },
     {
-      "id": "pjo-025",
+      "id": "pjo-024",
       "q": "What do campers wear as shirts that show their cabin god?",
       "choices": [
         "Camp Half-Blood orange T-shirts",
@@ -278,7 +267,7 @@
       "correct": 0
     },
     {
-      "id": "pjo-026",
+      "id": "pjo-025",
       "q": "How many main books are in the original Percy Jackson & The Olympians series?",
       "choices": [
         "3",
@@ -289,7 +278,7 @@
       "correct": 1
     },
     {
-      "id": "pjo-027",
+      "id": "pjo-026",
       "q": "What is the first book's title?",
       "choices": [
         "The Sea of Monsters",
@@ -300,7 +289,7 @@
       "correct": 2
     },
     {
-      "id": "pjo-028",
+      "id": "pjo-027",
       "q": "Which god is the king of the gods?",
       "choices": [
         "Poseidon",
@@ -311,7 +300,7 @@
       "correct": 3
     },
     {
-      "id": "pjo-029",
+      "id": "pjo-028",
       "q": "What is a demigod?",
       "choices": [
         "A half-human, half-god",
@@ -322,7 +311,7 @@
       "correct": 0
     },
     {
-      "id": "pjo-030",
+      "id": "pjo-029",
       "q": "What animal is Athena often associated with?",
       "choices": [
         "Eagle",
@@ -333,7 +322,7 @@
       "correct": 1
     },
     {
-      "id": "pjo-031",
+      "id": "pjo-030",
       "q": "What book follows The Last Olympian's era with Roman heroes?",
       "choices": [
         "Wings of Fire",
@@ -344,7 +333,7 @@
       "correct": 2
     },
     {
-      "id": "pjo-032",
+      "id": "pjo-031",
       "q": "Who is the Roman camp leader type in later books?",
       "choices": [
         "Only Grover",
@@ -355,145 +344,13 @@
       "correct": 3
     },
     {
-      "id": "pjo-033",
+      "id": "pjo-032",
       "q": "What is a drakon / monster type Percy faces?",
       "choices": [
         "A huge serpent-like monster",
         "A puppy",
         "A carrot",
         "A sock"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pjo-034",
-      "q": "What is one of Percy's hero qualities?",
-      "choices": [
-        "Greed",
-        "Loyalty to friends",
-        "Fear",
-        "Meanness"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "pjo-035",
-      "q": "What is one of the Oracle's roles?",
-      "choices": [
-        "Cook",
-        "Race",
-        "Give prophecies",
-        "Sleep"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "pjo-036",
-      "q": "What is one of the best monster ideas?",
-      "choices": [
-        "Only cats",
-        "Only flowers",
-        "Only cakes",
-        "Myth creatures in modern places"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "pjo-037",
-      "q": "What is one of the fun modern-myth bits?",
-      "choices": [
-        "Gods in modern America",
-        "Only castles",
-        "Only space",
-        "Only farms"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pjo-038",
-      "q": "What is one of Annabeth's strengths?",
-      "choices": [
-        "Silence",
-        "Strategy and architecture smarts",
-        "Greed",
-        "Fear"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "pjo-039",
-      "q": "What is one of the best friendship notes?",
-      "choices": [
-        "Only rivals",
-        "Only strangers",
-        "Grover, Annabeth, and Percy as a team",
-        "Only enemies"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "pjo-040",
-      "q": "What is one of the Hades underworld vibes?",
-      "choices": [
-        "A beach",
-        "A mall",
-        "A farm",
-        "Dark realm with souls"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "pjo-041",
-      "q": "What is one of the camp games?",
-      "choices": [
-        "Capture the flag",
-        "Chess only",
-        "Golf only",
-        "Tennis only"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pjo-042",
-      "q": "What is one of the best messages?",
-      "choices": [
-        "Quit early",
-        "Bravery and belonging",
-        "Be mean",
-        "Ignore friends"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "pjo-043",
-      "q": "What is one of the book titles?",
-      "choices": [
-        "The Lake of Snacks",
-        "The Hill of Socks",
-        "The Sea of Monsters",
-        "The Field of Shoes"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "pjo-044",
-      "q": "What is one of the best kid takeaways?",
-      "choices": [
-        "Be mean",
-        "Quit",
-        "Hide",
-        "Heroes can be imperfect and still good"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "pjo-045",
-      "q": "What is one of the cool powers?",
-      "choices": [
-        "Controlling water",
-        "Flying only",
-        "Invisibility only",
-        "Fire only"
       ],
       "correct": 0
     }

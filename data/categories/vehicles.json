@@ -18,9 +18,9 @@
       "q": "What does SUV stand for?",
       "choices": [
         "Super Urban Van",
-        "Sport Utility Vehicle",
         "Standard Utility Vehicle",
-        "Speed Unit Vehicle"
+        "Speed Unit Vehicle",
+        "Sport Utility Vehicle"
       ],
       "correct": 1
     },
@@ -28,21 +28,21 @@
       "id": "veh-003",
       "q": "Which fuel do most diesel engines use?",
       "choices": [
-        "Gasoline only",
         "Electricity only",
+        "Jet fuel only",
         "Diesel fuel",
-        "Jet fuel only"
+        "Gasoline only"
       ],
       "correct": 2
     },
     {
       "id": "veh-004",
-      "q": "What is the purpose of a car’s transmission?",
+      "q": "What is the purpose of a car\u2019s transmission?",
       "choices": [
-        "Paint the body",
-        "Play music",
         "Charge the phone",
-        "Transfer engine power to the wheels at different speeds"
+        "Transfer engine power to the wheels at different speeds",
+        "Paint the body",
+        "Play music"
       ],
       "correct": 3
     },
@@ -62,9 +62,9 @@
       "q": "What does EV stand for?",
       "choices": [
         "Engine Valve",
-        "Electric Vehicle",
         "Extra Volume",
-        "Exhaust Vent"
+        "Exhaust Vent",
+        "Electric Vehicle"
       ],
       "correct": 1
     },
@@ -72,10 +72,10 @@
       "id": "veh-007",
       "q": "Which company is known for the Model T?",
       "choices": [
-        "Toyota",
         "BMW",
+        "Honda",
         "Ford",
-        "Honda"
+        "Toyota"
       ],
       "correct": 2
     },
@@ -83,10 +83,10 @@
       "id": "veh-008",
       "q": "What is a hybrid car?",
       "choices": [
-        "A two-wheeler only",
-        "A boat",
         "A train",
-        "A vehicle using both an engine and electric motors"
+        "A vehicle using both an engine and electric motors",
+        "A two-wheeler only",
+        "A boat"
       ],
       "correct": 3
     },
@@ -106,9 +106,9 @@
       "q": "Which vehicle travels on rails and is pulled by a locomotive?",
       "choices": [
         "Bus",
-        "Train",
         "Tram only",
-        "Ferry"
+        "Ferry",
+        "Train"
       ],
       "correct": 1
     },
@@ -116,10 +116,10 @@
       "id": "veh-011",
       "q": "What is the main job of a tire?",
       "choices": [
-        "Generate electricity",
         "Store fuel",
+        "Cool the cabin",
         "Provide traction and support the vehicle",
-        "Cool the cabin"
+        "Generate electricity"
       ],
       "correct": 2
     },
@@ -127,10 +127,10 @@
       "id": "veh-012",
       "q": "What does 4x4 or four-wheel drive mean?",
       "choices": [
-        "Four seats only",
-        "Four doors only",
         "Four batteries",
-        "Power can go to all four wheels"
+        "Power can go to all four wheels",
+        "Four seats only",
+        "Four doors only"
       ],
       "correct": 3
     },
@@ -147,133 +147,133 @@
     },
     {
       "id": "veh-014",
-      "q": "What is the function of a radiator?",
+      "q": "What does horsepower measure?",
       "choices": [
-        "Heat the seats",
-        "Help cool the engine",
-        "Play radio",
-        "Steer the car"
+        "Fuel tank size",
+        "Cabin length",
+        "Tire pressure",
+        "Engine power output"
       ],
       "correct": 1
     },
     {
       "id": "veh-015",
-      "q": "What does horsepower measure?",
+      "q": "Which vehicle is typically used to fight fires?",
       "choices": [
-        "Fuel tank size",
-        "Cabin length",
-        "Engine power output",
-        "Tire pressure"
+        "Convertible",
+        "Scooter",
+        "Fire truck / fire engine",
+        "Ice cream van"
       ],
       "correct": 2
     },
     {
       "id": "veh-016",
-      "q": "Which vehicle is typically used to fight fires?",
+      "q": "What is a convertible car?",
       "choices": [
-        "Ice cream van",
-        "Convertible",
-        "Scooter",
-        "Fire truck / fire engine"
+        "A train car",
+        "A car with a retractable roof",
+        "A car with four trailers",
+        "A boat car"
       ],
       "correct": 3
     },
     {
       "id": "veh-017",
-      "q": "What is a convertible car?",
+      "q": "What does ABS stand for in cars?",
       "choices": [
-        "A car with a retractable roof",
-        "A car with four trailers",
-        "A boat car",
-        "A train car"
+        "Anti-lock Braking System",
+        "Automatic Battery System",
+        "Air Bag Sensor",
+        "All-Body Shield"
       ],
       "correct": 0
     },
     {
       "id": "veh-018",
-      "q": "What does ABS stand for in cars?",
+      "q": "Which two-wheeler is human-powered with pedals?",
       "choices": [
-        "Automatic Battery System",
-        "Anti-lock Braking System",
-        "Air Bag Sensor",
-        "All-Body Shield"
+        "Motorcycle",
+        "Scooter (motor)",
+        "Moped",
+        "Bicycle"
       ],
       "correct": 1
     },
     {
       "id": "veh-019",
-      "q": "Which two-wheeler is human-powered with pedals?",
+      "q": "What is the name of the large ship used for cargo across oceans?",
       "choices": [
-        "Motorcycle",
-        "Scooter (motor)",
-        "Bicycle",
-        "Moped"
+        "Speedboat only",
+        "Gondola",
+        "Cargo ship / container ship",
+        "Canoe"
       ],
       "correct": 2
     },
     {
       "id": "veh-020",
-      "q": "What is the name of the large ship used for cargo across oceans?",
+      "q": "What does GPS use to help with navigation?",
       "choices": [
-        "Canoe",
-        "Speedboat only",
-        "Gondola",
-        "Cargo ship / container ship"
+        "Compass only",
+        "Satellite signals",
+        "Paper maps only",
+        "Barometer only"
       ],
       "correct": 3
     },
     {
       "id": "veh-021",
-      "q": "What does GPS use to help with navigation?",
+      "q": "Which part of a plane provides lift?",
       "choices": [
-        "Satellite signals",
-        "Paper maps only",
-        "Barometer only",
-        "Compass only"
+        "Wings",
+        "Landing gear",
+        "Lavatory",
+        "Galley"
       ],
       "correct": 0
     },
     {
       "id": "veh-022",
-      "q": "Which part of a plane provides lift?",
+      "q": "What is a bus lane for?",
       "choices": [
-        "Landing gear",
-        "Wings",
-        "Lavatory",
-        "Galley"
+        "Parking motorcycles",
+        "Bike storage only",
+        "Fuel storage",
+        "Priority route for buses"
       ],
       "correct": 1
     },
     {
       "id": "veh-023",
-      "q": "What is a bus lane for?",
+      "q": "What fuel do most commercial jet aircraft use?",
       "choices": [
-        "Parking motorcycles",
-        "Bike storage only",
-        "Priority route for buses",
-        "Fuel storage"
+        "Coal",
+        "Propane only",
+        "Jet fuel (kerosene-type)",
+        "Diesel only"
       ],
       "correct": 2
     },
     {
       "id": "veh-024",
-      "q": "What fuel do most commercial jet aircraft use?",
+      "q": "What is the top of a car\u2019s cabin where the roof is called?",
       "choices": [
-        "Diesel only",
-        "Coal",
-        "Propane only",
-        "Jet fuel (kerosene-type)"
+        "Grille",
+        "Roof / hardtop or softtop",
+        "Hood only",
+        "Trunk only"
       ],
       "correct": 3
     },
     {
       "id": "veh-025",
-      "q": "What is the top of a car’s cabin where the roof is called?",
+      "q": "How many wheels does a standard sedan have?",
       "choices": [
-        "Roof / hardtop or softtop",
-        "Hood only",
-        "Trunk only",
-        "Grille"
+        "Four",
+        "Two",
+        "Six",
+        "Three"
       ],
       "correct": 0
     }
