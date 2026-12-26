@@ -239,7 +239,11 @@ export function initFunnel(app) {
    */
   function myPicks() {
     const f = app.state.funnel;
-    if (!f || !f.picks) return [];
+    if (!f) return [];
+    // Server sends only this player's picks (`myPicks`). Never read other
+    // players' lists — they are no longer on the wire.
+    if (Array.isArray(f.myPicks)) return f.myPicks.slice();
+    if (!f.picks) return [];
     const list = f.picks[String(app.state.playerId)] || f.picks[app.state.playerId] || [];
     return Array.isArray(list) ? list.slice() : [];
   }
@@ -273,23 +277,23 @@ export function initFunnel(app) {
       const roster = (app.state.roster || []).filter(
         (p) => p && p.connected !== false && !p.isSpectator,
       );
-      const picksFor = (id) => {
-        const picks = f.picks && (f.picks[String(id)] || f.picks[id]);
-        return Array.isArray(picks) ? picks : null;
-      };
-      const isMaxed = (id) => {
-        const picks = picksFor(id);
-        return !!picks && picks.length >= max;
-      };
+      // Others appear only as locked/maxed — never their category lists.
+      const lockedSet = new Set((f.lockedIds || []).map(String));
+      const maxedSet = new Set((f.maxedIds || []).map(String));
+      const isMaxed = (id) => maxedSet.has(String(id));
       for (const p of roster) {
         const dot = document.createElement('span');
         dot.className = 'funnel-dot';
         if (isMaxed(p.id)) dot.classList.add('is-locked');
         if (p.id === app.state.playerId) dot.classList.add('is-you');
-        const n = picksFor(p.id);
-        const detail = n
-          ? `${n.length}/${max} picks${n.length >= max ? ' (done)' : ''}`
-          : 'waiting';
+        const me = p.id === app.state.playerId;
+        const detail = me
+          ? `${mine.length}/${max} picks${mine.length >= max ? ' (done)' : ''}`
+          : isMaxed(p.id)
+            ? 'done'
+            : lockedSet.has(String(p.id))
+              ? 'picked'
+              : 'waiting';
         dot.title = `${p.name} · ${detail}`;
         progressEl.appendChild(dot);
       }
@@ -514,10 +518,7 @@ export function initFunnel(app) {
         typeof f.canAdvance === 'boolean'
           ? f.canAdvance
           : connected.length > 0 &&
-            connected.every((p) => {
-              const picks = f.picks && (f.picks[String(p.id)] || f.picks[p.id]);
-              return Array.isArray(picks) && picks.length >= max;
-            });
+            (f.maxedIds || []).length >= connected.length;
       btnContinue.textContent = 'Next';
       btnContinue.disabled = !allMaxed;
       // Same box always — only color/opacity change (no size jump).

@@ -320,7 +320,7 @@ export async function loadCategoryIds(env) {
  * `funnel_state` (funnel), `question`, then `question_result` (reveal only),
  * `scoreboard`, or `game_over`.
  * - player_joined / player_left / player_updated: `{player: PublicPlayer}`
- * - funnel_state: `{round: 1|2|3, maxPicks: number, categoryIds: string[], picks: Object<string,string[]>, counts: Object<string,number>, endsAt: number, done: boolean, winner?: string}`
+ * - funnel_state: `{round: 1|2|3, maxPicks: number, categoryIds: string[], myPicks: string[], counts: Object<string,number>, endsAt: number, done: boolean, winner?: string, lockedIds: string[], maxedIds: string[], lockedCount, maxedCount, waitingFor, connectedCount, canAdvance}` — `myPicks` is viewer-only; others' category lists are never sent
  * - category_selected: `{categoryId, by: 'host'|'vote'}`
  * - game_started: `{categoryId, questionCount: 10}` (shuffle `seed` is server-side only)
  * - question: `{questionId, n, total, q, choices: string[4], endsAt, answeredCount, myChoice: number|null}` (NO correct; myChoice is this player's locked answer 0..3, or null)
