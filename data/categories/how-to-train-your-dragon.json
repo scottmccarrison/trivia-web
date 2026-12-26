@@ -18,9 +18,9 @@
       "q": "What kind of dragon is Toothless?",
       "choices": [
         "A Gronckle",
-        "A Night Fury",
         "A Monstrous Nightmare",
-        "A Nadder"
+        "A Nadder",
+        "A Night Fury"
       ],
       "correct": 1
     },
@@ -28,10 +28,10 @@
       "id": "hty-003",
       "q": "What island / Viking home is this?",
       "choices": [
-        "Arendelle",
         "Neverland",
+        "Motunui",
         "Berk",
-        "Motunui"
+        "Arendelle"
       ],
       "correct": 2
     },
@@ -39,10 +39,10 @@
       "id": "hty-004",
       "q": "Who is Hiccup's dad / chief?",
       "choices": [
-        "Gobber",
-        "Astrid",
         "Snotlout",
-        "Stoick the Vast"
+        "Stoick the Vast",
+        "Gobber",
+        "Astrid"
       ],
       "correct": 3
     },
@@ -59,116 +59,50 @@
     },
     {
       "id": "hty-006",
-      "q": "What is one theme?",
+      "q": "What is Hiccup's dream early on?",
       "choices": [
-        "War",
-        "Understanding over fear / friendship",
-        "Taxes",
-        "Silence"
+        "To sleep",
+        "To farm",
+        "To cook",
+        "To be accepted / find another way"
       ],
       "correct": 1
     },
     {
       "id": "hty-007",
-      "q": "What is Hiccup's dream early on?",
+      "q": "Who is the big black dragon friend?",
       "choices": [
-        "To sleep",
-        "To farm",
-        "To be accepted / find another way",
-        "To cook"
+        "Meatlug",
+        "Hookfang",
+        "Toothless",
+        "Stormfly"
       ],
       "correct": 2
     },
     {
       "id": "hty-008",
-      "q": "Who is the big black dragon friend?",
+      "q": "What is Gobber's role?",
       "choices": [
-        "Stormfly",
-        "Meatlug",
-        "Hookfang",
-        "Toothless"
+        "A judge",
+        "Blacksmith / mentor",
+        "A chef",
+        "A pilot"
       ],
       "correct": 3
     },
     {
       "id": "hty-009",
-      "q": "Would this work for family trivia?",
+      "q": "Who is Snotlout?",
       "choices": [
-        "Yes, huge with kids",
-        "No, too adult",
-        "No, silent",
-        "No, war"
+        "A cocky Viking teen",
+        "A shark",
+        "A robot",
+        "A plant"
       ],
       "correct": 0
     },
     {
       "id": "hty-010",
-      "q": "What is one reason people love the films?",
-      "choices": [
-        "Gore",
-        "Dragon friendship and heart",
-        "Silence",
-        "Taxes"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "hty-011",
-      "q": "What is Gobber's role?",
-      "choices": [
-        "A chef",
-        "A pilot",
-        "Blacksmith / mentor",
-        "A judge"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "hty-012",
-      "q": "What is one fun dragon type?",
-      "choices": [
-        "Only goldfish",
-        "Only cats",
-        "Only dogs",
-        "Different dragon species with powers"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "hty-013",
-      "q": "What is one good message?",
-      "choices": [
-        "Different can be strong",
-        "Be mean",
-        "Quit early",
-        "Ignore friends"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "hty-014",
-      "q": "Who is Snotlout?",
-      "choices": [
-        "A shark",
-        "A cocky Viking teen",
-        "A robot",
-        "A plant"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "hty-015",
-      "q": "What is one of the best scenes type?",
-      "choices": [
-        "Farming",
-        "Cooking",
-        "Flying on dragons",
-        "Laundry"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "hty-016",
       "q": "What is Berk like?",
       "choices": [
         "A desert",
@@ -176,87 +110,43 @@
         "A boat",
         "A windy Viking island"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "hty-017",
+      "id": "hty-011",
       "q": "What does Hiccup make for Toothless?",
       "choices": [
-        "A tail fin / riding gear",
-        "A hat",
         "A cake",
-        "A sock"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "hty-018",
-      "q": "What is one of the movies' strengths?",
-      "choices": [
-        "Gore",
-        "Animation and emotion",
-        "Silence",
-        "Taxes"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "hty-019",
-      "q": "Who is Fishlegs?",
-      "choices": [
-        "A coach",
-        "A judge",
-        "A dragon-loving friend",
-        "A pilot"
+        "A sock",
+        "A tail fin / riding gear",
+        "A hat"
       ],
       "correct": 2
     },
     {
-      "id": "hty-020",
-      "q": "What is one of Stoick's big fears?",
+      "id": "hty-012",
+      "q": "Who is Fishlegs?",
       "choices": [
-        "Cooking",
-        "Sleeping",
-        "Farming",
-        "Dragons hurting his people (then changes)"
+        "A pilot",
+        "A dragon-loving friend",
+        "A coach",
+        "A judge"
       ],
       "correct": 3
     },
     {
-      "id": "hty-021",
-      "q": "Would this work for girls and boys?",
+      "id": "hty-013",
+      "q": "What is one of Stoick's big fears?",
       "choices": [
-        "Yes",
-        "No",
-        "Only adults",
-        "Only silence"
+        "Dragons hurting his people (then changes)",
+        "Cooking",
+        "Sleeping",
+        "Farming"
       ],
       "correct": 0
     },
     {
-      "id": "hty-022",
-      "q": "What is one of the heart points?",
-      "choices": [
-        "Greed",
-        "Hiccup and Toothless bond",
-        "Fear",
-        "Meanness"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "hty-023",
-      "q": "What is one of the fun action ideas?",
-      "choices": [
-        "Only soccer",
-        "Only golf",
-        "Dragon racing / flying",
-        "Only tennis"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "hty-024",
+      "id": "hty-014",
       "q": "What is the book/film franchise about?",
       "choices": [
         "Space",
@@ -264,18 +154,293 @@
         "Traffic",
         "Vikings and dragons becoming friends"
       ],
+      "correct": 1
+    },
+    {
+      "id": "hty-015",
+      "q": "What is the hero's name in How to Train Your Dragon?",
+      "choices": [
+        "Stoick",
+        "Toothless",
+        "Hiccup",
+        "Astrid"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hty-016",
+      "q": "What is the Viking island called?",
+      "choices": [
+        "Rivendell",
+        "Berk",
+        "Aretuza",
+        "Asgard"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hty-017",
+      "q": "Who is the blacksmith / mentor?",
+      "choices": [
+        "Gobber",
+        "Stoick",
+        "Fishlegs",
+        "Snotlout"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hty-018",
+      "q": "Who is the cocky Viking teen rival?",
+      "choices": [
+        "Fishlegs",
+        "Hiccup",
+        "Gobber",
+        "Snotlout"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hty-019",
+      "q": "Who is the dragon-loving nerd friend?",
+      "choices": [
+        "Ruffnut",
+        "Tuffnut",
+        "Fishlegs",
+        "Snotlout"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hty-020",
+      "q": "What are the twin Vikings called?",
+      "choices": [
+        "Bucket and Muck",
+        "Ruffnut and Tuffnut",
+        "Snout and Snout",
+        "Hiccup and Astrid"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hty-021",
+      "q": "What is the dragon training arena / school style?",
+      "choices": [
+        "Dragon Training",
+        "Sword School",
+        "Archery Club",
+        "Cooking School"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hty-022",
+      "q": "What is the name of the giant dragon villain in film 2?",
+      "choices": [
+        "The Red Death",
+        "The Light Fury",
+        "Toothless",
+        "The Bewilderbeast"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hty-023",
+      "q": "What is the big nest queen dragon in film 1?",
+      "choices": [
+        "The Screaming Death",
+        "The Green Death",
+        "The Red Death",
+        "The Bewilderbeast"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hty-024",
+      "q": "What is the name of the white dragon Toothless likes?",
+      "choices": [
+        "Cloudjumper",
+        "The Light Fury",
+        "The Deadly Nadder",
+        "The Snow Wraith"
+      ],
       "correct": 3
     },
     {
       "id": "hty-025",
-      "q": "What is one of the best kid takeaways?",
+      "q": "What is the name of the dragon who is a sheep-eating big one?",
       "choices": [
-        "Bravery can be gentle",
-        "Be mean",
-        "Quit early",
-        "Ignore friends"
+        "Gronckle / Meatlug",
+        "Toothless",
+        "Stormfly",
+        "Hookfang"
       ],
       "correct": 0
+    },
+    {
+      "id": "hty-026",
+      "q": "What is the name of Astrid's dragon?",
+      "choices": [
+        "Toothless",
+        "Meatlug",
+        "Hookfang",
+        "Stormfly"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hty-027",
+      "q": "What is the name of Snotlout's dragon?",
+      "choices": [
+        "Stormfly",
+        "Meatlug",
+        "Hookfang",
+        "Toothless"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hty-028",
+      "q": "What is the name of Fishlegs's dragon?",
+      "choices": [
+        "Stormfly",
+        "Meatlug",
+        "Toothless",
+        "Hookfang"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hty-029",
+      "q": "What is the name of the dragon species that is tiny and cute?",
+      "choices": [
+        "Terrible Terror",
+        "Night Fury",
+        "Gronckle",
+        "Bewilderbeast"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hty-030",
+      "q": "What is the name of the Viking god / afterlife vibe?",
+      "choices": [
+        "Olympus",
+        "Heaven only",
+        "The Force",
+        "Valhalla / Viking beliefs"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hty-031",
+      "q": "What is the name of the dragon manual / book?",
+      "choices": [
+        "The Viking Code",
+        "The Flight Guide",
+        "The Dragon Manual",
+        "The Book of Dragons"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hty-032",
+      "q": "What is the name of the flying scene style kids love?",
+      "choices": [
+        "Walking",
+        "Flying on dragons",
+        "Driving cars",
+        "Sailing only"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hty-033",
+      "q": "What is the name of the film's theme about understanding?",
+      "choices": [
+        "Understanding over fear",
+        "Winning at all costs",
+        "Never trust",
+        "Always fight"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hty-034",
+      "q": "What is the name of the third film?",
+      "choices": [
+        "How to Train Your Dragon 3",
+        "Dragon World",
+        "The Hidden Fjord",
+        "How to Train Your Dragon: The Hidden World"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hty-035",
+      "q": "What is the name of the hidden dragon world?",
+      "choices": [
+        "New Berk",
+        "The Dragon Realm",
+        "The Hidden World",
+        "Berk"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hty-036",
+      "q": "What is the name of the villain who hunts dragons?",
+      "choices": [
+        "Gobber",
+        "Grimmel",
+        "Drago",
+        "Stoick"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hty-037",
+      "q": "What is the name of the villain of film 2?",
+      "choices": [
+        "Drago Bludvist",
+        "Grimmel",
+        "Stoick",
+        "Gobber"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hty-038",
+      "q": "What is the name of Hiccup's mom?",
+      "choices": [
+        "Astrid",
+        "Stoick",
+        "Gothi",
+        "Valka"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hty-039",
+      "q": "What is the name of the dragon riders as a team?",
+      "choices": [
+        "The Berk Club",
+        "The Flight Squad",
+        "The Dragon Riders",
+        "The Viking Five"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hty-040",
+      "q": "What is the name of the sheep / yak farm on Berk?",
+      "choices": [
+        "The great hall",
+        "The sheep pastures",
+        "The dragon stables",
+        "The forge"
+      ],
+      "correct": 3
     }
   ]
 }

@@ -18,9 +18,9 @@
       "q": "Who is the cat?",
       "choices": [
         "Jerry",
-        "Tom",
         "Spike",
-        "Butch"
+        "Butch",
+        "Tom"
       ],
       "correct": 1
     },
@@ -28,147 +28,37 @@
       "id": "tjy-003",
       "q": "Who is the mouse?",
       "choices": [
-        "Tom",
         "Tuffy",
+        "Spike",
         "Jerry",
-        "Spike"
+        "Tom"
       ],
       "correct": 2
     },
     {
       "id": "tjy-004",
-      "q": "What is one theme?",
+      "q": "Who is the big bulldog sometimes?",
       "choices": [
-        "War",
-        "Taxes",
-        "Silence",
-        "Slapstick comedy with rivalry and heart"
+        "Jerry",
+        "Spike",
+        "Butch",
+        "Tom"
       ],
       "correct": 3
     },
     {
       "id": "tjy-005",
-      "q": "Would this work for family trivia?",
+      "q": "Who is Jerry's little relative sometimes?",
       "choices": [
-        "Yes, classic for all ages",
-        "No, too adult",
-        "No, silent",
-        "No, war"
+        "Tuffy / Nibbles",
+        "Tom",
+        "Spike",
+        "Butch"
       ],
       "correct": 0
     },
     {
       "id": "tjy-006",
-      "q": "Who is the big bulldog sometimes?",
-      "choices": [
-        "Butch",
-        "Spike",
-        "Tom",
-        "Jerry"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "tjy-007",
-      "q": "What is one of the famous slapstick ideas?",
-      "choices": [
-        "Only cooking",
-        "Only farming",
-        "Traps and chase fails",
-        "Only sleep"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "tjy-008",
-      "q": "What is one reason kids love it?",
-      "choices": [
-        "Gore",
-        "Silence",
-        "Homework",
-        "Physical comedy and music"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "tjy-009",
-      "q": "What is one good message?",
-      "choices": [
-        "Chase with heart / unlikely peace",
-        "Be mean",
-        "Quit early",
-        "Ignore friends"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "tjy-010",
-      "q": "What is one of the short-film vibes?",
-      "choices": [
-        "Long books",
-        "Classic cartoon shorts",
-        "Cooking shows",
-        "Sports"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "tjy-011",
-      "q": "Who is Jerry's little relative sometimes?",
-      "choices": [
-        "Tom",
-        "Spike",
-        "Tuffy / Nibbles",
-        "Butch"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "tjy-012",
-      "q": "What is one of the funniest bits?",
-      "choices": [
-        "Silence",
-        "Taxes",
-        "Traffic",
-        "Smashing plates and clever escapes"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "tjy-013",
-      "q": "Would adults like it too?",
-      "choices": [
-        "Yes, timeless comedy",
-        "No",
-        "Only kids",
-        "Only silence"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "tjy-014",
-      "q": "What is one of the house settings?",
-      "choices": [
-        "A spaceship",
-        "A suburban house",
-        "A farm always",
-        "A castle always"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "tjy-015",
-      "q": "What is one of the best parts?",
-      "choices": [
-        "Gore",
-        "Fear",
-        "No dialogue needed / visual fun",
-        "Greed"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "tjy-016",
       "q": "What is Tom known for?",
       "choices": [
         "Cooking",
@@ -176,106 +66,381 @@
         "Farming",
         "Chasing Jerry"
       ],
+      "correct": 1
+    },
+    {
+      "id": "tjy-007",
+      "q": "What is Jerry known for?",
+      "choices": [
+        "Quitting",
+        "Hiding",
+        "Outsmarting Tom",
+        "Sleeping"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tjy-008",
+      "q": "Who is the angry owner sometimes?",
+      "choices": [
+        "A horse",
+        "The house owner / Mammy Two-Shoes eras / humans",
+        "A shark",
+        "A robot"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tjy-009",
+      "q": "Who is the cat in Tom and Jerry?",
+      "choices": [
+        "Tom",
+        "Jerry",
+        "Spike",
+        "Nibbles"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tjy-010",
+      "q": "Who is the mouse in Tom and Jerry?",
+      "choices": [
+        "Tom",
+        "Spike",
+        "Tuffy",
+        "Jerry"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tjy-011",
+      "q": "What is the classic dynamic of the show?",
+      "choices": [
+        "Two mice friends",
+        "A cat and bird band",
+        "A cat and mouse chase",
+        "A dog and cat romance"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tjy-012",
+      "q": "What is Tom always trying to do?",
+      "choices": [
+        "Garden",
+        "Catch Jerry",
+        "Cook dinner",
+        "Sleep"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tjy-013",
+      "q": "What is Jerry always doing?",
+      "choices": [
+        "Outsmarting Tom",
+        "Sleeping all day",
+        "Painting",
+        "Reading"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tjy-014",
+      "q": "What is the name of Spike's puppy / son?",
+      "choices": [
+        "Rex",
+        "Tuffy",
+        "Nibbles",
+        "Tyke"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tjy-015",
+      "q": "Who is the tiny mouse in a diaper sometimes?",
+      "choices": [
+        "Jerry's cousin",
+        "Muscles",
+        "Nibbles / Tuffy",
+        "Jerry"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tjy-016",
+      "q": "What is the name of Tom's alley cat rival sometimes?",
+      "choices": [
+        "Nibbles",
+        "Butch",
+        "Spike",
+        "Jerry"
+      ],
       "correct": 3
     },
     {
       "id": "tjy-017",
-      "q": "What is Jerry known for?",
+      "q": "What is the name of the house owner who is often angry?",
       "choices": [
-        "Outsmarting Tom",
-        "Sleeping",
-        "Quitting",
-        "Hiding"
+        "The owner / Mammy Two Shoes era",
+        "The chef",
+        "The coach",
+        "The mayor"
       ],
       "correct": 0
     },
     {
       "id": "tjy-018",
-      "q": "What is one of the rare sweet moments?",
+      "q": "What is the classic episode style?",
       "choices": [
-        "They never care",
-        "They sometimes help each other",
-        "They fight forever",
-        "They leave"
+        "Slow drama",
+        "Talk show",
+        "Cooking show",
+        "Slapstick chase with clever tricks"
       ],
       "correct": 1
     },
     {
       "id": "tjy-019",
-      "q": "What is one of the music vibes?",
+      "q": "What studio made Tom and Jerry?",
       "choices": [
-        "Silence",
-        "Opera only",
-        "Playful orchestral chase music",
-        "News"
+        "Warner Bros.",
+        "Nickelodeon",
+        "MGM",
+        "Disney"
       ],
       "correct": 2
     },
     {
       "id": "tjy-020",
-      "q": "Would this be good for a kids round?",
+      "q": "What is the name of the famous chase music style?",
       "choices": [
-        "No",
-        "Only adults",
-        "Only silence",
-        "Yes"
+        "Opera only",
+        "Light orchestral comedy music",
+        "Heavy metal",
+        "Rap"
       ],
       "correct": 3
     },
     {
       "id": "tjy-021",
-      "q": "What is one of the best cartoon lessons?",
+      "q": "What is the name of the swimming pool / beach chaos episode style?",
       "choices": [
-        "Persistence and quick thinking",
-        "Quit early",
-        "Be mean",
-        "Ignore friends"
+        "Summer gags",
+        "Space battles",
+        "School tests",
+        "Weddings"
       ],
       "correct": 0
     },
     {
       "id": "tjy-022",
-      "q": "Who is the angry owner sometimes?",
+      "q": "What is Tom's species?",
       "choices": [
-        "A shark",
-        "The house owner / Mammy Two-Shoes eras / humans",
-        "A robot",
-        "A horse"
+        "A dog",
+        "A rabbit",
+        "A fox",
+        "A cat"
       ],
       "correct": 1
     },
     {
       "id": "tjy-023",
-      "q": "What is one of the most famous chase tools?",
+      "q": "What is Jerry's species?",
       "choices": [
-        "Only phones",
-        "Only cars",
-        "Rolling pins / mousetraps / paint cans",
-        "Only cakes"
+        "A hamster",
+        "A squirrel",
+        "A mouse",
+        "A rat"
       ],
       "correct": 2
     },
     {
       "id": "tjy-024",
-      "q": "What is one of the show's strengths?",
+      "q": "What is the name of the famous dog who gets involved?",
       "choices": [
-        "Gore",
-        "Silence",
-        "Taxes",
-        "Universal comedy"
+        "Pluto",
+        "Spike",
+        "Rex",
+        "Fido"
       ],
       "correct": 3
     },
     {
       "id": "tjy-025",
-      "q": "What is one of the funniest fails?",
+      "q": "What is the name of Tom's singing / piano mishaps style?",
       "choices": [
-        "Tom's plans exploding on him",
-        "Jerry always loses",
-        "Silence",
-        "Sleeping"
+        "Music mishaps",
+        "Football",
+        "Cooking fails",
+        "Space fails"
       ],
       "correct": 0
+    },
+    {
+      "id": "tjy-026",
+      "q": "What is the name of the famous cartoon short style?",
+      "choices": [
+        "Full movies only",
+        "Podcasts",
+        "Comics only",
+        "Theatrical cartoon shorts"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tjy-027",
+      "q": "What is the name of the chase with a mouse hole?",
+      "choices": [
+        "The race track",
+        "The ski slope",
+        "The mouse hole gag",
+        "The space station"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tjy-028",
+      "q": "What is the name of the ice skating / holiday episode style?",
+      "choices": [
+        "Halloween only",
+        "Winter gags",
+        "Summer camp",
+        "Beach party"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tjy-029",
+      "q": "What is the name of the bulldog's son who is small?",
+      "choices": [
+        "Tyke",
+        "Tuffy",
+        "Nibbles",
+        "Jerry Jr."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tjy-030",
+      "q": "What is the name of the famous vacuum / gadget gags?",
+      "choices": [
+        "Space lasers",
+        "Magic wands",
+        "Race cars",
+        "Household gadget traps"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tjy-031",
+      "q": "What is the name of the Tom and Jerry style of humor?",
+      "choices": [
+        "Horror",
+        "Lecture",
+        "Slapstick and chase comedy",
+        "Romantic drama"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tjy-032",
+      "q": "What is the name of the movie / feature sometimes?",
+      "choices": [
+        "The Chase",
+        "Tom and Jerry (2021) / The Movie",
+        "Jerry Alone",
+        "Cat and Mouse"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tjy-033",
+      "q": "What is the name of the series set in a city hotel / movie?",
+      "choices": [
+        "Tom and Jerry (2021)",
+        "Tom and Jerry: The City",
+        "Hotel Mouse",
+        "City Cats"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tjy-034",
+      "q": "What is the name of the classic catchphrase-less style?",
+      "choices": [
+        "Lots of dialogue",
+        "Monologues",
+        "Singing only",
+        "Visual gags with music"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tjy-035",
+      "q": "What is the name of the mouse who wins most chases?",
+      "choices": [
+        "Spike",
+        "Butch",
+        "Jerry",
+        "Tom"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tjy-036",
+      "q": "What is the name of the cat who never gives up?",
+      "choices": [
+        "Nibbles",
+        "Tom",
+        "Jerry",
+        "Spike"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tjy-037",
+      "q": "What is the name of the famous piano / falling chandelier gags?",
+      "choices": [
+        "Household destruction gags",
+        "Space battles",
+        "Cooking contests",
+        "Races"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tjy-038",
+      "q": "What is the name of the occasional cat gang?",
+      "choices": [
+        "The dog pack",
+        "The mouse army",
+        "The bird band",
+        "The alley cats / Butch gang"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tjy-039",
+      "q": "What is the name of the TV show history vibe?",
+      "choices": [
+        "1920s silent",
+        "2000s anime",
+        "Classic cartoon shorts from the mid-1900s",
+        "2020s only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tjy-040",
+      "q": "What is the name of the famous droopy dog in the same universe?",
+      "choices": [
+        "Tyke",
+        "Droopy",
+        "Spike",
+        "Butch"
+      ],
+      "correct": 3
     }
   ]
 }

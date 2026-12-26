@@ -3,7 +3,7 @@
   "name": "The Bad Guys",
   "questions": [
     {
-      "id": "bdg-001",
+      "id": "bad-001",
       "q": "What kind of characters are the Bad Guys?",
       "choices": [
         "Animal criminals who try to be good",
@@ -14,268 +14,433 @@
       "correct": 0
     },
     {
-      "id": "bdg-002",
+      "id": "bad-002",
       "q": "Who is the leader / smooth fox-like character?",
       "choices": [
         "Mr. Snake",
-        "Mr. Wolf",
         "Ms. Tarantula",
-        "Mr. Shark"
+        "Mr. Shark",
+        "Mr. Wolf"
       ],
       "correct": 1
     },
     {
-      "id": "bdg-003",
+      "id": "bad-003",
       "q": "Who is the master hacker of the group?",
       "choices": [
-        "Mr. Wolf",
         "Mr. Piranha",
+        "Mr. Shark",
         "Ms. Tarantula (Webs)",
-        "Mr. Shark"
+        "Mr. Wolf"
       ],
       "correct": 2
     },
     {
-      "id": "bdg-004",
-      "q": "What is one theme?",
-      "choices": [
-        "War",
-        "Taxes",
-        "Silence",
-        "People can change / friendship"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "bdg-005",
-      "q": "Would this work for family trivia?",
-      "choices": [
-        "Yes, kid popular",
-        "No",
-        "Only adults",
-        "Only silence"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "bdg-006",
-      "q": "What is one of the heist vibes?",
-      "choices": [
-        "Horror",
-        "Caper comedy with heart",
-        "War",
-        "Cooking"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "bdg-007",
+      "id": "bad-004",
       "q": "Who is the tough guy shark energy?",
       "choices": [
-        "Mr. Wolf",
-        "Mr. Snake",
+        "Mr. Piranha",
         "Mr. Shark",
-        "Mr. Piranha"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "bdg-008",
-      "q": "What is one of the best messages?",
-      "choices": [
-        "Be mean",
-        "Quit early",
-        "Ignore friends",
-        "You can choose to be good"
+        "Mr. Wolf",
+        "Mr. Snake"
       ],
       "correct": 3
     },
     {
-      "id": "bdg-009",
-      "q": "Would kids love this movie/books?",
-      "choices": [
-        "Yes",
-        "No",
-        "Only silence",
-        "Only war"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "bdg-010",
-      "q": "What is one of the funny bits?",
-      "choices": [
-        "Gore",
-        "Bad guys trying to be good",
-        "Silence",
-        "Taxes"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "bdg-011",
-      "q": "What is one of the good parts?",
-      "choices": [
-        "Greed",
-        "Fear",
-        "Team comedy",
-        "Meanness"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "bdg-012",
-      "q": "Would this fit kids movies category?",
-      "choices": [
-        "No",
-        "Only adults",
-        "Only silence",
-        "Yes"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "bdg-013",
-      "q": "What is one of the adventure style?",
-      "choices": [
-        "Fun action comedy",
-        "Only cooking",
-        "Only farming",
-        "Only traffic"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "bdg-014",
-      "q": "What is one of the best parts for families?",
-      "choices": [
-        "Gore",
-        "Laughs plus redemption",
-        "Silence",
-        "Taxes"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "bdg-015",
-      "q": "Would this be good for a kids round?",
-      "choices": [
-        "No",
-        "Only silence",
-        "Yes",
-        "Only war"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "bdg-016",
+      "id": "bad-005",
       "q": "Who is Mr. Snake often with?",
       "choices": [
+        "The crew",
         "A coach",
         "A pilot",
-        "A judge",
-        "The crew"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "bdg-017",
-      "q": "What is one of the good messages?",
-      "choices": [
-        "Second chances",
-        "Be mean",
-        "Quit early",
-        "Ignore friends"
+        "A judge"
       ],
       "correct": 0
     },
     {
-      "id": "bdg-018",
-      "q": "Would this work for mixed ages?",
+      "id": "bad-006",
+      "q": "What is the name of the group of reformed criminals / animals?",
       "choices": [
-        "No",
-        "Yes",
-        "Only silence",
-        "Only war"
+        "The Villains",
+        "The Crooks",
+        "The Rogues",
+        "The Bad Guys"
       ],
       "correct": 1
     },
     {
-      "id": "bdg-019",
-      "q": "What is one of the series strengths?",
+      "id": "bad-007",
+      "q": "Who is the smooth-talking leader of the Bad Guys?",
       "choices": [
-        "Gore",
-        "Silence",
-        "Silly cool characters",
-        "Taxes"
+        "Mr. Shark",
+        "Mr. Piranha",
+        "Mr. Wolf",
+        "Mr. Snake"
       ],
       "correct": 2
     },
     {
-      "id": "bdg-020",
-      "q": "Would this be a fun category?",
+      "id": "bad-008",
+      "q": "Who is the sharp-dressed snake in the group?",
       "choices": [
-        "No",
-        "Only silence",
-        "Only war",
-        "Yes"
+        "Mr. Tarantula",
+        "Mr. Snake",
+        "Mr. Wolf",
+        "Mr. Shark"
       ],
       "correct": 3
     },
     {
-      "id": "bdg-021",
-      "q": "What is one of the best parts?",
+      "id": "bad-009",
+      "q": "Who is the huge shark member?",
       "choices": [
-        "Friend team energy",
-        "Greed",
-        "Fear",
-        "Meanness"
+        "Mr. Shark",
+        "Mr. Piranha",
+        "Mr. Wolf",
+        "Mr. Snake"
       ],
       "correct": 0
     },
     {
-      "id": "bdg-022",
-      "q": "Would kids quote this?",
+      "id": "bad-010",
+      "q": "Who is the small tech expert hacker?",
       "choices": [
-        "No one",
-        "Many do",
-        "Only adults",
-        "Only silence"
+        "Ms. Tarantula",
+        "Mr. Piranha",
+        "Mr. Wolf",
+        "Mr. Tarantula (Webs)"
       ],
       "correct": 1
     },
     {
-      "id": "bdg-023",
-      "q": "What is one of the movie vibes?",
+      "id": "bad-011",
+      "q": "What is the name of the tiny fierce member?",
       "choices": [
+        "Mr. Shark",
+        "Mr. Wolf",
+        "Mr. Piranha",
+        "Mr. Snake"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bad-012",
+      "q": "What is the name of the movie where the Bad Guys try to be good?",
+      "choices": [
+        "The Crooks",
+        "The Bad Guys",
+        "Bad Guys 2",
+        "Good Guys"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bad-013",
+      "q": "Who wrote The Bad Guys book series?",
+      "choices": [
+        "Aaron Blabey",
+        "Dav Pilkey",
+        "Jeff Kinney",
+        "Mo Willems"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bad-014",
+      "q": "What animal is Mr. Wolf?",
+      "choices": [
+        "A fox",
+        "A dog",
+        "A coyote",
+        "A wolf"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bad-015",
+      "q": "What animal is Mr. Snake?",
+      "choices": [
+        "An eel",
+        "A worm",
+        "A snake",
+        "A lizard"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bad-016",
+      "q": "What animal is Mr. Shark?",
+      "choices": [
+        "A fish",
+        "A shark",
+        "A whale",
+        "A dolphin"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bad-017",
+      "q": "What animal is Mr. Piranha?",
+      "choices": [
+        "A piranha",
+        "A goldfish",
+        "A frog",
+        "A turtle"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bad-018",
+      "q": "What animal is Mr. Tarantula?",
+      "choices": [
+        "An ant",
+        "A beetle",
+        "A scorpion",
+        "A tarantula spider"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bad-019",
+      "q": "What is the goal of the team when they try to change?",
+      "choices": [
+        "To hide forever",
+        "To open a bakery",
+        "To become good guys / heroes",
+        "To steal more"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bad-020",
+      "q": "What is the name of the guinea pig governor / politician energy?",
+      "choices": [
+        "Principal Pig",
+        "Governor / Chief Luggins",
+        "Mayor Fox",
+        "Chief Bunny"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bad-021",
+      "q": "What is the name of the human who helps them try to be good?",
+      "choices": [
+        "Diane Foxington",
+        "Professor Marmalade",
+        "Tiffany",
+        "Chief Luggins"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bad-022",
+      "q": "What is the name of the fancy villain who pretends to be good?",
+      "choices": [
+        "Mr. Wolf",
+        "Chief Luggins",
+        "Diane",
+        "Professor Marmalade"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bad-023",
+      "q": "What is Professor Marmalade's species?",
+      "choices": [
+        "A dog",
+        "A pig",
+        "A guinea pig / hamster-like",
+        "A cat"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bad-024",
+      "q": "What is the name of the chief of police?",
+      "choices": [
+        "Chief Bear",
+        "Chief Luggins",
+        "Chief Fox",
+        "Chief Wolf"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bad-025",
+      "q": "What is the style of the books and movie?",
+      "choices": [
+        "Fast, funny heist comedy",
+        "Slow drama",
         "Horror",
-        "War",
-        "Animated crime comedy for kids",
+        "Romance"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bad-026",
+      "q": "What is Mr. Shark's talent besides being huge?",
+      "choices": [
+        "Painting",
+        "Baking",
+        "Singing",
+        "Disguises"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bad-027",
+      "q": "What is Mr. Snake's talent?",
+      "choices": [
+        "Teaching",
+        "Farming",
+        "Sneaking and biting / dry wit",
         "Cooking"
       ],
       "correct": 2
     },
     {
-      "id": "bdg-024",
-      "q": "Would this be good for the girls' game night?",
+      "id": "bad-028",
+      "q": "What is Mr. Piranha's personality?",
       "choices": [
-        "No",
-        "Only silence",
-        "Only war",
-        "Yes"
+        "Strict",
+        "Feisty and wild",
+        "Shy and quiet",
+        "Sleepy"
       ],
       "correct": 3
     },
     {
-      "id": "bdg-025",
-      "q": "What is one of the takeaways?",
+      "id": "bad-029",
+      "q": "What is Webs / Ms. Tarantula's talent?",
       "choices": [
-        "Labels are not destiny",
-        "Quit early",
-        "Be mean",
-        "Ignore friends"
+        "Hacking and tech",
+        "Sewing",
+        "Diving",
+        "Running"
       ],
       "correct": 0
+    },
+    {
+      "id": "bad-030",
+      "q": "What is Mr. Wolf's talent?",
+      "choices": [
+        "Baking",
+        "Farming",
+        "Painting",
+        "Charm and planning"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bad-031",
+      "q": "What do the Bad Guys use in their heists?",
+      "choices": [
+        "Superpowers",
+        "Lucky charms",
+        "Gadgets, disguises, and plans",
+        "Magic spells"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bad-032",
+      "q": "What is the name of the book series about animals who are criminals trying to reform?",
+      "choices": [
+        "Crook Crew",
+        "The Bad Guys",
+        "The Good Guys",
+        "Animal Heist"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bad-033",
+      "q": "What is the name of the Bad Guys movie studio style?",
+      "choices": [
+        "CG animated comedy",
+        "Live action",
+        "Stop motion",
+        "Anime"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bad-034",
+      "q": "What is the name of the team's vehicle / hideout vibe?",
+      "choices": [
+        "A spaceship",
+        "A castle",
+        "A submarine",
+        "Their van / hideout"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bad-035",
+      "q": "What is the name of the episode / book where they try to rescue animals?",
+      "choices": [
+        "Cooking contest",
+        "Dance off",
+        "Rescue missions / zoo animals",
+        "Space race"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bad-036",
+      "q": "What is the name of the lion / big cat villain sometimes?",
+      "choices": [
+        "Boss Bear",
+        "Various animal villains / the evil guinea pig mastermind",
+        "Mr. Lion only",
+        "King Cat"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bad-037",
+      "q": "What is the name of the Bad Guys mission style?",
+      "choices": [
+        "Heists turned heroics",
+        "Sports games",
+        "School tests",
+        "Cooking shows"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bad-038",
+      "q": "What does Mr. Shark love?",
+      "choices": [
+        "Books only",
+        "Gardening",
+        "Chess",
+        "Disguises and snacks"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bad-039",
+      "q": "What is the name of the pig / guinea pig pretend philanthropist?",
+      "choices": [
+        "Chief Luggins",
+        "Diane",
+        "Professor Marmalade",
+        "Mr. Wolf"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bad-040",
+      "q": "What is the name of the fox who is a police officer / governor?",
+      "choices": [
+        "Tiffany",
+        "Diane Foxington",
+        "Chief Luggins",
+        "Ms. Wolf"
+      ],
+      "correct": 3
     }
   ]
 }

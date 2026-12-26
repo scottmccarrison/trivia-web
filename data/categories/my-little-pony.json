@@ -18,9 +18,9 @@
       "q": "Who is the studious purple unicorn / princess of friendship?",
       "choices": [
         "Rainbow Dash",
-        "Twilight Sparkle",
         "Pinkie Pie",
-        "Rarity"
+        "Rarity",
+        "Twilight Sparkle"
       ],
       "correct": 1
     },
@@ -28,10 +28,10 @@
       "id": "mlp-003",
       "q": "Who is the loyal pegasus who loves flying and speed?",
       "choices": [
-        "Fluttershy",
         "Applejack",
+        "Twilight",
         "Rainbow Dash",
-        "Twilight"
+        "Fluttershy"
       ],
       "correct": 2
     },
@@ -39,10 +39,10 @@
       "id": "mlp-004",
       "q": "Who is the kind pegasus who loves animals?",
       "choices": [
-        "Rainbow Dash",
-        "Rarity",
         "Pinkie",
-        "Fluttershy"
+        "Fluttershy",
+        "Rainbow Dash",
+        "Rarity"
       ],
       "correct": 3
     },
@@ -62,9 +62,9 @@
       "q": "Who is the party-loving pink pony?",
       "choices": [
         "Fluttershy",
-        "Pinkie Pie",
         "Applejack",
-        "Rarity"
+        "Rarity",
+        "Pinkie Pie"
       ],
       "correct": 1
     },
@@ -72,210 +72,375 @@
       "id": "mlp-007",
       "q": "Who is the fashion-loving white unicorn?",
       "choices": [
-        "Pinkie",
         "Applejack",
+        "Twilight",
         "Rarity",
-        "Twilight"
+        "Pinkie"
       ],
       "correct": 2
     },
     {
       "id": "mlp-008",
-      "q": "What is one theme?",
+      "q": "What is the friendship concept sometimes called?",
       "choices": [
-        "War",
-        "Taxes",
-        "Silence",
-        "Friendship and kindness"
+        "The Red Shoes",
+        "The Elements of Harmony",
+        "The Rings of Power",
+        "The Golden Apples"
       ],
       "correct": 3
     },
     {
       "id": "mlp-009",
-      "q": "Would this work for family trivia?",
+      "q": "Who is the dragon friend of Twilight?",
       "choices": [
-        "Yes, huge with kids",
-        "No, too adult",
-        "No, silent",
-        "No, war"
+        "Spike",
+        "Toothless",
+        "Mushu",
+        "Spyro"
       ],
       "correct": 0
     },
     {
       "id": "mlp-010",
-      "q": "What is the friendship concept sometimes called?",
+      "q": "What is one of Applejack's farm vibes?",
       "choices": [
-        "The Rings of Power",
-        "The Elements of Harmony",
-        "The Golden Apples",
-        "The Red Shoes"
+        "A boat",
+        "A mall",
+        "A fort",
+        "Sweet Apple Acres"
       ],
       "correct": 1
     },
     {
       "id": "mlp-011",
-      "q": "Who is the dragon friend of Twilight?",
+      "q": "What is one of Rainbow Dash's dreams?",
       "choices": [
-        "Toothless",
-        "Mushu",
-        "Spike",
-        "Spyro"
+        "To be a farmer",
+        "To be a judge",
+        "To join the Wonderbolts",
+        "To be a chef"
       ],
       "correct": 2
     },
     {
       "id": "mlp-012",
-      "q": "What is one reason kids love the show?",
+      "q": "What is one of Pinkie's best skills?",
       "choices": [
-        "Gore",
-        "Silence",
-        "Homework",
-        "Color, songs, and friendship lessons"
+        "Cooking only",
+        "Throwing parties / joy",
+        "Sleeping",
+        "Farming"
       ],
       "correct": 3
     },
     {
       "id": "mlp-013",
-      "q": "What is one good message?",
+      "q": "What is one of Rarity's talents?",
       "choices": [
-        "Every pony has a special talent / be kind",
-        "Be mean",
-        "Quit early",
-        "Ignore friends"
+        "Fashion design",
+        "Flying",
+        "Karate",
+        "Farming"
       ],
       "correct": 0
     },
     {
       "id": "mlp-014",
-      "q": "What is one of the fun places?",
+      "q": "What is one of Fluttershy's heart points?",
       "choices": [
-        "A mall",
-        "The Everfree Forest / Canterlot",
-        "A farm always",
-        "A boat"
+        "Meanness",
+        "Greed",
+        "Fear",
+        "Gentle courage with animals"
       ],
       "correct": 1
     },
     {
       "id": "mlp-015",
-      "q": "What is one of the villain vibes?",
+      "q": "What is the name of the show with friendship ponies?",
       "choices": [
-        "Only silence",
-        "Only taxes",
-        "Friendship problems and foes who learn",
-        "Only traffic"
+        "Pony Power",
+        "Friendship Ponies",
+        "My Little Pony: Friendship Is Magic",
+        "My Little Pony Tales"
       ],
       "correct": 2
     },
     {
       "id": "mlp-016",
-      "q": "Would this be good for girls 8-12 trivia?",
+      "q": "What is the name of the purple unicorn who studies friendship?",
       "choices": [
-        "No",
-        "Only adults",
-        "Only silence",
-        "Yes"
+        "Rarity",
+        "Twilight Sparkle",
+        "Rainbow Dash",
+        "Pinkie Pie"
       ],
       "correct": 3
     },
     {
       "id": "mlp-017",
-      "q": "What is one of the songs vibe?",
+      "q": "What is Twilight's assistant / baby dragon?",
       "choices": [
-        "Happy friendship songs",
-        "Gore songs",
-        "Silence",
-        "Taxes"
+        "Spike",
+        "Smolder",
+        "Owlowiscious",
+        "Tank"
       ],
       "correct": 0
     },
     {
       "id": "mlp-018",
-      "q": "What is one of the best parts?",
+      "q": "What is the name of the athletic Pegasus who loves to fly fast?",
       "choices": [
-        "Greed",
-        "Found family of friends",
-        "Fear",
-        "Meanness"
+        "Fluttershy",
+        "Twilight Sparkle",
+        "Applejack",
+        "Rainbow Dash"
       ],
       "correct": 1
     },
     {
       "id": "mlp-019",
-      "q": "What is one of Applejack's farm vibes?",
+      "q": "What is the name of the shy Pegasus who loves animals?",
       "choices": [
-        "A boat",
-        "A mall",
-        "Sweet Apple Acres",
-        "A fort"
+        "Pinkie Pie",
+        "Rarity",
+        "Fluttershy",
+        "Rainbow Dash"
       ],
       "correct": 2
     },
     {
       "id": "mlp-020",
-      "q": "What is one of Rainbow Dash's dreams?",
+      "q": "What is the name of the party-loving pink pony?",
       "choices": [
-        "To be a chef",
-        "To be a farmer",
-        "To be a judge",
-        "To join the Wonderbolts"
+        "Applejack",
+        "Pinkie Pie",
+        "Rarity",
+        "Twilight"
       ],
       "correct": 3
     },
     {
       "id": "mlp-021",
-      "q": "What is one of Pinkie's best skills?",
+      "q": "What is the name of the fashion unicorn?",
       "choices": [
-        "Throwing parties / joy",
-        "Sleeping",
-        "Farming",
-        "Cooking only"
+        "Rarity",
+        "Pinkie Pie",
+        "Fluttershy",
+        "Applejack"
       ],
       "correct": 0
     },
     {
       "id": "mlp-022",
-      "q": "What is one of Rarity's talents?",
+      "q": "What is the name of the hardworking Earth pony on a farm?",
       "choices": [
-        "Flying",
-        "Fashion design",
-        "Karate",
-        "Farming"
+        "Pinkie Pie",
+        "Rarity",
+        "Twilight",
+        "Applejack"
       ],
       "correct": 1
     },
     {
       "id": "mlp-023",
-      "q": "What is one of Fluttershy's heart points?",
+      "q": "What is the name of the town where many live?",
       "choices": [
-        "Meanness",
-        "Greed",
-        "Gentle courage with animals",
-        "Fear"
+        "Cloudsdale",
+        "Manehattan",
+        "Ponyville",
+        "Canterlot"
       ],
       "correct": 2
     },
     {
       "id": "mlp-024",
-      "q": "Would this work for mixed kids trivia?",
+      "q": "What is the name of the princess unicorn who is Twilight's mentor?",
       "choices": [
-        "No",
-        "Only adults",
-        "Only silence",
-        "Yes"
+        "Princess Twilight",
+        "Princess Celestia",
+        "Princess Luna",
+        "Princess Cadance"
       ],
       "correct": 3
     },
     {
       "id": "mlp-025",
-      "q": "What is one of the show's strengths?",
+      "q": "What is the name of the night princess?",
       "choices": [
-        "Friendship as a superpower",
-        "Gore",
-        "Silence",
-        "Taxes"
+        "Princess Luna",
+        "Princess Celestia",
+        "Princess Cadance",
+        "Princess Twilight"
       ],
       "correct": 0
+    },
+    {
+      "id": "mlp-026",
+      "q": "What is the name of the Crystal Empire princess?",
+      "choices": [
+        "Princess Luna",
+        "Princess Celestia",
+        "Princess Cadance is correct",
+        "Princess Cadance"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mlp-027",
+      "q": "What is the name of the magic school / castle?",
+      "choices": [
+        "Pony School",
+        "Apple School",
+        "Twilight's castle / the Crystal Castle",
+        "Canterlot High"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mlp-028",
+      "q": "What is the name of the villain who wants to take over Equestria?",
+      "choices": [
+        "Spike",
+        "Queen Chrysalis / Nightmare Moon / Discord arc villains",
+        "Pinkie Pie",
+        "Applejack"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mlp-029",
+      "q": "What is the name of the chaos spirit turned friend?",
+      "choices": [
+        "Discord",
+        "Chrysalis",
+        "Tirek",
+        "Sombra"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mlp-030",
+      "q": "What is the name of the changeling queen?",
+      "choices": [
+        "Princess Luna",
+        "Rarity",
+        "Fluttershy",
+        "Queen Chrysalis"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mlp-031",
+      "q": "What is the name of the show's main theme / song style?",
+      "choices": [
+        "Power is magic",
+        "Speed is magic",
+        "Friendship is magic",
+        "Winning is magic"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mlp-032",
+      "q": "What is the name of Twilight's special talent?",
+      "choices": [
+        "Farming",
+        "Magic",
+        "Flying",
+        "Fashion"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mlp-033",
+      "q": "What is the name of Applejack's family farm?",
+      "choices": [
+        "Sweet Apple Acres",
+        "Sugarcube Corner",
+        "Carousel Boutique",
+        "Fluttershy's Cottage"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mlp-034",
+      "q": "What is the name of Pinkie Pie's bakery?",
+      "choices": [
+        "Sweet Apple Acres",
+        "Carousel Boutique",
+        "The Cake Shop",
+        "Sugarcube Corner"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mlp-035",
+      "q": "What is the name of Rarity's shop?",
+      "choices": [
+        "Sweet Apple Acres",
+        "Fashion House",
+        "Carousel Boutique",
+        "Sugarcube Corner"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mlp-036",
+      "q": "What is the name of the school in Equestria Girls?",
+      "choices": [
+        "Equestria High",
+        "Canterlot High",
+        "Ponyville High",
+        "Crystal Prep"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mlp-037",
+      "q": "What is the name of the dragon who is a mail / assistant?",
+      "choices": [
+        "Spike",
+        "Smolder",
+        "Garble",
+        "Thorax"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mlp-038",
+      "q": "What is the name of the six main friends?",
+      "choices": [
+        "The Pony Pack",
+        "The Friendship Five",
+        "The Crystal Six",
+        "The Mane Six"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mlp-039",
+      "q": "What is the name of the Pegasus cloud city?",
+      "choices": [
+        "Skyville",
+        "Manehattan",
+        "Cloudsdale",
+        "Cloud City"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mlp-040",
+      "q": "What is the name of the Earth pony / unicorn / Pegasus types?",
+      "choices": [
+        "Only dragons",
+        "Earth pony, unicorn, Pegasus",
+        "Only unicorns",
+        "Only Pegasi"
+      ],
+      "correct": 3
     }
   ]
 }

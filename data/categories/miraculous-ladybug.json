@@ -18,9 +18,9 @@
       "q": "Who is the cat-themed hero?",
       "choices": [
         "Ladybug",
-        "Cat Noir / Adrien",
         "Alya",
-        "Chloe"
+        "Chloe",
+        "Cat Noir / Adrien"
       ],
       "correct": 1
     },
@@ -28,10 +28,10 @@
       "id": "mlb-003",
       "q": "What city is the show set in?",
       "choices": [
-        "London",
         "Tokyo",
+        "New York",
         "Paris",
-        "New York"
+        "London"
       ],
       "correct": 2
     },
@@ -39,10 +39,10 @@
       "id": "mlb-004",
       "q": "What is the main villain's goal?",
       "choices": [
-        "To bake",
-        "To farm",
         "To sleep",
-        "To steal Miraculouses / cause trouble"
+        "To steal Miraculouses / cause trouble",
+        "To bake",
+        "To farm"
       ],
       "correct": 3
     },
@@ -62,157 +62,91 @@
       "q": "What is Adrien's secret hero name?",
       "choices": [
         "Plagg",
-        "Cat Noir",
         "Nino",
-        "Gabe"
+        "Gabe",
+        "Cat Noir"
       ],
       "correct": 1
     },
     {
       "id": "mlb-007",
-      "q": "What is one theme?",
+      "q": "What are the heroes' special items called?",
       "choices": [
-        "War",
-        "Taxes",
-        "Courage, friendship, and responsibility",
-        "Silence"
+        "Rings only",
+        "Hats",
+        "Miraculouses / magical jewels",
+        "Amulets only"
       ],
       "correct": 2
     },
     {
       "id": "mlb-008",
-      "q": "What are the heroes' special items called?",
+      "q": "Who is Marinette's best friend / blogger?",
       "choices": [
-        "Amulets only",
-        "Rings only",
-        "Hats",
-        "Miraculouses / magical jewels"
+        "Rose",
+        "Alya C\u00e9saire",
+        "Chloe",
+        "Sabrina"
       ],
       "correct": 3
     },
     {
       "id": "mlb-009",
-      "q": "Who is Marinette's best friend / blogger?",
+      "q": "What is Cat Noir's famous pun energy?",
       "choices": [
-        "Alya Césaire",
-        "Chloe",
-        "Sabrina",
-        "Rose"
+        "Cat puns and charm",
+        "Cowboy jokes",
+        "Chef jokes",
+        "Silent"
       ],
       "correct": 0
     },
     {
       "id": "mlb-010",
-      "q": "What is one reason kids love the show?",
+      "q": "What does Ladybug say when she purifies villains?",
       "choices": [
-        "Gore",
-        "Hero action and secret identities",
-        "Silence",
-        "Homework"
+        "Bazinga",
+        "Pivot",
+        "Ew David",
+        "Miraculous Ladybug! / time to de-evilize"
       ],
       "correct": 1
     },
     {
       "id": "mlb-011",
-      "q": "What is Cat Noir's famous pun energy?",
+      "q": "Who is the Guardian helper kwami of Ladybug?",
       "choices": [
-        "Cowboy jokes",
-        "Chef jokes",
-        "Cat puns and charm",
-        "Silent"
+        "Wayzz",
+        "Nooroo",
+        "Tikki",
+        "Plagg"
       ],
       "correct": 2
     },
     {
       "id": "mlb-012",
-      "q": "Would this work for family trivia?",
+      "q": "Who is Cat Noir's kwami?",
       "choices": [
-        "No, too adult",
-        "No, silent",
-        "No, war",
-        "Yes, very kid popular"
+        "Bunny",
+        "Plagg",
+        "Tikki",
+        "Trixx"
       ],
       "correct": 3
     },
     {
       "id": "mlb-013",
-      "q": "What does Ladybug say when she purifies villains?",
+      "q": "What is Chloe known for?",
       "choices": [
-        "Miraculous Ladybug! / time to de-evilize",
-        "Bazinga",
-        "Pivot",
-        "Ew David"
+        "Rich mean-girl energy / rivalry",
+        "Kindness",
+        "Sleeping",
+        "Farming"
       ],
       "correct": 0
     },
     {
       "id": "mlb-014",
-      "q": "What is one of the show's strengths?",
-      "choices": [
-        "Gore",
-        "Teamwork of the heroes",
-        "Fear",
-        "Greed"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "mlb-015",
-      "q": "Who is the Guardian helper kwami of Ladybug?",
-      "choices": [
-        "Plagg",
-        "Wayzz",
-        "Tikki",
-        "Nooroo"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "mlb-016",
-      "q": "Who is Cat Noir's kwami?",
-      "choices": [
-        "Tikki",
-        "Trixx",
-        "Bunny",
-        "Plagg"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "mlb-017",
-      "q": "What is one fun Paris detail?",
-      "choices": [
-        "Eiffel Tower adventures",
-        "Farm chores",
-        "Snow camp",
-        "Desert trip"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "mlb-018",
-      "q": "What is one good message?",
-      "choices": [
-        "Be mean",
-        "Anyone can be a hero with heart",
-        "Quit early",
-        "Ignore friends"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "mlb-019",
-      "q": "What is Chloe known for?",
-      "choices": [
-        "Kindness",
-        "Sleeping",
-        "Rich mean-girl energy / rivalry",
-        "Farming"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "mlb-020",
       "q": "What is the show's genre?",
       "choices": [
         "Horror",
@@ -220,214 +154,280 @@
         "Cooking",
         "Superhero magical girl/boy action comedy"
       ],
+      "correct": 1
+    },
+    {
+      "id": "mlb-015",
+      "q": "What is one of Hawk Moth's methods?",
+      "choices": [
+        "Farming",
+        "Singing",
+        "Akumatizing people into villains",
+        "Baking"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mlb-016",
+      "q": "What do the heroes learn?",
+      "choices": [
+        "To cheat",
+        "To balance school and hero work",
+        "To quit",
+        "To hide"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mlb-017",
+      "q": "What is Tikki?",
+      "choices": [
+        "Ladybug's kwami helper",
+        "A villain",
+        "A car",
+        "A boat"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mlb-018",
+      "q": "What is Plagg?",
+      "choices": [
+        "A chef",
+        "A pilot",
+        "A judge",
+        "Cat Noir's kwami helper"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mlb-019",
+      "q": "What city is Miraculous Ladybug set in?",
+      "choices": [
+        "New York",
+        "Rome",
+        "Paris",
+        "London"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mlb-020",
+      "q": "What is Marinette's superhero name?",
+      "choices": [
+        "Queen Bee",
+        "Ladybug",
+        "Cat Noir",
+        "Rena Rouge"
+      ],
       "correct": 3
     },
     {
       "id": "mlb-021",
-      "q": "What is one of Hawk Moth's methods?",
+      "q": "What is Adrien's superhero name?",
       "choices": [
-        "Akumatizing people into villains",
-        "Baking",
-        "Farming",
-        "Singing"
+        "Cat Noir",
+        "Ladybug",
+        "Carapace",
+        "Viperion"
       ],
       "correct": 0
     },
     {
       "id": "mlb-022",
-      "q": "What do the heroes learn?",
+      "q": "What is the name of the main villain who is a fashion designer?",
       "choices": [
-        "To quit",
-        "To balance school and hero work",
-        "To hide",
-        "To cheat"
+        "Shadow Moth",
+        "Monarch",
+        "Volpina",
+        "Hawk Moth"
       ],
       "correct": 1
     },
     {
       "id": "mlb-023",
-      "q": "What is one of the funniest bits?",
+      "q": "What are the magical jewels the heroes use called?",
       "choices": [
-        "Silence",
-        "Gore",
-        "Marinette's crush stumbles",
-        "Taxes"
+        "Kwamis",
+        "Amulets",
+        "Miraculouses",
+        "Akumas"
       ],
       "correct": 2
     },
     {
       "id": "mlb-024",
-      "q": "Would this be good for girls 8-12 trivia?",
+      "q": "What are the magical creatures who help the heroes called?",
       "choices": [
-        "No",
-        "Only adults",
-        "Only silence",
-        "Yes, widely loved"
+        "Pixies",
+        "Kwamis",
+        "Akumas",
+        "Spirits"
       ],
       "correct": 3
     },
     {
       "id": "mlb-025",
-      "q": "What is one of the show's heart points?",
+      "q": "Who is Ladybug's kwami?",
       "choices": [
-        "Helping people even when it's hard",
-        "Greed",
-        "Fear",
-        "Meanness"
+        "Tikki",
+        "Plagg",
+        "Trixx",
+        "Wayzz"
       ],
       "correct": 0
     },
     {
       "id": "mlb-026",
-      "q": "What is Tikki?",
+      "q": "What does Ladybug say when she purifies an akuma?",
       "choices": [
-        "A villain",
-        "Ladybug's kwami helper",
-        "A car",
-        "A boat"
+        "Miraculous Ladybug!",
+        "Bug out!",
+        "Lucky charm, go!",
+        "Time to de-evilize!"
       ],
       "correct": 1
     },
     {
       "id": "mlb-027",
-      "q": "What is Plagg?",
+      "q": "What is the name of the butterfly villain's targets called?",
       "choices": [
-        "A chef",
-        "A pilot",
-        "Cat Noir's kwami helper",
-        "A judge"
+        "Shadow bats",
+        "Hawk puppets",
+        "Akumatized villains",
+        "Villain bugs"
       ],
       "correct": 2
     },
     {
       "id": "mlb-028",
-      "q": "What is one of the hero tools?",
+      "q": "Who is Marinette's best friend who runs a blog?",
       "choices": [
-        "Only shoes",
-        "Only hats",
-        "Only socks",
-        "Yoyo / lucky charm magic"
+        "Juleka",
+        "Alya",
+        "Chloe",
+        "Rose"
       ],
       "correct": 3
     },
     {
       "id": "mlb-029",
-      "q": "Would this work for a kids round?",
+      "q": "What is the name of the classmate who is often mean and rich?",
       "choices": [
-        "Yes, huge with kids",
-        "No",
-        "Only adults",
-        "Only silence"
+        "Chloe Bourgeois",
+        "Alya",
+        "Marinette",
+        "Mylene"
       ],
       "correct": 0
     },
     {
       "id": "mlb-030",
-      "q": "What is one of the school vibes?",
+      "q": "What is Adrien's father's job?",
       "choices": [
-        "A farm",
-        "French school life with secret hero work",
-        "A fort",
-        "A mall"
+        "A baker",
+        "A mayor",
+        "A teacher",
+        "A famous fashion designer"
       ],
       "correct": 1
     },
     {
       "id": "mlb-031",
-      "q": "What is one of the best messages?",
+      "q": "What is the name of the Guardian of the Miraculouses?",
       "choices": [
-        "Be mean",
-        "Quit early",
-        "Courage and responsibility",
-        "Ignore friends"
+        "Tomoe",
+        "Su-Han",
+        "Master Fu",
+        "Nino"
       ],
       "correct": 2
     },
     {
       "id": "mlb-032",
-      "q": "Would this be good for girls 8-12?",
+      "q": "What animal does the Cat Miraculous represent?",
       "choices": [
-        "No",
-        "Only adults",
-        "Only silence",
-        "Yes"
+        "A turtle",
+        "A black cat",
+        "A fox",
+        "A bee"
       ],
       "correct": 3
     },
     {
       "id": "mlb-033",
-      "q": "What is one of the team vibes?",
+      "q": "What animal does the Ladybug Miraculous represent?",
       "choices": [
-        "Ladybug and Cat Noir partnership",
-        "Only rivals",
-        "Only strangers",
-        "Only villains"
+        "A ladybug",
+        "A butterfly",
+        "A peacock",
+        "A dragon"
       ],
       "correct": 0
     },
     {
       "id": "mlb-034",
-      "q": "What is one of the best parts?",
+      "q": "What is the name of the fox hero who is Alya's alter ego?",
       "choices": [
-        "Gore",
-        "Secret identity fun",
-        "Fear",
-        "Greed"
+        "Queen Bee",
+        "Vesperia",
+        "Polymouse",
+        "Rena Rouge"
       ],
       "correct": 1
     },
     {
       "id": "mlb-035",
-      "q": "Would parents know this show?",
+      "q": "What is the name of Chloe's hero form when she gets a Miraculous?",
       "choices": [
-        "No one",
-        "Only kids",
-        "Many do",
-        "Only silence"
+        "Rena Rouge",
+        "Bunnyx",
+        "Queen Bee",
+        "Vesperia"
       ],
       "correct": 2
     },
     {
       "id": "mlb-036",
-      "q": "What is one of the Paris details?",
+      "q": "What is the name of the turtle hero who is Nino?",
       "choices": [
-        "Space",
-        "Desert",
-        "Farm",
-        "Eiffel Tower city adventures"
+        "Pegasus",
+        "Carapace",
+        "Viperion",
+        "King Monkey"
       ],
       "correct": 3
     },
     {
       "id": "mlb-037",
-      "q": "What is one of the villain ideas?",
+      "q": "What is the name of the snake hero with a second chance power?",
       "choices": [
-        "People turned into themed villains",
-        "Only robots",
-        "Only sharks",
-        "Only trains"
+        "Viperion",
+        "Carapace",
+        "Ryuko",
+        "Aspik"
       ],
       "correct": 0
     },
     {
       "id": "mlb-038",
-      "q": "Would this work for mixed kids trivia?",
+      "q": "What power does Cat Noir use to destroy things?",
       "choices": [
-        "No",
-        "Yes",
-        "Only silence",
-        "Only war"
+        "Lucky Charm",
+        "Mirage",
+        "Shell-ter",
+        "Cataclysm"
       ],
       "correct": 1
     },
     {
       "id": "mlb-039",
-      "q": "What is one of the heart points?",
+      "q": "What power does Ladybug use to summon an object?",
       "choices": [
-        "Greed",
-        "Fear",
-        "Helping people and being brave",
-        "Meanness"
+        "Akumatize",
+        "De-evilize",
+        "Lucky Charm",
+        "Cataclysm"
       ],
       "correct": 2
     }

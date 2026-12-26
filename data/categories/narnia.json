@@ -3,7 +3,7 @@
   "name": "The Chronicles of Narnia",
   "questions": [
     {
-      "id": "nrn-001",
+      "id": "narn-001",
       "q": "Who wrote The Chronicles of Narnia?",
       "choices": [
         "C.S. Lewis",
@@ -14,73 +14,51 @@
       "correct": 0
     },
     {
-      "id": "nrn-002",
-      "q": "What is the famous doorway into Narnia?",
-      "choices": [
-        "A train",
-        "A wardrobe / closet",
-        "A boat",
-        "A car"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "nrn-003",
+      "id": "narn-002",
       "q": "Who are the main siblings who visit Narnia?",
       "choices": [
         "The Baudelaires",
         "The Weasleys",
-        "The Pevensie children",
-        "The Everdeens"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "nrn-004",
-      "q": "Who is the great lion guide?",
-      "choices": [
-        "Simba",
-        "Toothless",
-        "Bagheera",
-        "Aslan"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "nrn-005",
-      "q": "Who is the false queen with Turkish delight temptation?",
-      "choices": [
-        "The White Witch",
-        "Maleficent",
-        "Ursula",
-        "Gothel"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "nrn-006",
-      "q": "What is one theme?",
-      "choices": [
-        "War only",
-        "Courage, faith, and goodness",
-        "Taxes",
-        "Silence"
+        "The Everdeens",
+        "The Pevensie children"
       ],
       "correct": 1
     },
     {
-      "id": "nrn-007",
-      "q": "What is the first book often called?",
+      "id": "narn-003",
+      "q": "Who is the great lion guide?",
       "choices": [
-        "Prince Caspian",
-        "The Voyage of the Dawn Treader",
-        "The Lion, the Witch and the Wardrobe",
-        "The Silver Chair"
+        "Toothless",
+        "Bagheera",
+        "Aslan",
+        "Simba"
       ],
       "correct": 2
     },
     {
-      "id": "nrn-008",
+      "id": "narn-004",
+      "q": "Who is the false queen with Turkish delight temptation?",
+      "choices": [
+        "Gothel",
+        "The White Witch",
+        "Maleficent",
+        "Ursula"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "narn-005",
+      "q": "What is the first book often called?",
+      "choices": [
+        "The Lion, the Witch and the Wardrobe",
+        "Prince Caspian",
+        "The Voyage of the Dawn Treader",
+        "The Silver Chair"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "narn-006",
       "q": "What season does the White Witch keep Narnia in?",
       "choices": [
         "Always summer",
@@ -88,346 +66,368 @@
         "Always night",
         "Always winter, never Christmas"
       ],
-      "correct": 3
-    },
-    {
-      "id": "nrn-009",
-      "q": "What is one of the children's names?",
-      "choices": [
-        "Peter / Susan / Edmund / Lucy",
-        "Only Harry",
-        "Only Katniss",
-        "Only Frodo"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "nrn-010",
-      "q": "Would this work for family trivia?",
-      "choices": [
-        "No, too adult",
-        "Yes, classic family fantasy",
-        "No, silent",
-        "No, war"
-      ],
       "correct": 1
     },
     {
-      "id": "nrn-011",
+      "id": "narn-007",
       "q": "What is Narnia like?",
       "choices": [
-        "A school",
         "A farm",
+        "A mall",
         "A magical world of talking animals and quests",
-        "A mall"
+        "A school"
       ],
       "correct": 2
     },
     {
-      "id": "nrn-012",
+      "id": "narn-008",
       "q": "What does Aslan represent?",
       "choices": [
-        "A villain",
-        "A chef",
         "A pilot",
-        "Goodness and sacrifice / heart of the stories"
+        "Goodness and sacrifice / heart of the stories",
+        "A villain",
+        "A chef"
       ],
       "correct": 3
     },
     {
-      "id": "nrn-013",
-      "q": "What is one reason people love Narnia?",
+      "id": "narn-009",
+      "q": "What is the wardrobe?",
       "choices": [
-        "Adventure and wonder",
-        "Gore",
-        "Silence",
-        "Taxes"
+        "A portal to Narnia",
+        "A monster",
+        "A boat",
+        "A horse"
       ],
       "correct": 0
     },
     {
-      "id": "nrn-014",
-      "q": "What is the wardrobe?",
-      "choices": [
-        "A monster",
-        "A portal to Narnia",
-        "A boat",
-        "A horse"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "nrn-015",
+      "id": "narn-010",
       "q": "Who is Mr. Tumnus?",
       "choices": [
         "A lion",
         "A wolf",
-        "A faun friend of Lucy",
-        "A shark"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "nrn-016",
-      "q": "What is one of the best parts?",
-      "choices": [
-        "Cooking",
-        "Laundry",
-        "Traffic",
-        "Talking animals and quests"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "nrn-017",
-      "q": "Would kids understand the stories?",
-      "choices": [
-        "Yes, adventure classics",
-        "No",
-        "Only adults",
-        "Only silence"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "nrn-018",
-      "q": "What is one of the later books' ideas?",
-      "choices": [
-        "Only school",
-        "More journeys to Narnia and ships like the Dawn Treader",
-        "Only sports",
-        "Only cooking"
+        "A shark",
+        "A faun friend of Lucy"
       ],
       "correct": 1
     },
     {
-      "id": "nrn-019",
-      "q": "What is one good message?",
-      "choices": [
-        "Be mean",
-        "Quit early",
-        "Stand up for what is right",
-        "Ignore friends"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "nrn-020",
+      "id": "narn-011",
       "q": "What is the land of Narnia's magic vibe?",
       "choices": [
-        "Space station",
         "City mall",
         "Farm",
-        "Mythic fantasy world"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "nrn-021",
-      "q": "Who is Edmund's early mistake arc?",
-      "choices": [
-        "Temptation and redemption",
-        "He is a robot",
-        "He is a coach",
-        "He is a plant"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "nrn-022",
-      "q": "What is one of the most famous lines energy?",
-      "choices": [
-        "Only taxes",
-        "Narnia and Aslan adventure",
-        "Only traffic",
-        "Only socks"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "nrn-023",
-      "q": "Would this be good for trivia?",
-      "choices": [
-        "No",
-        "Only silence",
-        "Yes, well known",
-        "Only war"
+        "Mythic fantasy world",
+        "Space station"
       ],
       "correct": 2
     },
     {
-      "id": "nrn-024",
-      "q": "What is one of the big creatures?",
+      "id": "narn-012",
+      "q": "Who is Edmund's early mistake arc?",
       "choices": [
-        "Only goldfish",
-        "Only cats",
-        "Only pigeons",
-        "Centaurs / fauns / talking beasts"
+        "He is a plant",
+        "Temptation and redemption",
+        "He is a robot",
+        "He is a coach"
       ],
       "correct": 3
     },
     {
-      "id": "nrn-025",
-      "q": "What is one of the books' strengths?",
-      "choices": [
-        "Imagination and moral courage",
-        "Gore",
-        "Fear",
-        "Greed"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "nrn-026",
+      "id": "narn-013",
       "q": "What do the children use to enter Narnia the first time?",
       "choices": [
-        "A car",
         "A wardrobe",
+        "A car",
         "A train",
         "A boat"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
-      "id": "nrn-027",
+      "id": "narn-014",
       "q": "Who is the evil queen's weapon sometimes?",
       "choices": [
         "A frying pan",
         "A bat",
-        "A wand / ice magic",
-        "A book"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "nrn-028",
-      "q": "What is one of the talking animal types?",
-      "choices": [
-        "Only fish",
-        "Only rocks",
-        "Only plants",
-        "Beavers / fauns / lions"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "nrn-029",
-      "q": "What is one of the best adventure parts?",
-      "choices": [
-        "Quests and kings and queens",
-        "Only cooking",
-        "Only laundry",
-        "Only traffic"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "nrn-030",
-      "q": "Would this be good for family trivia?",
-      "choices": [
-        "No",
-        "Yes",
-        "Only adults",
-        "Only silence"
+        "A book",
+        "A wand / ice magic"
       ],
       "correct": 1
     },
     {
-      "id": "nrn-031",
-      "q": "What is one of the famous lines energy?",
+      "id": "narn-015",
+      "q": "What is the name of the country the children discover?",
       "choices": [
-        "Only taxes",
-        "Only traffic",
-        "Aslan and the wardrobe world",
-        "Only socks"
+        "Avalon",
+        "Wonderland",
+        "Narnia",
+        "Camelot"
       ],
       "correct": 2
     },
     {
-      "id": "nrn-032",
-      "q": "What is one of the good messages?",
+      "id": "narn-016",
+      "q": "What is the last book in the published order of the series?",
       "choices": [
-        "Be mean",
-        "Quit early",
-        "Ignore friends",
-        "Courage and sacrifice"
+        "Prince Caspian",
+        "The Last Battle",
+        "The Magician's Nephew",
+        "The Horse and His Boy"
       ],
       "correct": 3
     },
     {
-      "id": "nrn-033",
-      "q": "What is one of the kids' roles?",
+      "id": "narn-017",
+      "q": "What is the first book in the chronological order of Narnia history?",
       "choices": [
-        "They become kings and queens of Narnia",
-        "They quit",
-        "They sleep",
-        "They farm"
+        "The Magician's Nephew",
+        "The Lion, the Witch and the Wardrobe",
+        "Prince Caspian",
+        "The Voyage of the Dawn Treader"
       ],
       "correct": 0
     },
     {
-      "id": "nrn-034",
-      "q": "Would kids know Narnia?",
+      "id": "narn-018",
+      "q": "What do the children sail on in the third adventure?",
       "choices": [
-        "No one",
-        "Many do",
-        "Only adults",
-        "Only silence"
+        "The Pevensey",
+        "The Witch's Barge",
+        "The Cair Paravel",
+        "The Dawn Treader"
       ],
       "correct": 1
     },
     {
-      "id": "nrn-035",
-      "q": "What is one of the most famous creatures?",
+      "id": "narn-019",
+      "q": "What is the name of the boy king of Narnia?",
       "choices": [
-        "A shark",
-        "A robot",
-        "Aslan the lion",
-        "A train"
+        "Prince Rilian",
+        "King Frank",
+        "Prince Caspian",
+        "King Edmund"
       ],
       "correct": 2
     },
     {
-      "id": "nrn-036",
-      "q": "What is one of the winter vibes?",
+      "id": "narn-020",
+      "q": "What is the name of the White Witch's secret weapon / wand user?",
+      "choices": [
+        "Her sleigh bell",
+        "The White Witch's wand turns people to stone",
+        "Her ice crown",
+        "Her Turkish delight box"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "narn-021",
+      "q": "What treat does the White Witch give Edmund?",
+      "choices": [
+        "Turkish delight",
+        "Chocolate cake",
+        "Fudge",
+        "A gingerbread man"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "narn-022",
+      "q": "Who is the faun who first meets Lucy?",
+      "choices": [
+        "Mr. Beaver",
+        "Professor Kirke",
+        "Reepicheep",
+        "Mr. Tumnus"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "narn-023",
+      "q": "What is the name of the mouse who is a brave swordsman?",
+      "choices": [
+        "Cheep",
+        "Tumnus",
+        "Reepicheep",
+        "Risspik"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "narn-024",
+      "q": "Who is the professor who owns the big house with the wardrobe?",
+      "choices": [
+        "Doctor Cornelius",
+        "Professor Kirke",
+        "Professor Snape",
+        "Uncle Andrew"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "narn-025",
+      "q": "What is the name of the older Pevensie sister who is gentle and kind?",
+      "choices": [
+        "Susan",
+        "Lucy",
+        "Jill",
+        "Polly"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "narn-026",
+      "q": "What is the name of the youngest Pevensie sister who first finds Narnia?",
+      "choices": [
+        "Susan",
+        "Jill",
+        "Polly",
+        "Lucy"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "narn-027",
+      "q": "What is the name of the older Pevensie brother who becomes High King?",
+      "choices": [
+        "Caspian",
+        "Frank",
+        "Peter",
+        "Edmund"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "narn-028",
+      "q": "What happens to someone who tells a lie in Narnia and is forgiven?",
+      "choices": [
+        "They must leave forever",
+        "They can be forgiven and redeemed",
+        "They turn to stone always",
+        "They lose their voice"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "narn-029",
+      "q": "What does Aslan give his life for on the stone table?",
+      "choices": [
+        "Edmund",
+        "Lucy",
+        "Peter",
+        "Caspian"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "narn-030",
+      "q": "What season does the White Witch keep Narnia in for years?",
       "choices": [
         "Always summer",
-        "Always rain",
-        "Always night",
-        "Always winter under the Witch"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "nrn-037",
-      "q": "Would this work for mixed ages?",
-      "choices": [
-        "Yes",
-        "No",
-        "Only silence",
-        "Only war"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "nrn-038",
-      "q": "What is one of the themes?",
-      "choices": [
-        "Greed",
-        "Good vs evil with hope",
-        "Fear",
-        "Meanness"
+        "Endless autumn",
+        "Endless night",
+        "Always winter"
       ],
       "correct": 1
     },
     {
-      "id": "nrn-039",
-      "q": "What is one of the book strengths?",
+      "id": "narn-031",
+      "q": "What Christmas gift does Father Christmas give in the first book?",
       "choices": [
-        "Gore",
-        "Silence",
-        "Classic fantasy imagination",
-        "Traffic"
+        "A snow globe",
+        "Sleigh bells",
+        "Weapons and tools for the children",
+        "Turkish delight"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "narn-032",
+      "q": "What is the name of the land across the sea in The Voyage of the Dawn Treader?",
+      "choices": [
+        "Underland",
+        "The Last Sea / Aslan's country edge",
+        "Calormen",
+        "Archenland"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "narn-033",
+      "q": "What is the name of the wicked uncle in The Magician's Nephew?",
+      "choices": [
+        "Uncle Andrew",
+        "Uncle Edmund",
+        "Uncle Frank",
+        "Uncle Caspian"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "narn-034",
+      "q": "What fruit / tree is forbidden in The Magician's Nephew?",
+      "choices": [
+        "A silver pear",
+        "A fire-berry",
+        "A golden orange",
+        "An apple from the garden"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "narn-035",
+      "q": "What is the name of the great lion?",
+      "choices": [
+        "Leo",
+        "Simba",
+        "Aslan",
+        "Mufasa"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "narn-036",
+      "q": "What is the name of the land south of Narnia with a different culture?",
+      "choices": [
+        "Telmar",
+        "Calormen",
+        "Archenland",
+        "Underland"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "narn-037",
+      "q": "What is the name of the king who returns to take back Narnia in book 2?",
+      "choices": [
+        "Prince Caspian",
+        "King Peter",
+        "King Edmund",
+        "King Frank"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "narn-038",
+      "q": "What is the name of the sailing ship in book 3?",
+      "choices": [
+        "The Pevensey",
+        "The Cair",
+        "The Witch's Fury",
+        "The Dawn Treader"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "narn-039",
+      "q": "What is the name of the lost lord adventure in The Silver Chair?",
+      "choices": [
+        "King Tirian",
+        "Frank",
+        "Prince Rilian",
+        "Prince Caspian"
       ],
       "correct": 2
     }

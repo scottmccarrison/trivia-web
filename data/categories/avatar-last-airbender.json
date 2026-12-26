@@ -18,9 +18,9 @@
       "q": "What element does Aang master first in the show arc?",
       "choices": [
         "Fire",
-        "Air (he is an Airbender)",
         "Earth",
-        "Metal"
+        "Metal",
+        "Air (he is an Airbender)"
       ],
       "correct": 1
     },
@@ -28,10 +28,10 @@
       "id": "atg-003",
       "q": "What is the Avatar's job?",
       "choices": [
-        "Rule the Fire Nation only",
         "Sell noodles",
+        "Race penguins",
         "Keep balance among the four nations",
-        "Race penguins"
+        "Rule the Fire Nation only"
       ],
       "correct": 2
     },
@@ -39,10 +39,10 @@
       "id": "atg-004",
       "q": "Who is the waterbending sister who travels with Aang?",
       "choices": [
-        "Azula",
-        "Toph",
         "Yue",
-        "Katara"
+        "Katara",
+        "Azula",
+        "Toph"
       ],
       "correct": 3
     },
@@ -62,9 +62,9 @@
       "q": "What are the four elements?",
       "choices": [
         "Wood, Ice, Wind, Sand",
-        "Water, Earth, Fire, Air",
         "Light, Dark, Star, Moon",
-        "Brick, Clay, Mud, Steam"
+        "Brick, Clay, Mud, Steam",
+        "Water, Earth, Fire, Air"
       ],
       "correct": 1
     },
@@ -72,10 +72,10 @@
       "id": "atg-007",
       "q": "Who is the Fire Nation prince chasing Aang?",
       "choices": [
-        "Sokka",
         "Iroh",
+        "Bumi",
         "Zuko",
-        "Bumi"
+        "Sokka"
       ],
       "correct": 2
     },
@@ -83,10 +83,10 @@
       "id": "atg-008",
       "q": "Who is Zuko's wise uncle?",
       "choices": [
-        "Ozai",
-        "Zhao",
         "Bumi",
-        "Iroh"
+        "Iroh",
+        "Ozai",
+        "Zhao"
       ],
       "correct": 3
     },
@@ -106,9 +106,9 @@
       "q": "What is Momo?",
       "choices": [
         "A fish",
-        "A winged lemur",
         "A dog",
-        "A bat"
+        "A bat",
+        "A winged lemur"
       ],
       "correct": 1
     },
@@ -116,10 +116,10 @@
       "id": "atg-011",
       "q": "What is Toph's special style?",
       "choices": [
-        "Ice",
         "Fire",
+        "Sand only",
         "Earthbending (and metal later)",
-        "Sand only"
+        "Ice"
       ],
       "correct": 2
     },
@@ -127,10 +127,10 @@
       "id": "atg-012",
       "q": "What is the name of the show's main villain nation?",
       "choices": [
-        "Earth Kingdom",
-        "Air Nomads",
         "Water Tribe",
-        "Fire Nation"
+        "Fire Nation",
+        "Earth Kingdom",
+        "Air Nomads"
       ],
       "correct": 3
     },
@@ -150,9 +150,9 @@
       "q": "What is one big theme?",
       "choices": [
         "Taxes",
-        "Responsibility and friendship",
         "Traffic",
-        "Cooking"
+        "Cooking",
+        "Responsibility and friendship"
       ],
       "correct": 1
     },
@@ -160,10 +160,10 @@
       "id": "atg-015",
       "q": "What is the Dai Li?",
       "choices": [
-        "A band",
         "A tea shop",
+        "A school club",
         "A secret police in the Earth Kingdom",
-        "A school club"
+        "A band"
       ],
       "correct": 2
     },
@@ -171,10 +171,10 @@
       "id": "atg-016",
       "q": "Where do the Water Tribes live?",
       "choices": [
-        "Desert",
-        "Volcano",
         "Moon",
-        "North and South Poles"
+        "North and South Poles",
+        "Desert",
+        "Volcano"
       ],
       "correct": 3
     },
@@ -194,251 +194,251 @@
       "q": "What is Aang's animal companion for flying?",
       "choices": [
         "Naga",
-        "Appa",
         "Falkor",
-        "Sisu"
+        "Sisu",
+        "Appa"
       ],
       "correct": 1
     },
     {
       "id": "atg-019",
-      "q": "What is one of the best things for kids?",
+      "q": "What is Ba Sing Se?",
       "choices": [
-        "Gore",
-        "Romance only",
-        "Cool bending and character growth",
-        "Homework"
+        "A rocket",
+        "A cake",
+        "A big Earth Kingdom city",
+        "An island resort"
       ],
       "correct": 2
     },
     {
       "id": "atg-020",
-      "q": "What is Ba Sing Se?",
+      "q": "What does Sokka often use in fights?",
       "choices": [
-        "An island resort",
-        "A rocket",
-        "A cake",
-        "A big Earth Kingdom city"
+        "A frying pan",
+        "A boomerang / weapons",
+        "Magic spells",
+        "A guitar"
       ],
       "correct": 3
     },
     {
       "id": "atg-021",
-      "q": "What does Sokka often use in fights?",
+      "q": "What is Iroh's favorite thing often?",
       "choices": [
-        "A boomerang / weapons",
-        "Magic spells",
-        "A guitar",
-        "A frying pan"
+        "Tea",
+        "Desserts only",
+        "Racing",
+        "Fishing only"
       ],
       "correct": 0
     },
     {
       "id": "atg-022",
-      "q": "What is Iroh's favorite thing often?",
+      "q": "What must Aang master?",
       "choices": [
-        "Desserts only",
-        "Tea",
-        "Racing",
-        "Fishing only"
+        "Only fire",
+        "Only cooking",
+        "Only soccer",
+        "All four elements"
       ],
       "correct": 1
     },
     {
       "id": "atg-023",
-      "q": "What must Aang master?",
+      "q": "Why do kids love Avatar?",
       "choices": [
-        "Only fire",
-        "Only cooking",
-        "All four elements",
-        "Only soccer"
+        "Adult themes",
+        "Homework",
+        "Adventure, humor, and heart",
+        "Scary gore"
       ],
       "correct": 2
     },
     {
       "id": "atg-024",
-      "q": "What is a fun word for Aang's air scooter style?",
+      "q": "What is Aang's animal guide / flying bison?",
       "choices": [
-        "Ice hockey",
-        "Football",
-        "Karate only",
-        "Airbending tricks/scooter"
+        "Falkor",
+        "Appa",
+        "Momo only",
+        "Naga"
       ],
       "correct": 3
     },
     {
       "id": "atg-025",
-      "q": "Why do kids love Avatar?",
+      "q": "Who is the wise uncle?",
       "choices": [
-        "Adventure, humor, and heart",
-        "Scary gore",
-        "Adult themes",
-        "Homework"
+        "Iroh",
+        "Ozai",
+        "Zhao",
+        "Bumi"
       ],
       "correct": 0
     },
     {
       "id": "atg-026",
-      "q": "What is Aang's animal guide / flying bison?",
+      "q": "What is the name of the last Airbender?",
       "choices": [
-        "Momo only",
-        "Appa",
-        "Naga",
-        "Falkor"
+        "Zuko",
+        "Sokka",
+        "Katara",
+        "Aang"
       ],
       "correct": 1
     },
     {
       "id": "atg-027",
-      "q": "What is one of the bending styles?",
+      "q": "What are the four nations?",
       "choices": [
-        "Sockbending",
-        "Cabbagebending",
-        "Waterbending",
-        "Chairbending"
+        "North, South, East, West",
+        "Ice, Fire, Storm, Stone",
+        "Water, Earth, Fire, and Air",
+        "Earth, Wind, Fire, and Water"
       ],
       "correct": 2
     },
     {
       "id": "atg-028",
-      "q": "Would this work for family trivia?",
+      "q": "What element does Aang bend?",
       "choices": [
-        "No",
-        "Only adults",
-        "Only silence",
-        "Yes"
+        "Earth",
+        "Air",
+        "Fire",
+        "Water"
       ],
       "correct": 3
     },
     {
       "id": "atg-029",
-      "q": "What is one of the best themes?",
+      "q": "What element does Katara bend?",
       "choices": [
-        "Balance and responsibility",
-        "Cooking",
-        "Farming",
-        "Taxes"
+        "Water",
+        "Earth",
+        "Fire",
+        "Air"
       ],
       "correct": 0
     },
     {
       "id": "atg-030",
-      "q": "Who is the wise uncle?",
+      "q": "What element does Toph bend?",
       "choices": [
-        "Ozai",
-        "Iroh",
-        "Zhao",
-        "Bumi"
+        "Water",
+        "Fire",
+        "Air",
+        "Earth"
       ],
       "correct": 1
     },
     {
       "id": "atg-031",
-      "q": "What is one of the fun details?",
+      "q": "What element does Zuko bend?",
       "choices": [
-        "Only silence",
-        "Only traffic",
-        "Elemental martial arts adventure",
-        "Only laundry"
+        "Water",
+        "Air",
+        "Fire",
+        "Earth"
       ],
       "correct": 2
     },
     {
       "id": "atg-032",
-      "q": "Would kids love Avatar trivia?",
+      "q": "What is the name of the flying bison?",
       "choices": [
-        "No",
-        "Only silence",
-        "Only war",
-        "Yes"
+        "Oogi",
+        "Appa",
+        "Momo",
+        "Naga"
       ],
       "correct": 3
     },
     {
       "id": "atg-033",
-      "q": "What is one of the good messages?",
+      "q": "What is the name of Aang's winged lemur?",
       "choices": [
-        "Peace and friendship",
-        "Be mean",
-        "Quit early",
-        "Ignore friends"
+        "Momo",
+        "Appa",
+        "Naga",
+        "Pabu"
       ],
       "correct": 0
     },
     {
       "id": "atg-034",
-      "q": "Would this be good for mixed ages?",
+      "q": "What is the name of the Fire Nation prince who hunts Aang?",
       "choices": [
-        "No",
-        "Yes",
-        "Only silence",
-        "Only war"
+        "Ozai",
+        "Zhao",
+        "Iroh",
+        "Zuko"
       ],
       "correct": 1
     },
     {
       "id": "atg-035",
-      "q": "What is one of the best friendships?",
+      "q": "What is the name of the water tribe siblings?",
       "choices": [
-        "Only rivals",
-        "Only strangers",
-        "Team Avatar",
-        "Only villains"
+        "Aang and Gyatso",
+        "Toph and Lin",
+        "Katara and Sokka",
+        "Zuko and Azula"
       ],
       "correct": 2
     },
     {
       "id": "atg-036",
-      "q": "What is one of the Fire Nation ideas?",
+      "q": "What is the name of the show's big bad Fire Lord?",
       "choices": [
-        "A bakery",
-        "A mall",
-        "A farm",
-        "A powerful nation in the story"
+        "Bumi",
+        "Ozai",
+        "Zhao",
+        "Iroh"
       ],
       "correct": 3
     },
     {
       "id": "atg-037",
-      "q": "Would this fit TV & Movies?",
+      "q": "What is the name of the spirit world creature / koi fish?",
       "choices": [
-        "Yes",
-        "No",
-        "Only adults",
-        "Only silence"
+        "The Moon and Ocean spirits / Tui and La",
+        "Roku",
+        "Koh",
+        "Wan Shi Tong"
       ],
       "correct": 0
     },
     {
       "id": "atg-038",
-      "q": "What is one of the series strengths?",
+      "q": "What is the name of the library owl spirit?",
       "choices": [
-        "Gore",
-        "Story and heart with action",
-        "Silence",
-        "Taxes"
+        "Koh",
+        "Roku",
+        "Tui",
+        "Wan Shi Tong"
       ],
       "correct": 1
     },
     {
       "id": "atg-039",
-      "q": "Would this be a strong category?",
+      "q": "What is the name of Aang's past-life avatar mentor?",
       "choices": [
-        "No",
-        "Only silence",
-        "Yes",
-        "Only war"
+        "Avatar Kuruk",
+        "Avatar Yangchen",
+        "Avatar Roku",
+        "Avatar Kyoshi"
       ],
       "correct": 2
     },
     {
       "id": "atg-040",
-      "q": "What is one of the best kid notes?",
+      "q": "What is the name of the earth kingdom city with walls?",
       "choices": [
-        "Quit early",
-        "Be mean",
-        "Ignore friends",
-        "Even the Avatar needs friends"
+        "Kyoshi Island",
+        "Ba Sing Se",
+        "Omashu",
+        "Republic City"
       ],
       "correct": 3
     }

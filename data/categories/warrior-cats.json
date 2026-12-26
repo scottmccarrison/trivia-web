@@ -18,9 +18,9 @@
       "q": "What are the groups of wild cats called?",
       "choices": [
         "Packs",
-        "Clans",
         "Prides",
-        "Tribes"
+        "Tribes",
+        "Clans"
       ],
       "correct": 1
     },
@@ -28,10 +28,10 @@
       "id": "wrc-003",
       "q": "What is the first book in the main series?",
       "choices": [
-        "Fire and Ice",
         "Forest of Secrets",
+        "Rising Storm",
         "Into the Wild",
-        "Rising Storm"
+        "Fire and Ice"
       ],
       "correct": 2
     },
@@ -39,10 +39,10 @@
       "id": "wrc-004",
       "q": "What is the name of the forest territory where many early books take place?",
       "choices": [
-        "The city of Twolegplace only",
-        "The mountains only",
         "The ocean cliffs",
-        "The forest territories / lake is later"
+        "The forest territories / lake is later",
+        "The city of Twolegplace only",
+        "The mountains only"
       ],
       "correct": 3
     },
@@ -62,9 +62,9 @@
       "q": "What is a cat training to be a warrior called?",
       "choices": [
         "A squire",
-        "An apprentice",
         "A novice",
-        "A scout"
+        "A scout",
+        "An apprentice"
       ],
       "correct": 1
     },
@@ -72,10 +72,10 @@
       "id": "wrc-007",
       "q": "What is the leader of a Clan called?",
       "choices": [
-        "Alpha",
         "Chief cat",
+        "King",
         "Leader",
-        "King"
+        "Alpha"
       ],
       "correct": 2
     },
@@ -83,10 +83,10 @@
       "id": "wrc-008",
       "q": "What is the medicine cat's job?",
       "choices": [
-        "Hunting only",
-        "Fighting only",
         "Building dens",
-        "Healing and speaking with ancestors"
+        "Healing and speaking with ancestors",
+        "Hunting only",
+        "Fighting only"
       ],
       "correct": 3
     },
@@ -106,9 +106,9 @@
       "q": "What name ending do apprentices get when they become warriors?",
       "choices": [
         "-kit",
-        "-paw becomes a warrior name like Fireheart",
         "-star only",
-        "-fur always"
+        "-fur always",
+        "-paw becomes a warrior name like Fireheart"
       ],
       "correct": 1
     },
@@ -116,10 +116,10 @@
       "id": "wrc-011",
       "q": "What two cats are central to the first book's forest adventure?",
       "choices": [
-        "Scourge and Blood",
         "Tigerstar and Bluestar only",
+        "Bramblestar and Squirrelflight only",
         "Rusty/Fireheart and Graystripe",
-        "Bramblestar and Squirrelflight only"
+        "Scourge and Blood"
       ],
       "correct": 2
     },
@@ -127,10 +127,10 @@
       "id": "wrc-012",
       "q": "What is Fireheart's original kitty name before Clan life?",
       "choices": [
-        "Flame",
-        "Orange",
         "Ember",
-        "Rusty"
+        "Rusty",
+        "Flame",
+        "Orange"
       ],
       "correct": 3
     },
@@ -150,9 +150,9 @@
       "q": "What is a Twoleg?",
       "choices": [
         "A dog",
-        "A human",
         "A horse",
-        "A fox"
+        "A fox",
+        "A human"
       ],
       "correct": 1
     },
@@ -160,10 +160,10 @@
       "id": "wrc-015",
       "q": "What predator is often a danger in the forest besides other Clans?",
       "choices": [
-        "Lions",
         "Bears",
+        "Sharks",
         "Dogs and foxes",
-        "Sharks"
+        "Lions"
       ],
       "correct": 2
     },
@@ -171,10 +171,10 @@
       "id": "wrc-016",
       "q": "What place do medicine cats visit to speak with StarClan?",
       "choices": [
-        "The barn",
-        "The Twoleg nest",
         "The quarry only",
-        "The Moonstone / Moonpool"
+        "The Moonstone / Moonpool",
+        "The barn",
+        "The Twoleg nest"
       ],
       "correct": 3
     },
@@ -194,9 +194,9 @@
       "q": "What is the WindClan home terrain like in early books?",
       "choices": [
         "Deep swamp",
-        "Moorland / hills",
         "Desert",
-        "Ice floes"
+        "Ice floes",
+        "Moorland / hills"
       ],
       "correct": 1
     },
@@ -204,10 +204,10 @@
       "id": "wrc-019",
       "q": "What is RiverClan known for?",
       "choices": [
-        "Desert hunting",
         "Mountain climbing",
+        "City life",
         "Swimming and fish",
-        "City life"
+        "Desert hunting"
       ],
       "correct": 2
     },
@@ -215,10 +215,10 @@
       "id": "wrc-020",
       "q": "What is ShadowClan often associated with?",
       "choices": [
-        "Bright beaches",
-        "Snow camps only",
         "Farms only",
-        "Pine forest / darker reputation"
+        "Pine forest / darker reputation",
+        "Bright beaches",
+        "Snow camps only"
       ],
       "correct": 3
     },
@@ -238,9 +238,9 @@
       "q": "What happens when a Clan leader loses all nine lives?",
       "choices": [
         "They become a kit",
-        "They lose leadership / die",
         "They join StarClan instantly as leader",
-        "They move to another Clan forever"
+        "They move to another Clan forever",
+        "They lose leadership / die"
       ],
       "correct": 1
     },
@@ -248,197 +248,197 @@
       "id": "wrc-023",
       "q": "What is a deputy?",
       "choices": [
-        "A medicine cat helper",
         "A kit mentor only",
+        "A messenger bird",
         "A warrior second-in-command who may become leader",
-        "A messenger bird"
+        "A medicine cat helper"
       ],
       "correct": 2
     },
     {
       "id": "wrc-024",
-      "q": "What is one of the special series that follows cats after the original forest arc?",
+      "q": "What animal is Fireheart's sidekick Graystripe?",
       "choices": [
-        "Warrior Cats in Space",
-        "The Ocean Patrol",
-        "The Farm Cats",
-        "The New Prophecy / other arcs"
+        "A horse",
+        "A cat (gray warrior)",
+        "A dog",
+        "A fox"
       ],
       "correct": 3
     },
     {
       "id": "wrc-025",
-      "q": "What animal is Fireheart's sidekick Graystripe?",
+      "q": "What do cats use to name their young warriors?",
       "choices": [
-        "A cat (gray warrior)",
-        "A dog",
-        "A fox",
-        "A horse"
+        "Warrior names after training",
+        "Only nicknames",
+        "Numbers",
+        "Colors only"
       ],
       "correct": 0
     },
     {
       "id": "wrc-026",
-      "q": "What do cats use to name their young warriors?",
+      "q": "Who writes the Warrior Cats series?",
       "choices": [
-        "Only nicknames",
-        "Warrior names after training",
-        "Numbers",
-        "Colors only"
+        "Tui Sutherland",
+        "Suzanne Collins",
+        "Erin Hunter is the pen name",
+        "Erin Hunter"
       ],
       "correct": 1
     },
     {
       "id": "wrc-027",
-      "q": "What is one of the special powers cats sometimes have?",
+      "q": "What are the main characters of Warrior Cats?",
       "choices": [
-        "Flying",
-        "Invisibility",
-        "Prophecy / special connections to StarClan",
-        "Fire"
+        "Wolves",
+        "Horses",
+        "Cats living in forest clans",
+        "Dogs"
       ],
       "correct": 2
     },
     {
       "id": "wrc-028",
-      "q": "What is one of the forest dangers?",
+      "q": "What are the groups of cats called?",
       "choices": [
-        "Only rain",
-        "Only snow",
-        "Only sun",
-        "Twoleg machines / foxes / dogs"
+        "Houses",
+        "Clans",
+        "Packs",
+        "Tribes"
       ],
       "correct": 3
     },
     {
       "id": "wrc-029",
-      "q": "What is one of the best themes?",
+      "q": "What is the name of the first book in the first series?",
       "choices": [
-        "Loyalty and bravery",
-        "Greed",
-        "Fear",
-        "Meanness"
+        "Into the Wild",
+        "Fire and Ice",
+        "Forest of Secrets",
+        "Rising Storm"
       ],
       "correct": 0
     },
     {
       "id": "wrc-030",
-      "q": "Would this work for family trivia?",
+      "q": "What is the name of the first main character cat?",
       "choices": [
-        "No",
-        "Yes for kids who know the books",
-        "Only adults",
-        "Only silence"
+        "Graystripe",
+        "Bluestar",
+        "Ravenpaw",
+        "Fireheart / Firepaw / Firestar"
       ],
       "correct": 1
     },
     {
       "id": "wrc-031",
-      "q": "What is one of the medicine cat's tasks?",
+      "q": "What is the name of the clan Fireheart joins?",
       "choices": [
-        "Hunting only",
-        "Fighting only",
-        "Healing and talking to StarClan",
-        "Sleeping"
+        "WindClan",
+        "ShadowClan",
+        "ThunderClan",
+        "RiverClan"
       ],
       "correct": 2
     },
     {
       "id": "wrc-032",
-      "q": "What is one of the code ideas?",
+      "q": "What is the name of the forest home of the clans?",
       "choices": [
-        "The chef code",
-        "The pilot code",
-        "The driver code",
-        "The warrior code"
+        "The city",
+        "The forest / the lake later",
+        "The mountains",
+        "The desert"
       ],
       "correct": 3
     },
     {
       "id": "wrc-033",
-      "q": "Would kids 8-12 know Warrior Cats?",
+      "q": "What is the name of the afterlife / star place?",
       "choices": [
-        "Many do",
-        "No one",
-        "Only adults",
-        "Only silence"
+        "StarClan",
+        "MoonClan",
+        "SkyClan",
+        "Dark Forest"
       ],
       "correct": 0
     },
     {
       "id": "wrc-034",
-      "q": "What is one of the best parts?",
+      "q": "What is the name of the evil afterlife / dark place?",
       "choices": [
-        "Gore",
-        "Cat clans and adventure",
-        "Silence",
-        "Taxes"
+        "StarClan",
+        "The Place of No Stars",
+        "The Moonpool",
+        "The Dark Forest"
       ],
       "correct": 1
     },
     {
       "id": "wrc-035",
-      "q": "What is one of the naming examples?",
+      "q": "What is the name of the medicine cat role?",
       "choices": [
-        "Only Bob",
-        "Only 123",
-        "Fireheart style warrior names",
-        "Only red"
+        "Leader",
+        "Apprentice",
+        "Healer of the clan",
+        "Warrior"
       ],
       "correct": 2
     },
     {
       "id": "wrc-036",
-      "q": "What is one of the good messages?",
+      "q": "What is the name of the clan leader's lives?",
       "choices": [
-        "Be mean",
-        "Quit early",
-        "Ignore friends",
-        "Honor and helping your Clan"
+        "Three lives",
+        "Nine lives",
+        "Seven lives",
+        "One life"
       ],
       "correct": 3
     },
     {
       "id": "wrc-037",
-      "q": "What is one of the series' strengths?",
+      "q": "What is the name of the warrior code?",
       "choices": [
-        "Long dramatic cat sagas",
-        "Silence",
-        "Traffic",
-        "Laundry"
+        "The rules that guide clan life",
+        "The Cat Bible",
+        "The Forest Law",
+        "The Pack Rules"
       ],
       "correct": 0
     },
     {
       "id": "wrc-038",
-      "q": "What is one of the territory ideas?",
+      "q": "What is the name of the twoleg place?",
       "choices": [
-        "One cat owns all",
-        "Different clans own land",
-        "Dogs rule",
-        "Humans rule"
+        "The forest",
+        "The lake",
+        "The mountains",
+        "Human homes / twolegs"
       ],
       "correct": 1
     },
     {
       "id": "wrc-039",
-      "q": "Would this be good for a kids book round?",
+      "q": "What do the cats call humans?",
       "choices": [
-        "No",
-        "Only adults",
-        "Yes",
-        "Only silence"
+        "Bigpaws",
+        "Bipedals",
+        "Twolegs",
+        "Two-feet"
       ],
       "correct": 2
     },
     {
       "id": "wrc-040",
-      "q": "What is one of the best family notes?",
+      "q": "What do the cats call dogs?",
       "choices": [
-        "Greed",
-        "Fear",
-        "Meanness",
-        "Friendship and duty"
+        "Badgers",
+        "Dogs / sometimes \"Pack Dogs\"",
+        "Twolegs",
+        "Foxes"
       ],
       "correct": 3
     }
