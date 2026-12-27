@@ -40,19 +40,18 @@ export default {
       return getHistory(env, String(historyMatch[1] || '').toUpperCase(), url);
     }
 
-    // GET /api/room/{CODE} with Upgrade: websocket → DO
+    // GET /api/room/{CODE} → DO (websocket join, or JSON probe for existence).
     const roomMatch = path.match(/^\/api\/room\/([^/]+)$/);
     if (roomMatch) {
       const code = String(roomMatch[1] || '').toUpperCase();
       if (!isValidRoomCode(code)) {
         return json({ error: 'invalid room code' }, 404);
       }
-      if (request.headers.get('Upgrade') === 'websocket') {
-        const id = env.ROOMS.idFromName(code);
-        const stub = env.ROOMS.get(id);
-        return stub.fetch(request);
-      }
-      return json({ error: 'websocket required' }, 426);
+      const id = env.ROOMS.idFromName(code);
+      const stub = env.ROOMS.get(id);
+      // Forward both WS upgrades and plain GETs so the DO can answer
+      // "does this room exist?" (404) vs live (200).
+      return stub.fetch(request);
     }
 
     // Unknown /api/* → 404 JSON (do not fall through to SPA assets).
