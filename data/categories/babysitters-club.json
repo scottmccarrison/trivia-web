@@ -18,9 +18,9 @@
       "q": "What town do the club members live in?",
       "choices": [
         "Palo Alto, California",
+        "Stoneybrook, Connecticut",
         "Stoneybrook, New York",
-        "Pikeville, Ohio",
-        "Stoneybrook, Connecticut"
+        "Pikeville, Ohio"
       ],
       "correct": 1
     },
@@ -28,10 +28,10 @@
       "id": "bbc-003",
       "q": "Who founds the Baby-Sitters Club?",
       "choices": [
+        "Claudia Kishi",
         "Stacey McGill",
-        "Mary Anne Spier",
         "Kristy Thomas",
-        "Claudia Kishi"
+        "Mary Anne Spier"
       ],
       "correct": 2
     },
@@ -39,10 +39,10 @@
       "id": "bbc-004",
       "q": "Who is the club president?",
       "choices": [
-        "Dawn Schafer",
-        "Kristy Thomas",
         "Claudia Kishi",
-        "Stacey McGill"
+        "Stacey McGill",
+        "Dawn Schafer",
+        "Kristy Thomas"
       ],
       "correct": 3
     },
@@ -62,9 +62,9 @@
       "q": "Who is the treasurer who used to live in New York City?",
       "choices": [
         "Claudia Kishi",
+        "Stacey McGill",
         "Kristy Thomas",
-        "Mallory Pike",
-        "Stacey McGill"
+        "Mallory Pike"
       ],
       "correct": 1
     },
@@ -72,10 +72,10 @@
       "id": "bbc-007",
       "q": "Who is the shy secretary who takes club notes?",
       "choices": [
+        "Dawn Schafer",
         "Kristy Thomas",
-        "Jessi Ramsey",
         "Mary Anne Spier",
-        "Dawn Schafer"
+        "Jessi Ramsey"
       ],
       "correct": 2
     },
@@ -83,10 +83,10 @@
       "id": "bbc-008",
       "q": "Who is the California member who loves health food?",
       "choices": [
-        "Mallory Pike",
-        "Dawn Schafer",
         "Stacey McGill",
-        "Claudia Kishi"
+        "Claudia Kishi",
+        "Mallory Pike",
+        "Dawn Schafer"
       ],
       "correct": 3
     },
@@ -103,127 +103,116 @@
     },
     {
       "id": "bbc-010",
-      "q": "What is the name of Kristy's younger brother?",
+      "q": "What is Kristy's younger brother's name?",
       "choices": [
-        "Charlie",
-        "Watson",
+        "Sam",
         "David Michael",
-        "Sam"
+        "Charlie",
+        "Watson"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "bbc-011",
       "q": "What is Kristy's last name?",
       "choices": [
-        "Kishi",
-        "Thomas",
         "Spier",
-        "McGill"
+        "McGill",
+        "Thomas",
+        "Kishi"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "bbc-012",
       "q": "What sport does Kristy love and coach?",
       "choices": [
-        "Softball / baseball",
         "Soccer",
         "Basketball",
-        "Swimming"
+        "Swimming",
+        "Softball"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "bbc-013",
-      "q": "What is the name of the little-kids softball team Kristy coaches?",
+      "q": "What is the little-kids softball team Kristy coaches called?",
       "choices": [
+        "Kristy's Krushers",
         "Stoneybrook Sluggers",
         "The Baby-Sitter Slammers",
-        "SMS Strikers",
-        "Kristy's Krushers"
+        "SMS Strikers"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "bbc-014",
       "q": "Who is Mary Anne's boyfriend from Kentucky?",
       "choices": [
-        "Ben Hobart",
-        "Seth Engle",
+        "Alan Gray",
         "Logan Bruno",
-        "Alan Gray"
+        "Ben Hobart",
+        "Seth Engle"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "bbc-015",
       "q": "What health condition does Stacey have?",
       "choices": [
-        "Migraines",
-        "Diabetes",
         "Asthma",
-        "Allergies"
+        "Allergies",
+        "Diabetes",
+        "Migraines"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "bbc-016",
       "q": "What does Claudia love besides art?",
       "choices": [
-        "Mystery novels and junk food",
         "Science and labs",
         "Track and field",
-        "Ballet"
+        "Ballet",
+        "Mystery novels and junk food"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "bbc-017",
-      "q": "What is the name of the club notebook used for job notes?",
+      "q": "What is the club notebook used for job notes called?",
       "choices": [
+        "The Baby-Sitters Club notebook",
         "The job journal",
         "The Stoneybrook log",
-        "The club scrapbook",
-        "The Baby-Sitters Club notebook"
+        "The club scrapbook"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "bbc-018",
       "q": "Who is Kristy's mother later married to?",
       "choices": [
-        "John McGill",
-        "Pike Sr.",
+        "Richard Spier",
         "Watson Brewer",
-        "Richard Spier"
+        "John McGill",
+        "Pike Sr."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bbc-019",
+      "q": "What is Watson's daughter's name from Little Sister?",
+      "choices": [
+        "Karen Thomas",
+        "Emily Michelle",
+        "Karen Brewer",
+        "Claire Pike"
       ],
       "correct": 2
     },
     {
-      "id": "bbc-019",
-      "q": "What is the name of Watson's daughter from Little Sister?",
-      "choices": [
-        "Claire Pike",
-        "Karen Brewer",
-        "Karen Thomas",
-        "Emily Michelle"
-      ],
-      "correct": 3
-    },
-    {
       "id": "bbc-020",
-      "q": "What is the name of the younger Baby-Sitters Little Sister star?",
-      "choices": [
-        "Karen Brewer",
-        "Mallory Pike",
-        "Jessi Ramsey",
-        "Dawn Schafer"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "bbc-021",
       "q": "Who is the ballet-loving member who joins the club?",
       "choices": [
         "Dawn Schafer",
@@ -231,43 +220,43 @@
         "Claudia Kishi",
         "Jessi Ramsey"
       ],
-      "correct": 1
-    },
-    {
-      "id": "bbc-022",
-      "q": "Who is the book-loving member with a big family of siblings?",
-      "choices": [
-        "Dawn Schafer",
-        "Jessi Ramsey",
-        "Mallory Pike",
-        "Mary Anne Spier"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "bbc-023",
-      "q": "How many kids are in the Pike family?",
-      "choices": [
-        "Six",
-        "Eight",
-        "Five",
-        "Ten"
-      ],
       "correct": 3
     },
     {
-      "id": "bbc-024",
-      "q": "What is the name of the middle school the girls attend?",
+      "id": "bbc-021",
+      "q": "Who is the book-loving member with a big family of siblings?",
       "choices": [
-        "Stoneybrook Middle School",
-        "SMS Prep",
-        "Stoneybrook Academy",
-        "Stoneybrook High"
+        "Mallory Pike",
+        "Mary Anne Spier",
+        "Dawn Schafer",
+        "Jessi Ramsey"
       ],
       "correct": 0
     },
     {
-      "id": "bbc-025",
+      "id": "bbc-022",
+      "q": "How many kids are in the Pike family?",
+      "choices": [
+        "Five",
+        "Eight",
+        "Ten",
+        "Six"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bbc-023",
+      "q": "What is the middle school the girls attend?",
+      "choices": [
+        "SMS Prep",
+        "Stoneybrook Academy",
+        "Stoneybrook Middle School",
+        "Stoneybrook High"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bbc-024",
       "q": "What is Claudia's grandmother's name?",
       "choices": [
         "Nana",
@@ -275,43 +264,43 @@
         "Grandma Kishi",
         "Mimi"
       ],
-      "correct": 1
-    },
-    {
-      "id": "bbc-026",
-      "q": "What are Kristy's two older brothers named?",
-      "choices": [
-        "Sam and Watson",
-        "Ben and Logan",
-        "Sam and Charlie",
-        "Charlie and David"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "bbc-027",
-      "q": "Which brother drives the club to babysitting jobs?",
-      "choices": [
-        "Watson",
-        "Charlie",
-        "Sam",
-        "David Michael"
-      ],
       "correct": 3
     },
     {
-      "id": "bbc-028",
-      "q": "Who is the associate member who is also a neighbor?",
+      "id": "bbc-025",
+      "q": "What are Kristy's two older brothers named?",
       "choices": [
-        "Shannon Kilbourne",
-        "Cokie Mason",
-        "Alan Gray",
-        "Karen Brewer"
+        "Sam and Charlie",
+        "Charlie and David",
+        "Sam and Watson",
+        "Ben and Logan"
       ],
       "correct": 0
     },
     {
-      "id": "bbc-029",
+      "id": "bbc-026",
+      "q": "Which brother drives the club to babysitting jobs?",
+      "choices": [
+        "Sam",
+        "Charlie",
+        "David Michael",
+        "Watson"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bbc-027",
+      "q": "Who is the associate member who is also a neighbor?",
+      "choices": [
+        "Cokie Mason",
+        "Alan Gray",
+        "Shannon Kilbourne",
+        "Karen Brewer"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bbc-028",
       "q": "Who is the rival who sometimes competes with the club?",
       "choices": [
         "Shannon Kilbourne",
@@ -319,43 +308,43 @@
         "Alan Gray",
         "Cokie Mason"
       ],
-      "correct": 1
-    },
-    {
-      "id": "bbc-030",
-      "q": "What city did Stacey live in before Stoneybrook?",
-      "choices": [
-        "Chicago",
-        "Los Angeles",
-        "New York City",
-        "Boston"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "bbc-031",
-      "q": "What is the name of Dawn's younger brother?",
-      "choices": [
-        "Charlie",
-        "Jeff",
-        "Sam",
-        "David Michael"
-      ],
       "correct": 3
     },
     {
-      "id": "bbc-032",
-      "q": "What is Mary Anne's dad's name?",
+      "id": "bbc-029",
+      "q": "What city did Stacey live in before Stoneybrook?",
       "choices": [
-        "Richard Spier",
-        "Watson Brewer",
-        "Frank Thomas",
-        "John McGill"
+        "New York City",
+        "Boston",
+        "Chicago",
+        "Los Angeles"
       ],
       "correct": 0
     },
     {
-      "id": "bbc-033",
+      "id": "bbc-030",
+      "q": "What is Dawn's younger brother's name?",
+      "choices": [
+        "Sam",
+        "Jeff",
+        "David Michael",
+        "Charlie"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bbc-031",
+      "q": "What is Mary Anne's dad's name?",
+      "choices": [
+        "Watson Brewer",
+        "Frank Thomas",
+        "Richard Spier",
+        "John McGill"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bbc-032",
       "q": "What is Kristy's big idea in the first book?",
       "choices": [
         "Move to California",
@@ -363,62 +352,205 @@
         "Try out for a travel team",
         "Start a babysitting club with her friends"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "bbc-034",
+      "id": "bbc-033",
       "q": "What is the first book in the series called?",
       "choices": [
-        "Mary Anne Saves the Day",
-        "The Truth About Stacey",
         "Kristy's Great Idea",
-        "Claudia and Mean Janine"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "bbc-035",
-      "q": "Who has a stepbrother and stepsister after the family changes?",
-      "choices": [
-        "Kristy (Karen and Andrew Brewer)",
-        "Mary Anne",
-        "Claudia",
-        "Jessi"
+        "Claudia and Mean Janine",
+        "Mary Anne Saves the Day",
+        "The Truth About Stacey"
       ],
       "correct": 0
     },
     {
-      "id": "bbc-036",
-      "q": "What kind of drawings often appear in the books?",
+      "id": "bbc-034",
+      "q": "Who has a stepbrother and stepsister after the family changes?",
       "choices": [
-        "Paintings",
-        "Photographs",
-        "Maps only",
-        "Sketchy cartoon-style illustrations"
+        "Mary Anne",
+        "Kristy (Karen and Andrew Brewer)",
+        "Claudia",
+        "Jessi"
       ],
       "correct": 1
     },
     {
-      "id": "bbc-037",
-      "q": "Who is the shyest main club member?",
+      "id": "bbc-035",
+      "q": "What kind of drawings often appear in the books?",
       "choices": [
-        "Stacey McGill",
-        "Dawn Schafer",
-        "Mary Anne Spier",
-        "Kristy Thomas"
+        "Paintings",
+        "Photographs",
+        "Sketchy cartoon-style illustrations",
+        "Maps only"
       ],
       "correct": 2
     },
     {
-      "id": "bbc-038",
-      "q": "What is the name of the Netflix show based on the books?",
+      "id": "bbc-036",
+      "q": "Who is the shyest main club member?",
       "choices": [
-        "The Sitting Club",
-        "The Baby-Sitters Club",
-        "Baby-Sitters Inc.",
-        "Stoneybrook Club"
+        "Kristy Thomas",
+        "Stacey McGill",
+        "Dawn Schafer",
+        "Mary Anne Spier"
       ],
       "correct": 3
+    },
+    {
+      "id": "bbc-037",
+      "q": "What is the Netflix show based on the books called?",
+      "choices": [
+        "The Baby-Sitters Club",
+        "Baby-Sitters Inc.",
+        "Stoneybrook Club",
+        "The Sitting Club"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bbc-038",
+      "q": "What is Stacey's last name?",
+      "choices": [
+        "Thomas",
+        "McGill",
+        "Spier",
+        "Kishi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bbc-039",
+      "q": "What is Claudia's last name?",
+      "choices": [
+        "Thomas",
+        "McGill",
+        "Kishi",
+        "Schafer"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bbc-040",
+      "q": "What is Dawn's last name?",
+      "choices": [
+        "Spier",
+        "Thomas",
+        "Pike",
+        "Schafer"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bbc-041",
+      "q": "What is Mary Anne's last name?",
+      "choices": [
+        "Spier",
+        "Thomas",
+        "McGill",
+        "Kishi"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bbc-042",
+      "q": "What is Watson's status in the books?",
+      "choices": [
+        "A baker",
+        "A wealthy businessman",
+        "A teacher",
+        "A pilot"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bbc-043",
+      "q": "How do parents book a sitter from the club?",
+      "choices": [
+        "Parents call one number",
+        "Parents text only",
+        "Parents email only",
+        "Parents visit the school"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bbc-044",
+      "q": "What is the name of the family with many kids the club often sits for?",
+      "choices": [
+        "The Thomas family",
+        "The Brewer family",
+        "The Kishi family",
+        "The Pike family"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bbc-045",
+      "q": "Who is Karen Brewer?",
+      "choices": [
+        "Watson's daughter / Little Sister star",
+        "Kristy's sister",
+        "Mary Anne's cousin",
+        "Claudia's niece"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bbc-046",
+      "q": "What is the name of the job record besides the notebook?",
+      "choices": [
+        "The calendar only",
+        "The club record book",
+        "The phone tree",
+        "The list"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bbc-047",
+      "q": "What is Jessi known for besides babysitting?",
+      "choices": [
+        "Painting",
+        "Soccer",
+        "Ballet",
+        "Debate club"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bbc-048",
+      "q": "What is the name of the first book's author again - who writes the series?",
+      "choices": [
+        "Rachel Ren\u00e9e Russell",
+        "Jeff Kinney",
+        "Tui T. Sutherland",
+        "Ann M. Martin"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bbc-049",
+      "q": "What is the name of the club meeting time?",
+      "choices": [
+        "After school club meetings",
+        "Midnight",
+        "Only weekends",
+        "Only summers"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bbc-050",
+      "q": "What is the name of the younger Little Sister series star?",
+      "choices": [
+        "Mallory Pike",
+        "Karen Brewer",
+        "Jessi Ramsey",
+        "Dawn Schafer"
+      ],
+      "correct": 1
     }
   ]
 }

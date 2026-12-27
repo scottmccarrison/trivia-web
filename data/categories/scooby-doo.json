@@ -6,21 +6,21 @@
       "id": "scb-001",
       "q": "What kind of animal is Scooby-Doo?",
       "choices": [
-        "A Great Dane dog",
-        "A cat",
-        "A horse",
-        "A bear"
+        "A Great Dane",
+        "A beagle",
+        "A poodle",
+        "A bulldog"
       ],
       "correct": 0
     },
     {
       "id": "scb-002",
-      "q": "Who is Scooby's best friend / owner?",
+      "q": "Who is Scooby's best friend?",
       "choices": [
         "Fred",
-        "Daphne",
+        "Shaggy",
         "Velma",
-        "Shaggy Rogers"
+        "Daphne"
       ],
       "correct": 1
     },
@@ -28,10 +28,10 @@
       "id": "scb-003",
       "q": "Who is the leader of Mystery Inc. who builds traps?",
       "choices": [
-        "Scooby",
+        "Shaggy",
         "Velma",
-        "Fred Jones",
-        "Shaggy"
+        "Fred",
+        "Daphne"
       ],
       "correct": 2
     },
@@ -39,10 +39,10 @@
       "id": "scb-004",
       "q": "Who is the smart one who says Jinkies?",
       "choices": [
-        "Fred",
-        "Velma Dinkley",
         "Daphne",
-        "Shaggy"
+        "Fred",
+        "Shaggy",
+        "Velma"
       ],
       "correct": 3
     },
@@ -50,9 +50,9 @@
       "id": "scb-005",
       "q": "Who is the fashion-forward member of the gang?",
       "choices": [
-        "Daphne Blake",
+        "Daphne",
         "Velma",
-        "Scooby",
+        "Fred",
         "Shaggy"
       ],
       "correct": 0
@@ -61,10 +61,10 @@
       "id": "scb-006",
       "q": "What is Scooby's favorite food?",
       "choices": [
-        "Salad",
-        "Soap",
-        "Rocks",
-        "Scooby Snacks / food in general"
+        "Pizza",
+        "Scooby Snacks",
+        "Salads",
+        "Sushi"
       ],
       "correct": 1
     },
@@ -72,21 +72,21 @@
       "id": "scb-007",
       "q": "What does the gang often unmask?",
       "choices": [
-        "Robots only",
-        "Fish",
-        "Villains in costumes",
-        "Aliens only"
+        "A real ghost",
+        "An alien",
+        "A person in a costume",
+        "A real monster"
       ],
       "correct": 2
     },
     {
       "id": "scb-008",
-      "q": "What does Shaggy often say?",
+      "q": "What does Shaggy often say when scared?",
       "choices": [
-        "Pivot!",
-        "Zoinks!",
-        "Bazinga",
-        "How you doin'"
+        "Jinkies!",
+        "Jeepers!",
+        "Ruh-roh!",
+        "Zoinks!"
       ],
       "correct": 3
     },
@@ -95,9 +95,9 @@
       "q": "What does Velma often say?",
       "choices": [
         "Jinkies!",
-        "Ew, David",
-        "Smelly Cat",
-        "How rude"
+        "Zoinks!",
+        "Jeepers!",
+        "Ruh-roh!"
       ],
       "correct": 0
     },
@@ -105,21 +105,21 @@
       "id": "scb-010",
       "q": "What is the gang's job in a way?",
       "choices": [
-        "Doctors",
         "Pilots",
-        "Farmers",
-        "Mystery solvers"
+        "Mystery solvers",
+        "Chefs",
+        "Teachers"
       ],
       "correct": 1
     },
     {
       "id": "scb-011",
-      "q": "What does Scooby say when talking?",
+      "q": "What does Scooby say as a catchphrase?",
       "choices": [
-        "Bazinga",
-        "Let it go",
-        "Ruh-roh / Scooby-Dooby-Doo",
-        "Hello, Newman"
+        "Ruh-roh!",
+        "Jinkies!",
+        "Scooby-Dooby-Doo!",
+        "Zoinks!"
       ],
       "correct": 2
     },
@@ -127,159 +127,192 @@
       "id": "scb-012",
       "q": "Who is always hungry alongside Scooby?",
       "choices": [
-        "Shaggy",
-        "Fred",
         "Velma",
-        "Daphne"
+        "Fred",
+        "Daphne",
+        "Shaggy"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "scb-013",
-      "q": "What does Fred love?",
+      "q": "What does Fred love to build?",
       "choices": [
-        "Cooking",
-        "Farming",
-        "Sleeping",
-        "Traps and the van"
+        "Traps",
+        "Boats",
+        "Houses",
+        "Cars"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "scb-014",
       "q": "What is a typical episode ending?",
       "choices": [
-        "They sleep",
-        "They move",
-        "The villain is unmasked",
-        "They quit"
+        "They win the lottery",
+        "The villain is unmasked in a costume",
+        "They move away",
+        "They become ghosts"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "scb-015",
       "q": "What is Daphne often known for?",
       "choices": [
-        "Brave and stylish",
-        "Sleepy",
-        "Mean",
-        "Scary"
+        "Cooking",
+        "Science",
+        "Bravery and fashion sense",
+        "Sports"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "scb-016",
       "q": "What is Velma's big skill?",
       "choices": [
-        "Cooking",
-        "Flying",
         "Farming",
+        "Singing",
+        "Dancing",
         "Research and deduction"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "scb-017",
-      "q": "What color is the Mystery Machine mostly?",
+      "q": "What is the Mystery Machine mostly?",
       "choices": [
-        "All yellow",
-        "Blue and green / flower power",
+        "A green and orange van with flower power",
+        "All red",
         "All black",
-        "All red"
+        "All white"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "scb-018",
       "q": "Who often says Jinkies!?",
       "choices": [
-        "Velma",
         "Daphne",
+        "Velma",
         "Shaggy",
         "Fred"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "scb-019",
-      "q": "What does Fred love to build?",
-      "choices": [
-        "Cakes",
-        "Boats",
-        "Planes",
-        "Traps"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "scb-020",
       "q": "What is the name of the dog who solves mysteries?",
       "choices": [
-        "Blue",
+        "Scrappy-Doo",
         "Clifford",
         "Scooby-Doo",
-        "Scrappy-Doo"
+        "Blue"
       ],
       "correct": 2
     },
     {
-      "id": "scb-021",
-      "q": "What kind of dog is Scooby-Doo?",
+      "id": "scb-020",
+      "q": "What is the name of the 1969 TV show?",
       "choices": [
-        "A bulldog",
-        "A Great Dane",
-        "A beagle",
-        "A poodle"
+        "Scooby-Doo Mysteries",
+        "The Scooby Show",
+        "Mystery Inc.",
+        "Scooby-Doo, Where Are You!"
       ],
       "correct": 3
     },
     {
-      "id": "scb-022",
-      "q": "What is Scooby's best friend's name?",
+      "id": "scb-021",
+      "q": "What is the name of Scooby's tiny brave nephew?",
       "choices": [
-        "Shaggy",
-        "Fred",
-        "Velma",
-        "Daphne"
+        "Scrappy-Doo",
+        "Scooby-Dum",
+        "Scooby-Dee",
+        "Scooby-Loo"
       ],
       "correct": 0
     },
     {
-      "id": "scb-023",
-      "q": "What does Scooby say as a catchphrase?",
+      "id": "scb-022",
+      "q": "What is the gang's van called?",
       "choices": [
-        "Ruh-roh!",
-        "Jinkies!",
-        "Zoinks!",
-        "Scooby-Dooby-Doo!"
+        "The Scooby Snack",
+        "The Mystery Machine",
+        "The Ghost Bus",
+        "The Clue Cruiser"
       ],
       "correct": 1
     },
     {
-      "id": "scb-024",
-      "q": "What does Shaggy often say when scared?",
+      "id": "scb-023",
+      "q": "What is Shaggy's real first name?",
       "choices": [
-        "Jeepers!",
-        "Ruh-roh!",
-        "Zoinks!",
-        "Jinkies!"
+        "Samuel",
+        "Shaggy",
+        "Norville",
+        "Shawn"
       ],
       "correct": 2
     },
     {
-      "id": "scb-025",
-      "q": "What does Velma often say when she loses something?",
+      "id": "scb-024",
+      "q": "What is the villain reveal line often?",
       "choices": [
-        "Ruh-roh!",
         "Jinkies!",
         "Zoinks!",
-        "Jeepers!"
+        "Ruh-roh!",
+        "And I would have gotten away with it too..."
       ],
       "correct": 3
     },
     {
+      "id": "scb-025",
+      "q": "What is Scooby's speech style?",
+      "choices": [
+        "Ruh-roh / R-starting words",
+        "French",
+        "Spanish",
+        "Silent barks"
+      ],
+      "correct": 0
+    },
+    {
       "id": "scb-026",
-      "q": "What does Daphne often say?",
+      "q": "What is the name of the group that solves mysteries?",
+      "choices": [
+        "The Scooby Gang only",
+        "Mystery Inc.",
+        "The Ghostbusters",
+        "The Detectives"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "scb-027",
+      "q": "What does Fred wear around his neck?",
+      "choices": [
+        "A red cape",
+        "A black suit",
+        "A white ascot",
+        "Yellow overalls"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "scb-028",
+      "q": "What is the name of the movie with island zombies?",
+      "choices": [
+        "Scooby Island",
+        "Zombie Mystery",
+        "Island of Ghouls",
+        "Scooby-Doo on Zombie Island"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "scb-029",
+      "q": "What is Daphne's catchphrase?",
       "choices": [
         "Jeepers!",
         "Jinkies!",
@@ -289,103 +322,235 @@
       "correct": 0
     },
     {
-      "id": "scb-027",
-      "q": "Who is the leader of Mystery Inc. who drives the van?",
-      "choices": [
-        "Shaggy",
-        "Velma",
-        "Daphne",
-        "Fred"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "scb-028",
-      "q": "What is the name of the gang's van?",
-      "choices": [
-        "The Ghost Bus",
-        "The Van of Mystery",
-        "The Mystery Machine",
-        "The Scooby Snack"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "scb-029",
-      "q": "What is Scooby's favorite treat?",
-      "choices": [
-        "Ice cream",
-        "Scooby Snacks",
-        "Pizza",
-        "Burgers"
-      ],
-      "correct": 3
-    },
-    {
       "id": "scb-030",
-      "q": "What is Shaggy's favorite hobby besides eating?",
+      "q": "What is Velma famous for losing?",
       "choices": [
-        "Dancing",
-        "Painting",
-        "Chess",
-        "Eating and running away"
+        "Her keys",
+        "Her glasses",
+        "Her hat",
+        "Her shoes"
       ],
       "correct": 1
     },
     {
       "id": "scb-031",
-      "q": "What is Daphne known for besides being fashionable?",
+      "q": "What is the name of the live-action film series about the gang?",
       "choices": [
-        "Science",
-        "Sports",
-        "Getting into danger / bravery",
-        "Cooking"
+        "Mystery Movie",
+        "The Ghost Film",
+        "Scooby-Doo (live-action films)",
+        "Scooby Island"
       ],
       "correct": 2
     },
     {
       "id": "scb-032",
-      "q": "What is Velma known for?",
+      "q": "What is the name of the spinoff with Scrappy?",
       "choices": [
-        "Sports",
-        "Brains and solving clues",
-        "Fashion",
-        "Singing"
+        "Puppy Tales",
+        "Mystery Kids",
+        "Scooby and Shaggy",
+        "Scooby-Doo and Scrappy-Doo"
       ],
       "correct": 3
     },
     {
       "id": "scb-033",
-      "q": "What is the name of Scooby's nephew who is tiny and brave?",
+      "q": "What is the name of the studio that made the original show?",
       "choices": [
-        "Scooby-Dum",
-        "Scooby-Dee",
-        "Scrappy-Doo is the nephew",
-        "Scrappy-Doo"
+        "Hanna-Barbera",
+        "Disney",
+        "Nickelodeon",
+        "Pixar"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "scb-034",
+      "q": "Who drives the Mystery Machine?",
+      "choices": [
+        "Shaggy",
+        "Fred",
+        "Velma",
+        "Daphne"
       ],
       "correct": 1
     },
     {
-      "id": "scb-034",
-      "q": "What is the name of the villain-who-is-in-a-costume style of the show?",
+      "id": "scb-035",
+      "q": "What is the name of the gang's favorite treat brand?",
       "choices": [
-        "Space opera",
-        "Romance",
-        "Unmasking fake monsters",
-        "Real monsters"
+        "Mystery Munchies",
+        "Ghost Crackers",
+        "Scooby Snacks",
+        "Zoinks Bars"
       ],
       "correct": 2
     },
     {
-      "id": "scb-035",
-      "q": "What is the name of the 1969 TV show?",
+      "id": "scb-036",
+      "q": "What is the name of the cartoon chase music style?",
       "choices": [
-        "Mystery Inc.",
-        "Scooby-Doo, Where Are You!",
-        "Scooby-Doo Mysteries",
-        "The Scooby Show"
+        "Opera",
+        "Classical only",
+        "Rap",
+        "Spooky cartoon chase rock"
       ],
       "correct": 3
+    },
+    {
+      "id": "scb-037",
+      "q": "What is the name of the show's formula where the ghost is fake?",
+      "choices": [
+        "A costumed villain / real estate crook",
+        "A real ghost",
+        "A space alien",
+        "A real monster"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "scb-038",
+      "q": "What is the name of Shaggy's hobby besides eating?",
+      "choices": [
+        "Painting",
+        "Eating and running away",
+        "Farming",
+        "Chess"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "scb-039",
+      "q": "What is the name of the first show again - what year?",
+      "choices": [
+        "1985",
+        "2002",
+        "1969",
+        "1955"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "scb-040",
+      "q": "What is the name of the dog breed of Scooby-Doo?",
+      "choices": [
+        "Beagle",
+        "Poodle",
+        "Bulldog",
+        "Great Dane"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "scb-041",
+      "q": "What is the name of the gang leader's hobby?",
+      "choices": [
+        "Building traps",
+        "Cooking",
+        "Painting",
+        "Farming"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "scb-042",
+      "q": "What is the name of the smart member's glasses habit?",
+      "choices": [
+        "She loses her hat",
+        "She loses her glasses",
+        "She loses her keys",
+        "She loses her shoes"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "scb-043",
+      "q": "What is the name of the fashion member's catchphrase again?",
+      "choices": [
+        "Jinkies!",
+        "Zoinks!",
+        "Jeepers!",
+        "Ruh-roh!"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "scb-044",
+      "q": "What is the name of the hungry friend's catchphrase again?",
+      "choices": [
+        "Jinkies!",
+        "Jeepers!",
+        "Ruh-roh!",
+        "Zoinks!"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "scb-045",
+      "q": "What is the name of the dog's speech catchphrase again?",
+      "choices": [
+        "Scooby-Dooby-Doo!",
+        "Ruh-roh!",
+        "Jinkies!",
+        "Zoinks!"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "scb-046",
+      "q": "What is the name of the van's paint style again?",
+      "choices": [
+        "All red",
+        "Green and orange flower power",
+        "Black and white",
+        "Yellow and pink"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "scb-047",
+      "q": "What is the name of the team's brand of treat?",
+      "choices": [
+        "Pizza",
+        "Burgers",
+        "Scooby Snacks",
+        "Ice cream"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "scb-048",
+      "q": "What is the name of the nephew who is tiny and brave?",
+      "choices": [
+        "Scooby-Dum",
+        "Scooby-Dee",
+        "Scooby-Loo",
+        "Scrappy-Doo"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "scb-049",
+      "q": "What is the name of the original show title?",
+      "choices": [
+        "Scooby-Doo, Where Are You!",
+        "Scooby-Doo Mysteries",
+        "The Scooby Show",
+        "Mystery Inc."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "scb-050",
+      "q": "What is the name of the unmasking tradition?",
+      "choices": [
+        "A real ghost",
+        "The villain is a person in a costume",
+        "An alien",
+        "A real monster"
+      ],
+      "correct": 1
     }
   ]
 }

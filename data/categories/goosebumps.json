@@ -17,21 +17,21 @@
       "id": "gsb-002",
       "q": "What is the first Goosebumps book published?",
       "choices": [
-        "Say Cheese and Die!",
-        "Monster Blood",
         "The Haunted Mask",
-        "Welcome to Dead House"
+        "Welcome to Dead House",
+        "Monster Blood",
+        "Say Cheese and Die!"
       ],
       "correct": 1
     },
     {
       "id": "gsb-003",
-      "q": "What is the name of the famous evil dummy?",
+      "q": "What is the evil dummy's name?",
       "choices": [
+        "Mr. Wood",
         "Captain Cutler",
-        "Eddie",
         "Slappy",
-        "Mr. Wood"
+        "Eddie"
       ],
       "correct": 2
     },
@@ -39,16 +39,16 @@
       "id": "gsb-004",
       "q": "Which book introduces Slappy the Dummy?",
       "choices": [
-        "Ghost Beach",
-        "Night of the Living Dummy",
         "The Haunted Mask",
-        "Monster Blood"
+        "Monster Blood",
+        "Ghost Beach",
+        "Night of the Living Dummy"
       ],
       "correct": 3
     },
     {
       "id": "gsb-005",
-      "q": "What grows out of a can and causes trouble in a famous book?",
+      "q": "What grows out of a can and causes trouble?",
       "choices": [
         "Monster Blood",
         "Slug Slime",
@@ -62,31 +62,31 @@
       "q": "What does Carly Beth wear that she cannot easily remove?",
       "choices": [
         "A dummy face",
+        "A haunted mask",
         "A werewolf costume",
-        "A vampire cape",
-        "A haunted mask"
+        "A vampire cape"
       ],
       "correct": 1
     },
     {
       "id": "gsb-007",
-      "q": "What is the name of the camera book where photos predict trouble?",
+      "q": "What is the camera book where photos predict trouble?",
       "choices": [
+        "Click",
         "Flash Frame",
-        "Picture This",
         "Say Cheese and Die!",
-        "Click"
+        "Picture This"
       ],
       "correct": 2
     },
     {
       "id": "gsb-008",
-      "q": "Where is the scary carnival that pops up in one book?",
+      "q": "What is the first Goosebumps book again?",
       "choices": [
-        "A ghost train station",
-        "A carnival of horrors",
-        "A haunted hotel",
-        "A monster zoo"
+        "Monster Blood",
+        "The Haunted Mask",
+        "Ghost Beach",
+        "Welcome to Dead House"
       ],
       "correct": 3
     },
@@ -103,23 +103,23 @@
     },
     {
       "id": "gsb-010",
-      "q": "What is the name of the series where readers make choices?",
+      "q": "What is the choice-based Goosebumps series?",
       "choices": [
         "Choose Your Goosebumps",
+        "Give Yourself Goosebumps",
         "Goosebumps Interactive",
-        "Pick Your Fright",
-        "Give Yourself Goosebumps"
+        "Pick Your Fright"
       ],
       "correct": 1
     },
     {
       "id": "gsb-011",
-      "q": "What is the name of the later Goosebumps spinoff with a scary park?",
+      "q": "What is the later Goosebumps spinoff with a scary park?",
       "choices": [
+        "Goosebumps World",
         "Goosebumps Land",
-        "Stine World",
         "Goosebumps HorrorLand",
-        "Goosebumps World"
+        "Stine World"
       ],
       "correct": 2
     },
@@ -127,10 +127,10 @@
       "id": "gsb-012",
       "q": "What TV series brought Goosebumps to the screen in the 1990s?",
       "choices": [
-        "Round the Twist",
-        "Goosebumps (1995 TV series)",
         "Are You Afraid of the Dark?",
-        "Eerie, Indiana"
+        "Eerie, Indiana",
+        "Round the Twist",
+        "Goosebumps (1995 TV series)"
       ],
       "correct": 3
     },
@@ -147,12 +147,12 @@
     },
     {
       "id": "gsb-014",
-      "q": "What is the name of the mask book's main character?",
+      "q": "What is the mask book's main character?",
       "choices": [
         "Sarah",
+        "Carly Beth",
         "Amanda",
-        "Lizzy",
-        "Carly Beth"
+        "Lizzy"
       ],
       "correct": 1
     },
@@ -160,27 +160,27 @@
       "id": "gsb-015",
       "q": "What happens to the kids who play with the monster blood?",
       "choices": [
+        "It makes them fly",
         "It turns them invisible",
-        "It disappears",
         "It grows out of control",
-        "It makes them fly"
+        "It disappears"
       ],
       "correct": 2
     },
     {
       "id": "gsb-016",
-      "q": "What is the name of the book set in a haunted tower in London?",
+      "q": "What is the book set in a haunted tower in London?",
       "choices": [
-        "Phantom of the Auditorium",
-        "A Night in Terror Tower",
         "Ghost Beach",
-        "The Scarecrow Walks at Midnight"
+        "The Scarecrow Walks at Midnight",
+        "Phantom of the Auditorium",
+        "A Night in Terror Tower"
       ],
       "correct": 3
     },
     {
       "id": "gsb-017",
-      "q": "What is the name of the swamp werewolf book?",
+      "q": "What is the swamp werewolf book?",
       "choices": [
         "The Werewolf of Fever Swamp",
         "The Werewolf of Fever Creek",
@@ -191,256 +191,366 @@
     },
     {
       "id": "gsb-018",
-      "q": "What is the name of the boy who finds a camera that shows disasters?",
+      "q": "What is the book where kids visit a ghost beach?",
       "choices": [
-        "Slappy",
-        "Carly Beth",
-        "Steve",
-        "Greg / the photographer kid"
+        "Dead House",
+        "Ghost Beach",
+        "Camp Nightmare",
+        "Terror Tower"
       ],
       "correct": 1
     },
     {
       "id": "gsb-019",
-      "q": "What is the name of the book where kids visit a ghost beach?",
+      "q": "What is the book with a carnival of horrors?",
       "choices": [
-        "Camp Nightmare",
-        "Terror Tower",
-        "Ghost Beach",
-        "Dead House"
+        "Escape from the Carnival of Horrors",
+        "Carnival of the Creeps",
+        "One Day at HorrorLand",
+        "Night of the Carnival"
       ],
       "correct": 2
     },
     {
       "id": "gsb-020",
-      "q": "What is the name of the book with a carnival of horrors?",
+      "q": "What is the book where a boy gets a shrunken head?",
       "choices": [
-        "Night of the Carnival",
-        "One Day at HorrorLand",
-        "Escape from the Carnival of Horrors",
-        "Carnival of the Creeps"
+        "Headless",
+        "The Head",
+        "Monster Head",
+        "How I Got My Shrunken Head"
       ],
       "correct": 3
     },
     {
       "id": "gsb-021",
-      "q": "What is the name of the book where a boy gets a shrunken head?",
+      "q": "What is the book where kids stay out of a basement lab?",
       "choices": [
-        "How I Got My Shrunken Head",
-        "Headless",
-        "The Head",
-        "Monster Head"
+        "Stay Out of the Basement",
+        "Monster Blood",
+        "The Werewolf of Fever Swamp",
+        "Ghost Beach"
       ],
       "correct": 0
     },
     {
       "id": "gsb-022",
-      "q": "What is the name of the book where kids stay out of a basement lab?",
+      "q": "What is the book with a cuckoo clock that controls time?",
       "choices": [
-        "Monster Blood",
-        "The Werewolf of Fever Swamp",
-        "Ghost Beach",
-        "Stay Out of the Basement"
+        "Time Twister",
+        "The Cuckoo Clock of Doom",
+        "Clock of Fear",
+        "The Ticking"
       ],
       "correct": 1
     },
     {
       "id": "gsb-023",
-      "q": "What is the name of the book with a cuckoo clock that controls time?",
+      "q": "What is the book where a boy turns invisible?",
       "choices": [
-        "Clock of Fear",
-        "The Ticking",
-        "The Cuckoo Clock of Doom",
-        "Time Twister"
+        "Invisible Boy",
+        "The Invisible",
+        "Let's Get Invisible",
+        "See-Through"
       ],
       "correct": 2
     },
     {
       "id": "gsb-024",
-      "q": "What is the name of the book where a boy turns invisible?",
+      "q": "What is the book with egg monsters from space?",
       "choices": [
-        "See-Through",
-        "Let's Get Invisible",
-        "Invisible Boy",
-        "The Invisible"
+        "Attack of the Jack-O'-Lanterns",
+        "Deep Trouble",
+        "Be Careful What You Wish For",
+        "Egg Monsters from Mars"
       ],
       "correct": 3
     },
     {
       "id": "gsb-025",
-      "q": "What is the name of the book with egg monsters from space?",
+      "q": "What is the book where a boy gets piano lessons from a ghost?",
       "choices": [
-        "Egg Monsters from Mars",
-        "Attack of the Jack-O'-Lanterns",
-        "Deep Trouble",
-        "Be Careful What You Wish For"
+        "Piano Lessons Can Be Murder",
+        "Music of the Dead",
+        "The Ghost Musician",
+        "Keys of Terror"
       ],
       "correct": 0
     },
     {
       "id": "gsb-026",
-      "q": "What is the name of the book where a boy gets piano lessons from a ghost?",
+      "q": "What is the book with a mummy at a museum?",
       "choices": [
-        "Music of the Dead",
-        "The Ghost Musician",
-        "Keys of Terror",
-        "Piano Lessons Can Be Murder"
+        "Mummy Dearest",
+        "Return of the Mummy",
+        "The Mummy's Tomb",
+        "Curse of the Mummy"
       ],
       "correct": 1
     },
     {
       "id": "gsb-027",
-      "q": "What is the name of the book with a mummy at a museum?",
+      "q": "What is the book set at a scary summer camp?",
       "choices": [
-        "The Mummy's Tomb",
-        "Curse of the Mummy",
-        "Return of the Mummy",
-        "Mummy Dearest"
+        "Fright Camp",
+        "Monster Camp",
+        "Camp Nightmare",
+        "Camp Firewood"
       ],
       "correct": 2
     },
     {
       "id": "gsb-028",
-      "q": "What is the name of the book set at a scary summer camp?",
-      "choices": [
-        "Camp Firewood",
-        "Camp Nightmare",
-        "Fright Camp",
-        "Monster Camp"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "gsb-029",
-      "q": "What is the name of the book where a girl finds a magic camera?",
-      "choices": [
-        "Say Cheese and Die!",
-        "Click",
-        "Photo Finish",
-        "The Snapshot"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "gsb-030",
-      "q": "What is the name of the book where a boy becomes a dog?",
+      "q": "What is the book where a boy becomes a dog?",
       "choices": [
         "Dog Days",
         "Werewolf Skin",
         "The Dog",
         "My Hairiest Adventure"
       ],
+      "correct": 3
+    },
+    {
+      "id": "gsb-029",
+      "q": "What is the book where kids find a blob that eats everything?",
+      "choices": [
+        "The Blob That Ate Everyone",
+        "Monster Blood",
+        "Slime",
+        "The Blob"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gsb-030",
+      "q": "What is the book where a boy is afraid of bees?",
+      "choices": [
+        "Bee Day",
+        "Why I'm Afraid of Bees",
+        "The Hive",
+        "Buzz Kill"
+      ],
       "correct": 1
     },
     {
       "id": "gsb-031",
-      "q": "What is the name of the book where kids find a blob that eats everything?",
+      "q": "What is the book with a scarecrow that walks at midnight?",
       "choices": [
-        "Slime",
-        "The Blob",
-        "The Blob That Ate Everyone",
-        "Monster Blood"
+        "Field of Fear",
+        "Harvest of Horror",
+        "The Scarecrow Walks at Midnight",
+        "Corn Maze"
       ],
       "correct": 2
     },
     {
       "id": "gsb-032",
-      "q": "What is the name of the book where a boy is afraid of bees?",
-      "choices": [
-        "Buzz Kill",
-        "Why I'm Afraid of Bees",
-        "Bee Day",
-        "The Hive"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "gsb-033",
-      "q": "What is the name of the book with a scarecrow that walks at midnight?",
-      "choices": [
-        "The Scarecrow Walks at Midnight",
-        "Field of Fear",
-        "Harvest of Horror",
-        "Corn Maze"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "gsb-034",
-      "q": "What is the name of the book where a girl gets a cursed wish?",
+      "q": "What is the book where a girl gets a cursed wish?",
       "choices": [
         "The Wish",
         "Wishful Thinking",
         "Three Wishes",
         "Be Careful What You Wish For"
       ],
+      "correct": 3
+    },
+    {
+      "id": "gsb-033",
+      "q": "What is the book where kids call all creeps?",
+      "choices": [
+        "Calling All Creeps!",
+        "Creep Call",
+        "Night of the Creeps",
+        "The Creeps"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gsb-034",
+      "q": "What is the book where a boy and chick get mixed up?",
+      "choices": [
+        "Cluck Cluck",
+        "Chicken Chicken",
+        "Fowl Play",
+        "The Chicken"
+      ],
       "correct": 1
     },
     {
       "id": "gsb-035",
-      "q": "What is the name of the book where a boy finds a dog collar that changes him?",
+      "q": "What is Goosebumps known for?",
       "choices": [
-        "My Hairiest Adventure",
-        "Werewolf Skin",
-        "The Barking Ghost",
-        "Dog Days"
+        "Romance novels",
+        "Sports stories",
+        "Kid-friendly scares with twist endings",
+        "Space operas"
       ],
       "correct": 2
     },
     {
       "id": "gsb-036",
-      "q": "What is the name of the book where kids call all creeps?",
+      "q": "What is the mask book's item / villain?",
       "choices": [
-        "The Creeps",
-        "Calling All Creeps!",
-        "Creep Call",
-        "Night of the Creeps"
+        "A camera",
+        "A dummy",
+        "A blob",
+        "A haunted mask"
       ],
       "correct": 3
     },
     {
       "id": "gsb-037",
-      "q": "What is the name of the book where a boy and chick get mixed up?",
+      "q": "What is the camera that shows disasters?",
       "choices": [
-        "Chicken Chicken",
-        "Cluck Cluck",
-        "Fowl Play",
-        "The Chicken"
+        "Say Cheese and Die!",
+        "Photo Finish",
+        "Picture Perfect",
+        "Click"
       ],
       "correct": 0
     },
     {
       "id": "gsb-038",
-      "q": "What is Goosebumps known for?",
+      "q": "What is the book with a living dummy again?",
       "choices": [
-        "Romance novels",
-        "Sports stories",
-        "Space operas",
-        "Kid-friendly scares with twist endings"
+        "The Haunted Mask",
+        "Night of the Living Dummy",
+        "Monster Blood",
+        "Ghost Beach"
       ],
       "correct": 1
     },
     {
       "id": "gsb-039",
-      "q": "What is the name of the book where a girl becomes a mummy's helper?",
+      "q": "What is the green goo that grows again?",
       "choices": [
-        "Tomb of Terror",
-        "The Mummy's Curse",
-        "Return of the Mummy",
-        "Mummy Dearest"
+        "Slime",
+        "Goo",
+        "Monster Blood",
+        "Jelly"
       ],
       "correct": 2
     },
     {
       "id": "gsb-040",
-      "q": "What is the name of the book where a girl finds a weird camera?",
+      "q": "What is the choice-based series again?",
       "choices": [
-        "Click",
-        "Say Cheese and Die!",
-        "Flash",
-        "Picture Perfect"
+        "Choose Your Goosebumps",
+        "Goosebumps Interactive",
+        "Pick Your Fright",
+        "Give Yourself Goosebumps"
       ],
       "correct": 3
+    },
+    {
+      "id": "gsb-041",
+      "q": "What is the scary park spinoff again?",
+      "choices": [
+        "Goosebumps HorrorLand",
+        "Goosebumps World",
+        "Goosebumps Land",
+        "Stine World"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gsb-042",
+      "q": "What is the swamp werewolf book again?",
+      "choices": [
+        "The Werewolf of Fever Creek",
+        "The Werewolf of Fever Swamp",
+        "How I Met My Werewolf",
+        "Werewolf Skin"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gsb-043",
+      "q": "What is the basement lab book again?",
+      "choices": [
+        "Monster Blood",
+        "Ghost Beach",
+        "Stay Out of the Basement",
+        "Camp Nightmare"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gsb-044",
+      "q": "What is the mummy book again?",
+      "choices": [
+        "Mummy Dearest",
+        "The Mummy's Tomb",
+        "Curse of the Mummy",
+        "Return of the Mummy"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gsb-045",
+      "q": "What is the first book again?",
+      "choices": [
+        "Welcome to Dead House",
+        "Say Cheese and Die!",
+        "Monster Blood",
+        "The Haunted Mask"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gsb-046",
+      "q": "What is the author again?",
+      "choices": [
+        "Stephen King",
+        "R.L. Stine",
+        "Alvin Schwartz",
+        "Gary Paulsen"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gsb-047",
+      "q": "What is the dummy's name again?",
+      "choices": [
+        "Mr. Wood",
+        "Captain Cutler",
+        "Slappy",
+        "Eddie"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gsb-048",
+      "q": "What is the haunted mask book's character again?",
+      "choices": [
+        "Sarah",
+        "Amanda",
+        "Lizzy",
+        "Carly Beth"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gsb-049",
+      "q": "What is the camera book again?",
+      "choices": [
+        "Say Cheese and Die!",
+        "Click",
+        "Photo Finish",
+        "Picture Perfect"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gsb-050",
+      "q": "What is the series known for again?",
+      "choices": [
+        "Romance novels",
+        "Kid-friendly scares with twist endings",
+        "Sports stories",
+        "Space operas"
+      ],
+      "correct": 1
     }
   ]
 }
