@@ -17,32 +17,32 @@
       "id": "din-002",
       "q": "What period is known as the \"Age of Dinosaurs\"?",
       "choices": [
-        "Cenozoic Era",
         "Mesozoic Era",
         "Jurassic only",
-        "Paleozoic Era"
+        "Paleozoic Era",
+        "Cenozoic Era"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "din-003",
       "q": "What dinosaur is famous for its tiny arms and massive jaws?",
       "choices": [
-        "Triceratops",
         "Velociraptor",
         "Stegosaurus",
-        "Tyrannosaurus rex"
+        "Tyrannosaurus rex",
+        "Triceratops"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "din-004",
       "q": "What dinosaur had three horns and a large frill?",
       "choices": [
-        "Stegosaurus",
-        "Parasaurolophus",
         "Ankylosaurus",
-        "Triceratops"
+        "Triceratops",
+        "Stegosaurus",
+        "Parasaurolophus"
       ],
       "correct": 3
     },
@@ -50,12 +50,12 @@
       "id": "din-005",
       "q": "What dinosaur had two rows of bony plates along its back?",
       "choices": [
+        "Stegosaurus",
         "Brachiosaurus",
         "Triceratops",
-        "Stegosaurus",
         "Allosaurus"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "din-006",
@@ -66,40 +66,40 @@
         "Plesiosaur",
         "Pterosaur"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "din-007",
       "q": "What mass extinction event ended the age of non-avian dinosaurs?",
       "choices": [
-        "Permian-Triassic extinction",
         "Cretaceous-Paleogene extinction",
         "Triassic-Jurassic extinction",
-        "Late Devonian extinction"
+        "Late Devonian extinction",
+        "Permian-Triassic extinction"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "din-008",
       "q": "What dinosaur is known for its long neck and enormous size?",
       "choices": [
+        "Stegosaurus",
         "Brachiosaurus",
         "Velociraptor",
-        "T. rex",
-        "Stegosaurus"
+        "T. rex"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "din-009",
       "q": "What bird-like dinosaur had feathers and lived in the Cretaceous?",
       "choices": [
+        "Velociraptor",
         "Triceratops",
         "Apatosaurus",
-        "Velociraptor",
         "Stegosaurus"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "din-010",
@@ -110,40 +110,40 @@
         "Stegosaurus",
         "Plesiosaur"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "din-011",
       "q": "What fossil evidence includes bones, teeth, and footprints?",
       "choices": [
-        "Amber only",
-        "Trace fossils and body fossils",
         "Petrified wood only",
-        "Meteorites"
+        "Meteorites",
+        "Trace fossils and body fossils",
+        "Amber only"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "din-012",
       "q": "What scientist studies dinosaurs?",
       "choices": [
+        "Biologist",
         "Paleontologist",
         "Archaeologist",
-        "Geologist only",
-        "Biologist"
+        "Geologist only"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "din-013",
       "q": "What early bird-like dinosaur had feathers and wings?",
       "choices": [
+        "Archaeopteryx",
         "Spinosaurus",
         "Compsognathus",
-        "Archaeopteryx",
         "Dilophosaurus"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "din-014",
@@ -154,282 +154,128 @@
         "Tyrannosaurus",
         "Velociraptor"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "din-015",
       "q": "What era came after the dinosaurs became extinct?",
       "choices": [
-        "Mesozoic Era",
         "Precambrian",
+        "Paleozoic Era",
         "Cenozoic Era",
-        "Paleozoic Era"
+        "Mesozoic Era"
       ],
       "correct": 2
     },
     {
       "id": "din-016",
-      "q": "What color is produced by mixing black and white?",
+      "q": "What period are most famous dinosaurs from?",
       "choices": [
-        "Black",
-        "Brown",
-        "Grey",
-        "White"
+        "The Bronze Age",
+        "The Mesozoic (Triassic, Jurassic, Cretaceous)",
+        "The Ice Age",
+        "The Stone Age"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "din-017",
-      "q": "When was Salvador Dali's painting, \"The Persistence of Memory,\" completed?",
+      "q": "What dinosaur is famous for its long neck?",
       "choices": [
-        "1932",
-        "1929",
-        "1934",
-        "1931"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "din-018",
-      "q": "What nationality was the famous artist Pablo Picasso?",
-      "choices": [
-        "French",
-        "Italian",
-        "German",
-        "Spanish"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "din-019",
-      "q": "Paul Gauguin moved to which country in 1895?",
-      "choices": [
-        "Tahiti",
-        "France",
-        "Atuona",
-        "Lithuania"
+        "Brontosaurus / Apatosaurus",
+        "T. rex",
+        "Triceratops",
+        "Stegosaurus"
       ],
       "correct": 0
     },
     {
-      "id": "din-020",
-      "q": "Who painted the epic mural Guernica?",
+      "id": "din-018",
+      "q": "What dinosaur had three horns?",
       "choices": [
-        "Francisco Goya",
-        "Leonardo da Vinci",
-        "Pablo Picasso",
-        "Henri Matisse"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "din-021",
-      "q": "What is another name for La Gioconda / La Joconde?",
-      "choices": [
-        "The Girl with a Pearl Earring",
-        "The Mona Lisa",
-        "The Starry Night",
-        "Sunflowers"
+        "T. rex",
+        "Velociraptor",
+        "Stegosaurus",
+        "Triceratops"
       ],
       "correct": 1
     },
     {
-      "id": "din-022",
-      "q": "Which one of these colors are not featured in Mondrian's Broadway Boogie-Woogie?",
+      "id": "din-019",
+      "q": "What dinosaur had plates on its back?",
       "choices": [
-        "Blue",
-        "Green",
-        "Yellow",
-        "Red"
+        "Triceratops",
+        "Brachiosaurus",
+        "Stegosaurus",
+        "T. rex"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "din-020",
+      "q": "What does \"dinosaur\" mean?",
+      "choices": [
+        "Stone animal",
+        "Terrible lizard",
+        "Big bird",
+        "Old bone"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "din-021",
+      "q": "What ended the age of dinosaurs (most scientists think)?",
+      "choices": [
+        "An asteroid impact / massive climate change",
+        "A new ice cream",
+        "A volcano only",
+        "Humans"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "din-022",
+      "q": "What is a paleontologist?",
+      "choices": [
+        "A type of dinosaur",
+        "A rock star",
+        "A pilot",
+        "A scientist who studies fossils and prehistoric life"
       ],
       "correct": 1
     },
     {
       "id": "din-023",
-      "q": "Which painting was not made by Vincent Van Gogh?",
+      "q": "What are fossils?",
       "choices": [
-        "Caf Terrace at Night",
-        "The Ninth Wave",
-        "Bedroom In Arles",
-        "Starry Night"
+        "Modern bones only",
+        "Footprints only of humans",
+        "Preserved remains or traces of ancient life",
+        "Living dinosaurs"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "din-024",
-      "q": "Which of these are the name of a famous marker brand?",
+      "q": "What was the largest land dinosaur (among the biggest)?",
       "choices": [
-        "Dopix",
-        "Copic",
-        "Cofix",
-        "Marx"
+        "T. rex",
+        "Argentinosaurus / large sauropods",
+        "Velociraptor",
+        "Compsognathus"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "din-025",
-      "q": "Who painted \"The Scream\"?",
+      "q": "Were dinosaurs reptiles?",
       "choices": [
-        "Edvard Munch",
-        "Vincent Van Gogh",
-        "Picasso",
-        "Henri Matisse"
+        "Yes, they were reptiles (non-avian)",
+        "They were mammals",
+        "They were fish",
+        "They were birds only"
       ],
       "correct": 0
-    },
-    {
-      "id": "din-026",
-      "q": "Which artist painted the late 15th century mural 'The Last Supper'?",
-      "choices": [
-        "Piero della Francesca",
-        "Paolo Uccello",
-        "Leonardo da Vinci",
-        "Luca Pacioli"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "din-027",
-      "q": "Who painted the painting \"Nighthawks\"?",
-      "choices": [
-        "Johannes Vermeer",
-        "Vincent van Gogh",
-        "Edward Hopper",
-        "Salvador Dali"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "din-028",
-      "q": "What is the world's oldest known piece of fiction?",
-      "choices": [
-        "Epic of Gilgamesh",
-        "Papyrus of Ani",
-        "Code of Hammurabi",
-        "Rosetta Stone"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "din-029",
-      "q": "Which of these is not an additional variation of the color purple?",
-      "choices": [
-        "Byzantium",
-        "Kobicha",
-        "Pomp and Power",
-        "Palatinate"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "din-030",
-      "q": "What were Marcel Duchamp's readymades?",
-      "choices": [
-        "a series focused on color and light as opposed to line and shape",
-        "utilitarian objects elevated to the status of art",
-        "paintings with a barely visible outlined square",
-        "a group of identical steel boxes jutting from the wall"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "din-031",
-      "q": "Painter Piet Mondrian (1872 - 1944) was a part of what movement?",
-      "choices": [
-        "Precisionism",
-        "Cubism",
-        "Neoplasticism",
-        "Impressionism"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "din-032",
-      "q": "The painting \"Guernica\" by Pablo Picasso expressed emotions of dread in response to which war?",
-      "choices": [
-        "World War I",
-        "Spanish Civil War",
-        "The Crimean War",
-        "Spanish-American War"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "din-033",
-      "q": "In \"Last Supper\" by Leonardo Da Vinci, what two colors were the robes worn by Jesus?",
-      "choices": [
-        "Red and Blue",
-        "Red and White",
-        "Red and Yellow",
-        "Red and Black"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "din-034",
-      "q": "Which artist is famous for cutting off his ear?",
-      "choices": [
-        "Salvador Dali",
-        "Vincent van Gogh",
-        "Rembrandt",
-        "Michelangelo"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "din-035",
-      "q": "Who painted \"American Gothic\"?",
-      "choices": [
-        "Anita Malfatti",
-        "Pablo Picasso",
-        "Marc Chagall",
-        "Grant Wood"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "din-036",
-      "q": "How many paint and pastel versions of \"The Scream\" is Norwegian painter Edvard Munch believed to have produced?",
-      "choices": [
-        "1",
-        "4",
-        "3",
-        "2"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "din-037",
-      "q": "Which artist's style was to use small different colored dots to create a picture?",
-      "choices": [
-        "Georges Seurat",
-        "Paul Czanne",
-        "Vincent Van Gogh",
-        "Henri Rousseau"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "din-038",
-      "q": "What nationality was the surrealist painter Salvador Dali?",
-      "choices": [
-        "Italian",
-        "French",
-        "Portuguese",
-        "Spanish"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "din-039",
-      "q": "What is the name of Eragon's dragon in \"Eragon\"?",
-      "choices": [
-        "Glaedr",
-        "Thorn",
-        "Saphira",
-        "Arya"
-      ],
-      "correct": 2
     }
   ]
 }

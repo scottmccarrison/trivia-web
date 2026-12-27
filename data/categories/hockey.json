@@ -4,430 +4,276 @@
   "questions": [
     {
       "id": "hck-001",
-      "q": "What term describes clothing produced quickly to match trends?",
+      "q": "How many players per team are on the ice (including the goalie)?",
       "choices": [
-        "Vintage",
-        "Ready-to-wear",
-        "Fast fashion",
-        "Haute couture"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "hck-002",
-      "q": "What natural protein fiber comes from sheep and is used in sweaters?",
-      "choices": [
-        "Cotton",
-        "Silk",
-        "Polyester",
-        "Wool"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "hck-003",
-      "q": "What fashion designer founded the house known for the New Look in 1947?",
-      "choices": [
-        "Christian Dior",
-        "Yves Saint Laurent",
-        "Hubert de Givenchy",
-        "Coco Chanel"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "hck-004",
-      "q": "On what date is Independence Day celebrated in the United States?",
-      "choices": [
-        "September 17",
-        "July 4",
-        "July 1",
-        "June 14"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "hck-005",
-      "q": "What U.S. holiday is celebrated on the fourth Thursday of November?",
-      "choices": [
-        "Columbus Day",
-        "Memorial Day",
-        "Labor Day",
-        "Thanksgiving"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "hck-007",
-      "q": "What winter holiday is associated with a decorated tree and gift-giving in many countries?",
-      "choices": [
-        "Diwali",
-        "Christmas",
-        "Hanukkah",
-        "Kwanzaa only"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "hck-008",
-      "q": "What Jewish festival of lights lasts eight nights?",
-      "choices": [
-        "Hanukkah",
-        "Yom Kippur",
-        "Passover",
-        "Rosh Hashanah"
+        "Six",
+        "Five",
+        "Seven",
+        "Four"
       ],
       "correct": 0
     },
     {
-      "id": "hck-009",
-      "q": "What Hindu festival of lights is celebrated with lamps and fireworks?",
+      "id": "hck-002",
+      "q": "What is a goal worth?",
       "choices": [
-        "Diwali",
-        "Holi",
-        "Onam",
-        "Navratri"
+        "Two points",
+        "Three points",
+        "Six points",
+        "One point"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hck-003",
+      "q": "How many periods are in a hockey game?",
+      "choices": [
+        "Four",
+        "One",
+        "Three",
+        "Two"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hck-004",
+      "q": "How long is an NHL period?",
+      "choices": [
+        "10 minutes",
+        "20 minutes",
+        "15 minutes",
+        "25 minutes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hck-005",
+      "q": "What is it called when a player scores three goals in one game?",
+      "choices": [
+        "A hat trick",
+        "A brace",
+        "A power play",
+        "A shutout"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hck-006",
+      "q": "What is a power play?",
+      "choices": [
+        "A faceoff",
+        "A shootout",
+        "An icing",
+        "When one team has more players due to a penalty"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hck-007",
+      "q": "What is a penalty box?",
+      "choices": [
+        "The bench",
+        "The locker room",
+        "Where a player sits after a penalty",
+        "The goal"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hck-008",
+      "q": "What is a slap shot?",
+      "choices": [
+        "A faceoff",
+        "A hard shot with a big wind-up",
+        "A soft pass",
+        "A save"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hck-009",
+      "q": "What is a wrist shot?",
+      "choices": [
+        "A quick shot using wrist snap",
+        "A slap shot",
+        "A body check",
+        "An icing"
       ],
       "correct": 0
     },
     {
       "id": "hck-010",
-      "q": "What Christian holiday celebrates the resurrection of Jesus?",
+      "q": "What is a hat trick celebrated with?",
       "choices": [
-        "Pentecost",
-        "Epiphany",
-        "Christmas",
-        "Easter"
+        "A cake",
+        "A parade",
+        "A medal",
+        "Fans throwing hats on the ice"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "hck-011",
-      "q": "What U.S. holiday honors military members who died in service?",
+      "q": "What is the Stanley Cup?",
       "choices": [
-        "Veterans Day",
-        "Armed Forces Day",
-        "Labor Day",
-        "Memorial Day"
+        "The NBA trophy",
+        "The World Cup",
+        "The NHL championship trophy",
+        "The Super Bowl trophy"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "hck-012",
-      "q": "What holiday celebrates romantic love on February 14?",
+      "q": "What is a faceoff?",
       "choices": [
-        "Sweetest Day",
-        "April Fools' Day",
-        "Valentine's Day",
-        "Mother's Day"
+        "A line change",
+        "Dropping the puck to start or restart play",
+        "A penalty",
+        "A goal"
       ],
       "correct": 3
     },
     {
       "id": "hck-013",
-      "q": "What Irish holiday is celebrated on March 17?",
+      "q": "What is icing?",
       "choices": [
-        "Bastille Day",
-        "St. Andrew's Day",
-        "St. Patrick's Day",
-        "St. George's Day"
+        "Shooting the puck across both red lines without it being touched",
+        "A goal",
+        "A penalty shot",
+        "A hat trick"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "hck-014",
-      "q": "What holiday marks the beginning of the Christian season of Lent?",
+      "q": "What is a shutout?",
       "choices": [
-        "Epiphany",
-        "Mardi Gras / Carnival season",
-        "All Saints' Day",
-        "Advent"
+        "A hat trick",
+        "A power play",
+        "A fight",
+        "A goalie allowing zero goals"
       ],
       "correct": 1
     },
     {
       "id": "hck-015",
-      "q": "What secular holiday is celebrated on April 1 with practical jokes?",
+      "q": "What is a breakaway?",
       "choices": [
-        "May Day",
-        "Pi Day",
-        "Groundhog Day",
-        "April Fools' Day"
+        "A faceoff",
+        "A line change",
+        "A player skating alone toward the goalie",
+        "A fight"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "hck-016",
-      "q": "What festival marks the end of Ramadan?",
+      "q": "What is a body check?",
       "choices": [
-        "Mawlid",
-        "Laylat al-Qadr",
-        "Eid al-Fitr",
-        "Eid al-Adha"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "hck-017",
-      "q": "What U.S. holiday is dedicated to workers and is in September?",
-      "choices": [
-        "Veterans Day",
-        "Memorial Day",
-        "Labor Day",
-        "Presidents Day"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "hck-018",
-      "q": "What Chinese festival is also called the Spring Festival?",
-      "choices": [
-        "Dragon Boat Festival",
-        "Mid-Autumn Festival",
-        "Lunar New Year",
-        "Qingming Festival"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "hck-019",
-      "q": "What language has the most native speakers worldwide?",
-      "choices": [
-        "Spanish",
-        "English",
-        "Hindi",
-        "Mandarin Chinese"
+        "A save",
+        "Legal contact to separate a player from the puck",
+        "A penalty always",
+        "A goal"
       ],
       "correct": 3
     },
     {
-      "id": "hck-020",
-      "q": "What language family does English belong to?",
+      "id": "hck-017",
+      "q": "What is the blue line used for?",
       "choices": [
-        "Romance",
-        "Slavic",
-        "Celtic",
-        "Germanic"
+        "Offsides / zone markings",
+        "A goal line",
+        "A bench line",
+        "A fan line"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hck-018",
+      "q": "How many minutes is a minor penalty?",
+      "choices": [
+        "Five",
+        "Ten",
+        "One",
+        "Two"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hck-019",
+      "q": "What is a major penalty?",
+      "choices": [
+        "One minute",
+        "Ten minutes",
+        "Five minutes in the box",
+        "Two minutes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hck-020",
+      "q": "What is the name of the NHL team from Toronto?",
+      "choices": [
+        "The Rangers",
+        "The Maple Leafs",
+        "The Canadiens",
+        "The Bruins"
       ],
       "correct": 3
     },
     {
       "id": "hck-021",
-      "q": "What ancient language is the root of French, Spanish, and Italian?",
+      "q": "What is overtime called in the NHL playoffs?",
       "choices": [
-        "Arabic",
-        "Greek",
-        "Latin",
-        "Sanskrit"
+        "Sudden death",
+        "A shootout always",
+        "Penalty kicks",
+        "Extra innings"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "hck-022",
-      "q": "What writing system is used for Japanese along with kanji?",
+      "q": "What do players wear on their hands?",
       "choices": [
-        "Hangul",
-        "Kana",
-        "Cyrillic",
-        "Devanagari"
+        "Mittens",
+        "Nothing",
+        "Braces",
+        "Gloves"
       ],
       "correct": 1
     },
     {
       "id": "hck-023",
-      "q": "What language is primarily spoken in Iran?",
+      "q": "What is a goalie's stick used for?",
       "choices": [
-        "Persian (Farsi)",
-        "Arabic",
-        "Turkish",
-        "Kurdish only"
+        "Faceoffs only",
+        "Checking from behind illegally",
+        "Stopping and playing the puck",
+        "Scoring goals"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "hck-024",
-      "q": "What language family includes Spanish, French, and Portuguese?",
+      "q": "What is a delayed penalty?",
       "choices": [
-        "Germanic",
-        "Indo-Aryan",
-        "Slavic",
-        "Romance"
+        "A hat trick",
+        "Play continues until the offending team touches the puck",
+        "The game stops instantly always",
+        "A goal"
       ],
       "correct": 3
     },
     {
       "id": "hck-025",
-      "q": "What is the most widely spoken language in India by number of speakers?",
+      "q": "What surface is hockey played on?",
       "choices": [
-        "Hindi",
-        "Telugu",
-        "Bengali",
-        "Marathi"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "hck-026",
-      "q": "What constructed international language was created by L. L. Zamenhof?",
-      "choices": [
-        "Volapuk",
-        "Interlingua",
-        "Esperanto",
-        "Lojban"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "hck-027",
-      "q": "What language uses the Hangul alphabet?",
-      "choices": [
-        "Korean",
-        "Japanese",
-        "Mongolian",
-        "Chinese"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "hck-028",
-      "q": "What language is the primary official language of Switzerland alongside others?",
-      "choices": [
-        "German",
-        "Dutch",
-        "Swedish",
-        "English"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "hck-029",
-      "q": "What Semitic language is written right-to-left and is sacred in Islam?",
-      "choices": [
-        "Arabic",
-        "Hebrew",
-        "Amharic",
-        "Aramaic"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "hck-030",
-      "q": "What language family does Russian belong to?",
-      "choices": [
-        "Slavic",
-        "Romance",
-        "Baltic",
-        "Germanic"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "hck-031",
-      "q": "What is the oldest known written language of Mesopotamia?",
-      "choices": [
-        "Akkadian",
-        "Sumerian",
-        "Aramaic",
-        "Babylonian"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "hck-032",
-      "q": "What language has the largest number of total speakers including second language?",
-      "choices": [
-        "Spanish",
-        "Hindi",
-        "English",
-        "Mandarin Chinese"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "hck-033",
-      "q": "Who is the king of the Greek gods?",
-      "choices": [
-        "Poseidon",
-        "Apollo",
-        "Zeus",
-        "Hades"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "hck-034",
-      "q": "Who is the Greek god of the sea?",
-      "choices": [
-        "Zeus",
-        "Ares",
-        "Poseidon",
-        "Hermes"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "hck-035",
-      "q": "Who is the Greek god of the underworld?",
-      "choices": [
-        "Zeus",
-        "Hades",
-        "Apollo",
-        "Poseidon"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "hck-036",
-      "q": "Who is the Norse god of thunder?",
-      "choices": [
-        "Odin",
-        "Loki",
-        "Thor",
-        "Tyr"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "hck-037",
-      "q": "Who is the Greek goddess of wisdom?",
-      "choices": [
-        "Athena",
-        "Hera",
-        "Aphrodite",
-        "Artemis"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "hck-038",
-      "q": "Who is the Greek god of war?",
-      "choices": [
-        "Apollo",
-        "Ares",
-        "Hermes",
-        "Hephaestus"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "hck-039",
-      "q": "Who is the Roman equivalent of Greek Zeus?",
-      "choices": [
-        "Mars",
-        "Neptune",
-        "Jupiter",
-        "Saturn"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "hck-040",
-      "q": "Who is the Greek messenger god?",
-      "choices": [
-        "Hermes",
-        "Apollo",
-        "Ares",
-        "Hephaestus"
+        "Ice",
+        "Grass",
+        "Turf",
+        "Wood"
       ],
       "correct": 0
     }

@@ -4,432 +4,278 @@
   "questions": [
     {
       "id": "wcu-001",
-      "q": "Who wrote \"Leviathan\" about the social contract and sovereign power?",
+      "q": "What country is known for sushi?",
       "choices": [
-        "Montesquieu",
-        "John Locke",
-        "Jean-Jacques Rousseau",
-        "Thomas Hobbes"
+        "Japan",
+        "Italy",
+        "Mexico",
+        "France"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "wcu-002",
-      "q": "Which philosopher wrote \"On Liberty\"?",
+      "q": "What country is known for pizza?",
       "choices": [
-        "John Locke",
-        "Karl Marx",
-        "John Stuart Mill",
-        "Adam Smith"
+        "Japan",
+        "India",
+        "Brazil",
+        "Italy"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "wcu-003",
-      "q": "Who wrote \"The Prince\" about political power?",
+      "q": "What country is known for tacos?",
       "choices": [
-        "Erasmus",
-        "Thomas More",
-        "Francis Bacon",
-        "Niccolo Machiavelli"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "wcu-004",
-      "q": "Which ancient philosopher founded the Lyceum?",
-      "choices": [
-        "Plato",
-        "Aristotle",
-        "Socrates",
-        "Zeno"
+        "Greece",
+        "Thailand",
+        "Mexico",
+        "China"
       ],
       "correct": 2
     },
     {
-      "id": "wcu-005",
-      "q": "Who is associated with the method of systematic doubt?",
+      "id": "wcu-004",
+      "q": "What is the main ingredient in traditional guacamole?",
       "choices": [
-        "John Locke",
-        "Immanuel Kant",
-        "David Hume",
-        "Rene Descartes"
+        "Lime",
+        "Avocado",
+        "Tomato",
+        "Onion"
       ],
       "correct": 3
+    },
+    {
+      "id": "wcu-005",
+      "q": "What country is known for croissants?",
+      "choices": [
+        "France",
+        "Germany",
+        "Spain",
+        "Belgium"
+      ],
+      "correct": 0
     },
     {
       "id": "wcu-006",
-      "q": "Which philosopher wrote \"Being and Time\"?",
+      "q": "What is the main ingredient in traditional hummus?",
       "choices": [
-        "Martin Heidegger",
-        "Jean-Paul Sartre",
-        "Simone de Beauvoir",
-        "Albert Camus"
+        "Lentils",
+        "Rice",
+        "Wheat",
+        "Chickpeas"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "wcu-007",
-      "q": "Who wrote \"A Treatise of Human Nature\"?",
+      "q": "What country is known for curry dishes?",
       "choices": [
-        "George Berkeley",
-        "David Hume",
-        "Francis Bacon",
-        "John Locke"
+        "Peru",
+        "Canada",
+        "India",
+        "Italy"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "wcu-008",
-      "q": "Who wrote \"The Raven\"?",
+      "q": "What is tofu made from?",
       "choices": [
-        "Edgar Allan Poe",
-        "Robert Frost",
-        "Walt Whitman",
-        "Emily Dickinson"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "wcu-009",
-      "q": "Who wrote \"I Wandered Lonely as a Cloud\"?",
-      "choices": [
-        "Samuel Taylor Coleridge",
-        "William Wordsworth",
-        "Percy Bysshe Shelley",
-        "John Keats"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "wcu-010",
-      "q": "Who wrote the play \"Hamlet\" and 154 sonnets?",
-      "choices": [
-        "William Shakespeare",
-        "Ben Jonson",
-        "Christopher Marlowe",
-        "John Milton"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "wcu-011",
-      "q": "Who wrote \"Paradise Lost\"?",
-      "choices": [
-        "John Milton",
-        "Edmund Spenser",
-        "Geoffrey Chaucer",
-        "William Blake"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "wcu-012",
-      "q": "Who wrote \"The Waste Land\"?",
-      "choices": [
-        "Ezra Pound",
-        "T. S. Eliot",
-        "W. B. Yeats",
-        "Wallace Stevens"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "wcu-014",
-      "q": "Who wrote \"Because I could not stop for Death\"?",
-      "choices": [
-        "Elizabeth Barrett Browning",
-        "Christina Rossetti",
-        "Sylvia Plath",
-        "Emily Dickinson"
+        "Corn",
+        "Soybeans",
+        "Rice",
+        "Wheat"
       ],
       "correct": 3
     },
     {
-      "id": "wcu-015",
-      "q": "Who wrote \"The Road Not Taken\"?",
+      "id": "wcu-009",
+      "q": "What country is known for paella?",
       "choices": [
-        "Carl Sandburg",
-        "Wallace Stevens",
-        "Robert Frost",
-        "Langston Hughes"
+        "Spain",
+        "Portugal",
+        "Greece",
+        "Turkey"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wcu-010",
+      "q": "What is the primary grain in most Japanese meals?",
+      "choices": [
+        "Wheat",
+        "Corn",
+        "Barley",
+        "Rice"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wcu-011",
+      "q": "What country is known for kimchi?",
+      "choices": [
+        "Vietnam",
+        "India",
+        "South Korea",
+        "Japan"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wcu-012",
+      "q": "What type of pasta is long and thin like sticks?",
+      "choices": [
+        "Penne",
+        "Spaghetti",
+        "Ravioli",
+        "Lasagna"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wcu-013",
+      "q": "What is the main cheese on a classic Margherita pizza?",
+      "choices": [
+        "Mozzarella",
+        "Cheddar",
+        "Parmesan",
+        "Swiss"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wcu-014",
+      "q": "What country is known for fish and chips?",
+      "choices": [
+        "Australia",
+        "Canada",
+        "Ireland",
+        "United Kingdom"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wcu-015",
+      "q": "What is the main ingredient in traditional falafel?",
+      "choices": [
+        "Rice",
+        "Lentils",
+        "Chickpeas or fava beans",
+        "Potatoes"
       ],
       "correct": 2
     },
     {
       "id": "wcu-016",
-      "q": "Who wrote \"Howl\"?",
+      "q": "What country is known for dim sum?",
       "choices": [
-        "Jack Kerouac",
-        "Allen Ginsberg",
-        "Lawrence Ferlinghetti",
-        "Gregory Corso"
+        "Malaysia",
+        "China",
+        "Thailand",
+        "Korea"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "wcu-017",
-      "q": "Who wrote \"Ozymandias\"?",
+      "q": "What is the spicy paste often used in Thai cooking with chili and garlic?",
       "choices": [
-        "John Keats",
-        "William Wordsworth",
-        "Lord Byron",
-        "Percy Bysshe Shelley"
+        "Nam prik / chili paste",
+        "Ketchup",
+        "Mayo",
+        "Mustard"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "wcu-018",
-      "q": "Who wrote \"Jabberwocky\"?",
+      "q": "What country is known for gelato?",
       "choices": [
-        "Edward Lear",
-        "A. A. Milne",
-        "Lewis Carroll",
-        "Rudyard Kipling"
+        "France",
+        "Japan",
+        "USA",
+        "Italy"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "wcu-019",
-      "q": "Who wrote \"The Love Song of J. Alfred Prufrock\"?",
+      "q": "What is ceviche?",
       "choices": [
-        "W. B. Yeats",
-        "T. S. Eliot",
-        "Hart Crane",
-        "Robert Frost"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "wcu-020",
-      "q": "Who wrote \"Don Juan\" as a satirical epic poem?",
-      "choices": [
-        "Samuel Taylor Coleridge",
-        "John Keats",
-        "Lord Byron",
-        "Percy Bysshe Shelley"
+        "A stew",
+        "A noodle soup",
+        "Raw fish cured in citrus juice",
+        "A baked bread"
       ],
       "correct": 2
     },
     {
-      "id": "wcu-021",
-      "q": "Who wrote \"Goblin Market\"?",
+      "id": "wcu-020",
+      "q": "What country is known for pho?",
       "choices": [
-        "Emily Bronte",
-        "Christina Rossetti",
-        "Elizabeth Barrett Browning",
-        "Alfred Tennyson"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "wcu-022",
-      "q": "Who wrote \"O Captain! My Captain!\" after Lincoln's death?",
-      "choices": [
-        "John Greenleaf Whittier",
-        "Ralph Waldo Emerson",
-        "Oliver Wendell Holmes",
-        "Walt Whitman"
+        "India",
+        "Vietnam",
+        "China",
+        "Japan"
       ],
       "correct": 3
     },
     {
-      "id": "wcu-023",
-      "q": "What famous ship sank in 1912 after hitting an iceberg?",
+      "id": "wcu-021",
+      "q": "What is the flatbread common in Indian meals?",
       "choices": [
-        "Britannic",
-        "Lusitania",
-        "Titanic",
-        "Empress of Ireland"
+        "Naan / roti",
+        "Baguette",
+        "Pita only",
+        "Tortilla"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wcu-022",
+      "q": "What is the main ingredient in traditional miso soup?",
+      "choices": [
+        "Tomato",
+        "Cheese",
+        "Cream",
+        "Soybean paste (miso)"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wcu-023",
+      "q": "What country is known for chocolate (high-quality bars)?",
+      "choices": [
+        "Kenya",
+        "Nepal",
+        "Belgium / Switzerland",
+        "Iceland"
       ],
       "correct": 2
     },
     {
       "id": "wcu-024",
-      "q": "What 1888 London serial killer case remains officially unsolved?",
+      "q": "What is ramen?",
       "choices": [
-        "Springheel Jack",
-        "The Axeman",
-        "Jack the Ripper",
-        "The Zodiac"
+        "A sandwich",
+        "Japanese noodle soup",
+        "A type of sushi",
+        "A dessert"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "wcu-025",
-      "q": "What famous art theft in 1911 involved the Mona Lisa?",
+      "q": "What is the traditional Mexican corn dough used for tortillas?",
       "choices": [
-        "Vincenzo Peruggia theft",
-        "Great Train Robbery",
-        "Brinks job",
-        "Isabella Stewart Gardner theft"
+        "Masa",
+        "Wheat flour only",
+        "Rice flour",
+        "Potato starch"
       ],
       "correct": 0
-    },
-    {
-      "id": "wcu-026",
-      "q": "What 1911 theft of the Mona Lisa helped make the painting world-famous?",
-      "choices": [
-        "The Great Train Robbery",
-        "The Gardner heist",
-        "The Louvre theft of 1911",
-        "The Antwerp diamond heist"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "wcu-027",
-      "q": "What fictional detective lives at 221B Baker Street?",
-      "choices": [
-        "Philip Marlowe",
-        "Hercule Poirot",
-        "Auguste Dupin",
-        "Sherlock Holmes"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "wcu-028",
-      "q": "What fictional detective is famous for his \"little grey cells\"?",
-      "choices": [
-        "Hercule Poirot",
-        "Inspector Clouseau",
-        "Sherlock Holmes",
-        "Miss Marple"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "wcu-029",
-      "q": "What U.S. agency was founded in 1908 and investigates federal crimes?",
-      "choices": [
-        "Federal Bureau of Investigation",
-        "Secret Service",
-        "Marshals Service",
-        "CIA"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "wcu-030",
-      "q": "What British police force is nicknamed Scotland Yard?",
-      "choices": [
-        "Royal Irish Constabulary",
-        "Metropolitan Police Service",
-        "MI5",
-        "City of London Police"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "wcu-031",
-      "q": "What 1932 case involved the kidnapping of Charles Lindbergh Jr.?",
-      "choices": [
-        "D.B. Cooper case",
-        "Lindbergh kidnapping",
-        "Black Dahlia case",
-        "Judge Crater disappearance"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "wcu-032",
-      "q": "What famous heist at the Isabella Stewart Gardner Museum in 1990 remains unsolved?",
-      "choices": [
-        "Boston museum theft",
-        "Brinks Mat robbery",
-        "Antwerp diamond heist",
-        "Great Train Robbery"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "wcu-033",
-      "q": "What 1971 hijacker parachuted with ransom money and was never caught?",
-      "choices": [
-        "D. B. Cooper",
-        "DB Cooper only alias",
-        "The Phantom",
-        "The Zodiac"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "wcu-034",
-      "q": "What method uses fingerprints to identify individuals?",
-      "choices": [
-        "Dactyloscopy",
-        "Graphology",
-        "Facial reconstruction",
-        "Polygraph only"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "wcu-035",
-      "q": "What document records evidence gathered in a criminal investigation?",
-      "choices": [
-        "Subpoena",
-        "Indictment",
-        "Warrant only",
-        "Case file"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "wcu-036",
-      "q": "What type of evidence includes DNA, fibers, and fingerprints?",
-      "choices": [
-        "Testimonial evidence",
-        "Physical evidence",
-        "Hearsay",
-        "Circumstantial only"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "wcu-037",
-      "q": "What 1888 case name is associated with Whitechapel murders?",
-      "choices": [
-        "The Black Dahlia",
-        "The Axeman of New Orleans",
-        "Jack the Ripper",
-        "The Yorkshire Ripper"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "wcu-038",
-      "q": "Which political party did William Henry Harrison belong to while president?",
-      "choices": [
-        "Democratic-Republican Party",
-        "Republican Party",
-        "Whig Party",
-        "Democratic Party"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "wcu-039",
-      "q": "Which political party did John Tyler belong to while president?",
-      "choices": [
-        "Democratic Party",
-        "Democratic-Republican Party",
-        "Federalist Party",
-        "Republican Party"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "wcu-040",
-      "q": "Which political party did James K. Polk belong to while president?",
-      "choices": [
-        "Whig Party",
-        "Democratic-Republican Party",
-        "Federalist Party",
-        "Democratic Party"
-      ],
-      "correct": 3
     }
   ]
 }

@@ -15,17 +15,6 @@
     },
     {
       "id": "usc-002",
-      "q": "What is the capital of India?",
-      "choices": [
-        "Beijing",
-        "Montreal",
-        "Tithi",
-        "New Delhi"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "usc-003",
       "q": "What is the capital of Arizona?",
       "choices": [
         "Atlanta",
@@ -36,18 +25,7 @@
       "correct": 1
     },
     {
-      "id": "usc-004",
-      "q": "What is the capital of Scotland?",
-      "choices": [
-        "Glasgow",
-        "Dundee",
-        "London",
-        "Edinburgh"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "usc-005",
+      "id": "usc-003",
       "q": "What is the capital of Arkansas?",
       "choices": [
         "Montgomery",
@@ -58,7 +36,7 @@
       "correct": 1
     },
     {
-      "id": "usc-006",
+      "id": "usc-004",
       "q": "What is the capital of the State of Washington, United States?",
       "choices": [
         "Washington D.C.",
@@ -69,7 +47,7 @@
       "correct": 2
     },
     {
-      "id": "usc-007",
+      "id": "usc-005",
       "q": "What is the capital of California?",
       "choices": [
         "Columbus",
@@ -80,18 +58,7 @@
       "correct": 1
     },
     {
-      "id": "usc-008",
-      "q": "What is the capital of Estonia?",
-      "choices": [
-        "Tallinn",
-        "Helsinki",
-        "Tartu",
-        "Riga"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "usc-009",
+      "id": "usc-006",
       "q": "What is the capital of Colorado?",
       "choices": [
         "Denver",
@@ -102,7 +69,7 @@
       "correct": 3
     },
     {
-      "id": "usc-010",
+      "id": "usc-007",
       "q": "What city is known as the Rose Capital of the World?",
       "choices": [
         "San Diego, California",
@@ -113,7 +80,7 @@
       "correct": 3
     },
     {
-      "id": "usc-011",
+      "id": "usc-008",
       "q": "What is the capital of Connecticut?",
       "choices": [
         "Trenton",
@@ -124,18 +91,7 @@
       "correct": 2
     },
     {
-      "id": "usc-012",
-      "q": "What is the capital of Ecuador?",
-      "choices": [
-        "Quito",
-        "Bogota",
-        "Santiago",
-        "Santa F"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "usc-013",
+      "id": "usc-009",
       "q": "What is the capital of Delaware?",
       "choices": [
         "Sacramento",
@@ -146,18 +102,7 @@
       "correct": 1
     },
     {
-      "id": "usc-014",
-      "q": "What is the capital of Lithuania?",
-      "choices": [
-        "Vilnius",
-        "Tallinn",
-        "Helsinki",
-        "Riga"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "usc-015",
+      "id": "usc-010",
       "q": "What is the capital of Florida?",
       "choices": [
         "Tallahassee",
@@ -168,18 +113,7 @@
       "correct": 0
     },
     {
-      "id": "usc-016",
-      "q": "What is the name of the capital of Turkey?",
-      "choices": [
-        "Ankara",
-        "Istanbul",
-        "Izmir",
-        "Bursa"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "usc-017",
+      "id": "usc-011",
       "q": "What is the capital of Georgia?",
       "choices": [
         "Lansing",
@@ -190,18 +124,7 @@
       "correct": 3
     },
     {
-      "id": "usc-018",
-      "q": "What is the capital of Jamaica?",
-      "choices": [
-        "San Juan",
-        "Kingston",
-        "Port-au-Prince",
-        "Bridgetown"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "usc-019",
+      "id": "usc-012",
       "q": "What is the capital of Hawaii?",
       "choices": [
         "Boise",
@@ -212,18 +135,7 @@
       "correct": 2
     },
     {
-      "id": "usc-020",
-      "q": "What is the capital of Romania?",
-      "choices": [
-        "Bratislava",
-        "Bucharest",
-        "Belgrade",
-        "Budapest"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "usc-021",
+      "id": "usc-013",
       "q": "What is the capital of Idaho?",
       "choices": [
         "Des Moines",
@@ -234,18 +146,7 @@
       "correct": 2
     },
     {
-      "id": "usc-022",
-      "q": "What is the capital of Bangladesh?",
-      "choices": [
-        "Dhaka",
-        "Khulna",
-        "London",
-        "Lahore"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "usc-023",
+      "id": "usc-014",
       "q": "What is the capital of Illinois?",
       "choices": [
         "Springfield",
@@ -256,18 +157,7 @@
       "correct": 0
     },
     {
-      "id": "usc-024",
-      "q": "What is the capital of British Columbia, Canada?",
-      "choices": [
-        "Vancouver",
-        "Hope",
-        "Kelowna",
-        "Victoria"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "usc-025",
+      "id": "usc-015",
       "q": "What is the capital of Indiana?",
       "choices": [
         "Albany",
@@ -278,7 +168,7 @@
       "correct": 3
     },
     {
-      "id": "usc-026",
+      "id": "usc-016",
       "q": "What is the Capital of the United States?",
       "choices": [
         "Los Angelas, CA",
@@ -289,7 +179,7 @@
       "correct": 1
     },
     {
-      "id": "usc-027",
+      "id": "usc-017",
       "q": "What is the capital of Iowa?",
       "choices": [
         "Des Moines",
@@ -300,7 +190,7 @@
       "correct": 0
     },
     {
-      "id": "usc-028",
+      "id": "usc-018",
       "q": "What is the capital of Kansas?",
       "choices": [
         "Providence",
@@ -311,7 +201,7 @@
       "correct": 3
     },
     {
-      "id": "usc-029",
+      "id": "usc-019",
       "q": "What is the capital of Kentucky?",
       "choices": [
         "Salem",
@@ -322,7 +212,7 @@
       "correct": 1
     },
     {
-      "id": "usc-030",
+      "id": "usc-020",
       "q": "What is the capital of Louisiana?",
       "choices": [
         "Baton Rouge",
@@ -333,7 +223,7 @@
       "correct": 0
     },
     {
-      "id": "usc-031",
+      "id": "usc-021",
       "q": "What is the capital of Maine?",
       "choices": [
         "Charleston",
@@ -344,7 +234,7 @@
       "correct": 1
     },
     {
-      "id": "usc-032",
+      "id": "usc-022",
       "q": "What is the capital of Maryland?",
       "choices": [
         "Pierre",
@@ -355,7 +245,7 @@
       "correct": 3
     },
     {
-      "id": "usc-033",
+      "id": "usc-023",
       "q": "What is the capital of Massachusetts?",
       "choices": [
         "Dover",
@@ -366,7 +256,7 @@
       "correct": 2
     },
     {
-      "id": "usc-034",
+      "id": "usc-024",
       "q": "What is the capital of Michigan?",
       "choices": [
         "Lansing",
@@ -377,7 +267,7 @@
       "correct": 0
     },
     {
-      "id": "usc-035",
+      "id": "usc-025",
       "q": "What is the capital of Minnesota?",
       "choices": [
         "Nashville",
@@ -388,7 +278,7 @@
       "correct": 2
     },
     {
-      "id": "usc-036",
+      "id": "usc-026",
       "q": "What is the capital of Mississippi?",
       "choices": [
         "Austin",
@@ -399,7 +289,7 @@
       "correct": 3
     },
     {
-      "id": "usc-037",
+      "id": "usc-027",
       "q": "What is the capital of Missouri?",
       "choices": [
         "Lansing",
@@ -410,7 +300,7 @@
       "correct": 2
     },
     {
-      "id": "usc-038",
+      "id": "usc-028",
       "q": "What is the capital of Montana?",
       "choices": [
         "Trenton",
@@ -421,7 +311,7 @@
       "correct": 1
     },
     {
-      "id": "usc-039",
+      "id": "usc-029",
       "q": "What is the capital of Nebraska?",
       "choices": [
         "Atlanta",
@@ -432,7 +322,7 @@
       "correct": 1
     },
     {
-      "id": "usc-040",
+      "id": "usc-030",
       "q": "What is the capital of Nevada?",
       "choices": [
         "Springfield",
@@ -443,7 +333,7 @@
       "correct": 1
     },
     {
-      "id": "usc-041",
+      "id": "usc-031",
       "q": "What is the capital of New Hampshire?",
       "choices": [
         "Concord",
@@ -454,7 +344,7 @@
       "correct": 0
     },
     {
-      "id": "usc-042",
+      "id": "usc-032",
       "q": "What is the capital of New Jersey?",
       "choices": [
         "Jackson",
@@ -465,7 +355,7 @@
       "correct": 1
     },
     {
-      "id": "usc-043",
+      "id": "usc-033",
       "q": "What is the capital of New Mexico?",
       "choices": [
         "Santa Fe",
@@ -476,7 +366,7 @@
       "correct": 0
     },
     {
-      "id": "usc-044",
+      "id": "usc-034",
       "q": "What is the capital of New York?",
       "choices": [
         "Montgomery",
@@ -487,7 +377,7 @@
       "correct": 1
     },
     {
-      "id": "usc-045",
+      "id": "usc-035",
       "q": "What is the capital of North Carolina?",
       "choices": [
         "Pierre",
@@ -498,7 +388,7 @@
       "correct": 3
     },
     {
-      "id": "usc-046",
+      "id": "usc-036",
       "q": "What is the capital of North Dakota?",
       "choices": [
         "Albany",
@@ -509,7 +399,7 @@
       "correct": 3
     },
     {
-      "id": "usc-047",
+      "id": "usc-037",
       "q": "What is the capital of Ohio?",
       "choices": [
         "Denver",
@@ -520,7 +410,7 @@
       "correct": 2
     },
     {
-      "id": "usc-048",
+      "id": "usc-038",
       "q": "What is the capital of Oklahoma?",
       "choices": [
         "Topeka",
@@ -531,7 +421,7 @@
       "correct": 2
     },
     {
-      "id": "usc-049",
+      "id": "usc-039",
       "q": "What is the capital of Oregon?",
       "choices": [
         "Trenton",
@@ -542,7 +432,7 @@
       "correct": 2
     },
     {
-      "id": "usc-050",
+      "id": "usc-040",
       "q": "What is the capital of Pennsylvania?",
       "choices": [
         "Harrisburg",
@@ -553,7 +443,7 @@
       "correct": 0
     },
     {
-      "id": "usc-051",
+      "id": "usc-041",
       "q": "What is the capital of Rhode Island?",
       "choices": [
         "Albany",
@@ -564,7 +454,7 @@
       "correct": 2
     },
     {
-      "id": "usc-052",
+      "id": "usc-042",
       "q": "What is the capital of South Carolina?",
       "choices": [
         "Columbia",
@@ -575,7 +465,7 @@
       "correct": 0
     },
     {
-      "id": "usc-053",
+      "id": "usc-043",
       "q": "What is the capital of South Dakota?",
       "choices": [
         "Columbia",
@@ -586,7 +476,7 @@
       "correct": 2
     },
     {
-      "id": "usc-054",
+      "id": "usc-044",
       "q": "What is the capital of Tennessee?",
       "choices": [
         "Montgomery",
@@ -597,7 +487,7 @@
       "correct": 1
     },
     {
-      "id": "usc-055",
+      "id": "usc-045",
       "q": "What is the capital of Texas?",
       "choices": [
         "Atlanta",
@@ -608,7 +498,7 @@
       "correct": 2
     },
     {
-      "id": "usc-056",
+      "id": "usc-046",
       "q": "What is the capital of Utah?",
       "choices": [
         "Salt Lake City",
@@ -619,7 +509,7 @@
       "correct": 0
     },
     {
-      "id": "usc-057",
+      "id": "usc-047",
       "q": "What is the capital of Vermont?",
       "choices": [
         "Montpelier",
@@ -630,7 +520,7 @@
       "correct": 0
     },
     {
-      "id": "usc-058",
+      "id": "usc-048",
       "q": "What is the capital of Virginia?",
       "choices": [
         "Oklahoma City",
@@ -641,7 +531,7 @@
       "correct": 3
     },
     {
-      "id": "usc-059",
+      "id": "usc-049",
       "q": "What is the capital of Washington?",
       "choices": [
         "Salt Lake City",
@@ -652,7 +542,7 @@
       "correct": 2
     },
     {
-      "id": "usc-060",
+      "id": "usc-050",
       "q": "What is the capital of West Virginia?",
       "choices": [
         "Phoenix",
@@ -663,7 +553,7 @@
       "correct": 3
     },
     {
-      "id": "usc-061",
+      "id": "usc-051",
       "q": "What is the capital of Wisconsin?",
       "choices": [
         "Madison",
@@ -674,7 +564,7 @@
       "correct": 0
     },
     {
-      "id": "usc-062",
+      "id": "usc-052",
       "q": "What is the capital of Wyoming?",
       "choices": [
         "Sacramento",

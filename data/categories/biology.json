@@ -6,21 +6,21 @@
       "id": "bio-001",
       "q": "What is the basic unit of life?",
       "choices": [
+        "Cell",
         "Atom",
         "Organ",
-        "Cell",
         "Tissue"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "bio-002",
       "q": "Which color cannot be produced in Roses, even through genetic alteration?",
       "choices": [
         "Blue",
+        "Brown",
         "Black",
-        "Orange",
-        "Brown"
+        "Orange"
       ],
       "correct": 1
     },
@@ -28,56 +28,56 @@
       "id": "bio-003",
       "q": "What process do cells use to divide for growth and repair?",
       "choices": [
+        "Budding",
         "Fission only",
         "Mitosis",
-        "Meiosis",
-        "Budding"
+        "Meiosis"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "bio-004",
       "q": "What organelle is known as the powerhouse of the cell?",
       "choices": [
         "Mitochondrion",
-        "Golgi apparatus",
         "Ribosome",
-        "Nucleus"
+        "Nucleus",
+        "Golgi apparatus"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "bio-005",
       "q": "What molecule carries genetic information in most organisms?",
       "choices": [
-        "ATP",
         "Lipid",
+        "ATP",
         "Glucose",
         "DNA"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "bio-006",
       "q": "What process converts sunlight energy into chemical energy in plants?",
       "choices": [
         "Fermentation",
-        "Transpiration",
         "Respiration",
-        "Photosynthesis"
+        "Photosynthesis",
+        "Transpiration"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "bio-007",
       "q": "What term describes animals that eat only plants?",
       "choices": [
+        "Detritivores",
         "Herbivores",
         "Carnivores",
-        "Omnivores",
-        "Detritivores"
+        "Omnivores"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "bio-008",
@@ -85,41 +85,41 @@
       "choices": [
         "Nucleus",
         "Vacuole",
-        "Membrane",
-        "Cytoplasm"
+        "Cytoplasm",
+        "Membrane"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "bio-009",
       "q": "What is the study of how traits are inherited?",
       "choices": [
+        "Genetics",
         "Anatomy",
         "Ecology",
-        "Physiology",
-        "Genetics"
+        "Physiology"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "bio-010",
       "q": "What process do plants use to release water vapor?",
       "choices": [
         "Evaporation only",
-        "Condensation",
+        "Respiration",
         "Transpiration",
-        "Respiration"
+        "Condensation"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "bio-011",
       "q": "What term for an organism that makes its own food?",
       "choices": [
+        "Heterotroph",
         "Decomposer",
-        "Parasite",
         "Autotroph",
-        "Heterotroph"
+        "Parasite"
       ],
       "correct": 2
     },
@@ -138,21 +138,21 @@
       "id": "bio-013",
       "q": "What theory explains the diversity of species through natural selection?",
       "choices": [
+        "Theory of evolution",
         "Germ theory",
         "Atomic theory",
-        "Theory of evolution",
         "Cell theory"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "bio-014",
       "q": "What tiny structures in cells produce energy?",
       "choices": [
         "Peroxisomes",
+        "Ribosomes",
         "Mitochondria",
-        "Lysosomes",
-        "Ribosomes"
+        "Lysosomes"
       ],
       "correct": 1
     },
@@ -160,12 +160,12 @@
       "id": "bio-015",
       "q": "What term describes two different species living closely together?",
       "choices": [
-        "Symbiosis",
+        "Extinction",
         "Predation",
-        "Competition",
-        "Extinction"
+        "Symbiosis",
+        "Competition"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "bio-016",
@@ -180,256 +180,102 @@
     },
     {
       "id": "bio-017",
-      "q": "Naturally occuring uranium primarily consists of which isotope?",
+      "q": "What do plants use to make food from sunlight?",
       "choices": [
-        "235",
-        "238",
-        "239",
-        "233"
+        "Photosynthesis",
+        "Respiration",
+        "Digestion",
+        "Fermentation"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "bio-018",
-      "q": "Which type of rock is created by intense heat AND pressure?",
+      "q": "What gas do plants take in for photosynthesis?",
       "choices": [
-        "Metamorphic",
-        "Sedimentary",
-        "Igneous",
-        "Diamond"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "bio-019",
-      "q": "How many degrees Fahrenheit is 100 degrees Celsius?",
-      "choices": [
-        "326",
-        "212",
-        "100",
-        "451"
+        "Oxygen",
+        "Helium",
+        "Carbon dioxide",
+        "Nitrogen"
       ],
       "correct": 1
     },
     {
-      "id": "bio-020",
-      "q": "What produces the green colour of most plant leaves?",
+      "id": "bio-019",
+      "q": "What gas do animals breathe in?",
       "choices": [
-        "Chlorophyll",
-        "Light refraction",
-        "Natural pigments",
-        "UV radiation"
+        "Neon",
+        "Carbon dioxide",
+        "Oxygen",
+        "Nitrogen"
       ],
-      "correct": 0
+      "correct": 2
+    },
+    {
+      "id": "bio-020",
+      "q": "What is DNA?",
+      "choices": [
+        "A type of protein only",
+        "A vitamin",
+        "A hormone",
+        "The molecule that carries genetic instructions"
+      ],
+      "correct": 3
     },
     {
       "id": "bio-021",
-      "q": "This element, when overcome with extreme heat and pressure, creates diamonds.",
+      "q": "What is the process of cell division called?",
       "choices": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Hydrogen"
+        "Mitosis / meiosis",
+        "Photosynthesis",
+        "Digestion",
+        "Respiration"
       ],
       "correct": 0
     },
     {
       "id": "bio-022",
-      "q": "About what percentage of the Earth's surface is water?",
+      "q": "What organ pumps blood?",
       "choices": [
-        "30%",
-        "70%",
-        "50%",
-        "90%"
+        "The lungs",
+        "The brain",
+        "The heart",
+        "The liver"
       ],
       "correct": 1
     },
     {
       "id": "bio-023",
-      "q": "Which of these is a semiconductor amplifying device?",
+      "q": "What is the largest organ in the human body?",
       "choices": [
-        "tube",
-        "diode",
-        "transistor",
-        "P-N junction"
+        "The heart",
+        "The liver",
+        "The skin",
+        "The brain"
       ],
       "correct": 2
     },
     {
       "id": "bio-024",
-      "q": "Which noble gas has the lowest atomic number?",
+      "q": "What molecule carries oxygen in red blood cells?",
       "choices": [
-        "Helium",
-        "Neon",
-        "Argon",
-        "Krypton"
+        "Keratin",
+        "Hemoglobin",
+        "Insulin",
+        "Collagen"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "bio-025",
-      "q": "Who developed the first successful polio vaccine in the 1950s?",
+      "q": "What is the study of living things called?",
       "choices": [
-        "John F. Enders",
-        "Thomas Weller",
-        "Frederick Robbins",
-        "Jonas Salk"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "bio-027",
-      "q": "What is the unit of electrical capacitance?",
-      "choices": [
-        "Gauss",
-        "Farad",
-        "Henry",
-        "Watt"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "bio-028",
-      "q": "What is the standard SI unit for mass?",
-      "choices": [
-        "Kilogram",
-        "Tonne",
-        "Pound",
-        "Gram"
+        "Biology",
+        "Physics",
+        "Chemistry",
+        "Geology"
       ],
       "correct": 0
-    },
-    {
-      "id": "bio-029",
-      "q": "Which desert is the only desert in the world where the \"Saguaro\" cactus grows indigenously?",
-      "choices": [
-        "The Gobi Desert",
-        "The Yuma Desert",
-        "The Sonoran Desert",
-        "The Arabian Desert"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "bio-030",
-      "q": "What physics principle relates the net electric flux out of a closed surface to the charge enclosed by that surface?",
-      "choices": [
-        "Faraday's Law",
-        "Ampere's Law",
-        "Biot-Savart Law",
-        "Gauss's Law"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "bio-031",
-      "q": "Which of the following plastic is commonly used for window frames, gutters and drain pipes?",
-      "choices": [
-        "Polyethylene (PE)",
-        "Polypropylene (PP)",
-        "Polyvinylchloride (PVC)",
-        "Polystyrene (PS)"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "bio-032",
-      "q": "How long is a light-year?",
-      "choices": [
-        "1 AU",
-        "105.40 Earth-years",
-        "501.2 Million Miles",
-        "9.461 Trillion Kilometres"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "bio-033",
-      "q": "Which Landsat Satellite currently has had the longest operational life?",
-      "choices": [
-        "Landsat 8",
-        "Landsat 7",
-        "Landsat 6",
-        "Landsat 5"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "bio-034",
-      "q": "What is the standard atomic weight of a Plutonium nucleus?",
-      "choices": [
-        "94",
-        "481",
-        "128",
-        "244"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "bio-035",
-      "q": "Which Pokmon and it's evolutions were banned from appearing in a main role after the Episode 38 Incident?",
-      "choices": [
-        "The Pikachu Line",
-        "The Elekid Line",
-        "The Porygon Line",
-        "The Magby Line"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "bio-036",
-      "q": "In the anime Initial D, how does Takumi Fujiwara describe a drift?",
-      "choices": [
-        "'. . . the wheels lose traction, making the car slide sideways'",
-        "'. . . the car oversteers through a curve, causing it to turn faster'",
-        "'. . . you turn a lot'",
-        "'. . . the front tires slide so the car won't face the inside'"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "bio-037",
-      "q": "Which of these anime have over 7,500 episodes?",
-      "choices": [
-        "Sazae-san",
-        "Naruto",
-        "One Piece",
-        "Chibi Maruko-chan"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "bio-038",
-      "q": "The main protagonist of the fourth part of JoJo's Bizarre Adventure is which of the following?",
-      "choices": [
-        "Josuke Higashikata",
-        "Yoshikage kira",
-        "Koichi Hirose",
-        "Joey JoJo"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "bio-039",
-      "q": "In \"Toriko\", which of the following Heavenly Kings has an enhanced sense of Hearing?",
-      "choices": [
-        "Zebra",
-        "Coco",
-        "Sunny",
-        "Toriko"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "bio-040",
-      "q": "Ikki Kurogane is known by what nickname at the beginning of \"Chivalry of a Failed Knight\"?",
-      "choices": [
-        "Another One",
-        "Blazer",
-        "Worst One",
-        "Princess"
-      ],
-      "correct": 2
     }
   ]
 }

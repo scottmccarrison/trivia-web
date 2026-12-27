@@ -22,27 +22,27 @@
         "Battle of Agincourt",
         "Battle of Hastings"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "euh-003",
       "q": "What English king had six wives?",
       "choices": [
-        "Richard III",
-        "Edward VI",
         "Henry VIII",
-        "Henry V"
+        "Henry V",
+        "Richard III",
+        "Edward VI"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "euh-004",
       "q": "What 1789 event marked the start of the French Revolution?",
       "choices": [
-        "Execution of Louis XVI",
-        "Storming of the Bastille",
         "Reign of Terror",
-        "Tennis Court Oath"
+        "Tennis Court Oath",
+        "Execution of Louis XVI",
+        "Storming of the Bastille"
       ],
       "correct": 3
     },
@@ -66,27 +66,27 @@
         "Middle Ages",
         "Reformation"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "euh-007",
       "q": "What 16th-century religious movement divided Western Christianity?",
       "choices": [
-        "Great Schism",
         "Crusades",
         "Protestant Reformation",
-        "Counter-Reformation only"
+        "Counter-Reformation only",
+        "Great Schism"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "euh-008",
       "q": "What ship defeated the Spanish Armada in 1588?",
       "choices": [
-        "Dutch fleet",
-        "Portuguese navy",
         "English fleet under Elizabeth I",
-        "French Armada"
+        "French Armada",
+        "Dutch fleet",
+        "Portuguese navy"
       ],
       "correct": 3
     },
@@ -94,12 +94,12 @@
       "id": "euh-009",
       "q": "What 1347-1351 pandemic killed a large part of Europe's population?",
       "choices": [
+        "Plague of Justinian",
         "Cholera pandemic",
         "Black Death",
-        "Spanish Flu",
-        "Plague of Justinian"
+        "Spanish Flu"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "euh-010",
@@ -110,27 +110,27 @@
         "Petition of Right",
         "Domesday Book"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "euh-011",
       "q": "Who was the Virgin Queen of England?",
       "choices": [
-        "Elizabeth I",
-        "Victoria",
         "Anne Boleyn",
-        "Mary I"
+        "Mary I",
+        "Elizabeth I",
+        "Victoria"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "euh-012",
       "q": "What 1815 battle ended Napoleon's rule?",
       "choices": [
-        "Battle of Austerlitz",
-        "Battle of Leipzig",
         "Battle of Trafalgar",
-        "Battle of Waterloo"
+        "Battle of Waterloo",
+        "Battle of Austerlitz",
+        "Battle of Leipzig"
       ],
       "correct": 3
     },
@@ -151,274 +151,131 @@
       "choices": [
         "Bosnian crisis",
         "Zimmermann Telegram",
-        "Assassination of Archduke Franz Ferdinand",
-        "Sinking of the Lusitania"
+        "Sinking of the Lusitania",
+        "Assassination of Archduke Franz Ferdinand"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "euh-015",
       "q": "What wall divided Berlin during the Cold War?",
       "choices": [
-        "Berlin Wall",
-        "Hadrian's Wall",
         "Maginot Line",
-        "Iron Curtain border only"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "euh-016",
-      "q": "In \"Hunter x Hunter\", which of the following is NOT a type of Nen aura?",
-      "choices": [
-        "Emission",
-        "Transmutation",
-        "Restoration",
-        "Specialization"
+        "Iron Curtain border only",
+        "Berlin Wall",
+        "Hadrian's Wall"
       ],
       "correct": 2
     },
     {
-      "id": "euh-017",
-      "q": "Kirito and Asuna are main characters from which anime?",
+      "id": "euh-016",
+      "q": "What ancient city was buried by Mount Vesuvius?",
       "choices": [
-        "One Piece",
-        "Death Note",
-        "Fairy Tail",
-        "Sword Art Online"
+        "Sparta",
+        "Pompeii",
+        "Athens",
+        "Rome"
       ],
       "correct": 3
     },
     {
-      "id": "euh-018",
-      "q": "In the ADV (English) Dub of the anime \"Ghost Stories\", which character is portrayed as a Pentacostal Christian?",
+      "id": "euh-017",
+      "q": "What wall was built across northern England by Romans?",
       "choices": [
-        "Hajime Aoyama",
-        "Satsuki Miyanoshita",
-        "Momoko Koigakubo",
-        "Mio Itai"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "euh-019",
-      "q": "Who was the Author of the manga Monster Hunter Orage?",
-      "choices": [
-        "Shin Yamamoto",
-        "Hiro Mashima",
-        "Keiichi Hikami",
-        "Hirohiko Araki"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "euh-020",
-      "q": "In \"Black Lagoon\", what colour is Rock's tie?",
-      "choices": [
-        "Crimson",
-        "Teal",
-        "Dark Brown",
-        "Black"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "euh-021",
-      "q": "Which song was the callsign for Stefan Verdemann's KWFM radio station in Urasawa Naoki's \"Monster\"?",
-      "choices": [
-        "What a Wonderful World",
-        "Over the Rainbow",
-        "When You Wish Upon A Star",
-        "Singing In The Rain"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "euh-022",
-      "q": "Which one of these characters is from \"Legendz : Tale of the Dragon Kings\"?",
-      "choices": [
-        "Shiron",
-        "Jack",
-        "Axia",
-        "Drum"
+        "Hadrian's Wall",
+        "The Berlin Wall",
+        "The Great Wall",
+        "The Iron Wall"
       ],
       "correct": 0
     },
     {
-      "id": "euh-023",
-      "q": "The main protagonist of the fifth part of JoJo's Bizarre Adventure is which of the following?",
+      "id": "euh-018",
+      "q": "Who was the first Holy Roman Emperor crowned in 800?",
       "choices": [
-        "Guido Mista",
-        "Jonathan Joestar",
-        "Giorno Giovanna",
-        "Joey JoJo"
+        "Napoleon",
+        "Caesar",
+        "Augustus",
+        "Charlemagne"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "euh-019",
+      "q": "What plague killed a large share of Europe in the 1300s?",
+      "choices": [
+        "The Red Fever",
+        "The Great Pox",
+        "The Black Death",
+        "The Spanish Flu"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "euh-020",
+      "q": "What ship sank in 1912 after hitting an iceberg?",
+      "choices": [
+        "The Bismarck",
+        "The Titanic",
+        "The Lusitania",
+        "The Mayflower"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "euh-021",
+      "q": "What revolution began in France in 1789?",
+      "choices": [
+        "The French Revolution",
+        "The Industrial Revolution",
+        "The Russian Revolution",
+        "The American Revolution"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "euh-022",
+      "q": "Who was the British queen with a long reign in the 1800s?",
+      "choices": [
+        "Queen Elizabeth I",
+        "Queen Anne",
+        "Queen Mary",
+        "Queen Victoria"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "euh-023",
+      "q": "What war was fought 1914-1918?",
+      "choices": [
+        "The Napoleonic Wars",
+        "The Crimean War",
+        "World War I",
+        "World War II"
       ],
       "correct": 2
     },
     {
       "id": "euh-024",
-      "q": "What was studio Trigger's first original long-form animated series for television?",
+      "q": "What war was fought 1939-1945?",
       "choices": [
-        "Kiznaiver",
-        "Kill la Kill",
-        "Inferno Cop",
-        "Gurren Lagann"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "euh-025",
-      "q": "In the Naruto manga, what is the last name of Tsunade?",
-      "choices": [
-        "Senju",
-        "Haruno",
-        "Uzumaki",
-        "Yamanaka"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "euh-026",
-      "q": "Who wrote and directed the animated movie \"Spirited Away\" (2001)?",
-      "choices": [
-        "Isao Takahata",
-        "Mamoru Hosoda",
-        "Hayao Miyazaki",
-        "Hidetaka Miyazaki"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "euh-027",
-      "q": "In 2013, virtual pop-star Hatsune Miku had a sponsorship with which pizza chain?",
-      "choices": [
-        "Domino's",
-        "Papa John's",
-        "Pizza Hut",
-        "Sabarro's"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "euh-028",
-      "q": "In the 2012 animated film \"Wolf Children\", what are the names of the wolf children?",
-      "choices": [
-        "Hana & Yuki",
-        "Ame & Yuki",
-        "Ame & Hana",
-        "Chuck & Anna"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "euh-029",
-      "q": "In \"To Love-Ru: Darkness\", which of the girls attempt making a harem for Rito Yuuki?",
-      "choices": [
-        "Yami (Golden Darkness)",
-        "Haruna Sairenji",
-        "Momo Deviluke",
-        "Mea Kurosaki"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "euh-030",
-      "q": "Who voices \"Shou Suzuki\" in the English dub of \"Mob Psycho 100\"?",
-      "choices": [
-        "Casey Mongillo",
-        "Ben Diskin",
-        "Chris Niosi",
-        "David Naughton"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "euh-031",
-      "q": "Which band name isn't a Stand in \"JoJo's Bizarre Adventure\"?",
-      "choices": [
-        "Green Day",
-        "Survivor",
-        "AC/DC",
-        "Red Hot Chili Peppers"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "euh-032",
-      "q": "In \"One Piece\", what does \"the Pirate King\" mean to the captain of the Straw Hat Pirates?",
-      "choices": [
-        "Promise",
-        "Adventure",
-        "Friendship",
-        "Freedom"
+        "The Crimean War",
+        "World War II",
+        "World War I",
+        "The Cold War"
       ],
       "correct": 3
     },
     {
-      "id": "euh-033",
-      "q": "In the 2011 TV anime series, \"THE iDOLM@STER\", what was the name of Iori's stuffed toy bunny?",
+      "id": "euh-025",
+      "q": "What ancient Greek city-state was known for warriors?",
       "choices": [
-        "Bubsy",
-        "Charles",
-        "Kero",
-        "Usagi"
+        "Sparta",
+        "Athens",
+        "Corinth",
+        "Thebes"
       ],
-      "correct": 1
-    },
-    {
-      "id": "euh-034",
-      "q": "The two main characters of \"No Game No Life\", Sora and Shiro, together go by what name?",
-      "choices": [
-        "Immanity",
-        "Disboard",
-        "Blank",
-        "Warbeasts"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "euh-035",
-      "q": "In which manga did the \"404 Girl\" from 4chan originate from?",
-      "choices": [
-        "Azumanga Daioh",
-        "Lucky Star",
-        "Yotsuba&!",
-        "Clover"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "euh-036",
-      "q": "What color is Ryko Matoi's half of the Scissor Blade in the anime Kill la KIll?",
-      "choices": [
-        "Green",
-        "Red",
-        "Blue",
-        "Purple"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "euh-037",
-      "q": "The character Plum from \"No Game No Life\" is of what race?",
-      "choices": [
-        "Flgel",
-        "Imanity",
-        "Dhampir",
-        "Seiren"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "euh-038",
-      "q": "Which animation studio animated \"To Love-Ru\"?",
-      "choices": [
-        "Trigger",
-        "Xebec",
-        "Sunrise",
-        "Kyoto Animation"
-      ],
-      "correct": 1
+      "correct": 0
     }
   ]
 }

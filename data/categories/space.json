@@ -4,17 +4,6 @@
   "questions": [
     {
       "id": "spa-001",
-      "q": "What does LASER stand for?",
-      "choices": [
-        "Light amplification by stimulated emission of radiation",
-        "Lite analysing by stereo ecorazer",
-        "Light amplifier by standby energy of radio",
-        "Life antimatter by standing entry of range"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "spa-002",
       "q": "Which moon is the only satellite in our solar system to possess a dense atmosphere?",
       "choices": [
         "Titan",
@@ -25,117 +14,84 @@
       "correct": 0
     },
     {
-      "id": "spa-003",
+      "id": "spa-002",
       "q": "What is the official name of the star located closest to the North Celestial Pole?",
       "choices": [
-        "Eridanus",
         "Polaris",
-        "Gamma Cephei",
-        "Iota Cephei"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "spa-004",
-      "q": "The asteroid belt is located between which two planets?",
-      "choices": [
-        "Jupiter and Saturn",
-        "Mars and Jupiter",
-        "Mercury and Venus",
-        "Earth and Mars"
+        "Iota Cephei",
+        "Eridanus",
+        "Gamma Cephei"
       ],
       "correct": 1
     },
     {
-      "id": "spa-005",
-      "q": "How many moons does Pluto have?",
+      "id": "spa-003",
+      "q": "The asteroid belt is located between which two planets?",
       "choices": [
-        "Two",
-        "Three",
-        "Five",
-        "One"
+        "Earth and Mars",
+        "Jupiter and Saturn",
+        "Mars and Jupiter",
+        "Mercury and Venus"
       ],
       "correct": 2
     },
     {
-      "id": "spa-006",
+      "id": "spa-004",
+      "q": "How many moons does Pluto have?",
+      "choices": [
+        "Two",
+        "Three",
+        "One",
+        "Five"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "spa-005",
       "q": "How many planets are there in the Solar System?",
       "choices": [
-        "9",
         "8",
+        "9",
         "11",
         "10"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "spa-006",
+      "q": "The moons, Miranda, Ariel, Umbriel, Titania and Oberon orbit which planet?",
+      "choices": [
+        "Venus",
+        "Uranus",
+        "Jupiter",
+        "Neptune"
       ],
       "correct": 1
     },
     {
       "id": "spa-007",
-      "q": "What is the name for the auditory illusion of a note that seems to be rising infinitely?",
-      "choices": [
-        "Glissandro Illusion",
-        "Fransen Effect",
-        "McGurck Effect",
-        "Shepard Tone"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "spa-008",
-      "q": "The moons, Miranda, Ariel, Umbriel, Titania and Oberon orbit which planet?",
-      "choices": [
-        "Jupiter",
-        "Venus",
-        "Neptune",
-        "Uranus"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "spa-009",
-      "q": "What name is given to all baby marsupials?",
-      "choices": [
-        "Calf",
-        "Pup",
-        "Cub",
-        "Joey"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "spa-010",
-      "q": "Which psychological term refers to the stress of holding contrasting beliefs?",
-      "choices": [
-        "Flip-Flop Syndrome",
-        "Split-Brain",
-        "Blind Sight",
-        "Cognitive Dissonance"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "spa-011",
       "q": "How many planets make up our Solar System?",
       "choices": [
-        "8",
+        "6",
         "7",
-        "9",
-        "6"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "spa-012",
-      "q": "Stars consist mainly of hydrogen and which other gas?",
-      "choices": [
-        "Oxygen",
-        "Argon",
-        "Helium",
-        "Nitrogen"
+        "8",
+        "9"
       ],
       "correct": 2
     },
     {
-      "id": "spa-013",
+      "id": "spa-008",
+      "q": "Stars consist mainly of hydrogen and which other gas?",
+      "choices": [
+        "Oxygen",
+        "Argon",
+        "Nitrogen",
+        "Helium"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "spa-009",
       "q": "When the Falcon Heavy was launched on it's test flight, what was the only part of the operation that failed?",
       "choices": [
         "Center Core Landing",
@@ -146,213 +102,180 @@
       "correct": 0
     },
     {
-      "id": "spa-014",
+      "id": "spa-010",
       "q": "Which planet did the \"Viking 1\" spacecraft send surface images of, starting in 1976?",
       "choices": [
-        "Mars",
         "Saturn",
+        "Venus",
+        "Mars",
+        "Jupiter"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "spa-011",
+      "q": "Which of the following spacecraft never touched the moon?",
+      "choices": [
+        "SMART-1",
+        "Apollo 11",
+        "Mariner 4",
+        "Luna 2"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "spa-012",
+      "q": "What planet do we live on?",
+      "choices": [
+        "Mars",
+        "Venus",
         "Jupiter",
-        "Venus"
+        "Earth"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "spa-013",
+      "q": "What is the closest star to Earth?",
+      "choices": [
+        "The Sun",
+        "Proxima Centauri",
+        "Sirius",
+        "The Moon"
       ],
       "correct": 0
+    },
+    {
+      "id": "spa-014",
+      "q": "What planet is known as the Red Planet?",
+      "choices": [
+        "Venus",
+        "Saturn",
+        "Mars",
+        "Jupiter"
+      ],
+      "correct": 1
     },
     {
       "id": "spa-015",
-      "q": "Which of the following spacecraft never touched the moon?",
+      "q": "What is the largest planet in our solar system?",
       "choices": [
-        "Apollo 11",
-        "Luna 2",
-        "SMART-1",
-        "Mariner 4"
+        "Earth",
+        "Saturn",
+        "Jupiter",
+        "Neptune"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "spa-016",
-      "q": "What is the elemental symbol for mercury?",
+      "q": "What is a galaxy?",
       "choices": [
-        "Me",
-        "Mc",
-        "Hg",
-        "Hy"
+        "A single star",
+        "A moon",
+        "A comet",
+        "A huge collection of stars, gas, and dust"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "spa-017",
+      "q": "What is the name of our galaxy?",
+      "choices": [
+        "The Milky Way",
+        "Andromeda",
+        "The Whirlpool",
+        "The Sombrero"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "spa-018",
+      "q": "What is a comet?",
+      "choices": [
+        "A type of star",
+        "A moon",
+        "An icy body that grows a tail near the Sun",
+        "A planet"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "spa-019",
+      "q": "What is an asteroid?",
+      "choices": [
+        "A black hole",
+        "A gas giant",
+        "A rocky body orbiting the Sun",
+        "A star"
       ],
       "correct": 2
+    },
+    {
+      "id": "spa-020",
+      "q": "What is a black hole?",
+      "choices": [
+        "A dark star",
+        "A moon",
+        "A comet",
+        "A region where gravity is so strong light cannot escape"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "spa-021",
+      "q": "Who was the first person in space?",
+      "choices": [
+        "Yuri Gagarin",
+        "Neil Armstrong",
+        "Buzz Aldrin",
+        "John Glenn"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "spa-022",
+      "q": "What is the Moon?",
+      "choices": [
+        "A star",
+        "A planet",
+        "A comet",
+        "Earth's natural satellite"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "spa-023",
+      "q": "What is the Sun?",
+      "choices": [
+        "A moon",
+        "An asteroid",
+        "A star at the center of our solar system",
+        "A planet"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "spa-024",
+      "q": "What is a constellation?",
+      "choices": [
+        "A rocket",
+        "A pattern of stars in the sky",
+        "A type of planet",
+        "A black hole"
+      ],
+      "correct": 3
     },
     {
       "id": "spa-025",
-      "q": "What is the largest living organism currently known to man?",
+      "q": "What is a light-year?",
       "choices": [
-        "Honey Fungus",
-        "Blue Whale",
-        "Redwood Tree",
-        "The Coral Reef"
+        "The distance light travels in one year",
+        "A unit of time only",
+        "A type of star",
+        "A rocket fuel"
       ],
       "correct": 0
-    },
-    {
-      "id": "spa-026",
-      "q": "Which is not a type of neuron?",
-      "choices": [
-        "Sensory Neuron",
-        "Perceptual Neuron",
-        "Motor Neuron",
-        "Interneuron"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "spa-027",
-      "q": "The 'Islets of Langerhans' is found in which human organ?",
-      "choices": [
-        "Kidney",
-        "Liver",
-        "Brain",
-        "Pancreas"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "spa-028",
-      "q": "What is the molecular formula of Ozone?",
-      "choices": [
-        "C6H2O6",
-        "O3",
-        "N2O",
-        "SO4"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "spa-029",
-      "q": "Which of the following is NOT a passive electrical component?",
-      "choices": [
-        "Resistor",
-        "Transistor",
-        "Capacitor",
-        "Inductor"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "spa-030",
-      "q": "How many types of quarks are there in the standard model of physics?",
-      "choices": [
-        "2",
-        "3",
-        "6",
-        "4"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "spa-031",
-      "q": "The human heart has how many chambers?",
-      "choices": [
-        "4",
-        "2",
-        "6",
-        "3"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "spa-032",
-      "q": "In physics, conservation of energy and conservation of momentum are both consequences of which of the following?",
-      "choices": [
-        "Bell's Theorem",
-        "Wick's Theorem",
-        "Noether's Theorem",
-        "Carnot's Theorem"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "spa-033",
-      "q": "The medical condition osteoporosis affects which part of the body?",
-      "choices": [
-        "Skin",
-        "Brain",
-        "Heart",
-        "Bones"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "spa-034",
-      "q": "Which of these choices is not one of the phases of mitosis?",
-      "choices": [
-        "Metaphase",
-        "Anaphase",
-        "Telophase",
-        "Diplophase"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "spa-035",
-      "q": "What is radiation measured in?",
-      "choices": [
-        "Watt",
-        "Gray",
-        "Decibel",
-        "Kelvin"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "spa-036",
-      "q": "Folic acid is the synthetic form of which vitamin?",
-      "choices": [
-        "Vitamin A",
-        "Vitamin C",
-        "Vitamin B",
-        "Vitamin D"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "spa-037",
-      "q": "Which of the following is not one of the groups on the periodic table?",
-      "choices": [
-        "Alkali Metals",
-        "Halogens",
-        "Fluorines",
-        "Noble Gases"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "spa-038",
-      "q": "At what depth should you make a decompression stop, or safety stop, on a typical scuba dive?",
-      "choices": [
-        "25 Feet / 7.5 Meters",
-        "15 Feet / 5 Meters",
-        "50 Feet / 15 Meters",
-        "75 Feet / 23 Meters"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "spa-039",
-      "q": "Rhinoplasty is a surgical procedure on what part of the human body?",
-      "choices": [
-        "Ears",
-        "Nose",
-        "Chin",
-        "Neck"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "spa-040",
-      "q": "What is the atomic number of Uranium",
-      "choices": [
-        "235",
-        "17",
-        "92",
-        "167"
-      ],
-      "correct": 2
     }
   ]
 }

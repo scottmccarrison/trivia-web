@@ -4,432 +4,278 @@
   "questions": [
     {
       "id": "osp-001",
-      "q": "What car manufacturer gave away their patent for the seat-belt in the interest of saving lives?",
+      "q": "How many pins are in a standard bowling lane?",
       "choices": [
-        "Volvo",
-        "Ferrari",
-        "Ford",
-        "Renault"
+        "Ten",
+        "Nine",
+        "Twelve",
+        "Eight"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "osp-002",
+      "q": "What is a strike in bowling?",
+      "choices": [
+        "Two balls",
+        "A spare",
+        "A gutter ball",
+        "Knocking down all pins on the first ball"
       ],
       "correct": 1
     },
     {
-      "id": "osp-002",
-      "q": "Automobiles produced by Tesla Motors operate on which form of energy?",
-      "choices": [
-        "Electricity",
-        "Gasoline",
-        "Diesel",
-        "Nuclear"
-      ],
-      "correct": 0
-    },
-    {
       "id": "osp-003",
-      "q": "Which of these cars is NOT considered one of the 5 Modern Supercars by Ferrari?",
+      "q": "What is a spare in bowling?",
       "choices": [
-        "Testarossa",
-        "Enzo Ferrari",
-        "F40",
-        "288 GTO"
+        "A gutter",
+        "An open frame",
+        "Knocking down all pins in two balls",
+        "A strike"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "osp-004",
-      "q": "Where are the cars of the brand \"Ferrari\" manufactured?",
+      "q": "How many frames in a bowling game?",
       "choices": [
-        "Italy",
-        "Romania",
-        "Germany",
-        "Russia"
+        "6",
+        "10",
+        "12",
+        "8"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "osp-005",
-      "q": "Which supercar company is from Sweden?",
+      "q": "How many balls are on a pool table at the start of 8-ball?",
       "choices": [
-        "Koenigsegg",
-        "Bugatti",
-        "Lamborghini",
-        "McLaren"
+        "16 (including cue ball)",
+        "8",
+        "15",
+        "10"
       ],
       "correct": 0
     },
     {
       "id": "osp-006",
-      "q": "Which of the following car models has been badge-engineered (rebadged) the most?",
+      "q": "What is the black ball called in pool?",
       "choices": [
-        "Holden Monaro",
-        "Suzuki Swift",
-        "Isuzu Trooper",
-        "Chevy Camaro"
+        "The cue ball",
+        "The 1-ball",
+        "The stripe",
+        "The 8-ball"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "osp-007",
-      "q": "Which of the following countries has officially banned the civilian use of dash cams in cars?",
+      "q": "How many pockets are on a pool table?",
       "choices": [
-        "United States",
-        "Czechia",
-        "South Korea",
-        "Austria"
+        "Eight",
+        "Two",
+        "Six",
+        "Four"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "osp-008",
-      "q": "How much horsepower is produced by the SD40-2 Locomotive?",
+      "q": "What is a hole-in-one in golf?",
       "choices": [
-        "3,200",
-        "3,000",
-        "2,578",
-        "2,190"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "osp-009",
-      "q": "Which one of the following is NOT a sub-company of the Volkswagen Group?",
-      "choices": [
-        "Porsche",
-        "Bugatti",
-        "Bentley",
-        "Opel"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "osp-010",
-      "q": "Which car brand does NOT belong to General Motors?",
-      "choices": [
-        "Ford",
-        "Buick",
-        "Cadillac",
-        "Chevrolet"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "osp-011",
-      "q": "Which of the following passenger jets is the longest?",
-      "choices": [
-        "Airbus A350-1000",
-        "Boeing 747-8",
-        "Airbus A330-200",
-        "Boeing 787-10"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "osp-012",
-      "q": "Which of the following vehicles from Ford is named after a WW2 Fighter Plane?",
-      "choices": [
-        "Explorer",
-        "Ranger",
-        "Mustang",
-        "Galaxy"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "osp-013",
-      "q": "Which of the following collision avoidance systems helps airplanes avoid colliding with each other?",
-      "choices": [
-        "GPWS",
-        "OCAS",
-        "TAWS",
-        "TCAS"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "osp-014",
-      "q": "Which Japanese company is the world's largest manufacturer of motorcycles?",
-      "choices": [
-        "Yamaha",
-        "Suzuki",
-        "Kawasaki",
-        "Honda"
+        "A par",
+        "One shot from tee to hole",
+        "A birdie",
+        "An eagle"
       ],
       "correct": 3
     },
     {
-      "id": "osp-015",
-      "q": "What engine is in the Lexus SC400?",
+      "id": "osp-009",
+      "q": "What is a marathon distance?",
       "choices": [
-        "2JZ-GTE",
-        "1UZ-FE",
-        "7M-GTE",
-        "5M-GE"
+        "About 26.2 miles / 42.195 km",
+        "10 miles",
+        "5k",
+        "100 miles"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "osp-010",
+      "q": "What is a sprint?",
+      "choices": [
+        "A marathon",
+        "A relay",
+        "A walk",
+        "A short-distance race at high speed"
       ],
       "correct": 1
     },
     {
-      "id": "osp-016",
-      "q": "Jaguar Cars was previously owned by which car manfacturer?",
+      "id": "osp-011",
+      "q": "What is a triathlon?",
       "choices": [
-        "Chrysler",
-        "General Motors",
-        "Fiat",
-        "Ford"
+        "Bike only",
+        "Four sports",
+        "Swim, bike, and run",
+        "Run and swim only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "osp-012",
+      "q": "How many rings are on the Olympic symbol?",
+      "choices": [
+        "Three",
+        "Five",
+        "Four",
+        "Six"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "osp-013",
+      "q": "What sport uses a shuttlecock?",
+      "choices": [
+        "Badminton",
+        "Tennis",
+        "Squash",
+        "Pickleball"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "osp-014",
+      "q": "What sport is played on a court with a smaller paddle than tennis?",
+      "choices": [
+        "Golf",
+        "Cricket",
+        "Rugby",
+        "Pickleball / table tennis variants"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "osp-015",
+      "q": "What is table tennis also called?",
+      "choices": [
+        "Squash",
+        "Badminton",
+        "Ping-pong",
+        "Paddleball"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "osp-016",
+      "q": "What is the goal in volleyball?",
+      "choices": [
+        "Sink a putt",
+        "Ground the ball on the opponent's side",
+        "Score a touchdown",
+        "Hit a home run"
       ],
       "correct": 3
     },
     {
       "id": "osp-017",
-      "q": "When was Cadillac founded?",
+      "q": "How many players per team on a volleyball court?",
       "choices": [
-        "1964",
-        "1898",
-        "1902",
-        "1985"
+        "Six",
+        "Five",
+        "Eleven",
+        "Two"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "osp-018",
-      "q": "Which of the following Union Pacific 'Big Boy' locomotives was restored to working order in 2019?",
+      "q": "What is a serve in volleyball / tennis?",
       "choices": [
-        "4012",
-        "4014",
-        "4004",
-        "4000"
+        "A foul",
+        "A substitution",
+        "A timeout",
+        "Starting play by hitting the ball to the other side"
       ],
       "correct": 1
+    },
+    {
+      "id": "osp-019",
+      "q": "What is cricket played with?",
+      "choices": [
+        "A stick only",
+        "A hoop",
+        "A bat and ball",
+        "A racket"
+      ],
+      "correct": 2
     },
     {
       "id": "osp-020",
-      "q": "In Terraria, which of the following items does the Martian Saucer mini-boss NOT drop?",
+      "q": "How many stumps are in cricket wickets?",
       "choices": [
-        "Anti-Gravity Hook",
-        "Influx Waver",
-        "Drill Containment Unit",
-        "Cosmic Car Key"
+        "One",
+        "Three",
+        "Two",
+        "Four"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "osp-021",
-      "q": "How long was the World Record Speed Run of Valve Software's \"Half-Life\" that was done in 2014.",
+      "q": "What is a hat trick in cricket?",
       "choices": [
-        "45 Minutes, 32 Seconds",
-        "5 Minutes, 50 Seconds",
-        "12 Minutes, 59 Seconds",
-        "20 Minutes, 41 Seconds"
+        "Three wickets in three balls",
+        "Three goals",
+        "Three runs",
+        "Three sixes"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "osp-022",
-      "q": "Which of these Counter-Strike maps is a bomb defuse scenario?",
+      "q": "What sport is the Super Bowl?",
       "choices": [
-        "Prodigy",
-        "747",
-        "Havana",
-        "Oilrig"
+        "Baseball",
+        "Basketball",
+        "Soccer",
+        "American football"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "osp-023",
-      "q": "What was the world's first video game?",
+      "q": "What is MMA?",
       "choices": [
-        "Draughts",
-        "Spacewar!",
-        "Pong",
-        "Space Travel"
+        "A water sport",
+        "A winter sport",
+        "Mixed martial arts",
+        "A ball sport"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "osp-024",
-      "q": "The '64' in the Nintendo-64 console refers to what?",
+      "q": "What is a marathon runner's typical pace goal for elite men?",
       "choices": [
-        "The number of megabytes of RAM",
-        "Capacity of the ROM Cartridges in megabytes",
-        "The bits in the CPU architecture",
-        "Clock speed of the CPU in Hertz"
+        "30 minutes per mile",
+        "About 5 minutes per mile or faster",
+        "15 minutes per mile",
+        "1 minute per mile"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "osp-025",
-      "q": "Which car is NOT featured in \"Need for Speed: Hot Pursuit 2\"?",
+      "q": "What is pickleball played with?",
       "choices": [
-        "Ford Crown Victoria",
-        "BMW Z8",
-        "McLaren F1",
-        "Toyota MR2"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "osp-026",
-      "q": "The map featured in Arma 3 named \"Altis\" is based off of what Greek island?",
-      "choices": [
-        "Ithaca",
-        "Naxos",
-        "Anafi",
-        "Lemnos"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "osp-027",
-      "q": "What name did \"Mario\", from \"Super Mario Brothers\", originally have?",
-      "choices": [
-        "Jumpman",
-        "Ossan",
-        "Mr. Video",
-        "Mario"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "osp-028",
-      "q": "In the Mario Kart series, which game introduced the \"Shield Drifting\" mechanic?",
-      "choices": [
-        "Mario Kart: Double Dash",
-        "Mario Kart Super Circuit",
-        "Mario Kart Arcade GP DX",
-        "Mario Kart DS"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "osp-029",
-      "q": "In the \"Call Of Duty: Zombies\" map \"Origins\", how many steps are there to upgrade a Staff?",
-      "choices": [
-        "7",
-        "5",
-        "3",
-        "4"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "osp-030",
-      "q": "In what year was Hearthstone released?",
-      "choices": [
-        "2011",
-        "2013",
-        "2012",
-        "2014"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "osp-031",
-      "q": "Meryl Silverburgh, a video game character from the Metal Gear series, was originally a character in which game?",
-      "choices": [
-        "Gradius",
-        "Contra",
-        "Policenauts",
-        "Castlevania: Symphony of the Night"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "osp-032",
-      "q": "What mainly favored rifle is used by the Terrorists in Counter Strike: Global Offensive?",
-      "choices": [
-        "AK-47",
-        "AK-74",
-        "M4A4",
-        "CZ-75 AUTO"
+        "A paddle and a plastic ball with holes",
+        "A racket and felt ball",
+        "A bat",
+        "A club"
       ],
       "correct": 0
-    },
-    {
-      "id": "osp-033",
-      "q": "Which of these is NOT a possible drink to be made in the game \"VA-11 HALL-A: Cyberpunk Bartender Action\"?",
-      "choices": [
-        "Fringe Weaver",
-        "Sour Appletini",
-        "Piano Man",
-        "Bad Touch"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "osp-034",
-      "q": "\"Minecraft\" was released from beta in 2011 during a convention held in which city?",
-      "choices": [
-        "Paris",
-        "Bellevue",
-        "London",
-        "Las Vegas"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "osp-035",
-      "q": "How much did the indie game \"Cave Story\" cost when it was first released in 2004?",
-      "choices": [
-        "$0 USD",
-        "$5 USD",
-        "$10 USD",
-        "$15 USD"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "osp-036",
-      "q": "What is the name of the alligator in Where's My Water?",
-      "choices": [
-        "Cranky",
-        "Swampy",
-        "Crocky",
-        "Justice"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "osp-037",
-      "q": "Who wrote the book \"Preburg und seine Umgebungen\"?",
-      "choices": [
-        "Samuil Micu-Klein",
-        "Paul von Ballus",
-        "Grace Aguilar",
-        "Nikolaus Poda von Neuhaus"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "osp-038",
-      "q": "Who wrote the book \"Homo diluvii testis\"?",
-      "choices": [
-        "Alphonsus Maria de Liguori",
-        "Jean Bungartz",
-        "Ramn Ortiz de Zrate",
-        "Johann Jakob Scheuchzer"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "osp-039",
-      "q": "Who wrote the book \"Annulata Danica. En Kritisk Revision af de i Danmark Fundne Annulata Chaetognatha, Gephyrea, Balanoglossi, Discophoreae, Oligochaeta, Gymnocopa og Polychaeta\"?",
-      "choices": [
-        "Grace Aguilar",
-        "Thomas Dilworth",
-        "Franz Xaver Kraus",
-        "Peter August Mller Tauber"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "osp-040",
-      "q": "Who wrote the book \"A Tribute for the Negro\"?",
-      "choices": [
-        "George Fejer",
-        "Armand-Prosper Faugre",
-        "Wilson Armistead",
-        "Liudvikas Adomas Juceviius"
-      ],
-      "correct": 2
     }
   ]
 }

@@ -22,40 +22,40 @@
         "Yankee Doodle",
         "America the Beautiful"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "w12-003",
       "q": "Who wrote \"The Star-Spangled Banner\" after the attack on Fort McHenry?",
       "choices": [
-        "John Adams",
         "Francis Scott Key",
         "Oliver Hazard Perry",
-        "Dolley Madison"
+        "Dolley Madison",
+        "John Adams"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "w12-004",
       "q": "What British force did to Washington, D.C. in 1814?",
       "choices": [
+        "Sacked New York",
         "Burned public buildings",
         "Destroyed Fort McHenry",
-        "Blocked the Mississippi",
-        "Sacked New York"
+        "Blocked the Mississippi"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "w12-005",
       "q": "Which 1815 battle made Andrew Jackson a national hero?",
       "choices": [
-        "Battle of Baltimore",
         "Battle of New Orleans",
+        "Battle of Baltimore",
         "Battle of Lake Erie",
         "Battle of York"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "w12-006",
@@ -66,49 +66,49 @@
         "Thomas Jefferson",
         "James Madison"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "w12-007",
       "q": "What 1814 treaty ended the War of 1812?",
       "choices": [
-        "Treaty of Paris",
         "Treaty of Versailles",
         "Jay Treaty",
-        "Treaty of Ghent"
+        "Treaty of Ghent",
+        "Treaty of Paris"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "w12-008",
       "q": "Which Great Lakes naval victory gave the U.S. control of Lake Erie?",
       "choices": [
-        "Battle of New Orleans",
+        "Battle of York",
         "Battle of Lake Erie",
-        "Battle of Plattsburgh",
-        "Battle of York"
+        "Battle of New Orleans",
+        "Battle of Plattsburgh"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "w12-009",
       "q": "What nickname was given to the U.S. frigate Constitution after its victories?",
       "choices": [
+        "Old Ironsides",
         "The Wasp",
         "The Flying Cloud",
-        "Old Ironsides",
         "The Eagle"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "w12-010",
       "q": "Which country was a British ally of Native American forces in the Northwest?",
       "choices": [
         "Spanish Florida",
-        "Tecumseh's confederacy",
         "The Sioux Nation only",
-        "French Canada"
+        "French Canada",
+        "Tecumseh's confederacy"
       ],
       "correct": 1
     },
@@ -116,23 +116,23 @@
       "id": "w12-011",
       "q": "What city did U.S. forces capture and burn in 1813 in Canada?",
       "choices": [
-        "Quebec City",
         "Halifax",
         "Montreal",
-        "York (Toronto)"
+        "York (Toronto)",
+        "Quebec City"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "w12-012",
       "q": "Who was the U.S. naval hero known for \"We have met the enemy and they are ours\"?",
       "choices": [
-        "David Farragut",
-        "Stephen Decatur",
+        "John Paul Jones",
         "Oliver Hazard Perry",
-        "John Paul Jones"
+        "David Farragut",
+        "Stephen Decatur"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "w12-013",
@@ -150,9 +150,9 @@
       "q": "Which city successfully defended Fort McHenry in September 1814?",
       "choices": [
         "Boston",
-        "Baltimore",
         "New Orleans",
-        "Philadelphia"
+        "Philadelphia",
+        "Baltimore"
       ],
       "correct": 1
     },
@@ -160,276 +160,122 @@
       "id": "w12-015",
       "q": "What practice by Britain angered Americans before the War of 1812?",
       "choices": [
-        "Tea duties",
         "Stamp taxes",
+        "Blockade of France only",
         "Impressment of sailors",
-        "Blockade of France only"
+        "Tea duties"
       ],
       "correct": 2
     },
     {
       "id": "w12-016",
-      "q": "What is the Gray Wolf's scientific name?",
+      "q": "What war was fought between the US and Britain from 1812-1815?",
       "choices": [
-        "Canis Aureus",
-        "Canis Latrans",
-        "Canis Lupus Lycaon",
-        "Canis Lupus"
+        "WWI",
+        "The War of 1812",
+        "The Revolutionary War",
+        "The Civil War"
       ],
       "correct": 3
     },
     {
       "id": "w12-017",
-      "q": "What are the scales on all snakes and most lizards are made of?",
+      "q": "What building was burned by British troops in Washington in 1814?",
       "choices": [
-        "Ecdysis",
-        "Epidermis",
-        "Keratin",
-        "Ankyloglossia"
+        "The White House / Capitol",
+        "The Alamo",
+        "Independence Hall",
+        "The Statue of Liberty"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "w12-018",
-      "q": "Which of these species is not extinct?",
+      "q": "What national anthem was written during the War of 1812?",
       "choices": [
-        "Komodo dragon",
-        "Japanese sea lion",
-        "Tasmanian tiger",
-        "Saudi gazelle"
+        "America the Beautiful",
+        "God Bless America",
+        "Yankee Doodle",
+        "The Star-Spangled Banner"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "w12-019",
-      "q": "Snakes and lizards are known to flick their tongue, this behavior is to?",
+      "q": "Who was the US president during the War of 1812?",
       "choices": [
-        "Capture scent particles",
-        "Taste the sweet air",
-        "Threaten other species",
-        "Attract female mates"
+        "Thomas Jefferson",
+        "Abraham Lincoln",
+        "James Madison",
+        "George Washington"
       ],
-      "correct": 0
+      "correct": 2
+    },
+    {
+      "id": "w12-020",
+      "q": "What sea battle did Oliver Hazard Perry win?",
+      "choices": [
+        "The Battle of Hastings",
+        "The Battle of Lake Erie",
+        "The Battle of Gettysburg",
+        "The Battle of Midway"
+      ],
+      "correct": 3
     },
     {
       "id": "w12-021",
-      "q": "What dog breed is one of the oldest breeds of dog and has flourished since before 400 BCE.",
+      "q": "What Native American leader fought with the British in the Northwest?",
       "choices": [
-        "Bulldogs",
-        "Pugs",
-        "Boxers",
-        "Chihuahua"
+        "Tecumseh",
+        "Sitting Bull",
+        "Geronimo",
+        "Crazy Horse"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "w12-022",
-      "q": "Which of these animals is NOT a lizard?",
+      "q": "What treaty ended the War of 1812?",
       "choices": [
-        "Komodo Dragon",
-        "Gila Monster",
-        "Tuatara",
-        "Green Iguana"
+        "The Treaty of Paris",
+        "The Treaty of Versailles",
+        "The Treaty of Guadalupe Hidalgo",
+        "The Treaty of Ghent"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "w12-023",
-      "q": "What is the average lifespan of a domestic rabbit?",
+      "q": "What is the US national anthem's famous opening word?",
       "choices": [
-        "8-12 years",
-        "1-2 years",
-        "4-7 years",
-        "14-20 years"
+        "Oh beautiful",
+        "America",
+        "O",
+        "Hail"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "w12-024",
-      "q": "What is the scientific name of the Budgerigar?",
+      "q": "What city did the British try to capture in 1814 and were defeated near?",
       "choices": [
-        "Melopsittacus undulatus",
-        "Nymphicus hollandicus",
-        "Pyrrhura molinae",
-        "Ara macao"
+        "Seattle",
+        "Baltimore / New Orleans (1815)",
+        "Los Angeles",
+        "Denver"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "w12-025",
-      "q": "What is the fastest land animal?",
+      "q": "What future president won the Battle of New Orleans?",
       "choices": [
-        "Cheetah",
-        "Lion",
-        "Thomson's Gazelle",
-        "Pronghorn Antelope"
+        "Andrew Jackson",
+        "James Madison",
+        "James Monroe",
+        "John Adams"
       ],
       "correct": 0
-    },
-    {
-      "id": "w12-026",
-      "q": "What is the fastest animal?",
-      "choices": [
-        "Golden Eagle",
-        "Cheetah",
-        "Horsefly",
-        "Peregrine Falcon"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "w12-027",
-      "q": "To which biological phylum do all mammals, birds and reptiles belong?",
-      "choices": [
-        "Chordata",
-        "Echinodermata",
-        "Annelida",
-        "Placazoa"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "w12-028",
-      "q": "What type of animal is a natterjack?",
-      "choices": [
-        "Bird",
-        "Fish",
-        "Toad",
-        "Insect"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "w12-029",
-      "q": "What is the name of the copper-rich protein that creates the blue blood in the Antarctic octopus?",
-      "choices": [
-        "Cytochrome",
-        "Iron",
-        "Methionine",
-        "Hemocyanin"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "w12-030",
-      "q": "Which of these animals are not real?",
-      "choices": [
-        "Sea Dragon",
-        "Tasmanian Devil",
-        "Nemean Lion",
-        "Giant Squid"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "w12-031",
-      "q": "What is the world's longest venomous snake?",
-      "choices": [
-        "Green Anaconda",
-        "Inland Taipan",
-        "Yellow Bellied Sea Snake",
-        "King Cobra"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "w12-032",
-      "q": "Which class of animals are newts members of?",
-      "choices": [
-        "Fish",
-        "Amphibian",
-        "Reptiles",
-        "Mammals"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "w12-033",
-      "q": "Which breed of dog is traditionally associated with firefighters?",
-      "choices": [
-        "German Shepard",
-        "Dalmatians",
-        "Great Dane",
-        "Mastiff"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "w12-034",
-      "q": "Unlike on most salamanders, this part of a newt is flat?",
-      "choices": [
-        "Head",
-        "Tail",
-        "Teeth",
-        "Feet"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "w12-035",
-      "q": "What color is a Steller's Jay?",
-      "choices": [
-        "blue and grey",
-        "blue and white",
-        "blue and black",
-        "grey and black"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "w12-036",
-      "q": "For what reason would a spotted hyena \"laugh\"?",
-      "choices": [
-        "Excitement",
-        "Nervousness",
-        "Aggression",
-        "Exhaustion"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "w12-037",
-      "q": "What is the scientific name for modern day humans?",
-      "choices": [
-        "Homo Ergaster",
-        "Homo Erectus",
-        "Homo Sapiens",
-        "Homo Neanderthalensis"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "w12-038",
-      "q": "The dish Fugu, is made from what family of fish?",
-      "choices": [
-        "Pufferfish",
-        "Bass",
-        "Salmon",
-        "Mackerel"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "w12-039",
-      "q": "Which is the national animal of India?",
-      "choices": [
-        "Lion",
-        "Horse",
-        "Tiger",
-        "Camel"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "w12-040",
-      "q": "Chronic Wasting Disease (CWD) exclusively infects members of which family of animals?",
-      "choices": [
-        "Hominids",
-        "Cervids",
-        "Felids",
-        "Canids"
-      ],
-      "correct": 1
     }
   ]
 }

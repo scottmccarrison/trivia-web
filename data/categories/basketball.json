@@ -4,421 +4,278 @@
   "questions": [
     {
       "id": "bkb-001",
-      "q": "The decimal number 31 in hexadecimal would be what?",
+      "q": "How many players per team are on the court?",
       "choices": [
-        "3D",
-        "2E",
-        "1B",
-        "1F"
+        "Five",
+        "Six",
+        "Seven",
+        "Four"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "bkb-002",
-      "q": "The notion of a \"set that contains all sets which do not contain themselves\" is a paradoxical idea attributed to which English philosopher?",
+      "q": "How many points is a basket from beyond the arc worth?",
       "choices": [
-        "Francis Bacon",
-        "Bertrand Russel",
-        "John Locke",
-        "Alfred North Whitehead"
+        "Two",
+        "One",
+        "Four",
+        "Three"
       ],
       "correct": 1
     },
     {
       "id": "bkb-003",
-      "q": "In the complex plane, multiplying a given function by i rotates it anti-clockwise by how many degrees?",
+      "q": "How many points is a free throw worth?",
       "choices": [
-        "180",
-        "270",
-        "90",
-        "0"
+        "Three",
+        "Four",
+        "One",
+        "Two"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "bkb-004",
-      "q": "In a normal distribution, 95% of the data lies within how many standard deviations of the mean?",
+      "q": "How many points is a regular field goal worth?",
       "choices": [
-        "1",
-        "2",
-        "3",
-        "4"
+        "Four",
+        "Two",
+        "Three",
+        "One"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "bkb-005",
-      "q": "In the hexadecimal system, what number comes after 9?",
+      "q": "What is it called when you score without the ball touching the rim or backboard?",
       "choices": [
-        "10",
-        "The Number 0",
-        "The Letter A",
-        "16"
+        "A swish",
+        "An airball",
+        "A brick",
+        "A foul"
       ],
       "correct": 0
     },
     {
       "id": "bkb-006",
-      "q": "Which mathematician refused the Fields Medal?",
+      "q": "What is an airball?",
       "choices": [
-        "Andrew Wiles",
-        "Terence Tao",
-        "Grigori Perelman",
-        "Edward Witten"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "bkb-007",
-      "q": "The French mathematician variste Galois is primarily known for his work in which?",
-      "choices": [
-        "Galois Theory",
-        "Galois' Continued Fractions",
-        "Galois' Method for PDE's",
-        "Abelian Integration"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "bkb-008",
-      "q": "Who proved Fermat's Last Theorem?",
-      "choices": [
-        "Andrew Wiles",
-        "Leonhard Euler",
-        "Carl Friedrich Gauss",
-        "Srinivasa Ramanujan"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "bkb-009",
-      "q": "What is the alphanumeric representation of the imaginary number?",
-      "choices": [
-        "e",
-        "i",
-        "n",
-        "x"
+        "A swish",
+        "A dunk",
+        "A block",
+        "A shot that misses the rim and backboard"
       ],
       "correct": 1
     },
     {
-      "id": "bkb-010",
-      "q": "To the nearest whole number, how many radians are in a whole circle?",
+      "id": "bkb-007",
+      "q": "What is the name of the NBA championship trophy?",
       "choices": [
-        "3",
-        "6",
-        "4",
-        "5"
+        "The Vince Lombardi Trophy",
+        "The World Series Trophy",
+        "The Larry O'Brien Trophy",
+        "The Stanley Cup"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bkb-008",
+      "q": "How many quarters are in an NBA game?",
+      "choices": [
+        "Five",
+        "Four",
+        "Two",
+        "Three"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bkb-009",
+      "q": "How long is an NBA quarter?",
+      "choices": [
+        "12 minutes",
+        "10 minutes",
+        "15 minutes",
+        "8 minutes"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bkb-010",
+      "q": "What is a double dribble?",
+      "choices": [
+        "Two free throws",
+        "Two fouls",
+        "Two points",
+        "Dribbling with two hands or stopping and starting again"
       ],
       "correct": 1
     },
     {
       "id": "bkb-011",
-      "q": "What is the equation for the area of a sphere?",
+      "q": "What is traveling?",
       "choices": [
-        "4r^2",
-        "(1/3)hr^2",
-        "r^4",
-        "(4/3)r^3"
+        "A three-pointer",
+        "A timeout",
+        "Taking too many steps without dribbling",
+        "Dribbling twice"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "bkb-012",
-      "q": "What's the square root of 49?",
+      "q": "What is a layup?",
       "choices": [
-        "4",
-        "12",
-        "7",
-        "9"
+        "A block",
+        "A close shot off the backboard",
+        "A long three",
+        "A free throw"
       ],
       "correct": 3
     },
     {
       "id": "bkb-013",
-      "q": "What prime number comes next after 19?",
+      "q": "What is a slam dunk?",
       "choices": [
-        "25",
-        "23",
-        "21",
-        "27"
+        "Stuffing the ball through the hoop",
+        "A free throw",
+        "A pass",
+        "A foul"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "bkb-014",
-      "q": "What type of function is x+2x+1?",
+      "q": "What is a blocked shot?",
       "choices": [
-        "Rational",
-        "Quadratic",
-        "Linear",
-        "Exponential"
+        "A steal",
+        "A rebound",
+        "A foul",
+        "Deflecting a shot before it reaches the hoop"
       ],
       "correct": 1
     },
     {
       "id": "bkb-015",
-      "q": "What is the name of a nine sided polygon?",
+      "q": "What is a rebound?",
       "choices": [
-        "Hexagon",
-        "Nonagon",
-        "Octagon",
-        "Heptagon"
+        "A steal",
+        "A timeout",
+        "Gaining possession after a missed shot",
+        "A block"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "bkb-016",
-      "q": "What shape does sin(x) or cos(x) make on a graph?",
+      "q": "What is a steal?",
       "choices": [
-        "A Parabola",
-        "Waves",
-        "A Straight Line",
-        "Zig-Zags"
+        "A foul",
+        "Taking the ball from the other team",
+        "A block",
+        "A rebound"
       ],
-      "correct": 1
+      "correct": 3
+    },
+    {
+      "id": "bkb-017",
+      "q": "What is the paint / key area?",
+      "choices": [
+        "The lane near the basket",
+        "The three-point line",
+        "The scorer's table",
+        "The bench"
+      ],
+      "correct": 0
     },
     {
       "id": "bkb-018",
-      "q": "What is the only Millennium Prize Problem that has been solved so far?",
+      "q": "What is a triple-double?",
       "choices": [
-        "P vs. NP problem",
-        "Riemann Hypothesis",
-        "Poincar conjecture",
-        "Fermat's conjecture"
+        "Three three-pointers",
+        "Three fouls",
+        "Three timeouts",
+        "Double digits in three statistical categories"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "bkb-019",
-      "q": "What is the correct order of operations for solving equations?",
+      "q": "Who is famous for the \"Jumpman\" logo?",
       "choices": [
-        "Addition, Multiplication, Division, Subtraction, Addition, Parentheses",
-        "Parentheses, Exponents, Addition, Substraction, Multiplication, Division",
-        "Parentheses, Exponents, Multiplication, Division, Addition, Subtraction",
-        "The order in which the operations are written."
+        "Kobe Bryant",
+        "Stephen Curry",
+        "Michael Jordan",
+        "LeBron James"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "bkb-020",
-      "q": "The Rush song \"YYZ\" derives its name from the IATA aiport identification code for which city?",
+      "q": "What team did Michael Jordan play for most of his career?",
       "choices": [
-        "Vancouver",
-        "Toronto",
-        "Ottawa",
-        "Calgary"
+        "The Heat",
+        "The Chicago Bulls",
+        "The Lakers",
+        "The Celtics"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "bkb-021",
-      "q": "Who was the previous drummer of blink-182 before Travis Barker?",
+      "q": "What is the name of the league's All-Star weekend contest for dunks?",
       "choices": [
-        "Atom Willard",
-        "Ilan Rubin",
-        "Derek Grant",
-        "Scott Raynor"
+        "The Slam Dunk Contest",
+        "The Three-Point Contest",
+        "The Skills Challenge",
+        "The Rising Stars"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "bkb-022",
-      "q": "Typically, how many keys are on a piano?",
+      "q": "How many players are on an NBA roster (approximate active)?",
       "choices": [
-        "24",
-        "12",
-        "96",
-        "88"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "bkb-023",
-      "q": "The \"British Invasion\" was a cultural phenomenon in music where British boy bands became popular in the USA in what decade?",
-      "choices": [
-        "60's",
-        "50's",
-        "40's",
-        "30's"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "bkb-024",
-      "q": "Which group performs the song \"Crash into Me\"?",
-      "choices": [
-        "Dave Matthews Band",
-        "Phish",
-        "The Grateful Dead",
-        "Destiny's Child"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "bkb-025",
-      "q": "What is the name of the song by Beyonc and Alejandro Fernndez released in 2007?",
-      "choices": [
-        "La ultima vez",
-        "Rocket",
-        "Amor Gitano",
-        "Hasta Dondes Estes"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "bkb-026",
-      "q": "\"Drink the Sea\" is an album by which electronic music artist?",
-      "choices": [
-        "Avicii",
-        "XXYYXX",
-        "Flux Pavilion",
-        "The Glitch Mob"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "bkb-027",
-      "q": "In Kendrick Lamar's 2012 album, \"Good Kid, M.A.A.D City\", the album's story takes place in which city?",
-      "choices": [
-        "Detroit",
-        "New York",
-        "Compton",
-        "Baltimore"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "bkb-028",
-      "q": "Which Beatle led the way across the zebra crossing on the Abbey Road album cover?",
-      "choices": [
-        "Paul",
-        "George",
-        "Ringo",
-        "John"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "bkb-029",
-      "q": "Which former boy-band star released hit solo single \"Angels\" in 1997?",
-      "choices": [
-        "Justin Timberlake",
-        "Robbie Williams",
-        "Harry Styles",
-        "Gary Barlow"
+        "About 5",
+        "About 30",
+        "About 10",
+        "About 15"
       ],
       "correct": 1
     },
     {
-      "id": "bkb-030",
-      "q": "How many albums did King Gizzard & the Lizard Wizard release in 2017?",
+      "id": "bkb-023",
+      "q": "What is a screen / pick?",
       "choices": [
-        "5",
-        "3",
-        "6",
-        "2"
+        "A dunk",
+        "A timeout",
+        "Blocking a defender to free a teammate",
+        "A foul"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bkb-024",
+      "q": "What happens if the game is tied at the end of regulation?",
+      "choices": [
+        "Both teams win",
+        "Overtime",
+        "The game is cancelled",
+        "A coin flip"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bkb-025",
+      "q": "What is the shot clock in the NBA?",
+      "choices": [
+        "24 seconds",
+        "30 seconds",
+        "20 seconds",
+        "15 seconds"
       ],
       "correct": 0
-    },
-    {
-      "id": "bkb-031",
-      "q": "Which Manchester nightclub was considered central to the 'Madchester' music scene in the late 80's?",
-      "choices": [
-        "The Warehouse Project",
-        "LIV",
-        "The Haienda",
-        "The Liar's Club"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "bkb-033",
-      "q": "What is Pink Floyd's first album?",
-      "choices": [
-        "The Dark Side of the Moon",
-        "Wish You Were Here",
-        "The Piper at the Gates of Dawn",
-        "Meddle"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "bkb-034",
-      "q": "Which one of these artists appears in the album Deltron 3030?",
-      "choices": [
-        "Lamarr Kendrick",
-        "Danger Mouse",
-        "Dan the Automater",
-        "CeeLo Green"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "bkb-035",
-      "q": "Which of the following guitarists recorded an album as a member of the Red Hot Chili Peppers?",
-      "choices": [
-        "Dave Navarro",
-        "Tom Morello",
-        "Billy Corgan",
-        "Ed O'Brien"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "bkb-036",
-      "q": "What is Fergie's debut album called?",
-      "choices": [
-        "Fergalicious",
-        "The Sweet Escape",
-        "The Dutchess",
-        "Loose"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "bkb-037",
-      "q": "What genre of EDM is the Dutch DJ, musician, and remixer Armin van Buuren most well-known for?",
-      "choices": [
-        "Trance",
-        "House",
-        "Drum and Bass",
-        "Dubstep"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "bkb-038",
-      "q": "Long John Baldry, the voice of Dr. Robotnik in Adventures Of Sonic The Hedgehog, was in a band with which music artist in the 1960s?",
-      "choices": [
-        "Freddie Mercury",
-        "Paul McCartney",
-        "Elton John",
-        "Johnny Cash"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "bkb-039",
-      "q": "What is the real name of rapper, The Notorious B.I.G?",
-      "choices": [
-        "Calvin Cordozar Broadus Jr.",
-        "O'Shea Jackson",
-        "Christopher Wallace",
-        "Eric Lynn Wright"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "bkb-040",
-      "q": "According to Japanese folklore, what is the favorite food of the Kappa.",
-      "choices": [
-        "Kabocha",
-        "Nasu",
-        "Cucumbers",
-        "Soba"
-      ],
-      "correct": 2
     }
   ]
 }
