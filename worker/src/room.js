@@ -208,14 +208,36 @@ export class Room {
       });
     }
 
-    if (request.headers.get('Upgrade') !== 'websocket') {
-      return new Response('expected websocket', { status: 426 });
-    }
-
     await this.ensureLoaded();
 
+    // Plain GET = room probe (join UI checks this before connecting).
+    if (request.headers.get('Upgrade') !== 'websocket') {
+      if (this.code === null) {
+        return jsonErr('room not found', 404);
+      }
+      return new Response(
+        JSON.stringify({ ok: true, code: this.code, phase: this.phase }),
+        { headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } },
+      );
+    }
+
     if (this.code === null) {
-      return jsonErr('room not initialized', 404);
+      // Unknown room: answer the upgrade with an error frame so clients
+      // stop immediately instead of reconnecting forever.
+      const pair = new WebSocketPair();
+      const [client, server] = Object.values(pair);
+      this.state.acceptWebSocket(server);
+      try {
+        server.send(JSON.stringify({
+          type: 'error',
+          code: 'room_not_found',
+          message: 'Room not found',
+        }));
+        server.close(1008, 'Room not found');
+      } catch {
+        /* ignore */
+      }
+      return new Response(null, { status: 101, webSocket: client });
     }
 
     const livePlayers = this.playerList();
@@ -1481,11 +1503,12 @@ export class Room {
       f.r1Picks = Object.fromEntries(
         Object.entries(f.picks).map(([k, v]) => [k, v.slice()])
       );
-      // R2 stays on the full catalog. The R1 shortlist is not shown until
-      // after this round is over (it becomes the R3 finalist list).
+      // R2 funnels to categories picked in R1 (shared menu after R1 ends).
+      // Counts stay hidden until the round is over.
+      const shortlist = uniquePickedIds(f.r1Picks);
       f.round = 2;
       f.maxPicks = FUNNEL_MAX_PICKS[2];
-      f.categoryIds = this.categoryIdsSync().slice();
+      f.categoryIds = shortlist.length ? shortlist : this.categoryIdsSync().slice();
       f.picks = {};
       f.endsAt = Date.now() + TIMING.FUNNEL_ROUND_MS;
       await this.state.storage.put('funnel', f);

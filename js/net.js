@@ -44,7 +44,7 @@ export function generateRoomCode() {
 export function createNet(opts) {
   const listeners = Object.create(null);
   /** Max reconnect tries when we have never received `welcome` (H2). */
-  const MAX_RECONNECT_NO_WELCOME = 3;
+  const MAX_RECONNECT_NO_WELCOME = 1;
   let ws = null;
   let closedByUser = false;
   let reconnectAttempts = 0;
@@ -197,7 +197,7 @@ export function createNet(opts) {
       if (data.type === 'error' && !gotWelcome) {
         const code = String(data.code || '');
         const msg = String(data.message || '');
-        if (/not[_ ]?found|not[_ ]?initialized|unknown|no[_ ]?room|404/i.test(`${code} ${msg}`)) {
+        if (/not[_ ]?found|not[_ ]?initialized|unknown|no[_ ]?room|404|room_not_found/i.test(`${code} ${msg}`)) {
           giveUp('Room not found');
           return;
         }

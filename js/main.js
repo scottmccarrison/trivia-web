@@ -1045,6 +1045,28 @@ function setConnBadge(state) {
  * @param {string} [name]
  * @param {{spectate?: boolean}} [opts]
  */
+/**
+ * Confirm the room exists before opening a WebSocket.
+ * GET /api/room/{CODE} without Upgrade: 426 = live room, 404 = missing.
+ * @param {string} room
+ * @returns {Promise<boolean>}
+ */
+async function roomExists(room) {
+  try {
+    const prefix = sharedUrlPrefix();
+    const res = await fetch(`${prefix}/api/room/${room}`, { cache: 'no-store' });
+    if (res.status === 404) return false;
+    if (res.ok) {
+      const body = await res.json().catch(() => ({}));
+      return body && body.ok !== false;
+    }
+    return false;
+  } catch {
+    // Network blip: let the socket try; net.js still fail-fasts.
+    return true;
+  }
+}
+
 function startConnection(room, name, opts = {}) {
   const resumeToken = cachedResume(room);
   const spectate = !!opts.spectate;
@@ -1101,8 +1123,27 @@ function joinRoom(code, opts = {}) {
   if (room.length !== 4) {
     const status = document.getElementById('home-status');
     if (status) status.textContent = 'Enter a 4-letter code';
+    app.toast('Enter a 4-letter room code');
     return;
   }
+  // Reject unknown rooms up front (no "Reconnecting…" loop).
+  roomExists(room).then((ok) => {
+    if (!ok) {
+      const status = document.getElementById('home-status');
+      if (status) status.textContent = 'Room not found';
+      app.toast('Room not found — check the code');
+      app.showOverlay('home');
+      return;
+    }
+    joinRoomAfterProbe(room, opts);
+  });
+}
+
+/**
+ * @param {string} room
+ * @param {{skipNickPrompt?: boolean, spectate?: boolean}} [opts]
+ */
+function joinRoomAfterProbe(room, opts = {}) {
   app.state.roomCode = room;
   // Pending join target for the shared nickname Continue handler.
   app.pendingJoin = { room, spectate: !!opts.spectate };
