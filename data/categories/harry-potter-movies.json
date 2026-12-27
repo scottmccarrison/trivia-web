@@ -4,7 +4,7 @@
   "questions": [
     {
       "id": "hpm-001",
-      "q": "What is the name of the wizard school Harry attends?",
+      "q": "What is the wizard school Harry attends?",
       "choices": [
         "Hogwarts",
         "Beauxbatons",
@@ -17,10 +17,10 @@
       "id": "hpm-002",
       "q": "What house is Harry sorted into?",
       "choices": [
-        "Slytherin",
-        "Ravenclaw",
         "Hufflepuff",
-        "Gryffindor"
+        "Gryffindor",
+        "Ravenclaw",
+        "Slytherin"
       ],
       "correct": 1
     },
@@ -28,10 +28,10 @@
       "id": "hpm-003",
       "q": "What are Harry's two best friends' names?",
       "choices": [
+        "Draco and Neville",
         "Fred and George",
-        "Hagrid and Luna",
         "Ron and Hermione",
-        "Draco and Neville"
+        "Hagrid and Luna"
       ],
       "correct": 2
     },
@@ -39,10 +39,10 @@
       "id": "hpm-004",
       "q": "What sport is played on broomsticks?",
       "choices": [
-        "Snitch Chase",
-        "Quidditch",
         "Quadball",
-        "Bludgerball"
+        "Bludgerball",
+        "Snitch Chase",
+        "Quidditch"
       ],
       "correct": 3
     },
@@ -62,9 +62,9 @@
       "q": "What platform at King's Cross is famous for the Hogwarts train?",
       "choices": [
         "Platform 4",
+        "Platform 9\u00be",
         "Platform 7",
-        "Platform 11",
-        "Platform 9\u00be"
+        "Platform 11"
       ],
       "correct": 1
     },
@@ -72,21 +72,21 @@
       "id": "hpm-007",
       "q": "What is Harry's pet owl called?",
       "choices": [
+        "Errol",
         "Pigwidgeon",
-        "Fawkes",
         "Hedwig",
-        "Errol"
+        "Fawkes"
       ],
       "correct": 2
     },
     {
       "id": "hpm-008",
-      "q": "What is the magical game ball that ends a Quidditch match called?",
+      "q": "What is the ball that ends a Quidditch match called?",
       "choices": [
-        "The Golden Snidget",
-        "The Golden Snitch",
         "The Bludger",
-        "The Quaffle"
+        "The Quaffle",
+        "The Golden Snidget",
+        "The Golden Snitch"
       ],
       "correct": 3
     },
@@ -106,9 +106,9 @@
       "q": "What is Hagrid's job at Hogwarts?",
       "choices": [
         "Head of Slytherin",
+        "Keeper of Keys and Grounds",
         "Potions master",
-        "Gamekeeper only, not keys",
-        "Keeper of Keys and Grounds"
+        "Gamekeeper only, not keys"
       ],
       "correct": 1
     },
@@ -116,10 +116,10 @@
       "id": "hpm-011",
       "q": "Which house values hard work and loyalty?",
       "choices": [
+        "Gryffindor",
         "Ravenclaw",
-        "Slytherin",
         "Hufflepuff",
-        "Gryffindor"
+        "Slytherin"
       ],
       "correct": 2
     },
@@ -127,10 +127,10 @@
       "id": "hpm-012",
       "q": "Who are the red-haired Weasley twins famous for jokes?",
       "choices": [
-        "Ginny and Molly",
-        "Fred and George",
         "Bill and Charlie",
-        "Percy and Ron"
+        "Percy and Ron",
+        "Ginny and Molly",
+        "Fred and George"
       ],
       "correct": 3
     },
@@ -150,9 +150,9 @@
       "q": "Who is the Potions master who seems to hate Harry?",
       "choices": [
         "Horace Slughorn",
+        "Severus Snape",
         "Filius Flitwick",
-        "Remus Lupin",
-        "Severus Snape"
+        "Remus Lupin"
       ],
       "correct": 1
     },
@@ -160,27 +160,27 @@
       "id": "hpm-015",
       "q": "What is the three-headed dog's name?",
       "choices": [
+        "Fang",
         "Norbert",
-        "Buckbeak",
         "Fluffy",
-        "Fang"
+        "Buckbeak"
       ],
       "correct": 2
     },
     {
       "id": "hpm-016",
-      "q": "What is the name of the dark object that is one of the Deathly Hallows?",
+      "q": "Which of these is one of the Deathly Hallows?",
       "choices": [
-        "The Horcrux Diary",
-        "The Elder Wand",
         "The Philosopher's Stone",
-        "The Time-Turner"
+        "The Time-Turner",
+        "The Horcrux Diary",
+        "The Elder Wand"
       ],
       "correct": 3
     },
     {
       "id": "hpm-017",
-      "q": "What sweet drink does Hagrid offer Harry when they first meet?",
+      "q": "What does Hagrid offer Harry when they first meet?",
       "choices": [
         "Tea",
         "Butterbeer",
@@ -191,12 +191,12 @@
     },
     {
       "id": "hpm-018",
-      "q": "What is the name of the bank run by goblins?",
+      "q": "What is the bank run by goblins?",
       "choices": [
         "Diagon Exchange",
+        "Gringotts",
         "Goblin Trust",
-        "Ironbark Bank",
-        "Gringotts"
+        "Ironbark Bank"
       ],
       "correct": 1
     },
@@ -204,10 +204,10 @@
       "id": "hpm-019",
       "q": "What is the street of shops wizards visit before school?",
       "choices": [
+        "Nocturne Alley",
         "Knockturn Row",
-        "Hogsmeade High Street",
         "Diagon Alley",
-        "Nocturne Alley"
+        "Hogsmeade High Street"
       ],
       "correct": 2
     },
@@ -215,10 +215,10 @@
       "id": "hpm-020",
       "q": "What is the dark alley for dark arts called?",
       "choices": [
-        "Slytherin Row",
-        "Knockturn Alley",
         "Diagon Alley",
-        "Borgin Alley"
+        "Borgin Alley",
+        "Slytherin Row",
+        "Knockturn Alley"
       ],
       "correct": 3
     },
@@ -238,20 +238,20 @@
       "q": "What is Harry's lightning-bolt scar a mark of?",
       "choices": [
         "His Quidditch injury",
+        "Voldemort's curse",
         "A birthmark from his parents",
-        "The Sorting Hat",
-        "Voldemort's curse / a piece of that night"
+        "The Sorting Hat"
       ],
       "correct": 1
     },
     {
       "id": "hpm-023",
-      "q": "What is the name of the Weasley family home?",
+      "q": "What is the Weasley family home called?",
       "choices": [
+        "Shell Cottage",
         "Grimmauld Place",
-        "The Rookery",
         "The Burrow",
-        "Shell Cottage"
+        "The Rookery"
       ],
       "correct": 2
     },
@@ -259,10 +259,10 @@
       "id": "hpm-024",
       "q": "What does the Marauder's Map show?",
       "choices": [
-        "Only secret passages",
-        "Everyone's footsteps at Hogwarts",
         "The future",
-        "The contents of Gringotts"
+        "The contents of Gringotts",
+        "Only secret passages",
+        "Everyone's footsteps at Hogwarts"
       ],
       "correct": 3
     },
@@ -279,23 +279,23 @@
     },
     {
       "id": "hpm-026",
-      "q": "What is the name of the house-elf who serves the Malfoys?",
+      "q": "What is the house-elf who serves the Malfoys?",
       "choices": [
         "Kreacher",
+        "Dobby",
         "Winky",
-        "Hokey",
-        "Dobby"
+        "Hokey"
       ],
       "correct": 1
     },
     {
       "id": "hpm-027",
-      "q": "What is the magical newspaper Harry reads in the wizarding world?",
+      "q": "What is the magical newspaper Harry reads?",
       "choices": [
+        "The Quibbler",
         "The Hogwarts Herald",
-        "The Witch Weekly",
         "The Daily Prophet",
-        "The Quibbler"
+        "Witch Weekly"
       ],
       "correct": 2
     },
@@ -303,16 +303,16 @@
       "id": "hpm-028",
       "q": "What is Luna Lovegood's father's magazine called?",
       "choices": [
-        "Transfiguration Today",
-        "The Quibbler",
         "The Daily Prophet",
-        "Witch Weekly"
+        "Witch Weekly",
+        "Transfiguration Today",
+        "The Quibbler"
       ],
       "correct": 3
     },
     {
       "id": "hpm-029",
-      "q": "What creature pulls the Hogwarts carriages (once Harry can see them)?",
+      "q": "What creature pulls the Hogwarts carriages once Harry can see them?",
       "choices": [
         "Thestrals",
         "Hippogriffs",
@@ -323,12 +323,12 @@
     },
     {
       "id": "hpm-030",
-      "q": "What is the name of the three-headed dog's trap door treasure in the first book?",
+      "q": "What is under the trap door with the three-headed dog in the first story?",
       "choices": [
         "A Horcrux",
+        "The Philosopher's Stone",
         "The Elder Wand",
-        "A Time-Turner",
-        "The Philosopher's Stone"
+        "A Time-Turner"
       ],
       "correct": 1
     },
@@ -336,27 +336,27 @@
       "id": "hpm-031",
       "q": "What subject does Professor McGonagall teach?",
       "choices": [
+        "Charms",
         "Potions",
-        "Defense Against the Dark Arts",
         "Transfiguration",
-        "Charms"
+        "Defense Against the Dark Arts"
       ],
       "correct": 2
     },
     {
       "id": "hpm-032",
-      "q": "What is the name of Harry's owl species type is snowy owl; what color is Hedwig?",
+      "q": "What color is Harry's owl Hedwig?",
       "choices": [
-        "Black",
-        "White",
         "Brown",
-        "Gray"
+        "Gray",
+        "Black",
+        "White"
       ],
       "correct": 3
     },
     {
       "id": "hpm-033",
-      "q": "What is the name of the Potions book Harry uses with the scribbled notes?",
+      "q": "What is the Potions book with scribbled notes called?",
       "choices": [
         "The Half-Blood Prince's book",
         "Snape's First Year Guide",
@@ -370,31 +370,31 @@
       "q": "Who is the Half-Blood Prince?",
       "choices": [
         "Tom Riddle",
+        "Severus Snape",
         "Harry Potter",
-        "Horace Slughorn",
-        "Severus Snape"
+        "Horace Slughorn"
       ],
       "correct": 1
     },
     {
       "id": "hpm-035",
-      "q": "What is the name of the vault key Harry needs at Gringotts?",
+      "q": "What does Harry need to enter his parents' Gringotts vault?",
       "choices": [
+        "A password",
         "A dragon scale",
-        "A letter from Dumbledore",
-        "A key from Hagrid / his parents' vault key",
-        "A password"
+        "A key from Hagrid",
+        "A letter from Dumbledore"
       ],
       "correct": 2
     },
     {
       "id": "hpm-036",
-      "q": "What is the name of the gamekeeper's dog?",
+      "q": "What is the name of Hagrid's dog?",
       "choices": [
-        "Buckbeak",
-        "Fang",
         "Fluffy",
-        "Norbert"
+        "Norbert",
+        "Buckbeak",
+        "Fang"
       ],
       "correct": 3
     },
@@ -411,36 +411,146 @@
     },
     {
       "id": "hpm-038",
-      "q": "What is the name of the dark wizard's followers?",
+      "q": "What are Voldemort's followers called?",
       "choices": [
         "The Order",
+        "Death Eaters",
         "The Knights of Walpurgis only",
-        "The Inquisitorial Squad",
-        "Death Eaters"
+        "The Inquisitorial Squad"
       ],
       "correct": 1
     },
     {
       "id": "hpm-039",
-      "q": "What is the protective charm around Hogwarts called in later books?",
+      "q": "Who is Harry's godfather?",
       "choices": [
-        "The Trace",
-        "Priori Incantatem",
-        "The castle's protective enchantments / the Hogwarts shield",
-        "The Fidelius Charm"
+        "Remus Lupin",
+        "James Potter",
+        "Sirius Black",
+        "Rubeus Hagrid"
       ],
       "correct": 2
     },
     {
       "id": "hpm-040",
-      "q": "Who is Harry's godfather?",
+      "q": "What is the Black family house that becomes headquarters?",
       "choices": [
-        "Rubeus Hagrid",
-        "Sirius Black",
-        "Remus Lupin",
-        "James Potter"
+        "The Burrow",
+        "Shell Cottage",
+        "Spinner's End",
+        "12 Grimmauld Place"
       ],
       "correct": 3
+    },
+    {
+      "id": "hpm-041",
+      "q": "What is the name of the Gryffindor house ghost?",
+      "choices": [
+        "Nearly Headless Nick",
+        "The Bloody Baron",
+        "The Fat Friar",
+        "The Grey Lady"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hpm-042",
+      "q": "What spell disarms an opponent?",
+      "choices": [
+        "Stupefy",
+        "Expelliarmus",
+        "Protego",
+        "Alohomora"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hpm-043",
+      "q": "What object turns time back?",
+      "choices": [
+        "The Deluminator",
+        "A Pensieve",
+        "A Time-Turner",
+        "The Elder Wand"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hpm-044",
+      "q": "What does a Pensieve do?",
+      "choices": [
+        "Turns time",
+        "Brews potions",
+        "Opens secret rooms",
+        "Stores and shows memories"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hpm-045",
+      "q": "What is Hagrid's half-giant brother's name?",
+      "choices": [
+        "Grawp",
+        "Golgomath",
+        "Fridwulfa",
+        "Griphook"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hpm-046",
+      "q": "What is the first movie in the series called?",
+      "choices": [
+        "Harry Potter and the Chamber of Secrets",
+        "Harry Potter and the Sorcerer's Stone",
+        "Harry Potter and the Prisoner of Azkaban",
+        "Harry Potter and the Goblet of Fire"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hpm-047",
+      "q": "What tournament is Harry entered into against his will?",
+      "choices": [
+        "The Quidditch Cup",
+        "The House Cup",
+        "The Triwizard Tournament",
+        "The Dueling Club"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hpm-048",
+      "q": "What does the Mirror of Erised show?",
+      "choices": [
+        "The future",
+        "The past",
+        "Your worst fear",
+        "Your deepest desire"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hpm-049",
+      "q": "What potion grants luck?",
+      "choices": [
+        "Felix Felicis",
+        "Amortentia",
+        "Veritaserum",
+        "Polyjuice Potion"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hpm-050",
+      "q": "What game ends when the Golden Snitch is caught?",
+      "choices": [
+        "Wizard chess",
+        "Quidditch",
+        "Gobstones",
+        "Exploding Snap"
+      ],
+      "correct": 1
     }
   ]
 }

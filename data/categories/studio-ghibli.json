@@ -4,12 +4,12 @@
   "questions": [
     {
       "id": "ghb-001",
-      "q": "Who is the famous director behind many Ghibli films?",
+      "q": "Who co-founded Studio Ghibli?",
       "choices": [
         "Hayao Miyazaki",
-        "Steven Spielberg",
         "Walt Disney",
-        "Chris Columbus"
+        "Steven Spielberg",
+        "Akira Kurosawa"
       ],
       "correct": 0
     },
@@ -17,10 +17,10 @@
       "id": "ghb-002",
       "q": "What is the giant friendly forest spirit in My Neighbor Totoro?",
       "choices": [
-        "Ponyo",
-        "Howl",
+        "Haku",
+        "Totoro",
         "Calcifer",
-        "Totoro"
+        "No-Face"
       ],
       "correct": 1
     },
@@ -28,247 +28,203 @@
       "id": "ghb-003",
       "q": "What kind of creature is Totoro?",
       "choices": [
-        "A cat bus only",
-        "A wizard",
+        "A cat",
+        "A dragon",
         "A forest spirit",
-        "A dragon"
+        "A bear"
       ],
       "correct": 2
     },
     {
       "id": "ghb-004",
-      "q": "In Spirited Away, what is Chihiro's job in the spirit world?",
+      "q": "What is Chihiro's job in the spirit world?",
       "choices": [
-        "Farming",
-        "Working in a bathhouse",
-        "Baking bread",
-        "Flying a plane"
+        "Flying a plane",
+        "Selling hats",
+        "Teaching school",
+        "Working in a bathhouse"
       ],
       "correct": 3
     },
     {
       "id": "ghb-005",
-      "q": "In Spirited Away, what is Haku?",
+      "q": "What is Haku?",
       "choices": [
-        "A boy / river spirit friend",
-        "A villain chef",
-        "A train",
-        "A horse"
+        "A river spirit / dragon boy",
+        "A cat",
+        "A wizard",
+        "A soldier"
       ],
       "correct": 0
     },
     {
       "id": "ghb-006",
-      "q": "In Kiki's Delivery Service, what is Kiki's talent?",
+      "q": "What is Kiki's talent?",
       "choices": [
+        "Singing",
+        "Witch flying / delivery",
         "Cooking",
-        "Farming",
-        "Boxing",
-        "Witch flying / delivery service"
+        "Painting"
       ],
       "correct": 1
     },
     {
       "id": "ghb-007",
-      "q": "In Ponyo, what kind of creature is Ponyo?",
+      "q": "What kind of creature is Ponyo?",
       "choices": [
+        "A cat",
         "A bird",
-        "A horse",
-        "A goldfish / magical girl fish",
-        "A cat"
+        "A goldfish / sea spirit",
+        "A dog"
       ],
       "correct": 2
     },
     {
       "id": "ghb-008",
-      "q": "In Howl's Moving Castle, what is Howl's home?",
+      "q": "What is Howl's home?",
       "choices": [
-        "A train",
-        "A moving castle",
+        "A treehouse",
+        "A bathhouse",
         "A boat",
-        "A treehouse"
+        "A moving castle"
       ],
       "correct": 3
     },
     {
       "id": "ghb-009",
-      "q": "In Totoro, what is the famous bus?",
+      "q": "What is the bus creature in Totoro called?",
       "choices": [
-        "The Cat Bus",
-        "The Dragon Train",
-        "The Magic School Bus",
-        "The Mystery Machine"
+        "Catbus",
+        "Dogbus",
+        "Totoro bus",
+        "Moonbus"
       ],
       "correct": 0
     },
     {
       "id": "ghb-010",
-      "q": "In Princess Mononoke, what is a big theme?",
+      "q": "Where does Kiki live and deliver?",
       "choices": [
-        "Cooking contests",
-        "Traffic",
-        "Laundry",
-        "Nature vs industry"
+        "A desert",
+        "A seaside town",
+        "A mountain",
+        "A city only"
       ],
       "correct": 1
     },
     {
       "id": "ghb-011",
-      "q": "In Kiki, where does she live / deliver?",
+      "q": "Who is the bathhouse spirit boss?",
       "choices": [
-        "A fort",
-        "A mall",
-        "A seaside town",
-        "A desert"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "ghb-012",
-      "q": "Who co-founded Studio Ghibli?",
-      "choices": [
-        "Akira Kurosawa",
-        "Hayao Miyazaki",
-        "Walt Disney",
-        "Steven Spielberg"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "ghb-013",
-      "q": "What is the name of the girl who works in a bathhouse in Spirited Away?",
-      "choices": [
-        "Chihiro",
-        "Satsuki",
-        "Kiki",
-        "Sheeta"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "ghb-014",
-      "q": "What is the name of the bathhouse spirit boss?",
-      "choices": [
-        "Zeniba",
-        "No-Face",
         "Haku",
-        "Yubaba"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "ghb-015",
-      "q": "What is the name of the boy who is a river spirit in Spirited Away?",
-      "choices": [
-        "Kamaji",
         "Lin",
-        "Haku",
+        "Yubaba",
         "No-Face"
       ],
       "correct": 2
     },
     {
-      "id": "ghb-016",
-      "q": "What is the name of the witch delivery girl?",
+      "id": "ghb-012",
+      "q": "What is the name of the girl who works in a bathhouse?",
       "choices": [
-        "Sheeta",
         "Kiki",
-        "Satsuki",
+        "San",
+        "Lina",
         "Chihiro"
       ],
       "correct": 3
     },
     {
-      "id": "ghb-017",
-      "q": "What is the name of Kiki's cat?",
+      "id": "ghb-013",
+      "q": "What is the name of the boy who is a river spirit?",
       "choices": [
-        "Jiji",
-        "Luna",
-        "Kiki is the girl",
-        "Muta"
+        "Haku",
+        "Calcifer",
+        "Totoro",
+        "No-Face"
       ],
       "correct": 0
     },
     {
-      "id": "ghb-018",
-      "q": "What is the name of the giant forest spirit in Princess Mononoke?",
+      "id": "ghb-014",
+      "q": "What is the name of the witch delivery girl?",
+      "choices": [
+        "San",
+        "Kiki",
+        "Chihiro",
+        "Sophie"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ghb-015",
+      "q": "What is Kiki's cat's name?",
+      "choices": [
+        "Luna",
+        "Muta",
+        "Jiji",
+        "Ponyo"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ghb-016",
+      "q": "What is the giant forest spirit in Princess Mononoke?",
       "choices": [
         "Totoro",
         "No-Face",
         "Haku",
         "The Forest Spirit / Deer God"
       ],
+      "correct": 3
+    },
+    {
+      "id": "ghb-017",
+      "q": "What is the older sister in Totoro?",
+      "choices": [
+        "Satsuki",
+        "Mei",
+        "Chihiro",
+        "Ponyo"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ghb-018",
+      "q": "What is the younger sister in Totoro?",
+      "choices": [
+        "Satsuki",
+        "Mei",
+        "Chihiro",
+        "San"
+      ],
       "correct": 1
     },
     {
       "id": "ghb-019",
-      "q": "What is the name of the big friendly forest creature in My Neighbor Totoro?",
+      "q": "What is the girl who is a goldfish in Ponyo?",
       "choices": [
+        "Satsuki",
+        "Kiki",
         "Ponyo",
-        "Porco",
-        "Totoro",
-        "Catbus"
+        "San"
       ],
       "correct": 2
     },
     {
       "id": "ghb-020",
-      "q": "What is the name of the bus creature in Totoro?",
+      "q": "What is the boy in Ponyo?",
       "choices": [
-        "Moonbus",
-        "Catbus",
-        "Dogbus",
-        "Totoro"
+        "Sasuke",
+        "Sota",
+        "Haku",
+        "Sosuke"
       ],
       "correct": 3
     },
     {
       "id": "ghb-021",
-      "q": "What is the name of the girl in My Neighbor Totoro who is older sister?",
-      "choices": [
-        "Satsuki",
-        "Mei",
-        "Chihiro",
-        "Kiki"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "ghb-022",
-      "q": "What is the name of the younger sister in Totoro?",
-      "choices": [
-        "Satsuki",
-        "Chihiro",
-        "Ponyo",
-        "Mei"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "ghb-023",
-      "q": "What is the name of the girl who is a goldfish in Ponyo?",
-      "choices": [
-        "Kiki",
-        "San",
-        "Ponyo",
-        "Satsuki"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "ghb-024",
-      "q": "What is the name of the boy in Ponyo?",
-      "choices": [
-        "Sota",
-        "Sosuke",
-        "Satsuke",
-        "Sasuke"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "ghb-025",
-      "q": "What is the name of the warrior princess in Princess Mononoke?",
+      "q": "What is the warrior princess in Princess Mononoke?",
       "choices": [
         "San",
         "Chihiro",
@@ -278,41 +234,41 @@
       "correct": 0
     },
     {
-      "id": "ghb-026",
-      "q": "What is the name of the ironworks leader in Mononoke?",
+      "id": "ghb-022",
+      "q": "What is the ironworks leader in Mononoke?",
       "choices": [
         "San",
+        "Lady Eboshi",
         "Ashitaka",
-        "Moro",
-        "Lady Eboshi"
+        "Moro"
       ],
       "correct": 1
     },
     {
-      "id": "ghb-027",
-      "q": "What is the name of the cursed prince in Mononoke?",
+      "id": "ghb-023",
+      "q": "What is the cursed prince in Mononoke?",
       "choices": [
+        "San",
         "Haku",
-        "Howl",
         "Ashitaka",
-        "San"
+        "Howl"
       ],
       "correct": 2
     },
     {
-      "id": "ghb-028",
-      "q": "What is the name of the moving castle wizard?",
+      "id": "ghb-024",
+      "q": "What is the moving castle wizard's name?",
       "choices": [
-        "Suliman",
-        "Howl",
         "Calcifer",
-        "Turnip Head"
+        "Markl",
+        "Suliman",
+        "Howl"
       ],
       "correct": 3
     },
     {
-      "id": "ghb-029",
-      "q": "What is the name of the fire demon in Howl's Moving Castle?",
+      "id": "ghb-025",
+      "q": "What is the fire demon in Howl's Moving Castle?",
       "choices": [
         "Calcifer",
         "Howl",
@@ -322,41 +278,41 @@
       "correct": 0
     },
     {
-      "id": "ghb-030",
-      "q": "What is the name of the hat maker in Howl's Moving Castle?",
+      "id": "ghb-026",
+      "q": "What is the hat maker in Howl's Moving Castle?",
       "choices": [
-        "Howl",
         "Lettie",
+        "Sophie",
         "Martha",
-        "Sophie"
+        "Suliman"
       ],
       "correct": 1
     },
     {
-      "id": "ghb-031",
-      "q": "What is the name of the flying castle?",
+      "id": "ghb-027",
+      "q": "What is the flying castle called?",
       "choices": [
+        "The Bathhouse",
         "The Forest Spirit",
-        "The Catbus",
         "Howl's Moving Castle",
-        "The Bathhouse"
+        "The Catbus"
       ],
       "correct": 2
     },
     {
-      "id": "ghb-032",
-      "q": "What is the name of the WWII pig pilot film?",
+      "id": "ghb-028",
+      "q": "What is the WWII pig pilot film?",
       "choices": [
-        "My Neighbor Totoro",
-        "Porco Rosso",
         "The Wind Rises",
-        "Grave of the Fireflies"
+        "Grave of the Fireflies",
+        "Totoro",
+        "Porco Rosso"
       ],
       "correct": 3
     },
     {
-      "id": "ghb-033",
-      "q": "What is the name of the plane designer film?",
+      "id": "ghb-029",
+      "q": "What is the plane designer film?",
       "choices": [
         "The Wind Rises",
         "Porco Rosso",
@@ -366,41 +322,41 @@
       "correct": 0
     },
     {
-      "id": "ghb-034",
-      "q": "What is the name of the sad war story with siblings?",
+      "id": "ghb-030",
+      "q": "What is the sad war story with siblings?",
       "choices": [
         "The Wind Rises",
+        "Grave of the Fireflies",
         "Mononoke",
-        "Totoro",
-        "Grave of the Fireflies"
+        "Totoro"
       ],
       "correct": 1
     },
     {
-      "id": "ghb-035",
-      "q": "What is the name of the valley of the wind girl?",
+      "id": "ghb-031",
+      "q": "What is the valley of the wind girl?",
       "choices": [
+        "San",
         "Chihiro",
-        "Kiki",
         "Nausica\u00e4",
-        "San"
+        "Kiki"
       ],
       "correct": 2
     },
     {
-      "id": "ghb-036",
-      "q": "What is the name of the bathhouse train scene spirit?",
+      "id": "ghb-032",
+      "q": "What is the bathhouse train scene spirit?",
       "choices": [
-        "Lin",
-        "No-Face",
         "Haku",
-        "Yubaba"
+        "Yubaba",
+        "Lin",
+        "No-Face"
       ],
       "correct": 3
     },
     {
-      "id": "ghb-037",
-      "q": "What is the name of the girl who loses her name in Spirited Away?",
+      "id": "ghb-033",
+      "q": "What is the girl who loses her name in Spirited Away?",
       "choices": [
         "Chihiro",
         "Yubaba",
@@ -410,37 +366,191 @@
       "correct": 0
     },
     {
-      "id": "ghb-038",
-      "q": "What is the name of the dragon form of Haku?",
+      "id": "ghb-034",
+      "q": "What is the dragon form of Haku?",
       "choices": [
         "A sea serpent",
+        "A river dragon",
         "A bird",
-        "A wolf",
-        "A river dragon"
+        "A wolf"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ghb-035",
+      "q": "What are the soot sprites?",
+      "choices": [
+        "Catbus cubs",
+        "Totoro babies",
+        "Soot sprites / dust sprites",
+        "Forest seeds"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ghb-036",
+      "q": "Who is the Ghibli composer known for piano scores?",
+      "choices": [
+        "Hans Zimmer",
+        "John Williams",
+        "Yoko Kanno",
+        "Joe Hisaishi"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ghb-037",
+      "q": "What is the bathhouse worker who befriends Chihiro?",
+      "choices": [
+        "Lin",
+        "Yubaba",
+        "Zeniba",
+        "No-Face"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ghb-038",
+      "q": "What is the name of the no-face spirit?",
+      "choices": [
+        "Haku",
+        "No-Face",
+        "Yubaba",
+        "Calcifer"
       ],
       "correct": 1
     },
     {
       "id": "ghb-039",
-      "q": "What is the name of the paper birds / magic in Howl?",
+      "q": "What is the bakery Kiki works at?",
       "choices": [
-        "Bathhouse doors",
-        "Forest seeds",
-        "Howl's contracts / paper people",
-        "Catbus tickets"
+        "The bathhouse",
+        "The moving castle",
+        "The bakery (Guchokipanya)",
+        "The ironworks"
       ],
       "correct": 2
     },
     {
       "id": "ghb-040",
-      "q": "What is the name of the studio's mascot-ish big creature?",
+      "q": "What is the sea girl who wants to be human?",
       "choices": [
-        "Catbus",
-        "Totoro",
-        "Ponyo",
-        "Calcifer"
+        "Kiki",
+        "Chihiro",
+        "San",
+        "Ponyo"
       ],
       "correct": 3
+    },
+    {
+      "id": "ghb-041",
+      "q": "What is the deer-like forest spirit?",
+      "choices": [
+        "The Forest Spirit / Deer God",
+        "Totoro",
+        "No-Face",
+        "Haku"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ghb-042",
+      "q": "What is the witch sisters' film?",
+      "choices": [
+        "Spirited Away",
+        "Kiki's Delivery Service",
+        "Howl",
+        "Mononoke"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ghb-043",
+      "q": "What is the paper people / magic in Howl?",
+      "choices": [
+        "Catbus tickets",
+        "Bathhouse doors",
+        "Howl's contracts / paper people",
+        "Forest seeds"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ghb-044",
+      "q": "What is the film about a girl in a bathhouse?",
+      "choices": [
+        "Kiki's Delivery Service",
+        "Howl",
+        "Ponyo",
+        "Spirited Away"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ghb-045",
+      "q": "What is the film about a moving castle?",
+      "choices": [
+        "Howl's Moving Castle",
+        "Spirited Away",
+        "Totoro",
+        "Ponyo"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ghb-046",
+      "q": "What is the film about a sea girl?",
+      "choices": [
+        "Spirited Away",
+        "Ponyo",
+        "Kiki",
+        "Mononoke"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ghb-047",
+      "q": "What is the film about a forest princess?",
+      "choices": [
+        "Totoro",
+        "Spirited Away",
+        "Princess Mononoke",
+        "Kiki"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ghb-048",
+      "q": "What is the film about a delivery witch?",
+      "choices": [
+        "Spirited Away",
+        "Ponyo",
+        "Howl",
+        "Kiki's Delivery Service"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ghb-049",
+      "q": "What is the film about sisters and a forest spirit?",
+      "choices": [
+        "My Neighbor Totoro",
+        "Spirited Away",
+        "Mononoke",
+        "Kiki"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ghb-050",
+      "q": "What is the film about a pig pilot?",
+      "choices": [
+        "The Wind Rises",
+        "Porco Rosso",
+        "Totoro",
+        "Ponyo"
+      ],
+      "correct": 1
     }
   ]
 }

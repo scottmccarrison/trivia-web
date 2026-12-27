@@ -4,7 +4,7 @@
   "questions": [
     {
       "id": "hgd-001",
-      "q": "What is the name of Katniss Everdeen's home district?",
+      "q": "What is Katniss Everdeen's home district?",
       "choices": [
         "District 12",
         "District 1",
@@ -18,9 +18,9 @@
       "q": "Who volunteers to take her sister's place at the reaping?",
       "choices": [
         "Peeta Mellark",
+        "Katniss Everdeen",
         "Madge Undersee",
-        "Gale Hawthorne",
-        "Katniss Everdeen"
+        "Gale Hawthorne"
       ],
       "correct": 1
     },
@@ -28,21 +28,21 @@
       "id": "hgd-003",
       "q": "What is Katniss's little sister's first name?",
       "choices": [
+        "Posy",
         "Pansy",
-        "Pearl",
         "Primrose",
-        "Posy"
+        "Pearl"
       ],
       "correct": 2
     },
     {
       "id": "hgd-004",
-      "q": "What is the name of the televised survival event?",
+      "q": "What is the televised survival event called?",
       "choices": [
-        "The Training",
-        "The Hunger Games",
         "The Quarter Quell",
-        "The Reaping"
+        "The Reaping",
+        "The Training",
+        "The Hunger Games"
       ],
       "correct": 3
     },
@@ -62,9 +62,9 @@
       "q": "What is the capital city of Panem called?",
       "choices": [
         "The Arena",
+        "The Capitol",
         "The Hob",
-        "District 1",
-        "The Capitol"
+        "District 1"
       ],
       "correct": 1
     },
@@ -72,10 +72,10 @@
       "id": "hgd-007",
       "q": "What weapon is Katniss best with?",
       "choices": [
+        "A spear",
         "An axe",
-        "A slingshot",
         "A bow and arrow",
-        "A spear"
+        "A slingshot"
       ],
       "correct": 2
     },
@@ -83,10 +83,10 @@
       "id": "hgd-008",
       "q": "Who is Katniss's stylist in the first book?",
       "choices": [
-        "Venelia",
-        "Cinna",
         "Portia",
-        "Flavius"
+        "Flavius",
+        "Venelia",
+        "Cinna"
       ],
       "correct": 3
     },
@@ -106,9 +106,9 @@
       "q": "What bird becomes the symbol of the rebellion?",
       "choices": [
         "A jabberjay",
+        "A mockingjay",
         "A crow",
-        "An eagle",
-        "A mockingjay"
+        "An eagle"
       ],
       "correct": 1
     },
@@ -116,10 +116,10 @@
       "id": "hgd-011",
       "q": "What are the genetically engineered wasps called?",
       "choices": [
+        "Fire wasps",
         "Nightlock wasps",
-        "Capitol hornets",
         "Tracker jackers",
-        "Fire wasps"
+        "Capitol hornets"
       ],
       "correct": 2
     },
@@ -127,10 +127,10 @@
       "id": "hgd-012",
       "q": "Who is the mentor assigned to District 12?",
       "choices": [
-        "Coriolanus Snow",
-        "Haymitch Abernathy",
         "Caesar Flickerman",
-        "Seneca Crane"
+        "Seneca Crane",
+        "Coriolanus Snow",
+        "Haymitch Abernathy"
       ],
       "correct": 3
     },
@@ -150,9 +150,9 @@
       "q": "Who is the famous TV interviewer of the tributes?",
       "choices": [
         "Claudius Templesmith",
+        "Caesar Flickerman",
         "Seneca Crane",
-        "Plutarch Heavensbee",
-        "Caesar Flickerman"
+        "Plutarch Heavensbee"
       ],
       "correct": 1
     },
@@ -160,10 +160,10 @@
       "id": "hgd-015",
       "q": "What does the three-fingered salute mean in District 12?",
       "choices": [
+        "A call to battle",
         "A Capitol greeting",
-        "A warning about Snow",
         "Love, admiration, and goodbye",
-        "A call to battle"
+        "A warning about Snow"
       ],
       "correct": 2
     },
@@ -171,10 +171,10 @@
       "id": "hgd-016",
       "q": "What is the poorest neighborhood of District 12 called?",
       "choices": [
-        "The Meadow",
-        "The Seam",
         "The Hob",
-        "The Victor's Village"
+        "The Victor's Village",
+        "The Meadow",
+        "The Seam"
       ],
       "correct": 3
     },
@@ -191,12 +191,12 @@
     },
     {
       "id": "hgd-018",
-      "q": "What is the name of the black market in District 12?",
+      "q": "What is the black market in District 12 called?",
       "choices": [
         "The Market",
+        "The Hob",
         "The Square",
-        "The Bakery",
-        "The Hob"
+        "The Bakery"
       ],
       "correct": 1
     },
@@ -204,10 +204,10 @@
       "id": "hgd-019",
       "q": "What hidden skill helps Peeta survive the arena besides strength?",
       "choices": [
+        "Sword fighting",
         "Tracking",
-        "Climbing",
         "Camouflage and painting",
-        "Sword fighting"
+        "Climbing"
       ],
       "correct": 2
     },
@@ -215,10 +215,10 @@
       "id": "hgd-020",
       "q": "Who is the head game maker in the first book?",
       "choices": [
-        "Claudius Templesmith",
-        "Seneca Crane",
         "Plutarch Heavensbee",
-        "Coriolanus Snow"
+        "Coriolanus Snow",
+        "Claudius Templesmith",
+        "Seneca Crane"
       ],
       "correct": 3
     },
@@ -238,9 +238,9 @@
       "q": "Who is the president of Panem?",
       "choices": [
         "Alma Coin",
+        "Coriolanus Snow",
         "Seneca Crane",
-        "Plutarch Heavensbee",
-        "Coriolanus Snow"
+        "Plutarch Heavensbee"
       ],
       "correct": 1
     },
@@ -248,10 +248,10 @@
       "id": "hgd-023",
       "q": "What district is known for fishing and is a career district?",
       "choices": [
+        "District 2",
         "District 11",
-        "District 12",
         "District 4",
-        "District 2"
+        "District 12"
       ],
       "correct": 2
     },
@@ -259,10 +259,10 @@
       "id": "hgd-024",
       "q": "What are tributes who train from childhood to win called?",
       "choices": [
-        "Mentors",
-        "Careers",
         "Volunteers",
-        "Victors"
+        "Victors",
+        "Mentors",
+        "Careers"
       ],
       "correct": 3
     },
@@ -282,9 +282,9 @@
       "q": "What is the last book in the original trilogy?",
       "choices": [
         "Catching Fire",
+        "Mockingjay",
         "The Hunger Games",
-        "The Ballad of Songbirds and Snakes",
-        "Mockingjay"
+        "The Ballad of Songbirds and Snakes"
       ],
       "correct": 1
     },
@@ -292,10 +292,10 @@
       "id": "hgd-027",
       "q": "What is the 75th Hunger Games also called?",
       "choices": [
+        "The First Quarter Quell",
         "The Dark Days",
-        "The Victory Tour",
         "The Third Quarter Quell",
-        "The First Quarter Quell"
+        "The Victory Tour"
       ],
       "correct": 2
     },
@@ -303,10 +303,10 @@
       "id": "hgd-028",
       "q": "Who plays Katniss in the movie series?",
       "choices": [
-        "Saoirse Ronan",
-        "Jennifer Lawrence",
         "Emma Watson",
-        "Shailene Woodley"
+        "Shailene Woodley",
+        "Saoirse Ronan",
+        "Jennifer Lawrence"
       ],
       "correct": 3
     },
@@ -326,9 +326,9 @@
       "q": "Who is the charming victor from District 4?",
       "choices": [
         "Beetee",
+        "Finnick Odair",
         "Gloss",
-        "Brutus",
-        "Finnick Odair"
+        "Brutus"
       ],
       "correct": 1
     },
@@ -336,10 +336,10 @@
       "id": "hgd-031",
       "q": "What song does Katniss sing for Rue as she dies?",
       "choices": [
+        "The Hanging Tree",
         "Rue's Lullaby",
-        "The Valley Song",
         "Deep in the Meadow",
-        "The Hanging Tree"
+        "The Valley Song"
       ],
       "correct": 2
     },
@@ -347,16 +347,16 @@
       "id": "hgd-032",
       "q": "Who leads the survivors in underground District 13?",
       "choices": [
-        "Paylor",
-        "President Coin",
         "President Snow",
-        "Plutarch Heavensbee"
+        "Plutarch Heavensbee",
+        "Paylor",
+        "President Coin"
       ],
       "correct": 3
     },
     {
       "id": "hgd-033",
-      "q": "What is the name of the prequel novel about young Snow?",
+      "q": "What is the prequel novel about young Snow called?",
       "choices": [
         "The Ballad of Songbirds and Snakes",
         "Sunrise on the Reaping",
@@ -370,77 +370,187 @@
       "q": "What job did Katniss's father do before he died?",
       "choices": [
         "Baker",
+        "Coal miner",
         "Peacekeeper",
-        "Mayor",
-        "Coal miner"
+        "Mayor"
       ],
       "correct": 1
     },
     {
       "id": "hgd-035",
-      "q": "What is the fancy ride into the Capitol called?",
+      "q": "Who wrote The Hunger Games?",
       "choices": [
-        "The reaping wagon",
-        "The tribute train",
-        "The chariot parade",
-        "The Victory Tour"
+        "Veronica Roth",
+        "Stephenie Meyer",
+        "Suzanne Collins",
+        "J.K. Rowling"
       ],
       "correct": 2
     },
     {
       "id": "hgd-036",
-      "q": "Who wrote The Hunger Games?",
+      "q": "What nation is the story set in?",
       "choices": [
-        "J.K. Rowling",
-        "Suzanne Collins",
-        "Veronica Roth",
-        "Stephenie Meyer"
+        "Narnia",
+        "Erudite",
+        "Eldin",
+        "Panem"
       ],
       "correct": 3
     },
     {
       "id": "hgd-037",
-      "q": "What nation is the story set in?",
+      "q": "What event sends the two tributes from each district to the Capitol?",
       "choices": [
-        "Panem",
-        "Narnia",
-        "Erudite",
-        "Eldin"
+        "The reaping",
+        "The Victory Tour",
+        "The training center",
+        "The parade"
       ],
       "correct": 0
     },
     {
       "id": "hgd-038",
-      "q": "What event sends the two tributes from each district to the Capitol?",
+      "q": "What do Katniss and Peeta threaten so there is no single winner?",
       "choices": [
-        "The Victory Tour",
-        "The training center",
-        "The parade",
-        "The reaping"
+        "To burn the arena",
+        "They threaten to eat deadly nightlock berries together",
+        "To free the other tributes",
+        "To call in District 13"
       ],
       "correct": 1
     },
     {
       "id": "hgd-039",
-      "q": "What do Katniss and Peeta threaten so the Capitol cannot have a single winner?",
+      "q": "Who is the tough career tribute from District 2?",
       "choices": [
-        "To free the other tributes",
-        "To call in District 13",
-        "A double suicide with nightlock berries",
-        "To burn the arena"
+        "Clove",
+        "Glimmer",
+        "Cato",
+        "Marvel"
       ],
       "correct": 2
     },
     {
       "id": "hgd-040",
-      "q": "Who is the tough career tribute from District 2 that Katniss faces?",
+      "q": "What is the yearly tour of victors after the games called?",
       "choices": [
-        "Marvel",
-        "Cato",
-        "Clove",
-        "Glimmer"
+        "The Reaping Tour",
+        "The Capitol Parade",
+        "The District Fair",
+        "The Victory Tour"
       ],
       "correct": 3
+    },
+    {
+      "id": "hgd-041",
+      "q": "What is the arena force field / dome called?",
+      "choices": [
+        "The force field",
+        "The glass wall",
+        "The dome shield",
+        "The barrier spell"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hgd-042",
+      "q": "What are the deadly berries called?",
+      "choices": [
+        "Tracker jacker",
+        "Nightlock",
+        "Fire berries",
+        "Poison berries"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hgd-043",
+      "q": "What are the wolf-like mutts in the first arena?",
+      "choices": [
+        "Tracker jackers",
+        "Jabberjays",
+        "Mutts",
+        "Lizards"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hgd-044",
+      "q": "What bird copies sounds and was used as a Capitol trap?",
+      "choices": [
+        "A mockingjay",
+        "A crow",
+        "An owl",
+        "A jabberjay"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hgd-045",
+      "q": "Who is the electrician victor who works with wire?",
+      "choices": [
+        "Beetee",
+        "Finnick",
+        "Haymitch",
+        "Brutus"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hgd-046",
+      "q": "Who is the tough female victor from District 7?",
+      "choices": [
+        "Wiress",
+        "Johanna Mason",
+        "Cashmere",
+        "Enobaria"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hgd-047",
+      "q": "Who directed the first Hunger Games movie?",
+      "choices": [
+        "Francis Lawrence",
+        "David Yates",
+        "Gary Ross",
+        "Chris Columbus"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hgd-048",
+      "q": "Who directed the later Hunger Games films?",
+      "choices": [
+        "Gary Ross",
+        "Peter Jackson",
+        "Steven Spielberg",
+        "Francis Lawrence"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hgd-049",
+      "q": "What is the name of the girl tribute from District 1 in the first Games?",
+      "choices": [
+        "Glimmer",
+        "Clove",
+        "Rue",
+        "Foxface"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hgd-050",
+      "q": "What is the name of the male tribute from District 1 in the first Games?",
+      "choices": [
+        "Cato",
+        "Marvel",
+        "Thresh",
+        "Peeta"
+      ],
+      "correct": 1
     }
   ]
 }

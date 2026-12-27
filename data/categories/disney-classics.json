@@ -17,10 +17,10 @@
       "id": "dsn-002",
       "q": "What kind of animal is Simba?",
       "choices": [
-        "Tiger",
-        "Lion",
-        "Bear",
-        "Wolf"
+        "A bear",
+        "A lion",
+        "A tiger",
+        "A wolf"
       ],
       "correct": 1
     },
@@ -28,10 +28,10 @@
       "id": "dsn-003",
       "q": "In Aladdin, what is the name of the magic lamp spirit?",
       "choices": [
-        "The Ghost",
-        "The Wizard",
+        "Jafar",
+        "Iago",
         "The Genie",
-        "The Sprite"
+        "Abu"
       ],
       "correct": 2
     },
@@ -39,9 +39,9 @@
       "id": "dsn-004",
       "q": "What is Jasmine's kingdom called?",
       "choices": [
-        "Atlantis",
         "Arendelle",
-        "Motunui",
+        "Corona",
+        "Atlantis",
         "Agrabah"
       ],
       "correct": 3
@@ -51,9 +51,9 @@
       "q": "In The Little Mermaid, what does Ariel want on land?",
       "choices": [
         "To be human / walk on land",
-        "To be a shark",
         "To fly",
-        "To sleep forever"
+        "To be a queen",
+        "To find a crown"
       ],
       "correct": 0
     },
@@ -61,10 +61,10 @@
       "id": "dsn-006",
       "q": "What is Ariel's fish friend's name?",
       "choices": [
-        "Sebastian",
-        "Flounder",
         "Scuttle",
-        "Nemo"
+        "Flounder",
+        "Sebastian",
+        "Max"
       ],
       "correct": 1
     },
@@ -72,10 +72,10 @@
       "id": "dsn-007",
       "q": "Who is the crab advisor in The Little Mermaid?",
       "choices": [
-        "Francis",
-        "Jafar",
+        "Scuttle",
+        "Flounder",
         "Sebastian",
-        "Rafiki"
+        "Forky"
       ],
       "correct": 2
     },
@@ -83,8 +83,8 @@
       "id": "dsn-008",
       "q": "In Mulan, who does Mulan take the place of?",
       "choices": [
-        "Her brother",
         "Her friend",
+        "Her brother",
         "The emperor",
         "Her father"
       ],
@@ -95,9 +95,9 @@
       "q": "In Beauty and the Beast, what is Belle's favorite activity?",
       "choices": [
         "Reading books",
-        "Singing only",
-        "Racing",
-        "Cooking"
+        "Dancing",
+        "Cooking",
+        "Horseback riding"
       ],
       "correct": 0
     },
@@ -105,10 +105,10 @@
       "id": "dsn-010",
       "q": "Who is the teapot in Beauty and the Beast?",
       "choices": [
-        "Chip",
-        "Mrs. Potts",
         "Lumiere",
-        "Cogsworth"
+        "Mrs. Potts",
+        "Cogsworth",
+        "Chip"
       ],
       "correct": 1
     },
@@ -116,10 +116,10 @@
       "id": "dsn-011",
       "q": "In Cinderella, what does the Fairy Godmother turn into a coach?",
       "choices": [
-        "A watermelon",
-        "A rock",
+        "A shoe",
+        "A mouse",
         "A pumpkin",
-        "A shoe"
+        "A bird"
       ],
       "correct": 2
     },
@@ -127,9 +127,9 @@
       "id": "dsn-012",
       "q": "What glass item does Cinderella lose?",
       "choices": [
-        "A glass hat",
         "A glass ring",
-        "A glass spoon",
+        "A glass crown",
+        "A glass wand",
         "A glass slipper"
       ],
       "correct": 3
@@ -138,10 +138,10 @@
       "id": "dsn-013",
       "q": "In The Princess and the Frog, what turns Tiana into a frog?",
       "choices": [
-        "A frog prince kiss/spell",
-        "A magic hat",
-        "A red shoe",
-        "A golden apple"
+        "A kiss from a frog prince",
+        "A spell book",
+        "A magic flower",
+        "A witch"
       ],
       "correct": 0
     },
@@ -149,265 +149,408 @@
       "id": "dsn-014",
       "q": "What is the name of Rapunzel's chameleon friend?",
       "choices": [
-        "Max",
-        "Pascal",
         "Flit",
-        "Rajah"
+        "Pascal",
+        "Maximus",
+        "Olaf"
       ],
       "correct": 1
     },
     {
       "id": "dsn-015",
-      "q": "In Tangled, how long is Rapunzel's hair magical in the story setup?",
+      "q": "Who tries to lock Rapunzel in the tower?",
       "choices": [
-        "Short and brown",
-        "Blue and tiny",
-        "Very long and magical",
-        "Missing"
+        "Ursula",
+        "Maleficent",
+        "Mother Gothel",
+        "Lady Tremaine"
       ],
       "correct": 2
     },
     {
       "id": "dsn-016",
-      "q": "Who tries to lock Rapunzel in the tower?",
+      "q": "In Sleeping Beauty, who is the princess?",
       "choices": [
-        "Elsa",
-        "Ursula",
-        "Nana",
-        "Mother Gothel"
+        "Belle",
+        "Ariel",
+        "Jasmine",
+        "Aurora"
       ],
       "correct": 3
     },
     {
       "id": "dsn-017",
-      "q": "In Sleeping Beauty, who is the princess?",
+      "q": "What animal friends help Cinderella?",
       "choices": [
-        "Aurora",
-        "Ariel",
-        "Ariel 2",
-        "Tiana"
+        "Mice (Jaq and Gus)",
+        "Horses",
+        "Fish",
+        "Birds only"
       ],
       "correct": 0
     },
     {
       "id": "dsn-018",
-      "q": "What animal friends help Cinderella?",
+      "q": "In Peter Pan, what is Neverland's pirate captain called?",
       "choices": [
-        "Dogs",
-        "Mice (like Jaq and Gus)",
-        "Horses",
-        "Parrots"
+        "Captain Jack",
+        "Captain Hook",
+        "Captain Nemo",
+        "Captain Barbossa"
       ],
       "correct": 1
     },
     {
       "id": "dsn-019",
-      "q": "In Peter Pan, what is the name of Neverland's pirate captain?",
+      "q": "In 101 Dalmatians, what villain wants the puppies?",
       "choices": [
-        "Captain Jack",
-        "Captain Pan",
-        "Captain Hook",
-        "Captain Hook Jr."
+        "Maleficent",
+        "Ursula",
+        "Cruella de Vil",
+        "Gothel"
       ],
       "correct": 2
     },
     {
       "id": "dsn-020",
-      "q": "What do lost boys live with Peter Pan as?",
+      "q": "What is Maleficent's famous story with?",
       "choices": [
-        "Fish",
-        "Birds",
-        "Cars",
-        "Friends/children who don't grow up"
+        "Moana",
+        "Cinderella",
+        "Tangled",
+        "Sleeping Beauty"
       ],
       "correct": 3
     },
     {
       "id": "dsn-021",
-      "q": "In 101 Dalmatians, what villain wants the puppies?",
+      "q": "In Bambi, what kind of animal is Bambi?",
       "choices": [
-        "Cruella de Vil",
-        "Ursula",
-        "Gothel",
-        "Maleficent"
+        "A deer",
+        "A rabbit",
+        "A fox",
+        "A bear"
       ],
       "correct": 0
     },
     {
       "id": "dsn-022",
-      "q": "What is Maleficent's famous story with?",
+      "q": "What sea witch is in The Little Mermaid?",
       "choices": [
-        "Cinderella",
-        "Sleeping Beauty",
-        "Moana",
-        "Bambi"
+        "Yzma",
+        "Ursula",
+        "Maleficent",
+        "Gothel"
       ],
       "correct": 1
     },
     {
       "id": "dsn-023",
-      "q": "In Bambi, what kind of animal is Bambi?",
+      "q": "In The Lion King, what does Mufasa tell Simba about the stars?",
       "choices": [
-        "Rabbit",
-        "Bear",
-        "Deer",
-        "Fox"
+        "They are fireflies",
+        "They are diamonds",
+        "The great kings of the past look down",
+        "They are gods"
       ],
       "correct": 2
     },
     {
       "id": "dsn-024",
-      "q": "What sea witch is in The Little Mermaid?",
+      "q": "In Mulan, what is the name of the lucky cricket?",
       "choices": [
-        "Gothel",
-        "Yzma",
-        "Cruella",
-        "Ursula"
+        "Jiminy",
+        "Pascal",
+        "Heihei",
+        "Cri-Kee"
       ],
       "correct": 3
     },
     {
       "id": "dsn-025",
-      "q": "In The Lion King, what does Mufasa tell Simba about the stars?",
-      "choices": [
-        "They are fireflies",
-        "They are maps",
-        "Past kings look down on us",
-        "They are snacks"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "dsn-026",
-      "q": "In Moana, what is the name of the ocean helper who chooses her?",
-      "choices": [
-        "A dragon",
-        "A giant",
-        "A wizard",
-        "The ocean"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "dsn-027",
-      "q": "In Mulan, what is the name of the lucky cricket?",
-      "choices": [
-        "Cri-Kee",
-        "Jiminy",
-        "Heimlich",
-        "Pascal"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "dsn-028",
-      "q": "In The Little Mermaid, what is Ursula's garden of?",
-      "choices": [
-        "Roses",
-        "Lost souls / polyps",
-        "Shells",
-        "Apples"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "dsn-029",
-      "q": "In Tangled, what flower heals the queen?",
-      "choices": [
-        "A rose",
-        "A sunflower",
-        "A magic golden flower",
-        "A tulip"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "dsn-030",
-      "q": "In Cinderella, what animals help make her dress?",
-      "choices": [
-        "Cats",
-        "Fish",
-        "Horses",
-        "Mice and birds"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "dsn-031",
       "q": "In Aladdin, what is Jasmine's pet tiger's name?",
       "choices": [
         "Rajah",
         "Shere Khan",
-        "Tigger",
-        "Simba"
+        "Bagheera",
+        "Tigger"
       ],
       "correct": 0
     },
     {
-      "id": "dsn-032",
+      "id": "dsn-026",
       "q": "In Beauty and the Beast, what is the Beast's enchanted castle full of?",
       "choices": [
-        "Ghosts",
-        "Living objects",
         "Aliens",
-        "Dinosaurs"
+        "Living objects",
+        "Dinosaurs",
+        "Ghosts"
       ],
       "correct": 1
     },
     {
-      "id": "dsn-033",
+      "id": "dsn-027",
       "q": "In The Princess and the Frog, what is Tiana's dream?",
       "choices": [
-        "To fly",
-        "To sing opera",
+        "To be a princess",
+        "To sing on Broadway",
         "To open her own restaurant",
-        "To race cars"
+        "To be a chef in Paris only"
       ],
       "correct": 2
     },
     {
-      "id": "dsn-034",
+      "id": "dsn-028",
       "q": "In Hercules, who trains Hercules to be a hero?",
       "choices": [
-        "Philoctetes (Phil)",
-        "Zeus",
         "Hades",
+        "Zeus",
+        "Pegasus",
+        "Philoctetes (Phil)"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dsn-029",
+      "q": "In Hercules, who is the villain god of the underworld?",
+      "choices": [
+        "Hades",
+        "Zeus",
+        "Poseidon",
         "Ares"
       ],
       "correct": 0
     },
     {
-      "id": "dsn-035",
-      "q": "In Hercules, who is the villain god of the underworld?",
+      "id": "dsn-030",
+      "q": "In Tangled, who is the horse who helps Flynn?",
       "choices": [
-        "Zeus",
-        "Hades",
-        "Poseidon",
-        "Apollo"
+        "Sven",
+        "Maximus",
+        "Phillip",
+        "Samson"
       ],
       "correct": 1
     },
     {
-      "id": "dsn-036",
-      "q": "In Tangled, who is the horse who helps Flynn?",
+      "id": "dsn-031",
+      "q": "In Mulan, what is Mulan's horse's name?",
       "choices": [
-        "Bullseye",
-        "Sven",
         "Maximus",
-        "Spirit"
+        "Sven",
+        "Khan",
+        "Bullseye"
       ],
       "correct": 2
     },
     {
-      "id": "dsn-037",
-      "q": "In Mulan, what is Mulan's horse's name?",
+      "id": "dsn-032",
+      "q": "In The Lion King, who is Simba's uncle?",
       "choices": [
-        "Tornado",
-        "Comet",
-        "Buck",
-        "Khan"
+        "Mufasa",
+        "Timon",
+        "Zazu",
+        "Scar"
       ],
       "correct": 3
+    },
+    {
+      "id": "dsn-033",
+      "q": "In The Lion King, what is Timon and Pumbaa's phrase about no worries?",
+      "choices": [
+        "Hakuna Matata",
+        "Be prepared",
+        "Circle of life",
+        "Can you feel the love tonight"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dsn-034",
+      "q": "In Aladdin, what does Aladdin find in the Cave of Wonders?",
+      "choices": [
+        "A magic carpet only",
+        "A magic lamp",
+        "A golden scarab",
+        "A sword"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dsn-035",
+      "q": "In Frozen, what is Elsa's magical power?",
+      "choices": [
+        "Fire",
+        "Flying",
+        "Ice and snow",
+        "Invisibility"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dsn-036",
+      "q": "In Frozen, what is the name of Elsa's sister?",
+      "choices": [
+        "Elsa",
+        "Kristoff",
+        "Olaf",
+        "Anna"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dsn-037",
+      "q": "In Frozen, what is the name of the snowman?",
+      "choices": [
+        "Olaf",
+        "Sven",
+        "Kristoff",
+        "Hans"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dsn-038",
+      "q": "In Tangled, who is the thief who helps Rapunzel?",
+      "choices": [
+        "Maximus",
+        "Flynn Rider (Eugene)",
+        "Mother Gothel",
+        "Pascal"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dsn-039",
+      "q": "In Moana, what is the name of the demigod?",
+      "choices": [
+        "Tamatoa",
+        "Tui",
+        "Maui",
+        "Tomatoa"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dsn-040",
+      "q": "What is the name of the parrot in Aladdin?",
+      "choices": [
+        "Zazu",
+        "Abu",
+        "Rajah",
+        "Iago"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dsn-041",
+      "q": "In The Lion King, what is the name of the wise mandrill?",
+      "choices": [
+        "Rafiki",
+        "Zazu",
+        "Timon",
+        "Pumbaa"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dsn-042",
+      "q": "In Cinderella, what is the evil stepmother's name?",
+      "choices": [
+        "Mother Gothel",
+        "Lady Tremaine",
+        "Ursula",
+        "Maleficent"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dsn-043",
+      "q": "In Peter Pan, what is the fairy's name?",
+      "choices": [
+        "Aurora",
+        "Flora",
+        "Tinker Bell",
+        "Merryweather"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dsn-044",
+      "q": "In Sleeping Beauty, who are the three good fairies?",
+      "choices": [
+        "The Fates",
+        "The Graces",
+        "The Muses",
+        "Flora, Fauna, and Merryweather"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dsn-045",
+      "q": "In Mulan, who is the captain of the army?",
+      "choices": [
+        "Captain Li Shang",
+        "Captain Yao",
+        "Shan Yu",
+        "The Emperor"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dsn-046",
+      "q": "In Bambi, what is Bambi's rabbit friend's name?",
+      "choices": [
+        "Flower",
+        "Thumper",
+        "Friend Owl",
+        "Ronno"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dsn-047",
+      "q": "In 101 Dalmatians, who are the Dalmatian parents?",
+      "choices": [
+        "Patch and Lucky",
+        "Cruella and Jasper",
+        "Pongo and Perdita",
+        "Roger and Anita"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dsn-048",
+      "q": "In The Little Mermaid, what is Ursula's garden of lost souls called?",
+      "choices": [
+        "The shell garden",
+        "The coral reef",
+        "The kelp forest",
+        "The garden of lost souls / polyps"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dsn-049",
+      "q": "In Beauty and the Beast, what is the Beast's name before the curse?",
+      "choices": [
+        "Prince Adam",
+        "Prince Eric",
+        "Prince Charming",
+        "Beast"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dsn-050",
+      "q": "In Aladdin, who is the thief who becomes a prince?",
+      "choices": [
+        "Jafar",
+        "Aladdin",
+        "Iago",
+        "Abu"
+      ],
+      "correct": 1
     }
   ]
 }

@@ -8,8 +8,8 @@
       "choices": [
         "Dunder Mifflin",
         "Staples",
-        "Michael Scott Paper Company only",
-        "Office Max"
+        "Schrute Farms",
+        "Sabre only"
       ],
       "correct": 0
     },
@@ -17,10 +17,10 @@
       "id": "ofc-002",
       "q": "What city is the Dunder Mifflin branch located in?",
       "choices": [
-        "Albany, New York",
-        "Hartford, Connecticut",
-        "Philadelphia, Pennsylvania",
-        "Scranton, Pennsylvania"
+        "New York City",
+        "Scranton, Pennsylvania",
+        "Chicago",
+        "Boston"
       ],
       "correct": 1
     },
@@ -28,10 +28,10 @@
       "id": "ofc-003",
       "q": "Who is the regional manager for most of the series?",
       "choices": [
+        "Dwight Schrute",
         "Jim Halpert",
-        "Robert California",
         "Michael Scott",
-        "Dwight Schrute"
+        "Ryan Howard"
       ],
       "correct": 2
     },
@@ -39,10 +39,10 @@
       "id": "ofc-004",
       "q": "What is Dwight Schrute's last name?",
       "choices": [
-        "Scott",
-        "Schrute",
-        "Schrader",
-        "Schrutee"
+        "Schrutee",
+        "Halpert",
+        "Bernard",
+        "Schrute"
       ],
       "correct": 3
     },
@@ -51,9 +51,9 @@
       "q": "Who is Jim Halpert's desk neighbor and prank target?",
       "choices": [
         "Dwight Schrute",
-        "Kevin Malone",
-        "Oscar Martinez",
-        "Stanley Hudson"
+        "Michael Scott",
+        "Stanley Hudson",
+        "Creed Bratton"
       ],
       "correct": 0
     },
@@ -62,9 +62,9 @@
       "q": "What is the name of the receptionist at the office?",
       "choices": [
         "Angela Martin",
-        "Kelly Kapoor",
-        "Jan Levinson",
-        "Pam Beesly"
+        "Pam Beesly",
+        "Karen Filippelli",
+        "Jan Levinson"
       ],
       "correct": 1
     },
@@ -73,42 +73,42 @@
       "q": "What kind of farm does Dwight's family run?",
       "choices": [
         "A corn farm",
-        "A horse ranch",
+        "A dairy farm",
         "A beet farm",
-        "A dairy farm"
+        "A chicken farm"
       ],
       "correct": 2
     },
     {
       "id": "ofc-008",
-      "q": "What is the name of the party planning committee head who loves cats?",
+      "q": "Who is the party planning committee head who loves cats?",
       "choices": [
-        "Pam Beesly",
-        "Angela Martin",
+        "Meredith Palmer",
         "Phyllis Vance",
-        "Meredith Palmer"
+        "Pam Beesly",
+        "Angela Martin"
       ],
       "correct": 3
     },
     {
       "id": "ofc-009",
-      "q": "What does Michael Scott love to declare almost every day?",
+      "q": "What is Michael's famous joke catchphrase?",
       "choices": [
-        "\"That's what she said.\"",
-        "\"Bears. Beets. Battlestar Galactica.\"",
-        "\"I am Beyonce, always.\"",
-        "\"Parkour!\""
+        "That's what she said",
+        "Bears. Beets. Battlestar Galactica.",
+        "I declare bankruptcy!",
+        "Parkour!"
       ],
       "correct": 0
     },
     {
       "id": "ofc-010",
-      "q": "What TV show does Dwight claim to be the best at quoting about?",
+      "q": "What does Michael call his workplace nickname for himself?",
       "choices": [
-        "Star Trek",
-        "The Simpsons",
-        "Lost",
-        "Battlestar Galactica"
+        "The Regional Manager",
+        "The World's Best Boss",
+        "The Fun Manager",
+        "The Office King"
       ],
       "correct": 1
     },
@@ -116,10 +116,10 @@
       "id": "ofc-011",
       "q": "What is Kevin Malone's favorite topic besides work?",
       "choices": [
-        "Opera singing",
-        "Gardening",
-        "Chili and accounting jokes",
-        "Marathon running"
+        "Accounting",
+        "Basketball",
+        "Chili and snacks",
+        "Golf"
       ],
       "correct": 2
     },
@@ -127,10 +127,10 @@
       "id": "ofc-012",
       "q": "What is Oscar Martinez known for being very good at?",
       "choices": [
-        "Warehouse work",
-        "Accounting and knowing lots of facts",
-        "Sales calls",
-        "Party planning"
+        "Party planning",
+        "Sales",
+        "Cooking",
+        "Accounting and knowing lots of facts"
       ],
       "correct": 3
     },
@@ -138,10 +138,10 @@
       "id": "ofc-013",
       "q": "What is Stanley Hudson often waiting for at the office?",
       "choices": [
-        "The weekend / Pretzel Day",
+        "Pretzel Day / retirement",
         "A promotion",
-        "A new copier",
-        "Lunch with clients"
+        "A new desk",
+        "A company car"
       ],
       "correct": 0
     },
@@ -149,298 +149,408 @@
       "id": "ofc-014",
       "q": "What is the name of the paper company Michael starts after leaving Dunder Mifflin?",
       "choices": [
-        "Schrute Farms Paper",
-        "The Paper Company",
-        "Scott & Co",
-        "Michael Scott Paper Company"
+        "Dunder Mifflin 2",
+        "The Michael Scott Paper Company",
+        "Schrute Paper",
+        "Office Paper Co"
       ],
       "correct": 1
     },
     {
       "id": "ofc-015",
-      "q": "What does Michael Scott call his scary workplace nickname for himself?",
+      "q": "What is the name of the annual office award show Michael hosts?",
       "choices": [
-        "Michael Klump",
-        "Santa Michael",
-        "Prison Mike",
-        "Date Mike"
+        "The Officeys",
+        "The Scotties",
+        "The Dundies",
+        "The Mifflins"
       ],
       "correct": 2
     },
     {
       "id": "ofc-016",
-      "q": "What holiday does the office celebrate with a popular pretzel day mention?",
+      "q": "Who starts the show as a temp at Dunder Mifflin?",
       "choices": [
-        "Valentine's Day",
-        "Pretzel Day (part of a work event)",
-        "Halloween only",
-        "Fourth of July"
+        "Jim Halpert",
+        "Andy Bernard",
+        "Creed Bratton",
+        "Ryan Howard"
       ],
       "correct": 3
     },
     {
       "id": "ofc-017",
-      "q": "Who starts the show as a temp at Dunder Mifflin?",
+      "q": "What instrument does Andy Bernard like to play and sing with?",
       "choices": [
-        "Ryan Howard",
-        "Andy Bernard",
-        "Robert California",
-        "Holly Flax"
+        "A banjo / guitar",
+        "A trumpet",
+        "A violin",
+        "A drum kit"
       ],
       "correct": 0
     },
     {
       "id": "ofc-018",
-      "q": "What instrument does Andy Bernard like to play and sing with?",
+      "q": "What nickname does Andy Bernard use for himself often?",
       "choices": [
-        "Drums",
-        "Violin",
-        "Trumpet",
-        "Banjo and song (a cappella club)"
+        "Big Tuna",
+        "The Nard Dog",
+        "The Boss",
+        "Captain Andy"
       ],
       "correct": 1
     },
     {
       "id": "ofc-019",
-      "q": "What nickname does Andy Bernard use for himself often?",
+      "q": "What nickname does Jim get related to a sandwich?",
       "choices": [
-        "Ace",
-        "Buzz",
-        "The Nard Dog",
-        "Big Tuna"
+        "Big Ham",
+        "Big Cheese",
+        "Big Tuna",
+        "Big Jim"
       ],
       "correct": 2
     },
     {
       "id": "ofc-020",
-      "q": "What nickname does Jim get at one point related to a sandwich?",
+      "q": "What is the name of the warehouse in the same building as the office?",
       "choices": [
-        "Sub Man",
-        "Big Tuna",
-        "Big Gulp",
-        "Ham"
+        "The basement lab",
+        "The garage",
+        "The studio",
+        "The warehouse"
       ],
       "correct": 3
     },
     {
       "id": "ofc-021",
-      "q": "What is the name of the warehouse in the same building as the office?",
+      "q": "What game do coworkers often play involving a stapler and Jell-O?",
       "choices": [
-        "Dunder Mifflin warehouse",
-        "The Paper Room",
-        "Scranton Storage",
-        "Mifflin Yard"
+        "A prank putting a stapler in Jell-O",
+        "Office Olympics",
+        "The Dundies",
+        "The Beach Games"
       ],
       "correct": 0
     },
     {
       "id": "ofc-022",
-      "q": "What game do coworkers often play involving a stapler and Jell-O?",
+      "q": "What company product does the branch sell?",
       "choices": [
-        "A sales contest",
-        "Office trivia night",
-        "Dundies only",
-        "Jim pranks Dwight"
+        "Furniture",
+        "Paper",
+        "Software",
+        "Food"
       ],
       "correct": 1
     },
     {
       "id": "ofc-023",
-      "q": "What annual office award show does Michael host?",
+      "q": "What is Creed Bratton's job at the office supposed to be?",
       "choices": [
-        "The Mifflins",
-        "The Scranties",
-        "The Dundies",
-        "The Officeys"
+        "Accounting",
+        "Sales",
+        "Quality assurance (mysterious)",
+        "HR"
       ],
       "correct": 2
     },
     {
       "id": "ofc-024",
-      "q": "What company product does the branch sell?",
+      "q": "What is Jim's last name?",
       "choices": [
-        "Office snacks",
-        "Paper",
-        "Printers only",
-        "Furniture"
+        "Hudson",
+        "Schrute",
+        "Bernard",
+        "Halpert"
       ],
       "correct": 3
     },
     {
       "id": "ofc-025",
-      "q": "What is Creed Bratton's job at the office supposed to be?",
+      "q": "What is Pam's last name?",
       "choices": [
-        "Quality assurance (often mysterious)",
-        "Regional manager",
-        "HR only",
-        "Warehouse foreman"
+        "Beesly",
+        "Halpert",
+        "Martin",
+        "Vance"
       ],
       "correct": 0
     },
     {
       "id": "ofc-026",
-      "q": "What is the name of the company's warehouse in the building?",
+      "q": "What is Michael's last name?",
       "choices": [
-        "The Paper Barn",
-        "Mifflin Mart",
-        "Scranton Storage",
-        "The Dunder Mifflin warehouse"
+        "Schrute",
+        "Scott",
+        "Halpert",
+        "Bernard"
       ],
       "correct": 1
     },
     {
       "id": "ofc-027",
-      "q": "What is Michael's favorite kind of meeting?",
+      "q": "Who is the warehouse foreman?",
       "choices": [
-        "Silent meetings",
-        "Traffic meetings",
-        "Fun meetings / parties",
-        "Boring meetings"
+        "Roy Anderson",
+        "Madge",
+        "Darryl Philbin",
+        "Val"
       ],
       "correct": 2
     },
     {
       "id": "ofc-028",
-      "q": "What is the name of the paper company in The Office?",
+      "q": "Who is HR who Michael dislikes?",
       "choices": [
-        "Michael Scott Paper Company",
-        "Dunder Mifflin",
-        "Wernham Hogg",
-        "Sabre only"
+        "David Wallace",
+        "Jan Levinson",
+        "Holly Flax",
+        "Toby Flenderson"
       ],
       "correct": 3
     },
     {
       "id": "ofc-029",
-      "q": "What city is the US Office set in?",
+      "q": "Who is the corporate CFO Michael often calls?",
       "choices": [
-        "Scranton, Pennsylvania",
-        "New York City",
-        "Chicago",
-        "Boston"
+        "David Wallace",
+        "Jo Bennett",
+        "Jan Levinson",
+        "Robert California"
       ],
       "correct": 0
     },
     {
       "id": "ofc-030",
-      "q": "Who is the regional manager at the start?",
+      "q": "Who is the regional manager at the start of the series?",
+      "choices": [
+        "Michael Scott",
+        "Dwight Schrute",
+        "Jim Halpert",
+        "Ryan Howard"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ofc-031",
+      "q": "What city do Jim and Pam marry in?",
+      "choices": [
+        "Scranton",
+        "Stamford",
+        "Niagara (Falls)",
+        "Cancun"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ofc-032",
+      "q": "What is the documentary-style film Michael makes called?",
+      "choices": [
+        "The Dundies Movie",
+        "Michael Scott Film",
+        "Office Movie",
+        "Threat Level Midnight"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ofc-033",
+      "q": "What is the name of the beach day episode?",
+      "choices": [
+        "Beach Games",
+        "The Picnic",
+        "The Retreat",
+        "The Lake Day"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ofc-034",
+      "q": "What is the name of Michael's foot injury appliance?",
+      "choices": [
+        "A toaster",
+        "A George Foreman grill",
+        "A blender",
+        "A coffee maker"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ofc-035",
+      "q": "What is the name of the finale where the documentary airs?",
+      "choices": [
+        "The Pilot",
+        "The Injury",
+        "Finale",
+        "Goodbye Michael"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ofc-036",
+      "q": "What is the name of the episode where Michael leaves?",
+      "choices": [
+        "Finale",
+        "The Job",
+        "New Boss",
+        "Goodbye Michael"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ofc-037",
+      "q": "What is the name of the British original star?",
+      "choices": [
+        "Ricky Gervais",
+        "Steve Carell",
+        "John Krasinski",
+        "Rainn Wilson"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ofc-038",
+      "q": "What is the name of the actor who plays Michael Scott?",
+      "choices": [
+        "Ricky Gervais",
+        "Steve Carell",
+        "Rainn Wilson",
+        "John Krasinski"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ofc-039",
+      "q": "What is the name of Jim's pranks involving Dwight's desk items?",
+      "choices": [
+        "Cooking pranks",
+        "Car pranks",
+        "Desk and office pranks (stapler in Jell-O, etc.)",
+        "Phone pranks only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ofc-040",
+      "q": "What is the name of the paper company's biggest rival chain?",
+      "choices": [
+        "Dunder Mifflin",
+        "Schrute Farms",
+        "The Michael Scott Paper Company",
+        "Staples and office supply chains"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ofc-041",
+      "q": "What is the name of the beet farm again?",
+      "choices": [
+        "Schrute Farms",
+        "Beet Ranch",
+        "Schrute Ranch",
+        "Dwight's Farm"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ofc-042",
+      "q": "What is the name of the office games episode with a vending machine?",
+      "choices": [
+        "The Games",
+        "Office Olympics",
+        "The Dundies",
+        "The Beach Games"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ofc-043",
+      "q": "What is the name of the fire drill chaos episode leader?",
+      "choices": [
+        "Michael Scott",
+        "Ryan Howard",
+        "Dwight Schrute",
+        "Andy Bernard"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ofc-044",
+      "q": "What is the name of the couple who throws a dinner party?",
+      "choices": [
+        "Jim and Pam",
+        "Dwight and Angela",
+        "Andy and Angela",
+        "Michael and Jan"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ofc-045",
+      "q": "What is the name of the award Michael gives out?",
+      "choices": [
+        "The Dundies",
+        "The Officeys",
+        "The Scotties",
+        "The Mifflins"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ofc-046",
+      "q": "What is the name of the company product again?",
+      "choices": [
+        "Furniture",
+        "Paper",
+        "Software",
+        "Food"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ofc-047",
+      "q": "What is the name of the city again?",
+      "choices": [
+        "New York City",
+        "Chicago",
+        "Scranton, Pennsylvania",
+        "Boston"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ofc-048",
+      "q": "What is the name of the regional manager again?",
       "choices": [
         "Dwight Schrute",
         "Jim Halpert",
         "Ryan Howard",
         "Michael Scott"
       ],
-      "correct": 1
-    },
-    {
-      "id": "ofc-031",
-      "q": "What is Michael's most famous catchphrase?",
-      "choices": [
-        "I declare bankruptcy!",
-        "I am Beyonc\u00e9, always.",
-        "That's what she said",
-        "Bears. Beets. Battlestar Galactica."
-      ],
-      "correct": 2
-    },
-    {
-      "id": "ofc-032",
-      "q": "What is Dwight's famous beet farm?",
-      "choices": [
-        "Dwight's Farm",
-        "Schrute Farms",
-        "Schrute Ranch",
-        "Beet Ranch"
-      ],
       "correct": 3
     },
     {
-      "id": "ofc-033",
-      "q": "Who is Dwight's rival / prankster coworker?",
+      "id": "ofc-049",
+      "q": "What is the name of the receptionist again?",
       "choices": [
-        "Jim Halpert",
-        "Michael Scott",
-        "Andy Bernard",
-        "Stanley Hudson"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "ofc-034",
-      "q": "What does Jim do to Dwight often?",
-      "choices": [
-        "Homework",
-        "His taxes",
-        "His laundry",
-        "Pranks"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "ofc-035",
-      "q": "Who is Jim's love interest at the office?",
-      "choices": [
-        "Karen Filippelli",
-        "Jan Levinson",
         "Pam Beesly",
-        "Angela Martin"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "ofc-036",
-      "q": "What is Pam's job at the start?",
-      "choices": [
-        "HR",
-        "Receptionist",
-        "Sales",
-        "Accounting"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "ofc-037",
-      "q": "Who is the quiet accountant who loves cats?",
-      "choices": [
         "Angela Martin",
-        "Kevin Malone",
-        "Oscar Martinez",
-        "Phyllis"
+        "Karen Filippelli",
+        "Jan Levinson"
       ],
       "correct": 0
     },
     {
-      "id": "ofc-038",
-      "q": "Who is the accountant known for chili and slow talk?",
+      "id": "ofc-050",
+      "q": "What is the name of the accountant who loves cats again?",
       "choices": [
-        "Oscar Martinez",
+        "Meredith Palmer",
         "Angela Martin",
-        "Creed Bratton",
-        "Kevin Malone"
+        "Phyllis Vance",
+        "Pam Beesly"
       ],
       "correct": 1
-    },
-    {
-      "id": "ofc-039",
-      "q": "Who is the smart accountant who is often the voice of reason?",
-      "choices": [
-        "Angela Martin",
-        "Stanley Hudson",
-        "Oscar Martinez",
-        "Kevin Malone"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "ofc-040",
-      "q": "Who is the grumpy salesman who loves pretzel day?",
-      "choices": [
-        "Creed Bratton",
-        "Stanley Hudson",
-        "Phyllis Vance",
-        "Andy Bernard"
-      ],
-      "correct": 3
     }
   ]
 }

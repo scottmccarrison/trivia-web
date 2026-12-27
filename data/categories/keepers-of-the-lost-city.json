@@ -4,12 +4,12 @@
   "questions": [
     {
       "id": "kot-001",
-      "q": "Who is the author of Keepers of the Lost City?",
+      "q": "Who writes Keepers of the Lost Cities?",
       "choices": [
         "Shannon Messenger",
+        "Tui T. Sutherland",
         "Rick Riordan",
-        "Erin Hunter",
-        "Tui T. Sutherland"
+        "Suzanne Collins"
       ],
       "correct": 0
     },
@@ -17,10 +17,10 @@
       "id": "kot-002",
       "q": "What is the heroine's first name?",
       "choices": [
-        "Luna",
-        "Kira",
         "Emma",
-        "Sophie"
+        "Sophie",
+        "Linh",
+        "Biana"
       ],
       "correct": 1
     },
@@ -28,21 +28,21 @@
       "id": "kot-003",
       "q": "What last name does Sophie use in the human world?",
       "choices": [
-        "Blackwood",
-        "Rowan",
+        "Vacker",
+        "Sencen",
         "Foster",
-        "Everly"
+        "Dizznee"
       ],
       "correct": 2
     },
     {
       "id": "kot-004",
-      "q": "What is the magical elven city called?",
+      "q": "What is the magical elven world called?",
       "choices": [
-        "Keeper City",
-        "The Lost Cities",
-        "Avalon",
-        "Elvendar"
+        "Hogwarts",
+        "Narnia",
+        "Everglen",
+        "The Lost Cities"
       ],
       "correct": 3
     },
@@ -50,10 +50,10 @@
       "id": "kot-005",
       "q": "What is special about Sophie in the elf world?",
       "choices": [
-        "She is a powerful telepath",
-        "She is a dragon rider",
-        "She cannot do magic",
-        "She is a baker only"
+        "She has many rare abilities",
+        "She is a dragon",
+        "She is invisible",
+        "She cannot use magic"
       ],
       "correct": 0
     },
@@ -61,290 +61,26 @@
       "id": "kot-006",
       "q": "What is the school in the elven world called?",
       "choices": [
-        "Hogwarts",
-        "Camp Half-Blood",
         "Ravenhold",
-        "Foxfire"
+        "Foxfire",
+        "Hogwarts",
+        "Lost Cities Prep"
       ],
       "correct": 1
     },
     {
       "id": "kot-007",
-      "q": "What is the matchmaking / family emphasis often about in elven culture?",
+      "q": "Who is Sophie's elven friend who is a boy?",
       "choices": [
-        "Cooking contests",
-        "Space travel only",
-        "Matchings and family status",
-        "Sports teams"
+        "Keefe Sencen",
+        "Dex Dizznee",
+        "Fitz Vacker",
+        "Tam Song"
       ],
       "correct": 2
     },
     {
       "id": "kot-008",
-      "q": "What is Sophie's best friend / close ally among the elves early on?",
-      "choices": [
-        "Only animals",
-        "Keefe / Fitz / Biana as close friends",
-        "No friends ever",
-        "Only humans"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "kot-009",
-      "q": "What group is often a threat to the Lost Cities?",
-      "choices": [
-        "The Neverseen",
-        "The Neverland",
-        "The Shadow Squad",
-        "The Order of the Fox"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "kot-010",
-      "q": "What is an ability that elves in this world often have?",
-      "choices": [
-        "Flying with wings",
-        "Becoming animals",
-        "Breathing underwater only",
-        "Special talents (like telepathy)"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "kot-011",
-      "q": "What is the name of the elven world home city area Sophie discovers?",
-      "choices": [
-        "Paris",
-        "Tokyo",
-        "The Lost Cities (like Havenfield, Eternalia)",
-        "New York"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "kot-012",
-      "q": "What magical winged creature becomes Sophie's important companion?",
-      "choices": [
-        "A tiger",
-        "An alicorn named Silveny",
-        "A dragon always",
-        "A robot dog"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "kot-013",
-      "q": "What does Sophie discover she is not in the human world as she grows up?",
-      "choices": [
-        "An ordinary girl",
-        "A famous actress",
-        "A chef",
-        "A pilot"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "kot-014",
-      "q": "What kind of school subjects do students learn at Foxfire?",
-      "choices": [
-        "Only baseball",
-        "Only gardening",
-        "Only driving",
-        "Elven powers and culture"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "kot-015",
-      "q": "Who is a prank-loving friend known for jokes?",
-      "choices": [
-        "Lord Cassius",
-        "Prentice",
-        "Keefe Sencen",
-        "Mr. Forkle"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "kot-016",
-      "q": "What is the secret group trying to change the elven world?",
-      "choices": [
-        "The Cull",
-        "The Neverseen",
-        "The Matchmakers",
-        "The Council only"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "kot-017",
-      "q": "What is a Matchmaker's job?",
-      "choices": [
-        "Arrange elf matches/marriages for families",
-        "Coach sports",
-        "Grow food",
-        "Fly ships"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "kot-018",
-      "q": "Where do elves often live in fancy homes?",
-      "choices": [
-        "In caves of ice",
-        "On the moon",
-        "Under the sea only",
-        "In the Lost Cities (glittering cities)"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "kot-019",
-      "q": "What is a special crystal technology elves use?",
-      "choices": [
-        "Smoke signals",
-        "Stone tablets",
-        "Pathfinders / caches (magical devices)",
-        "iPhones only"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "kot-020",
-      "q": "What is one of Sophie's strong talents besides telepathy?",
-      "choices": [
-        "Singing only",
-        "Other powerful abilities like enhancing / elemental related gifts",
-        "None",
-        "Cooking only"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "kot-021",
-      "q": "What is the name of the first book?",
-      "choices": [
-        "Keeper of the Lost Cities",
-        "The Neverseen",
-        "Lodestar",
-        "Everblaze"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "kot-022",
-      "q": "What grade/school age is Sophie when the story starts?",
-      "choices": [
-        "About five",
-        "About eighteen",
-        "About thirty",
-        "About twelve"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "kot-023",
-      "q": "What theme is big in the series?",
-      "choices": [
-        "Farm life",
-        "Finding where you belong / friendship",
-        "Space racing",
-        "Car repair"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "kot-024",
-      "q": "What is Sophie's main ability?",
-      "choices": [
-        "Telepathy",
-        "Flying",
-        "Fire",
-        "Invisibility"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "kot-025",
-      "q": "What is the name of Sophie's elven world?",
-      "choices": [
-        "Narnia",
-        "Hogwarts",
-        "Arendelle",
-        "The Lost Cities"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "kot-026",
-      "q": "What is Foxfire?",
-      "choices": [
-        "A farm",
-        "A fort",
-        "The elven school",
-        "A mall"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "kot-027",
-      "q": "Who writes Keeper of the Lost Cities?",
-      "choices": [
-        "Shannon Messenger",
-        "Tui Sutherland",
-        "Rick Riordan",
-        "Suzanne Collins"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "kot-028",
-      "q": "What is the main character's name?",
-      "choices": [
-        "Sophie Sweeney",
-        "Sophie Fox",
-        "Sophie Swift",
-        "Sophie Foster"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "kot-029",
-      "q": "What is Sophie's special ability?",
-      "choices": [
-        "Fire magic",
-        "Invisibility",
-        "Telepathy / many abilities",
-        "Flying"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "kot-030",
-      "q": "What is the name of the elf world / lost cities?",
-      "choices": [
-        "Atlantis",
-        "The Lost Cities",
-        "The Elven Realm",
-        "Everglen"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "kot-031",
-      "q": "What is the name of Sophie's elven friend who is a boy?",
-      "choices": [
-        "Fitz Vacker",
-        "Keefe Sencen",
-        "Dex Dizznee",
-        "Biana Vacker"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "kot-032",
       "q": "Who is the funny, snarky friend?",
       "choices": [
         "Fitz Vacker",
@@ -352,73 +88,469 @@
         "Alden Vacker",
         "Keefe Sencen"
       ],
-      "correct": 1
-    },
-    {
-      "id": "kot-033",
-      "q": "Who is the alchemist / inventor friend?",
-      "choices": [
-        "Fitz Vacker",
-        "Tam Song",
-        "Dex Dizznee",
-        "Keefe Sencen"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "kot-034",
-      "q": "Who is the beautiful Vacker sister friend?",
-      "choices": [
-        "Marella",
-        "Biana Vacker",
-        "Dex Dizznee",
-        "Linh Song"
-      ],
       "correct": 3
     },
     {
-      "id": "kot-035",
-      "q": "What is the name of the secret organization / order of villains?",
+      "id": "kot-009",
+      "q": "Who is the alchemist / inventor friend?",
       "choices": [
-        "The Neverseen",
-        "The Black Swan",
-        "The Council",
-        "The Elven Ring"
+        "Dex Dizznee",
+        "Keefe Sencen",
+        "Fitz Vacker",
+        "Tam Song"
       ],
       "correct": 0
     },
     {
-      "id": "kot-036",
-      "q": "What is the name of the good secret group trying to help Sophie?",
+      "id": "kot-010",
+      "q": "Who is the beautiful Vacker sister friend?",
+      "choices": [
+        "Dex Dizznee",
+        "Biana Vacker",
+        "Linh Song",
+        "Marella"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kot-011",
+      "q": "What is the villain group called?",
+      "choices": [
+        "The Black Swan",
+        "The Council",
+        "The Neverseen",
+        "The Vackers"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kot-012",
+      "q": "What is the good secret group called?",
       "choices": [
         "The Neverseen",
         "The Council",
         "The Vackers",
         "The Black Swan"
       ],
+      "correct": 3
+    },
+    {
+      "id": "kot-013",
+      "q": "What is the elven government called?",
+      "choices": [
+        "The Council",
+        "The King",
+        "The Senate",
+        "The Order"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kot-014",
+      "q": "What is Sophie's main ability?",
+      "choices": [
+        "Telekinesis",
+        "Telepathy",
+        "Flying",
+        "Fire"
+      ],
       "correct": 1
     },
     {
-      "id": "kot-037",
-      "q": "What is the name of the elven government?",
+      "id": "kot-015",
+      "q": "What is the school's focus?",
       "choices": [
-        "The Senate",
-        "The Order",
-        "The Council",
-        "The King"
+        "Only driving",
+        "Only cooking",
+        "Elven powers and culture",
+        "Only sports"
       ],
       "correct": 2
     },
     {
-      "id": "kot-038",
-      "q": "What is the name of Sophie's adoptive elven parents?",
+      "id": "kot-016",
+      "q": "Where do elves live in fancy homes?",
       "choices": [
+        "Under the sea only",
+        "In human suburbs",
+        "On the moon",
+        "In the Lost Cities"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "kot-017",
+      "q": "How old is Sophie when the story starts?",
+      "choices": [
+        "About twelve",
+        "About thirty",
+        "About five",
+        "About twenty"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kot-018",
+      "q": "What is a big theme of the series?",
+      "choices": [
+        "Car repair",
+        "Finding where you belong / friendship",
+        "Space war",
+        "Cooking contests"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kot-019",
+      "q": "What is Sophie's elven world again?",
+      "choices": [
+        "Hogwarts",
+        "Narnia",
+        "The Lost Cities",
+        "Camp Half-Blood"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kot-020",
+      "q": "What is Foxfire?",
+      "choices": [
+        "A fort",
+        "A bakery",
+        "A spaceship",
+        "The elven school"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "kot-021",
+      "q": "What is Sophie's adoptive elven family?",
+      "choices": [
+        "The Ruewens (Grady and Edaline)",
         "The Dizznees",
-        "The Fitzroy / Grady and Edaline",
         "The Vackers",
         "The Sencens"
       ],
+      "correct": 0
+    },
+    {
+      "id": "kot-022",
+      "q": "What is the elite family Fitz belongs to?",
+      "choices": [
+        "The Dizznees",
+        "The Vackers",
+        "The Sencens",
+        "The Songs"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kot-023",
+      "q": "What is the villain group that kidnaps and schemes?",
+      "choices": [
+        "The Council",
+        "The Black Swan",
+        "The Neverseen",
+        "The Vackers"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kot-024",
+      "q": "Who are the twin siblings later in the series?",
+      "choices": [
+        "Fitz and Biana",
+        "Keefe and Dex",
+        "Alden and Della",
+        "Tam and Linh Song"
+      ],
       "correct": 3
+    },
+    {
+      "id": "kot-025",
+      "q": "What is the wind / shadow friend's name?",
+      "choices": [
+        "Tam",
+        "Linh",
+        "Keefe",
+        "Fitz"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kot-026",
+      "q": "What is the water friend's name?",
+      "choices": [
+        "Tam",
+        "Linh",
+        "Biana",
+        "Marella"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kot-027",
+      "q": "What is the name of the first book?",
+      "choices": [
+        "Exile",
+        "Everblaze",
+        "Keeper of the Lost Cities",
+        "Lodestar"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kot-028",
+      "q": "What is the name of the second book?",
+      "choices": [
+        "Keeper of the Lost Cities",
+        "Everblaze",
+        "Nightfall",
+        "Exile"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "kot-029",
+      "q": "What is the name of the third book?",
+      "choices": [
+        "Everblaze",
+        "Exile",
+        "Lodestar",
+        "Nightfall"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kot-030",
+      "q": "What is the elven rule about humans?",
+      "choices": [
+        "Humans rule elves",
+        "Elves hide from humans",
+        "They share the world openly",
+        "Humans are pets"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kot-031",
+      "q": "What is a Matchmaker's job?",
+      "choices": [
+        "Teaching math",
+        "Healing",
+        "Arranging elven matches",
+        "Cooking"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kot-032",
+      "q": "What is the special crystal technology elves use?",
+      "choices": [
+        "Gold only",
+        "Iron only",
+        "Wood only",
+        "The crystals / elven tech"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "kot-033",
+      "q": "What is Sophie's rare teleporting ability?",
+      "choices": [
+        "Teleporting",
+        "Flying",
+        "Blinking lights",
+        "Swimming"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kot-034",
+      "q": "What is the name of Sophie's human last name again?",
+      "choices": [
+        "Vacker",
+        "Foster",
+        "Sencen",
+        "Dizznee"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kot-035",
+      "q": "What is the name of the school again?",
+      "choices": [
+        "Ravenhold",
+        "Hogwarts",
+        "Foxfire",
+        "Lost Cities Prep"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kot-036",
+      "q": "What is the name of the villain group again?",
+      "choices": [
+        "The Black Swan",
+        "The Council",
+        "The Vackers",
+        "The Neverseen"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "kot-037",
+      "q": "What is the name of the good secret group again?",
+      "choices": [
+        "The Black Swan",
+        "The Neverseen",
+        "The Council",
+        "The Vackers"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kot-038",
+      "q": "What is the name of the funny friend again?",
+      "choices": [
+        "Alden Vacker",
+        "Keefe Sencen",
+        "Dex Dizznee",
+        "Tam Song"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kot-039",
+      "q": "What is the name of the inventor friend again?",
+      "choices": [
+        "Keefe Sencen",
+        "Fitz Vacker",
+        "Dex Dizznee",
+        "Tam Song"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kot-040",
+      "q": "What is the name of the beautiful sister friend again?",
+      "choices": [
+        "Linh Song",
+        "Marella",
+        "Dex Dizznee",
+        "Biana Vacker"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "kot-041",
+      "q": "What is the name of the elven government again?",
+      "choices": [
+        "The Council",
+        "The King",
+        "The Senate",
+        "The Order"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kot-042",
+      "q": "What is the name of the teleport skill again?",
+      "choices": [
+        "Flying",
+        "Teleporting",
+        "Blinking",
+        "Swimming"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kot-043",
+      "q": "What is the name of the twins again?",
+      "choices": [
+        "Fitz and Biana",
+        "Keefe and Dex",
+        "Tam and Linh Song",
+        "Alden and Della"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kot-044",
+      "q": "What is the name of the wind friend again?",
+      "choices": [
+        "Linh",
+        "Keefe",
+        "Fitz",
+        "Tam"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "kot-045",
+      "q": "What is the name of the water friend again?",
+      "choices": [
+        "Linh",
+        "Tam",
+        "Biana",
+        "Marella"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kot-046",
+      "q": "What is the name of the first book again?",
+      "choices": [
+        "Exile",
+        "Keeper of the Lost Cities",
+        "Everblaze",
+        "Lodestar"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kot-047",
+      "q": "What is the name of the second book again?",
+      "choices": [
+        "Keeper of the Lost Cities",
+        "Everblaze",
+        "Exile",
+        "Nightfall"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kot-048",
+      "q": "What is the name of the third book again?",
+      "choices": [
+        "Exile",
+        "Lodestar",
+        "Nightfall",
+        "Everblaze"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "kot-049",
+      "q": "What is the name of the elite family again?",
+      "choices": [
+        "The Vackers",
+        "The Dizznees",
+        "The Sencens",
+        "The Songs"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kot-050",
+      "q": "What is the name of the adoptive family again?",
+      "choices": [
+        "The Dizznees",
+        "The Ruewens (Grady and Edaline)",
+        "The Vackers",
+        "The Sencens"
+      ],
+      "correct": 1
     }
   ]
 }
