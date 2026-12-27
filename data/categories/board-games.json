@@ -6,428 +6,274 @@
       "id": "brd-001",
       "q": "What classic board game involves buying properties and charging rent?",
       "choices": [
+        "Clue",
         "Scrabble",
         "Risk",
-        "Monopoly",
-        "Clue"
+        "Monopoly"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "brd-002",
-      "q": "What is the name of the poker hand containing three of a kind and a pair?",
+      "q": "What word game awards points for letter tiles on a grid?",
       "choices": [
-        "Flush",
-        "Full House",
-        "Straight",
-        "High card"
+        "Upwords",
+        "Boggle",
+        "Banana grams",
+        "Scrabble"
       ],
       "correct": 1
     },
     {
       "id": "brd-003",
-      "q": "What word game awards points for letter tiles on a grid?",
+      "q": "What strategy game uses black and white stones on a grid?",
       "choices": [
-        "Upwords",
-        "Scrabble",
-        "Boggle",
-        "Banana grams"
+        "Othello",
+        "Checkers",
+        "Go",
+        "Chess"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "brd-004",
-      "q": "What strategy game uses black and white stones on a grid?",
-      "choices": [
-        "Chess",
-        "Go",
-        "Othello",
-        "Checkers"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "brd-005",
       "q": "What board game is a murder mystery with Colonel Mustard?",
       "choices": [
-        "Monopoly",
-        "Life",
-        "Clue",
-        "Risk"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "brd-006",
-      "q": "What two-player strategy game features knights, bishops, and a king?",
-      "choices": [
-        "Go",
-        "Checkers",
-        "Chess",
-        "Shogi only"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "brd-007",
-      "q": "What game involves world domination with armies on a map?",
-      "choices": [
-        "Axis & Allies",
         "Risk",
-        "Diplomacy",
-        "Stratego"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "brd-008",
-      "q": "What tile-laying game involves building roads, cities, and monasteries?",
-      "choices": [
-        "Carcassonne",
-        "Ticket to Ride",
-        "Catan",
-        "Pandemic"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "brd-009",
-      "q": "What classic game has players climb ladders and slide down chutes?",
-      "choices": [
-        "Trouble",
-        "Chutes and Ladders",
-        "Sorry!",
-        "Parcheesi"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "brd-010",
-      "q": "What dice game involves five of a kind and a scorecard?",
-      "choices": [
-        "Yahtzee",
-        "Farkle",
-        "Bunco",
-        "Craps"
+        "Clue",
+        "Monopoly",
+        "Life"
       ],
       "correct": 3
     },
     {
-      "id": "brd-011",
+      "id": "brd-005",
+      "q": "What two-player strategy game features knights, bishops, and a king?",
+      "choices": [
+        "Chess",
+        "Go",
+        "Checkers",
+        "Shogi only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "brd-006",
+      "q": "What game involves world domination with armies on a map?",
+      "choices": [
+        "Axis & Allies",
+        "Diplomacy",
+        "Stratego",
+        "Risk"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "brd-007",
+      "q": "What tile-laying game involves building roads, cities, and monasteries?",
+      "choices": [
+        "Ticket to Ride",
+        "Pandemic",
+        "Catan",
+        "Carcassonne"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "brd-008",
+      "q": "What classic game has players climb ladders and slide down chutes?",
+      "choices": [
+        "Parcheesi",
+        "Chutes and Ladders",
+        "Trouble",
+        "Sorry!"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "brd-009",
+      "q": "What dice game involves five of a kind and a scorecard?",
+      "choices": [
+        "Craps",
+        "Yahtzee",
+        "Farkle",
+        "Bunco"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "brd-010",
       "q": "What party game has players guess words from drawing clues?",
       "choices": [
         "Cranium",
         "Taboo",
-        "Pictionary",
-        "Charades"
+        "Charades",
+        "Pictionary"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "brd-011",
+      "q": "What deduction board game involves a train journey across countries?",
+      "choices": [
+        "Catan",
+        "Carcassonne",
+        "Pandemic",
+        "Ticket to Ride"
       ],
       "correct": 2
     },
     {
       "id": "brd-012",
-      "q": "What deduction board game involves a train journey across countries?",
+      "q": "What cooperative board game has players stop global diseases?",
       "choices": [
-        "Ticket to Ride",
-        "Catan",
-        "Carcassonne",
-        "Pandemic"
+        "Flash Point",
+        "Pandemic",
+        "Horror Mansion",
+        "Forbidden Island"
       ],
       "correct": 3
     },
     {
       "id": "brd-013",
-      "q": "What cooperative board game has players stop global diseases?",
+      "q": "What classic game uses red and black discs on an 8x8 board?",
       "choices": [
-        "Horror Mansion",
-        "Forbidden Island",
-        "Pandemic",
-        "Flash Point"
+        "Checkers",
+        "Chess",
+        "Go",
+        "Othello"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "brd-014",
-      "q": "What classic game uses red and black discs on an 8x8 board?",
+      "q": "What game features a spinner and colored pawns on a winding path?",
       "choices": [
-        "Chess",
-        "Go",
-        "Checkers",
-        "Othello"
+        "Candy Land",
+        "Chutes and Ladders",
+        "Sorry!",
+        "The Game of Life"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "brd-015",
-      "q": "What game features a spinner and colored pawns on a winding path?",
+      "q": "What word association party game bans certain words while teammates guess?",
       "choices": [
-        "The Game of Life",
-        "Candy Land",
-        "Chutes and Ladders",
-        "Sorry!"
+        "Codenames",
+        "Scattergories",
+        "Taboo",
+        "Pictionary"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "brd-016",
-      "q": "What word association party game bans certain words while teammates guess?",
+      "q": "What board game has hotels and properties?",
       "choices": [
-        "Pictionary",
-        "Codenames",
-        "Taboo",
-        "Scattergories"
+        "Chess",
+        "Monopoly",
+        "Clue",
+        "Scrabble"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "brd-017",
-      "q": "Where does water from Poland Spring water bottles come from?",
+      "q": "What board game is about solving a murder?",
       "choices": [
-        "Hesse, Germany",
-        "Maine, United States",
-        "Masovia, Poland",
-        "Bavaria, Poland"
+        "Clue (Cluedo)",
+        "Monopoly",
+        "Risk",
+        "Candy Land"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "brd-018",
-      "q": "Sciophobia is the fear of what?",
+      "q": "What game has black and white pieces on an 8x8 board?",
       "choices": [
-        "Shadows",
-        "Eating",
-        "Bright lights",
-        "Transportation"
+        "Checkers",
+        "Go",
+        "Backgammon",
+        "Chess"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "brd-019",
-      "q": "Which of the following is an existing family in \"The Sims\"?",
+      "q": "What word game uses letter tiles?",
       "choices": [
-        "The Family",
-        "The Simoleon Family",
-        "The Proud Family",
-        "The Goth Family"
+        "Monopoly",
+        "Chess",
+        "Scrabble",
+        "Boggle only"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "brd-020",
-      "q": "What company owns Outlook?",
+      "q": "What game is about world domination with armies?",
       "choices": [
-        "Microsoft",
-        "Google",
-        "Apple",
-        "Yahoo"
+        "Yahtzee",
+        "Risk",
+        "Clue",
+        "Life"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "brd-021",
-      "q": "Which one of these Swedish companies was founded in 1943?",
+      "q": "How many squares are on a chessboard?",
       "choices": [
-        "H & M",
-        "Lindex",
-        "Clas Ohlson",
-        "IKEA"
+        "64",
+        "32",
+        "100",
+        "81"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "brd-022",
-      "q": "Which of these is the name of a Japanese system of alternative medicine, literally meaning \"finger pressure\"?",
+      "q": "What is the goal in checkers?",
       "choices": [
-        "Ukiyo",
-        "Majime",
-        "Shiatsu",
-        "Ikigai"
+        "Build hotels",
+        "Get four in a row",
+        "Roll dice",
+        "Capture all opponent pieces"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "brd-023",
-      "q": "What name represents the letter \"M\" in the NATO phonetic alphabet?",
+      "q": "What game uses dice to move around a colorful track?",
       "choices": [
-        "Mike",
-        "Matthew",
-        "Mark",
-        "Max"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "brd-024",
-      "q": "Out of these four buildings, which one is the tallest, with a height of 1,776 ft (541.3 m)?",
-      "choices": [
-        "Taipei 101, Taiwan",
-        "Willis Tower, United States",
-        "One World Trade Center, United States",
-        "Jin Mao Tower, China"
+        "Go",
+        "Poker",
+        "Candy Land / The Game of Life",
+        "Chess"
       ],
       "correct": 2
     },
     {
+      "id": "brd-024",
+      "q": "What game is Connect Four about?",
+      "choices": [
+        "Word scores",
+        "Getting four discs in a row",
+        "Building railways",
+        "Solving murders"
+      ],
+      "correct": 3
+    },
+    {
       "id": "brd-025",
-      "q": "What was the height of Kingda Ka, the tallest roller coaster in the world from 2005 to 2024?",
+      "q": "What ancient game is played with black and white stones on a grid?",
       "choices": [
-        "500 ft",
-        "456 ft",
-        "429 ft",
-        "396 ft"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "brd-026",
-      "q": "What word represents the letter 'T' in the NATO phonetic alphabet?",
-      "choices": [
-        "Tango",
-        "Target",
-        "Taxi",
-        "Turkey"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "brd-027",
-      "q": "In a standard Gregorian calendar, how many months begin with the letter 'J'?",
-      "choices": [
-        "Four",
-        "Five",
-        "Two",
-        "Three"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "brd-028",
-      "q": "Which of the following languages does NOT use gender as a part of its grammar?",
-      "choices": [
-        "Turkish",
-        "German",
-        "Danish",
-        "Polish"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "brd-029",
-      "q": "This Ghanaian entrepreneur is a pioneer of microlending.",
-      "choices": [
-        "Esther Afua Ocloo",
-        "Farida Bedwei",
-        "Ama Ata Aido",
-        "Sionne Neely"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "brd-030",
-      "q": "Which is the capital of Spain?",
-      "choices": [
-        "Paris",
-        "Madrid",
-        "Barcelona",
-        "Lisboa"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "brd-031",
-      "q": "What are the tallest twin buildings in the world, with a height of 1,483 ft (451.9 m)?",
-      "choices": [
-        "Emirates Towers, United Arab Emirates",
-        "Huaguoyuan Towers, China",
-        "Palm Towers, Qatar",
-        "Petronas Twin Towers, Malaysia"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "brd-032",
-      "q": "Which country developed the AK-47 assault rifle?",
-      "choices": [
-        "Iran",
-        "Israel",
-        "Poland",
-        "Soviet Union"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "brd-033",
-      "q": "Which of the following buildings is example of a structure primarily built in the Art Deco architectural style?",
-      "choices": [
-        "Taipei 101",
-        "Niagara Mohawk Building",
-        "One Detroit Center",
-        "Westendstrasse 1"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "brd-035",
-      "q": "Which of the following correctly describes Japanese word order?",
-      "choices": [
-        "Subject Verb Object",
-        "Verb Subject Object",
-        "Verb Object Subject",
-        "Subject Object Verb"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "brd-036",
-      "q": "Who is the origin of the quote \"What doesn't kill you makes you stronger\"?",
-      "choices": [
-        "G. Gordon Liddy",
-        "Friedrich Nietzsche",
-        "Kelly Clarkson",
-        "Christopher Hitchens"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "brd-037",
-      "q": "What did the Spanish autonomous community of Catalonia ban in 2010, that took effect in 2012?",
-      "choices": [
-        "Fiestas",
-        "Flamenco",
-        "Mariachi",
-        "Bullfighting"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "brd-038",
-      "q": "Directly between the Washington Monument and the Reflecting Pool is a memorial to which war?",
-      "choices": [
-        "World War II",
-        "Vietnam War",
-        "American Civil War",
-        "American Revolutionary War"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "brd-039",
-      "q": "When did the website \"Facebook\" launch?",
-      "choices": [
-        "2004",
-        "2005",
-        "2003",
-        "2006"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "brd-040",
-      "q": "What is the romanized Chinese word for \"airplane\"?",
-      "choices": [
-        "Feiji",
-        "Qiche",
-        "Zongxian",
-        "Huojian"
+        "Go",
+        "Chess",
+        "Backgammon",
+        "Mancala"
       ],
       "correct": 0
     }

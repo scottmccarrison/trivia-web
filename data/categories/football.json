@@ -4,443 +4,278 @@
   "questions": [
     {
       "id": "fbl-001",
-      "q": "How many players are there in an association football/soccer team?",
+      "q": "How many players per team are on the field?",
       "choices": [
-        "10",
-        "9",
-        "11",
-        "8"
+        "Eleven",
+        "Ten",
+        "Twelve",
+        "Nine"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "fbl-002",
-      "q": "How many soccer players should be on the field at the same time?",
+      "q": "How many points is a touchdown worth?",
       "choices": [
-        "20",
-        "24",
-        "26",
-        "22"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "fbl-003",
-      "q": "Which of these jersey numbers has Shaquille O'Neal never worn?",
-      "choices": [
-        "36",
-        "35",
-        "33",
-        "32"
+        "Seven",
+        "Two",
+        "Six",
+        "Three"
       ],
       "correct": 1
     },
     {
-      "id": "fbl-004",
-      "q": "In golf, what name is given to a hole score of two under par?",
+      "id": "fbl-003",
+      "q": "How many points is a field goal worth?",
       "choices": [
-        "Eagle",
-        "Birdie",
-        "Bogey",
-        "Albatross"
+        "Six",
+        "One",
+        "Three",
+        "Two"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fbl-004",
+      "q": "How many points is a safety worth?",
+      "choices": [
+        "One",
+        "Three",
+        "Six",
+        "Two"
       ],
       "correct": 3
     },
     {
       "id": "fbl-005",
-      "q": "What is the name of the \"tool\" used to hit the white ball in snooker or billiards?",
+      "q": "How many points is an extra point (PAT) worth?",
       "choices": [
-        "Racquet",
-        "Bat",
-        "Cue",
-        "Mallet"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "fbl-006",
-      "q": "How many zeros are there in a googol?",
-      "choices": [
-        "100",
-        "10",
-        "1,000",
-        "1,000,000"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "fbl-007",
-      "q": "Which of these did mathematician Leonhard Euler NOT develop?",
-      "choices": [
-        "A method of solving first-order differential equations",
-        "An identity linking the numbers e, pi and i",
-        "A formula linking vertices, edges and faces on a graph",
-        "An improvement to the Fast Fourier Transform"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "fbl-008",
-      "q": "How many sides does a Mbius strip have?",
-      "choices": [
-        "2",
-        "3",
-        "1",
-        "4"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "fbl-009",
-      "q": "What is the approximate value of mathematical constant e?",
-      "choices": [
-        "3.14",
-        "2.72",
-        "1.62",
-        "1.41"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "fbl-010",
-      "q": "Which of these numbers is closest to the total number of possible states for an army standard Enigma Machine?",
-      "choices": [
-        "1.58 x 10^22",
-        "1.58 x 10^18",
-        "1.58 x 10^24",
-        "1.58 x 10^20"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "fbl-011",
-      "q": "Which greek mathematician ran through the streets of Syracuse naked while shouting \"Eureka\" after discovering the principle of displacement?",
-      "choices": [
-        "Euclid",
-        "Archimedes",
-        "Homer",
-        "Eratosthenes"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "fbl-012",
-      "q": "How many degrees make a full circle?",
-      "choices": [
-        "360",
-        "180",
-        "90",
-        "720"
+        "One",
+        "Two",
+        "Three",
+        "Six"
       ],
       "correct": 0
     },
     {
-      "id": "fbl-013",
-      "q": "How many sides does a trapezium have?",
+      "id": "fbl-006",
+      "q": "What is a two-point conversion?",
       "choices": [
-        "4",
-        "3",
-        "5",
-        "6"
+        "A field goal",
+        "A safety",
+        "A try from the 2-yard line worth two points",
+        "A kickoff"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fbl-007",
+      "q": "How many yards is the field (goal line to goal line)?",
+      "choices": [
+        "80",
+        "50",
+        "100",
+        "120"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fbl-008",
+      "q": "What is a touchdown called when scored by the defense? / What is a pick-six?",
+      "choices": [
+        "A safety",
+        "A fumble",
+        "A punt",
+        "An interception returned for a touchdown"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fbl-009",
+      "q": "What is a first down?",
+      "choices": [
+        "Earning a new set of downs by gaining 10 yards",
+        "Scoring",
+        "A kickoff",
+        "A timeout"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fbl-010",
+      "q": "How many downs does the offense get to gain 10 yards?",
+      "choices": [
+        "Three",
+        "Two",
+        "Four",
+        "Five"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fbl-011",
+      "q": "What is a punt?",
+      "choices": [
+        "A pass",
+        "A field goal",
+        "Kicking the ball to the other team on fourth down",
+        "A kickoff"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fbl-012",
+      "q": "What is a fumble?",
+      "choices": [
+        "A pass",
+        "A kickoff",
+        "A field goal",
+        "Dropping the ball after having possession"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fbl-013",
+      "q": "What is an interception?",
+      "choices": [
+        "A defender catching a pass meant for the offense",
+        "A fumble",
+        "A sack",
+        "A punt"
       ],
       "correct": 0
     },
     {
       "id": "fbl-014",
-      "q": "A mathematical constant, known as \"The Golden Ratio\", is most commonly represented by which greek letter?",
+      "q": "What is a sack?",
       "choices": [
-        "(pi)",
-        "(psi)",
-        "(phi)",
-        "(tau)"
+        "A touchdown",
+        "A safety",
+        "Tackling the quarterback behind the line of scrimmage",
+        "A kickoff"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "fbl-015",
-      "q": "Which of the following famous mathematicians died in a duel at the age of 20?",
+      "q": "What is the name of the NFL championship game?",
       "choices": [
-        "Galois",
-        "Abel",
-        "Euler",
-        "Gauss"
+        "The NBA Finals",
+        "The World Series",
+        "The Super Bowl",
+        "The Stanley Cup"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "fbl-016",
-      "q": "What is the fourth digit of ?",
+      "q": "What is the name of the trophy given to the Super Bowl winner?",
       "choices": [
-        "2",
-        "3",
-        "1",
-        "4"
+        "The Larry O'Brien Trophy",
+        "The Stanley Cup",
+        "The World Cup",
+        "The Vince Lombardi Trophy"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "fbl-017",
-      "q": "Which of the following dice is not a platonic solid?",
+      "q": "How many quarters are in a football game?",
       "choices": [
-        "12-sided die",
-        "20-sided die",
-        "10-sided die",
-        "8-sided die"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "fbl-018",
-      "q": "Which of the following is not one of the seven Millennium Prize Problems?",
-      "choices": [
-        "Navir conjecture",
-        "Birch and Swinnerton-Dyer Conjecture",
-        "Riemann hypothesis",
-        "Poincar conjecture"
+        "Four",
+        "Two",
+        "Three",
+        "Five"
       ],
       "correct": 0
     },
     {
-      "id": "fbl-019",
-      "q": "What is the mathematician Euler's first name?",
+      "id": "fbl-018",
+      "q": "How long is an NFL quarter?",
       "choices": [
-        "Lionel",
-        "Leonhard",
-        "Andrin",
-        "Ajan"
+        "12 minutes",
+        "20 minutes",
+        "15 minutes",
+        "10 minutes"
       ],
       "correct": 1
+    },
+    {
+      "id": "fbl-019",
+      "q": "What is a blitz?",
+      "choices": [
+        "A timeout",
+        "A kickoff",
+        "Extra defenders rushing the quarterback",
+        "A punt"
+      ],
+      "correct": 2
     },
     {
       "id": "fbl-020",
-      "q": "What is the first Mersenne prime exponent over 1000?",
+      "q": "What is a hail mary?",
       "choices": [
-        "2203",
-        "1279",
-        "1009",
-        "1069"
+        "A field goal",
+        "A punt",
+        "A screen",
+        "A long desperate pass at the end of a game"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "fbl-021",
-      "q": "What comes after a Million, a Billion, and a Trillion?",
+      "q": "What is the line of scrimmage?",
       "choices": [
-        "Quadrillion",
-        "Sextillion",
-        "Quintillion",
-        "Septillion"
+        "Where the ball is spotted before the play",
+        "The end zone",
+        "The sideline",
+        "The bench"
       ],
       "correct": 0
     },
     {
       "id": "fbl-022",
-      "q": "What type of angle is greater than 90?",
+      "q": "What is a tight end?",
       "choices": [
-        "Obtuse",
-        "Acute",
-        "Right",
-        "Straight"
+        "A kicker",
+        "A cornerback",
+        "A receiver who also blocks",
+        "A quarterback"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "fbl-023",
-      "q": "What is the least number of sides a polygon can have?",
+      "q": "What is the name of the league's annual draft?",
       "choices": [
-        "1",
-        "2",
-        "7",
-        "3"
+        "The Scouting Camp",
+        "The Combine",
+        "The NFL Draft",
+        "The Pro Bowl"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "fbl-024",
-      "q": "Which of these probability distributions is NOT discrete?",
+      "q": "How many players are on an NFL roster (active on game day)?",
       "choices": [
-        "Normal",
-        "Binomial",
-        "Poisson",
-        "Hyper-geometric"
+        "About 11",
+        "About 30",
+        "About 75",
+        "About 48-53"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "fbl-025",
-      "q": "What is a polygon with eight sides called?",
+      "q": "What is a safety when the offense is tackled in their own end zone?",
       "choices": [
-        "Hexagon",
-        "Nanagon",
-        "Heptagon",
-        "Octagon"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "fbl-026",
-      "q": "What is the derivative of Acceleration with respect to time?",
-      "choices": [
-        "Shift",
-        "Bump",
-        "Jerk",
-        "Slide"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "fbl-027",
-      "q": "Integration is the reverse of what mathematical operation?",
-      "choices": [
-        "Division",
-        "Standard Deviation",
-        "Multiplication",
-        "Derivation"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "fbl-028",
-      "q": "What is the smallest number that can be expressed as the sum of two positive cubes in two different ways?",
-      "choices": [
-        "91",
-        "561",
-        "4104",
-        "1729"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "fbl-029",
-      "q": "What is the Roman numeral for 500?",
-      "choices": [
-        "L",
-        "C",
-        "D",
-        "X"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "fbl-030",
-      "q": "Which of the following mathematicians made major contributions to game theory?",
-      "choices": [
-        "Carl Friedrich Gauss",
-        "Leonhard Euler",
-        "Stefan Banach",
-        "John Von Neumann"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "fbl-031",
-      "q": "The metric prefix \"atto-\" makes a measurement how much smaller than the base unit?",
-      "choices": [
-        "One Quintillionth",
-        "One Billionth",
-        "One Quadrillionth",
-        "One Septillionth"
+        "Two points for the defense",
+        "A touchdown",
+        "A field goal",
+        "An interception"
       ],
       "correct": 0
-    },
-    {
-      "id": "fbl-032",
-      "q": "What is the plane curve proposed by Descartes to challenge Fermat's extremum-finding techniques called?",
-      "choices": [
-        "Elliptic Paraboloid of Descartes",
-        "Cartesian Coordinates",
-        "Folium of Descartes",
-        "Descarte's Helicoid"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "fbl-033",
-      "q": "How many sides does a pentagon have?",
-      "choices": [
-        "9",
-        "5",
-        "6",
-        "4"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "fbl-034",
-      "q": "What are the first 6 digits of the number \"Pi\"?",
-      "choices": [
-        "3.14169",
-        "3.12423",
-        "3.14159",
-        "3.25812"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "fbl-035",
-      "q": "How many zeptometres are inside one femtometre?",
-      "choices": [
-        "10",
-        "1,000,000",
-        "1,000,000,000",
-        "1000"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "fbl-036",
-      "q": "How many square faces does a cube have?",
-      "choices": [
-        "6",
-        "4",
-        "8",
-        "10"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "fbl-037",
-      "q": "How many books are in Euclid's Elements of Geometry?",
-      "choices": [
-        "13",
-        "8",
-        "10",
-        "17"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "fbl-038",
-      "q": "How many Millibars (mbar) to 1 Inch of Mercury (inHg)",
-      "choices": [
-        "30.0",
-        "33.9",
-        "27.4",
-        "10.6"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "fbl-039",
-      "q": "What Greek letter is used to signify summation?",
-      "choices": [
-        "Delta",
-        "Sigma",
-        "Alpha",
-        "Omega"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "fbl-040",
-      "q": "How many sides does a heptagon have?",
-      "choices": [
-        "8",
-        "6",
-        "7",
-        "5"
-      ],
-      "correct": 2
     }
   ]
 }

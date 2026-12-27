@@ -19,19 +19,19 @@
       "choices": [
         "Suez Crisis",
         "Bay of Pigs",
-        "Cuban Missile Crisis",
-        "Berlin Airlift"
+        "Berlin Airlift",
+        "Cuban Missile Crisis"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "cld-003",
       "q": "The Korean War started in what year?",
       "choices": [
-        "1945",
         "1950",
+        "1912",
         "1960",
-        "1912"
+        "1945"
       ],
       "correct": 2
     },
@@ -39,70 +39,59 @@
       "id": "cld-004",
       "q": "Who was the first person to walk on the Moon?",
       "choices": [
+        "John Glenn",
         "Neil Armstrong",
         "Buzz Aldrin",
-        "Yuri Gagarin",
-        "John Glenn"
+        "Yuri Gagarin"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "cld-005",
       "q": "What policy aimed to contain the spread of communism after World War II?",
       "choices": [
+        "Isolationism",
         "Manifest Destiny",
         "Containment",
-        "Isolationism",
         "Appeasement"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "cld-006",
-      "q": "These two countries held a commonwealth from the 16th to 18th century.",
-      "choices": [
-        "Hutu and Rwanda",
-        "North Korea and South Korea",
-        "Poland and Lithuania",
-        "Bangladesh and Bhutan"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "cld-007",
       "q": "Who was the first human to travel into space in 1961?",
       "choices": [
         "Alan Shepard",
         "Yuri Gagarin",
-        "John Glenn",
-        "Neil Armstrong"
+        "Neil Armstrong",
+        "John Glenn"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cld-007",
+      "q": "What wall divided Berlin from 1961 to 1989?",
+      "choices": [
+        "Brandenburg Gate",
+        "Checkpoint Charlie wall",
+        "Berlin Wall",
+        "Iron Curtain fence"
       ],
       "correct": 2
     },
     {
       "id": "cld-008",
-      "q": "What wall divided Berlin from 1961 to 1989?",
-      "choices": [
-        "Iron Curtain fence",
-        "Brandenburg Gate",
-        "Berlin Wall",
-        "Checkpoint Charlie wall"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "cld-009",
       "q": "What was the U.S. program that put men on the Moon called?",
       "choices": [
-        "Gemini program",
-        "Mercury program",
         "Skylab",
-        "Apollo program"
+        "Apollo program",
+        "Gemini program",
+        "Mercury program"
       ],
       "correct": 3
     },
     {
-      "id": "cld-010",
+      "id": "cld-009",
       "q": "Which U.S. president delivered the \"Ich bin ein Berliner\" speech?",
       "choices": [
         "John F. Kennedy",
@@ -113,7 +102,7 @@
       "correct": 0
     },
     {
-      "id": "cld-011",
+      "id": "cld-010",
       "q": "What military alliance was formed by Western powers in 1949?",
       "choices": [
         "Warsaw Pact",
@@ -121,293 +110,172 @@
         "League of Nations",
         "NATO"
       ],
-      "correct": 3
+      "correct": 1
+    },
+    {
+      "id": "cld-011",
+      "q": "What was the Soviet-led military alliance formed in 1955?",
+      "choices": [
+        "Warsaw Pact",
+        "Comecon",
+        "Comintern",
+        "NATO"
+      ],
+      "correct": 2
     },
     {
       "id": "cld-012",
-      "q": "What was the Soviet-led military alliance formed in 1955?",
+      "q": "What 1947 doctrine pledged U.S. support for nations resisting communism?",
       "choices": [
-        "NATO",
-        "Warsaw Pact",
-        "Comecon",
-        "Comintern"
+        "Monroe Doctrine",
+        "Truman Doctrine",
+        "Roosevelt Corollary",
+        "Marshall Plan"
       ],
       "correct": 3
     },
     {
       "id": "cld-013",
-      "q": "What 1947 doctrine pledged U.S. support for nations resisting communism?",
+      "q": "What U.S. program sent economic aid to rebuild Western Europe?",
       "choices": [
-        "Truman Doctrine",
-        "Roosevelt Corollary",
         "Marshall Plan",
-        "Monroe Doctrine"
+        "Lend-Lease",
+        "Point Four Program",
+        "New Deal"
       ],
       "correct": 0
     },
     {
       "id": "cld-014",
-      "q": "What U.S. program sent economic aid to rebuild Western Europe?",
+      "q": "Who was the Soviet leader during the Cuban Missile Crisis?",
       "choices": [
-        "Lend-Lease",
-        "Point Four Program",
-        "Marshall Plan",
-        "New Deal"
+        "Leonid Brezhnev",
+        "Mikhail Gorbachev",
+        "Joseph Stalin",
+        "Nikita Khrushchev"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "cld-015",
-      "q": "Who was the Soviet leader during the Cuban Missile Crisis?",
-      "choices": [
-        "Nikita Khrushchev",
-        "Leonid Brezhnev",
-        "Mikhail Gorbachev",
-        "Joseph Stalin"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "cld-016",
       "q": "What 1991 event dissolved the Soviet Union?",
       "choices": [
-        "Fall of the Berlin Wall",
-        "Dissolution of the USSR",
         "Velvet Revolution",
-        "Tiananmen protests"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "cld-017",
-      "q": "What term described the U.S.-Soviet nuclear arms competition?",
-      "choices": [
-        "Red scare",
-        "Cold front",
-        "Space race only",
-        "Arms race"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "cld-018",
-      "q": "What 1950-1953 conflict was a major Cold War hot war?",
-      "choices": [
-        "Falklands War",
-        "Vietnam War",
-        "Gulf War",
-        "Korean War"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "cld-020",
-      "q": "What was the name of the first permanent English settlement in America?",
-      "choices": [
-        "New York",
-        "Jamestown",
-        "St. John's",
-        "Plymouth"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "cld-021",
-      "q": "What year was Canada founded in?",
-      "choices": [
-        "1798",
-        "1859",
-        "1867",
-        "1668"
+        "Tiananmen protests",
+        "Dissolution of the USSR",
+        "Fall of the Berlin Wall"
       ],
       "correct": 2
     },
     {
-      "id": "cld-022",
-      "q": "The Bohemian Revolt (1618-1620) started after Protestants in Prague did what to their Catholic Lords Regents?",
+      "id": "cld-016",
+      "q": "What term described the U.S.-Soviet nuclear arms competition?",
       "choices": [
-        "Insulted their mothers",
-        "Locked them in stockades",
-        "Hung them.",
-        "Threw them out of a window"
+        "Space race only",
+        "Arms race",
+        "Red scare",
+        "Cold front"
       ],
       "correct": 3
     },
     {
-      "id": "cld-023",
-      "q": "Which of these positions did the astronomer and physicist Isaac Newton not hold?",
+      "id": "cld-017",
+      "q": "What 1950-1953 conflict was a major Cold War hot war?",
       "choices": [
-        "Surveyor to the City of London",
-        "Professor of Mathematics",
-        "Warden of the Royal Mint",
-        "Member of Parliament"
+        "Korean War",
+        "Falklands War",
+        "Vietnam War",
+        "Gulf War"
       ],
       "correct": 0
     },
     {
-      "id": "cld-024",
-      "q": "What year did Australia become a federation?",
+      "id": "cld-018",
+      "q": "When was the United States National Security Agency established?",
       "choices": [
-        "1910",
-        "1899",
-        "1911",
-        "1901"
+        "July 26, 1908",
+        "July 1, 1973",
+        "November 25, 2002",
+        "November 4, 1952"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cld-019",
+      "q": "What two superpowers were the main rivals in the Cold War?",
+      "choices": [
+        "China and Japan",
+        "Germany and Italy",
+        "The United States and the Soviet Union",
+        "Britain and France"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cld-020",
+      "q": "What wall divided Berlin during the Cold War?",
+      "choices": [
+        "The Iron Curtain (as a wall name)",
+        "The Berlin Wall",
+        "The Great Wall",
+        "Hadrian's Wall"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cld-021",
+      "q": "What was the Iron Curtain?",
+      "choices": [
+        "The divide between Western and Eastern Europe",
+        "A type of armor",
+        "A theater curtain",
+        "A trade route"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cld-022",
+      "q": "What crisis in 1962 brought the US and USSR close to nuclear war?",
+      "choices": [
+        "The Bay of Pigs",
+        "The Berlin Airlift",
+        "The Korean War",
+        "The Cuban Missile Crisis"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cld-023",
+      "q": "What policy aimed to stop the spread of communism?",
+      "choices": [
+        "Appeasement",
+        "Globalism",
+        "Containment",
+        "Isolationism"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cld-024",
+      "q": "What space race achievement did the USSR make first?",
+      "choices": [
+        "First Mars rover",
+        "First satellite (Sputnik) / first human in space",
+        "First moon landing",
+        "First space station (US later)"
       ],
       "correct": 3
     },
     {
       "id": "cld-025",
-      "q": "What year did the Titanic sink?",
+      "q": "What US program landed humans on the moon?",
       "choices": [
-        "1930",
-        "1917",
-        "1912",
-        "1941"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "cld-026",
-      "q": "How did the Vikings call their short-lived colony in today's Canada?",
-      "choices": [
-        "Froyar",
-        "Vnland",
-        "Hlogaland",
-        "Skne"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "cld-027",
-      "q": "A collection of Sanskrit hymns and verses known as the Vedas are sacred texts in what religion?",
-      "choices": [
-        "Judaism",
-        "Hinduism",
-        "Islam",
-        "Buddhism"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "cld-028",
-      "q": "Hong Kong was a part of which country's territory before Britain regained it in 1945?",
-      "choices": [
-        "Japan",
-        "China",
-        "Phillipines",
-        "French Indonesia"
+        "Apollo",
+        "Gemini",
+        "Mercury",
+        "Soyuz"
       ],
       "correct": 0
-    },
-    {
-      "id": "cld-029",
-      "q": "The Second Boer War in 1899 was fought where?",
-      "choices": [
-        "South Africa",
-        "Argentina",
-        "Nepal",
-        "Bulgaria"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "cld-030",
-      "q": "The idea of Socialism was articulated and advanced by whom?",
-      "choices": [
-        "Vladimir Lenin",
-        "Joseph Stalin",
-        "Vladimir Putin",
-        "Karl Marx"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "cld-031",
-      "q": "Who crowned Charlemagne as Holy Roman Emperor on Christmas Day in 800?",
-      "choices": [
-        "Pope Urban IV",
-        "Pope Leo III",
-        "Pope Stephen V",
-        "Pope Valentine"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "cld-032",
-      "q": "When was the United States National Security Agency established?",
-      "choices": [
-        "July 26, 1908",
-        "July 1, 1973",
-        "November 4, 1952",
-        "November 25, 2002"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "cld-033",
-      "q": "What is the oldest US state?",
-      "choices": [
-        "Rhode Island",
-        "Delaware",
-        "Maine",
-        "Virginia"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "cld-034",
-      "q": "Which of these countries was sea charted in 1500 by the Portuguese maritime explorations?",
-      "choices": [
-        "Brazil",
-        "India",
-        "Mozambique",
-        "Madagascar"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "cld-036",
-      "q": "When did Canada leave the confederation to become their own nation?",
-      "choices": [
-        "July 1st, 1763",
-        "July 1st, 1867",
-        "July 1st, 1832",
-        "July 1st, 1902"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "cld-037",
-      "q": "How old was the famous King Tutankhamen (Tut) when he died?",
-      "choices": [
-        "21",
-        "19",
-        "15",
-        "30"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "cld-038",
-      "q": "The Hagia Sophia was commissioned by which emperor of the Byzantine Empire?",
-      "choices": [
-        "Constantine IV",
-        "Justinian I",
-        "Arcadius",
-        "Theodosius the Great"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "cld-039",
-      "q": "What were the first states to break away from Yugoslavia?",
-      "choices": [
-        "Macedonia, Montenegro",
-        "Slovenia, Macedonia",
-        "Montenegro, Slovenia",
-        "Slovenia, Croatia"
-      ],
-      "correct": 3
     }
   ]
 }

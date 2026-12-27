@@ -4,50 +4,17 @@
   "questions": [
     {
       "id": "are-001",
-      "q": "In what year did the French Revolution begin?",
+      "q": "In what year did the American Revolution begin with the battles of Lexington and Concord?",
       "choices": [
+        "1775",
         "1776",
-        "1815",
-        "1789",
-        "1804"
+        "1781",
+        "1770"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "are-002",
-      "q": "In what year did the American Revolution begin with the battles of Lexington and Concord?",
-      "choices": [
-        "1776",
-        "1781",
-        "1775",
-        "1770"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "are-003",
-      "q": "Which of the following Soviet revolutionaries was exiled from the USSR and later assassinated in 1940 for criticizing Stalinism?",
-      "choices": [
-        "Lev Kamenev",
-        "Mikhail Kalinin",
-        "Leon Trotsky",
-        "Vladimir Lenin"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "are-004",
-      "q": "The Industrial Revolution began in which country?",
-      "choices": [
-        "France",
-        "Germany",
-        "Great Britain",
-        "United States"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "are-005",
       "q": "Which document, adopted in 1776, declared the American colonies independent from Britain?",
       "choices": [
         "Bill of Rights",
@@ -55,142 +22,131 @@
         "Articles of Confederation",
         "Declaration of Independence"
       ],
+      "correct": 1
+    },
+    {
+      "id": "are-003",
+      "q": "Which document declared the American colonies independent from Great Britain?",
+      "choices": [
+        "Bill of Rights",
+        "Federalist Papers",
+        "Declaration of Independence",
+        "Articles of Confederation"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "are-004",
+      "q": "Who was the commander-in-chief of the Continental Army during the American Revolution?",
+      "choices": [
+        "John Adams",
+        "George Washington",
+        "Benjamin Franklin",
+        "Thomas Jefferson"
+      ],
       "correct": 3
+    },
+    {
+      "id": "are-005",
+      "q": "Which midnight ride warned that British troops were marching to Concord in 1775?",
+      "choices": [
+        "Paul Revere",
+        "Samuel Adams",
+        "Patrick Henry",
+        "Nathan Hale"
+      ],
+      "correct": 0
     },
     {
       "id": "are-006",
-      "q": "When did the French Revolution begin?",
-      "choices": [
-        "April 12 1789",
-        "April 05 1789",
-        "May 06 1799",
-        "May 05 1789"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "are-007",
-      "q": "Which document declared the American colonies independent from Great Britain?",
-      "choices": [
-        "Articles of Confederation",
-        "Declaration of Independence",
-        "Bill of Rights",
-        "Federalist Papers"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "are-008",
-      "q": "Who was the commander-in-chief of the Continental Army during the American Revolution?",
-      "choices": [
-        "Benjamin Franklin",
-        "George Washington",
-        "Thomas Jefferson",
-        "John Adams"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "are-009",
-      "q": "Which midnight ride warned that British troops were marching to Concord in 1775?",
-      "choices": [
-        "Samuel Adams",
-        "Patrick Henry",
-        "Nathan Hale",
-        "Paul Revere"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "are-010",
       "q": "What event in 1773 involved colonists dumping tea into Boston Harbor?",
       "choices": [
         "Boston Tea Party",
-        "Boston Massacre",
         "Intolerable Acts",
-        "Stamp Act riots"
+        "Stamp Act riots",
+        "Boston Massacre"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "are-007",
+      "q": "Which 1781 battle effectively ended major fighting in the American Revolution?",
+      "choices": [
+        "Battle of Saratoga",
+        "Battle of Trenton",
+        "Battle of Yorktown",
+        "Battle of Bunker Hill"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "are-008",
+      "q": "Who wrote the pamphlet \"Common Sense\" advocating American independence?",
+      "choices": [
+        "James Madison",
+        "Thomas Paine",
+        "Alexander Hamilton",
+        "Thomas Jefferson"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "are-009",
+      "q": "Which French alliance in 1778 aided the American revolutionaries?",
+      "choices": [
+        "Franco-American alliance",
+        "Treaty of Paris",
+        "Olive Branch Petition",
+        "Spanish Armada"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "are-010",
+      "q": "What was the 1783 treaty that ended the American Revolutionary War?",
+      "choices": [
+        "Treaty of Paris",
+        "Jay Treaty",
+        "Treaty of Versailles",
+        "Treaty of Ghent"
       ],
       "correct": 1
     },
     {
       "id": "are-011",
-      "q": "Which 1781 battle effectively ended major fighting in the American Revolution?",
+      "q": "Which patriot group protested British taxes and was known for dumping tea?",
       "choices": [
-        "Battle of Bunker Hill",
-        "Battle of Yorktown",
-        "Battle of Saratoga",
-        "Battle of Trenton"
+        "Minutemen",
+        "Federalist Society",
+        "Sons of Liberty",
+        "Continental Congress"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "are-012",
-      "q": "Who wrote the pamphlet \"Common Sense\" advocating American independence?",
+      "q": "Who famously said \"Give me liberty, or give me death!\" before the revolution?",
       "choices": [
-        "Alexander Hamilton",
-        "Thomas Paine",
-        "Thomas Jefferson",
-        "James Madison"
+        "Samuel Adams",
+        "Patrick Henry",
+        "John Hancock",
+        "Benjamin Franklin"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "are-013",
-      "q": "Which French alliance in 1778 aided the American revolutionaries?",
+      "q": "Which 1775 battle was a costly British victory near Boston?",
       "choices": [
-        "Treaty of Paris",
-        "Olive Branch Petition",
-        "Franco-American alliance",
-        "Spanish Armada"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "are-014",
-      "q": "What was the 1783 treaty that ended the American Revolutionary War?",
-      "choices": [
-        "Treaty of Paris",
-        "Jay Treaty",
-        "Treaty of Ghent",
-        "Treaty of Versailles"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "are-015",
-      "q": "Which patriot group protested British taxes and was known for dumping tea?",
-      "choices": [
-        "Continental Congress",
-        "Sons of Liberty",
-        "Minutemen",
-        "Federalist Society"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "are-016",
-      "q": "Who famously said \"Give me liberty, or give me death!\" before the revolution?",
-      "choices": [
-        "Patrick Henry",
-        "John Hancock",
-        "Benjamin Franklin",
-        "Samuel Adams"
+        "Battle of Bunker Hill",
+        "Battle of Long Island",
+        "Battle of Brandywine",
+        "Battle of Camden"
       ],
       "correct": 0
     },
     {
-      "id": "are-017",
-      "q": "Which 1775 battle was a costly British victory near Boston?",
-      "choices": [
-        "Battle of Long Island",
-        "Battle of Brandywine",
-        "Battle of Bunker Hill",
-        "Battle of Camden"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "are-018",
+      "id": "are-014",
       "q": "Who was the primary author of the Declaration of Independence?",
       "choices": [
         "Benjamin Franklin",
@@ -198,82 +154,126 @@
         "John Adams",
         "Thomas Jefferson"
       ],
+      "correct": 1
+    },
+    {
+      "id": "are-015",
+      "q": "What was the first capital of the United States under the Constitution?",
+      "choices": [
+        "Philadelphia",
+        "Boston",
+        "New York City",
+        "Washington, D.C."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "are-016",
+      "q": "Which battle in 1777 was a turning point that brought France into the war?",
+      "choices": [
+        "Battle of Yorktown",
+        "Battle of Saratoga",
+        "Battle of Kings Mountain",
+        "Battle of Monmouth"
+      ],
       "correct": 3
     },
     {
-      "id": "are-019",
-      "q": "What was the first capital of the United States under the Constitution?",
+      "id": "are-017",
+      "q": "In what year did the American Revolution begin?",
       "choices": [
-        "Washington, D.C.",
-        "Philadelphia",
-        "New York City",
-        "Boston"
+        "1775",
+        "1492",
+        "1776",
+        "1812"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "are-018",
+      "q": "What document declared the colonies independent in 1776?",
+      "choices": [
+        "The Constitution",
+        "The Bill of Rights",
+        "The Magna Carta",
+        "The Declaration of Independence"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "are-019",
+      "q": "Who was the main author of the Declaration of Independence?",
+      "choices": [
+        "John Adams",
+        "George Washington",
+        "Thomas Jefferson",
+        "Benjamin Franklin"
       ],
       "correct": 2
     },
     {
       "id": "are-020",
-      "q": "Which battle in 1777 was a turning point that brought France into the war?",
+      "q": "Who was the commander of the Continental Army?",
       "choices": [
-        "Battle of Kings Mountain",
-        "Battle of Monmouth",
-        "Battle of Yorktown",
-        "Battle of Saratoga"
+        "Paul Revere",
+        "George Washington",
+        "Thomas Jefferson",
+        "Benjamin Franklin"
       ],
       "correct": 3
     },
     {
-      "id": "are-036",
-      "q": "How was Socrates executed?",
+      "id": "are-021",
+      "q": "What war ended in 1783 and recognized US independence?",
       "choices": [
-        "Poison",
-        "Decapitation",
-        "Firing squad",
-        "Crucifixion"
+        "The American Revolutionary War",
+        "The War of 1812",
+        "The French and Indian War",
+        "The Civil War"
       ],
       "correct": 0
     },
     {
-      "id": "are-037",
-      "q": "Which of the following was Brazil was a former colony under?",
+      "id": "are-022",
+      "q": "What city was the main meeting place of the Continental Congress?",
       "choices": [
-        "Spain",
-        "Portugal",
-        "The Netherlands",
-        "France"
+        "New York",
+        "Boston",
+        "Williamsburg",
+        "Philadelphia"
       ],
       "correct": 1
     },
     {
-      "id": "are-038",
-      "q": "In which years did the Battle of Gallipoli take place?",
+      "id": "are-023",
+      "q": "What famous ride warned of British troops?",
       "choices": [
-        "1914 - 1918",
-        "1914 - 1915",
-        "1915 - 1918",
-        "1915 - 1916"
+        "Franklin's kite",
+        "Jefferson's letter",
+        "Paul Revere's ride",
+        "Washington's crossing"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "are-024",
+      "q": "What country allied with the American colonies against Britain?",
+      "choices": [
+        "Russia",
+        "France",
+        "Spain",
+        "Holland"
       ],
       "correct": 3
     },
     {
-      "id": "are-039",
-      "q": "The assassination of which royal led to the start of World War I?",
+      "id": "are-025",
+      "q": "What is the name of the founding document of US government after the Revolution?",
       "choices": [
-        "Archduke Franz Ferdinand",
-        "Louis Mountbatten",
-        "King Charles I",
-        "Nicholas II"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "are-040",
-      "q": "Which of the following Physicists aided Nazi Germany in their production of a nuclear weapon?",
-      "choices": [
-        "Werner Heisenberg",
-        "John von Neumann",
-        "Albert Einstein",
-        "Max Planck"
+        "The US Constitution",
+        "The Declaration of Independence",
+        "The Articles of Confederation",
+        "The Federalist Papers"
       ],
       "correct": 0
     }

@@ -59,17 +59,6 @@
     },
     {
       "id": "cmc-006",
-      "q": "What are the Three Virtues of Bionicle?",
-      "choices": [
-        "Build, Play, Change",
-        "Unity, Duty, Destiny",
-        "Work, Play, Live",
-        "Forge, Build, Fight"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "cmc-007",
       "q": "In the Homestuck Series, what is the alternate name for the Kingdom of Lights?",
       "choices": [
         "No Name",
@@ -80,7 +69,7 @@
       "correct": 1
     },
     {
-      "id": "cmc-008",
+      "id": "cmc-007",
       "q": "Who authored The Adventures of Tintin?",
       "choices": [
         "E.P. Jacobs",
@@ -91,7 +80,7 @@
       "correct": 3
     },
     {
-      "id": "cmc-009",
+      "id": "cmc-008",
       "q": "Which superhero is known for his super speed?",
       "choices": [
         "Superman",
@@ -102,7 +91,7 @@
       "correct": 1
     },
     {
-      "id": "cmc-010",
+      "id": "cmc-009",
       "q": "What is the real hair colour of the mainstream comic book version (Earth-616) of Daredevil?",
       "choices": [
         "Auburn",
@@ -113,7 +102,7 @@
       "correct": 0
     },
     {
-      "id": "cmc-011",
+      "id": "cmc-010",
       "q": "In the Marvel comic \"The Superior Spider-Man\", Peter Parker's body is taken over by which character?",
       "choices": [
         "Norman Osborn",
@@ -124,7 +113,7 @@
       "correct": 1
     },
     {
-      "id": "cmc-012",
+      "id": "cmc-011",
       "q": "What is Homestuck character Gamzee's last name?",
       "choices": [
         "Makera",
@@ -135,7 +124,7 @@
       "correct": 0
     },
     {
-      "id": "cmc-013",
+      "id": "cmc-012",
       "q": "When was Marvel Comics founded?",
       "choices": [
         "1932",
@@ -146,7 +135,7 @@
       "correct": 1
     },
     {
-      "id": "cmc-014",
+      "id": "cmc-013",
       "q": "Who was the first American Vampire (Scott Snyder's American Vampire)?",
       "choices": [
         "Hattie Hargrove",
@@ -157,7 +146,7 @@
       "correct": 0
     },
     {
-      "id": "cmc-015",
+      "id": "cmc-014",
       "q": "In DC comics, what is Owlman's real name?",
       "choices": [
         "Thomas Wayne",
@@ -168,7 +157,7 @@
       "correct": 3
     },
     {
-      "id": "cmc-016",
+      "id": "cmc-015",
       "q": "What is the real name of the \"Master Of Magnetism\" Magneto?",
       "choices": [
         "Charles Xavier",
@@ -179,7 +168,7 @@
       "correct": 1
     },
     {
-      "id": "cmc-017",
+      "id": "cmc-016",
       "q": "What otherworldly land does Thor come from?",
       "choices": [
         "Asgard",
@@ -190,7 +179,7 @@
       "correct": 0
     },
     {
-      "id": "cmc-018",
+      "id": "cmc-017",
       "q": "What's the race of Invincible's father?",
       "choices": [
         "Kryptonian",
@@ -201,7 +190,7 @@
       "correct": 1
     },
     {
-      "id": "cmc-019",
+      "id": "cmc-018",
       "q": "Which pulp hero made appearances in Hellboy and BPRD comics before getting his own spin-off?",
       "choices": [
         "Lobster Johnson",
@@ -212,7 +201,7 @@
       "correct": 0
     },
     {
-      "id": "cmc-020",
+      "id": "cmc-019",
       "q": "What is the real full name of Captain America?",
       "choices": [
         "Steven John Rogers",
@@ -223,7 +212,7 @@
       "correct": 3
     },
     {
-      "id": "cmc-021",
+      "id": "cmc-020",
       "q": "In \"Sonic the Hedgehog\" comic, who was the creator of Roboticizer?",
       "choices": [
         "Julian Robotnik",
@@ -234,7 +223,7 @@
       "correct": 3
     },
     {
-      "id": "cmc-022",
+      "id": "cmc-021",
       "q": "Which universe crossover was introduced in the \"Sonic the Hedgehog\" comic issue #247?",
       "choices": [
         "Super Mario Brothers",
@@ -245,7 +234,7 @@
       "correct": 3
     },
     {
-      "id": "cmc-023",
+      "id": "cmc-022",
       "q": "In the comics, which Sonic character took command of the Dark Legion after Luger's assassination?",
       "choices": [
         "Lien-Da",
@@ -256,7 +245,7 @@
       "correct": 0
     },
     {
-      "id": "cmc-024",
+      "id": "cmc-023",
       "q": "Which \"Green Arrow\" sidekick commonly wears a baseball cap?",
       "choices": [
         "Black Canary",
@@ -267,7 +256,7 @@
       "correct": 3
     },
     {
-      "id": "cmc-025",
+      "id": "cmc-024",
       "q": "Better known by his nickname Logan, what is Wolverine's birth name?",
       "choices": [
         "Logan Wolf",
@@ -278,7 +267,7 @@
       "correct": 2
     },
     {
-      "id": "cmc-026",
+      "id": "cmc-025",
       "q": "In the \"Archie\" comics, who was Jughead's first girlfriend?",
       "choices": [
         "Ethel",
@@ -289,7 +278,7 @@
       "correct": 3
     },
     {
-      "id": "cmc-027",
+      "id": "cmc-026",
       "q": "What's the weakness of american vampires (Scott Snyder's American Vampire)?",
       "choices": [
         "Sunlight",
@@ -300,7 +289,7 @@
       "correct": 3
     },
     {
-      "id": "cmc-028",
+      "id": "cmc-027",
       "q": "In \"Homestuck\" what is Dave Strider's guardian?",
       "choices": [
         "Bro",
@@ -311,7 +300,7 @@
       "correct": 0
     },
     {
-      "id": "cmc-029",
+      "id": "cmc-028",
       "q": "What is the designation given to the Marvel Cinematic Universe?",
       "choices": [
         "Earth-616",
@@ -322,7 +311,7 @@
       "correct": 1
     },
     {
-      "id": "cmc-030",
+      "id": "cmc-029",
       "q": "What are the names of the two \"Canon fan trolls\" in \"Homestuck\"?",
       "choices": [
         "The Wrycrown and Voksea Olkido",
@@ -333,7 +322,7 @@
       "correct": 1
     },
     {
-      "id": "cmc-031",
+      "id": "cmc-030",
       "q": "What is Hellboy's true name?",
       "choices": [
         "Anung Un Rama",
@@ -344,7 +333,7 @@
       "correct": 0
     },
     {
-      "id": "cmc-032",
+      "id": "cmc-031",
       "q": "Who was the inspiration for Cuthbert Calculus in the Tintin series?",
       "choices": [
         "Jacques Piccard",
@@ -355,7 +344,7 @@
       "correct": 2
     },
     {
-      "id": "cmc-033",
+      "id": "cmc-032",
       "q": "Which Batman sidekick is the son of Talia al Ghul?",
       "choices": [
         "Dick Grayson",
@@ -366,7 +355,7 @@
       "correct": 2
     },
     {
-      "id": "cmc-034",
+      "id": "cmc-033",
       "q": "What's the name of Batman's parents?",
       "choices": [
         "Joey & Jackie",
@@ -377,7 +366,7 @@
       "correct": 3
     },
     {
-      "id": "cmc-035",
+      "id": "cmc-034",
       "q": "In the DC Comics 2016 reboot, Rebirth, which speedster escaped from the Speed Force after he had been erased from existance?",
       "choices": [
         "Johnny Quick",
@@ -388,7 +377,7 @@
       "correct": 2
     },
     {
-      "id": "cmc-036",
+      "id": "cmc-035",
       "q": "Which Doom Patrol member was a later addition, first appearing in 1989?",
       "choices": [
         "Elast-Girl",
@@ -399,7 +388,7 @@
       "correct": 3
     },
     {
-      "id": "cmc-037",
+      "id": "cmc-036",
       "q": "What is the name of the comic about a young boy, and a tiger who is actually a stuffed animal?",
       "choices": [
         "Winnie the Pooh",
@@ -410,7 +399,7 @@
       "correct": 2
     },
     {
-      "id": "cmc-038",
+      "id": "cmc-037",
       "q": "In the Hellboy universe, what was Abe Sapien's birth name?",
       "choices": [
         "Lord Baltimore",
@@ -421,7 +410,7 @@
       "correct": 2
     },
     {
-      "id": "cmc-039",
+      "id": "cmc-038",
       "q": "Found in the Marvel Comics fictional universe, what is the name of the nearly indestructible metal that coats Wolverine's bones and claws?",
       "choices": [
         "Titanium",
@@ -432,7 +421,7 @@
       "correct": 2
     },
     {
-      "id": "cmc-040",
+      "id": "cmc-039",
       "q": "When Batman trolls the online chat rooms, what alias does he use?",
       "choices": [
         "iAmBatman",
@@ -443,7 +432,7 @@
       "correct": 1
     },
     {
-      "id": "cmc-041",
+      "id": "cmc-040",
       "q": "In Calvin and Hobbes, what is the name of the babysitter's boyfriend?",
       "choices": [
         "Dave",
@@ -454,7 +443,7 @@
       "correct": 2
     },
     {
-      "id": "cmc-042",
+      "id": "cmc-041",
       "q": "In the Hellboy universe, who founded the BPRD?",
       "choices": [
         "Kate Corrigan",
@@ -465,18 +454,7 @@
       "correct": 2
     },
     {
-      "id": "cmc-043",
-      "q": "In Bionicle, who was formerly a Av-Matoran and is now the Toa of Light?",
-      "choices": [
-        "Jaller",
-        "Vakama",
-        "Takua",
-        "Tahu"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "cmc-044",
+      "id": "cmc-042",
       "q": "What year was the first San Diego Comic-Con?",
       "choices": [
         "2000",
@@ -487,7 +465,7 @@
       "correct": 3
     },
     {
-      "id": "cmc-045",
+      "id": "cmc-043",
       "q": "Which one of these superhero teams appears in the Invincible comics?",
       "choices": [
         "Guardians of the Globe",
@@ -498,7 +476,7 @@
       "correct": 0
     },
     {
-      "id": "cmc-046",
+      "id": "cmc-044",
       "q": "In what Homestuck Update was [S] Game Over released?",
       "choices": [
         "October 25th, 2014",
@@ -509,7 +487,7 @@
       "correct": 0
     },
     {
-      "id": "cmc-047",
+      "id": "cmc-045",
       "q": "This Marvel superhero is often called \"The man without fear\".",
       "choices": [
         "Thor",
@@ -520,7 +498,7 @@
       "correct": 2
     },
     {
-      "id": "cmc-048",
+      "id": "cmc-046",
       "q": "What is the name of the main character in the webcomic Gunnerkrigg Court by Tom Siddell?",
       "choices": [
         "Antimony",
@@ -531,7 +509,7 @@
       "correct": 0
     },
     {
-      "id": "cmc-049",
+      "id": "cmc-047",
       "q": "In the Batman comics, by what other name is the villain Dr. Jonathan Crane known?",
       "choices": [
         "Scarecrow",
@@ -542,7 +520,7 @@
       "correct": 0
     },
     {
-      "id": "cmc-050",
+      "id": "cmc-048",
       "q": "In Marvel Comics, Taurus is the founder and leader of which criminal organization?",
       "choices": [
         "Scorpio",
@@ -553,7 +531,7 @@
       "correct": 1
     },
     {
-      "id": "cmc-051",
+      "id": "cmc-049",
       "q": "In Calvin and Hobbes, what is the name of the principal at Calvin's school?",
       "choices": [
         "Mr. Spittle",
@@ -564,7 +542,7 @@
       "correct": 0
     },
     {
-      "id": "cmc-052",
+      "id": "cmc-050",
       "q": "What is the alter-ego of the DC comics character \"Superman\"?",
       "choices": [
         "Bruce Wayne",
@@ -575,7 +553,7 @@
       "correct": 1
     },
     {
-      "id": "cmc-053",
+      "id": "cmc-051",
       "q": "The main six year old protagonist in Calvin and Hobbes is named after what theologian?",
       "choices": [
         "John Calvin",
@@ -586,7 +564,7 @@
       "correct": 0
     },
     {
-      "id": "cmc-054",
+      "id": "cmc-052",
       "q": "According to their longtime nickname, what kind of \"duo\" are Batman & Robin?",
       "choices": [
         "Dangerous",
@@ -597,7 +575,7 @@
       "correct": 2
     },
     {
-      "id": "cmc-055",
+      "id": "cmc-053",
       "q": "In \"Homestuck\" the \"Kingdom of Darkness\" is also known as?",
       "choices": [
         "Derse",
@@ -608,7 +586,7 @@
       "correct": 0
     },
     {
-      "id": "cmc-056",
+      "id": "cmc-054",
       "q": "In Pre-Super Genesis universe of \"Sonic the Hedgehog\" comic, what was the name of Sally Acorn's brother?",
       "choices": [
         "Maximillian Acorn",
@@ -619,7 +597,7 @@
       "correct": 3
     },
     {
-      "id": "cmc-057",
+      "id": "cmc-055",
       "q": "Who is the second person to take up the mantle of Night Owl in the Watchmen graphic novel?",
       "choices": [
         "Nelson Gardner",
@@ -630,7 +608,7 @@
       "correct": 2
     },
     {
-      "id": "cmc-058",
+      "id": "cmc-056",
       "q": "Who is the creator of the comic series \"The Walking Dead\"?",
       "choices": [
         "Stan Lee",
@@ -641,7 +619,7 @@
       "correct": 1
     },
     {
-      "id": "cmc-059",
+      "id": "cmc-057",
       "q": "Which issue of the \"Sonic the Hedgehog\" comic did Scourge the Hedgehog make his first appearance?",
       "choices": [
         "Sonic Universe #32",
@@ -652,7 +630,7 @@
       "correct": 3
     },
     {
-      "id": "cmc-060",
+      "id": "cmc-058",
       "q": "In Black Hammer, what dimension does Colonel Weird travel through?",
       "choices": [
         "Hyperspace",
@@ -663,7 +641,7 @@
       "correct": 1
     },
     {
-      "id": "cmc-061",
+      "id": "cmc-059",
       "q": "Who created Ultron of Earth-616?",
       "choices": [
         "Amadeus Cho",
@@ -674,7 +652,7 @@
       "correct": 2
     },
     {
-      "id": "cmc-062",
+      "id": "cmc-060",
       "q": "What was the name of the first Robin in the Batman comics?",
       "choices": [
         "Bruce Wayne",
@@ -685,7 +663,7 @@
       "correct": 3
     },
     {
-      "id": "cmc-063",
+      "id": "cmc-061",
       "q": "Who wrote the Batman comic series \"The Killing Joke\"?",
       "choices": [
         "Bill Finger",
@@ -696,7 +674,7 @@
       "correct": 2
     },
     {
-      "id": "cmc-064",
+      "id": "cmc-062",
       "q": "In the webcomic \"Ava's Demon\", what sin is \"Nevy Nervine\" based off of?",
       "choices": [
         "Sloth",
@@ -707,7 +685,7 @@
       "correct": 2
     },
     {
-      "id": "cmc-065",
+      "id": "cmc-063",
       "q": "Which planet did Superman come from?",
       "choices": [
         "Avalon",
