@@ -48,14 +48,14 @@
     },
     {
       "id": "bkb-005",
-      "q": "How far is the NBA three-point line from the basket at its shortest point, in the corners?",
+      "q": "How far is the NBA three-point line from the basket in the corners, its shortest point?",
       "choices": [
-        "18 feet",
-        "20 feet",
         "22 feet",
+        "20 feet",
+        "23 feet",
         "25 feet"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "bkb-006",
@@ -103,25 +103,25 @@
     },
     {
       "id": "bkb-010",
-      "q": "What is the inner diameter of a basketball hoop, in inches, according to the official rules?",
+      "q": "What is the inner diameter of a basketball rim, in inches?",
       "choices": [
-        "12",
-        "15",
-        "18",
-        "21"
+        "15 inches",
+        "18 inches",
+        "20 inches",
+        "24 inches"
       ],
       "correct": 1
     },
     {
       "id": "bkb-011",
-      "q": "What is traveling?",
+      "q": "Which NBA team plays its home games at Madison Square Garden?",
       "choices": [
-        "A three-pointer",
-        "A timeout",
-        "Taking too many steps without dribbling",
-        "Dribbling twice"
+        "Brooklyn Nets",
+        "New York Knicks",
+        "Boston Celtics",
+        "Philadelphia 76ers"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "bkb-012",

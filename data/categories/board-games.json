@@ -103,14 +103,14 @@
     },
     {
       "id": "brd-010",
-      "q": "What party game has players guess words from drawing clues?",
+      "q": "What party game has players draw pictures while their team guesses the word?",
       "choices": [
-        "Cranium",
+        "Pictionary",
         "Taboo",
         "Charades",
-        "Pictionary"
+        "Cranium"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "brd-011",
@@ -147,14 +147,14 @@
     },
     {
       "id": "brd-014",
-      "q": "What game features a spinner and colored pawns on a winding path?",
+      "q": "What classic board game uses a spinner and moves pawns up ladders and down chutes?",
       "choices": [
-        "Candy Land",
         "Chutes and Ladders",
-        "Sorry!",
-        "The Game of Life"
+        "Candy Land",
+        "Candy Land Adventure",
+        "Sorry!"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "brd-015",
@@ -169,12 +169,12 @@
     },
     {
       "id": "brd-016",
-      "q": "In the classic board game Clue, what is the name of the victim whose murder players must solve?",
+      "q": "In the classic board game Clue, what do players try to figure out?",
       "choices": [
-        "Mr. Boddy",
-        "Mr. Green",
-        "Mr. Mustard",
-        "Mr. Plum"
+        "Who committed the murder, with what weapon, and where",
+        "Who will be the next player to roll a six",
+        "Which room holds the hidden treasure",
+        "How many cards each player holds"
       ],
       "correct": 0
     },

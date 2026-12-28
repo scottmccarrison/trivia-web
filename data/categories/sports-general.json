@@ -323,14 +323,14 @@
     },
     {
       "id": "spo-030",
-      "q": "How many players from one team are on the field at once in baseball?",
+      "q": "How many players per side are on the field in a cricket team?",
       "choices": [
-        "8",
+        "11",
         "9",
         "10",
-        "11"
+        "12"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "spo-031",
