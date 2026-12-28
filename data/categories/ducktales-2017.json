@@ -1,0 +1,281 @@
+{
+  "id": "ducktales-2017",
+  "name": "DuckTales (2017)",
+  "questions": [
+    {
+      "id": "dta-001",
+      "q": "Who is the billionaire uncle?",
+      "choices": [
+        "Scrooge McDuck",
+        "Donald Duck",
+        "Ludwig Von Drake",
+        "Flintheart Glomgold"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dta-002",
+      "q": "Who are Scrooge's grand-nephews?",
+      "choices": [
+        "Donald, Della, and Scrooge",
+        "Huey, Dewey, and Louie",
+        "Webby, Huey, and Dewey",
+        "Launchpad, Webby, and Beakley"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dta-003",
+      "q": "Who is the adventurous girl who joins the family?",
+      "choices": [
+        "Della Duck",
+        "Beakley",
+        "Webby Vanderquack",
+        "Goldie O'Gilt"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dta-004",
+      "q": "Who is the boys' uncle?",
+      "choices": [
+        "Scrooge McDuck",
+        "Launchpad",
+        "Fenton Crackshell",
+        "Donald Duck"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dta-005",
+      "q": "Who is the boys' mother?",
+      "choices": [
+        "Della Duck",
+        "Beakley",
+        "Goldie",
+        "Webby"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dta-006",
+      "q": "What is the name of the pilot friend?",
+      "choices": [
+        "Fenton",
+        "Launchpad McQuack",
+        "Gyro",
+        "Gladstone"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dta-007",
+      "q": "What is the name of the city?",
+      "choices": [
+        "Saint Canard",
+        "Mouseton",
+        "Duckburg",
+        "New Duck City"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dta-008",
+      "q": "Who is Scrooge's rival?",
+      "choices": [
+        "Magica De Spell",
+        "The Beagle Boys",
+        "Flintheart is correct",
+        "Flintheart Glomgold"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dta-009",
+      "q": "Who is the boys' adventurous mother?",
+      "choices": [
+        "Della Duck",
+        "Beakley",
+        "Goldie",
+        "Webby"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dta-010",
+      "q": "What is the name of the villain with magic?",
+      "choices": [
+        "Goldie",
+        "Magica De Spell",
+        "Beakley",
+        "Webby"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dta-011",
+      "q": "What is the name of the smart kid of the trio?",
+      "choices": [
+        "Dewey",
+        "Louie",
+        "Huey",
+        "Webby"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dta-012",
+      "q": "What is the name of the thrill-seeking kid?",
+      "choices": [
+        "Huey",
+        "Louie",
+        "Webby",
+        "Dewey"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dta-013",
+      "q": "What is the name of the youngest of the trio?",
+      "choices": [
+        "Louie",
+        "Huey",
+        "Dewey",
+        "Webby"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dta-014",
+      "q": "What is the name of the housekeeper grandma?",
+      "choices": [
+        "Goldie",
+        "Beakley",
+        "Della",
+        "Webby"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dta-015",
+      "q": "What is Scrooge's most prized possession?",
+      "choices": [
+        "The Number One Dime",
+        "The Golden Coin",
+        "The Lucky Penny",
+        "The Treasure Token"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dta-016",
+      "q": "What is the name of Scrooge's number one dime?",
+      "choices": [
+        "The Golden Coin",
+        "The Lucky Penny",
+        "The Treasure Token",
+        "The Number One Dime"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dta-017",
+      "q": "What is the name of the rich rival count?",
+      "choices": [
+        "Flintheart Glomgold",
+        "Magica",
+        "Beakley",
+        "Launchpad"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dta-018",
+      "q": "What is the name of the show's reboot style?",
+      "choices": [
+        "Silent film",
+        "Adventure comedy",
+        "Cooking show",
+        "Nature doc"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dta-019",
+      "q": "What is the name of the nephews' scout-like club?",
+      "choices": [
+        "The Duck Scouts",
+        "The Adventurers",
+        "The Junior Woodchucks",
+        "The Explorers"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dta-020",
+      "q": "What is the name of the Gizmoduck hero?",
+      "choices": [
+        "Launchpad",
+        "Gyro",
+        "Gladstone",
+        "Fenton Crackshell"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dta-021",
+      "q": "What is the name of the inventor?",
+      "choices": [
+        "Gyro Gearloose",
+        "Fenton",
+        "Launchpad",
+        "Gladstone"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dta-022",
+      "q": "What is the name of the show's network?",
+      "choices": [
+        "Nickelodeon",
+        "Disney Channel / Disney XD",
+        "Cartoon Network",
+        "PBS"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dta-023",
+      "q": "What is the name of Scrooge's money bin?",
+      "choices": [
+        "The Gold Vault",
+        "The Treasure Cave",
+        "The Money Bin",
+        "The Coin Castle"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dta-024",
+      "q": "What is the name of the boys' sibling dynamic?",
+      "choices": [
+        "Twins",
+        "Cousins",
+        "Friends only",
+        "Three brothers / triplets"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dta-025",
+      "q": "What is the name of the show's big idea?",
+      "choices": [
+        "Family adventures",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    }
+  ]
+}
