@@ -1,0 +1,281 @@
+{
+  "id": "pokemon-games",
+  "name": "Pokemon Games",
+  "questions": [
+    {
+      "id": "pkm-001",
+      "q": "What is the name of the creature-collecting game series?",
+      "choices": [
+        "Pokemon",
+        "Digimon",
+        "Yu-Gi-Oh",
+        "Beyblade"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pkm-002",
+      "q": "What is the name of the electric mouse Pokemon?",
+      "choices": [
+        "Eevee",
+        "Pikachu",
+        "Mewtwo",
+        "Charizard"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pkm-003",
+      "q": "What is the name of the fire lizard Pokemon?",
+      "choices": [
+        "Squirtle",
+        "Bulbasaur",
+        "Charmander",
+        "Pikachu"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pkm-004",
+      "q": "What is the name of the water turtle Pokemon?",
+      "choices": [
+        "Charmander",
+        "Bulbasaur",
+        "Pikachu",
+        "Squirtle"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pkm-005",
+      "q": "What is the name of the grass seed Pokemon?",
+      "choices": [
+        "Bulbasaur",
+        "Charmander",
+        "Squirtle",
+        "Pikachu"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pkm-006",
+      "q": "What is the name of the main character in the anime-inspired games?",
+      "choices": [
+        "Gym leaders only",
+        "Trainers",
+        "Coordinators only",
+        "Rangers only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pkm-007",
+      "q": "What is the name of the device that stores Pokemon?",
+      "choices": [
+        "Poke Box",
+        "Poke Cube",
+        "Poke Ball",
+        "Poke Ring"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pkm-008",
+      "q": "What is the name of the professor in Kanto?",
+      "choices": [
+        "Professor Elm",
+        "Professor Birch",
+        "Professor Sycamore",
+        "Professor Oak"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pkm-009",
+      "q": "What is the name of the evil team in early games?",
+      "choices": [
+        "Team Rocket",
+        "Team Aqua",
+        "Team Magma",
+        "Team Galactic"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pkm-010",
+      "q": "What is the name of the electric gym leader in Kanto?",
+      "choices": [
+        "Erika",
+        "Lt. Surge",
+        "Misty",
+        "Brock"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pkm-011",
+      "q": "What is the name of the water gym leader in Kanto?",
+      "choices": [
+        "Erika",
+        "Brock",
+        "Misty",
+        "Koga"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pkm-012",
+      "q": "What is the name of the rock gym leader in Kanto?",
+      "choices": [
+        "Misty",
+        "Erika",
+        "Koga",
+        "Brock"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pkm-013",
+      "q": "What is the name of the Pokemon League champion in Kanto?",
+      "choices": [
+        "Lance",
+        "Blue",
+        "Red",
+        "Steven"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pkm-014",
+      "q": "What happens when a Pokemon changes form and grows stronger?",
+      "choices": [
+        "It evolves",
+        "It digivolves",
+        "It morphs",
+        "It transforms"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pkm-015",
+      "q": "What is the name of the trading mechanic?",
+      "choices": [
+        "Selling",
+        "Renting",
+        "Trading",
+        "Crafting"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pkm-016",
+      "q": "What is the name of the region in the first games?",
+      "choices": [
+        "Johto",
+        "Hoenn",
+        "Sinnoh",
+        "Kanto"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pkm-017",
+      "q": "What is the name of the sequel region?",
+      "choices": [
+        "Johto",
+        "Kanto",
+        "Hoenn",
+        "Sinnoh"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pkm-018",
+      "q": "What is the name of the flying-type bird Pokemon often used as a ride?",
+      "choices": [
+        "Pikachu",
+        "Pidgey / flying types",
+        "Eevee",
+        "Snorlax"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pkm-019",
+      "q": "What is the name of the sleeping Pokemon?",
+      "choices": [
+        "Pikachu",
+        "Eevee",
+        "Snorlax",
+        "Mew"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pkm-020",
+      "q": "What is the name of the mythical pink Pokemon?",
+      "choices": [
+        "Mewtwo",
+        "Pikachu",
+        "Eevee",
+        "Mew"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pkm-021",
+      "q": "What is the name of the genetically engineered Pokemon?",
+      "choices": [
+        "Mewtwo",
+        "Mew",
+        "Pikachu",
+        "Eevee"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pkm-022",
+      "q": "What is the name of the Pokemon that can evolve many ways?",
+      "choices": [
+        "Pikachu",
+        "Eevee",
+        "Mew",
+        "Snorlax"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pkm-023",
+      "q": "What is the name of the tall grass encounter system?",
+      "choices": [
+        "Cooking contests",
+        "Races",
+        "Wild Pokemon battles",
+        "Dances"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pkm-024",
+      "q": "What is the name of the game's battle system?",
+      "choices": [
+        "Real-time only",
+        "Card battles only",
+        "Sports only",
+        "Turn-based battles"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pkm-025",
+      "q": "What is the name of the Pokemon's type system?",
+      "choices": [
+        "Types like fire, water, grass",
+        "Colors",
+        "Sizes",
+        "Shapes"
+      ],
+      "correct": 0
+    }
+  ]
+}

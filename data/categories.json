@@ -1080,6 +1080,54 @@
     "audience": "family"
   },
   {
+    "id": "mario",
+    "name": "Mario",
+    "questionCount": 25,
+    "topic": "entertainment",
+    "difficulty": "medium",
+    "audience": "family"
+  },
+  {
+    "id": "zelda",
+    "name": "Zelda",
+    "questionCount": 25,
+    "topic": "entertainment",
+    "difficulty": "medium",
+    "audience": "family"
+  },
+  {
+    "id": "minecraft",
+    "name": "Minecraft",
+    "questionCount": 25,
+    "topic": "entertainment",
+    "difficulty": "medium",
+    "audience": "family"
+  },
+  {
+    "id": "pokemon-games",
+    "name": "Pokemon Games",
+    "questionCount": 25,
+    "topic": "entertainment",
+    "difficulty": "medium",
+    "audience": "family"
+  },
+  {
+    "id": "sonic-games",
+    "name": "Sonic Games",
+    "questionCount": 25,
+    "topic": "entertainment",
+    "difficulty": "medium",
+    "audience": "family"
+  },
+  {
+    "id": "animal-crossing",
+    "name": "Animal Crossing",
+    "questionCount": 25,
+    "topic": "entertainment",
+    "difficulty": "medium",
+    "audience": "family"
+  },
+  {
     "id": "encanto",
     "name": "Encanto",
     "questionCount": 25,

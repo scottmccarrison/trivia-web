@@ -1,0 +1,281 @@
+{
+  "id": "zelda",
+  "name": "Zelda",
+  "questions": [
+    {
+      "id": "zel-001",
+      "q": "Who is the hero of The Legend of Zelda?",
+      "choices": [
+        "Link",
+        "Zelda",
+        "Ganon",
+        "Impa"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "zel-002",
+      "q": "Who is the princess?",
+      "choices": [
+        "Link",
+        "Princess Zelda",
+        "Ganon",
+        "Impa"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "zel-003",
+      "q": "Who is the main villain?",
+      "choices": [
+        "Link",
+        "Zelda",
+        "Ganon / Ganondorf",
+        "Tingle"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "zel-004",
+      "q": "What is the name of the kingdom?",
+      "choices": [
+        "Mushroom Kingdom",
+        "Kanto",
+        "Mobius",
+        "Hyrule"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "zel-005",
+      "q": "What is the name of Link's weapon?",
+      "choices": [
+        "The Master Sword",
+        "The Fire Rod",
+        "The Bow",
+        "The Hookshot"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "zel-006",
+      "q": "What is the name of the golden triangles?",
+      "choices": [
+        "The Power Stones",
+        "The Triforce",
+        "The Chaos Emeralds",
+        "The Infinity Stones"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "zel-007",
+      "q": "What instrument does Link often play?",
+      "choices": [
+        "A guitar",
+        "A harp",
+        "An ocarina",
+        "A flute"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "zel-008",
+      "q": "What is the name of the fairy companion?",
+      "choices": [
+        "Pikachu",
+        "Toad",
+        "Yoshi",
+        "Navi / Tatl / fairy companions"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "zel-009",
+      "q": "What is the name of the pig-like villain form?",
+      "choices": [
+        "Ganon",
+        "Ganon is correct",
+        "Moblin",
+        "Stalfos"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "zel-010",
+      "q": "What is the name of the time-traveling hero in Ocarina of Time?",
+      "choices": [
+        "Zelda",
+        "Link",
+        "Sheik",
+        "Impa"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "zel-011",
+      "q": "What is the name of the princess's alter ego in Ocarina of Time?",
+      "choices": [
+        "Impa",
+        "Nabooru",
+        "Sheik",
+        "Ruto"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "zel-012",
+      "q": "What is the name of the horse Link rides?",
+      "choices": [
+        "Zelda",
+        "Agahnim",
+        "Midna",
+        "Epona"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "zel-013",
+      "q": "What is the name of the boat in The Wind Waker?",
+      "choices": [
+        "The King of Red Lions",
+        "The Fairy Queen",
+        "The Ocean King",
+        "The Ship of Souls"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "zel-014",
+      "q": "What is the name of the mask in Majora's Mask?",
+      "choices": [
+        "Ganon's Mask",
+        "Majora's Mask",
+        "Link's Mask",
+        "Zelda's Mask"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "zel-015",
+      "q": "What is the name of the world in Breath of the Wild?",
+      "choices": [
+        "Termina",
+        "Labrynna",
+        "Hyrule",
+        "Holodrum"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "zel-016",
+      "q": "What is the name of the divine beasts in Breath of the Wild?",
+      "choices": [
+        "Guardians",
+        "Triforce Beasts",
+        "Spirit Beasts",
+        "Divine Beasts"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "zel-017",
+      "q": "What is the name of the princess in Twilight Princess?",
+      "choices": [
+        "Zelda",
+        "Midna",
+        "Ilia",
+        "Telma"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "zel-018",
+      "q": "What is the name of the imp companion in Twilight Princess?",
+      "choices": [
+        "Navi",
+        "Midna",
+        "Tatl",
+        "Fi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "zel-019",
+      "q": "What is the name of the sword that seals the darkness?",
+      "choices": [
+        "The Biggoron Sword",
+        "The Kokiri Sword",
+        "The Master Sword",
+        "The Golden Sword"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "zel-020",
+      "q": "What is the name of the villain in The Wind Waker?",
+      "choices": [
+        "Majora",
+        "Vaati",
+        "Bellum",
+        "Ganondorf"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "zel-021",
+      "q": "What can Link catch in ponds and rivers?",
+      "choices": [
+        "Fish",
+        "Rocks",
+        "Sand",
+        "Dirt"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "zel-022",
+      "q": "What is the name of the korok forest friends?",
+      "choices": [
+        "Kokiri",
+        "Koroks",
+        "Rito",
+        "Zora"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "zel-023",
+      "q": "What is the name of the rock-eating people?",
+      "choices": [
+        "Zora",
+        "Rito",
+        "Gorons",
+        "Koroks"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "zel-024",
+      "q": "What is the name of the fish people?",
+      "choices": [
+        "Gorons",
+        "Rito",
+        "Koroks",
+        "Zora"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "zel-025",
+      "q": "What is the name of the bird people?",
+      "choices": [
+        "Rito",
+        "Zora",
+        "Gorons",
+        "Koroks"
+      ],
+      "correct": 0
+    }
+  ]
+}

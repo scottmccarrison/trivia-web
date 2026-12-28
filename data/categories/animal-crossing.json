@@ -1,0 +1,281 @@
+{
+  "id": "animal-crossing",
+  "name": "Animal Crossing",
+  "questions": [
+    {
+      "id": "acg-001",
+      "q": "What is the name of the life-sim island game?",
+      "choices": [
+        "Animal Crossing",
+        "Stardew Valley",
+        "Harvest Moon",
+        "The Sims"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "acg-002",
+      "q": "What is the name of the raccoon shop owner?",
+      "choices": [
+        "Isabelle",
+        "Tom Nook",
+        "K.K. Slider",
+        "Blathers"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "acg-003",
+      "q": "What is the name of the secretary dog?",
+      "choices": [
+        "Tom Nook",
+        "K.K. Slider",
+        "Isabelle",
+        "Blathers"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "acg-004",
+      "q": "What is the name of the museum owl?",
+      "choices": [
+        "Tom Nook",
+        "Isabelle",
+        "K.K. Slider",
+        "Blathers"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "acg-005",
+      "q": "What is the name of the traveling musician dog?",
+      "choices": [
+        "K.K. Slider",
+        "Tom Nook",
+        "Isabelle",
+        "Blathers"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "acg-006",
+      "q": "What is the name of the currency?",
+      "choices": [
+        "Coins",
+        "Bells",
+        "Gems",
+        "Dollars"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "acg-007",
+      "q": "What is the name of the seasonal bug-catching?",
+      "choices": [
+        "Fishing only",
+        "Mining only",
+        "Bug catching",
+        "Farming only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "acg-008",
+      "q": "What is the name of the fishing mechanic?",
+      "choices": [
+        "Bug catching only",
+        "Mining only",
+        "Farming only",
+        "Fishing"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "acg-009",
+      "q": "What is the name of the fossil hunting?",
+      "choices": [
+        "Fossil hunting",
+        "Bug catching",
+        "Fishing",
+        "Mining"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "acg-010",
+      "q": "Where do you donate bugs, fish, and fossils?",
+      "choices": [
+        "The island museum",
+        "The mall",
+        "The stadium",
+        "The airport"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "acg-011",
+      "q": "What is the name of the island getaway game?",
+      "choices": [
+        "New Leaf",
+        "City Folk",
+        "New Horizons",
+        "Wild World"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "acg-012",
+      "q": "What is the name of the town game?",
+      "choices": [
+        "New Horizons only",
+        "Wild World only",
+        "Pocket Camp only",
+        "New Leaf / City Folk"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "acg-013",
+      "q": "What is the name of the mobile game?",
+      "choices": [
+        "Pocket Camp",
+        "New Horizons",
+        "New Leaf",
+        "City Folk"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "acg-014",
+      "q": "What is the name of the neighbor animals?",
+      "choices": [
+        "Visitors",
+        "Villagers",
+        "Tourists",
+        "Guests"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "acg-015",
+      "q": "What is the name of the home decorating?",
+      "choices": [
+        "Cooking only",
+        "Farming only",
+        "Interior decorating",
+        "Mining only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "acg-016",
+      "q": "What is the name of the turnip stock market?",
+      "choices": [
+        "Bell Market",
+        "Nook Market",
+        "Able Market",
+        "Stalk Market"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "acg-017",
+      "q": "What is the name of the clothing shop?",
+      "choices": [
+        "Able Sisters",
+        "Nook's Cranny",
+        "The Roost",
+        "Museum Shop"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "acg-018",
+      "q": "What is the name of the coffee shop?",
+      "choices": [
+        "Nook's Cranny",
+        "The Roost",
+        "Able Sisters",
+        "Museum"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "acg-019",
+      "q": "What is the name of the crafting system?",
+      "choices": [
+        "Cooking recipes",
+        "Farming recipes",
+        "DIY recipes",
+        "Mining recipes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "acg-020",
+      "q": "What is the name of the island designer tool?",
+      "choices": [
+        "Town Designer",
+        "Home Designer",
+        "Garden Designer",
+        "Island Designer"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "acg-021",
+      "q": "What is the name of the balloon presents?",
+      "choices": [
+        "Balloons",
+        "Kites",
+        "Bubbles",
+        "Clouds"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "acg-022",
+      "q": "What is the name of the special event guests?",
+      "choices": [
+        "Aliens",
+        "Seasonal visitors",
+        "Pirates",
+        "Knights"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "acg-023",
+      "q": "What is the name of the museum's art wing?",
+      "choices": [
+        "Sports wing",
+        "Music wing",
+        "Art gallery",
+        "Food wing"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "acg-024",
+      "q": "What is the name of the island's fruit?",
+      "choices": [
+        "Native grain",
+        "Native vegetable",
+        "Native flower",
+        "Native fruit"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "acg-025",
+      "q": "What is the name of the game's tone?",
+      "choices": [
+        "Cozy and creative",
+        "Horror",
+        "War",
+        "Sports"
+      ],
+      "correct": 0
+    }
+  ]
+}
