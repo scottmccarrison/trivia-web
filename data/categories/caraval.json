@@ -15,12 +15,12 @@
     },
     {
       "id": "cvl-002",
-      "q": "What name does the sisters' mother, Paloma, use in the criminal underworld?",
+      "q": "What is the name of Scarlett and Tella's mother, who left when they were young?",
       "choices": [
-        "Paradise the Lost",
-        "The Angel of Trisda",
-        "Lady Luck",
-        "The Shadow Bride"
+        "Paloma",
+        "Portia",
+        "Priscilla",
+        "Pandora"
       ],
       "correct": 0
     },
@@ -81,14 +81,14 @@
     },
     {
       "id": "cvl-008",
-      "q": "For how many years has Scarlett been writing letters to Legend?",
+      "q": "What has Scarlett been sending Legend for years, hoping to be invited to the game?",
       "choices": [
-        "Three years",
-        "Seven years",
-        "Five years",
-        "Ten years"
+        "Letters",
+        "Silver coins",
+        "Painted portraits",
+        "Pressed flowers"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "cvl-009",

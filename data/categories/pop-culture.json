@@ -15,14 +15,14 @@
     },
     {
       "id": "pop-002",
-      "q": "Computer manufacturer Compaq was acquired in 2002 for about $25 billion by which company?",
+      "q": "Which video game company created Mario and The Legend of Zelda?",
       "choices": [
-        "Toshiba",
-        "Hewlett-Packard",
-        "Asus",
-        "Dell"
+        "Nintendo",
+        "Sega",
+        "Sony",
+        "Microsoft"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "pop-003",
@@ -48,25 +48,25 @@
     },
     {
       "id": "pop-005",
-      "q": "Mexican beer Corona is what type of beer?",
+      "q": "Which soft drink brand is famous for holiday ads with polar bears?",
       "choices": [
-        "India pale ale",
-        "Pilsner",
-        "Baltic porter",
-        "Pale lager"
+        "Coca-Cola",
+        "Pepsi",
+        "Sprite",
+        "Fanta"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "pop-006",
-      "q": "Who founded the Church of the Flying Spaghetti Monster, the basis of Pastafarianism?",
+      "q": "Which web browser is developed by the Mozilla Foundation?",
       "choices": [
-        "Bill Nye",
-        "Penn Jillette",
-        "Neil deGrasse Tyson",
-        "Bobby Henderson"
+        "Firefox",
+        "Safari",
+        "Chrome",
+        "Edge"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "pop-007",
@@ -202,14 +202,14 @@
     },
     {
       "id": "pop-019",
-      "q": "What alcoholic drink is mainly made from juniper berries?",
+      "q": "What popular summer drink is made from lemons, water, and sugar?",
       "choices": [
-        "Vodka",
-        "Rum",
-        "Tequila",
-        "Gin"
+        "Lemonade",
+        "Root beer",
+        "Hot cocoa",
+        "Espresso"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "pop-020",
@@ -279,14 +279,14 @@
     },
     {
       "id": "pop-026",
-      "q": "Scotch whisky and Drambuie make up which cocktail?",
+      "q": "Which board game has players answer trivia questions from six categories?",
       "choices": [
-        "Screwdriver",
-        "Sex on the Beach",
-        "Manhattan",
-        "Rusty Nail"
+        "Trivial Pursuit",
+        "Operation",
+        "Battleship",
+        "Sorry!"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "pop-027",
@@ -444,7 +444,7 @@
     },
     {
       "id": "pop-041",
-      "q": "Which city is home to Aoyama Gakuin University, a private Christian university founded in 1874?",
+      "q": "In which Japanese city would you find Shibuya Crossing and the Senso-ji temple?",
       "choices": [
         "Kyoto",
         "Osaka",
@@ -480,7 +480,7 @@
       "q": "Which TV panel game has opposing teams decide whether a guest's story is true or a lie?",
       "choices": [
         "Would I Lie to You?",
-        "QI",
+        "Mock the Week",
         "Have I Got News for You",
         "8 Out of 10 Cats"
       ],
@@ -488,14 +488,14 @@
     },
     {
       "id": "pop-045",
-      "q": "Which director made the original 1974 film The Texas Chain Saw Massacre?",
+      "q": "Who directed the first Toy Story movie?",
       "choices": [
-        "Wes Craven",
-        "George A. Romero",
-        "John Carpenter",
-        "Tobe Hooper"
+        "John Lasseter",
+        "Brad Bird",
+        "Pete Docter",
+        "Andrew Stanton"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "pop-046",

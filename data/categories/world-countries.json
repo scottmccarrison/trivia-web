@@ -224,12 +224,12 @@
     },
     {
       "id": "wct-021",
-      "q": "Which country is Mexico City the capital of?",
+      "q": "What is the capital of Mexico?",
       "choices": [
-        "Mexico",
-        "Belarus",
-        "United Arab Emirates",
-        "Azerbaijan"
+        "Mexico City",
+        "Guadalajara",
+        "Monterrey",
+        "Tijuana"
       ],
       "correct": 0
     },
@@ -547,7 +547,7 @@
       "choices": [
         "England",
         "Wales",
-        "North Ireland",
+        "Northern Ireland",
         "Scotland"
       ],
       "correct": 1

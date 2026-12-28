@@ -4,7 +4,7 @@
   "questions": [
     {
       "id": "ger-001",
-      "q": "Who is the mouse journalist who narrates the Geronimo Stilton books?",
+      "q": "What is the name of the mouse journalist who narrates the book series set in New Mouse City?",
       "choices": [
         "Geronimo Stilton",
         "Thea Stilton",
@@ -180,14 +180,14 @@
     },
     {
       "id": "ger-017",
-      "q": "Which food does Geronimo Stilton famously dislike?",
+      "q": "Who is Geronimo Stilton's love interest in the books?",
       "choices": [
-        "Cheese",
-        "Chocolate",
-        "Bananas",
-        "Pizza"
+        "Petunia Pretty Paws",
+        "Sally Ratmousen",
+        "Creepella von Cacklefur",
+        "Aunt Sweetfur"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "ger-018",

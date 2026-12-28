@@ -127,12 +127,12 @@
       "id": "gkn-012",
       "q": "Which language has the most native speakers in the world?",
       "choices": [
-        "Hindi",
-        "Mandarin Chinese",
         "English",
-        "Spanish"
+        "Spanish",
+        "Mandarin",
+        "Hindi"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "gkn-013",

@@ -103,14 +103,14 @@
     },
     {
       "id": "spg-010",
-      "q": "What do SpongeBob and Patrick love to catch in Jellyfish Fields?",
+      "q": "What sea creature do SpongeBob and Patrick love to catch with nets?",
       "choices": [
-        "Crabs",
         "Jellyfish",
-        "Scallops",
-        "Sea worms"
+        "Starfish",
+        "Sea urchins",
+        "Crabs"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "spg-011",

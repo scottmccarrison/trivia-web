@@ -543,14 +543,14 @@
     },
     {
       "id": "dsn-050",
-      "q": "In Aladdin, who is the thief who becomes a prince?",
+      "q": "Which Disney hero starts the story as a street thief in Agrabah?",
       "choices": [
-        "Jafar",
         "Aladdin",
-        "Iago",
-        "Abu"
+        "Hercules",
+        "Tarzan",
+        "Simba"
       ],
-      "correct": 1
+      "correct": 0
     }
   ]
 }

@@ -15,14 +15,14 @@
     },
     {
       "id": "ghb-002",
-      "q": "What is the giant friendly forest spirit in My Neighbor Totoro?",
+      "q": "What is the enormous, gentle forest spirit that Satsuki and Mei meet?",
       "choices": [
-        "Haku",
         "Totoro",
-        "Calcifer",
+        "Catbus",
+        "Kodama",
         "No-Face"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "ghb-003",
@@ -312,14 +312,14 @@
     },
     {
       "id": "ghb-029",
-      "q": "What is the name of the princess in Nausicaä of the Valley of the Wind?",
+      "q": "Who is the brave young woman who tries to stop a war in the Valley of the Wind?",
       "choices": [
-        "San",
-        "Chihiro",
         "Nausicaä",
+        "San",
+        "Sheeta",
         "Kiki"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "ghb-030",
@@ -400,14 +400,14 @@
     },
     {
       "id": "ghb-037",
-      "q": "What is the name of the goldfish princess who longs to become human in Ponyo?",
+      "q": "Which goldfish princess longs to leave the ocean and become human?",
       "choices": [
-        "Kiki",
+        "Ponyo",
+        "Satsuki",
         "Chihiro",
-        "San",
-        "Ponyo"
+        "Kiki"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "ghb-038",

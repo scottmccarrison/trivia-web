@@ -204,10 +204,10 @@
       "id": "asoue-019",
       "q": "What creature killed Aunt Josephine's husband at Lake Lachrymose?",
       "choices": [
-        "The vipers",
-        "The eels",
+        "The Vicious Vipers",
+        "The Electric Eels",
         "The Lachrymose Leeches",
-        "The giant crabs"
+        "The Giant Hermit Crabs"
       ],
       "correct": 2
     },
@@ -281,10 +281,10 @@
       "id": "asoue-026",
       "q": "What is the name of the school in The Austere Academy?",
       "choices": [
-        "Sunny Prep",
+        "Sunnydale Preparatory School",
         "Prufrock Preparatory School",
-        "Baudelaire Academy",
-        "Olaf Academy"
+        "Baudelaire Preparatory Academy",
+        "Count Olaf Preparatory School"
       ],
       "correct": 1
     },
@@ -418,7 +418,7 @@
         "The Vile Village Pageant",
         "The Austere Play"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "asoue-039",
