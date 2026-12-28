@@ -4,155 +4,155 @@
   "questions": [
     {
       "id": "dd-001",
-      "q": "Who writes Dork Diaries?",
+      "q": "Who wrote the Dork Diaries series?",
       "choices": [
-        "Rachel Ren\u00e9e Russell",
+        "Rachel Renée Russell",
         "Jeff Kinney",
         "Dav Pilkey",
-        "Dr. Seuss"
+        "Rick Riordan"
       ],
       "correct": 0
     },
     {
       "id": "dd-002",
-      "q": "What format are the books?",
+      "q": "How are the Dork Diaries stories presented?",
       "choices": [
-        "Poetry only",
-        "Maps only",
-        "Recipes",
-        "Diary with doodles"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "dd-003",
-      "q": "Who is the main diary writer?",
-      "choices": [
-        "Zoey",
-        "Brandon",
-        "Nikki Maxwell",
-        "Chloe"
+        "As front-page newspaper articles",
+        "As threads of text messages",
+        "As Nikki's illustrated diary entries",
+        "As captions in a photo album"
       ],
       "correct": 2
     },
     {
-      "id": "dd-004",
-      "q": "Who are Nikki's best friends?",
+      "id": "dd-003",
+      "q": "Who keeps the diary that narrates the series?",
       "choices": [
-        "Chloe and Zoey",
-        "Only Brandon",
-        "Only teachers",
-        "Only pets"
+        "Zoey Franklin",
+        "Nikki Maxwell",
+        "Brianna Maxwell",
+        "Chloe Garcia"
       ],
-      "correct": 0
+      "correct": 1
+    },
+    {
+      "id": "dd-004",
+      "q": "Who are Nikki's two best friends at school?",
+      "choices": [
+        "MacKenzie and Jessica",
+        "Brianna and Amanda",
+        "Chloe and Zoey",
+        "Brandon and Jessica"
+      ],
+      "correct": 2
     },
     {
       "id": "dd-005",
-      "q": "Who is Brandon?",
+      "q": "How is Brandon Roberts described in the series?",
       "choices": [
-        "A coach",
-        "A pilot",
-        "A judge",
-        "A crush / friend energy in school"
+        "The strict assistant principal",
+        "Nikki's crush, who photographs for the school paper",
+        "MacKenzie's older cousin",
+        "The school's new football coach"
       ],
       "correct": 1
     },
     {
       "id": "dd-006",
-      "q": "What is one of Nikki's talents?",
+      "q": "What is Nikki's greatest talent?",
       "choices": [
-        "Flying",
-        "Boxing",
-        "Art / doodling",
-        "Farming"
+        "Baking elaborate cakes",
+        "Training show dogs",
+        "Drawing and doodling",
+        "Playing tournament chess"
       ],
       "correct": 2
     },
     {
       "id": "dd-007",
-      "q": "What is the book design like?",
+      "q": "The Dork Diaries books are designed to look like what?",
       "choices": [
-        "A cookbook",
-        "Looks like a personal journal",
-        "A textbook",
-        "A map"
+        "A glossy fashion magazine",
+        "A science textbook",
+        "A superhero comic annual",
+        "A handwritten diary full of doodles"
       ],
       "correct": 3
     },
     {
       "id": "dd-008",
-      "q": "What is the main character's name?",
+      "q": "How old is Nikki when the first book begins?",
       "choices": [
-        "Nikki Maxwell",
-        "Nikki James",
-        "Nikki Russell",
-        "Nikki Maxwell is the star"
+        "14",
+        "6",
+        "11",
+        "17"
       ],
       "correct": 0
     },
     {
       "id": "dd-009",
-      "q": "What is Nikki's big social worry?",
+      "q": "Why can Nikki afford the private Westchester Country Day school?",
       "choices": [
-        "Homework only",
-        "Sports",
-        "Cooking",
-        "Fitting in at school / being a dork"
+        "Her mother is the principal there",
+        "Her family won a lottery jackpot",
+        "She won a national art prize",
+        "She attends on a scholarship tied to her dad's job"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "dd-010",
-      "q": "What is the name of the boy Nikki has a crush on?",
+      "q": "What is the full name of the boy Nikki has a crush on?",
       "choices": [
-        "Blake",
-        "Brett",
+        "Blake Roberts",
+        "Brett Roberts",
         "Brandon Roberts",
-        "Bryan"
+        "Bryan Roberts"
       ],
       "correct": 2
     },
     {
       "id": "dd-011",
-      "q": "What is Nikki's talent?",
+      "q": "In the first book, Nikki and MacKenzie become rivals over which school-wide competition?",
       "choices": [
-        "Chess",
-        "Art / drawing",
-        "Basketball",
-        "Cooking"
+        "A spelling bee",
+        "An art competition",
+        "A talent show",
+        "A student-council election"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "dd-012",
-      "q": "What is the name of Nikki's rival?",
+      "q": "Who is Nikki's rival, the queen bee of the CCPs?",
       "choices": [
         "MacKenzie Hollister",
-        "Mackenzie",
-        "Melanie",
-        "Madison"
+        "Amanda Hollister",
+        "Jessica Hunter",
+        "Melanie Hollister"
       ],
       "correct": 0
     },
     {
       "id": "dd-013",
-      "q": "What is the name of the school?",
+      "q": "What is the name of Nikki's private school?",
       "choices": [
-        "WCD Middle",
-        "Dork Academy",
-        "Maxwell Middle",
-        "Westchester Country Day"
+        "Westfield Country Day",
+        "Westchester Country Day",
+        "Westchester High School",
+        "Westbrook Country Day"
       ],
       "correct": 1
     },
     {
       "id": "dd-014",
-      "q": "What does Nikki's dad do?",
+      "q": "What does Nikki's dad, Mr. Maxwell, do for a living?",
       "choices": [
-        "Doctor",
-        "Teacher",
-        "Pest control / owns a bug business",
-        "Baker"
+        "He's an airline pilot",
+        "He's the school principal",
+        "He's a bug exterminator",
+        "He's a television chef"
       ],
       "correct": 2
     },
@@ -160,265 +160,265 @@
       "id": "dd-015",
       "q": "What is the name of Nikki's little sister?",
       "choices": [
-        "Brianna",
         "Brooke",
         "Bella",
+        "Brianna",
         "Brittany"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "dd-016",
-      "q": "What is the name of the diary brand style?",
+      "q": "What nickname does the popular clique at WCD go by?",
       "choices": [
-        "Diary of a Wimpy Kid",
-        "Notebook Girls",
-        "Doodle Diaries",
-        "Dork Diaries"
+        "The VIPs",
+        "The BFFs",
+        "The A-Team",
+        "The CCPs"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "dd-017",
-      "q": "What is the name of the book cover style?",
+      "q": "What sits on top of Mr. Maxwell's work van?",
       "choices": [
-        "Newspaper",
-        "Comic strip",
-        "Pink / doodles / diary look",
-        "Plain black"
+        "A giant plastic hamburger",
+        "A giant plastic cockroach",
+        "A flashing neon arrow",
+        "An ice-cream music speaker"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "dd-018",
-      "q": "What is the name of the mean girl style?",
+      "q": "How is MacKenzie Hollister described in the books?",
       "choices": [
-        "She is a teacher",
-        "MacKenzie is rich and mean",
-        "She is kind",
-        "She is shy"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "dd-019",
-      "q": "What is the name of Nikki's first big event often?",
-      "choices": [
-        "School dances / contests / social events",
-        "Space missions",
-        "Sports championships",
-        "Cooking shows"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "dd-020",
-      "q": "What is the name of the band / music energy?",
-      "choices": [
-        "A football team",
-        "A cooking club",
-        "A chess club",
-        "Nikki's friends and music vibes"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "dd-021",
-      "q": "What is the name of the art show / contest energy?",
-      "choices": [
-        "Science fairs only",
-        "Debate",
-        "Art contests and creative projects",
-        "Sports tryouts"
+        "A shy, bookish new student",
+        "The kindly school librarian",
+        "The school's rich, popular queen bee",
+        "Nikki's loyal best friend"
       ],
       "correct": 2
     },
     {
-      "id": "dd-022",
-      "q": "What is the name of the diary's secret worry style?",
+      "id": "dd-019",
+      "q": "What nickname does Brianna give herself?",
       "choices": [
-        "Time travel",
-        "Awkward school moments",
-        "Space monsters",
-        "Pirates"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "dd-023",
-      "q": "What is the name of the series format readers love?",
-      "choices": [
-        "Funny diary + drawings",
-        "Long essays",
-        "Poems",
-        "Interviews"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "dd-024",
-      "q": "What is the name of Brandon's personality?",
-      "choices": [
-        "Mean",
-        "Lazy",
-        "Strict",
-        "Kind and cute / artistic too"
+        "Queen Brianna",
+        "Madame Bri-Bri",
+        "Captain Cookie",
+        "Princess Penelope"
       ],
       "correct": 1
     },
     {
-      "id": "dd-025",
-      "q": "What is the name of the school mean girl group?",
+      "id": "dd-020",
+      "q": "What is Brandon's job on the school newspaper?",
       "choices": [
-        "The Book Club",
-        "The Cooking Club",
-        "The CCPs / MacKenzie crew",
-        "The Art Club"
+        "Editor in chief",
+        "Sports columnist",
+        "Photographer",
+        "Horoscope writer"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dd-021",
+      "q": "Which official Dork Diaries activity book is presented as 'book 3½'?",
+      "choices": [
+        "OMG! All About Me Diary!",
+        "How to Dork Your Diary",
+        "Dear Dork Diary",
+        "The Dork Diaries Handbook"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dd-022",
+      "q": "What is the name of Brianna's hand puppet?",
+      "choices": [
+        "Miss Penelope",
+        "Madame Bri-Bri",
+        "Amanda",
+        "Jessica"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dd-023",
+      "q": "Which Dork Diaries book takes Nikki to Paris?",
+      "choices": [
+        "Tales from a Not-So-Fabulous Life",
+        "Tales from a Not-So-Posh Paris Adventure",
+        "Tales from a Not-So-Happy Birthday",
+        "Tales from a Not-So-Glam TV Star"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dd-024",
+      "q": "Which Dork Diaries book has an ice-skating storyline?",
+      "choices": [
+        "Tales from a Not-So-Graceful Ice Princess",
+        "Tales from a Not-So-Talented Pop Star",
+        "Tales from a Not-So-Perfect Pet Sitter",
+        "Tales from a Not-So-Dorky Drama Queen"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dd-025",
+      "q": "What is the first name of MacKenzie's best friend and fellow CCP?",
+      "choices": [
+        "Amanda",
+        "Chloe",
+        "Jessica",
+        "Brianna"
       ],
       "correct": 2
     },
     {
       "id": "dd-026",
-      "q": "What is the name of the family minivan / car energy?",
+      "q": "What is the name of the giant plastic cockroach on the Maxwell family van?",
       "choices": [
-        "A train",
-        "The family car / dad's work van",
-        "A limo",
-        "A bike"
+        "Buddy",
+        "Sparky",
+        "Nibbles",
+        "Max"
       ],
       "correct": 3
     },
     {
       "id": "dd-027",
-      "q": "What is the name of the book series for middle schoolers?",
+      "q": "Dork Diaries is often described as a girl-focused answer to which other diary-format series?",
       "choices": [
-        "Dork Diaries",
-        "Harry Potter",
-        "Percy Jackson",
-        "Goosebumps"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "dd-028",
-      "q": "What is the name of the author's daughter who helps?",
-      "choices": [
-        "Nope",
-        "Only sons",
-        "Her sister",
-        "Rachel's daughters / Nikki named after family energy"
+        "Big Nate",
+        "Diary of a Wimpy Kid",
+        "Goosebumps",
+        "Percy Jackson"
       ],
       "correct": 1
     },
     {
-      "id": "dd-029",
-      "q": "What is the name of the diary date / entry style?",
+      "id": "dd-028",
+      "q": "Who illustrates the Dork Diaries books alongside the author?",
       "choices": [
-        "Only letters",
-        "Only emails",
-        "Dated diary entries",
-        "No dates"
+        "Her daughter Nikki Russell",
+        "Her sister Erin Russell",
+        "Her mother Renée Russell",
+        "Her niece Chloe Russell"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dd-029",
+      "q": "In what year was the first Dork Diaries book published?",
+      "choices": [
+        "2006",
+        "2009",
+        "2012",
+        "2015"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dd-030",
+      "q": "Which major award did Tales from a Not-So-Happily Ever After win in 2014?",
+      "choices": [
+        "A Newbery Medal",
+        "A Caldecott Medal",
+        "An NAACP Image Award",
+        "A Booker Prize"
       ],
       "correct": 2
     },
     {
-      "id": "dd-030",
-      "q": "What is the name of the fashion / style interest?",
+      "id": "dd-031",
+      "q": "In which book does Brandon join Nikki's band as its drummer?",
       "choices": [
-        "Armor",
-        "Nikki likes art and style",
-        "Sports uniforms",
-        "Lab coats"
+        "Tales from a Not-So-Happy Heartbreaker",
+        "Tales from a Not-So-Glam TV Star",
+        "Tales from a Not-So-Dorky Drama Queen",
+        "Tales from a Not-So-Talented Pop Star"
       ],
       "correct": 3
     },
     {
-      "id": "dd-031",
-      "q": "What is the name of the crush storyline style?",
+      "id": "dd-032",
+      "q": "What is the fifth Dork Diaries book titled?",
       "choices": [
-        "Awkward crush moments",
-        "Space romance",
-        "War stories",
-        "Cooking love"
+        "Tales from a Not-So-Smart Miss Know-It-All",
+        "Tales from a Not-So-Friendly Frenemy",
+        "Tales from a Not-So-Secret Crush Catastrophe",
+        "Tales from a Not-So-Best Friend Forever"
       ],
       "correct": 0
     },
     {
-      "id": "dd-032",
-      "q": "What is the name of the father's job jokes?",
-      "choices": [
-        "Astronaut jokes",
-        "Pilot jokes",
-        "Chef jokes",
-        "Pest control embarrassments"
-      ],
-      "correct": 1
-    },
-    {
       "id": "dd-033",
-      "q": "What is the name of the pet / animal energy?",
+      "q": "Whose bratty antics take center stage in the 2024 book Tales from a Not-So-Bratty Little Sister?",
       "choices": [
-        "A horse",
-        "A tiger",
-        "Family pets / little sister",
-        "A dragon"
+        "Amanda's",
+        "Zoey's",
+        "Brianna's",
+        "Chloe's"
       ],
       "correct": 2
     },
     {
       "id": "dd-034",
-      "q": "What is the name of the school newspaper / blog energy?",
+      "q": "What spin-off series did Rachel Renée Russell write starring Max Crumbly?",
       "choices": [
-        "Dino news",
-        "School media and gossip",
-        "Space radio",
-        "Pirate news"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "dd-035",
-      "q": "What is the name of the series' humor style?",
-      "choices": [
-        "Relatable school diary humor",
-        "Horror",
-        "War",
-        "Lecture"
+        "The Misadventures of Max Crumbly",
+        "The Secret Diary of MacKenzie",
+        "The Dork Diaries After School",
+        "Brianna's Book of Big Trouble"
       ],
       "correct": 0
     },
     {
-      "id": "dd-036",
-      "q": "What is the name of the book #1?",
+      "id": "dd-035",
+      "q": "Where do Nikki, Chloe, and Zoey work together at school?",
       "choices": [
-        "Dork Diaries 1",
-        "Maxwell Diaries",
-        "Not So Dork",
-        "Tales from a Not-So-Fabulous Life"
+        "The school bakery",
+        "The school radio station",
+        "The school library",
+        "The school gym office"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dd-036",
+      "q": "What is the full title of the first Dork Diaries book?",
+      "choices": [
+        "Tales from a Not-So-Popular Party Girl",
+        "Tales from a Not-So-Fabulous Life",
+        "Tales from a Not-So-Talented Pop Star",
+        "Tales from a Not-So-Graceful Ice Princess"
       ],
       "correct": 1
     },
     {
       "id": "dd-037",
-      "q": "What is the name of the diary she actually writes in?",
+      "q": "How does Nikki label her diary entries?",
       "choices": [
-        "A blog only",
-        "A letter",
-        "Nikki's diary",
-        "Her phone only"
+        "With Roman numerals for each month",
+        "With countdown numbers to summer",
+        "With no dates or labels at all",
+        "With days and dates, like 'Tuesday, September 3'"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "dd-038",
-      "q": "What is the name of the sibling who is little and funny?",
+      "q": "Who is Brianna's best friend, who is also MacKenzie's little sister?",
       "choices": [
-        "Chloe",
-        "Brianna",
-        "Brandon",
-        "MacKenzie"
+        "Amanda Hollister",
+        "Jessica Hunter",
+        "Chloe Garcia",
+        "Zoey Franklin"
       ],
-      "correct": 3
+      "correct": 0
     }
   ]
 }

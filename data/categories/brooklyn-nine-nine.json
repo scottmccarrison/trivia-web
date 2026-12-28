@@ -4,22 +4,22 @@
   "questions": [
     {
       "id": "b99-001",
-      "q": "Where does the show take place?",
+      "q": "In Brooklyn Nine-Nine, which NYPD precinct does the show center on?",
       "choices": [
-        "A Brooklyn police precinct",
-        "A hospital",
-        "A school",
-        "A farm"
+        "The 99th Precinct",
+        "The 12th Precinct",
+        "The 1st Precinct",
+        "The 84th Precinct"
       ],
       "correct": 0
     },
     {
       "id": "b99-002",
-      "q": "Who is the talented detective captain?",
+      "q": "Who is the stern new captain who takes command of the 99th Precinct in the pilot episode?",
       "choices": [
         "Charles Boyle",
-        "Jake Peralta",
-        "Captain Raymond Holt",
+        "Madeline Wuntch",
+        "Raymond Holt",
         "Terry Jeffords"
       ],
       "correct": 2
@@ -37,14 +37,14 @@
     },
     {
       "id": "b99-004",
-      "q": "What kind of detective is Jake?",
+      "q": "How is Detective Jake Peralta usually described on the show?",
       "choices": [
-        "Mean",
-        "Lazy robot",
-        "Silent",
-        "Funny and clever"
+        "Strict and by-the-book",
+        "Calm and soft-spoken",
+        "Funny and clever",
+        "Shy and quiet"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "b99-005",
@@ -59,12 +59,12 @@
     },
     {
       "id": "b99-006",
-      "q": "Who is the sergeant and strong dad figure of the squad?",
+      "q": "Who is the sergeant who commands the detectives of the 99th Precinct?",
       "choices": [
-        "Pimento",
-        "Terry Jeffords",
         "Rosa Diaz",
-        "Captain Holt"
+        "Charles Boyle",
+        "Norm Scully",
+        "Terry Jeffords"
       ],
       "correct": 3
     },
@@ -92,69 +92,69 @@
     },
     {
       "id": "b99-009",
-      "q": "What is Charles Boyle's role in the squad?",
+      "q": "Which actor plays Jake Peralta in Brooklyn Nine-Nine?",
       "choices": [
-        "Mayor",
-        "Captain",
-        "Detective and Jake's best friend",
-        "Sergeant"
+        "Adam Samberg",
+        "Andy Samberg",
+        "Will Forte",
+        "Billy Eichner"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "b99-010",
-      "q": "What is Jake and Amy's relationship arc?",
+      "q": "In which season do Jake and Amy get married?",
       "choices": [
-        "They are rivals only",
-        "They never date",
-        "They fall in love and get married",
-        "They are siblings"
+        "Season 4",
+        "Season 5",
+        "Season 6",
+        "Season 7"
       ],
       "correct": 2
     },
     {
       "id": "b99-011",
-      "q": "What is the precinct's name often?",
+      "q": "What is the name of the bar the squad often visits in Brooklyn Nine-Nine?",
       "choices": [
-        "99th precinct",
-        "1st precinct",
-        "12th",
-        "100th"
+        "The Brass Lantern",
+        "Shaw's Bar",
+        "The Blue Bottle",
+        "Holt & Co."
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "b99-012",
-      "q": "Who is Kevin on Brooklyn Nine-Nine?",
+      "q": "Who is Kevin Cozner on Brooklyn Nine-Nine?",
       "choices": [
-        "A criminal",
-        "A detective",
-        "The captain",
-        "Captain Holt's husband"
+        "A detective in the 99th",
+        "Captain Holt's husband",
+        "The police commissioner",
+        "Gina's boyfriend"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "b99-013",
-      "q": "What kind of show is Brooklyn Nine-Nine?",
+      "q": "What genre is Brooklyn Nine-Nine?",
       "choices": [
-        "Documentary",
-        "Sitcom / workplace comedy",
-        "War drama",
-        "Cooking show"
+        "Police procedural drama",
+        "Workplace sitcom",
+        "Legal thriller",
+        "Sketch comedy show"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "b99-014",
-      "q": "What does Jake love as a hobby?",
+      "q": "Which actor plays Captain Raymond Holt?",
       "choices": [
-        "Fishing only",
-        "Golf only",
-        "Cooking",
-        "Die Hard and silly hobbies"
+        "Wendell Pierce",
+        "Andre Braugher",
+        "Isiah Whitlock Jr.",
+        "Joe Morton"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "b99-015",
@@ -213,14 +213,14 @@
     },
     {
       "id": "b99-020",
-      "q": "Who is the smart, rule-following detective Jake loves?",
+      "q": "What is the name of Gina Linetti's mother, who appears in four episodes of the show?",
       "choices": [
-        "Scully",
-        "Amy Santiago",
-        "Rosa Diaz",
-        "Gina"
+        "Darlene Linetti",
+        "Sandra Linetti",
+        "Karen Linetti",
+        "Marlene Linetti"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "b99-021",

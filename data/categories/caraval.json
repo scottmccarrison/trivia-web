@@ -6,276 +6,276 @@
       "id": "cvl-001",
       "q": "Who wrote the Caraval series?",
       "choices": [
+        "Leigh Bardugo",
         "Stephanie Garber",
-        "Rick Riordan",
-        "Suzanne Collins",
-        "Erin Hunter"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "cvl-002",
-      "q": "What is the name of the magical game/competition in the series?",
-      "choices": [
-        "The Hunger Games",
-        "Caraval",
-        "The Reaping",
-        "The Carnival of Masks"
+        "Holly Black",
+        "Cassandra Clare"
       ],
       "correct": 1
     },
     {
-      "id": "cvl-003",
-      "q": "Who are the sisters at the heart of the story?",
+      "id": "cvl-002",
+      "q": "What name does the sisters' mother, Paloma, use in the criminal underworld?",
       "choices": [
-        "Katniss and Prim",
-        "Hazel and Annabeth",
-        "Scarlett and Tella",
-        "Elsa and Anna"
+        "Paradise the Lost",
+        "The Angel of Trisda",
+        "Lady Luck",
+        "The Shadow Bride"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cvl-003",
+      "q": "Who are the sisters at the center of the Caraval series?",
+      "choices": [
+        "Scarlett and Rosalind Dragna",
+        "Donatella and Paloma Dragna",
+        "Scarlett and Donatella Dragna",
+        "Annalise and Paloma Dragna"
       ],
       "correct": 2
     },
     {
       "id": "cvl-004",
-      "q": "What role does Legend play?",
+      "q": "Who is Legend?",
       "choices": [
-        "A librarian",
-        "A baker",
-        "A sailor",
-        "The master of Caraval"
+        "The governor who rules over Trisda",
+        "A sailor who smuggles the sisters",
+        "The historian who records the game",
+        "The master who creates and runs Caraval"
       ],
       "correct": 3
     },
     {
       "id": "cvl-005",
-      "q": "What is one rule contestants hear about Caraval?",
+      "q": "What are players warned about again and again at Caraval?",
       "choices": [
-        "It is only a game / not everything is real",
-        "Always bring a map",
-        "Never speak",
-        "Sleep outside"
+        "It is only a game, but its magic can harm you",
+        "It is a dream that fades at sunrise",
+        "It is a contest funded by the Empire",
+        "It is open only to invited nobles"
       ],
       "correct": 0
     },
     {
       "id": "cvl-006",
-      "q": "Where does Caraval often begin for the sisters?",
+      "q": "Where do Scarlett and Tella live at the start of the first book?",
       "choices": [
-        "A high school",
-        "A mysterious island / invitation setting",
-        "A farm",
-        "A space station"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "cvl-007",
-      "q": "What skill does Scarlett care about at the start?",
-      "choices": [
-        "Sword fighting",
-        "Football",
-        "Letters / dressmaking and a quiet life",
-        "Race cars"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "cvl-008",
-      "q": "What do players often search for during the game?",
-      "choices": [
-        "Gold coins only",
-        "Lost animals",
-        "Homework",
-        "Clues in a magical performance world"
+        "Valenda, capital of the Meridian Empire",
+        "Isla de los Sueños, Legend's private island",
+        "The Cathedral City of Elantine",
+        "Trisda, one of the Conquered Isles"
       ],
       "correct": 3
     },
     {
-      "id": "cvl-009",
-      "q": "What color is strongly tied to the game's aesthetic?",
+      "id": "cvl-007",
+      "q": "Who do the sisters live with on Trisda?",
       "choices": [
-        "Rich red / carnival colors",
-        "Neon green only",
-        "Gray only",
-        "Brown only"
+        "Their grandmother, Nana Annalise",
+        "Their father, Governor Marcello Dragna",
+        "Their mother, Paloma",
+        "Their uncle, the count's steward"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cvl-008",
+      "q": "For how many years has Scarlett been writing letters to Legend?",
+      "choices": [
+        "Three years",
+        "Seven years",
+        "Five years",
+        "Ten years"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cvl-009",
+      "q": "What does Legend send Scarlett after years of unanswered letters?",
+      "choices": [
+        "A silver coin and a warning",
+        "A map of the Conquered Isles",
+        "Three invitations to Caraval",
+        "A letter of introduction to her fiancé"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cvl-010",
+      "q": "Where is Caraval held in the first novel?",
+      "choices": [
+        "In the capital city of Valenda",
+        "On board a wandering ship",
+        "In the palace of the Elantine empress",
+        "On Isla de los Sueños, Legend's island"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cvl-011",
+      "q": "How do players seal their entry into the game?",
+      "choices": [
+        "By signing a contract in blood",
+        "By paying a fee in silver",
+        "By telling the innkeeper a secret",
+        "By handing over a keepsake"
       ],
       "correct": 0
     },
     {
-      "id": "cvl-010",
-      "q": "What theme is central besides the game?",
+      "id": "cvl-012",
+      "q": "How many nights does the Caraval game last?",
       "choices": [
-        "Space travel",
-        "Family (the sisters) and choice",
-        "Detective police work",
-        "Cooking shows"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "cvl-011",
-      "q": "What kind of story is Caraval?",
-      "choices": [
-        "History textbook",
-        "Cooking memoir",
-        "Fantasy adventure",
-        "Sports biography"
+        "Three nights",
+        "Seven nights",
+        "Five nights",
+        "One night"
       ],
       "correct": 2
     },
     {
-      "id": "cvl-012",
-      "q": "What do participants receive to join Caraval?",
-      "choices": [
-        "A lottery ticket",
-        "A job form",
-        "A school pass",
-        "An invitation"
-      ],
-      "correct": 3
-    },
-    {
       "id": "cvl-013",
-      "q": "What happens to reality in Caraval?",
+      "q": "What does the winner of Caraval receive?",
       "choices": [
-        "It blurs with illusion",
-        "It freezes",
-        "It vanishes forever",
-        "It turns black and white"
+        "A single wish",
+        "A chest of gold",
+        "A place in the troupe",
+        "A title in the Empire"
       ],
       "correct": 0
     },
     {
       "id": "cvl-014",
-      "q": "Who is a mysterious charming figure connected to the game?",
+      "q": "Who is the sailor who helps the sisters reach Caraval?",
       "choices": [
-        "A simple shopkeeper",
-        "Legend / other masked figures",
-        "A coach",
-        "A mayor"
+        "Dante",
+        "Caspar",
+        "Nicolas",
+        "Julian"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "cvl-015",
-      "q": "What is Tella's role relative to Scarlett?",
+      "q": "What does Scarlett learn about Julian by the end of the first book?",
       "choices": [
-        "Her teacher",
-        "Her grandmother",
-        "Her younger sister",
-        "Her cousin only"
+        "He is the Empire's lost heir",
+        "He is Legend's brother",
+        "He is the count she is engaged to",
+        "He is paid by Governor Dragna"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "cvl-016",
-      "q": "What danger is warned about in the game?",
+      "q": "Which Caraval performer has a black heart tattooed on his forearm?",
       "choices": [
-        "Sunburn",
-        "Missing dinner",
-        "Homework",
-        "Forgetting it is a game / getting hurt by the magic"
+        "Julian",
+        "Dante",
+        "Caspar",
+        "Nigel"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "cvl-017",
-      "q": "What is one thing players try to find as a prize/quest element?",
+      "q": "What is the name of Scarlett's fiancé, the count she has never met?",
       "choices": [
-        "A hidden truth / winning the game's end",
-        "A new car",
-        "A pet",
-        "A cookie"
+        "Count Nathaniel d'Arcy",
+        "Prince Jacks of Hearts",
+        "Governor Marcello Dragna",
+        "Count Nicolas d'Arcy"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "cvl-018",
-      "q": "What genre audience is Caraval most popular with?",
+      "q": "At which inn must players be back before dawn?",
       "choices": [
-        "College textbooks",
-        "Young adult fantasy readers",
-        "Sports fans",
-        "History scholars"
+        "Castillo Maldito",
+        "The Rose Carousel",
+        "La Serpiente de Cristal",
+        "The Clock Shop"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "cvl-019",
-      "q": "What do letters and communication mean to Scarlett early on?",
+      "q": "Who first told the sisters stories of Caraval when they were children?",
       "choices": [
-        "She hates letters",
-        "She only texts",
-        "She writes to someone she cares about finding",
-        "She codes computers"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "cvl-020",
-      "q": "What does the island / setting feel like?",
-      "choices": [
-        "A normal suburb",
-        "An ice cave",
-        "A desert gas station",
-        "A magical carnival city"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "cvl-021",
-      "q": "What must characters question throughout the story?",
-      "choices": [
-        "What is real and what is trick",
-        "What to eat for breakfast",
-        "Who won a race",
-        "How to fix a car"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "cvl-022",
-      "q": "Who organizes Caraval?",
-      "choices": [
-        "Poseidon",
-        "Legend",
-        "Zeus",
-        "Athena"
+        "Their mother, Paloma",
+        "Their grandmother, Nana Annalise",
+        "Aiko, the troupe's historian",
+        "The innkeeper at La Serpiente de Cristal"
       ],
       "correct": 1
     },
     {
-      "id": "cvl-023",
-      "q": "What do the red dresses / costumes symbolize?",
+      "id": "cvl-020",
+      "q": "What is the goal of the game Scarlett plays in the first novel?",
       "choices": [
-        "School uniforms",
-        "Beach clothes",
-        "Entering the game's world",
-        "Pajamas"
+        "To find Tella, whom Legend has taken",
+        "To recover a stolen ruby necklace",
+        "To win the hand of the empress",
+        "To escape the island before dawn"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cvl-021",
+      "q": "What does the enchanted cider Scarlett drinks do?",
+      "choices": [
+        "Grants her heart's one wish",
+        "Makes her forget her father",
+        "Drains the world of color",
+        "Turns her invisible until dawn"
       ],
       "correct": 2
     },
     {
-      "id": "cvl-024",
-      "q": "How do the sisters show loyalty?",
+      "id": "cvl-022",
+      "q": "Whose point of view narrates the second book, Legendary?",
       "choices": [
-        "They ignore each other",
-        "They never meet",
-        "They fight over candy only",
-        "They try to protect each other"
+        "Scarlett Dragna",
+        "Aiko the historian",
+        "Legend himself",
+        "Donatella Dragna"
       ],
       "correct": 3
     },
     {
-      "id": "cvl-025",
-      "q": "What is the tone of the book?",
+      "id": "cvl-023",
+      "q": "What are the Fates imprisoned in before they are set free?",
       "choices": [
-        "Romantic fantasy adventure kept as quest/story",
-        "True crime",
-        "Cooking guide",
-        "Sports rules"
+        "A clockwork music box",
+        "The Deck of Destiny",
+        "A frozen lake beneath Valenda",
+        "A tower in the Temple of Stars"
       ],
-      "correct": 0
+      "correct": 1
+    },
+    {
+      "id": "cvl-024",
+      "q": "Which Fate is known as the Prince of Hearts?",
+      "choices": [
+        "Gavriel",
+        "Caspar",
+        "Jacks",
+        "Rupert"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cvl-025",
+      "q": "What is the title of the Caraval holiday novella?",
+      "choices": [
+        "Legendary",
+        "Finale",
+        "Elantine Nights",
+        "Spectacular"
+      ],
+      "correct": 3
     }
   ]
 }

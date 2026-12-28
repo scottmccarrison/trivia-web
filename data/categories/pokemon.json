@@ -4,62 +4,62 @@
   "questions": [
     {
       "id": "pkm-001",
-      "q": "What is the name of the franchise about collecting creatures?",
+      "q": "Which game series began in Japan in 1996 with the titles Red and Green?",
       "choices": [
-        "Pokemon",
         "Digimon",
-        "Skylanders",
-        "Bakugan"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pkm-002",
-      "q": "Who is the most famous yellow Pokemon?",
-      "choices": [
-        "Eevee",
-        "Charmander",
-        "Mewtwo",
-        "Pikachu"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "pkm-003",
-      "q": "What is Ash's first famous partner in the anime?",
-      "choices": [
-        "Squirtle",
-        "Eevee",
-        "Pikachu",
-        "Bulbasaur"
+        "Monster Rancher",
+        "Pokémon",
+        "Yo-kai Watch"
       ],
       "correct": 2
     },
     {
-      "id": "pkm-004",
-      "q": "What device stores Pokemon?",
+      "id": "pkm-002",
+      "q": "Which yellow Electric-type Pokémon is the mascot of the whole franchise?",
       "choices": [
-        "A hat",
-        "A Poke Ball",
-        "A phone",
-        "A backpack"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "pkm-005",
-      "q": "What is the goal of many trainers?",
-      "choices": [
-        "Catch and train Pokemon / badges",
-        "Cooking",
-        "Farming",
-        "Sleeping"
+        "Pikachu",
+        "Jolteon",
+        "Raichu",
+        "Pichu"
       ],
       "correct": 0
     },
     {
+      "id": "pkm-003",
+      "q": "What is the name of the young hero who travels with Pikachu in the Pokémon anime?",
+      "choices": [
+        "Gary Oak",
+        "Ash Ketchum",
+        "Tracey Sketchit",
+        "Brock"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pkm-004",
+      "q": "What is the name of the red-and-white device Trainers use to catch and carry Pokémon?",
+      "choices": [
+        "Poké Ball",
+        "Pokédex",
+        "Poké Gear",
+        "Poké Flute"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pkm-005",
+      "q": "How many Gym Badges must a Trainer collect in the Kanto games before challenging the Pokémon League?",
+      "choices": [
+        "Four",
+        "Six",
+        "Ten",
+        "Eight"
+      ],
+      "correct": 3
+    },
+    {
       "id": "pkm-006",
-      "q": "What type is Pikachu?",
+      "q": "What is Pikachu's elemental type in the video games?",
       "choices": [
         "Fire",
         "Water",
@@ -70,84 +70,84 @@
     },
     {
       "id": "pkm-007",
-      "q": "What is a Gym?",
+      "q": "What is a Gym in the Pokémon video games?",
       "choices": [
-        "A farm",
-        "A boat",
-        "A place to earn badges / battle leaders",
-        "A mall"
+        "A building where hurt Pokémon are healed",
+        "A market where players trade Pokémon",
+        "A place where Trainers battle a Leader for a Badge",
+        "A shop where players buy potions and balls"
       ],
       "correct": 2
     },
     {
       "id": "pkm-008",
-      "q": "Who is Jessie and James style team?",
+      "q": "In the Pokémon anime, Jessie and James are members of which villainous team?",
       "choices": [
-        "Team Galaxy",
+        "Team Magma",
         "Team Rocket",
-        "Team Ninja",
-        "Team Skull"
+        "Team Aqua",
+        "Team Galactic"
       ],
       "correct": 1
     },
     {
       "id": "pkm-009",
-      "q": "What is one of Pikachu's sounds?",
+      "q": "Which Team Rocket Pokémon is famous for walking upright and talking like a human?",
       "choices": [
-        "Pika pika!",
-        "Meow",
-        "Roar",
-        "Neigh"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pkm-010",
-      "q": "What is one of Ash's dreams?",
-      "choices": [
-        "To be a chef",
-        "To be a pilot",
-        "To be a farmer",
-        "To be a Pokemon Master"
+        "Arbok",
+        "Wobbuffet",
+        "Victreebel",
+        "Meowth"
       ],
       "correct": 3
     },
     {
-      "id": "pkm-011",
-      "q": "What is the starter type trio often?",
+      "id": "pkm-010",
+      "q": "What is Ash Ketchum's goal throughout the Pokémon anime?",
       "choices": [
-        "Water",
-        "Fire",
-        "Grass, Fire, and Water",
-        "Ice, Rock, and Ghost"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "pkm-012",
-      "q": "What is the name of the professor in Kanto who gives trainers their first Pokemon?",
-      "choices": [
-        "Professor Rowan",
-        "Professor Oak",
-        "Professor Elm",
-        "Professor Birch"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "pkm-013",
-      "q": "What type is Charmander?",
-      "choices": [
-        "Fire",
-        "Water",
-        "Rock",
-        "Flying"
+        "To become a Pokémon Master",
+        "To become a Gym Leader",
+        "To become a Pokémon Professor",
+        "To become a Pokémon breeder"
       ],
       "correct": 0
     },
     {
+      "id": "pkm-011",
+      "q": "In most Pokémon games, the three starter Pokémon are which trio of types?",
+      "choices": [
+        "Fire, Water, and Electric",
+        "Grass, Fire, and Water",
+        "Grass, Bug, and Poison",
+        "Water, Ice, and Rock"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pkm-012",
+      "q": "Which professor gives new Trainers their first Pokémon in the Kanto region?",
+      "choices": [
+        "Professor Oak",
+        "Professor Elm",
+        "Professor Birch",
+        "Professor Rowan"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pkm-013",
+      "q": "What type is Charmander, the small lizard Pokémon from Kanto?",
+      "choices": [
+        "Water",
+        "Dragon",
+        "Fire",
+        "Rock"
+      ],
+      "correct": 2
+    },
+    {
       "id": "pkm-014",
-      "q": "What type is Squirtle?",
+      "q": "What type is Squirtle, the small turtle Pokémon from Kanto?",
       "choices": [
         "Fire",
         "Ice",
@@ -158,18 +158,18 @@
     },
     {
       "id": "pkm-015",
-      "q": "What type is Bulbasaur?",
+      "q": "What are Bulbasaur's two types in the video games?",
       "choices": [
-        "Bug",
-        "Fairy",
-        "Grass",
-        "Poison"
+        "Grass and Bug",
+        "Bug and Poison",
+        "Grass and Poison",
+        "Grass and Fairy"
       ],
       "correct": 2
     },
     {
       "id": "pkm-016",
-      "q": "What is the name of Ash's home region in the original anime?",
+      "q": "In the original Pokémon anime, which region does Ash Ketchum call home?",
       "choices": [
         "Sinnoh",
         "Kanto",
@@ -180,139 +180,139 @@
     },
     {
       "id": "pkm-017",
-      "q": "What is the name of the yellow electric mouse Pokemon?",
+      "q": "Which item, sold in Poké Marts, is used to restore HP to a damaged Pokémon?",
       "choices": [
-        "Pikachu",
-        "Raichu",
-        "Pichu",
-        "Plusle"
+        "Repel",
+        "Potion",
+        "Escape Rope",
+        "Super Rod"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "pkm-018",
-      "q": "What is the name of the evil team that steals Pokemon in the original series?",
+      "q": "In Pokémon Ruby, which villainous team wants to expand the world's landmass?",
       "choices": [
         "Team Aqua",
         "Team Galactic",
         "Team Rocket",
         "Team Magma"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "pkm-019",
-      "q": "Who are the two Team Rocket members who follow Ash?",
+      "q": "Who are the two Team Rocket members who constantly chase Ash's Pikachu?",
       "choices": [
-        "Cassidy and Biff",
-        "Jessie and James",
         "Butch and Cassidy",
-        "Maxie and Archie"
+        "Jessie and James",
+        "Maxie and Archie",
+        "Lily and Rowan"
       ],
       "correct": 1
     },
     {
       "id": "pkm-020",
-      "q": "What does Team Rocket's Meowth often say after their motto?",
+      "q": "What does Meowth add at the end of Team Rocket's motto in the anime?",
       "choices": [
+        "Prepare for trouble!",
+        "Gotta catch 'em all!",
         "Meowth, that's right!",
-        "Pikachu!",
-        "Looks like Team Rocket's blasting off",
-        "Gotta catch 'em all"
+        "I choose you!"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "pkm-021",
-      "q": "What do trainers win from gym leaders?",
+      "q": "What do Trainers win when they defeat a Gym Leader?",
       "choices": [
-        "Rare candy",
-        "Poke Dollars",
-        "Gym badges",
-        "Trophies"
+        "A rare candy",
+        "A trophy",
+        "A Gym Badge",
+        "A Poké Dollar prize"
       ],
       "correct": 2
     },
     {
       "id": "pkm-022",
-      "q": "What is the name of the Pokemon that evolves from Pikachu?",
+      "q": "Which Pokémon does Pikachu evolve into?",
       "choices": [
-        "Electabuzz",
-        "Raichu",
         "Pichu",
+        "Raichu",
+        "Electabuzz",
         "Plusle"
       ],
       "correct": 1
     },
     {
       "id": "pkm-023",
-      "q": "What type move is very effective against a Water-type Pokemon?",
+      "q": "Which type of move is super effective against a Water-type Pokémon?",
       "choices": [
-        "Grass or Electric",
+        "Electric",
         "Fire",
-        "Normal",
-        "Psychic"
+        "Rock",
+        "Ground"
       ],
       "correct": 0
     },
     {
       "id": "pkm-024",
-      "q": "What is the name of the book / device that records Pokemon data?",
+      "q": "What is the name of the electronic encyclopedia that records data on every Pokémon?",
       "choices": [
-        "The Pokegear",
-        "The Pokebox",
-        "The Almanac",
-        "The Pokedex"
+        "The Poké Gear",
+        "The Poké Ball",
+        "The Poké Flute",
+        "The Pokédex"
       ],
       "correct": 3
     },
     {
       "id": "pkm-025",
-      "q": "What is the name of the world-famous Pokemon with a flame tail?",
+      "q": "Which Fire-type Pokémon keeps a flame burning on the tip of its tail?",
       "choices": [
-        "Bulbasaur",
-        "Pikachu",
-        "Charmander / Charizard line",
-        "Squirtle"
+        "Vulpix",
+        "Charmander",
+        "Ponyta",
+        "Growlithe"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "pkm-026",
-      "q": "What type is Eevee famous for?",
+      "q": "What is Eevee's type in the video games?",
       "choices": [
-        "Dragon",
-        "Normal, and it evolves many ways",
         "Fire",
-        "Water"
+        "Normal",
+        "Water",
+        "Psychic"
       ],
       "correct": 1
     },
     {
       "id": "pkm-027",
-      "q": "What is the name of the ghost-type Pokemon often found in Lavender Town?",
+      "q": "Which Ghost-type Pokémon can first be caught in the Pokémon Tower of Lavender Town?",
       "choices": [
         "Gastly",
-        "Pikachu",
-        "Snorlax",
-        "Magikarp"
+        "Misdreavus",
+        "Duskull",
+        "Shuppet"
       ],
       "correct": 0
     },
     {
       "id": "pkm-028",
-      "q": "What is the name of the sleeping Pokemon that blocks the road often?",
+      "q": "Which Pokémon is famously found asleep and blocking a route in the Kanto games?",
       "choices": [
-        "Jigglypuff",
         "Slowpoke",
-        "Psyduck",
+        "Slakoth",
+        "Komala",
         "Snorlax"
       ],
       "correct": 3
     },
     {
       "id": "pkm-029",
-      "q": "What does Ash say when he throws a Poke Ball?",
+      "q": "What does Ash say when he sends his Pokémon out of its Poké Ball in the anime?",
       "choices": [
         "Pikachu power!",
         "Battle start!",
@@ -323,7 +323,7 @@
     },
     {
       "id": "pkm-030",
-      "q": "What is the name of the small pink Pokemon that sings people to sleep?",
+      "q": "Which pink Pokémon sings a song that puts its listeners to sleep in the anime?",
       "choices": [
         "Togepi",
         "Jigglypuff",
@@ -345,78 +345,78 @@
     },
     {
       "id": "pkm-032",
-      "q": "What is the name of the Pokemon that can transform into other Pokemon?",
+      "q": "Which Pokémon can transform into an exact copy of the Pokémon it faces?",
       "choices": [
+        "Kecleon",
+        "Zorua",
         "Ditto",
-        "Mew",
-        "Eevee",
-        "Unown"
+        "Castform"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "pkm-033",
-      "q": "What is the name of Ash's hometown?",
+      "q": "What is the name of Ash Ketchum's hometown in the anime?",
       "choices": [
-        "Pallet Town",
         "Viridian City",
         "Pewter City",
-        "Cerulean City"
+        "Cerulean City",
+        "Pallet Town"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "pkm-034",
-      "q": "Which Pokemon is number 001 in the Pokedex?",
+      "q": "Which Pokémon is number 001 in the National Pokédex?",
       "choices": [
-        "Bulbasaur",
         "Charmander",
         "Squirtle",
-        "Pikachu"
+        "Bulbasaur",
+        "Chikorita"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "pkm-035",
-      "q": "Which Pokemon is number 150 in the Pokedex?",
+      "q": "Which Pokémon is number 150 in the National Pokédex?",
       "choices": [
-        "Mewtwo",
         "Mew",
+        "Mewtwo",
         "Ditto",
         "Eevee"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "pkm-036",
-      "q": "What is Pikachu's most famous electric attack?",
+      "q": "Which of these moves is an Electric-type attack that Pikachu commonly uses in battle?",
       "choices": [
+        "Flamethrower",
+        "Water Gun",
         "Thunderbolt",
-        "Quick Attack",
-        "Iron Tail",
-        "Tackle"
+        "Razor Leaf"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "pkm-037",
-      "q": "What does Team Rocket say when they are blasted away?",
+      "q": "Which word completes the Team Rocket catchphrase, 'Looks like Team Rocket's blasting off ___!'?",
       "choices": [
-        "Looks like Team Rocket's blasting off again!",
-        "Meowth, that's right!",
-        "Gotta catch 'em all!",
-        "I choose you!"
+        "again",
+        "away",
+        "tonight",
+        "forever"
       ],
       "correct": 0
     },
     {
       "id": "pkm-038",
-      "q": "Which Pokemon is number 025 in the Pokedex?",
+      "q": "Which evolutionary stone is used to evolve Pikachu into Raichu?",
       "choices": [
-        "Pikachu",
-        "Raichu",
-        "Pichu",
-        "Eevee"
+        "Thunder Stone",
+        "Fire Stone",
+        "Water Stone",
+        "Leaf Stone"
       ],
       "correct": 0
     }

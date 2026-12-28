@@ -4,44 +4,44 @@
   "questions": [
     {
       "id": "wbr-001",
-      "q": "What is the main grape in most red Bordeaux blends from the left bank?",
+      "q": "What is the dominant grape in red Bordeaux blends from the M\u00e9doc on the left bank?",
       "choices": [
         "Cabernet Sauvignon",
-        "Riesling",
-        "Pinot Grigio",
-        "Chardonnay"
+        "Cabernet Franc",
+        "Petit Verdot",
+        "Malbec"
       ],
       "correct": 0
     },
     {
       "id": "wbr-002",
-      "q": "Which country is the Champagne region in?",
+      "q": "What does the French label term 'Brut' indicate on sparkling wine?",
       "choices": [
-        "Italy",
-        "France",
-        "Spain",
-        "Argentina"
+        "Very high residual sugar",
+        "Very low residual sugar",
+        "Long oak ageing",
+        "No added sulphites"
       ],
       "correct": 1
     },
     {
       "id": "wbr-003",
-      "q": "What gas makes beer and sparkling wine bubbly?",
+      "q": "Which gas, released during fermentation, carbonates beer naturally?",
       "choices": [
         "Oxygen",
-        "Nitrogen only",
+        "Nitrogen",
         "Carbon dioxide",
-        "Helium"
+        "Hydrogen"
       ],
       "correct": 2
     },
     {
       "id": "wbr-004",
-      "q": "Which beer style is top-fermented and often amber or copper?",
+      "q": "Which beer style is top-fermented and typically amber or copper?",
       "choices": [
-        "Lager",
         "Pilsner",
-        "Light lager",
+        "Bock",
+        "M\u00e4rzen",
         "Ale"
       ],
       "correct": 3
@@ -59,32 +59,32 @@
     },
     {
       "id": "wbr-006",
-      "q": "Which white wine grape is known for high acidity and green apple notes?",
+      "q": "Which white grape is famous for gooseberry and grapefruit notes, especially from Marlborough?",
       "choices": [
-        "Malbec",
+        "Chardonnay",
+        "Riesling",
         "Sauvignon Blanc",
-        "Cabernet Franc",
-        "Nebbiolo"
+        "Viognier"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "wbr-007",
-      "q": "What does \"IPA\" stand for in beer?",
+      "q": "What does 'IPA' stand for in beer?",
       "choices": [
         "Irish Pale Ale",
-        "Italian Pilsner Ale",
         "India Pale Ale",
-        "International Pale Ale"
+        "International Pale Ale",
+        "Indian Porter Ale"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "wbr-008",
       "q": "Which country is famous for Rioja wine?",
       "choices": [
         "Portugal",
-        "Greece",
+        "Italy",
         "Chile",
         "Spain"
       ],
@@ -94,71 +94,71 @@
       "id": "wbr-009",
       "q": "What is wort in brewing?",
       "choices": [
-        "Unfermented malt sugar liquid",
-        "Finished beer foam",
-        "Hop flowers",
-        "Yeast cake"
+        "The unfermented sugar liquid",
+        "The foam on a poured beer",
+        "The dried hop flowers",
+        "The sediment of spent yeast"
       ],
       "correct": 0
     },
     {
       "id": "wbr-010",
-      "q": "Which sparkling wine is made in Italy using the tank method often?",
+      "q": "Which Italian sparkling wine is usually made with the tank method?",
       "choices": [
         "Champagne",
+        "Cava",
         "Prosecco",
-        "Port",
-        "Sherry"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "wbr-011",
-      "q": "What is the role of hops in beer?",
-      "choices": [
-        "Color only",
-        "Alcohol only",
-        "Bitterness, aroma, and preservation",
-        "Carbonation only"
+        "Sekt"
       ],
       "correct": 2
     },
     {
-      "id": "wbr-012",
-      "q": "Which fortified wine is aged in solera systems in Spain?",
+      "id": "wbr-011",
+      "q": "What do hops mainly contribute to beer?",
       "choices": [
-        "Champagne",
-        "Riesling",
-        "Beaujolais",
+        "Sweetness and body",
+        "Bitterness and aroma",
+        "Alcohol content",
+        "Carbonation"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wbr-012",
+      "q": "Which Spanish fortified wine is traditionally aged in a solera system?",
+      "choices": [
+        "Port",
+        "Madeira",
+        "Marsala",
         "Sherry"
       ],
       "correct": 3
     },
     {
       "id": "wbr-013",
-      "q": "What does \"dry\" mean for wine?",
+      "q": "What does 'dry' mean when describing a wine?",
       "choices": [
-        "Low residual sugar",
-        "Very sweet",
-        "Highly carbonated",
-        "Always red"
+        "Low in residual sugar",
+        "High in acidity",
+        "Full in body",
+        "High in alcohol"
       ],
       "correct": 0
     },
     {
       "id": "wbr-014",
-      "q": "Which beer style is bottom-fermented and cold-conditioned?",
+      "q": "Which beer style is fermented cold with bottom-cropping yeast?",
       "choices": [
         "Ale",
         "Lager",
-        "Stout",
-        "Saison"
+        "Saison",
+        "Stout"
       ],
       "correct": 1
     },
     {
       "id": "wbr-015",
-      "q": "What is the classic grape for red Chianti?",
+      "q": "What is the classic grape used in red Chianti?",
       "choices": [
         "Tempranillo",
         "Syrah",
@@ -169,113 +169,113 @@
     },
     {
       "id": "wbr-016",
-      "q": "Which dessert wine is made from grapes affected by noble rot?",
+      "q": "Which French dessert wine is made from grapes affected by noble rot?",
       "choices": [
-        "Moscato d’Asti only",
-        "Prosecco",
-        "Light lager",
-        "Sauternes / Tokaji-style"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "wbr-017",
-      "q": "What is tannin in wine?",
-      "choices": [
-        "A compound that creates drying sensations, often from skins and oak",
-        "A sugar",
-        "A color dye",
-        "A type of yeast"
+        "Sauternes",
+        "Beaujolais",
+        "Chablis",
+        "Cahors"
       ],
       "correct": 0
     },
     {
+      "id": "wbr-017",
+      "q": "What gives red wine its drying, grippy sensation in the mouth?",
+      "choices": [
+        "Acidity",
+        "Residual sugar",
+        "Alcohol",
+        "Tannins"
+      ],
+      "correct": 3
+    },
+    {
       "id": "wbr-018",
-      "q": "Which beer style is dark, roasted, and often creamy on nitro?",
+      "q": "Which dark beer style is brewed with roasted barley and often served on nitrogen?",
       "choices": [
         "Pilsner",
-        "Stout / porter family",
-        "Wheat beer",
-        "Pale lager"
+        "Stout",
+        "Hefeweizen",
+        "K\u00f6lsch"
       ],
       "correct": 1
     },
     {
       "id": "wbr-019",
-      "q": "What is a \"vintage\" on a wine label?",
+      "q": "What does the year on a wine label refer to?",
       "choices": [
-        "The bottling plant",
-        "The cork type",
-        "The year the grapes were harvested",
-        "The alcohol percentage"
+        "The year the wine was bottled",
+        "The year the vines were planted",
+        "The harvest year of the grapes",
+        "The year the winery was built"
       ],
       "correct": 2
     },
     {
       "id": "wbr-020",
-      "q": "Which spirit is beer before distillation related to, in production?",
+      "q": "Which grain is the main fermentable ingredient in most beer?",
       "choices": [
-        "Vodka only",
-        "Tequila",
-        "Rum",
-        "Whiskey / grain spirit"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "wbr-021",
-      "q": "What is malolactic fermentation often used to do in wine?",
-      "choices": [
-        "Soften acidity into creamier notes",
-        "Add carbonation",
-        "Increase sweetness always",
-        "Remove all color"
+        "Malted barley",
+        "Malted rye",
+        "Malted oats",
+        "Malted wheat"
       ],
       "correct": 0
     },
     {
-      "id": "wbr-022",
-      "q": "Which hop-forward beer style is pale and often citrusy?",
+      "id": "wbr-021",
+      "q": "Malolactic fermentation converts malic acid into which acid?",
       "choices": [
+        "Citric acid",
+        "Tartaric acid",
+        "Acetic acid",
+        "Lactic acid"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wbr-022",
+      "q": "Which strong German lager style takes its name from the town of Einbeck?",
+      "choices": [
+        "K\u00f6lsch",
         "Bock",
-        "Pale ale / IPA family",
-        "Doppelbock",
-        "Barleywine"
+        "Gose",
+        "Altbier"
       ],
       "correct": 1
     },
     {
       "id": "wbr-023",
-      "q": "What is the standard serving temperature idea for most red wines?",
+      "q": "What is the ideal serving temperature range for most red wines?",
       "choices": [
-        "Freezing",
-        "Boiling",
-        "Cool room temperature, not ice cold",
-        "Body temperature only"
+        "4-7 \u00b0C",
+        "30-32 \u00b0C",
+        "16-18 \u00b0C",
+        "40-45 \u00b0C"
       ],
       "correct": 2
     },
     {
       "id": "wbr-024",
-      "q": "Which wine region is in Argentina, famous for Malbec?",
+      "q": "Which Argentine wine region is famous for Malbec?",
       "choices": [
+        "Mendoza",
         "Bordeaux",
-        "Burgundy",
-        "Mosel",
-        "Mendoza"
+        "Rioja",
+        "Barossa Valley"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "wbr-025",
       "q": "What is a sommelier?",
       "choices": [
-        "A trained wine professional",
         "A brewer of stout",
-        "A distiller of rum",
-        "A coffee roaster"
+        "A distiller of whisky",
+        "A coffee roaster",
+        "A trained wine professional"
       ],
-      "correct": 0
+      "correct": 3
     }
   ]
 }

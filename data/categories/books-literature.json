@@ -4,7 +4,7 @@
   "questions": [
     {
       "id": "bkl-001",
-      "q": "In the book series \"Odd Thomas\", Danny Jessup has what genetic disease?",
+      "q": "In the 'Odd Thomas' book series, what genetic disease does Danny Jessup have?",
       "choices": [
         "Osteogenesis Imperfecta",
         "Spinocerebellar ataxia",
@@ -15,14 +15,14 @@
     },
     {
       "id": "bkl-002",
-      "q": "In the book \"The Martian\", how long was Mark Watney trapped on Mars (in Sols)?",
+      "q": "In the novel 'The Martian', how long was Mark Watney stranded on Mars, in sols?",
       "choices": [
-        "765 Days",
-        "401 Days",
-        "549 Days",
-        "324 Days"
+        "765 Sols",
+        "401 Sols",
+        "549 Sols",
+        "324 Sols"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "bkl-003",
@@ -44,7 +44,7 @@
         "6",
         "7"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "bkl-005",
@@ -59,7 +59,7 @@
     },
     {
       "id": "bkl-006",
-      "q": "What was the name of the Mysterious Island, in Jules Verne's \"The Mysterious Island\"?",
+      "q": "In Jules Verne's 'The Mysterious Island', what is the island called?",
       "choices": [
         "Vulcania Island",
         "Lincoln Island",
@@ -70,7 +70,7 @@
     },
     {
       "id": "bkl-007",
-      "q": "Which of the following was the author of \"Username Evie\"?",
+      "q": "Who wrote the graphic novel 'Username: Evie'?",
       "choices": [
         "Zoe Sugg",
         "Joe Weller",
@@ -110,11 +110,11 @@
         "Wessex",
         "Ambridge"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "bkl-011",
-      "q": "What was the pen name of novelist, Mary Ann Evans?",
+      "q": "What was the pen name of the novelist Mary Ann Evans?",
       "choices": [
         "George Eliot",
         "George Orwell",
@@ -147,18 +147,18 @@
     },
     {
       "id": "bkl-014",
-      "q": "Who was the original author of Frankenstein?",
+      "q": "Who wrote the novel 'Frankenstein'?",
       "choices": [
         "Edgar Allan Poe",
         "Bram Stoker",
         "Mary Shelley",
         "H. P. Lovecraft"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "bkl-015",
-      "q": "In \"The Lord of the Rings,\" who is the owner of Asfaloth, the horse which brings Frodo to Rivendell?",
+      "q": "In the novel 'The Lord of the Rings', who is the owner of Asfaloth, the horse that carries Frodo to Rivendell?",
       "choices": [
         "Glorfindel",
         "Arwen",
@@ -169,14 +169,14 @@
     },
     {
       "id": "bkl-016",
-      "q": "Which of the following is the world's best-selling book?",
+      "q": "Which of these is the best-selling book series of all time?",
       "choices": [
-        "The Little Prince",
-        "Harry Potter and the Philosopher's Stone",
+        "Harry Potter",
         "The Lord of the Rings",
-        "The Da Vinci Code"
+        "The Chronicles of Narnia",
+        "Goosebumps"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "bkl-017",
@@ -196,13 +196,13 @@
         "J.R.R. Tolkien",
         "Terry Pratchett",
         "J.K. Rowling",
-        "Daniel Radcliffe"
+        "Stephen King"
       ],
       "correct": 2
     },
     {
       "id": "bkl-019",
-      "q": "In what Harry Potter book was a Horcrux first encountered?",
+      "q": "In which Harry Potter book does Harry first encounter a Horcrux, Tom Riddle's diary?",
       "choices": [
         "The Half-Blood Prince",
         "The Chamber of Secrets",
@@ -224,11 +224,11 @@
     },
     {
       "id": "bkl-021",
-      "q": "In the year 1818, novelist Mary Shelly is credited with writing a fiction novel and creating this infamous character.",
+      "q": "Which monster did Mary Shelley create in her 1818 novel 'Frankenstein'?",
       "choices": [
         "Frankenstein's monster",
         "Dracula",
-        "The Thing",
+        "The Wolf Man",
         "The Invisible Man"
       ],
       "correct": 0
@@ -301,7 +301,7 @@
     },
     {
       "id": "bkl-028",
-      "q": "What is the name of the gang that Ponyboy is a part of in the book, The Outsiders?",
+      "q": "In the novel 'The Outsiders', what is the name of the gang Ponyboy belongs to?",
       "choices": [
         "The Outsiders",
         "The Greasers",
@@ -312,7 +312,7 @@
     },
     {
       "id": "bkl-029",
-      "q": "Which American author was also a budding travel writer and wrote of his adventures with his dog Charley?",
+      "q": "Which American author wrote about his road-trip adventures with his dog Charley?",
       "choices": [
         "John Steinbeck",
         "F. Scott Fitzgerald",
@@ -334,7 +334,7 @@
     },
     {
       "id": "bkl-031",
-      "q": "Which poet wrote \"The Ballad of Reading Gaol\" whilst imprisoned for being gay?",
+      "q": "Which poet wrote 'The Ballad of Reading Gaol' while serving a prison sentence for gross indecency?",
       "choices": [
         "Lord Byron",
         "William Blake",
@@ -378,7 +378,7 @@
     },
     {
       "id": "bkl-035",
-      "q": "According to The Hitchhiker's Guide to the Galaxy book, the answer to life, the universe and everything else is...",
+      "q": "According to 'The Hitchhiker's Guide to the Galaxy', what is the answer to life, the universe and everything?",
       "choices": [
         "Loving everyone around you",
         "Chocolate",
@@ -394,7 +394,7 @@
         "Joey Potter",
         "Frank Potter",
         "James Potter",
-        "Hairy Potter Sr."
+        "Fleamont Potter"
       ],
       "correct": 2
     },
@@ -411,7 +411,7 @@
     },
     {
       "id": "bkl-038",
-      "q": "What was Sir Handel's original name in \"The Railway Series\" and it's animated counterpart \"Thomas and Friends?\"",
+      "q": "In 'The Railway Series' and its animated adaptation 'Thomas & Friends', what was Sir Handel originally called?",
       "choices": [
         "Eagle",
         "Kyte",
@@ -435,7 +435,7 @@
       "id": "bkl-040",
       "q": "What is the make and model of the tour vehicles in \"Jurassic Park\" (1990)?",
       "choices": [
-        "1989 Jeep Wrangler YJ Sahar",
+        "1989 Jeep Wrangler YJ Sahara",
         "1989 Ford Explorer XLT",
         "1989 Toyota Land Cruiser",
         "Mercedes M-Class"
@@ -466,14 +466,14 @@
     },
     {
       "id": "bkl-043",
-      "q": "In the Magic: The Gathering universe, the Fallen Empires expansion takes place on which continent?",
+      "q": "In which novel does the character Atticus Finch appear?",
       "choices": [
-        "Otaria",
-        "Sarpadia",
-        "Terisiare",
-        "Shiv"
+        "To Kill a Mockingbird",
+        "Of Mice and Men",
+        "The Great Gatsby",
+        "Catcher in the Rye"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "bkl-044",
@@ -490,10 +490,10 @@
       "id": "bkl-045",
       "q": "George Orwell's novel \"Animal Farm\" was inspired by which historical event?",
       "choices": [
-        "The rise of Imperial Japan and Pacific control.",
-        "The rise of fascism and Hitler's influences.",
-        "The rise of communism and Stalin's policies.",
-        "Franklin D. Roosevelt's New Deal and its effects on The Great Depression."
+        "The rise of Imperial Japan and Pacific control",
+        "The rise of fascism and Hitler's influences",
+        "The rise of communism and Stalin's policies",
+        "Franklin D. Roosevelt's New Deal and its effects on The Great Depression"
       ],
       "correct": 2
     },
@@ -521,7 +521,7 @@
     },
     {
       "id": "bkl-048",
-      "q": "The title of Adolf Hitler's autobiography \"Mein Kampf\" is what when translated to English?",
+      "q": "What does the title of Adolf Hitler's autobiography 'Mein Kampf' mean in English?",
       "choices": [
         "My Hatred",
         "My Sadness",
@@ -565,12 +565,12 @@
     },
     {
       "id": "bkl-052",
-      "q": "What is the name of the author of book series 'Percy Jackson'?",
+      "q": "Who wrote the novel 'The Hobbit'?",
       "choices": [
-        "J.K. Rowling",
-        "Rick Riordan",
-        "Sandra Bullock",
-        "Roald Dahl"
+        "C.S. Lewis",
+        "J.R.R. Tolkien",
+        "Roald Dahl",
+        "Lewis Carroll"
       ],
       "correct": 1
     },
@@ -581,20 +581,20 @@
         "Stephen King",
         "F. Scott Fitzgerald",
         "William Golding",
-        "Hunter Fox"
+        "Anthony Burgess"
       ],
       "correct": 2
     },
     {
       "id": "bkl-054",
-      "q": "Mary Shelley is the author of what classic horror story?",
+      "q": "Who wrote the novel 'Dracula'?",
       "choices": [
-        "Dracula",
-        "Frankenstein",
-        "Strange Case of Dr Jekyll and Mr Hyde",
-        "The Legend of Sleepy Hollow"
+        "Bram Stoker",
+        "Mary Shelley",
+        "Robert Louis Stevenson",
+        "H. G. Wells"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "bkl-055",
@@ -620,14 +620,14 @@
     },
     {
       "id": "bkl-057",
-      "q": "Where does the book \"The Silence of the Lambs\" get its title from?",
+      "q": "In the novel 'The Silence of the Lambs', what gives the story its title?",
       "choices": [
-        "The relation it has with killing the innocents",
-        "The main character's trauma in childhood",
-        "The villain's favourite meal",
-        "The voice of innocent people being shut by the powerful"
+        "A recurring childhood memory of the protagonist",
+        "The serial killer's favourite meal",
+        "A code name used by the FBI",
+        "A line from the book's epigraph"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "bkl-058",
@@ -645,9 +645,9 @@
       "q": "What is the name of Sherlock Holmes's brother?",
       "choices": [
         "Mycroft Holmes",
-        "Mederi Holmes",
-        "Martin Holmes",
-        "Herbie Hancock Holmes"
+        "Sherrinford Holmes",
+        "Mortimer Holmes",
+        "Martin Holmes"
       ],
       "correct": 0
     },
@@ -675,7 +675,7 @@
     },
     {
       "id": "bkl-062",
-      "q": "Which of the following is not a work authored by Fyodor Dostoevsky?",
+      "q": "Which of these novels was NOT written by Fyodor Dostoevsky?",
       "choices": [
         "Notes from the Underground",
         "Crime and Punishment",
@@ -741,14 +741,14 @@
     },
     {
       "id": "bkl-068",
-      "q": "In the Magic: The Gathering universe, which plane does the Homelands expansion take place in?",
+      "q": "Who wrote the novel 'Pride and Prejudice'?",
       "choices": [
-        "Bant",
-        "Ulgrotha",
-        "Llanowar",
-        "Tazeem"
+        "Jane Austen",
+        "Charlotte Brontë",
+        "George Eliot",
+        "Mary Shelley"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "bkl-069",
@@ -785,7 +785,7 @@
     },
     {
       "id": "bkl-072",
-      "q": "In Margaret Atwood's \"The Handmaid's Tale\", what is Offred's real name is implied to be?",
+      "q": "What is Offred's real name implied to be in Margaret Atwood's 'The Handmaid's Tale'?",
       "choices": [
         "August",
         "April",

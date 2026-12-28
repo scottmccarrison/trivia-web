@@ -4,7 +4,7 @@
   "questions": [
     {
       "id": "scb-001",
-      "q": "What kind of animal is Scooby-Doo?",
+      "q": "What breed of dog is Scooby-Doo?",
       "choices": [
         "A Great Dane",
         "A beagle",
@@ -15,7 +15,7 @@
     },
     {
       "id": "scb-002",
-      "q": "Who is Scooby's best friend?",
+      "q": "Which member of Mystery Inc. is Scooby-Doo's owner and best friend?",
       "choices": [
         "Fred",
         "Shaggy",
@@ -26,7 +26,7 @@
     },
     {
       "id": "scb-003",
-      "q": "Who is the leader of Mystery Inc. who builds traps?",
+      "q": "Which member of Mystery Inc. leads the gang and devises the traps for villains?",
       "choices": [
         "Shaggy",
         "Velma",
@@ -37,7 +37,7 @@
     },
     {
       "id": "scb-004",
-      "q": "Who is the fashion-forward member of the gang?",
+      "q": "Which member of the gang is the fashion-conscious one nicknamed Danger-Prone Daphne?",
       "choices": [
         "Daphne",
         "Velma",
@@ -48,21 +48,21 @@
     },
     {
       "id": "scb-005",
-      "q": "What is Scooby's favorite food?",
+      "q": "What is the name of the dog biscuits Scooby-Doo and Shaggy are forever snacking on?",
       "choices": [
-        "Pizza",
         "Scooby Snacks",
-        "Salads",
-        "Sushi"
+        "Scooby Bites",
+        "Scooby Bones",
+        "Scooby Chips"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "scb-006",
-      "q": "What does the gang often unmask?",
+      "q": "Once the gang catches the monster, what does it usually turn out to be?",
       "choices": [
         "A real ghost",
-        "An alien",
+        "An alien visitor",
         "A person in a costume",
         "A real monster"
       ],
@@ -81,7 +81,7 @@
     },
     {
       "id": "scb-008",
-      "q": "What does Velma often say?",
+      "q": "What is Velma's catchphrase?",
       "choices": [
         "Jinkies!",
         "Zoinks!",
@@ -114,7 +114,7 @@
     },
     {
       "id": "scb-011",
-      "q": "Who is always hungry alongside Scooby?",
+      "q": "Which member of the gang shares Scooby-Doo's enormous appetite?",
       "choices": [
         "Velma",
         "Fred",
@@ -125,7 +125,7 @@
     },
     {
       "id": "scb-012",
-      "q": "What does Fred love to build?",
+      "q": "What is Fred best known for building in order to catch the villain?",
       "choices": [
         "Traps",
         "Boats",
@@ -138,60 +138,60 @@
       "id": "scb-013",
       "q": "What colour is Daphne's signature dress?",
       "choices": [
-        "Purple",
         "Green",
         "Red",
+        "Purple",
         "Blue"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "scb-014",
+      "q": "What is Velma's big skill in the Mystery Inc. gang?",
+      "choices": [
+        "Research",
+        "Singing",
+        "Dancing",
+        "Sewing"
       ],
       "correct": 0
     },
     {
-      "id": "scb-014",
-      "q": "What is Velma's big skill?",
-      "choices": [
-        "Farming",
-        "Singing",
-        "Dancing",
-        "Research and deduction"
-      ],
-      "correct": 3
-    },
-    {
       "id": "scb-015",
-      "q": "What is the Mystery Machine mostly?",
+      "q": "What kind of vehicle do Mystery Inc. travel around in?",
       "choices": [
-        "A green and orange van with flower power",
-        "All red",
-        "All black",
-        "All white"
+        "A brightly painted van",
+        "A yellow school bus",
+        "A red fire truck",
+        "A station wagon"
       ],
       "correct": 0
     },
     {
       "id": "scb-016",
-      "q": "What is the name of the 1969 TV show?",
+      "q": "What was the title of the original Scooby-Doo TV series that premiered in 1969?",
       "choices": [
-        "Scooby-Doo Mysteries",
-        "The Scooby Show",
-        "Mystery Inc.",
+        "The Scooby-Doo Show",
+        "The 13 Ghosts of Scooby-Doo",
+        "A Pup Named Scooby-Doo",
         "Scooby-Doo, Where Are You!"
       ],
       "correct": 3
     },
     {
       "id": "scb-017",
-      "q": "What is the name of Scooby's tiny brave nephew?",
+      "q": "Who is Scooby-Doo's tiny, brave puppy nephew?",
       "choices": [
-        "Scrappy-Doo",
         "Scooby-Dum",
         "Scooby-Dee",
-        "Scooby-Loo"
+        "Yabba-Doo",
+        "Scrappy-Doo"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "scb-018",
-      "q": "What is the gang's van called?",
+      "q": "What is the name of the van that the gang drives?",
       "choices": [
         "The Scooby Snack",
         "The Mystery Machine",
@@ -213,55 +213,55 @@
     },
     {
       "id": "scb-020",
-      "q": "What is the villain reveal line often?",
+      "q": "What does the unmasked villain say he would have done if not for those \"meddling kids\"?",
       "choices": [
-        "Jinkies!",
-        "Zoinks!",
-        "Ruh-roh!",
-        "And I would have gotten away with it too..."
+        "Sung louder",
+        "Won the race",
+        "Solved the case",
+        "Gotten away with it"
       ],
       "correct": 3
     },
     {
       "id": "scb-021",
-      "q": "What is Scooby's speech style?",
+      "q": "What is distinctive about the way Scooby-Doo speaks?",
       "choices": [
-        "Ruh-roh / R-starting words",
-        "French",
-        "Spanish",
-        "Silent barks"
+        "He puts an R in front of most words",
+        "He speaks with a French accent",
+        "He speaks only in rhyme",
+        "He never says anything but woof"
       ],
       "correct": 0
     },
     {
       "id": "scb-022",
-      "q": "What is the name of the group that solves mysteries?",
+      "q": "What name does the gang use for its detective group?",
       "choices": [
-        "The Scooby Gang only",
+        "The Scooby Gang",
         "Mystery Inc.",
-        "The Ghostbusters",
-        "The Detectives"
+        "The Ghost Catchers",
+        "The Sleuth Club"
       ],
       "correct": 1
     },
     {
       "id": "scb-023",
-      "q": "What does Fred wear around his neck?",
+      "q": "What neckwear is part of Fred's classic outfit in the original series?",
       "choices": [
         "A red cape",
-        "A black suit",
+        "A black bow tie",
         "A white ascot",
-        "Yellow overalls"
+        "A striped scarf"
       ],
       "correct": 2
     },
     {
       "id": "scb-024",
-      "q": "What is the name of the movie with island zombies?",
+      "q": "Which 1998 animated Scooby-Doo movie is set on a haunted bayou island?",
       "choices": [
-        "Scooby Island",
-        "Zombie Mystery",
-        "Island of Ghouls",
+        "Scooby-Doo and the Witch's Ghost",
+        "Scooby-Doo and the Alien Invaders",
+        "Scooby-Doo and the Ghoul School",
         "Scooby-Doo on Zombie Island"
       ],
       "correct": 3
@@ -279,7 +279,7 @@
     },
     {
       "id": "scb-026",
-      "q": "What is Velma famous for losing?",
+      "q": "What is Velma famous for losing at the worst possible moment?",
       "choices": [
         "Her keys",
         "Her glasses",
@@ -301,29 +301,29 @@
     },
     {
       "id": "scb-028",
-      "q": "What is the name of the spinoff with Scrappy?",
+      "q": "What was the title of the 1979 TV series that introduced Scrappy-Doo?",
       "choices": [
-        "Puppy Tales",
-        "Mystery Kids",
-        "Scooby and Shaggy",
+        "The Puppy Hour",
+        "A Pup Named Scooby-Doo",
+        "The 13 Ghosts of Scooby-Doo",
         "Scooby-Doo and Scrappy-Doo"
       ],
       "correct": 3
     },
     {
       "id": "scb-029",
-      "q": "What is the name of the studio that made the original show?",
+      "q": "Which animation studio produced the original Scooby-Doo series?",
       "choices": [
         "Hanna-Barbera",
         "Disney",
         "Nickelodeon",
-        "Pixar"
+        "Filmation"
       ],
       "correct": 0
     },
     {
       "id": "scb-030",
-      "q": "Who drives the Mystery Machine?",
+      "q": "Who normally drives the Mystery Machine?",
       "choices": [
         "Shaggy",
         "Fred",
@@ -336,7 +336,7 @@
       "id": "scb-031",
       "q": "In what year did Scooby-Doo, Where Are You! first air?",
       "choices": [
-        "1985",
+        "1975",
         "2002",
         "1969",
         "1955"
@@ -345,12 +345,12 @@
     },
     {
       "id": "scb-032",
-      "q": "What is the name of Scooby-Doo's cousin, who is also a talking dog?",
+      "q": "What is the name of Scooby-Doo's dimwitted cousin who lives in a swamp?",
       "choices": [
         "Scooby-Dum",
         "Scrappy-Doo",
         "Scooby-Dee",
-        "Scooby-Loo"
+        "Yabba-Doo"
       ],
       "correct": 0
     },
@@ -383,7 +383,7 @@
         "Blake",
         "Dinkley",
         "Rogers",
-        "Smith"
+        "Jones"
       ],
       "correct": 0
     },
@@ -405,51 +405,51 @@
         "Rogers",
         "Jones",
         "Blake",
-        "Smith"
+        "Dinkley"
       ],
       "correct": 0
     },
     {
       "id": "scb-038",
-      "q": "Who was the classic voice of Scooby-Doo?",
+      "q": "Who was the original voice of Scooby-Doo, from 1969 until his death in 1997?",
       "choices": [
         "Don Messick",
         "Casey Kasem",
         "Frank Welker",
-        "Scott Innes"
+        "Daws Butler"
       ],
       "correct": 0
     },
     {
       "id": "scb-039",
-      "q": "Who was the classic voice of Shaggy?",
+      "q": "Who was the original voice of Shaggy Rogers, from 1969 to 1997?",
       "choices": [
         "Casey Kasem",
         "Don Messick",
         "Frank Welker",
-        "Matthew Lillard"
+        "Daws Butler"
       ],
       "correct": 0
     },
     {
       "id": "scb-040",
-      "q": "Who has been the voice of Fred since the original series?",
+      "q": "Who has been the voice of Fred Jones ever since the original 1969 series?",
       "choices": [
         "Frank Welker",
         "Casey Kasem",
         "Don Messick",
-        "Scott Innes"
+        "Daws Butler"
       ],
       "correct": 0
     },
     {
       "id": "scb-041",
-      "q": "Who created Scooby-Doo for Hanna-Barbera?",
+      "q": "Which two writers created Scooby-Doo for Hanna-Barbera?",
       "choices": [
         "Joe Ruby and Ken Spears",
         "William Hanna and Joseph Barbera",
-        "Iwao Takamoto and Joe Ruby",
-        "Hanna and Barbera"
+        "Iwao Takamoto and Don Messick",
+        "Daws Butler and Bill Hanna"
       ],
       "correct": 0
     },
@@ -459,8 +459,8 @@
       "choices": [
         "Scoobert",
         "Samuel",
-        "Scott",
-        "Steven"
+        "Norville",
+        "Scoobford"
       ],
       "correct": 0
     },
@@ -477,29 +477,29 @@
     },
     {
       "id": "scb-044",
-      "q": "What is the name of the 2020 animated Scooby-Doo movie?",
+      "q": "What is the title of the animated Scooby-Doo movie released in 2020?",
       "choices": [
         "Scoob!",
         "Scooby-Doo!",
-        "Scooby-Doo, Where Are You!",
+        "Scooby-Doo and the Witch's Ghost",
         "Scooby-Doo on Zombie Island"
       ],
       "correct": 0
     },
     {
       "id": "scb-045",
-      "q": "Who designed the original character of Scooby-Doo?",
+      "q": "Which artist designed the original Scooby-Doo character for Hanna-Barbera?",
       "choices": [
         "Iwao Takamoto",
         "Joe Ruby",
         "Ken Spears",
-        "Frank Welker"
+        "William Hanna"
       ],
       "correct": 0
     },
     {
       "id": "scb-046",
-      "q": "What is the name of the 1970s Scooby-Doo series with celebrity guest stars?",
+      "q": "What was the title of the 1970s Scooby-Doo series in which real celebrity guest stars joined the gang?",
       "choices": [
         "The New Scooby-Doo Movies",
         "Scooby-Doo and Scrappy-Doo",
@@ -510,7 +510,7 @@
     },
     {
       "id": "scb-047",
-      "q": "What colour is Velma's turtleneck sweater?",
+      "q": "What colour is Velma's classic turtleneck sweater in the original series?",
       "choices": [
         "Orange",
         "Red",
@@ -521,11 +521,11 @@
     },
     {
       "id": "scb-048",
-      "q": "Who founded the Hanna-Barbera studio?",
+      "q": "Who founded the Hanna-Barbera animation studio in 1957?",
       "choices": [
         "William Hanna and Joseph Barbera",
         "Joe Ruby and Ken Spears",
-        "Iwao Takamoto and Joe Ruby",
+        "Iwao Takamoto and Joseph Barbera",
         "Walt Disney and Ub Iwerks"
       ],
       "correct": 0

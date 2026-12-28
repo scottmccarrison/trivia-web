@@ -15,12 +15,12 @@
     },
     {
       "id": "hum-002",
-      "q": "What genetic condition is caused by an extra Y chromosome (XYY)?",
+      "q": "What genetic condition occurs when a male is born with an extra Y chromosome?",
       "choices": [
         "Turner's syndrome",
         "Down syndrome",
-        "XYY syndrome (Jacobs syndrome)",
-        "Cystic fibrosis"
+        "Jacobs syndrome",
+        "Klinefelter syndrome"
       ],
       "correct": 2
     },
@@ -59,7 +59,7 @@
     },
     {
       "id": "hum-006",
-      "q": "Human cells typically have how many copies of each gene?",
+      "q": "How many copies of each autosomal gene does a typical human body cell carry?",
       "choices": [
         "1",
         "2",
@@ -81,7 +81,7 @@
     },
     {
       "id": "hum-008",
-      "q": "What is the powerhouse of the eukaryotic animal cell?",
+      "q": "What is often called the powerhouse of the human cell?",
       "choices": [
         "Golgi apparatus",
         "Nucleus",
@@ -92,12 +92,12 @@
     },
     {
       "id": "hum-009",
-      "q": "What is the control center of the nervous system?",
+      "q": "What is the control center of the human nervous system?",
       "choices": [
         "Brain",
         "Spinal cord",
-        "Cerebellum only",
-        "Heart"
+        "Cerebellum",
+        "Pituitary gland"
       ],
       "correct": 0
     },
@@ -116,7 +116,7 @@
       "id": "hum-011",
       "q": "What molecule carries genetic instructions in humans?",
       "choices": [
-        "RNA only",
+        "RNA",
         "ATP",
         "DNA",
         "Glucose"
@@ -147,7 +147,7 @@
     },
     {
       "id": "hum-014",
-      "q": "What blood cells primarily fight infection?",
+      "q": "What component of human blood primarily fights infection?",
       "choices": [
         "Platelets",
         "Red blood cells",
@@ -173,7 +173,7 @@
       "choices": [
         "Purple",
         "Dark red",
-        "Bright blue",
+        "Blue",
         "Green"
       ],
       "correct": 1
@@ -202,22 +202,22 @@
     },
     {
       "id": "hum-019",
-      "q": "Which bone protects the brain?",
+      "q": "Which bony structure encloses and protects the brain?",
       "choices": [
-        "The femur",
-        "The skull",
-        "The spine",
-        "The rib cage"
+        "Femur",
+        "Skull",
+        "Spine",
+        "Rib cage"
       ],
       "correct": 1
     },
     {
       "id": "hum-020",
-      "q": "What part of the eye focuses light onto the retina?",
+      "q": "What part of the eye changes shape to focus light onto the retina?",
       "choices": [
         "Iris",
-        "Cornea and lens",
-        "Retina",
+        "Lens",
+        "Cornea",
         "Pupil"
       ],
       "correct": 1
@@ -283,8 +283,8 @@
       "choices": [
         "Small intestine",
         "Large intestine",
-        "The liver",
-        "The stomach"
+        "Liver",
+        "Stomach"
       ],
       "correct": 2
     }

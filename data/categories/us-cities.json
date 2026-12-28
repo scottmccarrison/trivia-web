@@ -4,485 +4,485 @@
   "questions": [
     {
       "id": "uct-001",
-      "q": "In which U.S. state is the city of New York City located?",
+      "q": "In which city is the Gateway Arch located?",
       "choices": [
-        "Colorado",
-        "New York",
-        "Dallas County",
-        "Nevada"
+        "St. Louis",
+        "Chicago",
+        "Cincinnati",
+        "Indianapolis"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "uct-002",
       "q": "Harvard University is located in which city?",
       "choices": [
         "Providence",
-        "New York",
-        "Washington D.C.",
+        "New Haven",
+        "Boston",
         "Cambridge"
       ],
       "correct": 3
     },
     {
       "id": "uct-003",
-      "q": "In which U.S. state is the city of Houston located?",
+      "q": "In which city would you find the Alamo?",
       "choices": [
-        "Suffolk County",
-        "Alaska",
-        "Lancaster County",
-        "Harris County"
+        "El Paso",
+        "Houston",
+        "San Antonio",
+        "Austin"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "uct-004",
       "q": "The Space Needle is located in which city?",
       "choices": [
-        "Los Angles",
-        "Toronto",
+        "Los Angeles",
         "Seattle",
-        "Vancouver"
+        "Portland",
+        "San Diego"
       ],
       "correct": 1
     },
     {
       "id": "uct-005",
-      "q": "In which U.S. state is the city of San Antonio located?",
+      "q": "In which city is the Liberty Bell housed?",
       "choices": [
-        "Nevada",
-        "District of Columbia",
-        "Guilford County",
-        "Bexar County"
+        "Philadelphia",
+        "Boston",
+        "New York City",
+        "Baltimore"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "uct-006",
+      "q": "Which city is home to the Empire State Building?",
+      "choices": [
+        "Chicago",
+        "Los Angeles",
+        "Boston",
+        "New York City"
       ],
       "correct": 3
     },
     {
-      "id": "uct-006",
-      "q": "What was the most populous city in the Americas in 2015?",
+      "id": "uct-007",
+      "q": "The Golden Gate Bridge spans the entrance to the bay of which city?",
       "choices": [
-        "New York",
-        "So Paulo",
-        "Mexico City",
+        "Oakland",
+        "San Francisco",
+        "San Diego",
         "Los Angeles"
       ],
       "correct": 1
     },
     {
-      "id": "uct-007",
-      "q": "In which U.S. state is the city of San Diego located?",
+      "id": "uct-008",
+      "q": "In which city does the Willis Tower stand?",
       "choices": [
-        "New York",
-        "Lubbock County",
-        "Pinellas County",
-        "San Diego County"
+        "New York City",
+        "Houston",
+        "Philadelphia",
+        "Chicago"
       ],
       "correct": 3
     },
     {
-      "id": "uct-008",
-      "q": "In which U.S. state is the city of Dallas located?",
-      "choices": [
-        "Sacramento County",
-        "Orleans Parish",
-        "Dallas County",
-        "Tarrant County"
-      ],
-      "correct": 1
-    },
-    {
       "id": "uct-009",
-      "q": "In which U.S. state is the city of Charlotte located?",
+      "q": "In which city is the Country Music Hall of Fame located?",
       "choices": [
-        "Mecklenburg County",
-        "Forsyth County",
-        "Adams County",
-        "Bernalillo County"
+        "Memphis",
+        "Nashville",
+        "Louisville",
+        "Austin"
       ],
       "correct": 1
     },
     {
       "id": "uct-010",
-      "q": "In which U.S. state is the city of Jacksonville located?",
+      "q": "In which city is the Rock and Roll Hall of Fame located?",
       "choices": [
-        "Wagoner County",
-        "Dallas County",
-        "Duval County",
-        "Alameda County"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "uct-011",
-      "q": "In which U.S. state is the city of Fort Worth located?",
-      "choices": [
-        "King County",
-        "Guilford County",
-        "Denton County",
-        "Durham County"
+        "Detroit",
+        "Memphis",
+        "Cleveland",
+        "New Orleans"
       ],
       "correct": 2
     },
     {
-      "id": "uct-012",
-      "q": "In which U.S. state is the city of Indianapolis located?",
+      "id": "uct-011",
+      "q": "Which U.S. city is known as the \"Windy City\"?",
       "choices": [
-        "Cuyahoga County",
-        "Durham County",
-        "Marion County",
-        "Jackson County"
+        "Boston",
+        "San Francisco",
+        "Minneapolis",
+        "Chicago"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "uct-012",
+      "q": "Which city is nicknamed the \"Big Easy\"?",
+      "choices": [
+        "Memphis",
+        "Baton Rouge",
+        "New Orleans",
+        "Miami"
       ],
       "correct": 2
     },
     {
       "id": "uct-013",
-      "q": "In which U.S. state is the city of San Francisco located?",
+      "q": "Which city is known as the \"City of Brotherly Love\"?",
       "choices": [
-        "Tarrant County",
-        "Marion County",
-        "Alaska",
-        "California"
+        "Baltimore",
+        "Philadelphia",
+        "Providence",
+        "Boston"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "uct-014",
+      "q": "Which city is nicknamed the \"Motor City\"?",
+      "choices": [
+        "Cleveland",
+        "Indianapolis",
+        "Pittsburgh",
+        "Detroit"
       ],
       "correct": 3
     },
     {
-      "id": "uct-014",
-      "q": "In which U.S. state is the city of Seattle located?",
-      "choices": [
-        "Denton County",
-        "Kleberg County",
-        "King County",
-        "Alaska"
-      ],
-      "correct": 2
-    },
-    {
       "id": "uct-015",
-      "q": "In which U.S. state is the city of Denver located?",
+      "q": "Which city is known as the \"Mile High City\"?",
       "choices": [
-        "Lubbock County",
-        "Hillsborough County",
-        "Colorado",
-        "King County"
+        "Denver",
+        "Salt Lake City",
+        "Albuquerque",
+        "Phoenix"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "uct-016",
-      "q": "In which U.S. state is the city of Washington, D.C. located?",
+      "q": "Which city is nicknamed the \"Emerald City\"?",
       "choices": [
-        "Wayne County",
-        "Duval County",
-        "District of Columbia",
-        "Ramsey County"
+        "Portland",
+        "San Francisco",
+        "Seattle",
+        "Denver"
       ],
       "correct": 2
     },
     {
       "id": "uct-017",
-      "q": "In which U.S. state is the city of Nashville located?",
+      "q": "Which city is known as \"Beantown\"?",
       "choices": [
-        "Davidson County",
-        "Wagoner County",
-        "Ramsey County",
-        "Miami-Dade County"
+        "Providence",
+        "Baltimore",
+        "Hartford",
+        "Boston"
       ],
       "correct": 3
     },
     {
       "id": "uct-018",
-      "q": "In which U.S. state is the city of Oklahoma City located?",
+      "q": "Which city is known as the \"Steel City\"?",
       "choices": [
-        "Cleveland County",
-        "Washoe County",
-        "Dallas County",
-        "Forsyth County"
+        "Cleveland",
+        "Pittsburgh",
+        "Buffalo",
+        "Gary"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "uct-019",
-      "q": "In which U.S. state is the city of El Paso located?",
+      "q": "Which city is nicknamed \"Music City\"?",
       "choices": [
-        "Denton County",
-        "Adams County",
-        "El Paso County",
-        "Jackson County"
+        "Memphis",
+        "Austin",
+        "Nashville",
+        "Branson"
       ],
       "correct": 2
     },
     {
       "id": "uct-020",
-      "q": "In which U.S. state is the city of Boston located?",
+      "q": "Which city is home to Fenway Park?",
       "choices": [
-        "Kleberg County",
-        "Suffolk County",
-        "Sedgwick County",
-        "Ramsey County"
+        "New York City",
+        "Boston",
+        "Philadelphia",
+        "Chicago"
       ],
       "correct": 1
     },
     {
       "id": "uct-021",
-      "q": "In which U.S. state is the city of Las Vegas located?",
+      "q": "Wrigley Field, home of the Cubs, is in which city?",
       "choices": [
-        "Dallas County",
-        "Denton County",
-        "Fayette County",
-        "Clark County"
+        "Chicago",
+        "St. Louis",
+        "Cincinnati",
+        "Milwaukee"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "uct-022",
+      "q": "Lambeau Field is located in which city?",
+      "choices": [
+        "Green Bay",
+        "Milwaukee",
+        "Minneapolis",
+        "Detroit"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "uct-023",
+      "q": "Churchill Downs, home of the Kentucky Derby, is in which city?",
+      "choices": [
+        "Lexington",
+        "Nashville",
+        "Indianapolis",
+        "Louisville"
       ],
       "correct": 3
     },
     {
-      "id": "uct-022",
-      "q": "In which U.S. state is the city of Detroit located?",
+      "id": "uct-024",
+      "q": "The Rose Bowl football game is played in which city?",
       "choices": [
-        "Miami-Dade County",
-        "Wayne County",
-        "Ramsey County",
-        "Bernalillo County"
+        "Los Angeles",
+        "Pasadena",
+        "Anaheim",
+        "San Diego"
       ],
       "correct": 1
     },
     {
-      "id": "uct-023",
-      "q": "In which U.S. state is the city of Memphis located?",
-      "choices": [
-        "Shelby County",
-        "New York",
-        "Guilford County",
-        "Forsyth County"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "uct-024",
-      "q": "In which U.S. state is the city of Albuquerque located?",
-      "choices": [
-        "Douglas County",
-        "Nevada",
-        "Alaska",
-        "Bernalillo County"
-      ],
-      "correct": 3
-    },
-    {
       "id": "uct-025",
-      "q": "In which U.S. state is the city of Tucson located?",
+      "q": "Johnson Space Center is located in which city?",
       "choices": [
-        "Pima County",
-        "San Diego County",
-        "Fayette County",
-        "District of Columbia"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "uct-026",
-      "q": "In which U.S. state is the city of Sacramento located?",
-      "choices": [
-        "Douglas County",
-        "Cleveland County",
-        "Sacramento County",
-        "Shelby County"
+        "Cape Canaveral",
+        "Huntsville",
+        "Houston",
+        "Pasadena"
       ],
       "correct": 2
     },
     {
-      "id": "uct-027",
-      "q": "In which U.S. state is the city of Kansas City located?",
+      "id": "uct-026",
+      "q": "Graceland, the former home of Elvis Presley, is in which city?",
       "choices": [
-        "El Paso County",
-        "Duval County",
-        "Suffolk County",
-        "Jackson County"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "uct-028",
-      "q": "In which U.S. state is the city of Mesa located?",
-      "choices": [
-        "Maricopa County",
-        "Bexar County",
-        "Lubbock County",
-        "Lancaster County"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "uct-029",
-      "q": "In which U.S. state is the city of Atlanta located?",
-      "choices": [
-        "Alameda County",
-        "DeKalb County",
-        "Pima County",
-        "Lubbock County"
+        "Nashville",
+        "Memphis",
+        "Baton Rouge",
+        "Tupelo"
       ],
       "correct": 1
     },
     {
-      "id": "uct-030",
-      "q": "In which U.S. state is the city of Omaha located?",
+      "id": "uct-027",
+      "q": "In which city is the U.S. Naval Academy located?",
       "choices": [
-        "Washoe County",
-        "Douglas County",
-        "San Diego County",
-        "District of Columbia"
+        "Norfolk",
+        "Annapolis",
+        "Newport",
+        "San Diego"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "uct-028",
+      "q": "Yale University is located in which city?",
+      "choices": [
+        "Providence",
+        "New Haven",
+        "Princeton",
+        "Cambridge"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "uct-029",
+      "q": "The University of Michigan is located in which city?",
+      "choices": [
+        "Lansing",
+        "Madison",
+        "Columbus",
+        "Ann Arbor"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "uct-030",
+      "q": "In which city would you walk the Freedom Trail?",
+      "choices": [
+        "Philadelphia",
+        "Boston",
+        "Washington, D.C.",
+        "Charleston"
       ],
       "correct": 1
     },
     {
       "id": "uct-031",
-      "q": "In which U.S. state is the city of Colorado Springs located?",
+      "q": "Which city is the capital of Texas?",
       "choices": [
-        "El Paso County",
-        "Harris County",
-        "San Diego County",
-        "Miami-Dade County"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "uct-032",
-      "q": "In which U.S. state is the city of Miami located?",
-      "choices": [
-        "Colorado",
-        "Bernalillo County",
-        "Miami-Dade County",
-        "DeKalb County"
+        "Houston",
+        "San Antonio",
+        "Austin",
+        "Dallas"
       ],
       "correct": 2
     },
     {
-      "id": "uct-033",
-      "q": "In which U.S. state is the city of Oakland located?",
+      "id": "uct-032",
+      "q": "Which city is the capital of California?",
       "choices": [
-        "Allen County",
-        "Cleveland County",
-        "Alameda County",
-        "Shelby County"
+        "Sacramento",
+        "Los Angeles",
+        "San Francisco",
+        "San Diego"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "uct-033",
+      "q": "Which city is the capital of Florida?",
+      "choices": [
+        "Miami",
+        "Jacksonville",
+        "Tallahassee",
+        "Orlando"
       ],
       "correct": 2
     },
     {
       "id": "uct-034",
-      "q": "In which U.S. state is the city of Minneapolis located?",
+      "q": "Which city is the capital of New York State?",
       "choices": [
-        "Durham County",
-        "Miami-Dade County",
-        "Hennepin County",
-        "Harris County"
+        "New York City",
+        "Buffalo",
+        "Syracuse",
+        "Albany"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "uct-035",
-      "q": "In which U.S. state is the city of Tulsa located?",
+      "q": "Which city is the capital of Illinois?",
       "choices": [
-        "New York",
-        "El Paso County",
-        "Wagoner County",
-        "Missouri"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "uct-036",
-      "q": "In which U.S. state is the city of Wichita located?",
-      "choices": [
-        "Duval County",
-        "Sedgwick County",
-        "Orange County",
-        "Allen County"
+        "Chicago",
+        "Springfield",
+        "Peoria",
+        "Rockford"
       ],
       "correct": 1
     },
     {
-      "id": "uct-037",
-      "q": "In which U.S. state is the city of Arlington located?",
+      "id": "uct-036",
+      "q": "Which is the most populous city in the United States?",
       "choices": [
-        "Fayette County",
-        "Lubbock County",
-        "Bexar County",
-        "Tarrant County"
+        "New York City",
+        "Los Angeles",
+        "Chicago",
+        "Houston"
       ],
-      "correct": 3
+      "correct": 0
+    },
+    {
+      "id": "uct-037",
+      "q": "Which city is home to the famous Ocean Drive beachfront strip?",
+      "choices": [
+        "Miami Beach",
+        "Fort Lauderdale",
+        "Key West",
+        "Daytona Beach"
+      ],
+      "correct": 0
     },
     {
       "id": "uct-038",
-      "q": "In which U.S. state is the city of Aurora located?",
+      "q": "Which city is famous for its Mardi Gras celebrations?",
       "choices": [
-        "Wayne County",
-        "Guilford County",
-        "Durham County",
-        "Adams County"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "uct-039",
-      "q": "In which U.S. state is the city of Tampa located?",
-      "choices": [
-        "Mecklenburg County",
-        "Fayette County",
-        "Hillsborough County",
-        "Hennepin County"
+        "Mobile",
+        "Baton Rouge",
+        "New Orleans",
+        "Lafayette"
       ],
       "correct": 2
     },
     {
-      "id": "uct-040",
-      "q": "In which U.S. state is the city of New Orleans located?",
+      "id": "uct-039",
+      "q": "Which city is known for its deep-dish pizza?",
       "choices": [
-        "Orleans Parish",
-        "Pima County",
-        "Sacramento County",
-        "Jackson County"
+        "New York City",
+        "Detroit",
+        "St. Louis",
+        "Chicago"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "uct-040",
+      "q": "Alcatraz Island lies in the bay of which city?",
+      "choices": [
+        "San Francisco",
+        "San Diego",
+        "Monterey",
+        "Oakland"
       ],
       "correct": 0
     },
     {
       "id": "uct-041",
-      "q": "In which U.S. state is the city of Cleveland located?",
+      "q": "Which city was devastated by Hurricane Katrina in 2005?",
       "choices": [
-        "Cuyahoga County",
-        "Shelby County",
-        "Guilford County",
-        "Cleveland County"
+        "Houston",
+        "Biloxi",
+        "New Orleans",
+        "Mobile"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "uct-042",
-      "q": "In which U.S. state is the city of Orlando located?",
+      "q": "Which city hosted the 1996 Summer Olympics?",
       "choices": [
-        "Clark County",
-        "New York",
-        "Cuyahoga County",
-        "Orange County"
+        "Los Angeles",
+        "Atlanta",
+        "Chicago",
+        "Miami"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "uct-043",
-      "q": "In which U.S. state is the city of Lexington located?",
+      "q": "The U.S. Space & Rocket Center is located in which city?",
       "choices": [
-        "Fayette County",
-        "Missouri",
-        "Guilford County",
-        "DeKalb County"
+        "Huntsville",
+        "Houston",
+        "Cape Canaveral",
+        "Colorado Springs"
       ],
       "correct": 0
     },
     {
       "id": "uct-044",
-      "q": "Which U.S. city is located in New York?",
+      "q": "Which U.S. city straddles the border between Missouri and Kansas?",
       "choices": [
-        "Oakland",
-        "Cleveland",
-        "New York City",
-        "Tulsa"
+        "St. Louis",
+        "Omaha",
+        "Kansas City",
+        "St. Joseph"
       ],
       "correct": 2
     },
@@ -502,33 +502,33 @@
       "q": "Which U.S. city is located in Bexar County?",
       "choices": [
         "Corpus Christi",
-        "St. Louis",
-        "Arlington",
-        "San Antonio"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "uct-047",
-      "q": "Which U.S. city is located in San Diego County?",
-      "choices": [
-        "Arlington",
-        "San Diego",
         "San Antonio",
-        "Fort Worth"
+        "St. Louis",
+        "Arlington"
       ],
       "correct": 1
     },
     {
-      "id": "uct-048",
-      "q": "Which U.S. city is located in Dallas County?",
+      "id": "uct-047",
+      "q": "In which city is the U.S. Air Force Academy located?",
       "choices": [
-        "Dallas",
-        "Winston-Salem",
-        "Tampa",
-        "Saint Paul"
+        "Annapolis",
+        "West Point",
+        "Colorado Springs",
+        "Lexington"
       ],
-      "correct": 0
+      "correct": 2
+    },
+    {
+      "id": "uct-048",
+      "q": "The University of Wisconsin is located in which city?",
+      "choices": [
+        "Milwaukee",
+        "Madison",
+        "Minneapolis",
+        "Chicago"
+      ],
+      "correct": 1
     },
     {
       "id": "uct-049",
@@ -554,25 +554,25 @@
     },
     {
       "id": "uct-051",
-      "q": "Which U.S. city is located in Denton County?",
+      "q": "The Pro Football Hall of Fame is located in which city?",
       "choices": [
-        "North Las Vegas",
-        "Fort Worth",
-        "Denver",
-        "Colorado Springs"
+        "Canton",
+        "Columbus",
+        "Dayton",
+        "Springfield"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "uct-052",
       "q": "Which U.S. city is located in Marion County?",
       "choices": [
         "Lubbock",
+        "Indianapolis",
         "New York City",
-        "Durham",
-        "Indianapolis"
+        "Durham"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "uct-053",
@@ -598,25 +598,25 @@
     },
     {
       "id": "uct-055",
-      "q": "Which U.S. city is located in Colorado?",
+      "q": "In which city is the oldest public park in the United States?",
       "choices": [
-        "Denver",
-        "Tulsa",
-        "Tampa",
-        "Fort Worth"
+        "Philadelphia",
+        "Charleston",
+        "New York City",
+        "Boston"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "uct-056",
-      "q": "Which U.S. city is located in District of Columbia?",
+      "q": "The NBA's Trail Blazers play in which city?",
       "choices": [
-        "Orlando",
-        "Anchorage",
-        "Aurora",
-        "Washington, D.C."
+        "Seattle",
+        "Sacramento",
+        "Portland",
+        "Oklahoma City"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "uct-057",
@@ -631,25 +631,25 @@
     },
     {
       "id": "uct-058",
-      "q": "Which U.S. city is located in Cleveland County?",
+      "q": "Which is the largest city in Ohio by population?",
       "choices": [
-        "Oklahoma City",
-        "Winston-Salem",
-        "New York City",
-        "Tucson"
+        "Cleveland",
+        "Cincinnati",
+        "Toledo",
+        "Columbus"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "uct-059",
-      "q": "Which U.S. city is located in El Paso County?",
+      "q": "Which is the largest city in Arizona by population?",
       "choices": [
-        "El Paso",
-        "Lubbock",
-        "Oakland",
-        "Reno"
+        "Tucson",
+        "Phoenix",
+        "Mesa",
+        "Scottsdale"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "uct-060",

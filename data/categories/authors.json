@@ -4,7 +4,7 @@
   "questions": [
     {
       "id": "aut-001",
-      "q": "Who wrote the novel Pride and Prejudice?",
+      "q": "Which English novelist wrote Pride and Prejudice?",
       "choices": [
         "Jane Austen",
         "Charlotte Brontë",
@@ -92,7 +92,7 @@
     },
     {
       "id": "aut-009",
-      "q": "Who wrote The Odyssey (ancient Greek epic)?",
+      "q": "Who wrote the ancient Greek epic poem The Odyssey?",
       "choices": [
         "Homer",
         "Sophocles",
@@ -151,8 +151,8 @@
       "choices": [
         "Alice Walker",
         "Toni Morrison",
-        "Gloria Naylor",
-        "Jesmyn Ward"
+        "Paule Marshall",
+        "Zora Neale Hurston"
       ],
       "correct": 1
     },
@@ -169,14 +169,14 @@
     },
     {
       "id": "aut-016",
-      "q": "Which writer created Hercule Poirot?",
+      "q": "Which author wrote the novel David Copperfield?",
       "choices": [
-        "Arthur Conan Doyle",
-        "Dorothy L. Sayers",
-        "Raymond Chandler",
-        "Agatha Christie"
+        "William Makepeace Thackeray",
+        "Elizabeth Gaskell",
+        "Charles Dickens",
+        "George Eliot"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "aut-017",
@@ -246,14 +246,14 @@
     },
     {
       "id": "aut-023",
-      "q": "Who wrote Brave New World?",
+      "q": "Which author wrote the novella Animal Farm?",
       "choices": [
-        "George Orwell",
-        "Ray Bradbury",
-        "Aldous Huxley",
-        "H. G. Wells"
+        "Evelyn Waugh",
+        "Graham Greene",
+        "J. B. Priestley",
+        "George Orwell"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "aut-024",

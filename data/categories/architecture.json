@@ -4,12 +4,12 @@
   "questions": [
     {
       "id": "arc-001",
-      "q": "Who designed Fallingwater?",
+      "q": "Who designed Fallingwater in Pennsylvania?",
       "choices": [
         "Frank Lloyd Wright",
         "Le Corbusier",
-        "Zaha Hadid",
-        "Frank Gehry"
+        "Frank Gehry",
+        "Eero Saarinen"
       ],
       "correct": 0
     },
@@ -26,22 +26,22 @@
     },
     {
       "id": "arc-003",
-      "q": "What is a cantilever?",
+      "q": "What is a cantilever in construction?",
       "choices": [
-        "A type of roof tile",
-        "A stained glass panel",
+        "A beam fixed firmly at both ends",
+        "A brace set diagonally between two posts",
         "A beam supported at only one end",
-        "A column base"
+        "A joint reinforced with a steel plate"
       ],
       "correct": 2
     },
     {
       "id": "arc-004",
-      "q": "Which building is famous for its glass pyramid entrance?",
+      "q": "Which museum is famous for the glass pyramid at its entrance?",
       "choices": [
-        "The Colosseum",
-        "Hagia Sophia",
-        "The Pantheon",
+        "The British Museum",
+        "The Metropolitan Museum of Art",
+        "The Vatican Museums",
         "The Louvre"
       ],
       "correct": 3
@@ -59,34 +59,34 @@
     },
     {
       "id": "arc-006",
-      "q": "What is a blueprint in architecture?",
+      "q": "What is an architectural blueprint?",
       "choices": [
-        "A paint sample",
-        "A technical drawing of a building design",
-        "A brick type",
-        "A foundation drill"
+        "An itemized list of construction costs",
+        "A technical drawing used to plan a building",
+        "A sample of exterior brickwork",
+        "A permit issued by the city"
       ],
       "correct": 1
     },
     {
       "id": "arc-007",
-      "q": "Which ancient structure is a large amphitheater in Rome?",
+      "q": "Which ancient Roman structure was a vast amphitheater?",
       "choices": [
-        "The Parthenon",
-        "Stonehenge",
+        "The Pantheon",
         "The Colosseum",
-        "The Pyramids"
+        "The Circus Maximus",
+        "The Baths of Caracalla"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "arc-008",
       "q": "What characterizes Brutalist architecture?",
       "choices": [
-        "Only glass curtains",
-        "Thatched roofs",
-        "Log cabin walls",
-        "Raw concrete and bold geometric forms"
+        "Ornately carved stone facades",
+        "Slender steel and glass towers",
+        "Timber frames with thatched roofs",
+        "Raw concrete and blocky geometric forms"
       ],
       "correct": 3
     },
@@ -105,49 +105,49 @@
       "id": "arc-010",
       "q": "What is a flying buttress?",
       "choices": [
-        "A type of window seat",
-        "An exterior support arch that carries roof thrust",
-        "A spiral stair",
-        "A garden path"
+        "An interior column that carries the roof load",
+        "An exterior arch that braces a wall from outside",
+        "A decorative pinnacle placed atop a gable",
+        "A stone vault that covers a nave"
       ],
       "correct": 1
     },
     {
       "id": "arc-011",
-      "q": "Which city’s skyline is known for the Burj Khalifa?",
+      "q": "Which city's skyline features the Burj Khalifa, the world's tallest building?",
       "choices": [
-        "Tokyo",
-        "Paris",
+        "Abu Dhabi",
+        "Doha",
         "Dubai",
-        "Rome"
+        "Riyadh"
       ],
       "correct": 2
     },
     {
       "id": "arc-012",
-      "q": "What is a keystone?",
+      "q": "What is a keystone in masonry?",
       "choices": [
-        "A garden stone",
-        "A type of marble",
-        "A roof drain",
-        "The central stone at the top of an arch"
+        "The carved base supporting a column",
+        "The sloped slab that crowns a wall",
+        "The central stone at the top of an arch",
+        "The block that anchors a roof truss"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "arc-013",
-      "q": "Which style is the Parthenon an example of?",
+      "q": "The Parthenon in Athens is a landmark of which architectural tradition?",
       "choices": [
         "Classical Greek",
-        "Gothic",
+        "Gothic Revival",
         "Art Deco",
-        "Modernist"
+        "Brutalist"
       ],
       "correct": 0
     },
     {
       "id": "arc-014",
-      "q": "Who is known as a pioneer of modern architecture and the phrase \"form follows function\"?",
+      "q": "Who is credited with the phrase \"form follows function\" in modern architecture?",
       "choices": [
         "Andrea Palladio",
         "Louis Sullivan",
@@ -160,10 +160,10 @@
       "id": "arc-015",
       "q": "What is a vault in architecture?",
       "choices": [
-        "A basement safe",
-        "A window bay",
-        "An arched structure that forms a ceiling or roof",
-        "A column capital"
+        "A sunken courtyard open to the sky",
+        "A projecting porch over an entrance",
+        "An arched structure forming a ceiling or roof",
+        "A tapering tower above a crossing"
       ],
       "correct": 2
     },
@@ -172,7 +172,7 @@
       "q": "Which famous church in Barcelona was designed by Antoni Gaudí?",
       "choices": [
         "Notre-Dame",
-        "St. Peter’s Basilica",
+        "St. Peter's Basilica",
         "Westminster Abbey",
         "Sagrada Família"
       ],
@@ -180,67 +180,67 @@
     },
     {
       "id": "arc-017",
-      "q": "What is a facade?",
+      "q": "What is the facade of a building?",
       "choices": [
-        "The front or exterior face of a building",
-        "The foundation concrete",
-        "A type of nail",
-        "A roof truss"
+        "The exterior front face of a building",
+        "The internal load-bearing frame",
+        "The pitched surface of a roof",
+        "The underground foundation slab"
       ],
       "correct": 0
     },
     {
       "id": "arc-018",
-      "q": "Which ancient wonder includes the Great Pyramid of Giza?",
+      "q": "Which ancient wonder is the only one still largely standing today?",
       "choices": [
-        "Hanging Gardens of Babylon",
-        "Great Pyramid of Giza",
-        "Colossus of Rhodes",
-        "Lighthouse of Alexandria"
+        "The Colossus of Rhodes",
+        "The Hanging Gardens of Babylon",
+        "The Lighthouse of Alexandria",
+        "The Great Pyramid of Giza"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "arc-019",
       "q": "What is modular construction?",
       "choices": [
-        "Hand-carved stone only",
-        "Thatch weaving",
-        "Building from prefabricated repeated units",
-        "Glass blowing"
+        "Carving each stone to fit by hand",
+        "Assembling prefabricated repeating units",
+        "Pouring one continuous concrete shell",
+        "Stacking timber logs horizontally"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "arc-020",
-      "q": "Who designed the Seagram Building (with Philip Johnson)?",
+      "q": "Which New York skyscraper, completed in 1958, was designed by Mies van der Rohe with Philip Johnson?",
       "choices": [
-        "Le Corbusier",
-        "Walter Gropius",
-        "Alvar Aalto",
-        "Ludwig Mies van der Rohe"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "arc-021",
-      "q": "What does \"load-bearing wall\" mean?",
-      "choices": [
-        "A wall that supports structural weight above",
-        "A painted accent wall",
-        "A garden fence",
-        "A glass partition only"
+        "The Seagram Building",
+        "The Lever House",
+        "The Chrysler Building",
+        "The Woolworth Building"
       ],
       "correct": 0
     },
     {
-      "id": "arc-022",
-      "q": "Which city is known for Art Deco architecture on Ocean Drive?",
+      "id": "arc-021",
+      "q": "What does it mean when a wall is described as load-bearing?",
       "choices": [
-        "Cairo",
+        "It only divides interior rooms",
+        "It is built purely for decoration",
+        "It carries the structural weight above it",
+        "It is glazed from floor to ceiling"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "arc-022",
+      "q": "Which US city's Ocean Drive is famous for its Art Deco buildings?",
+      "choices": [
+        "Chicago",
         "Miami Beach",
-        "Osaka",
-        "Stockholm"
+        "Kansas City",
+        "Buffalo"
       ],
       "correct": 1
     },
@@ -248,12 +248,12 @@
       "id": "arc-023",
       "q": "What is a portico?",
       "choices": [
-        "A basement",
-        "A roof gutter",
-        "A porch leading to the entrance of a building",
-        "A stained-glass dome"
+        "A small dome crowning a staircase",
+        "A recessed niche set into a wall",
+        "A balcony projecting from an upper floor",
+        "A porch with columns leading to an entrance"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "arc-024",
@@ -261,21 +261,21 @@
       "choices": [
         "Bjarke Ingels",
         "Renzo Piano",
-        "Herzog & de Meuron",
-        "Fariborz Sahba"
+        "Fariborz Sahba",
+        "Tadao Ando"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "arc-025",
       "q": "What is adaptive reuse in architecture?",
       "choices": [
-        "Repurposing an existing building for a new use",
-        "Demolishing and replacing",
-        "Painting only",
-        "Landscaping only"
+        "Demolishing a site and rebuilding anew",
+        "Giving an existing building a new purpose",
+        "Restoring a building to its original state",
+        "Converting a drawing into a scale model"
       ],
-      "correct": 0
+      "correct": 1
     }
   ]
 }

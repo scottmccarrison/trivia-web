@@ -4,7 +4,7 @@
   "questions": [
     {
       "id": "atg-001",
-      "q": "What is the main character's name in Avatar: The Last Airbender?",
+      "q": "Who is the main character of Avatar: The Last Airbender?",
       "choices": [
         "Aang",
         "Zuko",
@@ -15,40 +15,40 @@
     },
     {
       "id": "atg-002",
-      "q": "What element does Aang master first in the show arc?",
+      "q": "Which element does Aang learn to bend first during the series?",
       "choices": [
-        "Fire",
+        "Water",
         "Earth",
-        "Metal",
-        "Air (he is an Airbender)"
+        "Fire",
+        "Energy"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "atg-003",
-      "q": "What is the Avatar's job?",
+      "q": "What is the Avatar's role in the world?",
       "choices": [
-        "Sell noodles",
-        "Race penguins",
-        "Keep balance among the four nations",
-        "Rule the Fire Nation only"
+        "To rule over all four nations",
+        "To lead the Fire Nation's armies",
+        "To guard the spirit world's portals",
+        "To keep balance among the four nations"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "atg-004",
-      "q": "Who is the waterbending sister who travels with Aang?",
+      "q": "Who is the waterbending girl who travels with Aang?",
       "choices": [
         "Yue",
         "Katara",
         "Azula",
         "Toph"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "atg-005",
-      "q": "Who is Katara's funny brother?",
+      "q": "Who is Katara's brother?",
       "choices": [
         "Sokka",
         "Zuko",
@@ -59,18 +59,18 @@
     },
     {
       "id": "atg-006",
-      "q": "What are the four elements?",
+      "q": "What are the four elements benders can control?",
       "choices": [
-        "Wood, Ice, Wind, Sand",
-        "Light, Dark, Star, Moon",
-        "Brick, Clay, Mud, Steam",
-        "Water, Earth, Fire, Air"
+        "Water, Earth, Fire, Air",
+        "Lightning, Metal, Ice, Steam",
+        "Wood, Wind, Sand, Stone",
+        "Light, Shadow, Sun, Moon"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "atg-007",
-      "q": "Who is the Fire Nation prince chasing Aang?",
+      "q": "Who is the Fire Nation prince who hunts Aang?",
       "choices": [
         "Iroh",
         "Bumi",
@@ -88,71 +88,71 @@
         "Ozai",
         "Zhao"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "atg-009",
       "q": "What is Appa?",
       "choices": [
         "Aang's flying bison",
-        "A wolf",
-        "A horse",
+        "A winged lemur",
+        "A polar bear dog",
         "A dragon"
       ],
       "correct": 0
     },
     {
       "id": "atg-010",
-      "q": "What is Momo?",
+      "q": "What kind of animal is Momo?",
       "choices": [
-        "A fish",
-        "A dog",
-        "A bat",
+        "A flying bison",
+        "A polar bear dog",
+        "A giant rabbit",
         "A winged lemur"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "atg-011",
+      "q": "What bending art is Toph credited with discovering?",
+      "choices": [
+        "Lightning generation",
+        "Metalbending",
+        "Bloodbending",
+        "Combustion bending"
       ],
       "correct": 1
     },
     {
-      "id": "atg-011",
-      "q": "What is Toph's special style?",
-      "choices": [
-        "Fire",
-        "Sand only",
-        "Earthbending (and metal later)",
-        "Ice"
-      ],
-      "correct": 2
-    },
-    {
       "id": "atg-012",
-      "q": "What is the name of the show's main villain nation?",
+      "q": "Which nation started the Hundred Year War?",
       "choices": [
         "Water Tribe",
         "Fire Nation",
         "Earth Kingdom",
         "Air Nomads"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "atg-013",
-      "q": "What is a spirit world connection in the show?",
+      "q": "What is the Spirit World in the series?",
       "choices": [
-        "Aang can enter the Spirit World",
-        "A phone app",
-        "A spaceship",
-        "A subway"
+        "A Fire Nation prison camp",
+        "A hidden city beneath Ba Sing Se",
+        "A temple where the air monks pray",
+        "A spirit realm the Avatar can enter"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "atg-014",
-      "q": "What is the Dai Li?",
+      "q": "What are the Dai Li?",
       "choices": [
-        "A tea shop",
-        "A school club",
-        "A secret police in the Earth Kingdom",
-        "A band"
+        "The Fire Lord's royal guard",
+        "The Water Tribe's elder council",
+        "The Earth Kingdom's secret police",
+        "The Air Nomads' senior monks"
       ],
       "correct": 2
     },
@@ -160,142 +160,142 @@
       "id": "atg-015",
       "q": "Where do the Water Tribes live?",
       "choices": [
-        "Moon",
-        "North and South Poles",
-        "Desert",
-        "Volcano"
+        "Along the Earth Kingdom's rivers",
+        "At the North and South Poles",
+        "On the Fire Nation's islands",
+        "In the high mountains"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "atg-016",
-      "q": "What is Sozin's Comet?",
+      "q": "What does Sozin's Comet do when it passes the Earth?",
       "choices": [
-        "A comet that boosts firebending",
-        "A brand of tea",
-        "A pet",
-        "A school"
+        "It blocks all bending for a day",
+        "It opens gateways to the Spirit World",
+        "It greatly strengthens firebending",
+        "It restores the Avatar's past lives"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "atg-017",
-      "q": "What is Aang's animal companion for flying?",
+      "q": "Who becomes Aang's earthbending teacher?",
       "choices": [
-        "Naga",
-        "Falkor",
-        "Sisu",
-        "Appa"
+        "King Bumi",
+        "Master Pakku",
+        "Avatar Roku",
+        "Toph"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "atg-018",
       "q": "What is Ba Sing Se?",
       "choices": [
-        "A rocket",
-        "A cake",
-        "A big Earth Kingdom city",
-        "An island resort"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "atg-019",
-      "q": "What does Sokka often use in fights?",
-      "choices": [
-        "A frying pan",
-        "A boomerang / weapons",
-        "Magic spells",
-        "A guitar"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "atg-020",
-      "q": "What is Iroh's favorite thing often?",
-      "choices": [
-        "Tea",
-        "Desserts only",
-        "Racing",
-        "Fishing only"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "atg-021",
-      "q": "What must Aang master?",
-      "choices": [
-        "Only fire",
-        "Only cooking",
-        "Only soccer",
-        "All four elements"
+        "The Fire Nation's largest harbor",
+        "The capital of the Earth Kingdom",
+        "The Northern Water Tribe's fortress",
+        "A hidden air temple"
       ],
       "correct": 1
     },
     {
-      "id": "atg-022",
-      "q": "Why do kids love Avatar?",
+      "id": "atg-019",
+      "q": "What is Sokka's signature weapon through most of the series?",
       "choices": [
-        "Adult themes",
-        "Homework",
-        "Adventure, humor, and heart",
-        "Scary gore"
+        "A meteorite sword",
+        "A hooked spear",
+        "A boomerang",
+        "A war club"
       ],
       "correct": 2
     },
     {
-      "id": "atg-023",
-      "q": "What is Aang's animal guide / flying bison?",
+      "id": "atg-020",
+      "q": "What beverage is Uncle Iroh famously devoted to?",
       "choices": [
-        "Falkor",
-        "Appa",
-        "Momo only",
-        "Naga"
+        "Cactus juice",
+        "Rice wine",
+        "Mango juice",
+        "Tea"
       ],
       "correct": 3
     },
     {
-      "id": "atg-024",
-      "q": "Who is the wise uncle?",
+      "id": "atg-021",
+      "q": "What must Aang master to fulfill his destiny as the Avatar?",
       "choices": [
-        "Iroh",
-        "Ozai",
-        "Zhao",
-        "Bumi"
+        "Only fire",
+        "Only his native airbending",
+        "All four elements",
+        "The four nations' languages"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "atg-022",
+      "q": "What is the name of Zuko's sister?",
+      "choices": [
+        "Azula",
+        "Yue",
+        "Mai",
+        "Ty Lee"
       ],
       "correct": 0
     },
     {
-      "id": "atg-025",
-      "q": "What is the name of the last Airbender?",
+      "id": "atg-023",
+      "q": "How long was Aang frozen in the iceberg?",
       "choices": [
-        "Zuko",
-        "Sokka",
-        "Katara",
-        "Aang"
+        "50 years",
+        "200 years",
+        "100 years",
+        "12 years"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "atg-024",
+      "q": "What is the name of Iroh's teashop in Ba Sing Se?",
+      "choices": [
+        "The Emerald Lotus",
+        "The White Jade",
+        "The Bitter Brew",
+        "The Jasmine Dragon"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "atg-025",
+      "q": "Which air temple was Aang's home?",
+      "choices": [
+        "The Northern Air Temple",
+        "The Southern Air Temple",
+        "The Eastern Air Temple",
+        "The Western Air Temple"
       ],
       "correct": 1
     },
     {
       "id": "atg-026",
-      "q": "What are the four nations?",
+      "q": "What are the four nations of the Avatar world?",
       "choices": [
-        "North, South, East, West",
-        "Ice, Fire, Storm, Stone",
-        "Water, Earth, Fire, and Air",
-        "Earth, Wind, Fire, and Water"
+        "The North, South, East, and West kingdoms",
+        "The Ice, Fire, Storm, and Stone clans",
+        "The Water Tribes, Earth Kingdom, Fire Nation, and Air Nomads",
+        "The Earth, Sea, Sky, and Sun nations"
       ],
       "correct": 2
     },
     {
       "id": "atg-027",
-      "q": "What element does Aang bend?",
+      "q": "What is Aang's native element?",
       "choices": [
+        "Water",
         "Earth",
-        "Air",
         "Fire",
-        "Water"
+        "Air"
       ],
       "correct": 3
     },
@@ -303,23 +303,23 @@
       "id": "atg-028",
       "q": "What element does Katara bend?",
       "choices": [
-        "Water",
         "Earth",
+        "Water",
         "Fire",
         "Air"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "atg-029",
-      "q": "What element does Toph bend?",
+      "q": "Which bending art is Toph a master of?",
       "choices": [
         "Water",
         "Fire",
         "Air",
         "Earth"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "atg-030",
@@ -334,84 +334,84 @@
     },
     {
       "id": "atg-031",
-      "q": "What is the name of the flying bison?",
+      "q": "Who is the princess of the Northern Water Tribe?",
       "choices": [
-        "Oogi",
-        "Appa",
-        "Momo",
-        "Naga"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "atg-032",
-      "q": "What is the name of Aang's winged lemur?",
-      "choices": [
-        "Momo",
-        "Appa",
-        "Naga",
-        "Pabu"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "atg-033",
-      "q": "What is the name of the Fire Nation prince who hunts Aang?",
-      "choices": [
-        "Ozai",
-        "Zhao",
-        "Iroh",
-        "Zuko"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "atg-034",
-      "q": "What is the name of the water tribe siblings?",
-      "choices": [
-        "Aang and Gyatso",
-        "Toph and Lin",
-        "Katara and Sokka",
-        "Zuko and Azula"
+        "Katara",
+        "Azula",
+        "Yue",
+        "Mai"
       ],
       "correct": 2
     },
     {
-      "id": "atg-035",
-      "q": "What is the name of the show's big bad Fire Lord?",
+      "id": "atg-032",
+      "q": "What is Sokka and Katara's home tribe?",
       "choices": [
-        "Bumi",
-        "Ozai",
-        "Zhao",
-        "Iroh"
+        "The Northern Water Tribe",
+        "The Southern Water Tribe",
+        "The Earth Kingdom",
+        "The Fire Nation colonies"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "atg-033",
+      "q": "Who is the Fire Nation admiral who leads the siege of the Northern Water Tribe?",
+      "choices": [
+        "Fire Lord Ozai",
+        "General Iroh",
+        "Admiral Zhao",
+        "Prince Zuko"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "atg-034",
+      "q": "Who are the Water Tribe siblings who find Aang in the iceberg?",
+      "choices": [
+        "Zuko and Azula",
+        "Toph and Aang",
+        "Yue and Mai",
+        "Katara and Sokka"
       ],
       "correct": 3
     },
     {
-      "id": "atg-036",
-      "q": "What is the name of the spirit world creature / koi fish?",
+      "id": "atg-035",
+      "q": "Who is the Fire Lord during the final years of the Hundred Year War?",
       "choices": [
-        "The Moon and Ocean spirits / Tui and La",
-        "Roku",
-        "Koh",
-        "Wan Shi Tong"
+        "Ozai",
+        "Sozin",
+        "Azulon",
+        "Zuko"
       ],
       "correct": 0
     },
     {
+      "id": "atg-036",
+      "q": "What are the names of the Moon and Ocean spirits in the spirit oasis?",
+      "choices": [
+        "Ran and Shaw",
+        "Hei Bai and Koh",
+        "Tui and La",
+        "Yue and Sokka"
+      ],
+      "correct": 2
+    },
+    {
       "id": "atg-037",
-      "q": "What is the name of the library owl spirit?",
+      "q": "What is the name of the giant owl spirit who guards the great library?",
       "choices": [
         "Koh",
         "Roku",
         "Tui",
         "Wan Shi Tong"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "atg-038",
-      "q": "What is the name of Aang's past-life avatar mentor?",
+      "q": "Which previous Avatar serves as Aang's primary past-life mentor?",
       "choices": [
         "Avatar Kuruk",
         "Avatar Yangchen",
@@ -422,14 +422,14 @@
     },
     {
       "id": "atg-039",
-      "q": "What is the name of the earth kingdom city with walls?",
+      "q": "What is the name of the Earth King's pet bear?",
       "choices": [
-        "Kyoshi Island",
-        "Ba Sing Se",
-        "Omashu",
-        "Republic City"
+        "Bosco",
+        "Pabu",
+        "Naga",
+        "Momo"
       ],
-      "correct": 3
+      "correct": 0
     }
   ]
 }

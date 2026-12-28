@@ -4,144 +4,144 @@
   "questions": [
     {
       "id": "fod-001",
-      "q": "What is the main ingredient in guacamole?",
+      "q": "What grain is couscous made from?",
       "choices": [
-        "Mango",
-        "Avocado",
-        "Tomato",
-        "Onion"
+        "Wheat semolina",
+        "Ground rice",
+        "Corn meal",
+        "Pearl barley"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "fod-002",
-      "q": "Which Italian baked dish is built in layers of pasta, cheese, and meat sauce?",
+      "q": "Which Italian baked dish is built in layers of pasta, cheese and meat sauce?",
       "choices": [
         "Pizza",
-        "Risotto",
         "Lasagna",
+        "Risotto",
         "Gnocchi"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "fod-003",
-      "q": "Kimchi, a spicy fermented vegetable dish, is a staple of which country's cuisine?",
+      "q": "Which country is the origin of the chilled tomato soup gazpacho?",
       "choices": [
-        "China",
-        "South Korea",
-        "Japan",
-        "Thailand"
+        "Portugal",
+        "Italy",
+        "Spain",
+        "Greece"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "fod-004",
       "q": "Which Swiss cheese is famous for its large holes?",
       "choices": [
-        "Cheddar",
-        "Emmental",
-        "Brie",
-        "Feta"
+        "Gruyère",
+        "Raclette",
+        "Appenzeller",
+        "Emmental"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "fod-005",
-      "q": "Which spice is harvested from the stigma of the crocus flower?",
+      "q": "Which spice is harvested from the stigma of a crocus flower?",
       "choices": [
-        "Turmeric",
         "Saffron",
+        "Turmeric",
         "Paprika",
         "Cumin"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "fod-006",
-      "q": "Hummus is traditionally made from which legume?",
+      "q": "Which spice gives many curries a deep yellow color and is a relative of ginger?",
       "choices": [
-        "Lentils",
-        "Black beans",
-        "Chickpeas",
-        "Peas"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "fod-007",
-      "q": "What does sous vide cooking involve?",
-      "choices": [
-        "Cooking vacuum-sealed food in a precisely heated water bath",
-        "Deep-frying food",
-        "Grilling over charcoal",
-        "Smoking food"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "fod-008",
-      "q": "Paella is a rice dish that originated in which country?",
-      "choices": [
-        "Italy",
-        "Mexico",
-        "Spain",
-        "France"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "fod-009",
-      "q": "Tofu is made by pressing curds from which plant-based ingredient?",
-      "choices": [
-        "Wheat",
-        "Soybeans",
-        "Rice",
-        "Corn"
+        "Cumin",
+        "Turmeric",
+        "Coriander",
+        "Cardamom"
       ],
       "correct": 1
     },
     {
-      "id": "fod-010",
-      "q": "Sake, the Japanese rice wine, is made from which grain?",
+      "id": "fod-007",
+      "q": "What is a dressing made by whisking oil into vinegar called?",
       "choices": [
-        "Rice",
-        "Barley",
-        "Wheat",
-        "Corn"
+        "Béchamel",
+        "Velouté",
+        "Vinaigrette",
+        "Hollandaise"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fod-008",
+      "q": "Which region of Spain is paella traditionally from?",
+      "choices": [
+        "Andalusia",
+        "Galicia",
+        "Catalonia",
+        "Valencia"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fod-009",
+      "q": "What is ghee?",
+      "choices": [
+        "Clarified butter",
+        "A thickened cream",
+        "A soft fresh cheese",
+        "A strained yogurt"
       ],
       "correct": 0
     },
     {
-      "id": "fod-011",
-      "q": "Which cooking method involves quickly frying small pieces of food in a hot wok with constant movement?",
+      "id": "fod-010",
+      "q": "Which fruit is dried to make a prune?",
       "choices": [
-        "Steaming",
-        "Baking",
-        "Stir-frying",
-        "Boiling"
+        "A pear",
+        "A plum",
+        "A fig",
+        "A date"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fod-011",
+      "q": "What is the Japanese technique of coating seafood in batter and deep-frying it called?",
+      "choices": [
+        "Teriyaki",
+        "Sashimi",
+        "Tempura",
+        "Yakitori"
       ],
       "correct": 2
     },
     {
       "id": "fod-012",
-      "q": "Which Mexican dish is a rolled tortilla filled and covered in chili sauce?",
+      "q": "Which Mexican dish is a tortilla rolled around a filling and covered in chili sauce?",
       "choices": [
         "Taco",
-        "Burrito",
         "Quesadilla",
+        "Tamale",
         "Enchilada"
       ],
       "correct": 3
     },
     {
       "id": "fod-013",
-      "q": "What is the primary flavor compound in vanilla beans?",
+      "q": "What is the compound mainly responsible for vanilla's characteristic flavor?",
       "choices": [
         "Vanillin",
-        "Cinnamon",
-        "Cocoa",
-        "Almond"
+        "Capsaicin",
+        "Menthol",
+        "Caffeine"
       ],
       "correct": 0
     },
@@ -158,14 +158,14 @@
     },
     {
       "id": "fod-015",
-      "q": "The Italian dessert tiramisu translates roughly to what phrase?",
+      "q": "The Italian dessert name tiramisu translates roughly as which phrase?",
       "choices": [
         "Sweet dream",
-        "Pick me up",
         "Cream delight",
+        "Pick me up",
         "Coffee cake"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "fod-016",
@@ -182,100 +182,100 @@
       "id": "fod-017",
       "q": "Which gas gives soft drinks their fizz?",
       "choices": [
+        "Carbon dioxide",
         "Oxygen",
         "Nitrogen",
-        "Carbon dioxide",
-        "Helium"
+        "Hydrogen"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "fod-018",
-      "q": "Which leavened flatbread is traditionally baked in a tandoor oven?",
+      "q": "Which flatbread puffs up in the oven to form a hollow pocket?",
       "choices": [
-        "Pita",
         "Naan",
-        "Tortilla",
-        "Baguette"
+        "Pita",
+        "Focaccia",
+        "Lavash"
       ],
       "correct": 1
     },
     {
       "id": "fod-019",
-      "q": "What does the Italian phrase al dente describe?",
+      "q": "What does it mean to sear a piece of meat?",
       "choices": [
-        "Extra cheesy",
-        "Cooked firm to the bite",
-        "Served cold",
-        "Deep-fried"
+        "Soaking it in salted water overnight",
+        "Cooking it slowly in a covered pot",
+        "Browning its surface quickly over high heat",
+        "Slicing it thinly across the grain"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "fod-020",
-      "q": "Marzipan is a sweet paste made mainly from which nut?",
+      "q": "Which nuts are traditional in Genoese pesto?",
       "choices": [
-        "Walnut",
-        "Peanut",
-        "Almond",
-        "Cashew"
+        "Walnuts",
+        "Almonds",
+        "Cashews",
+        "Pine nuts"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "fod-021",
       "q": "Which cheese is traditionally crumbled on a Greek salad?",
       "choices": [
+        "Feta",
         "Cheddar",
         "Mozzarella",
-        "Parmesan",
-        "Feta"
+        "Parmesan"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "fod-022",
-      "q": "Which living ingredient makes bread dough rise by producing carbon dioxide?",
+      "q": "What makes sourdough bread rise instead of packaged yeast?",
       "choices": [
-        "Yeast",
-        "Baking soda",
-        "Salt",
-        "Sugar"
+        "Beaten egg whites folded into the dough",
+        "A fermented starter of flour and water",
+        "Baking powder mixed with buttermilk",
+        "Much longer kneading of the dough"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "fod-023",
-      "q": "What country is known for sushi?",
+      "q": "Which country is the origin of the seafood stew bouillabaisse?",
       "choices": [
-        "Japan",
         "Italy",
-        "Mexico",
-        "France"
+        "Spain",
+        "France",
+        "Greece"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "fod-024",
-      "q": "What is the traditional Mexican corn dough used for tortillas?",
+      "q": "What is the Italian rice dish cooked slowly in stock until creamy called?",
       "choices": [
-        "Masa",
-        "Wheat flour",
-        "Rice flour",
-        "Potato starch"
+        "Paella",
+        "Polenta",
+        "Couscous",
+        "Risotto"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "fod-025",
-      "q": "What country is known for pizza?",
+      "q": "What is the Middle Eastern dip made from roasted eggplant called?",
       "choices": [
-        "Japan",
-        "India",
-        "Brazil",
-        "Italy"
+        "Baba ghanoush",
+        "Hummus",
+        "Tzatziki",
+        "Labneh"
       ],
-      "correct": 3
+      "correct": 0
     }
   ]
 }

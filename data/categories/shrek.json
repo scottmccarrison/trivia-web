@@ -15,7 +15,7 @@
     },
     {
       "id": "shk-002",
-      "q": "What is Shrek's best friend?",
+      "q": "Who is Shrek's best friend?",
       "choices": [
         "Puss in Boots",
         "Lord Farquaad",
@@ -26,91 +26,91 @@
     },
     {
       "id": "shk-003",
-      "q": "What princess does Shrek rescue?",
+      "q": "Which princess does Shrek rescue from the dragon's tower?",
       "choices": [
-        "Aurora",
-        "Belle",
+        "Princess Aurora",
+        "Princess Belle",
         "Princess Fiona",
-        "Cinderella"
+        "Princess Cinderella"
       ],
       "correct": 2
     },
     {
       "id": "shk-004",
-      "q": "What is the name of the tiny lord / ruler early on?",
+      "q": "What does Shrek light in his swamp home in the first film?",
       "choices": [
-        "King Harold",
-        "Lord Farquaad",
-        "Prince Charming",
-        "Robin Hood"
+        "A lantern made of slime",
+        "A candle made of earwax",
+        "A torch made of driftwood",
+        "A lamp made of river mud"
       ],
       "correct": 1
     },
     {
       "id": "shk-005",
-      "q": "What is Shrek's home like?",
+      "q": "What kind of home does Shrek live in?",
       "choices": [
-        "A castle",
-        "A boat",
-        "A spaceship",
-        "A swamp"
+        "A stone castle",
+        "A wooden ship",
+        "A hill cave",
+        "A swamp cottage"
       ],
       "correct": 3
     },
     {
       "id": "shk-006",
-      "q": "What is Fiona's secret?",
+      "q": "What is Princess Fiona's secret?",
       "choices": [
-        "She is a robot",
-        "She is a fish",
-        "Her ogre form / true self",
-        "She is a horse"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "shk-007",
-      "q": "Who is the smooth cat hero?",
-      "choices": [
-        "Gingy",
-        "Puss in Boots",
-        "Donkey",
-        "Shrek"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "shk-008",
-      "q": "Who is the gingerbread cookie character?",
-      "choices": [
-        "Gingy / Gingerbread Man",
-        "Pinocchio",
-        "Puss",
-        "Farquaad"
+        "She becomes an ogre every night",
+        "She is betrothed against her will",
+        "She cannot leave her tower",
+        "She has forgotten her real name"
       ],
       "correct": 0
     },
     {
-      "id": "shk-009",
-      "q": "What does Donkey make Shrek do often?",
+      "id": "shk-007",
+      "q": "What is the name of the pub in Far Far Away in Shrek 2?",
       "choices": [
-        "Sleep",
-        "Farm",
-        "Hide",
-        "Talk about feelings / adventures"
+        "The Magic Goblet",
+        "The Golden Hen",
+        "The Poison Apple",
+        "The Rusty Sword"
       ],
-      "correct": 3
+      "correct": 2
+    },
+    {
+      "id": "shk-008",
+      "q": "Who provides the voice of Princess Fiona?",
+      "choices": [
+        "Julie Andrews",
+        "Cameron Diaz",
+        "Amy Poehler",
+        "Drew Barrymore"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "shk-009",
+      "q": "What does Shrek complain that Donkey never stops doing?",
+      "choices": [
+        "Singing",
+        "Eating",
+        "Talking",
+        "Sleeping"
+      ],
+      "correct": 2
     },
     {
       "id": "shk-010",
-      "q": "What is one of Shrek's moods?",
+      "q": "When explaining himself to Donkey, what vegetable does Shrek say ogres are like?",
       "choices": [
-        "Empty",
-        "Sleepy",
-        "Grumpy outside, warm inside",
-        "Mean forever"
+        "Cabbages",
+        "Onions",
+        "Potatoes",
+        "Turnips"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "shk-011",
@@ -125,34 +125,34 @@
     },
     {
       "id": "shk-012",
-      "q": "Who is Dragon?",
+      "q": "What happens to the dragon who guards Fiona's tower by the end of the first film?",
       "choices": [
-        "A fierce dragon who loves Donkey",
-        "A cat",
-        "A horse",
-        "A plant"
+        "She falls in love with Donkey",
+        "She is slain by Shrek",
+        "She becomes Farquaad's pet",
+        "She flies back to her own kingdom"
       ],
       "correct": 0
     },
     {
       "id": "shk-013",
-      "q": "What is Fiona's curse energy?",
+      "q": "What is the curse that afflicts Princess Fiona?",
       "choices": [
-        "Flying",
-        "Invisibility",
-        "Super speed",
-        "Day/night form transformation"
+        "She sleeps until a prince wakes her",
+        "She loses her voice when the sun sets",
+        "She turns to stone unless she marries by twenty-one",
+        "She becomes an ogre every night until true love's kiss"
       ],
       "correct": 3
     },
     {
       "id": "shk-014",
-      "q": "What does Shrek want early on?",
+      "q": "What does Shrek want most at the start of the first film?",
       "choices": [
-        "To be a pilot",
+        "To find his long-lost parents",
         "To be left alone in his swamp",
-        "To be a king",
-        "To be a chef"
+        "To rule his own kingdom",
+        "To become a famous knight"
       ],
       "correct": 1
     },
@@ -169,12 +169,12 @@
     },
     {
       "id": "shk-016",
-      "q": "What is the name of the kingdom Shrek lives near?",
+      "q": "What happens to Pinocchio's nose when he lies in the Shrek films?",
       "choices": [
-        "Agrabah",
-        "Camelot",
-        "Duloc",
-        "Far Far Away"
+        "It lights up",
+        "It falls off",
+        "It grows longer",
+        "It turns gold"
       ],
       "correct": 2
     },
@@ -191,25 +191,25 @@
     },
     {
       "id": "shk-018",
-      "q": "What is the name of the talking donkey?",
+      "q": "What is the name of the potion Shrek, Donkey, and Puss steal from the Fairy Godmother's factory?",
       "choices": [
-        "Dronkey",
-        "Eddie",
-        "Burro",
-        "Donkey"
+        "Happily Ever After",
+        "Beauty Divine",
+        "True Love's Kiss",
+        "Love Potion Nine"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "shk-019",
-      "q": "What does Donkey love to do?",
+      "q": "Why do fairy-tale creatures end up camping in Shrek's swamp?",
       "choices": [
-        "Fight",
-        "Cook",
-        "Talk and sing",
-        "Sleep"
+        "They were running from the dragon",
+        "They were invited to Shrek's party",
+        "They got lost on the road to Duloc",
+        "Lord Farquaad banished them there"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "shk-020",
@@ -224,22 +224,22 @@
     },
     {
       "id": "shk-021",
-      "q": "What does Gingy say about his legs?",
+      "q": "What does Gingy beg Lord Farquaad not to pull off?",
       "choices": [
-        "They broke off / not the gumdrop buttons!",
-        "They are made of steel",
-        "They can fly",
-        "They are invisible"
+        "His gumdrop buttons",
+        "His icing hair",
+        "His candy cane",
+        "His frosting shoes"
       ],
       "correct": 0
     },
     {
       "id": "shk-022",
-      "q": "What is the name of the smooth cat in boots?",
+      "q": "What is the name of the sword-fighting cat who wears boots?",
       "choices": [
         "Kitty Softpaws",
         "Tom Cat",
-        "Felix",
+        "Felix the Cat",
         "Puss in Boots"
       ],
       "correct": 3
@@ -259,100 +259,100 @@
       "id": "shk-024",
       "q": "Who are Fiona's parents?",
       "choices": [
+        "King Fergus and Queen Elinor",
+        "King Triton and Queen Athena",
         "King Harold and Queen Lillian",
-        "The Fairy Godmother",
-        "Prince Charming",
-        "Rumpelstiltskin"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "shk-025",
-      "q": "What is the name of the fairy godmother villain in Shrek 2?",
-      "choices": [
-        "Maleficent",
-        "Mother Gothel",
-        "Witch of the West",
-        "Fairy Godmother"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "shk-026",
-      "q": "What is the name of Fiona's prince boyfriend / rival in Shrek 2?",
-      "choices": [
-        "Puss",
-        "Rumpelstiltskin",
-        "Prince Charming",
-        "Lord Farquaad"
+        "King Stefan and Queen Leah"
       ],
       "correct": 2
     },
     {
-      "id": "shk-027",
-      "q": "What kind of home does Shrek live in?",
+      "id": "shk-025",
+      "q": "Who is Prince Charming's scheming mother in Shrek 2?",
       "choices": [
-        "A castle",
-        "A swamp",
-        "A cave",
-        "A boat"
+        "Mother Gothel",
+        "Fairy Godmother",
+        "Queen Lillian",
+        "The Witch of the West"
       ],
       "correct": 1
     },
     {
-      "id": "shk-028",
-      "q": "What is the name of the sequel where Shrek becomes a father?",
+      "id": "shk-026",
+      "q": "Who is the prince who competes with Shrek for Fiona in Shrek 2?",
       "choices": [
-        "Shrek the Third",
-        "Shrek 2",
-        "Shrek Forever After",
-        "Shrek 5"
+        "Prince Charming",
+        "King Harold",
+        "Robin Hood",
+        "Prince Eric"
       ],
       "correct": 0
     },
     {
-      "id": "shk-029",
-      "q": "What is the name of the Shrek film with Rumpelstiltskin deals?",
+      "id": "shk-027",
+      "q": "What does Shrek shout when he finds fairy-tale creatures all over his land?",
+      "choices": [
+        "Get out of my forest!",
+        "Leave my home alone!",
+        "What are you doing in my swamp?",
+        "Who let you in here?"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "shk-028",
+      "q": "In which film does Shrek first become a father?",
       "choices": [
         "Shrek 2",
         "Shrek the Third",
-        "Puss in Boots",
+        "Shrek Forever After",
+        "Shrek"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "shk-029",
+      "q": "Which Shrek film features Rumpelstiltskin as the main villain?",
+      "choices": [
+        "Shrek 2",
+        "Shrek the Third",
+        "Puss in Boots: The Last Wish",
         "Shrek Forever After"
       ],
       "correct": 3
     },
     {
       "id": "shk-030",
-      "q": "What is the name of the tiny man with the magic mirror?",
+      "q": "Who is Lord Farquaad's masked henchman?",
       "choices": [
-        "Magic Mirror",
-        "Lord Farquaad",
-        "Rumpelstiltskin",
-        "Thelonious"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "shk-031",
-      "q": "What does the Magic Mirror do?",
-      "choices": [
-        "Shows / answers questions with shows",
-        "Tells jokes",
-        "Cooks food",
-        "Flies"
+        "Thelonious",
+        "Gingy",
+        "Pinocchio",
+        "Robin Hood"
       ],
       "correct": 0
     },
     {
-      "id": "shk-032",
-      "q": "What is the name of the dragon who guards the princess?",
+      "id": "shk-031",
+      "q": "What does Lord Farquaad use the Magic Mirror to find?",
       "choices": [
-        "Fiona",
-        "Fire",
-        "Smog",
-        "Dragon"
+        "A dragon to ride",
+        "A knight to defeat",
+        "A princess to marry",
+        "A sorcerer to train him"
       ],
-      "correct": 3
+      "correct": 2
+    },
+    {
+      "id": "shk-032",
+      "q": "What song do Duloc's guards sing when Shrek first arrives?",
+      "choices": [
+        "Little Boy Blue",
+        "The Muffin Man",
+        "Humpty Dumpty",
+        "The Gingerbread Man"
+      ],
+      "correct": 1
     },
     {
       "id": "shk-033",
@@ -369,12 +369,12 @@
       "id": "shk-034",
       "q": "Who provides the voice of Donkey?",
       "choices": [
-        "Eddie Murphy",
         "Mike Myers",
-        "Antonio Banderas",
-        "John Lithgow"
+        "John Lithgow",
+        "Eddie Murphy",
+        "Antonio Banderas"
       ],
-      "correct": 0
+      "correct": 2
     }
   ]
 }

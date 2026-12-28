@@ -4,278 +4,278 @@
   "questions": [
     {
       "id": "scr-001",
-      "q": "Where does Scrubs mostly take place?",
+      "q": "What is the name of the hospital where the original Scrubs is set?",
       "choices": [
-        "A school",
-        "A hospital / Sacred Heart",
-        "A paper office",
-        "A farm"
+        "St. Eligius",
+        "Sacred Heart",
+        "County General",
+        "Chicago Hope"
       ],
       "correct": 1
     },
     {
       "id": "scr-002",
-      "q": "Who is the main doctor and narrator of Scrubs?",
+      "q": "Which actor plays J.D. in Scrubs?",
       "choices": [
-        "Elliot",
-        "Turk",
-        "J.D. (John Dorian)",
-        "Dr. Cox"
+        "Donald Faison",
+        "John C. McGinley",
+        "Zach Braff",
+        "Neil Flynn"
       ],
       "correct": 2
     },
     {
       "id": "scr-003",
-      "q": "Who is J.D.'s surgeon best friend?",
+      "q": "Which actor plays J.D.'s best friend Christopher Turk?",
       "choices": [
-        "Todd",
-        "Cox",
-        "Chris Turk",
-        "Kelso"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "scr-004",
-      "q": "Who is the blonde doctor / love interest friend?",
-      "choices": [
-        "Carla",
-        "Jordan",
-        "Laverne",
-        "Elliot Reid"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "scr-005",
-      "q": "Who is the nurse who keeps everyone in line?",
-      "choices": [
-        "Carla Espinosa",
-        "Elliot",
-        "Jordan",
-        "Ted"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "scr-006",
-      "q": "Who is the gruff attending doctor who mentors and teases J.D.?",
-      "choices": [
-        "The Janitor",
-        "Dr. Bob Kelso",
-        "Dr. Cox",
-        "Ted"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "scr-007",
-      "q": "Who is the hospital chief / bald boss?",
-      "choices": [
-        "Turk",
-        "Cox",
-        "Dr. Bob Kelso",
-        "J.D."
-      ],
-      "correct": 2
-    },
-    {
-      "id": "scr-008",
-      "q": "Who is the mysterious hospital prankster?",
-      "choices": [
-        "Ted",
-        "Todd",
-        "Lloyd",
-        "The Janitor"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "scr-009",
-      "q": "What is one of J.D.'s funny habits?",
-      "choices": [
-        "Daydreams / silly nicknames",
-        "Sleeping",
-        "Farming",
-        "Flying"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "scr-010",
-      "q": "What is Turk and Carla's relationship arc?",
-      "choices": [
-        "They never meet",
-        "They are twins",
-        "They fall in love / marry",
-        "They are rivals"
+        "Robert Maschio",
+        "Donald Faison",
+        "Sam Lloyd",
+        "Ken Jenkins"
       ],
       "correct": 1
     },
     {
-      "id": "scr-011",
-      "q": "What does Dr. Cox often call J.D.?",
+      "id": "scr-004",
+      "q": "What is Turk's role at Sacred Heart?",
       "choices": [
-        "Chef",
-        "Newbie",
-        "Girl",
-        "Sweetie / various nicknames"
+        "Attending surgeon",
+        "Chief of medicine",
+        "Hospital lawyer",
+        "Staff psychiatrist"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "scr-005",
+      "q": "Who is Sacred Heart's head nurse?",
+      "choices": [
+        "Laverne Roberts",
+        "Jordan Sullivan",
+        "Carla Espinosa",
+        "Molly Clock"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "scr-006",
+      "q": "Which actress plays nurse Carla Espinosa?",
+      "choices": [
+        "Judy Reyes",
+        "Sarah Chalke",
+        "Aloma Wright",
+        "Christa Miller"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "scr-007",
+      "q": "Which actor plays Dr. Perry Cox?",
+      "choices": [
+        "Ken Jenkins",
+        "Sam Lloyd",
+        "Neil Flynn",
+        "John C. McGinley"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "scr-008",
+      "q": "What is Dr. Bob Kelso's job for most of the series?",
+      "choices": [
+        "Chief of surgery",
+        "Chief of medicine",
+        "Hospital lawyer",
+        "Head of human resources"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "scr-009",
+      "q": "Who is Sacred Heart's lawyer, played by Sam Lloyd?",
+      "choices": [
+        "Doug Murphy",
+        "The Todd",
+        "Ted Buckland",
+        "Hooch"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "scr-010",
+      "q": "Which actor plays the Janitor at Sacred Heart?",
+      "choices": [
+        "Neil Flynn",
+        "Ken Jenkins",
+        "Robert Maschio",
+        "Sam Lloyd"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "scr-011",
+      "q": "What is surgeon Todd's trademark greeting?",
+      "choices": [
+        "A fist bump to the chest",
+        "A secret handshake",
+        "A playful chest bump",
+        "A crushing high five"
       ],
       "correct": 3
     },
     {
       "id": "scr-012",
-      "q": "What is Elliot's career focus?",
+      "q": "What is the name of the stuffed dog that Turk and J.D. treat like a real pet?",
       "choices": [
-        "Farming",
-        "Cooking",
-        "Law",
-        "Medicine / becoming a great doctor"
+        "Baxter",
+        "Rowdy",
+        "Buddy",
+        "Seymour"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "scr-013",
-      "q": "Who is the Todd on Scrubs?",
+      "q": "What is the name of Turk and Carla's daughter?",
       "choices": [
-        "A judge",
-        "A surgeon",
-        "The janitor",
-        "A surgeon known for catchphrases"
+        "Maya",
+        "Daisy",
+        "Isabella",
+        "Jordan"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "scr-014",
-      "q": "What do the doctors learn over the series?",
+      "q": "Which song do J.D. and Turk sing about their friendship in the episode \"My Musical\"?",
       "choices": [
-        "To cheat",
-        "To give up",
-        "To quit",
-        "To be better doctors and people"
+        "\"Guy Love\"",
+        "\"The Bro Song\"",
+        "\"Best of Friends\"",
+        "\"My Candyass\""
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "scr-015",
-      "q": "What is Sacred Heart?",
+      "q": "What is the title of the Scrubs theme song?",
       "choices": [
-        "A school",
-        "A restaurant",
-        "The hospital where they work",
-        "A hotel"
+        "\"I'm No Hero\"",
+        "\"Superman\"",
+        "\"Everybody's Free\"",
+        "\"The Man That I Am\""
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "scr-016",
-      "q": "What is J.D. and Turk's friendship known as?",
+      "q": "Which band performs the Scrubs theme song \"Superman\"?",
       "choices": [
-        "Enemies",
-        "Rivals",
-        "Best friends / 'guy love'",
-        "Strangers"
+        "Vertical Horizon",
+        "Five for Fighting",
+        "Better Than Ezra",
+        "Lazlo Bane"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "scr-017",
-      "q": "What kind of show is Scrubs?",
+      "q": "Which actress plays Dr. Cox's ex-wife Jordan Sullivan?",
       "choices": [
-        "Cooking",
-        "War drama",
-        "Medical comedy / sitcom",
-        "Sports show"
+        "Christa Miller",
+        "Sarah Chalke",
+        "Judy Reyes",
+        "Aloma Wright"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "scr-018",
-      "q": "What is one of Dr. Cox's soft sides?",
+      "q": "How does Dr. Cox habitually address J.D.?",
       "choices": [
-        "He is a plant",
-        "He hates everyone",
-        "He never softens",
-        "He quietly cares about the staff"
+        "By his surname, \"Dorian\"",
+        "As \"Junior\" in every episode",
+        "By girls' names such as \"Sally\"",
+        "With a whistle instead of a name"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "scr-019",
-      "q": "Who is Laverne on Scrubs?",
+      "q": "Which actor guest-starred as Ben Sullivan, Dr. Cox's brother-in-law?",
       "choices": [
-        "A judge",
-        "A doctor",
-        "The janitor",
-        "A nurse"
+        "Tom Cavanagh",
+        "Michael J. Fox",
+        "Brendan Fraser",
+        "Colin Farrell"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "scr-020",
+      "q": "What is the name of Ted Buckland's a cappella group?",
+      "choices": [
+        "The Heartbeats",
+        "The Worthless Peons",
+        "The Bagel Boys",
+        "The Night Shift"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "scr-021",
+      "q": "Whom does Turk marry in the Season 3 finale \"My Best Friend's Wedding\"?",
+      "choices": [
+        "Elliot Reid",
+        "Jordan Sullivan",
+        "Molly Clock",
+        "Carla Espinosa"
       ],
       "correct": 3
     },
     {
-      "id": "scr-020",
-      "q": "What hospital do the characters work at?",
-      "choices": [
-        "St. Eligius",
-        "Chicago Hope",
-        "Sacred Heart",
-        "Mayo Clinic"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "scr-021",
-      "q": "What is J.D.'s last name?",
-      "choices": [
-        "Turk",
-        "Kelso",
-        "Dorian",
-        "Cox"
-      ],
-      "correct": 2
-    },
-    {
       "id": "scr-022",
-      "q": "What is the name of J.D.'s best friend?",
+      "q": "Which actor plays J.D.'s older brother Dan Dorian?",
       "choices": [
-        "Kelso",
-        "Dr. Cox",
-        "Christopher Turk",
-        "The Janitor"
+        "Tom Cavanagh",
+        "Brendan Fraser",
+        "Robert Maschio",
+        "Sam Lloyd"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "scr-023",
-      "q": "Who is the chief of medicine at the start of the show?",
+      "q": "Who becomes chief of medicine at Sacred Heart in Season 8?",
       "choices": [
-        "John Dorian",
-        "Bob Kelso",
-        "Perry Cox",
-        "Chris Turk"
+        "Dr. Kelso",
+        "Dr. Cox",
+        "Dr. Dorian",
+        "Dr. Turk"
       ],
       "correct": 1
     },
     {
       "id": "scr-024",
-      "q": "What is Elliot's job?",
+      "q": "Which actress plays nurse Laverne Roberts?",
       "choices": [
-        "A surgeon only",
-        "A nurse",
-        "A janitor",
-        "A doctor / intern then attending"
+        "Judy Reyes",
+        "Christa Miller",
+        "Sarah Chalke",
+        "Aloma Wright"
       ],
       "correct": 3
     },
     {
       "id": "scr-025",
-      "q": "What is the Janitor's role at the hospital?",
+      "q": "Where does the ninth season of Scrubs relocate the action?",
       "choices": [
-        "Hospital janitor",
-        "Chief of medicine",
-        "Surgeon",
-        "Receptionist"
+        "A veterans' hospital",
+        "A private clinic",
+        "A medical school",
+        "A county morgue"
       ],
-      "correct": 0
+      "correct": 2
     }
   ]
 }

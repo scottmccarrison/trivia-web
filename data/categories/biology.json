@@ -15,14 +15,14 @@
     },
     {
       "id": "bio-002",
-      "q": "Which color is very hard to produce in a natural rose?",
+      "q": "Which pigment gives green leaves their color?",
       "choices": [
-        "Red",
-        "Blue",
-        "White",
-        "Yellow"
+        "Carotene",
+        "Melanin",
+        "Chlorophyll",
+        "Hemoglobin"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "bio-003",
@@ -147,14 +147,14 @@
     },
     {
       "id": "bio-014",
-      "q": "What tiny structures in cells produce most of the cell's energy?",
+      "q": "Which cell structure controls what enters and leaves a cell?",
       "choices": [
-        "Ribosomes",
-        "Mitochondria",
-        "Chloroplasts",
-        "Golgi apparatus"
+        "Cell membrane",
+        "Nucleus",
+        "Ribosome",
+        "Vacuole"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "bio-015",
@@ -173,21 +173,21 @@
       "choices": [
         "Lymph",
         "Platelets",
-        "Serum only",
+        "Hemoglobin",
         "Plasma"
       ],
       "correct": 3
     },
     {
       "id": "bio-017",
-      "q": "What do plants use to make food from sunlight?",
+      "q": "Which part of a plant cell is the site of photosynthesis?",
       "choices": [
-        "Photosynthesis",
-        "Respiration",
-        "Transpiration",
-        "Fermentation"
+        "Nucleus",
+        "Ribosome",
+        "Chloroplast",
+        "Vacuole"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "bio-018",
@@ -213,23 +213,23 @@
     },
     {
       "id": "bio-020",
-      "q": "What is DNA?",
+      "q": "What does DNA stand for?",
       "choices": [
-        "A type of protein only",
-        "A vitamin",
-        "A hormone",
-        "The molecule that carries genetic instructions"
+        "Deoxyribonucleic acid",
+        "Dinitrogen acetic acid",
+        "Diribose nucleic acid",
+        "Deoxyribose amino acid"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "bio-021",
-      "q": "What is the process of cell division called?",
+      "q": "What term describes the different forms of the same gene?",
       "choices": [
-        "Mitosis or meiosis",
-        "Photosynthesis",
-        "Respiration",
-        "Digestion"
+        "Alleles",
+        "Organelles",
+        "Proteins",
+        "Tissues"
       ],
       "correct": 0
     },
@@ -246,12 +246,12 @@
     },
     {
       "id": "bio-023",
-      "q": "What is the largest organ in the human body?",
+      "q": "Which organ in the human body produces bile?",
       "choices": [
-        "The heart",
-        "The liver",
-        "The skin",
-        "The brain"
+        "Pancreas",
+        "Kidney",
+        "Liver",
+        "Stomach"
       ],
       "correct": 2
     },

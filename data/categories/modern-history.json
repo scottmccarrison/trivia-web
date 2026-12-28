@@ -4,289 +4,289 @@
   "questions": [
     {
       "id": "mdh-001",
-      "q": "In what year did the Soviet Union dissolve?",
+      "q": "In what year did the Soviet Union formally dissolve?",
       "choices": [
-        "1989",
-        "1993",
         "1985",
-        "1991"
+        "1991",
+        "1989",
+        "1993"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "mdh-002",
-      "q": "What 1989 event symbolized the end of the Cold War in Europe?",
+      "q": "What 1989 event came to symbolize the end of the Cold War in Europe?",
       "choices": [
-        "Dissolution of the USSR",
+        "Tiananmen Square protests",
         "Velvet Revolution",
-        "Tiananmen protests",
-        "Fall of the Berlin Wall"
+        "Fall of the Berlin Wall",
+        "Dissolution of the USSR"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mdh-003",
+      "q": "What did South Africa hold in April 1994, marking the end of apartheid?",
+      "choices": [
+        "A referendum on the monarchy",
+        "Its first football World Cup",
+        "A constitutional convention",
+        "Its first fully multiracial elections"
       ],
       "correct": 3
     },
     {
-      "id": "mdh-003",
-      "q": "What 1994 event marked the end of apartheid elections in South Africa?",
-      "choices": [
-        "Fall of the Berlin Wall",
-        "South Africa's first multiracial elections",
-        "Rwandan genocide",
-        "Dayton Accords"
-      ],
-      "correct": 1
-    },
-    {
       "id": "mdh-004",
-      "q": "What 2001 attacks led to the U.S. War on Terror?",
+      "q": "Which 2001 attacks triggered the U.S.-led War on Terror?",
       "choices": [
-        "Oklahoma City bombing",
         "September 11 attacks",
-        "Boston Marathon bombing",
-        "Pearl Harbor"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "mdh-005",
-      "q": "What 1969 event saw humans first walk on the Moon?",
-      "choices": [
-        "Apollo 11 landing",
-        "Apollo 13",
-        "Sputnik launch",
-        "Gemini 4"
+        "Oklahoma City bombing",
+        "USS Cole bombing",
+        "Khobar Towers bombing"
       ],
       "correct": 0
     },
     {
-      "id": "mdh-006",
-      "q": "What 1994 peace agreement ended much of the fighting in Northern Ireland?",
+      "id": "mdh-005",
+      "q": "What 1969 event first landed humans on the Moon?",
       "choices": [
+        "Apollo 13",
+        "Apollo 11 landing",
+        "Gemini 4",
+        "Sputnik launch"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mdh-006",
+      "q": "What 1994 agreement ended most of the fighting in Northern Ireland?",
+      "choices": [
+        "Good Friday Agreement",
         "Camp David Accords",
         "Oslo Accords",
-        "Dayton Accords",
-        "Good Friday Agreement"
+        "Dayton Accords"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "mdh-007",
-      "q": "What 2008 global event began with a financial crisis?",
+      "q": "What term describes the global downturn that began with the 2008 financial crisis?",
       "choices": [
-        "Oil crisis of 1973",
         "Dot-com bust",
+        "Asian financial crisis",
         "Great Recession",
-        "COVID-19 pandemic"
+        "Oil crisis of 1973"
       ],
       "correct": 2
     },
     {
       "id": "mdh-008",
-      "q": "What pandemic began spreading globally in 2020?",
+      "q": "Which disease caused the pandemic that began spreading globally in 2020?",
       "choices": [
         "SARS",
-        "COVID-19 pandemic",
         "H1N1 influenza",
-        "Ebola outbreak"
+        "Ebola",
+        "COVID-19"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "mdh-009",
-      "q": "What 1989 event ended communist rule in Poland through elections?",
+      "q": "Which 1989 agreement between Poland's government and Solidarity paved the way for elections that ended communist rule?",
       "choices": [
+        "Gdańsk Agreement",
         "Polish Round Table Agreement",
         "Velvet Divorce",
-        "Fall of the Berlin Wall",
-        "Tiananmen protests"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "mdh-010",
-      "q": "What international organization was founded in 1945 after World War II?",
-      "choices": [
-        "NATO",
-        "European Union",
-        "League of Nations",
-        "United Nations"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "mdh-011",
-      "q": "What 2011 movement used social media to organize protests in the Middle East?",
-      "choices": [
-        "Occupy movement",
-        "Orange Revolution",
-        "Arab Spring",
-        "Tea Party movement"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "mdh-012",
-      "q": "What 1991 conflict is also known as the first Gulf War?",
-      "choices": [
-        "Iran-Iraq War",
-        "Persian Gulf War",
-        "Yom Kippur War",
-        "Six-Day War"
+        "Treaty of Nice"
       ],
       "correct": 1
     },
     {
-      "id": "mdh-013",
-      "q": "What 1993 treaty created the European Union framework?",
+      "id": "mdh-010",
+      "q": "Which international organization was founded in 1945 after World War II?",
       "choices": [
-        "Maastricht Treaty",
-        "Lisbon Treaty",
-        "Treaty of Versailles",
-        "Treaty of Rome"
+        "NATO",
+        "United Nations",
+        "League of Nations",
+        "European Union"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
-      "id": "mdh-014",
-      "q": "What 1962 event was a close call between nuclear superpowers?",
+      "id": "mdh-011",
+      "q": "What 2011 protest movement spread across the Middle East and North Africa?",
       "choices": [
-        "Bay of Pigs",
-        "Berlin Airlift",
-        "Suez Crisis",
-        "Cuban Missile Crisis"
+        "Orange Revolution",
+        "Arab Spring",
+        "Occupy movement",
+        "Tea Party movement"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mdh-012",
+      "q": "What 1991 war, sparked by Iraq's invasion of Kuwait, is also known as the first Gulf War?",
+      "choices": [
+        "Iran-Iraq War",
+        "Yom Kippur War",
+        "Six-Day War",
+        "Persian Gulf War"
       ],
       "correct": 3
     },
     {
-      "id": "mdh-015",
-      "q": "What 2020 agreement left the European Union?",
+      "id": "mdh-013",
+      "q": "Which treaty, entering into force in 1993, established the framework of the European Union?",
       "choices": [
-        "Nordic exit",
-        "Swiss withdrawal",
-        "Brexit",
-        "Grexit"
+        "Treaty of Rome",
+        "Treaty of Versailles",
+        "Maastricht Treaty",
+        "Lisbon Treaty"
       ],
       "correct": 2
     },
     {
-      "id": "mdh-016",
-      "q": "What year did World War II end?",
+      "id": "mdh-014",
+      "q": "What 1962 confrontation brought the U.S. and Soviet Union closest to nuclear war?",
       "choices": [
-        "1960",
+        "Bay of Pigs invasion",
+        "Cuban Missile Crisis",
+        "Suez Crisis",
+        "Berlin Airlift"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mdh-015",
+      "q": "Which country's withdrawal from the EU took effect on 31 January 2020?",
+      "choices": [
+        "Greece",
+        "Denmark",
+        "Ireland",
+        "The United Kingdom"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mdh-016",
+      "q": "In what year was the United Nations founded?",
+      "choices": [
+        "1919",
         "1945",
-        "1918",
+        "1955",
         "1939"
       ],
       "correct": 1
     },
     {
       "id": "mdh-017",
-      "q": "What year did the Berlin Wall fall?",
+      "q": "In what year was Germany officially reunified?",
       "choices": [
         "1989",
-        "1961",
-        "1975",
-        "2000"
+        "1991",
+        "1990",
+        "1975"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "mdh-018",
-      "q": "What year did humans first walk on the Moon?",
+      "q": "What year did the Soviet Union launch Sputnik, the first artificial satellite?",
       "choices": [
-        "1957",
-        "1975",
-        "1985",
-        "1969"
+        "1953",
+        "1961",
+        "1965",
+        "1957"
       ],
       "correct": 3
     },
     {
       "id": "mdh-019",
-      "q": "Who was the first person to walk on the Moon?",
+      "q": "Who became the first woman in space, in 1963?",
       "choices": [
-        "John Glenn",
-        "Neil Armstrong",
-        "Buzz Aldrin",
-        "Yuri Gagarin"
+        "Sally Ride",
+        "Valentina Tereshkova",
+        "Svetlana Savitskaya",
+        "Mae Jemison"
       ],
       "correct": 1
     },
     {
       "id": "mdh-020",
-      "q": "What year did the September 11 attacks happen?",
+      "q": "Which 1986 nuclear disaster occurred in Soviet Ukraine?",
       "choices": [
-        "2001",
-        "1999",
-        "2003",
-        "1995"
+        "Chernobyl disaster",
+        "Three Mile Island",
+        "Fukushima Daiichi",
+        "Kyshtym disaster"
       ],
       "correct": 0
     },
     {
       "id": "mdh-021",
-      "q": "What year did the internet become widely used by the public?",
+      "q": "In what year did Margaret Thatcher first become UK prime minister?",
       "choices": [
-        "1950s",
-        "1920s",
-        "1880s",
-        "1990s"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "mdh-022",
-      "q": "What year did the first iPhone launch?",
-      "choices": [
-        "2012",
-        "1997",
-        "2007",
-        "2000"
+        "1971",
+        "1975",
+        "1979",
+        "1983"
       ],
       "correct": 2
     },
     {
-      "id": "mdh-023",
-      "q": "What year did the COVID-19 pandemic begin?",
+      "id": "mdh-022",
+      "q": "In what year did Apple release the first iPhone?",
       "choices": [
-        "2022",
-        "2020",
-        "2018",
-        "2015"
+        "2000",
+        "2007",
+        "1997",
+        "2012"
       ],
       "correct": 1
     },
     {
-      "id": "mdh-024",
-      "q": "What year did World War I start?",
+      "id": "mdh-023",
+      "q": "What 2015 international climate accord was adopted in Paris?",
       "choices": [
-        "1914",
-        "1939",
-        "1918",
-        "1900"
+        "Kyoto Protocol",
+        "Montreal Protocol",
+        "Copenhagen Accord",
+        "Paris Agreement"
       ],
-      "correct": 0
+      "correct": 3
+    },
+    {
+      "id": "mdh-024",
+      "q": "In what year did World War I begin?",
+      "choices": [
+        "1918",
+        "1939",
+        "1900",
+        "1914"
+      ],
+      "correct": 3
     },
     {
       "id": "mdh-025",
-      "q": "What was apartheid?",
+      "q": "In which country were apartheid laws in force from 1948 until the early 1990s?",
       "choices": [
-        "A system of racial segregation in South Africa",
-        "A peace treaty",
-        "A space program",
-        "A type of government in Europe"
+        "Rhodesia",
+        "Kenya",
+        "South Africa",
+        "Algeria"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "mdh-026",
-      "q": "What international organization, founded in 1945, has its headquarters in New York City?",
+      "q": "Which 1957 treaty established the European Economic Community?",
       "choices": [
-        "NATO",
-        "The European Union",
-        "The United Nations",
-        "The League of Nations"
+        "Treaty of Rome",
+        "Treaty of Paris",
+        "Maastricht Treaty",
+        "Lisbon Treaty"
       ],
-      "correct": 2
+      "correct": 0
     }
   ]
 }

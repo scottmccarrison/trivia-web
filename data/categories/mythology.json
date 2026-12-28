@@ -37,7 +37,7 @@
     },
     {
       "id": "myt-004",
-      "q": "Which creature has the head of a human and the body of a lion?",
+      "q": "Which mythological creature has the head of a human and the body of a lion?",
       "choices": [
         "Minotaur",
         "Pegasus",
@@ -70,12 +70,12 @@
     },
     {
       "id": "myt-007",
-      "q": "In Greek mythology, what is Hades?",
+      "q": "In Greek mythology, who rules the underworld?",
       "choices": [
-        "A type of ship",
-        "A mountain",
-        "The underworld and its ruler",
-        "A hero’s horse"
+        "Poseidon",
+        "Apollo",
+        "Hades",
+        "Helios"
       ],
       "correct": 2
     },
@@ -92,12 +92,12 @@
     },
     {
       "id": "myt-009",
-      "q": "In Norse myth, what is Ragnarök?",
+      "q": "In Norse mythology, what is Ragnarök?",
       "choices": [
-        "A prophesied end of the gods / world age",
-        "A feast hall",
-        "A sword",
-        "A river"
+        "The doom of the gods",
+        "The hall of the slain",
+        "The world tree",
+        "The well of wisdom"
       ],
       "correct": 0
     },
@@ -106,7 +106,7 @@
       "q": "Which Greek hero completed twelve labors?",
       "choices": [
         "Achilles",
-        "Heracles (Hercules)",
+        "Heracles",
         "Odysseus",
         "Jason"
       ],
@@ -169,10 +169,10 @@
     },
     {
       "id": "myt-016",
-      "q": "Which Greek myth figure is known for solving the Minotaur’s labyrinth?",
+      "q": "Which Greek hero is famous for navigating the Minotaur’s labyrinth?",
       "choices": [
         "Perseus",
-        "Hercules",
+        "Achilles",
         "Orpheus",
         "Theseus"
       ],
@@ -191,12 +191,12 @@
     },
     {
       "id": "myt-018",
-      "q": "Which bird is associated with rebirth in Egyptian mythology?",
+      "q": "Which heron-like bird in Egyptian mythology was worshipped at Heliopolis as a symbol of the sun and rebirth?",
       "choices": [
-        "Raven only",
-        "Phoenix (Greek) / Bennu (Egyptian)",
-        "Eagle only",
-        "Owl"
+        "The vulture",
+        "The Bennu",
+        "The ibis",
+        "The falcon"
       ],
       "correct": 1
     },
@@ -213,23 +213,23 @@
     },
     {
       "id": "myt-020",
-      "q": "Which Celtic myth cycle features Cú Chulainn?",
+      "q": "Which Irish myth cycle features the hero Cú Chulainn?",
       "choices": [
-        "Matter of Britain",
-        "Kalevala",
-        "Eddas",
-        "Ulster Cycle"
+        "The Fenian Cycle",
+        "The Mythological Cycle",
+        "The Matter of Britain",
+        "The Ulster Cycle"
       ],
       "correct": 3
     },
     {
       "id": "myt-021",
-      "q": "In Greek mythology, what is ambrosia?",
+      "q": "In Greek mythology, who was the ferryman who carried the dead across the Styx?",
       "choices": [
-        "Food of the gods",
-        "A weapon",
-        "A ship",
-        "A mountain pass"
+        "Charon",
+        "Thanatos",
+        "Hypnos",
+        "Hermes"
       ],
       "correct": 0
     },
@@ -257,12 +257,12 @@
     },
     {
       "id": "myt-024",
-      "q": "In Greek myth, who turned people to stone with her gaze after Athena’s curse?",
+      "q": "In Greek myth, which sorceress turned Odysseus’s crew into pigs?",
       "choices": [
-        "Circe",
         "Calypso",
+        "Medea",
         "Ariadne",
-        "Medusa"
+        "Circe"
       ],
       "correct": 3
     },

@@ -4,7 +4,7 @@
   "questions": [
     {
       "id": "kot-001",
-      "q": "Who writes Keepers of the Lost Cities?",
+      "q": "Who wrote the Keeper of the Lost Cities series?",
       "choices": [
         "Shannon Messenger",
         "Tui T. Sutherland",
@@ -15,7 +15,7 @@
     },
     {
       "id": "kot-002",
-      "q": "What is the heroine's first name?",
+      "q": "What is the first name of the series' heroine?",
       "choices": [
         "Emma",
         "Sophie",
@@ -37,40 +37,40 @@
     },
     {
       "id": "kot-004",
-      "q": "What is the magical elven world called?",
+      "q": "What are the hidden elven cities called?",
       "choices": [
         "Everglen",
         "Foxfire",
-        "The Lost Cities",
-        "Ravenshollow"
+        "Havenfield",
+        "The Lost Cities"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "kot-005",
-      "q": "What is special about Sophie in the elf world?",
+      "q": "What makes Sophie extraordinary among elves?",
       "choices": [
-        "She has many rare abilities",
-        "She is a dragon",
-        "She is invisible",
-        "She cannot use magic"
+        "She has several rare abilities",
+        "She sits on the elven Council",
+        "She was born in Eternalia",
+        "She has no special abilities"
       ],
       "correct": 0
     },
     {
       "id": "kot-006",
-      "q": "What is the school in the elven world called?",
+      "q": "What is the elite school in the elven world called?",
       "choices": [
-        "Ravenhold",
-        "Foxfire",
         "Everglen",
-        "The Athenaeum"
+        "Foxfire",
+        "Havenfield",
+        "Eternalia"
       ],
       "correct": 1
     },
     {
       "id": "kot-007",
-      "q": "Who is Sophie's elven friend who is a boy?",
+      "q": "Which boy first reveals to Sophie that she is an elf?",
       "choices": [
         "Keefe Sencen",
         "Dex Dizznee",
@@ -81,7 +81,7 @@
     },
     {
       "id": "kot-008",
-      "q": "Who is the funny, snarky friend?",
+      "q": "Which of Sophie's friends is famous for his pranks and sarcasm?",
       "choices": [
         "Fitz Vacker",
         "Dex Dizznee",
@@ -92,7 +92,7 @@
     },
     {
       "id": "kot-009",
-      "q": "Who is the alchemist / inventor friend?",
+      "q": "Who is the gadget-loving inventor of Sophie's friends?",
       "choices": [
         "Dex Dizznee",
         "Keefe Sencen",
@@ -103,18 +103,18 @@
     },
     {
       "id": "kot-010",
-      "q": "Who is the beautiful Vacker sister friend?",
+      "q": "Who is Fitz's younger sister and Sophie's friend?",
       "choices": [
         "Dex Dizznee",
         "Biana Vacker",
         "Linh Song",
-        "Marella"
+        "Marella Redek"
       ],
       "correct": 1
     },
     {
       "id": "kot-011",
-      "q": "What is the villain group called?",
+      "q": "What is the name of the villainous group in the series?",
       "choices": [
         "The Black Swan",
         "The Council",
@@ -125,7 +125,7 @@
     },
     {
       "id": "kot-012",
-      "q": "What is the good secret group called?",
+      "q": "What is the name of the secret society that supports Sophie?",
       "choices": [
         "The Neverseen",
         "The Council",
@@ -136,97 +136,97 @@
     },
     {
       "id": "kot-013",
-      "q": "What is the elven government called?",
+      "q": "What is the elven governing body called?",
       "choices": [
         "The Council",
-        "The King",
         "The Senate",
-        "The Order"
+        "The Tribunal",
+        "The Crown"
       ],
       "correct": 0
     },
     {
       "id": "kot-014",
-      "q": "What is Sophie's main ability?",
+      "q": "What is the first magical ability Sophie discovers she has?",
       "choices": [
         "Telekinesis",
         "Telepathy",
-        "Flying",
-        "Fire"
+        "Inflicting",
+        "Enhancing"
       ],
       "correct": 1
     },
     {
       "id": "kot-015",
-      "q": "What is the school's focus?",
+      "q": "What do students study at Foxfire?",
       "choices": [
-        "Driving",
-        "Cooking",
-        "Elven powers and culture",
-        "Sports"
+        "Human history",
+        "Military combat",
+        "Elven abilities and skills",
+        "Royal etiquette"
       ],
       "correct": 2
     },
     {
       "id": "kot-016",
-      "q": "Where do elves live in fancy homes?",
+      "q": "What is the name of the Ruewen family's estate?",
       "choices": [
-        "Under the sea",
-        "In human suburbs",
-        "On the moon",
-        "In the Lost Cities"
+        "Everglen",
+        "Shores of Solace",
+        "Eternalia",
+        "Havenfield"
       ],
       "correct": 3
     },
     {
       "id": "kot-017",
-      "q": "How old is Sophie when the story starts?",
+      "q": "How old is Sophie when the series begins?",
       "choices": [
         "About twelve",
-        "About thirty",
-        "About five",
-        "About twenty"
+        "About fifteen",
+        "About nine",
+        "About eighteen"
       ],
       "correct": 0
     },
     {
       "id": "kot-018",
-      "q": "What is the name of the elven service that arranges matches?",
+      "q": "Who arranges marriages between elves?",
       "choices": [
-        "The Matchmakers",
         "The Council",
+        "The Matchmakers",
         "The Black Swan",
-        "The Registry"
+        "The Tribunal"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "kot-019",
       "q": "What is the name of the Vacker family's estate?",
       "choices": [
-        "Everglen",
         "Havenfield",
         "Foxfire",
-        "Ravenshollow"
+        "Everglen",
+        "Eternalia"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "kot-020",
-      "q": "How do elves travel long distances?",
+      "q": "How do elves travel long distances in the series?",
       "choices": [
-        "By light leaping",
-        "By boat",
         "By portal doors",
-        "By flying"
+        "By flying",
+        "By ship",
+        "By light leaping"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "kot-021",
-      "q": "What is Sophie's adoptive elven family?",
+      "q": "What is Sophie's adoptive elven family called?",
       "choices": [
-        "The Ruewens (Grady and Edaline)",
+        "The Ruewens",
         "The Dizznees",
         "The Vackers",
         "The Sencens"
@@ -235,7 +235,7 @@
     },
     {
       "id": "kot-022",
-      "q": "What is the elite family Fitz belongs to?",
+      "q": "What elite family does Fitz belong to?",
       "choices": [
         "The Dizznees",
         "The Vackers",
@@ -248,16 +248,16 @@
       "id": "kot-023",
       "q": "Who is the mysterious leader of the Black Swan?",
       "choices": [
-        "Mr. Forkle",
         "Lord Cassius",
         "Alden Vacker",
+        "Mr. Forkle",
         "Councillor Oralie"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "kot-024",
-      "q": "Who are the twin siblings later in the series?",
+      "q": "Which twins join the story later in the series?",
       "choices": [
         "Fitz and Biana",
         "Keefe and Dex",
@@ -268,29 +268,29 @@
     },
     {
       "id": "kot-025",
-      "q": "What is the wind / shadow friend's name?",
+      "q": "What is the capital city of the elven world called?",
       "choices": [
-        "Tam",
-        "Linh",
-        "Keefe",
-        "Fitz"
+        "Eternalia",
+        "Everglen",
+        "Havenfield",
+        "Shores of Solace"
       ],
       "correct": 0
     },
     {
       "id": "kot-026",
-      "q": "What is the water friend's name?",
+      "q": "Who is the fire-wielding girl who befriends Sophie at Foxfire?",
       "choices": [
-        "Tam",
-        "Linh",
-        "Biana",
-        "Marella"
+        "Biana Vacker",
+        "Marella Redek",
+        "Linh Song",
+        "Stina Heks"
       ],
       "correct": 1
     },
     {
       "id": "kot-027",
-      "q": "What is the name of the first book?",
+      "q": "What is the name of the first book in the series?",
       "choices": [
         "Exile",
         "Everblaze",
@@ -301,7 +301,7 @@
     },
     {
       "id": "kot-028",
-      "q": "What is the name of the second book?",
+      "q": "What is the name of the second book in the series?",
       "choices": [
         "Keeper of the Lost Cities",
         "Everblaze",
@@ -312,7 +312,7 @@
     },
     {
       "id": "kot-029",
-      "q": "What is the name of the third book?",
+      "q": "What is the name of the third book in the series?",
       "choices": [
         "Everblaze",
         "Exile",
@@ -323,23 +323,23 @@
     },
     {
       "id": "kot-030",
-      "q": "What is the elven rule about humans?",
+      "q": "What is the elves' law regarding humans?",
       "choices": [
-        "Humans rule elves",
-        "Elves hide from humans",
-        "They share the world openly",
-        "Humans are pets"
+        "Humans may enter the Lost Cities",
+        "Elves must hide from humans",
+        "Elves must obey human rulers",
+        "Humans and elves share one city"
       ],
       "correct": 1
     },
     {
       "id": "kot-031",
-      "q": "What is a Matchmaker's job?",
+      "q": "What is an elf who can turn invisible called?",
       "choices": [
-        "Teaching math",
-        "Healing",
-        "Arranging elven matches",
-        "Cooking"
+        "A Phaser",
+        "A Flasher",
+        "A Vanisher",
+        "A Mesmer"
       ],
       "correct": 2
     },
@@ -347,12 +347,12 @@
       "id": "kot-032",
       "q": "What is the name of Fitz and Biana's older brother?",
       "choices": [
-        "Alvar",
-        "Fitz",
-        "Dex",
-        "Keefe"
+        "Alden",
+        "Orem",
+        "Benesh",
+        "Alvar"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "kot-033",
@@ -369,34 +369,34 @@
       "id": "kot-034",
       "q": "What is Keefe's last name?",
       "choices": [
-        "Sencen",
         "Vacker",
+        "Sencen",
         "Dizznee",
         "Song"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "kot-035",
       "q": "What is Dex's last name?",
       "choices": [
-        "Dizznee",
         "Sencen",
         "Vacker",
+        "Dizznee",
         "Ruewen"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "kot-036",
       "q": "What is Tam's last name?",
       "choices": [
-        "Song",
         "Sencen",
         "Dizznee",
-        "Vacker"
+        "Vacker",
+        "Song"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "kot-037",
@@ -413,43 +413,43 @@
       "id": "kot-038",
       "q": "What is the name of Sophie's human sister?",
       "choices": [
-        "Amy Foster",
         "Emma Foster",
+        "Amy Foster",
         "Katie Foster",
         "Lucy Foster"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "kot-039",
       "q": "What is the name of Sophie's adoptive father?",
       "choices": [
-        "Grady Ruewen",
         "Alden Vacker",
         "Cassius Sencen",
+        "Grady Ruewen",
         "Dex Dizznee"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "kot-040",
       "q": "What is the name of Sophie's adoptive mother?",
       "choices": [
-        "Edaline Ruewen",
         "Della Vacker",
-        "Linh Song",
-        "Biana Vacker"
+        "Juline Dizznee",
+        "Biana Vacker",
+        "Edaline Ruewen"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "kot-041",
-      "q": "What are the names of Fitz's parents?",
+      "q": "Who are Fitz's parents?",
       "choices": [
         "Alden and Della Vacker",
         "Grady and Edaline Ruewen",
         "Cassius and Gisela Sencen",
-        "Dex and Lex Dizznee"
+        "Juline and Kesler Dizznee"
       ],
       "correct": 0
     },
@@ -458,33 +458,33 @@
       "q": "What is the name of the fourth book in the series?",
       "choices": [
         "Lodestar",
+        "Neverseen",
         "Nightfall",
-        "Flashback",
-        "Legacy"
+        "Flashback"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "kot-043",
       "q": "What is the name of the fifth book in the series?",
       "choices": [
+        "Neverseen",
         "Nightfall",
-        "Flashback",
-        "Legacy",
-        "Unlocked"
+        "Lodestar",
+        "Flashback"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "kot-044",
       "q": "What is the name of the sixth book in the series?",
       "choices": [
+        "Lodestar",
         "Flashback",
         "Legacy",
-        "Unlocked",
-        "Stellarlune"
+        "Nightfall"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "kot-045",
@@ -501,12 +501,12 @@
       "id": "kot-046",
       "q": "What element is Linh associated with?",
       "choices": [
-        "Water",
         "Fire",
+        "Water",
         "Shadow",
         "Earth"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "kot-047",
@@ -514,25 +514,25 @@
       "choices": [
         "Legacy",
         "Unlocked",
-        "Stellarlune",
-        "Nightfall"
+        "Flashback",
+        "Stellarlune"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "kot-048",
       "q": "What is the name of Sophie's goblin bodyguard?",
       "choices": [
-        "Sandor",
         "Fintan",
         "Brant",
-        "Tam"
+        "Bo",
+        "Sandor"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "kot-049",
-      "q": "What is the name of the ability to move things with your mind?",
+      "q": "What is the name of the ability to move objects with your mind?",
       "choices": [
         "Telekinesis",
         "Telepathy",
@@ -543,14 +543,14 @@
     },
     {
       "id": "kot-050",
-      "q": "What is the elven term for a skilled telepath?",
+      "q": "What do elves call two telepaths who share a deep bond that doubles their power?",
       "choices": [
-        "A cognate",
-        "An empath",
-        "A phaser",
-        "An enhancer"
+        "Phasers",
+        "Cognates",
+        "Empaths",
+        "Conjurers"
       ],
-      "correct": 0
+      "correct": 1
     }
   ]
 }

@@ -48,12 +48,12 @@
     },
     {
       "id": "dsn-005",
-      "q": "In The Little Mermaid, what does Ariel want on land?",
+      "q": "In The Little Mermaid, what does Ariel long to become?",
       "choices": [
-        "To be human / walk on land",
-        "To fly",
-        "To be a queen",
-        "To find a crown"
+        "A human",
+        "A sea witch",
+        "A mermaid queen",
+        "A sailor"
       ],
       "correct": 0
     },
@@ -75,7 +75,7 @@
         "Scuttle",
         "Flounder",
         "Sebastian",
-        "Forky"
+        "King Triton"
       ],
       "correct": 2
     },
@@ -136,12 +136,12 @@
     },
     {
       "id": "dsn-013",
-      "q": "In The Princess and the Frog, what turns Tiana into a frog?",
+      "q": "In The Princess and the Frog, how does Tiana become a frog?",
       "choices": [
-        "A kiss from a frog prince",
-        "A spell book",
-        "A magic flower",
-        "A witch"
+        "She kisses Prince Naveen",
+        "She touches a magic flower",
+        "She reads a voodoo spell",
+        "She angers a sea witch"
       ],
       "correct": 0
     },
@@ -180,12 +180,12 @@
     },
     {
       "id": "dsn-017",
-      "q": "What animal friends help Cinderella?",
+      "q": "In Cinderella, what are the names of the two mice who help her?",
       "choices": [
-        "Mice (Jaq and Gus)",
-        "Horses",
-        "Fish",
-        "Birds"
+        "Jaq and Gus",
+        "Timon and Pumbaa",
+        "Chip and Dale",
+        "Flit and Meeko"
       ],
       "correct": 0
     },
@@ -248,10 +248,10 @@
       "id": "dsn-023",
       "q": "In The Lion King, what does Mufasa tell Simba about the stars?",
       "choices": [
-        "They are fireflies",
-        "They are diamonds",
-        "The great kings of the past look down",
-        "They are gods"
+        "They are fireflies of the savanna",
+        "They are diamonds in the sky",
+        "They are the great kings of the past",
+        "They are the eyes of the gods"
       ],
       "correct": 2
     },
@@ -279,11 +279,11 @@
     },
     {
       "id": "dsn-026",
-      "q": "In Beauty and the Beast, what is the Beast's enchanted castle full of?",
+      "q": "In Beauty and the Beast, what have the castle's servants been turned into?",
       "choices": [
-        "Aliens",
-        "Living objects",
-        "Enchanted animals",
+        "Stone statues",
+        "Enchanted objects",
+        "Forest animals",
         "Royal guards"
       ],
       "correct": 1
@@ -306,7 +306,7 @@
         "Hades",
         "Zeus",
         "Pegasus",
-        "Philoctetes (Phil)"
+        "Philoctetes"
       ],
       "correct": 3
     },
@@ -345,12 +345,12 @@
     },
     {
       "id": "dsn-032",
-      "q": "In The Lion King, who is Simba's uncle?",
+      "q": "In what year was The Little Mermaid released in theaters?",
       "choices": [
-        "Mufasa",
-        "Timon",
-        "Zazu",
-        "Scar"
+        "1985",
+        "1991",
+        "1994",
+        "1989"
       ],
       "correct": 3
     },
@@ -359,20 +359,20 @@
       "q": "In The Lion King, what is Timon and Pumbaa's phrase about no worries?",
       "choices": [
         "Hakuna Matata",
-        "Be prepared",
-        "Circle of life",
-        "Can you feel the love tonight"
+        "Be Prepared",
+        "Circle of Life",
+        "Can You Feel the Love Tonight"
       ],
       "correct": 0
     },
     {
       "id": "dsn-034",
-      "q": "In Aladdin, what does Aladdin find in the Cave of Wonders?",
+      "q": "In Aladdin, what does Aladdin rub to summon the Genie?",
       "choices": [
         "A magic carpet",
         "A magic lamp",
         "A golden scarab",
-        "A sword"
+        "A jeweled dagger"
       ],
       "correct": 1
     },
@@ -391,9 +391,9 @@
       "id": "dsn-036",
       "q": "In Frozen, what is the name of Elsa's sister?",
       "choices": [
-        "Elsa",
         "Kristoff",
         "Olaf",
+        "Hans",
         "Anna"
       ],
       "correct": 3
@@ -414,7 +414,7 @@
       "q": "In Tangled, who is the thief who helps Rapunzel?",
       "choices": [
         "Maximus",
-        "Flynn Rider (Eugene)",
+        "Flynn Rider",
         "Mother Gothel",
         "Pascal"
       ],
@@ -477,12 +477,12 @@
     },
     {
       "id": "dsn-044",
-      "q": "In Sleeping Beauty, who are the three good fairies?",
+      "q": "In Sleeping Beauty, which of these is one of the three good fairies?",
       "choices": [
-        "The Fates",
-        "The Graces",
-        "The Muses",
-        "Flora, Fauna, and Merryweather"
+        "Periwinkle",
+        "Silvermist",
+        "Rosetta",
+        "Flora"
       ],
       "correct": 3
     },
@@ -523,21 +523,21 @@
       "id": "dsn-048",
       "q": "What is the name of the prince Ariel falls in love with?",
       "choices": [
-        "Prince Eric",
         "Prince Adam",
         "Prince Charming",
+        "Prince Eric",
         "Prince Phillip"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "dsn-049",
-      "q": "In Beauty and the Beast, what is the Beast's name before the curse?",
+      "q": "In what year was Snow White and the Seven Dwarfs, Disney's first animated feature, released?",
       "choices": [
-        "Prince Adam",
-        "Prince Eric",
-        "Prince Charming",
-        "Beast"
+        "1937",
+        "1940",
+        "1950",
+        "1942"
       ],
       "correct": 0
     },

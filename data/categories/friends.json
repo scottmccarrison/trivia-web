@@ -4,7 +4,7 @@
   "questions": [
     {
       "id": "frd-001",
-      "q": "How many main friends are in the group?",
+      "q": "How many friends make up the main group?",
       "choices": [
         "Six",
         "Four",
@@ -17,16 +17,16 @@
       "id": "frd-002",
       "q": "Who is Rachel's main love interest throughout the series?",
       "choices": [
+        "Mark Robinson",
         "Ross Geller",
         "Joey Tribbiani",
-        "Chandler Bing",
-        "Richard Burke"
+        "Chandler Bing"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "frd-003",
-      "q": "Who is Joey's roommate in early seasons?",
+      "q": "Who is Joey's roommate in the early seasons?",
       "choices": [
         "Monica",
         "Rachel",
@@ -39,21 +39,21 @@
       "id": "frd-004",
       "q": "What is Ross Geller's job?",
       "choices": [
-        "Actor",
-        "Chef",
-        "Lawyer",
-        "Paleontologist (dinosaur scientist)"
+        "Archaeologist",
+        "Geologist",
+        "Marine biologist",
+        "Paleontologist"
       ],
       "correct": 3
     },
     {
       "id": "frd-005",
-      "q": "What is Monica Geller known for?",
+      "q": "What is Monica Geller's profession?",
       "choices": [
-        "Cooking and cleaning / chef",
-        "Painting",
-        "Farming",
-        "Flying"
+        "Chef",
+        "Fashion buyer",
+        "Masseuse",
+        "Travel agent"
       ],
       "correct": 0
     },
@@ -72,21 +72,21 @@
       "id": "frd-007",
       "q": "What is Joey Tribbiani's job?",
       "choices": [
-        "Doctor",
-        "Chef",
+        "Advertising executive",
+        "Fashion buyer",
         "Actor",
-        "Lawyer"
+        "Chef"
       ],
       "correct": 2
     },
     {
       "id": "frd-008",
-      "q": "What food is Joey Tribbiani famously protective of?",
+      "q": "What food is Joey famously unwilling to share?",
       "choices": [
-        "Salad",
-        "Pizza",
-        "Sandwiches",
-        "Pizza and sandwiches (he loves food)"
+        "French fries",
+        "Chocolate cake",
+        "Ice cream",
+        "Sandwiches"
       ],
       "correct": 3
     },
@@ -95,20 +95,20 @@
       "q": "What is Rachel Green's first job in the city?",
       "choices": [
         "Waitress at Central Perk",
-        "Pilot",
-        "Judge",
-        "Firefighter"
+        "Salesgirl at Bloomingdale's",
+        "Chef at a SoHo bistro",
+        "Nanny for the Geller kids"
       ],
       "correct": 0
     },
     {
       "id": "frd-010",
-      "q": "What is Phoebe Buffay's quirky talent?",
+      "q": "What is Phoebe Buffay's signature talent?",
       "choices": [
-        "Boxing",
-        "Playing guitar and singing odd songs",
-        "Cooking",
-        "Painting"
+        "Writing children's books",
+        "Singing quirky songs on guitar",
+        "Painting watercolour portraits",
+        "Playing piano in hotel lobbies"
       ],
       "correct": 1
     },
@@ -116,10 +116,10 @@
       "id": "frd-011",
       "q": "What is one of Phoebe's famous songs?",
       "choices": [
-        "Let It Go",
+        "Wheels on the Bus",
         "Happy Birthday",
         "Smelly Cat",
-        "Yellow Submarine"
+        "Three Blind Mice"
       ],
       "correct": 2
     },
@@ -127,20 +127,20 @@
       "id": "frd-012",
       "q": "Who is Monica's older boyfriend who was a friend of her parents?",
       "choices": [
-        "Richard Burke",
         "Mike Hannigan",
         "Joey Tribbiani",
-        "Chandler Bing"
+        "Chandler Bing",
+        "Richard Burke"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "frd-013",
-      "q": "Who is Ross's long love interest from the group?",
+      "q": "Who does Ross marry in London during the show?",
       "choices": [
-        "Rachel",
-        "Phoebe",
-        "Monica",
+        "Emily",
+        "Julie",
+        "Mona",
         "Janice"
       ],
       "correct": 0
@@ -158,23 +158,23 @@
     },
     {
       "id": "frd-015",
-      "q": "What does Ross famously say on a break argument?",
+      "q": "What phrase does Ross shout again and again about his split from Rachel?",
       "choices": [
-        "How you doin'",
-        "Oh. My. God.",
-        "They were on a break",
-        "Pivot"
+        "Oh... my... God",
+        "Could I be any clearer",
+        "We were on a break",
+        "How you doin'"
       ],
       "correct": 2
     },
     {
       "id": "frd-016",
-      "q": "What does Ross yell when moving a couch?",
+      "q": "What does Ross yell while moving a couch up the stairs?",
       "choices": [
-        "Lift!",
-        "Pivot!",
         "Push!",
-        "Turn!"
+        "Turn!",
+        "Lift!",
+        "Pivot!"
       ],
       "correct": 3
     },
@@ -185,29 +185,29 @@
         "How you doin'?",
         "What's up, doc?",
         "Hello, Newman",
-        "Cool beans"
+        "Dy-no-mite!"
       ],
       "correct": 0
     },
     {
       "id": "frd-018",
-      "q": "Who is Gunther on Friends?",
+      "q": "Who is Gunther?",
       "choices": [
-        "A lawyer",
-        "The Central Perk manager who loves Rachel",
-        "Ross's boss",
-        "A chef"
+        "Monica's sous-chef",
+        "The Central Perk manager who pines for Rachel",
+        "Ross's boss at the museum",
+        "Joey's agent"
       ],
       "correct": 1
     },
     {
       "id": "frd-019",
-      "q": "What is the group's favorite couch spot?",
+      "q": "Where does the group always sit at Central Perk?",
       "choices": [
-        "A train",
-        "A boat",
-        "The orange couch at Central Perk",
-        "A bus"
+        "The back booth",
+        "The patio tables",
+        "The orange couch",
+        "The window counter"
       ],
       "correct": 2
     },
@@ -215,10 +215,10 @@
       "id": "frd-020",
       "q": "What is Chandler Bing's job for much of the show?",
       "choices": [
-        "Baker",
-        "Chef",
-        "Actor",
-        "Statistical analysis and data reconfiguration"
+        "Corporate law",
+        "Restaurant management",
+        "Book editing",
+        "Data processing and analysis"
       ],
       "correct": 3
     },
@@ -246,23 +246,23 @@
     },
     {
       "id": "frd-023",
-      "q": "What is Monica and Rachel's apartment number?",
+      "q": "What pets do Joey and Chandler keep in their apartment?",
       "choices": [
-        "Apartment 20",
-        "Apartment 1",
-        "Apartment 19",
-        "Apartment 3"
+        "A dog and a rabbit",
+        "A hamster and a fish",
+        "A chick and a duck",
+        "A cat and a parrot"
       ],
       "correct": 2
     },
     {
       "id": "frd-024",
-      "q": "What do the friends do together a lot?",
+      "q": "What is the name of the soap opera Joey acts in?",
       "choices": [
-        "Fight wars",
-        "Play hockey",
-        "Race cars",
-        "Hang out at Central Perk and talk"
+        "General Hospital",
+        "The Young and the Restless",
+        "All My Children",
+        "Days of Our Lives"
       ],
       "correct": 3
     },

@@ -4,278 +4,278 @@
   "questions": [
     {
       "id": "ngj-001",
-      "q": "What toy world are the heroes from?",
+      "q": "In which year did the Ninjago animated TV series first debut?",
       "choices": [
-        "LEGO Ninjago",
-        "Minecraft",
-        "Playmobil",
-        "Hot Wheels"
+        "2009",
+        "2011",
+        "2013",
+        "2016"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "ngj-002",
-      "q": "Who is the wise ninja master?",
+      "q": "Who is the wise old sensei who trains the original four ninja?",
       "choices": [
-        "Garmadon",
-        "Zane",
         "Sensei Wu",
-        "Lloyd"
+        "Lord Garmadon",
+        "Pythor",
+        "Master Chen"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "ngj-003",
-      "q": "Who is the leader / red ninja of the team?",
+      "q": "Which ninja wears red and is the Master of Fire?",
       "choices": [
-        "Zane",
         "Jay",
-        "Kai / the team leads together often",
-        "Cole"
+        "Cole",
+        "Zane",
+        "Kai"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "ngj-004",
-      "q": "Who is the green ninja / chosen one arc?",
+      "q": "Who is revealed to be the legendary Green Ninja?",
       "choices": [
+        "Lloyd",
         "Kai",
         "Jay",
-        "Sensei Wu",
-        "Lloyd Garmadon"
+        "Cole"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "ngj-005",
-      "q": "Who is the evil warlord and Sensei Wu's brother?",
+      "q": "Who is Sensei Wu's evil brother and Lloyd's father?",
       "choices": [
-        "Lord Garmadon",
-        "Sensei Wu",
+        "Pythor",
         "Nadakhan",
-        "Pythor"
+        "The Overlord",
+        "Lord Garmadon"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "ngj-006",
-      "q": "What do the ninjas fight with?",
+      "q": "What is the ninja's spinning tornado fighting technique called?",
       "choices": [
-        "Only guns",
-        "Only books",
-        "Spinjitzu / elemental powers",
-        "Only cars"
+        "Airjitzu",
+        "Kendo",
+        "Spinjitzu",
+        "Ninjutsu"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "ngj-007",
-      "q": "Who is the ice ninja?",
+      "q": "Which ninja is the Master of Ice?",
       "choices": [
-        "Cole",
-        "Kai",
         "Zane",
-        "Jay"
+        "Cole",
+        "Jay",
+        "Kai"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "ngj-008",
-      "q": "Who is the lightning ninja?",
+      "q": "Which ninja is the Master of Lightning?",
       "choices": [
-        "Zane",
         "Kai",
-        "Cole",
-        "Jay"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "ngj-009",
-      "q": "Who is the earth ninja?",
-      "choices": [
-        "Cole",
         "Jay",
-        "Kai",
-        "Lloyd"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "ngj-010",
-      "q": "What is Sensei Wu known for?",
-      "choices": [
-        "Sleeping",
-        "Cooking",
-        "Wisdom / tea / guidance",
-        "Farming"
+        "Zane",
+        "Cole"
       ],
       "correct": 1
     },
     {
-      "id": "ngj-011",
-      "q": "What is Spinjitzu?",
+      "id": "ngj-009",
+      "q": "Which ninja is the Master of Earth?",
       "choices": [
-        "A plant",
-        "A cake",
-        "A spinning ninja battle art",
-        "A song"
+        "Jay",
+        "Kai",
+        "Lloyd",
+        "Cole"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ngj-010",
+      "q": "What drink is Sensei Wu famously fond of?",
+      "choices": [
+        "Coffee",
+        "Milk",
+        "Tea",
+        "Orange juice"
       ],
       "correct": 2
     },
     {
-      "id": "ngj-012",
-      "q": "Who is Nya?",
+      "id": "ngj-011",
+      "q": "What does Zane learn about his own nature?",
       "choices": [
-        "A coach",
-        "A judge",
-        "A pilot",
-        "A water ninja / team member"
+        "That he is a ghost",
+        "That he is Garmadon's son",
+        "That he is a dragon",
+        "That he is a nindroid"
       ],
       "correct": 3
     },
     {
-      "id": "ngj-013",
-      "q": "What is one classic enemy type?",
+      "id": "ngj-012",
+      "q": "Who is Kai's younger sister and the Master of Water?",
       "choices": [
-        "Serpentine / stone warriors / ghosts (cartoon villains)",
-        "Only weather",
-        "Only plants",
-        "Only socks"
+        "Nya",
+        "Misako",
+        "Skylor",
+        "P.I.X.A.L."
       ],
       "correct": 0
     },
     {
-      "id": "ngj-014",
-      "q": "What does Kai want most sometimes?",
+      "id": "ngj-013",
+      "q": "In Ninjago, what are the Serpentine?",
       "choices": [
-        "To sleep",
-        "To hide",
-        "To save his sister / be a hero",
-        "To quit"
+        "A clan of stone warriors",
+        "A crew of sky pirates",
+        "A tribe of ghosts",
+        "A race of snake people"
       ],
-      "correct": 1
+      "correct": 3
+    },
+    {
+      "id": "ngj-014",
+      "q": "What giant serpent is unleashed in the first season of the show?",
+      "choices": [
+        "Wojira",
+        "The Leviathan",
+        "The Great Devourer",
+        "The Storm Serpent"
+      ],
+      "correct": 2
     },
     {
       "id": "ngj-015",
-      "q": "What are the heroes of Ninjago called?",
+      "q": "What is the name of the ninja team's flying ship?",
       "choices": [
-        "Ninja",
-        "Knights",
-        "Pirates",
-        "Samurai"
+        "The Black Bounty",
+        "Misfortune's Keep",
+        "Destiny's Bounty",
+        "The Land Bounty"
       ],
       "correct": 2
     },
     {
       "id": "ngj-016",
-      "q": "Who is the wise old master of the ninja?",
+      "q": "What is the ninja team's mountain home called?",
       "choices": [
-        "Sensei Kai",
-        "Sensei Wu",
-        "Sensei Garmadon",
-        "Master Lloyd"
+        "The Iron Fortress",
+        "Ninjago Castle",
+        "The Temple of Airjitzu",
+        "The Monastery of Spinjitzu"
       ],
       "correct": 3
     },
     {
       "id": "ngj-017",
-      "q": "What element is Kai associated with?",
+      "q": "Who is the dark entity that repeatedly tries to conquer Ninjago?",
       "choices": [
-        "Earth",
-        "Ice",
-        "Lightning",
-        "Fire"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "ngj-018",
-      "q": "What element is Cole associated with?",
-      "choices": [
-        "Water",
-        "Lightning",
-        "Fire",
-        "Earth"
+        "Nadakhan",
+        "The Overlord",
+        "Master Chen",
+        "Clouse"
       ],
       "correct": 1
     },
     {
-      "id": "ngj-019",
-      "q": "What element is Jay associated with?",
+      "id": "ngj-018",
+      "q": "Which villain is the last of the Anacondrai?",
       "choices": [
-        "Lightning",
-        "Ice",
-        "Fire",
-        "Earth"
+        "Skales",
+        "Master Chen",
+        "Nadakhan",
+        "Pythor"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ngj-019",
+      "q": "Which weapon is one of the four Golden Weapons of Spinjitzu?",
+      "choices": [
+        "The Hammer of Quakes",
+        "The Spear of Ice",
+        "The Sword of Fire",
+        "The Staff of Lightning"
       ],
       "correct": 2
     },
     {
       "id": "ngj-020",
-      "q": "What element is Zane associated with?",
+      "q": "What is the dragon formed when the four ninja's elemental dragons merge?",
       "choices": [
-        "Lightning",
-        "Ice",
-        "Fire",
-        "Earth"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "ngj-021",
-      "q": "What element is Nya associated with?",
-      "choices": [
-        "Ice",
-        "Fire",
-        "Earth",
-        "Water"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "ngj-022",
-      "q": "What is the name of the green ninja?",
-      "choices": [
-        "Cole",
-        "Jay",
-        "Kai",
-        "Lloyd"
+        "Firstbourne",
+        "The Ultra Dragon",
+        "The Storm Dragon",
+        "The Golden Dragon"
       ],
       "correct": 1
     },
     {
-      "id": "ngj-023",
-      "q": "What is the name of the evil father / uncle figure in early seasons?",
+      "id": "ngj-021",
+      "q": "What masked identity did Nya take before she became the water ninja?",
       "choices": [
-        "Lord Garmadon",
-        "Sensei Wu",
-        "Kryptor",
-        "The Overlord"
+        "Kunoichi",
+        "Samurai X",
+        "The Iron Samurai",
+        "Lady Lightning"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ngj-022",
+      "q": "Where was the young Lloyd sent to school?",
+      "choices": [
+        "Darkley's School for Bad Boys",
+        "Ninjago City High School",
+        "Sensei Wu's Academy",
+        "The Monastery School"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ngj-023",
+      "q": "In which season are the ninja pulled into a video game world?",
+      "choices": [
+        "Rebooted",
+        "Possession",
+        "Prime Empire",
+        "Skybound"
       ],
       "correct": 2
     },
     {
       "id": "ngj-024",
-      "q": "What are the ninja's vehicles often called?",
+      "q": "Who is the wish-granting pirate villain of the Skybound season?",
       "choices": [
-        "Only planes",
-        "Mecha / elemental vehicles",
-        "Only horses",
-        "Only boats"
+        "Pythor",
+        "Nadakhan",
+        "Master Chen",
+        "Clouse"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "ngj-025",
-      "q": "What is the name of the ninja team's home base?",
+      "q": "Who is said to have created the land of Ninjago?",
       "choices": [
-        "The monastery / Destiny's Bounty ship",
-        "The castle",
-        "The lab",
-        "The school"
+        "Lord Garmadon",
+        "Sensei Wu",
+        "The Overlord",
+        "The First Spinjitzu Master"
       ],
-      "correct": 0
+      "correct": 3
     }
   ]
 }

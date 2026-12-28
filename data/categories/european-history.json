@@ -4,14 +4,14 @@
   "questions": [
     {
       "id": "euh-001",
-      "q": "Who was the first Roman emperor?",
+      "q": "Who was the first King of Italy after the unification of 1861?",
       "choices": [
-        "Julius Caesar",
-        "Augustus",
-        "Claudius",
-        "Nero"
+        "Giuseppe Garibaldi",
+        "Count Cavour",
+        "Victor Emmanuel II",
+        "Umberto I"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "euh-002",
@@ -50,45 +50,45 @@
       "id": "euh-005",
       "q": "What French emperor was exiled to Elba and later Saint Helena?",
       "choices": [
-        "Napoleon Bonaparte",
         "Louis XIV",
+        "Napoleon Bonaparte",
         "Charles de Gaulle",
         "Robespierre"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "euh-006",
-      "q": "What medieval period followed the fall of the Western Roman Empire?",
+      "q": "What historical era in Europe followed the fall of the Western Roman Empire in 476?",
       "choices": [
-        "Enlightenment",
-        "Renaissance",
-        "Middle Ages",
-        "Reformation"
+        "The Renaissance",
+        "The Middle Ages",
+        "The Enlightenment",
+        "The Reformation"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "euh-007",
       "q": "What 16th-century religious movement divided Western Christianity?",
       "choices": [
         "Crusades",
+        "Great Schism",
         "Protestant Reformation",
-        "Counter-Reformation",
-        "Great Schism"
+        "Counter-Reformation"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "euh-008",
-      "q": "What ship defeated the Spanish Armada in 1588?",
+      "q": "Which country's fleet defeated the Spanish Armada in 1588?",
       "choices": [
-        "The English fleet under Elizabeth I",
-        "The French Armada",
-        "The Dutch fleet",
-        "The Portuguese navy"
+        "France",
+        "The Dutch Republic",
+        "Portugal",
+        "England"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "euh-009",
@@ -136,69 +136,69 @@
     },
     {
       "id": "euh-013",
-      "q": "What Italian city was a center of Renaissance art?",
+      "q": "Which Italian city is regarded as the birthplace of the Renaissance?",
       "choices": [
-        "Florence",
         "Venice",
         "Naples",
+        "Florence",
         "Milan"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "euh-014",
-      "q": "What 1914 assassination helped trigger World War I?",
+      "q": "Whose assassination in Sarajevo in 1914 triggered World War I?",
       "choices": [
-        "Bosnian crisis",
-        "Zimmermann Telegram",
-        "Sinking of the Lusitania",
-        "Assassination of Archduke Franz Ferdinand"
+        "Emperor Franz Joseph",
+        "Kaiser Wilhelm II",
+        "Tsar Nicholas II",
+        "Archduke Franz Ferdinand"
       ],
       "correct": 3
     },
     {
       "id": "euh-015",
-      "q": "What wall divided Berlin during the Cold War?",
+      "q": "What barrier, erected in 1961, divided East and West Berlin until 1989?",
       "choices": [
-        "Maginot Line",
-        "Iron Curtain border only",
-        "Berlin Wall",
-        "Hadrian's Wall"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "euh-016",
-      "q": "What ancient city was buried by Mount Vesuvius?",
-      "choices": [
-        "Sparta",
-        "Pompeii",
-        "Athens",
-        "Rome"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "euh-017",
-      "q": "What wall was built across northern England by Romans?",
-      "choices": [
-        "Hadrian's Wall",
         "The Berlin Wall",
-        "The Great Wall",
-        "The Iron Wall"
+        "The Iron Curtain",
+        "The Maginot Line",
+        "Hadrian's Wall"
       ],
       "correct": 0
     },
     {
-      "id": "euh-018",
-      "q": "Who was the first Holy Roman Emperor crowned in 800?",
+      "id": "euh-016",
+      "q": "What 1957 treaty established the European Economic Community?",
       "choices": [
-        "Napoleon",
-        "Caesar",
-        "Augustus",
-        "Charlemagne"
+        "Treaty of Versailles",
+        "Treaty of Maastricht",
+        "Treaty of Rome",
+        "Treaty of Utrecht"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "euh-017",
+      "q": "What 1648 peace settlement ended the Thirty Years' War in Europe?",
+      "choices": [
+        "Peace of Augsburg",
+        "Treaty of Utrecht",
+        "Peace of Amiens",
+        "Peace of Westphalia"
       ],
       "correct": 3
+    },
+    {
+      "id": "euh-018",
+      "q": "Who was crowned emperor by the Pope in Rome on Christmas Day 800?",
+      "choices": [
+        "Otto the Great",
+        "Charlemagne",
+        "Charles V",
+        "Justinian"
+      ],
+      "correct": 1
     },
     {
       "id": "euh-019",
@@ -213,69 +213,69 @@
     },
     {
       "id": "euh-020",
-      "q": "What revolution began in France in 1789?",
+      "q": "Who led the Bolsheviks to power in Russia in the October Revolution of 1917?",
       "choices": [
-        "The French Revolution",
-        "The Industrial Revolution",
-        "The Russian Revolution",
-        "The American Revolution"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "euh-021",
-      "q": "Who was the British queen with a long reign in the 1800s?",
-      "choices": [
-        "Queen Elizabeth I",
-        "Queen Anne",
-        "Queen Mary",
-        "Queen Victoria"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "euh-022",
-      "q": "What war was fought 1914-1918?",
-      "choices": [
-        "The Napoleonic Wars",
-        "The Crimean War",
-        "World War I",
-        "World War II"
+        "Joseph Stalin",
+        "Leon Trotsky",
+        "Vladimir Lenin",
+        "Alexander Kerensky"
       ],
       "correct": 2
     },
     {
-      "id": "euh-023",
-      "q": "What war was fought from 1939 to 1945?",
+      "id": "euh-021",
+      "q": "Which British queen reigned from 1837 to 1901?",
       "choices": [
-        "The Crimean War",
-        "World War II",
-        "World War I",
-        "The Cold War"
+        "Queen Victoria",
+        "Queen Elizabeth I",
+        "Queen Anne",
+        "Queen Mary I"
       ],
-      "correct": 1
+      "correct": 0
+    },
+    {
+      "id": "euh-022",
+      "q": "What was World War I commonly called before World War II began?",
+      "choices": [
+        "The Napoleonic Wars",
+        "The Crimean War",
+        "The Hundred Years' War",
+        "The Great War"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "euh-023",
+      "q": "On what date did Germany invade Poland, beginning World War II in Europe?",
+      "choices": [
+        "1 September 1939",
+        "3 September 1939",
+        "10 May 1940",
+        "22 June 1941"
+      ],
+      "correct": 0
     },
     {
       "id": "euh-024",
-      "q": "What ancient Greek city-state was known for warriors?",
+      "q": "Which queen of England was executed in 1587 on the orders of Elizabeth I?",
       "choices": [
-        "Sparta",
-        "Athens",
-        "Corinth",
-        "Thebes"
+        "Lady Jane Grey",
+        "Anne Boleyn",
+        "Mary, Queen of Scots",
+        "Catherine Howard"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "euh-025",
-      "q": "What Italian explorer reached the Americas in 1492 while sailing for Spain?",
+      "q": "Which Portuguese explorer first sailed around the Cape of Good Hope in 1488?",
       "choices": [
-        "Christopher Columbus",
-        "Marco Polo",
-        "Amerigo Vespucci",
-        "Leif Erikson"
+        "Vasco da Gama",
+        "Bartolomeu Dias",
+        "Ferdinand Magellan",
+        "Prince Henry the Navigator"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "euh-026",

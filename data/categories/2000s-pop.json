@@ -4,7 +4,7 @@
   "questions": [
     {
       "id": "zro-001",
-      "q": "Who sang Complicated / Sk8er Boi in the 2000s?",
+      "q": "Who sang the 2002 hits Complicated and Sk8er Boi?",
       "choices": [
         "Avril Lavigne",
         "Hilary Duff",
@@ -15,14 +15,14 @@
     },
     {
       "id": "zro-002",
-      "q": "What talent show created Kelly Clarkson's career?",
+      "q": "Which talent show did Kelly Clarkson win in 2002?",
       "choices": [
         "The X Factor",
         "The Voice",
-        "America's Got Talent",
-        "American Idol"
+        "American Idol",
+        "America's Got Talent"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "zro-003",
@@ -44,11 +44,11 @@
         "Coldplay",
         "Franz Ferdinand"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "zro-005",
-      "q": "Who sang Crazy in Love (early 2000s)?",
+      "q": "Who had a 2003 hit with Crazy in Love?",
       "choices": [
         "Beyonc\u00e9",
         "Rihanna",
@@ -59,14 +59,14 @@
     },
     {
       "id": "zro-006",
-      "q": "What band sang Yellow / Clocks era?",
+      "q": "Which band had hits with both Yellow and Clocks?",
       "choices": [
         "Radiohead",
         "Keane",
         "Snow Patrol",
         "Coldplay"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "zro-007",
@@ -81,25 +81,25 @@
     },
     {
       "id": "zro-008",
-      "q": "What boy band sang Year 3000 / 2000s pop-rock?",
+      "q": "Which British boy band released the original Year 3000 in 2002?",
       "choices": [
-        "Jonas Brothers",
         "Busted",
         "McFly",
-        "One Direction"
+        "Blue",
+        "Five"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "zro-009",
       "q": "Who sang Irreplaceable?",
       "choices": [
-        "Beyonc\u00e9",
         "Rihanna",
+        "Beyonc\u00e9",
         "Alicia Keys",
         "Mary J. Blige"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "zro-010",
@@ -110,18 +110,18 @@
         "Paramore",
         "Fall Out Boy"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "zro-011",
-      "q": "Who sang Just the Way You Are / Grenade (early 2010s-ish pop)",
+      "q": "Who topped the US singles chart in 2004 with Yeah!?",
       "choices": [
-        "Ne-Yo",
         "Usher",
-        "Bruno Mars",
-        "Jason Mraz"
+        "Justin Timberlake",
+        "Nelly",
+        "Ciara"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "zro-012",
@@ -132,7 +132,7 @@
         "Katy Perry",
         "Rihanna"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "zro-013",
@@ -154,11 +154,11 @@
         "Maroon 5",
         "The Black Eyed Peas"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "zro-015",
-      "q": "Who sang Rehab / Valerie era pop/soul?",
+      "q": "Who sang Rehab, the 2006 hit from the album Back to Black?",
       "choices": [
         "Joss Stone",
         "Duffy",
@@ -176,33 +176,33 @@
         "Keane",
         "Snow Patrol"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "zro-017",
       "q": "Who sang Umbrella?",
       "choices": [
-        "Rihanna",
+        "Ciara",
         "Beyonc\u00e9",
         "Alicia Keys",
-        "Ciara"
+        "Rihanna"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "zro-018",
-      "q": "What girl group had Wannabe-adjacent 2000s pop with Mama/Whole Again (1999-2001)?",
+      "q": "Which girl group had a 2001 UK number one with Whole Again?",
       "choices": [
         "Girls Aloud",
         "Sugababes",
-        "Destiny's Child",
-        "Atomic Kitten"
+        "Atomic Kitten",
+        "B*Witched"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "zro-019",
-      "q": "Who sang Tik Tok (late 2000s)?",
+      "q": "Who had a 2009 hit with TiK ToK?",
       "choices": [
         "Katy Perry",
         "Rihanna",
@@ -220,7 +220,7 @@
         "Fall Out Boy",
         "Panic! At the Disco"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "zro-021",
@@ -242,40 +242,40 @@
         "The Used",
         "Panic! At the Disco"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "zro-023",
-      "q": "Who was the pop princess of ...Baby One More Time era into 2000s tours?",
+      "q": "Who released the 2008 album Circus?",
       "choices": [
-        "Beyonc\u00e9",
+        "Christina Aguilera",
         "Jessica Simpson",
         "Britney Spears",
-        "Christina Aguilera"
+        "Mandy Moore"
       ],
       "correct": 2
     },
     {
       "id": "zro-024",
-      "q": "What Canadian pop singer sang Complicated as a teen star?",
+      "q": "Which Canadian singer had a 2000 hit with I'm Like a Bird?",
       "choices": [
-        "Justin Bieber",
         "Avril Lavigne",
+        "Nelly Furtado",
         "Alanis Morissette",
-        "Shawn Mendes"
+        "Shania Twain"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "zro-025",
-      "q": "Which singer is known for \"Since U Been Gone\"?",
+      "q": "Who had a 2002 hit with Beautiful?",
       "choices": [
-        "Kelly Clarkson",
-        "Avril Lavigne",
-        "Pink",
-        "Beyonc\u00e9"
+        "Jessica Simpson",
+        "Mandy Moore",
+        "Christina Aguilera",
+        "Britney Spears"
       ],
-      "correct": 0
+      "correct": 2
     }
   ]
 }

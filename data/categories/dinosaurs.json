@@ -4,139 +4,139 @@
   "questions": [
     {
       "id": "din-001",
-      "q": "What does \"dinosaur\" mean in Greek?",
+      "q": "What is the traditional English translation of the Greek roots in the word \"dinosaur\"?",
       "choices": [
         "Giant bird",
         "Stone beast",
         "Terrible lizard",
         "Ancient dragon"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "din-002",
-      "q": "What period is known as the \"Age of Dinosaurs\"?",
+      "q": "Which era is traditionally called the \"Age of Dinosaurs\"?",
       "choices": [
-        "Mesozoic Era",
-        "Jurassic only",
         "Paleozoic Era",
-        "Cenozoic Era"
+        "Mesozoic Era",
+        "Cenozoic Era",
+        "Precambrian"
       ],
       "correct": 1
     },
     {
       "id": "din-003",
-      "q": "What dinosaur is famous for its tiny arms and massive jaws?",
+      "q": "Which large predator had tiny two-fingered arms and bone-crushing jaws?",
       "choices": [
         "Velociraptor",
-        "Stegosaurus",
-        "Tyrannosaurus rex",
-        "Triceratops"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "din-004",
-      "q": "What dinosaur had three horns and a large frill?",
-      "choices": [
-        "Ankylosaurus",
-        "Triceratops",
-        "Stegosaurus",
-        "Parasaurolophus"
+        "Allosaurus",
+        "Spinosaurus",
+        "Tyrannosaurus rex"
       ],
       "correct": 3
     },
     {
+      "id": "din-004",
+      "q": "Which dinosaur had three horns and a large bony frill?",
+      "choices": [
+        "Ankylosaurus",
+        "Parasaurolophus",
+        "Triceratops",
+        "Stegosaurus"
+      ],
+      "correct": 2
+    },
+    {
       "id": "din-005",
-      "q": "What dinosaur had two rows of bony plates along its back?",
+      "q": "Which dinosaur had two rows of bony plates along its back and a spiked tail?",
       "choices": [
         "Stegosaurus",
-        "Brachiosaurus",
+        "Ankylosaurus",
         "Triceratops",
-        "Allosaurus"
+        "Brachiosaurus"
       ],
       "correct": 0
     },
     {
       "id": "din-006",
-      "q": "What flying reptile lived alongside dinosaurs but was not one?",
+      "q": "Pterosaurs such as Pteranodon flew over Mesozoic coastlines. How are they classified?",
       "choices": [
-        "Archaeopteryx",
-        "Dimetrodon",
-        "Plesiosaur",
-        "Pterosaur"
+        "As a separate group of flying reptiles",
+        "As a subgroup of small theropod dinosaurs",
+        "As the earliest true birds",
+        "As marine reptiles that left the water"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "din-007",
-      "q": "What mass extinction event ended the age of non-avian dinosaurs?",
+      "q": "Which mass extinction ended the age of the non-avian dinosaurs?",
       "choices": [
-        "Cretaceous-Paleogene extinction",
-        "Triassic-Jurassic extinction",
-        "Late Devonian extinction",
-        "Permian-Triassic extinction"
+        "Permian-Triassic",
+        "Triassic-Jurassic",
+        "Cretaceous-Paleogene",
+        "Late Devonian"
       ],
       "correct": 2
     },
     {
       "id": "din-008",
-      "q": "What dinosaur is known for its long neck and enormous size?",
+      "q": "Which sauropod's name means \"arm lizard\", because its forelegs were longer than its hind legs?",
       "choices": [
-        "Stegosaurus",
         "Brachiosaurus",
-        "Velociraptor",
-        "T. rex"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "din-009",
-      "q": "What bird-like dinosaur had feathers and lived in the Cretaceous?",
-      "choices": [
-        "Velociraptor",
-        "Triceratops",
+        "Diplodocus",
         "Apatosaurus",
-        "Stegosaurus"
+        "Argentinosaurus"
       ],
       "correct": 0
     },
     {
-      "id": "din-010",
-      "q": "What prehistoric marine reptile is not a dinosaur?",
+      "id": "din-009",
+      "q": "Which huge Cretaceous predator, longer than T. rex, had a sail-like fin along its spine?",
       "choices": [
-        "Velociraptor",
-        "Triceratops",
-        "Stegosaurus",
-        "Plesiosaur"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "din-011",
-      "q": "What fossil evidence includes bones, teeth, and footprints?",
-      "choices": [
-        "Petrified wood only",
-        "Meteorites",
-        "Trace fossils and body fossils",
-        "Amber only"
+        "Carcharodontosaurus",
+        "Giganotosaurus",
+        "Spinosaurus",
+        "Suchomimus"
       ],
       "correct": 2
     },
     {
-      "id": "din-012",
-      "q": "What scientist studies dinosaurs?",
+      "id": "din-010",
+      "q": "Plesiosaurs swam Mesozoic seas using four large flippers. What were they?",
       "choices": [
-        "Biologist",
-        "Paleontologist",
-        "Archaeologist",
-        "Geologist only"
+        "Marine reptiles, not dinosaurs",
+        "A type of swimming dinosaur",
+        "The direct ancestors of whales",
+        "Freshwater crocodiles"
       ],
-      "correct": 3
+      "correct": 0
+    },
+    {
+      "id": "din-011",
+      "q": "Footprints, nests, and fossilized droppings are examples of what kind of fossil?",
+      "choices": [
+        "Trace fossils",
+        "Body fossils",
+        "Index fossils",
+        "Living fossils"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "din-012",
+      "q": "What is a scientist who studies prehistoric life through fossils called?",
+      "choices": [
+        "Archaeologist",
+        "Geologist",
+        "Paleontologist",
+        "Anthropologist"
+      ],
+      "correct": 2
     },
     {
       "id": "din-013",
-      "q": "What early bird-like dinosaur had feathers and wings?",
+      "q": "Which Jurassic creature is often called the \"first bird\"?",
       "choices": [
         "Archaeopteryx",
         "Spinosaurus",
@@ -147,133 +147,133 @@
     },
     {
       "id": "din-014",
-      "q": "What dinosaur name means \"fast thief\"?",
+      "q": "Which dinosaur's name means \"swift thief\"?",
       "choices": [
-        "Brontosaurus",
         "Diplodocus",
-        "Tyrannosaurus",
-        "Velociraptor"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "din-015",
-      "q": "What era came after the dinosaurs became extinct?",
-      "choices": [
-        "Precambrian",
-        "Paleozoic Era",
-        "Cenozoic Era",
-        "Mesozoic Era"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "din-016",
-      "q": "What period are most famous dinosaurs from?",
-      "choices": [
-        "The Bronze Age",
-        "The Mesozoic (Triassic, Jurassic, Cretaceous)",
-        "The Ice Age",
-        "The Stone Age"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "din-017",
-      "q": "What dinosaur is famous for its long neck?",
-      "choices": [
-        "Brontosaurus / Apatosaurus",
-        "T. rex",
-        "Triceratops",
-        "Stegosaurus"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "din-018",
-      "q": "What dinosaur had three horns?",
-      "choices": [
-        "T. rex",
         "Velociraptor",
-        "Stegosaurus",
+        "Tyrannosaurus",
         "Triceratops"
       ],
       "correct": 1
     },
     {
-      "id": "din-019",
-      "q": "What dinosaur had plates on its back?",
+      "id": "din-015",
+      "q": "Which geologic era began after the mass extinction that ended the Mesozoic?",
       "choices": [
-        "Triceratops",
-        "Brachiosaurus",
-        "Stegosaurus",
-        "T. rex"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "din-020",
-      "q": "What does \"dinosaur\" mean?",
-      "choices": [
-        "Stone animal",
-        "Terrible lizard",
-        "Big bird",
-        "Old bone"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "din-021",
-      "q": "What ended the age of dinosaurs (most scientists think)?",
-      "choices": [
-        "An asteroid impact / massive climate change",
-        "A new ice cream",
-        "A volcano only",
-        "Humans"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "din-022",
-      "q": "What is a paleontologist?",
-      "choices": [
-        "A type of dinosaur",
-        "A rock star",
-        "A pilot",
-        "A scientist who studies fossils and prehistoric life"
+        "Paleozoic Era",
+        "Cenozoic Era",
+        "Mesozoic Era",
+        "Precambrian"
       ],
       "correct": 1
     },
     {
-      "id": "din-023",
-      "q": "What are fossils?",
+      "id": "din-016",
+      "q": "Into which three periods is the Mesozoic Era divided?",
       "choices": [
-        "Modern bones only",
-        "Footprints only of humans",
-        "Preserved remains or traces of ancient life",
-        "Living dinosaurs"
+        "Triassic, Jurassic, and Cretaceous",
+        "Cambrian, Ordovician, and Silurian",
+        "Paleocene, Eocene, and Oligocene",
+        "Carboniferous, Permian, and Triassic"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "din-017",
+      "q": "Which sauropod whose name means \"thunder lizard\" was reinstated in 2015 as distinct from Apatosaurus?",
+      "choices": [
+        "Diplodocus",
+        "Brachiosaurus",
+        "Brontosaurus",
+        "Camarasaurus"
       ],
       "correct": 2
     },
     {
-      "id": "din-024",
-      "q": "What was the largest land dinosaur (among the biggest)?",
+      "id": "din-018",
+      "q": "Which armored dinosaur carried a large bony club at the end of its tail?",
       "choices": [
-        "T. rex",
-        "Argentinosaurus / large sauropods",
-        "Velociraptor",
-        "Compsognathus"
+        "Stegosaurus",
+        "Ankylosaurus",
+        "Triceratops",
+        "Pachycephalosaurus"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "din-019",
+      "q": "Which dinosaur had a thick dome of solid bone topping its skull?",
+      "choices": [
+        "Pachycephalosaurus",
+        "Parasaurolophus",
+        "Corythosaurus",
+        "Styracosaurus"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "din-020",
+      "q": "Which animals alive today are the surviving lineage of the dinosaurs?",
+      "choices": [
+        "Crocodiles",
+        "Lizards",
+        "Birds",
+        "Mammals"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "din-021",
+      "q": "Where did the asteroid impact that helped end the Cretaceous occur?",
+      "choices": [
+        "The Deccan Traps in India",
+        "The Chicxulub crater in Mexico",
+        "The Tunguska region of Siberia",
+        "Chesapeake Bay in Virginia"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "din-022",
+      "q": "Which technique uses radioactive decay in volcanic ash to give absolute ages for dinosaur fossils?",
+      "choices": [
+        "Radiocarbon dating",
+        "Dendrochronology",
+        "Stratigraphic correlation",
+        "Radiometric dating"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "din-023",
+      "q": "Which condition gives an organism the best chance of becoming a fossil?",
+      "choices": [
+        "Rapid burial in fine sediment",
+        "Long exposure on a dry surface",
+        "Repeated freezing and thawing",
+        "Slow decay in open water"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "din-024",
+      "q": "Which group of long-necked plant-eaters includes the largest land animals ever known?",
+      "choices": [
+        "Theropods",
+        "Ceratopsians",
+        "Stegosaurs",
+        "Sauropods"
       ],
       "correct": 3
     },
     {
       "id": "din-025",
-      "q": "Were dinosaurs reptiles?",
+      "q": "What does the term \"non-avian dinosaur\" mean?",
       "choices": [
-        "Yes, they were reptiles (non-avian)",
-        "They were mammals",
-        "They were fish",
-        "They were birds only"
+        "A dinosaur other than a bird",
+        "A dinosaur that never laid eggs",
+        "A dinosaur from before the Jurassic",
+        "A dinosaur that had no teeth"
       ],
       "correct": 0
     }

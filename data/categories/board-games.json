@@ -48,25 +48,25 @@
     },
     {
       "id": "brd-005",
-      "q": "What two-player strategy game features knights, bishops, and a king?",
+      "q": "In which game does a player win by trapping an opponent's king between two of their own stones?",
       "choices": [
-        "Chess",
         "Go",
-        "Checkers",
-        "Shogi only"
+        "Backgammon",
+        "Mancala",
+        "Othello"
       ],
       "correct": 0
     },
     {
       "id": "brd-006",
-      "q": "What game involves world domination with armies on a map?",
+      "q": "Which board game is played on a map divided into six continents and 42 territories, with armies shown as plastic pieces?",
       "choices": [
         "Axis & Allies",
         "Diplomacy",
         "Stratego",
         "Risk"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "brd-007",
@@ -114,14 +114,14 @@
     },
     {
       "id": "brd-011",
-      "q": "What deduction board game involves a train journey across countries?",
+      "q": "In which board game do players collect train cards to claim routes between cities?",
       "choices": [
         "Catan",
         "Carcassonne",
         "Pandemic",
         "Ticket to Ride"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "brd-012",
@@ -169,58 +169,58 @@
     },
     {
       "id": "brd-016",
-      "q": "What board game has hotels and properties?",
+      "q": "In the classic board game Clue, what is the name of the victim whose murder players must solve?",
       "choices": [
-        "Chess",
-        "Monopoly",
-        "Clue",
-        "Scrabble"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "brd-017",
-      "q": "What board game is about solving a murder?",
-      "choices": [
-        "Clue (Cluedo)",
-        "Monopoly",
-        "Risk",
-        "Candy Land"
+        "Mr. Boddy",
+        "Mr. Green",
+        "Mr. Mustard",
+        "Mr. Plum"
       ],
       "correct": 0
     },
     {
-      "id": "brd-018",
-      "q": "What game has black and white pieces on an 8x8 board?",
+      "id": "brd-017",
+      "q": "In the classic board game Monopoly, what is the name of the original metal token shaped like a shoe?",
       "choices": [
-        "Checkers",
-        "Go",
-        "Backgammon",
-        "Chess"
+        "The thimble",
+        "The boot",
+        "The iron",
+        "The wheelbarrow"
       ],
       "correct": 1
     },
     {
-      "id": "brd-019",
-      "q": "What word game uses letter tiles?",
+      "id": "brd-018",
+      "q": "In which board game do players build settlements and cities and trade brick, wool, ore, grain and lumber?",
       "choices": [
-        "Monopoly",
-        "Chess",
-        "Scrabble",
-        "Boggle only"
+        "Carcassonne",
+        "Ticket to Ride",
+        "Pandemic",
+        "Catan"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "brd-019",
+      "q": "How many letter tiles does each player draw at the start of a game of Scrabble?",
+      "choices": [
+        "Five",
+        "Six",
+        "Seven",
+        "Eight"
       ],
       "correct": 2
     },
     {
       "id": "brd-020",
-      "q": "What game is about world domination with armies?",
+      "q": "In chess, which piece is placed next to the king at the start of the game and can jump over other pieces?",
       "choices": [
-        "Yahtzee",
-        "Risk",
-        "Clue",
-        "Life"
+        "The bishop",
+        "The knight",
+        "The rook",
+        "The pawn"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "brd-021",
@@ -235,45 +235,45 @@
     },
     {
       "id": "brd-022",
-      "q": "What is the goal in checkers?",
+      "q": "On a standard 8x8 board, how many playing pieces does each side have at the start of a game of checkers?",
       "choices": [
-        "Build hotels",
-        "Get four in a row",
-        "Roll dice",
-        "Capture all opponent pieces"
+        "Eight",
+        "Ten",
+        "Twelve",
+        "Sixteen"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "brd-023",
-      "q": "What game uses dice to move around a colorful track?",
+      "q": "How many pawns does each player move in the classic children's board game Sorry!?",
       "choices": [
-        "Go",
-        "Poker",
-        "Candy Land / The Game of Life",
-        "Chess"
+        "Two",
+        "Three",
+        "Four",
+        "Six"
       ],
       "correct": 2
     },
     {
       "id": "brd-024",
-      "q": "What game is Connect Four about?",
+      "q": "What is the goal of the game Connect Four?",
       "choices": [
-        "Word scores",
-        "Getting four discs in a row",
-        "Building railways",
-        "Solving murders"
+        "Be first to get four letter tiles in a word",
+        "Build the longest road around the board",
+        "Get four of your discs in a line",
+        "Be the first to reach the last square"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "brd-025",
-      "q": "What ancient game is played with black and white stones on a grid?",
+      "q": "Which board game is played on a grid of letters in which players find as many words as possible in three minutes?",
       "choices": [
-        "Go",
-        "Chess",
-        "Backgammon",
-        "Mancala"
+        "Boggle",
+        "Scrabble",
+        "Pictionary",
+        "Taboo"
       ],
       "correct": 0
     }

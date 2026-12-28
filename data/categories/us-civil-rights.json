@@ -39,65 +39,65 @@
       "id": "crt-004",
       "q": "What 1964 law banned discrimination based on race, color, religion, sex, or national origin?",
       "choices": [
-        "Voting Rights Act of 1965",
         "Civil Rights Act of 1964",
+        "Voting Rights Act of 1965",
         "Emancipation Proclamation",
         "14th Amendment"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "crt-005",
       "q": "What 1965 law protected voting rights, especially in the South?",
       "choices": [
-        "Voting Rights Act of 1965",
         "Indian Removal Act",
         "Civil Rights Act of 1964",
+        "Voting Rights Act of 1965",
         "13th Amendment"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "crt-006",
-      "q": "What 1963 march on Washington featured the \"I Have a Dream\" speech?",
+      "q": "At which 1963 mass gathering did Martin Luther King Jr. deliver the \"I Have a Dream\" speech?",
       "choices": [
-        "March on Washington",
-        "March on Selma",
-        "Selma to Montgomery marches",
-        "Birmingham campaign"
+        "The March on Washington",
+        "The Selma to Montgomery marches",
+        "The Birmingham campaign",
+        "The March Against Fear"
       ],
       "correct": 0
     },
     {
       "id": "crt-007",
-      "q": "Which 1957 crisis involved federal troops escorting students into a Little Rock high school?",
+      "q": "What name was given to the nine students who integrated Little Rock Central High School in 1957?",
       "choices": [
-        "Montgomery Bus Boycott",
-        "Greensboro sit-ins",
-        "Little Rock Nine",
-        "Freedom Rides"
+        "The Greensboro Four",
+        "The Little Rock Nine",
+        "The Freedom Riders",
+        "The Selma marchers"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "crt-008",
       "q": "Who was the first African American Supreme Court justice?",
       "choices": [
         "Clarence Thomas",
-        "Thurgood Marshall",
         "John Lewis",
-        "A. Philip Randolph"
+        "A. Philip Randolph",
+        "Thurgood Marshall"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "crt-009",
-      "q": "What 13th Amendment action ended slavery in the United States?",
+      "q": "What did the 13th Amendment to the Constitution do?",
       "choices": [
-        "Women's suffrage",
-        "Abolition of slavery",
-        "Prohibition",
-        "Direct election of senators"
+        "Granted women the right to vote",
+        "Abolished slavery and involuntary servitude",
+        "Established Prohibition nationwide",
+        "Allowed direct election of senators"
       ],
       "correct": 1
     },
@@ -105,12 +105,12 @@
       "id": "crt-010",
       "q": "Which activist co-founded the NAACP and wrote \"The Souls of Black Folk\"?",
       "choices": [
+        "W. E. B. Du Bois",
         "Bayard Rustin",
         "Booker T. Washington",
-        "Marcus Garvey",
-        "W. E. B. Du Bois"
+        "Marcus Garvey"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "crt-011",
@@ -169,113 +169,113 @@
     },
     {
       "id": "crt-016",
-      "q": "What speech begins \"I have a dream\"?",
+      "q": "What 1961 campaign of integrated bus travel challenged segregation in the South?",
       "choices": [
-        "Martin Luther King Jr.'s March on Washington speech",
-        "The Gettysburg Address",
-        "The Declaration",
-        "FDR's speech"
+        "The Freedom Rides",
+        "The Greensboro sit-ins",
+        "The Montgomery Bus Boycott",
+        "The Birmingham campaign"
       ],
       "correct": 0
     },
     {
       "id": "crt-017",
-      "q": "What law ended segregation in public places in 1964?",
+      "q": "Which 1965 march became known as \"Bloody Sunday\" when protesters were attacked at the Edmund Pettus Bridge?",
       "choices": [
-        "The Constitution",
-        "The Bill of Rights",
-        "The Emancipation Proclamation",
-        "The Civil Rights Act of 1964"
+        "The March on Washington",
+        "The March Against Fear",
+        "The first Selma to Montgomery march",
+        "The Birmingham Children's Crusade"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "crt-018",
       "q": "What was the Montgomery Bus Boycott?",
       "choices": [
-        "A war",
-        "A protest against segregated buses",
-        "A sports strike",
-        "A cooking show"
+        "A 1954 lawsuit challenging school segregation",
+        "A 1955-56 protest against segregated city buses",
+        "A 1960 campaign of lunch-counter sit-ins",
+        "A 1965 march demanding voting rights"
       ],
       "correct": 1
     },
     {
       "id": "crt-019",
-      "q": "What is segregation?",
+      "q": "What was segregation in the United States?",
       "choices": [
-        "A war",
-        "A holiday",
-        "Forced separation of people by race",
-        "A type of dance"
+        "The forced removal of Native peoples",
+        "The exclusion of immigrants from citizenship",
+        "The legal separation of people by race",
+        "The denial of voting rights to women"
       ],
       "correct": 2
     },
     {
       "id": "crt-020",
-      "q": "What is the Emancipation Proclamation?",
+      "q": "What was the Emancipation Proclamation?",
       "choices": [
-        "A treaty",
-        "Lincoln's order freeing enslaved people in Confederate states",
-        "A type of amendment",
-        "A court case"
+        "The constitutional amendment that abolished slavery",
+        "Lincoln's 1863 order freeing enslaved people in Confederate states",
+        "The Supreme Court ruling that ended school segregation",
+        "The law that protected voting rights in the South"
       ],
       "correct": 1
     },
     {
       "id": "crt-021",
-      "q": "What amendment abolished slavery in the US?",
+      "q": "Who was the six-year-old who integrated William Frantz Elementary School in New Orleans in 1960?",
       "choices": [
-        "The 13th Amendment",
-        "The 1st Amendment",
-        "The 2nd Amendment",
-        "The 5th Amendment"
+        "Ruby Bridges",
+        "Rosa Parks",
+        "Diane Nash",
+        "Fannie Lou Hamer"
       ],
       "correct": 0
     },
     {
       "id": "crt-022",
-      "q": "What 1955 bus protest helped spark the Montgomery Bus Boycott?",
+      "q": "Who was the first African American to enroll at the University of Mississippi in 1962?",
       "choices": [
-        "Rosa Parks refusing to give up her seat",
-        "A sit-in at Woolworth's",
-        "A freedom ride",
-        "A march on Washington"
+        "Charlayne Hunter",
+        "Vivian Malone Jones",
+        "Ruby Bridges",
+        "James Meredith"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "crt-023",
-      "q": "What Supreme Court case said separate schools were inherently unequal?",
+      "q": "Which 1896 Supreme Court case upheld \"separate but equal\" segregation laws?",
       "choices": [
         "Brown v. Board of Education",
-        "Roe v. Wade",
         "Plessy v. Ferguson",
-        "Miranda v. Arizona"
+        "Dred Scott v. Sandford",
+        "The Civil Rights Cases"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "crt-024",
-      "q": "What does the 14th Amendment guarantee?",
+      "q": "Which constitutional amendment prohibited denying the vote based on race?",
       "choices": [
-        "Citizenship to all persons born in the U.S.",
-        "The right to vote for women",
-        "Abolition of slavery",
-        "Prohibition of alcohol"
+        "The 13th Amendment",
+        "The 19th Amendment",
+        "The 24th Amendment",
+        "The 15th Amendment"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "crt-025",
-      "q": "What 1967 Supreme Court case legalized interracial marriage nationwide?",
+      "q": "Which civil rights leader was assassinated in Memphis, Tennessee in 1968?",
       "choices": [
-        "Miranda v. Arizona",
-        "Roe v. Wade",
-        "Loving v. Virginia",
-        "Brown v. Board of Education"
+        "Martin Luther King Jr.",
+        "Malcolm X",
+        "Medgar Evers",
+        "Fred Hampton"
       ],
-      "correct": 2
+      "correct": 0
     }
   ]
 }

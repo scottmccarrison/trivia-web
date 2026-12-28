@@ -4,432 +4,432 @@
   "questions": [
     {
       "id": "pad-001",
-      "q": "What kind of animal is Paddington?",
+      "q": "What kind of bear is Paddington?",
       "choices": [
-        "A bear",
-        "A dog",
-        "A cat",
-        "A rabbit"
+        "A spectacled bear",
+        "A grizzly bear",
+        "A polar bear",
+        "A giant panda"
       ],
       "correct": 0
     },
     {
       "id": "pad-002",
-      "q": "Where is Paddington from?",
+      "q": "Which country does Paddington come from?",
       "choices": [
+        "Brazil",
+        "Peru",
         "Canada",
-        "Japan",
-        "Egypt",
-        "Peru"
+        "India"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "pad-003",
-      "q": "What city does Paddington live in after arriving?",
+      "q": "In which city does Paddington live with the Browns?",
       "choices": [
-        "Rome",
-        "Madrid",
+        "Paris",
+        "Dublin",
         "London",
-        "Paris"
+        "Edinburgh"
       ],
       "correct": 2
     },
     {
       "id": "pad-004",
-      "q": "Who are the family that takes him in?",
+      "q": "What is the name of the family that takes Paddington in?",
       "choices": [
         "The Banks",
-        "The Brown family",
         "The Watsons",
-        "The Smiths"
+        "The Currys",
+        "The Browns"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "pad-005",
-      "q": "What is Paddington famous for loving?",
+      "q": "What is Paddington's favourite filling for sandwiches?",
       "choices": [
         "Marmalade",
-        "Pizza",
-        "Salad",
-        "Sushi"
+        "Strawberry jam",
+        "Cheese and pickle",
+        "Honey"
       ],
       "correct": 0
     },
     {
       "id": "pad-006",
-      "q": "What does Paddington keep in his hat sometimes?",
+      "q": "Where does Paddington keep a sandwich in case of emergencies?",
       "choices": [
-        "Rocks",
-        "Soap",
-        "Tools",
-        "Sandwiches / things he needs"
+        "In his suitcase",
+        "Under his hat",
+        "In his coat pocket",
+        "In his Wellington boot"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "pad-007",
-      "q": "What is one of Paddington's looks?",
+      "q": "What coat do the Browns buy for Paddington?",
       "choices": [
-        "Armor",
-        "Blue duffle coat and red hat",
-        "Tuxedo",
-        "Pajamas"
+        "A red raincoat",
+        "A green anorak",
+        "A blue duffel coat",
+        "A grey overcoat"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "pad-008",
-      "q": "What does Paddington keep under his hat for emergencies?",
+      "q": "What does the label around Paddington's neck say?",
       "choices": [
-        "Marmalade sandwiches",
-        "A phone",
-        "A first aid kit",
-        "A compass"
+        "Please feed this bear",
+        "This bear is lost",
+        "Handle with care",
+        "Please look after this bear"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "pad-009",
-      "q": "What is the name of Paddington's suitcase?",
+      "q": "Who created Paddington Bear?",
       "choices": [
-        "His red box",
-        "His hat box",
-        "His briefcase",
-        "His battered suitcase"
+        "Michael Bond",
+        "A. A. Milne",
+        "Roald Dahl",
+        "Beatrix Potter"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "pad-010",
-      "q": "What does Paddington say when he is polite?",
+      "q": "What was the first Paddington book, published in 1958?",
       "choices": [
-        "Rude words",
-        "Only growls",
-        "Please and thank you / very polite bear",
-        "Nothing"
+        "More About Paddington",
+        "A Bear Called Paddington",
+        "Paddington Helps Out",
+        "Paddington Abroad"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "pad-011",
-      "q": "What is the name of the neighbor who is stern but softens?",
-      "choices": [
-        "Mr. Gruber",
-        "Mr. Curry",
-        "Mrs. Brown",
-        "Mrs. Bird"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "pad-012",
-      "q": "What is the name of the antique shop owner who is kind?",
-      "choices": [
-        "Mr. Gruber",
-        "Mr. Curry",
-        "Mr. Brown",
-        "Mr. Phoenix"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pad-013",
-      "q": "What is the name of the Browns' housekeeper?",
-      "choices": [
-        "Mrs. Brown",
-        "Mrs. Curry",
-        "Mrs. Gruber",
-        "Mrs. Bird"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "pad-014",
-      "q": "What is the name of Paddington's first movie?",
-      "choices": [
-        "A Bear Called Paddington",
-        "Paddington in Peru",
-        "Paddington",
-        "Paddington 2"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "pad-015",
-      "q": "What is the name of the sequel that is famous for being very sweet?",
-      "choices": [
-        "Paddington in Peru",
-        "Paddington 2",
-        "Paddington 3",
-        "Paddington Returns"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "pad-016",
-      "q": "What is the name of the author who created Paddington?",
-      "choices": [
-        "Michael Bond",
-        "A.A. Milne",
-        "Beatrix Potter",
-        "Michael Morpurgo"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pad-017",
-      "q": "What is the name of the famous London station where he is found?",
+      "q": "At which London station do the Browns find Paddington?",
       "choices": [
         "King's Cross",
         "Waterloo",
-        "Victoria",
-        "Paddington Station"
+        "Paddington Station",
+        "Victoria"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pad-012",
+      "q": "What is the address of the Browns' home?",
+      "choices": [
+        "12 Portobello Road",
+        "21 Notting Hill Gate",
+        "14 Windsor Crescent",
+        "32 Windsor Gardens"
       ],
       "correct": 3
+    },
+    {
+      "id": "pad-013",
+      "q": "Who is the Browns' housekeeper?",
+      "choices": [
+        "Mrs. Bird",
+        "Mrs. Brown",
+        "Mrs. Curry",
+        "Mrs. Gruber"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pad-014",
+      "q": "What is the name of the antique dealer who is Paddington's best friend?",
+      "choices": [
+        "Mr. Curry",
+        "Mr. Gruber",
+        "Mr. Clyde",
+        "Mr. Bird"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pad-015",
+      "q": "On which London street does Mr. Gruber have his antique shop?",
+      "choices": [
+        "Baker Street",
+        "Carnaby Street",
+        "Portobello Road",
+        "Downing Street"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pad-016",
+      "q": "What snack do Paddington and Mr. Gruber most often share?",
+      "choices": [
+        "A cooked breakfast",
+        "Fish and chips",
+        "Afternoon tea",
+        "Buns and cocoa"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pad-017",
+      "q": "What is the name of the Browns' grumpy next-door neighbour?",
+      "choices": [
+        "Mr. Curry",
+        "Mr. Gruber",
+        "Mr. Clyde",
+        "Mr. Barnes"
+      ],
+      "correct": 0
     },
     {
       "id": "pad-018",
-      "q": "What is the name of the label around his neck?",
+      "q": "What does Mr. Curry almost always call Paddington?",
       "choices": [
-        "A map",
-        "A phone number only",
-        "A label asking for someone to please look after him",
-        "A price tag"
+        "Mr. Brown",
+        "Bear",
+        "Pastuso",
+        "Young fellow"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "pad-019",
-      "q": "What is the name of the sticky situation Paddington often causes?",
+      "q": "Which relative does Paddington leave behind in the Home for Retired Bears in Lima?",
       "choices": [
-        "A perfect dinner",
-        "A mess / disaster with marmalade",
-        "A quiet nap",
-        "A clean house"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "pad-020",
-      "q": "What is the name of the burglar / villain in Paddington 2?",
-      "choices": [
-        "Phoenix",
-        "Curry",
-        "Gruber",
-        "Knuckles"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pad-021",
-      "q": "What is the name of the prison in Paddington 2?",
-      "choices": [
-        "The Tower",
-        "A zoo",
-        "A hotel",
-        "A prison where he makes friends"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "pad-022",
-      "q": "What is the name of Paddington's love of London landmarks?",
-      "choices": [
-        "He only stays home",
-        "He moves to Peru",
-        "He explores London / visits landmarks",
-        "He hates London"
+        "Uncle Pastuzo",
+        "Cousin Pedro",
+        "Aunt Lucy",
+        "Uncle Clyde"
       ],
       "correct": 2
     },
     {
-      "id": "pad-023",
-      "q": "What is the name of the pop-up book he loves?",
+      "id": "pad-020",
+      "q": "What does someone unkind receive from Paddington?",
       "choices": [
-        "A dictionary",
-        "A London pop-up book",
-        "A map of Peru",
-        "A cookbook"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "pad-024",
-      "q": "What does the label around Paddington's neck ask people to do?",
-      "choices": [
-        "Please look after this bear",
-        "Please feed this bear",
-        "Please take me home",
-        "Please call this number"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pad-025",
-      "q": "What is the name of the bear's politeness catchphrase style?",
-      "choices": [
-        "Yelling",
-        "Whispering",
-        "Growling",
-        "Hard stares and polite thank yous"
+        "A loud growl",
+        "A stern letter",
+        "A cold shoulder",
+        "A hard stare"
       ],
       "correct": 3
     },
     {
-      "id": "pad-026",
-      "q": "What is the name of the musical style of the Paddington movies?",
+      "id": "pad-021",
+      "q": "What does Paddington keep in the secret compartment of his suitcase?",
       "choices": [
-        "Sci-fi thriller",
-        "Warm family comedy",
-        "Horror",
-        "Action war"
+        "His important papers",
+        "A jar of marmalade",
+        "His scrapbook",
+        "A spare hat"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pad-022",
+      "q": "Where does Paddington paste the postcards he receives from Aunt Lucy?",
+      "choices": [
+        "In a diary",
+        "In his scrapbook",
+        "In a photo album",
+        "Inside his hat"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pad-023",
+      "q": "On which two dates does Paddington celebrate his birthdays?",
+      "choices": [
+        "1 January and 25 December",
+        "25 June and 25 December",
+        "25 March and 25 June",
+        "24 June and 26 December"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pad-024",
+      "q": "Who provides Paddington's voice in all three Paddington films?",
+      "choices": [
+        "Hugh Grant",
+        "Jim Broadbent",
+        "Michael Hordern",
+        "Ben Whishaw"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pad-025",
+      "q": "Which actress provides Aunt Lucy's voice in the Paddington films?",
+      "choices": [
+        "Imelda Staunton",
+        "Olivia Colman",
+        "Julie Walters",
+        "Sally Hawkins"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pad-026",
+      "q": "In the 2014 film Paddington, what is Millicent Clyde's job?",
+      "choices": [
+        "A zookeeper",
+        "A museum taxidermist",
+        "A police inspector",
+        "A newspaper editor"
       ],
       "correct": 1
     },
     {
       "id": "pad-027",
-      "q": "What is the name of the bear's home in Peru?",
+      "q": "Who plays Millicent Clyde, the villain of the first Paddington film?",
       "choices": [
-        "Aunt Lucy's home",
-        "Uncle Pablo",
-        "Cousin Pedro",
-        "The zoo"
+        "Julie Walters",
+        "Sally Hawkins",
+        "Nicole Kidman",
+        "Olivia Colman"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "pad-028",
-      "q": "Who is Aunt Lucy?",
+      "q": "In Paddington 2, what gift is Paddington saving up to buy?",
       "choices": [
-        "Mrs. Brown",
-        "Mrs. Bird",
-        "The queen",
-        "Paddington's aunt in Peru"
+        "A new suitcase",
+        "A warm winter coat",
+        "A rare jar of marmalade",
+        "A London pop-up book"
       ],
       "correct": 3
     },
     {
       "id": "pad-029",
-      "q": "What is the name of the type of bear Paddington is?",
+      "q": "Who plays the vain actor Phoenix Buchanan in Paddington 2?",
       "choices": [
-        "A grizzly",
-        "A panda",
-        "A spectacled bear / Peruvian bear",
-        "A polar bear"
+        "Hugh Grant",
+        "Hugh Bonneville",
+        "Jim Broadbent",
+        "Peter Capaldi"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pad-030",
+      "q": "What is the name of the prison chef Paddington befriends in Paddington 2?",
+      "choices": [
+        "Phibs",
+        "Knuckles McGinty",
+        "Mr. Barnes",
+        "Spoon"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pad-031",
+      "q": "Why does Paddington end up in prison in Paddington 2?",
+      "choices": [
+        "He refuses to pay a fine",
+        "He breaks into a train",
+        "He is blamed for a theft he did not commit",
+        "He travels without a ticket"
       ],
       "correct": 2
     },
     {
-      "id": "pad-030",
-      "q": "What is the name of the look Paddington gives when someone is unkind?",
-      "choices": [
-        "The hard stare",
-        "The cold shoulder",
-        "The angry glare",
-        "The sad face"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pad-031",
-      "q": "What is the name of the Browns' children?",
-      "choices": [
-        "Jonathan and Judy",
-        "Sam and Sally",
-        "Tom and Tina",
-        "Ben and Bella"
-      ],
-      "correct": 0
-    },
-    {
       "id": "pad-032",
-      "q": "What is the name of the movie where he is wrongly accused?",
+      "q": "Which 2024 film sends Paddington back to his home country?",
       "choices": [
-        "Paddington",
-        "A Bear Called Paddington",
-        "Paddington in Peru",
-        "Paddington 2"
+        "Paddington Abroad",
+        "Paddington 3",
+        "A Bear in Peru",
+        "Paddington in Peru"
       ],
       "correct": 3
     },
     {
       "id": "pad-033",
-      "q": "What is the name of the hat he wears?",
+      "q": "In Paddington in Peru, where has Aunt Lucy gone missing from?",
       "choices": [
-        "A crown",
-        "A red bush hat",
-        "A top hat",
-        "A baseball cap"
+        "The Home for Retired Bears",
+        "The Peruvian Embassy",
+        "The Windsor Gardens house",
+        "The Geographers' Guild"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "pad-034",
-      "q": "What is the name of the blue coat he wears?",
+      "q": "Who plays riverboat captain Hunter Cabot in Paddington in Peru?",
       "choices": [
-        "A blue duffle coat",
-        "A red coat",
-        "A green coat",
-        "A yellow coat"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pad-035",
-      "q": "What is the name of the 2024 Paddington film?",
-      "choices": [
-        "Paddington in Peru",
-        "Paddington 3",
-        "Paddington Returns",
-        "A Bear in Peru"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pad-036",
-      "q": "What is the name of the film that is a prison comedy and love letter to London?",
-      "choices": [
-        "A Bear in Paris",
-        "Paddington 2",
-        "Paddington",
-        "Paddington 3"
+        "Hugh Bonneville",
+        "Antonio Banderas",
+        "Jim Broadbent",
+        "Ben Miller"
       ],
       "correct": 1
     },
     {
-      "id": "pad-037",
-      "q": "Who provides the voice of Paddington in the movies?",
+      "id": "pad-035",
+      "q": "Who plays the Reverend Mother in Paddington in Peru?",
       "choices": [
-        "Ben Whishaw",
-        "Hugh Grant",
-        "Sally Hawkins",
-        "Julie Walters"
+        "Imelda Staunton",
+        "Julie Walters",
+        "Olivia Colman",
+        "Emily Mortimer"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pad-036",
+      "q": "Which explorer discovers Aunt Lucy and Uncle Pastuzo in the 2014 film?",
+      "choices": [
+        "Samuel Gruber",
+        "Henry Brown",
+        "Reginald Curry",
+        "Montgomery Clyde"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pad-037",
+      "q": "What tragedy strikes Paddington's Peruvian home in the 2014 film?",
+      "choices": [
+        "An earthquake kills Uncle Pastuzo",
+        "A flood washes the home away",
+        "The bears are captured for a zoo",
+        "A storm destroys the marmalade crop"
       ],
       "correct": 0
     },
     {
       "id": "pad-038",
-      "q": "Who plays the villain Phoenix Buchanan in Paddington 2?",
+      "q": "How does Paddington earn money for the pop-up book in Paddington 2?",
       "choices": [
-        "Hugh Grant",
-        "Ben Whishaw",
-        "Jim Broadbent",
-        "Nicole Kidman"
+        "He sings on street corners",
+        "He works as a window cleaner",
+        "He sells homemade marmalade",
+        "He delivers the morning post"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "pad-039",
-      "q": "Who plays the villain in the first Paddington movie?",
+      "q": "In Paddington in Peru, what legendary treasure is Hunter Cabot hunting for?",
       "choices": [
-        "Nicole Kidman",
-        "Hugh Grant",
-        "Sally Hawkins",
-        "Julie Walters"
+        "The gold of Lima",
+        "The silver of the Andes",
+        "El Dorado",
+        "The sunstone of Cusco"
       ],
-      "correct": 0
+      "correct": 2
     }
   ]
 }

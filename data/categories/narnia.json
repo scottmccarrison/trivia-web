@@ -6,285 +6,285 @@
       "id": "narn-001",
       "q": "Who wrote The Chronicles of Narnia?",
       "choices": [
-        "C.S. Lewis",
         "J.R.R. Tolkien",
-        "Rick Riordan",
-        "Erin Hunter"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "narn-002",
-      "q": "Who are the main siblings who visit Narnia?",
-      "choices": [
-        "The Baudelaires",
-        "The Weasleys",
-        "The Everdeens",
-        "The Pevensie children"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "narn-003",
-      "q": "Who is the great lion guide?",
-      "choices": [
-        "Toothless",
-        "Bagheera",
-        "Aslan",
-        "Simba"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "narn-004",
-      "q": "Who is the false queen with Turkish delight temptation?",
-      "choices": [
-        "The White Witch",
-        "Gothel",
-        "Maleficent",
-        "Ursula"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "narn-005",
-      "q": "What is the first book often called?",
-      "choices": [
-        "The Lion, the Witch and the Wardrobe",
-        "Prince Caspian",
-        "The Voyage of the Dawn Treader",
-        "The Silver Chair"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "narn-006",
-      "q": "What season does the White Witch keep Narnia in?",
-      "choices": [
-        "Always summer",
-        "Always rain",
-        "Always night",
-        "Always winter, never Christmas"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "narn-007",
-      "q": "What is Narnia like?",
-      "choices": [
-        "A farm",
-        "A mall",
-        "A magical world of talking animals and quests",
-        "A school"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "narn-008",
-      "q": "What does Aslan represent?",
-      "choices": [
-        "A pilot",
-        "Goodness and sacrifice / heart of the stories",
-        "A villain",
-        "A chef"
+        "C.S. Lewis",
+        "E. Nesbit",
+        "George MacDonald"
       ],
       "correct": 1
     },
     {
-      "id": "narn-009",
-      "q": "What is the wardrobe?",
+      "id": "narn-002",
+      "q": "What is the surname of the four children who find Narnia through the wardrobe?",
       "choices": [
-        "A portal to Narnia",
-        "A monster",
-        "A boat",
-        "A horse"
+        "Kirke",
+        "Scrubb",
+        "Pevensie",
+        "Pole"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "narn-003",
+      "q": "What does the name Aslan mean in Turkish?",
+      "choices": [
+        "Lion",
+        "King",
+        "Sun",
+        "Thunder"
       ],
       "correct": 0
     },
     {
-      "id": "narn-010",
-      "q": "Who is Mr. Tumnus?",
+      "id": "narn-004",
+      "q": "What is the White Witch's own name, as revealed in The Magician's Nephew?",
       "choices": [
-        "A lion",
-        "A wolf",
-        "A shark",
-        "A faun friend of Lucy"
+        "Aravis",
+        "Lasaraleen",
+        "Jadis",
+        "Emeth"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "narn-005",
+      "q": "In which year was The Lion, the Witch and the Wardrobe first published?",
+      "choices": [
+        "1938",
+        "1946",
+        "1950",
+        "1956"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "narn-006",
+      "q": "What phrase describes Narnia under the White Witch's spell?",
+      "choices": [
+        "Endless night and no sunrise",
+        "Always winter, never Christmas",
+        "Perpetual autumn, no harvest",
+        "Eternal summer, no rain"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "narn-007",
+      "q": "Who is the gloomy Marsh-wiggle who guides Jill and Eustace in The Silver Chair?",
+      "choices": [
+        "Trumpkin",
+        "Puddleglum",
+        "Glimfeather",
+        "Jewel"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "narn-008",
+      "q": "What is the name of the magic that restores Aslan to life after the Stone Table?",
+      "choices": [
+        "The Deeper Magic",
+        "The Deep Magic",
+        "The Old Magic",
+        "The Emperor's Magic"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "narn-009",
+      "q": "How do the Pevensie children first enter Narnia?",
+      "choices": [
+        "Through a painting of a ship",
+        "Through a pair of magic rings",
+        "Through a large old wardrobe",
+        "Through a gate in a wall"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "narn-010",
+      "q": "Who does Mr. Tumnus plan to hand Lucy over to, before changing his mind?",
+      "choices": [
+        "The Professor",
+        "The Beavers",
+        "Father Christmas",
+        "The White Witch"
       ],
       "correct": 3
     },
     {
       "id": "narn-011",
-      "q": "What is Edmund's story arc in the first book?",
+      "q": "What does the White Witch offer Edmund in return for betraying his siblings?",
       "choices": [
-        "Temptation and betrayal, then redemption",
-        "He finds a new home",
-        "He becomes a sailor",
-        "He writes a book"
+        "A throne in Narnia and more Turkish delight",
+        "A castle of his own in Lantern Waste",
+        "A command in her secret police",
+        "A swift journey home to England"
       ],
       "correct": 0
     },
     {
       "id": "narn-012",
-      "q": "What is the name of the country the children discover?",
+      "q": "What is the name of the country the children discover beyond the wardrobe?",
       "choices": [
-        "Avalon",
-        "Wonderland",
-        "Narnia",
-        "Camelot"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "narn-013",
-      "q": "What is the last book in the published order of the series?",
-      "choices": [
-        "Prince Caspian",
-        "The Last Battle",
-        "The Magician's Nephew",
-        "The Horse and His Boy"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "narn-014",
-      "q": "What is the first book in the chronological order of Narnia history?",
-      "choices": [
-        "The Magician's Nephew",
-        "The Lion, the Witch and the Wardrobe",
-        "Prince Caspian",
-        "The Voyage of the Dawn Treader"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "narn-015",
-      "q": "What do the children sail on in the third adventure?",
-      "choices": [
-        "The Pevensey",
-        "The Witch's Barge",
-        "The Cair Paravel",
-        "The Dawn Treader"
+        "Archenland",
+        "Calormen",
+        "Telmar",
+        "Narnia"
       ],
       "correct": 3
     },
     {
-      "id": "narn-016",
-      "q": "What is the name of the boy king of Narnia?",
+      "id": "narn-013",
+      "q": "What is the last book of the series to be published?",
       "choices": [
-        "Prince Rilian",
-        "King Frank",
         "Prince Caspian",
-        "King Edmund"
+        "The Magician's Nephew",
+        "The Last Battle",
+        "The Horse and His Boy"
       ],
       "correct": 2
     },
     {
+      "id": "narn-014",
+      "q": "Which story comes first in the internal chronology of Narnia?",
+      "choices": [
+        "The Lion, the Witch and the Wardrobe",
+        "The Magician's Nephew",
+        "Prince Caspian",
+        "The Last Battle"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "narn-015",
+      "q": "What is the name of the ship Caspian sails towards the eastern edge of the world?",
+      "choices": [
+        "The Dawn Treader",
+        "The Golden Hind",
+        "The Sea Rover",
+        "The Bright Star"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "narn-016",
+      "q": "Who is the young king who takes the throne of Narnia in Prince Caspian?",
+      "choices": [
+        "Rilian",
+        "Caspian",
+        "Tirian",
+        "Edmund"
+      ],
+      "correct": 1
+    },
+    {
       "id": "narn-017",
-      "q": "What is the White Witch's weapon that turns people to stone?",
+      "q": "What does the White Witch use to turn her enemies to stone?",
       "choices": [
         "Her wand",
-        "Her sleigh bell",
+        "Her dagger",
         "Her ice crown",
-        "Her Turkish delight box"
+        "Her silver bell"
       ],
       "correct": 0
     },
     {
       "id": "narn-018",
-      "q": "What treat does the White Witch give Edmund?",
+      "q": "What sweet does the White Witch give Edmund to eat?",
       "choices": [
         "Turkish delight",
-        "Chocolate cake",
-        "Fudge",
-        "A gingerbread man"
+        "Chocolate fudge",
+        "Sugared almonds",
+        "Honey cakes"
       ],
       "correct": 0
     },
     {
       "id": "narn-019",
-      "q": "Who is the faun who first meets Lucy?",
+      "q": "In The Lion, the Witch and the Wardrobe, what kind of creature is Maugrim?",
       "choices": [
-        "Mr. Beaver",
-        "Professor Kirke",
-        "Reepicheep",
-        "Mr. Tumnus"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "narn-020",
-      "q": "What is the name of the mouse who is a brave swordsman?",
-      "choices": [
-        "Cheep",
-        "Tumnus",
-        "Reepicheep",
-        "Risspik"
+        "A bear",
+        "A boar",
+        "A wolf",
+        "A panther"
       ],
       "correct": 2
     },
     {
+      "id": "narn-020",
+      "q": "What is the name of the talking mouse who fights with a sword?",
+      "choices": [
+        "Jewel",
+        "Puzzle",
+        "Glimfeather",
+        "Reepicheep"
+      ],
+      "correct": 3
+    },
+    {
       "id": "narn-021",
-      "q": "Who is the professor who owns the big house with the wardrobe?",
+      "q": "Who is the professor in whose house the wardrobe stands?",
       "choices": [
         "Doctor Cornelius",
         "Professor Kirke",
-        "Professor Snape",
-        "Uncle Andrew"
+        "Uncle Andrew",
+        "Master Rhoop"
       ],
       "correct": 1
     },
     {
       "id": "narn-022",
-      "q": "What is the name of the older Pevensie sister?",
+      "q": "What is the name of the oldest Pevensie sister?",
       "choices": [
-        "Susan",
         "Lucy",
+        "Susan",
         "Jill",
         "Polly"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "narn-023",
-      "q": "What is the name of the youngest Pevensie sister who first finds Narnia?",
+      "q": "Which of the four Pevensies is not in Aslan's country at the end of The Last Battle?",
       "choices": [
-        "Susan",
-        "Jill",
-        "Polly",
-        "Lucy"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "narn-024",
-      "q": "What is the name of the older Pevensie brother who becomes High King?",
-      "choices": [
-        "Caspian",
-        "Frank",
         "Peter",
-        "Edmund"
+        "Edmund",
+        "Susan",
+        "Lucy"
       ],
       "correct": 2
     },
     {
-      "id": "narn-025",
-      "q": "What do the Pevensie children become in Narnia?",
+      "id": "narn-024",
+      "q": "What title does the eldest Pevensie brother hold among the four monarchs of Narnia?",
       "choices": [
-        "Kings and Queens",
-        "Farmers",
-        "Soldiers",
-        "Teachers"
+        "High King",
+        "Lord Protector",
+        "Prince Regent",
+        "First Knight"
       ],
       "correct": 0
     },
     {
-      "id": "narn-026",
-      "q": "What does Aslan give his life for on the stone table?",
+      "id": "narn-025",
+      "q": "What are the four Pevensie children crowned as at Cair Paravel?",
       "choices": [
-        "Edmund",
-        "Lucy",
-        "Peter",
-        "Caspian"
+        "Knights of the Stone Table",
+        "Lords of Lantern Waste",
+        "Guardians of the Wood",
+        "Kings and queens"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "narn-026",
+      "q": "Whose life does Aslan give up in exchange, at the Stone Table?",
+      "choices": [
+        "Edmund's",
+        "Lucy's",
+        "Peter's",
+        "Susan's"
       ],
       "correct": 0
     },
@@ -292,111 +292,111 @@
       "id": "narn-027",
       "q": "What are the names of the four Pevensie children?",
       "choices": [
-        "Peter, Susan, Edmund, and Lucy",
-        "Peter, Susan, Edmund, and Jill",
-        "Peter, Mary, Edmund, and Lucy",
-        "Peter, Susan, Caspian, and Lucy"
+        "Peter, Susan, Edmund and Lucy",
+        "Peter, Susan, Edmund and Jill",
+        "Peter, Mary, Edmund and Lucy",
+        "Peter, Susan, Caspian and Lucy"
       ],
       "correct": 0
     },
     {
       "id": "narn-028",
-      "q": "What Christmas gift does Father Christmas give in the first book?",
+      "q": "What does Father Christmas give Lucy in The Lion, the Witch and the Wardrobe?",
       "choices": [
-        "A snow globe",
-        "Sleigh bells",
-        "Weapons and tools for the children",
-        "Turkish delight"
+        "A bow, arrows and an ivory horn",
+        "A sword called Rhindon and a shield",
+        "A silver bell and a warm cloak",
+        "A healing cordial and a small dagger"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "narn-029",
-      "q": "What is the name of the land across the sea in The Voyage of the Dawn Treader?",
+      "q": "What does the Dawn Treader reach at the eastern edge of the world?",
       "choices": [
-        "Underland",
-        "The Last Sea / Aslan's country edge",
-        "Calormen",
-        "Archenland"
+        "The Lone Islands",
+        "The Dark Island",
+        "Ramandu's Island",
+        "Aslan's country"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "narn-030",
-      "q": "What is the name of the wicked uncle in The Magician's Nephew?",
+      "q": "What is the name of Digory's troublesome uncle in The Magician's Nephew?",
       "choices": [
         "Uncle Andrew",
-        "Uncle Edmund",
         "Uncle Frank",
-        "Uncle Caspian"
+        "Uncle Cornelius",
+        "Uncle Kirke"
       ],
       "correct": 0
     },
     {
       "id": "narn-031",
-      "q": "What fruit / tree is forbidden in The Magician's Nephew?",
+      "q": "What fruit does Digory fetch from the walled garden in The Magician's Nephew?",
       "choices": [
-        "A silver pear",
-        "A fire-berry",
-        "A golden orange",
-        "An apple from the garden"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "narn-032",
-      "q": "What is the name of the castle where the Pevensies rule?",
-      "choices": [
-        "Cair Paravel",
-        "Camelot",
-        "Avalon",
-        "Telmar"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "narn-033",
-      "q": "What is the name of the land south of Narnia with a different culture?",
-      "choices": [
-        "Telmar",
-        "Calormen",
-        "Archenland",
-        "Underland"
+        "A pear",
+        "An apple",
+        "A peach",
+        "A pomegranate"
       ],
       "correct": 1
     },
     {
-      "id": "narn-034",
-      "q": "What is the name of the king who returns to take back Narnia in book 2?",
+      "id": "narn-032",
+      "q": "What is the name of the castle where the four thrones of Narnia stand?",
       "choices": [
-        "Prince Caspian",
-        "King Peter",
-        "King Edmund",
-        "King Frank"
+        "Anvard",
+        "Tashbaan",
+        "Cair Paravel",
+        "Harfang"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "narn-033",
+      "q": "What is the name of the empire south of Narnia, ruled from Tashbaan?",
+      "choices": [
+        "Calormen",
+        "Archenland",
+        "Telmar",
+        "Ettinsmoor"
       ],
       "correct": 0
     },
     {
-      "id": "narn-035",
-      "q": "What is the name of the sailing ship in book 3?",
+      "id": "narn-034",
+      "q": "Who is the Telmarine king who rules Narnia as Caspian grows up?",
       "choices": [
-        "The Pevensey",
-        "The Cair",
-        "The Witch's Fury",
-        "The Dawn Treader"
+        "Glozelle",
+        "Miraz",
+        "Sopespian",
+        "Rilian"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "narn-035",
+      "q": "What is Ramandu said to have been before he settled on his island?",
+      "choices": [
+        "A river god",
+        "A giant",
+        "A Telmarine king",
+        "A star"
       ],
       "correct": 3
     },
     {
       "id": "narn-036",
-      "q": "What is the name of the lost lord adventure in The Silver Chair?",
+      "q": "Which lost prince do Jill and Eustace rescue in The Silver Chair?",
       "choices": [
-        "King Tirian",
-        "Frank",
+        "Prince Caspian",
         "Prince Rilian",
-        "Prince Caspian"
+        "Prince Corin",
+        "Prince Tirian"
       ],
-      "correct": 2
+      "correct": 1
     }
   ]
 }

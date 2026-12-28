@@ -8,19 +8,19 @@
       "choices": [
         "Christopher Marlowe",
         "Oscar Wilde",
-        "Ben Jonson",
-        "William Shakespeare"
+        "William Shakespeare",
+        "Ben Jonson"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "thm-002",
-      "q": "What musical features the songs \"Memory\" and \"Jellicle Cats\"?",
+      "q": "What musical features the songs \"Memory\" and \"Jellicle Songs for Jellicle Cats\"?",
       "choices": [
         "Phantom of the Opera",
+        "Cats",
         "Les Miserables",
-        "Chicago",
-        "Cats"
+        "Chicago"
       ],
       "correct": 1
     },
@@ -28,12 +28,12 @@
       "id": "thm-003",
       "q": "What musical is based on Victor Hugo's novel about Jean Valjean?",
       "choices": [
-        "The Phantom of the Opera",
+        "Les Miserables",
         "Sweeney Todd",
         "Miss Saigon",
-        "Les Miserables"
+        "The Phantom of the Opera"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "thm-004",
@@ -52,62 +52,62 @@
       "choices": [
         "Avenue Q",
         "Rent",
-        "In the Heights",
-        "Hamilton"
+        "Hamilton",
+        "In the Heights"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "thm-006",
       "q": "What musical is set in 1920s Chicago and features Roxie Hart?",
       "choices": [
-        "Chicago",
         "Guys and Dolls",
         "Kiss Me, Kate",
-        "Cabaret"
+        "Cabaret",
+        "Chicago"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "thm-007",
       "q": "What Shakespeare play features the fairy king Oberon?",
       "choices": [
+        "A Midsummer Night's Dream",
         "The Tempest",
         "Twelfth Night",
-        "A Midsummer Night's Dream",
         "As You Like It"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "thm-008",
       "q": "What musical features \"Defying Gravity\"?",
       "choices": [
+        "Hairspray",
         "Annie",
-        "Legally Blonde",
         "Wicked",
-        "Hairspray"
+        "Legally Blonde"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "thm-009",
       "q": "Who wrote the play \"A Doll's House\"?",
       "choices": [
         "George Bernard Shaw",
+        "Henrik Ibsen",
         "Anton Chekhov",
-        "August Strindberg",
-        "Henrik Ibsen"
+        "August Strindberg"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "thm-010",
       "q": "What musical features the song \"Seasons of Love\"?",
       "choices": [
         "Avenue Q",
-        "Next to Normal",
         "Rent",
+        "Next to Normal",
         "Spring Awakening"
       ],
       "correct": 1
@@ -125,7 +125,7 @@
     },
     {
       "id": "thm-012",
-      "q": "Who composed the musical \"Sweeney Todd\" and \"Into the Woods\"?",
+      "q": "Who composed the musicals \"Sweeney Todd\" and \"Into the Woods\"?",
       "choices": [
         "Cole Porter",
         "Irving Berlin",
@@ -147,14 +147,14 @@
     },
     {
       "id": "thm-014",
-      "q": "What musical features \"My Fair Lady\" and Professor Higgins?",
+      "q": "What musical features Professor Henry Higgins and Eliza Doolittle?",
       "choices": [
+        "My Fair Lady",
         "The Sound of Music",
         "Oklahoma!",
-        "My Fair Lady",
         "The King and I"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "thm-015",
@@ -169,113 +169,113 @@
     },
     {
       "id": "thm-016",
-      "q": "What is a musical?",
+      "q": "What 1971 musical by Stephen Sondheim features the song \"Send in the Clowns\"?",
       "choices": [
-        "A silent film",
-        "A sports game",
-        "A documentary",
-        "A show with songs and often dancing"
+        "Company",
+        "A Little Night Music",
+        "Follies",
+        "Sunday in the Park with George"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "thm-017",
-      "q": "Where is Broadway?",
+      "q": "In which city is Broadway's theater district located?",
       "choices": [
         "New York City",
         "Los Angeles",
         "Chicago",
-        "London (West End is there)"
+        "London"
       ],
       "correct": 0
     },
     {
       "id": "thm-018",
-      "q": "What is the West End?",
+      "q": "What is London's historic theater district called?",
       "choices": [
-        "New York's theater district",
-        "A dance style",
-        "London's theater district",
-        "A type of musical"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "thm-019",
-      "q": "What is a cast album?",
-      "choices": [
-        "A ticket",
-        "A movie soundtrack only",
-        "A recording of a musical's songs",
-        "A play script"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "thm-020",
-      "q": "What is a playbill?",
-      "choices": [
-        "A ticket stub",
-        "A costume",
-        "A dance",
-        "A program for a theater show"
+        "The East End",
+        "South Bank",
+        "Kensington",
+        "The West End"
       ],
       "correct": 3
     },
     {
-      "id": "thm-021",
-      "q": "What is a double cast / understudy?",
+      "id": "thm-019",
+      "q": "What musical features the song \"You're the One That I Want\"?",
       "choices": [
-        "A performer who can replace a lead",
-        "A type of dance",
-        "A song",
-        "A set piece"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "thm-022",
-      "q": "Who wrote the music and lyrics for Hamilton?",
-      "choices": [
-        "Andrew Lloyd Webber",
-        "Elton John",
-        "Lin-Manuel Miranda",
-        "Stephen Sondheim"
+        "Bye Bye Birdie",
+        "Grease",
+        "Hairspray",
+        "The Music Man"
       ],
       "correct": 1
     },
     {
-      "id": "thm-023",
-      "q": "What musical is about cats singing poems?",
+      "id": "thm-020",
+      "q": "What musical features the von Trapp family and the song \"Do-Re-Mi\"?",
       "choices": [
-        "Bats",
-        "Dogs",
-        "Cats",
-        "Mice"
+        "Carousel",
+        "The King and I",
+        "The Sound of Music",
+        "Oklahoma!"
       ],
       "correct": 2
     },
     {
-      "id": "thm-024",
-      "q": "What is an aria?",
+      "id": "thm-021",
+      "q": "Which musical features the orphan Annie and the song \"Tomorrow\"?",
       "choices": [
-        "A dance",
-        "A set",
-        "A ticket",
-        "A solo vocal piece in opera / musical theater"
+        "Oliver!",
+        "Matilda the Musical",
+        "The Secret Garden",
+        "Annie"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "thm-022",
+      "q": "What musical by Lin-Manuel Miranda is set in the Washington Heights neighborhood of New York?",
+      "choices": [
+        "In the Heights",
+        "Hamilton",
+        "Rent",
+        "Avenue Q"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "thm-023",
+      "q": "What 1972 musical is set in the Kit Kat Klub in 1930s Berlin?",
+      "choices": [
+        "Company",
+        "Cabaret",
+        "Chicago",
+        "Evita"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "thm-024",
+      "q": "What musical features the song \"Don't Cry for Me Argentina\"?",
+      "choices": [
+        "Chess",
+        "Joseph and the Amazing Technicolor Dreamcoat",
+        "Jesus Christ Superstar",
+        "Evita"
       ],
       "correct": 3
     },
     {
       "id": "thm-025",
-      "q": "What is a choreographer?",
+      "q": "Who composed the music for the musical \"West Side Story\"?",
       "choices": [
-        "Someone who designs dances for a show",
-        "A type of singer",
-        "A set builder",
-        "A ticket seller"
+        "Cole Porter",
+        "Leonard Bernstein",
+        "Stephen Sondheim",
+        "Richard Rodgers"
       ],
-      "correct": 0
+      "correct": 2
     }
   ]
 }

@@ -4,278 +4,278 @@
   "questions": [
     {
       "id": "cmu-001",
-      "q": "Where does the show take place?",
+      "q": "Where does the comedy series Community take place?",
       "choices": [
         "Greendale Community College",
-        "Hogwarts",
-        "A police precinct",
-        "A paper office"
+        "City Community College",
+        "Riverside State College",
+        "Bayside High School"
       ],
       "correct": 0
     },
     {
       "id": "cmu-002",
-      "q": "Who is the former lawyer going back to school?",
+      "q": "Which US state is Greendale located in?",
       "choices": [
-        "Troy Barnes",
-        "Abed Nadir",
-        "Jeff Winger",
-        "Ben Chang"
+        "Oregon",
+        "Colorado",
+        "Washington",
+        "Illinois"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "cmu-003",
-      "q": "Who is the pop-culture-loving student filmmaker type?",
+      "q": "Who is the disbarred lawyer who founds the study group?",
       "choices": [
-        "Pierce",
-        "Shirley",
         "Abed Nadir",
-        "Jeff"
+        "Troy Barnes",
+        "Jeff Winger",
+        "Ben Chang"
       ],
       "correct": 2
     },
     {
       "id": "cmu-004",
-      "q": "Who is the former football player and gentle friend?",
+      "q": "Who is the pop-culture-obsessed aspiring filmmaker in the group?",
       "choices": [
-        "Ben",
+        "Magnitude",
+        "Abed Nadir",
         "Troy Barnes",
-        "Pierce Hawthorne",
         "Ian Duncan"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cmu-005",
+      "q": "Who is the former high school football star who becomes Abed's best friend?",
+      "choices": [
+        "Pierce Hawthorne",
+        "Star-Burns",
+        "Magnitude",
+        "Troy Barnes"
       ],
       "correct": 3
     },
     {
-      "id": "cmu-005",
-      "q": "Who is the sweet, anxious young student?",
+      "id": "cmu-006",
+      "q": "Which study group member is known for her \"Disney face\" when she wants her own way?",
       "choices": [
         "Annie Edison",
-        "Britta",
-        "Shirley",
-        "Troy"
+        "Britta Perry",
+        "Shirley Bennett",
+        "Vicki"
       ],
       "correct": 0
     },
     {
-      "id": "cmu-006",
-      "q": "Who is the idealistic activist student?",
-      "choices": [
-        "Shirley",
-        "Britta Perry",
-        "Annie Edison",
-        "Ben Chang"
-      ],
-      "correct": 3
-    },
-    {
       "id": "cmu-007",
-      "q": "Who is the older student / foil to the group?",
+      "q": "Who is the group's idealistic activist and former protester?",
       "choices": [
-        "Abed",
-        "Troy",
-        "Pierce Hawthorne",
-        "Jeff"
+        "Shirley Bennett",
+        "Annie Edison",
+        "Britta Perry",
+        "Vicki"
       ],
       "correct": 2
     },
     {
       "id": "cmu-008",
-      "q": "Who is the kind mom-student of the group?",
+      "q": "Who is the moist-towelette tycoon in the study group?",
       "choices": [
-        "Britta",
-        "Shirley Bennett",
-        "Annie Edison",
-        "Elroy"
+        "Cornelius Hawthorne",
+        "Gilbert Lawson",
+        "Leonard",
+        "Pierce Hawthorne"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "cmu-009",
-      "q": "What is the study group about?",
+      "q": "Who is the devout mother in the group who dreams of opening a sandwich shop?",
       "choices": [
-        "A Spanish study group that becomes friends",
-        "A band",
-        "A sports team",
-        "A farm"
+        "Shirley Bennett",
+        "Britta Perry",
+        "Annie Edison",
+        "Elroy Patashnik"
       ],
       "correct": 0
     },
     {
       "id": "cmu-010",
-      "q": "What is Abed Nadir known for?",
+      "q": "In the pilot, Jeff starts a fake study group for which class?",
       "choices": [
-        "Boxing",
-        "Pop culture knowledge and filmmaking",
-        "Cooking",
-        "Sports"
+        "Pottery 101",
+        "Spanish 101",
+        "Biology 101",
+        "Anthropology 101"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "cmu-011",
-      "q": "What is Greendale like?",
+      "q": "Which Season 3 episode splits the group into seven alternative timelines?",
       "choices": [
-        "A castle",
-        "A beach",
-        "A quirky community college",
-        "A space station"
+        "Cooperative Calligraphy",
+        "Basic Lupine Urology",
+        "Remedial Chaos Theory",
+        "Horror Fiction in Seven Spooky Steps"
       ],
       "correct": 2
     },
     {
       "id": "cmu-012",
-      "q": "Who is Dean Pelton?",
+      "q": "Who is Greendale's dean?",
       "choices": [
-        "A chef",
-        "A student",
-        "The dean of Greendale",
-        "A teacher"
+        "Dean Spreck",
+        "Dean Robert Laybourne",
+        "Dean Pat Isakson",
+        "Dean Craig Pelton"
       ],
       "correct": 3
     },
     {
       "id": "cmu-013",
-      "q": "What do they do in the study room?",
+      "q": "What motto does the group adopt for the new Greendale school flag?",
       "choices": [
-        "Study and get into adventures",
-        "Sleep",
-        "Hide",
-        "Race"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "cmu-014",
-      "q": "What is Annie's ambition often?",
-      "choices": [
-        "To hide",
-        "To drop out",
-        "To move away",
-        "To succeed in medicine / pre-med"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "cmu-015",
-      "q": "What is Shirley's business dream?",
-      "choices": [
-        "Cars",
-        "Farming",
-        "Sandwiches and baking",
-        "Space"
+        "E Pluribus Unum",
+        "Semper Fidelis",
+        "E Pluribus Anus",
+        "Acta Non Verba"
       ],
       "correct": 2
     },
     {
-      "id": "cmu-016",
-      "q": "Who is Troy's close best friend?",
+      "id": "cmu-014",
+      "q": "What do Troy and Abed call their homemade morning show?",
       "choices": [
-        "Pierce only",
-        "Britta",
-        "Annie",
-        "Abed Nadir"
+        "Good Morning, Greendale",
+        "Troy and Abed in the Morning",
+        "The Greendale Wake-Up Show",
+        "Rise and Shine with Greendale"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cmu-015",
+      "q": "What is the name of Troy's pet monkey?",
+      "choices": [
+        "Annie's Boobs",
+        "Magnitude",
+        "Star-Burns",
+        "Little Abed"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cmu-016",
+      "q": "What product made Pierce's family wealthy?",
+      "choices": [
+        "Hawthorne Sheets, bed linen",
+        "Hawthorne Soap, hand cleanser",
+        "Hawthorne Cups, paper cups",
+        "Hawthorne Wipes, moist towelettes"
       ],
       "correct": 3
     },
     {
       "id": "cmu-017",
-      "q": "What kind of school is Greendale?",
+      "q": "What two words is Magnitude famous for saying?",
       "choices": [
-        "Community college",
-        "Law school",
-        "Med school",
-        "Boot camp"
+        "Pop pop!",
+        "Cool. Cool cool cool.",
+        "Streets ahead",
+        "Shut up, Leonard"
       ],
       "correct": 0
     },
     {
       "id": "cmu-018",
-      "q": "What does Britta try to do often?",
+      "q": "What is the title of the Season 1 paintball episode that parodies action films?",
       "choices": [
-        "Sleep",
-        "Quit",
-        "Cook",
-        "Protest and stand up for causes"
+        "A Fistful of Paintballs",
+        "Modern Warfare",
+        "For a Few Paintballs More",
+        "Modern Espionage"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cmu-019",
+      "q": "In which Season 2 episode does Abed first say \"six seasons and a movie\"?",
+      "choices": [
+        "Critical Film Studies",
+        "Cooperative Calligraphy",
+        "Remedial Chaos Theory",
+        "Paradigms of Human Memory"
       ],
       "correct": 3
     },
     {
-      "id": "cmu-019",
-      "q": "What is the name of the community college?",
-      "choices": [
-        "City College",
-        "Riverside",
-        "Greendale",
-        "Greendale Community College"
-      ],
-      "correct": 2
-    },
-    {
       "id": "cmu-020",
-      "q": "Who is the former lawyer who goes back to school?",
+      "q": "Which TV show was Abed defending when he shouted \"six seasons and a movie\"?",
       "choices": [
-        "Troy Barnes",
-        "Abed Nadir",
-        "Jeff Winger",
-        "Ben Chang"
+        "Inspector Spacetime",
+        "The Cape",
+        "Cougarton Abbey",
+        "Firefly"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "cmu-021",
-      "q": "Who is the pop-culture-obsessed student?",
+      "q": "Who created the series Community?",
       "choices": [
-        "Abed Nadir",
-        "Troy Barnes",
-        "Shirley Bennett",
-        "Britta"
+        "Michael Schur",
+        "Greg Daniels",
+        "Dan Harmon",
+        "Bill Lawrence"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "cmu-022",
-      "q": "Who is the former football player in the group?",
+      "q": "Which pair of brothers directed the show's 2009 pilot?",
       "choices": [
-        "Ben Chang",
-        "Troy Barnes",
-        "Pierce Hawthorne",
-        "Star-Burns"
+        "The Duffer Brothers",
+        "Joe and Anthony Russo",
+        "Phil Lord and Chris Miller",
+        "The Coen Brothers"
       ],
       "correct": 1
     },
     {
       "id": "cmu-023",
-      "q": "Who is the sweet mother who returns to school?",
+      "q": "Which school is Greendale's rival?",
       "choices": [
-        "Britta Perry",
-        "Pierce",
-        "Shirley Bennett",
-        "Annie Edison"
+        "City College",
+        "Greendale State",
+        "Riverside Community College",
+        "Hawkthorne University"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "cmu-024",
-      "q": "Who is the young overachiever of the group?",
+      "q": "How do the characters refer to their forgettable fourth year together?",
       "choices": [
-        "Shirley",
-        "Annie Edison",
-        "Britta",
-        "Elroy"
+        "The lost semester",
+        "The gas leak year",
+        "The Chang dynasty",
+        "The darkest timeline"
       ],
       "correct": 1
     },
     {
       "id": "cmu-025",
-      "q": "Who is the activist / idealist?",
+      "q": "Which season of the series aired on Yahoo Screen instead of NBC?",
       "choices": [
-        "Britta Perry",
-        "Annie Edison",
-        "Shirley",
-        "Pierce"
+        "Season 3",
+        "Season 4",
+        "Season 5",
+        "Season 6"
       ],
-      "correct": 0
+      "correct": 3
     }
   ]
 }

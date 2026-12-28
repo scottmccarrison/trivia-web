@@ -4,98 +4,98 @@
   "questions": [
     {
       "id": "bad-001",
-      "q": "What kind of characters are the Bad Guys?",
+      "q": "What are the Bad Guys of Aaron Blabey's book series?",
       "choices": [
-        "Animal criminals who try to be good",
-        "Aliens",
-        "Robots",
-        "Ghosts"
+        "Animal criminals trying to reform",
+        "Teenage superheroes in training",
+        "Robots escaping from a factory",
+        "Ghosts haunting a middle school"
       ],
       "correct": 0
     },
     {
       "id": "bad-002",
-      "q": "Who is the leader / smooth fox-like character?",
+      "q": "Who leads the Bad Guys gang?",
       "choices": [
         "Mr. Snake",
-        "Ms. Tarantula",
+        "Mr. Wolf",
         "Mr. Shark",
-        "Mr. Wolf"
+        "Mr. Piranha"
       ],
       "correct": 1
     },
     {
       "id": "bad-003",
-      "q": "Who is the master hacker of the group?",
+      "q": "Which member of the gang is the expert hacker nicknamed Webs?",
       "choices": [
-        "Mr. Piranha",
+        "Mr. Wolf",
         "Mr. Shark",
-        "Ms. Tarantula (Webs)",
-        "Mr. Wolf"
+        "Ms. Tarantula",
+        "Mr. Piranha"
       ],
       "correct": 2
     },
     {
       "id": "bad-004",
-      "q": "Who is the tough guy shark energy?",
+      "q": "Which Bad Guy is the team's master of disguise?",
       "choices": [
         "Mr. Piranha",
-        "Mr. Shark",
-        "Mr. Wolf",
-        "Mr. Snake"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "bad-005",
-      "q": "Who is Mr. Snake often with?",
-      "choices": [
-        "The crew",
-        "A coach",
-        "A pilot",
-        "A judge"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "bad-006",
-      "q": "What is the name of the group of reformed criminals / animals?",
-      "choices": [
-        "The Villains",
-        "The Crooks",
-        "The Rogues",
-        "The Bad Guys"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "bad-007",
-      "q": "Who is the smooth-talking leader of the Bad Guys?",
-      "choices": [
-        "Mr. Shark",
-        "Mr. Piranha",
-        "Mr. Wolf",
-        "Mr. Snake"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "bad-008",
-      "q": "Who is the sharp-dressed snake in the group?",
-      "choices": [
-        "Mr. Tarantula",
         "Mr. Snake",
-        "Mr. Wolf",
+        "Ms. Tarantula",
         "Mr. Shark"
       ],
       "correct": 3
     },
     {
-      "id": "bad-009",
-      "q": "Who is the huge shark member?",
+      "id": "bad-005",
+      "q": "In the 2022 film, what is Mr. Snake's role on the team?",
       "choices": [
-        "Mr. Shark",
+        "Cracking safes",
+        "Driving the getaway car",
+        "Hacking security systems",
+        "Building the gadgets"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bad-006",
+      "q": "What is the gang called in the books and the 2022 film?",
+      "choices": [
+        "The Rogues",
+        "The Bad Guys",
+        "The Crooks",
+        "The Punks"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bad-007",
+      "q": "Who voices Mr. Wolf in the 2022 animated film?",
+      "choices": [
+        "Marc Maron",
+        "Craig Robinson",
+        "Sam Rockwell",
+        "Anthony Ramos"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bad-008",
+      "q": "Who voices the sarcastic Mr. Snake in the 2022 film?",
+      "choices": [
+        "Sam Rockwell",
+        "Craig Robinson",
+        "Awkwafina",
+        "Marc Maron"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bad-009",
+      "q": "Which Bad Guy is the short-fused muscle of the gang?",
+      "choices": [
         "Mr. Piranha",
+        "Mr. Shark",
         "Mr. Wolf",
         "Mr. Snake"
       ],
@@ -103,333 +103,333 @@
     },
     {
       "id": "bad-010",
-      "q": "Who is the small tech expert hacker?",
+      "q": "Who voices Ms. Tarantula in the 2022 film The Bad Guys?",
       "choices": [
-        "Ms. Tarantula",
-        "Mr. Piranha",
-        "Mr. Wolf",
-        "Mr. Tarantula (Webs)"
+        "Zazie Beetz",
+        "Awkwafina",
+        "Lilly Singh",
+        "Alex Borstein"
       ],
       "correct": 1
     },
     {
       "id": "bad-011",
-      "q": "What is the name of the tiny fierce member?",
+      "q": "What kind of animal is Professor Marmalade?",
       "choices": [
-        "Mr. Shark",
-        "Mr. Wolf",
-        "Mr. Piranha",
-        "Mr. Snake"
+        "A hamster",
+        "A pig",
+        "A guinea pig",
+        "A mouse"
       ],
       "correct": 2
     },
     {
       "id": "bad-012",
-      "q": "What is the name of the movie where the Bad Guys try to be good?",
+      "q": "What is the title of the 2022 DreamWorks film about the gang?",
       "choices": [
-        "The Crooks",
-        "The Bad Guys",
-        "Bad Guys 2",
-        "Good Guys"
+        "The Bad Boys",
+        "The Good Guys",
+        "Bad Guys Inc.",
+        "The Bad Guys"
       ],
       "correct": 3
     },
     {
       "id": "bad-013",
-      "q": "Who wrote The Bad Guys book series?",
+      "q": "Who wrote and illustrated The Bad Guys book series?",
       "choices": [
         "Aaron Blabey",
         "Dav Pilkey",
         "Jeff Kinney",
-        "Mo Willems"
+        "Andy Griffiths"
       ],
       "correct": 0
     },
     {
       "id": "bad-014",
-      "q": "What animal is Mr. Wolf?",
+      "q": "What kind of animal is the charming leader of the Bad Guys?",
       "choices": [
-        "A fox",
-        "A dog",
         "A coyote",
-        "A wolf"
+        "A wolf",
+        "A fox",
+        "A hyena"
       ],
       "correct": 1
     },
     {
       "id": "bad-015",
-      "q": "What animal is Mr. Snake?",
+      "q": "What is Mr. Snake's nickname in Aaron Blabey's books?",
       "choices": [
-        "An eel",
-        "A worm",
-        "A snake",
-        "A lizard"
+        "The Butt Biter",
+        "Jaws",
+        "The Chicken Swallower",
+        "The Fuzzy Menace"
       ],
       "correct": 2
     },
     {
       "id": "bad-016",
-      "q": "What animal is Mr. Shark?",
+      "q": "What nickname does Mr. Shark have in Aaron Blabey's books?",
       "choices": [
-        "A fish",
-        "A shark",
-        "A whale",
-        "A dolphin"
+        "The Butt Biter",
+        "The Chicken Swallower",
+        "Land Shark",
+        "Jaws"
       ],
       "correct": 3
     },
     {
       "id": "bad-017",
-      "q": "What animal is Mr. Piranha?",
+      "q": "What is Mr. Piranha best known for in the gang?",
       "choices": [
-        "A piranha",
-        "A goldfish",
-        "A frog",
-        "A turtle"
+        "A very short temper",
+        "A love of disguises",
+        "A gift for hacking",
+        "A talent for baking"
       ],
       "correct": 0
     },
     {
       "id": "bad-018",
-      "q": "What animal is Mr. Tarantula?",
+      "q": "What is the running joke about Mr. Shark's disguises in the 2022 film?",
       "choices": [
-        "An ant",
-        "A beetle",
-        "A scorpion",
-        "A tarantula spider"
+        "They fool everyone instantly",
+        "They never hide that he is a shark",
+        "They change his voice completely",
+        "They are made of folded paper"
       ],
       "correct": 1
     },
     {
       "id": "bad-019",
-      "q": "What is the goal of the team when they try to change?",
+      "q": "What do the Bad Guys decide to do at the start of the first book?",
       "choices": [
-        "To hide forever",
-        "To open a bakery",
-        "To become good guys / heroes",
-        "To steal more"
+        "Rob a museum",
+        "Leave the country",
+        "Become good guys",
+        "Join the police force"
       ],
       "correct": 2
     },
     {
       "id": "bad-020",
-      "q": "What is the name of the guinea pig governor / politician energy?",
+      "q": "What is the name of the hot-tempered police chief in the 2022 film?",
       "choices": [
-        "Principal Pig",
-        "Governor / Chief Luggins",
-        "Mayor Fox",
-        "Chief Bunny"
+        "Sergeant Fluffit",
+        "Chief Wanda Wolf",
+        "Inspector Poodleton",
+        "Chief Misty Luggins"
       ],
       "correct": 3
     },
     {
       "id": "bad-021",
-      "q": "What is the name of the human who helps them try to be good?",
+      "q": "Who is the fox governor who gives the gang a chance to reform?",
       "choices": [
         "Diane Foxington",
-        "Professor Marmalade",
-        "Tiffany",
-        "Chief Luggins"
+        "Tiffany Fluffit",
+        "Misty Luggins",
+        "Beatrice Marmalade"
       ],
       "correct": 0
     },
     {
       "id": "bad-022",
-      "q": "What is the name of the fancy villain who pretends to be good?",
+      "q": "What secret identity did Governor Foxington once have?",
       "choices": [
-        "Mr. Wolf",
-        "Chief Luggins",
-        "Diane",
-        "Professor Marmalade"
+        "The Golden Dolphin",
+        "The Crimson Paw",
+        "The Silver Fox",
+        "The Night Prowler"
       ],
       "correct": 1
     },
     {
       "id": "bad-023",
-      "q": "What is Professor Marmalade's species?",
+      "q": "What does Professor Marmalade publicly claim to be?",
       "choices": [
-        "A dog",
-        "A pig",
-        "A guinea pig / hamster-like",
-        "A cat"
+        "A famous thief",
+        "A police consultant",
+        "A philanthropist and scientist",
+        "A television reporter"
       ],
       "correct": 2
     },
     {
       "id": "bad-024",
-      "q": "What is the name of the chief of police?",
+      "q": "Who voices Governor Diane Foxington in the 2022 film?",
       "choices": [
-        "Chief Bear",
-        "Chief Luggins",
-        "Chief Fox",
-        "Chief Wolf"
+        "Awkwafina",
+        "Lilly Singh",
+        "Alex Borstein",
+        "Zazie Beetz"
       ],
       "correct": 3
     },
     {
       "id": "bad-025",
-      "q": "What is the style of the books and movie?",
+      "q": "What do the Bad Guys try to steal from the awards ceremony in the 2022 film?",
       "choices": [
-        "Fast, funny heist comedy",
-        "Slow drama",
-        "Horror",
-        "Romance"
+        "The Golden Dolphin trophy",
+        "The Love Crater meteorite",
+        "The Zumpango diamond",
+        "The Golden Goose statue"
       ],
       "correct": 0
     },
     {
       "id": "bad-026",
-      "q": "What is Mr. Shark's talent besides being huge?",
+      "q": "What does Professor Marmalade use to power his mind-control device?",
       "choices": [
-        "Painting",
-        "Baking",
-        "Singing",
-        "Disguises"
+        "A stolen diamond",
+        "The fallen meteorite",
+        "A golden trophy",
+        "A jar of lightning"
       ],
       "correct": 1
     },
     {
       "id": "bad-027",
-      "q": "What is Mr. Snake's talent?",
+      "q": "Whom does Marmalade hypnotise to carry out his theft in the 2022 film?",
       "choices": [
-        "Teaching",
-        "Farming",
-        "Sneaking and biting / dry wit",
-        "Cooking"
+        "The city police",
+        "The Bad Guys",
+        "An army of guinea pigs",
+        "The harbour seals"
       ],
       "correct": 2
     },
     {
       "id": "bad-028",
-      "q": "What is Mr. Piranha's personality?",
+      "q": "What gives away that Mr. Wolf secretly enjoys doing good deeds?",
       "choices": [
-        "Strict",
-        "Feisty and wild",
-        "Shy and quiet",
-        "Sleepy"
+        "His ears twitch",
+        "He starts howling",
+        "He cannot stop grinning",
+        "His tail wags"
       ],
       "correct": 3
     },
     {
       "id": "bad-029",
-      "q": "What is Webs / Ms. Tarantula's talent?",
+      "q": "Which studio produced the 2022 film The Bad Guys?",
       "choices": [
-        "Hacking and tech",
-        "Sewing",
-        "Diving",
-        "Running"
+        "DreamWorks Animation",
+        "Pixar Animation",
+        "Illumination Entertainment",
+        "Sony Pictures Animation"
       ],
       "correct": 0
     },
     {
       "id": "bad-030",
-      "q": "What is Mr. Wolf's talent?",
+      "q": "Who directed the 2022 film The Bad Guys?",
       "choices": [
-        "Baking",
-        "Farming",
-        "Painting",
-        "Charm and planning"
+        "Aaron Blabey",
+        "Pierre Perifel",
+        "Etan Cohen",
+        "Daniel Pemberton"
       ],
       "correct": 1
     },
     {
       "id": "bad-031",
-      "q": "What do the Bad Guys use in their heists?",
+      "q": "How many chickens do the Bad Guys try to rescue in Mission Unpluckable?",
       "choices": [
-        "Superpowers",
-        "Lucky charms",
-        "Gadgets, disguises, and plans",
-        "Magic spells"
+        "One hundred",
+        "One thousand",
+        "Ten thousand",
+        "A million"
       ],
       "correct": 2
     },
     {
       "id": "bad-032",
-      "q": "What is the name of the book series about animals who are criminals trying to reform?",
+      "q": "Which animals does the gang free from the pound in the first Bad Guys book?",
       "choices": [
-        "Crook Crew",
-        "The Bad Guys",
-        "The Good Guys",
-        "Animal Heist"
+        "Two hundred cats",
+        "A hundred dogs",
+        "Fifty puppies",
+        "Two hundred dogs"
       ],
       "correct": 3
     },
     {
       "id": "bad-033",
-      "q": "What is the name of the Bad Guys movie studio style?",
+      "q": "Which city is the setting of the 2022 film The Bad Guys?",
       "choices": [
-        "CG animated comedy",
-        "Live action",
-        "Stop motion",
-        "Anime"
+        "Los Angeles",
+        "New York",
+        "Chicago",
+        "San Francisco"
       ],
       "correct": 0
     },
     {
       "id": "bad-034",
-      "q": "What is the name of the episode / book where they try to rescue animals?",
+      "q": "What is the third Bad Guys book by Aaron Blabey called?",
       "choices": [
-        "Cooking contest",
-        "Dance off",
-        "Rescue missions / zoo animals",
-        "Space race"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "bad-035",
-      "q": "What is the name of the lion / big cat villain sometimes?",
-      "choices": [
-        "Boss Bear",
-        "Various animal villains / the evil guinea pig mastermind",
-        "Mr. Lion only",
-        "King Cat"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "bad-036",
-      "q": "What is the name of the Bad Guys mission style?",
-      "choices": [
-        "Heists turned heroics",
-        "Sports games",
-        "School tests",
-        "Cooking shows"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "bad-037",
-      "q": "What does Mr. Shark love?",
-      "choices": [
-        "Books only",
-        "Gardening",
-        "Chess",
-        "Disguises and snacks"
+        "Mission Unpluckable",
+        "The Furball Strikes Back",
+        "Attack of the Zittens",
+        "Intergalactic Gas"
       ],
       "correct": 1
     },
     {
-      "id": "bad-038",
-      "q": "What is the name of the pig / guinea pig pretend philanthropist?",
+      "id": "bad-035",
+      "q": "Which of these is a real Bad Guys book by Aaron Blabey?",
       "choices": [
-        "Chief Luggins",
-        "Diane",
-        "Professor Marmalade",
-        "Mr. Wolf"
+        "The Bad Guys in Paw and Order",
+        "The Bad Guys in Cat Burglar",
+        "The Bad Guys in Dawn of the Underlord",
+        "The Bad Guys in Howl of Fame"
       ],
       "correct": 2
     },
     {
-      "id": "bad-039",
-      "q": "What is the name of the fox who is a police officer / governor?",
+      "id": "bad-036",
+      "q": "How does Mr. Wolf persuade the governor not to send the gang to prison?",
       "choices": [
-        "Tiffany",
-        "Diane Foxington",
-        "Chief Luggins",
-        "Ms. Wolf"
+        "He offers her a bribe",
+        "He writes her an apology",
+        "He promises to leave the city",
+        "He asks that they be allowed to try reforming"
       ],
       "correct": 3
+    },
+    {
+      "id": "bad-037",
+      "q": "Which Bad Guy secretly swaps the real meteorite for a lamp replica?",
+      "choices": [
+        "Mr. Snake",
+        "Mr. Shark",
+        "Mr. Piranha",
+        "Ms. Tarantula"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bad-038",
+      "q": "What snack does Mr. Snake share with Mr. Shark that moves the gang?",
+      "choices": [
+        "A candy bar",
+        "A Push Pop",
+        "An ice cream cone",
+        "A bag of chips"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bad-039",
+      "q": "What do the Bad Guys choose to do at the end of the 2022 film?",
+      "choices": [
+        "Flee the country",
+        "Return to robbing",
+        "Turn themselves in to the police",
+        "Join the police force"
+      ],
+      "correct": 2
     }
   ]
 }

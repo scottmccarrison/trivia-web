@@ -4,7 +4,7 @@
   "questions": [
     {
       "id": "ham-001",
-      "q": "Who wrote the music and lyrics for Hamilton?",
+      "q": "Who wrote the book, music, and lyrics for Hamilton?",
       "choices": [
         "Lin-Manuel Miranda",
         "Andrew Lloyd Webber",
@@ -13,37 +13,37 @@
       ],
       "correct": 0,
       "confidence": "high",
-      "source": "musical canon / public performance"
+      "source": "IBDB / original Broadway production credits"
     },
     {
       "id": "ham-002",
-      "q": "What historical figure is Hamilton about?",
+      "q": "Which biography inspired Lin-Manuel Miranda to create Hamilton?",
       "choices": [
-        "Thomas Jefferson",
-        "Alexander Hamilton",
-        "George Washington",
-        "Aaron Burr"
-      ],
-      "correct": 1,
-      "confidence": "high",
-      "source": "musical canon / public performance"
-    },
-    {
-      "id": "ham-003",
-      "q": "What is the name of the opening number style that sets up the show?",
-      "choices": [
-        "My Shot",
-        "Wait for It",
-        "Alexander Hamilton (title number)",
-        "The Room Where It Happens"
+        "David McCullough's John Adams",
+        "Joseph Ellis's Founding Brothers",
+        "Ron Chernow's Alexander Hamilton",
+        "Ron Chernow's Washington: A Life"
       ],
       "correct": 2,
       "confidence": "high",
-      "source": "musical canon / public performance"
+      "source": "IBDB / original Broadway production credits"
+    },
+    {
+      "id": "ham-003",
+      "q": "What is the title of the musical's opening number?",
+      "choices": [
+        "My Shot",
+        "Alexander Hamilton",
+        "Aaron Burr, Sir",
+        "The Schuyler Sisters"
+      ],
+      "correct": 1,
+      "confidence": "high",
+      "source": "Hamilton original Broadway cast recording, Act I"
     },
     {
       "id": "ham-004",
-      "q": "Who is Hamilton's main rival throughout the show?",
+      "q": "Who is Alexander Hamilton's chief rival throughout the musical?",
       "choices": [
         "Thomas Jefferson",
         "King George III",
@@ -52,423 +52,423 @@
       ],
       "correct": 3,
       "confidence": "high",
-      "source": "musical canon / public performance"
+      "source": "Hamilton original Broadway cast recording / published synopsis"
     },
     {
       "id": "ham-005",
-      "q": "What is Aaron Burr's famous refrain about acting?",
+      "q": "Complete the free advice Aaron Burr offers Hamilton in 'Aaron Burr, Sir': 'Talk less, ...'",
       "choices": [
-        "Talk less, smile more / Wait for it",
-        "I am not throwing away my shot",
-        "The room where it happens",
-        "Guns and ships"
+        "Smile more",
+        "Fight more",
+        "Write more",
+        "Wait more"
       ],
       "correct": 0,
       "confidence": "high",
-      "source": "musical canon / public performance"
+      "source": "Hamilton original Broadway cast recording, 'Aaron Burr, Sir'"
     },
     {
       "id": "ham-006",
-      "q": "What is Hamilton's big anthem about seizing opportunity?",
+      "q": "Which song is Hamilton's anthem about refusing to waste his chance?",
       "choices": [
-        "Satisfied",
+        "Yorktown",
+        "Non-Stop",
         "My Shot",
-        "It's Quiet Uptown",
-        "Who Lives, Who Dies, Who Tells Your Story"
-      ],
-      "correct": 1,
-      "confidence": "high",
-      "source": "musical canon / public performance"
-    },
-    {
-      "id": "ham-007",
-      "q": "Who is Hamilton's wife?",
-      "choices": [
-        "Angelica Schuyler",
-        "Peggy Schuyler",
-        "Eliza Hamilton (Schuyler)",
-        "Maria Reynolds"
+        "Satisfied"
       ],
       "correct": 2,
       "confidence": "high",
-      "source": "musical canon / public performance"
+      "source": "Hamilton original Broadway cast recording, Act I"
     },
     {
-      "id": "ham-008",
-      "q": "What are the names of the Schuyler sisters?",
+      "id": "ham-007",
+      "q": "Who becomes Alexander Hamilton's wife in the musical?",
       "choices": [
-        "Martha, Abigail, and Dolley",
-        "Eliza, Peggy, and Martha",
-        "Angelica, Eliza, and Sally",
-        "Angelica, Eliza, and Peggy"
+        "Angelica Schuyler",
+        "Peggy Schuyler",
+        "Maria Reynolds",
+        "Eliza Schuyler"
       ],
       "correct": 3,
       "confidence": "high",
-      "source": "musical canon / public performance"
+      "source": "Hamilton original Broadway cast recording / published synopsis"
     },
     {
-      "id": "ham-009",
-      "q": "What song introduces the Schuyler sisters in New York?",
+      "id": "ham-008",
+      "q": "What are the names of the three Schuyler sisters in the musical?",
       "choices": [
-        "The Schuyler Sisters",
-        "Satisfied",
-        "A Winter's Ball",
-        "Take a Break"
-      ],
-      "correct": 0,
-      "confidence": "high",
-      "source": "musical canon / public performance"
-    },
-    {
-      "id": "ham-010",
-      "q": "Who plays the humorous King George in the musical?",
-      "choices": [
-        "George Washington",
-        "King George III",
-        "Thomas Jefferson",
-        "Aaron Burr"
+        "Martha, Abigail, and Dolley",
+        "Angelica, Eliza, and Peggy",
+        "Eliza, Peggy, and Martha",
+        "Angelica, Eliza, and Sally"
       ],
       "correct": 1,
       "confidence": "high",
-      "source": "musical canon / public performance"
+      "source": "Hamilton original Broadway cast recording, 'The Schuyler Sisters'"
+    },
+    {
+      "id": "ham-009",
+      "q": "In 'The Schuyler Sisters', what does Angelica say she is looking for?",
+      "choices": [
+        "A wealthy husband",
+        "A seat in Congress",
+        "A passage home",
+        "A mind at work"
+      ],
+      "correct": 3,
+      "confidence": "high",
+      "source": "Hamilton original Broadway cast recording, 'The Schuyler Sisters'"
+    },
+    {
+      "id": "ham-010",
+      "q": "Who originated the role of King George III on Broadway in Hamilton?",
+      "choices": [
+        "Jonathan Groff",
+        "Leslie Odom Jr.",
+        "Christopher Jackson",
+        "Daveed Diggs"
+      ],
+      "correct": 0,
+      "confidence": "high",
+      "source": "IBDB / linmanuel.com original Broadway cast"
     },
     {
       "id": "ham-011",
-      "q": "What is King George's song about holding on to the colonies?",
+      "q": "Which song does King George III sing warning the colonies he will fight to keep them?",
       "choices": [
         "What Comes Next?",
         "I Know Him",
         "You'll Be Back",
-        "The Room Where It Happens"
+        "One Last Time"
       ],
       "correct": 2,
       "confidence": "high",
-      "source": "musical canon / public performance"
+      "source": "Hamilton original Broadway cast recording, 'You'll Be Back'"
     },
     {
       "id": "ham-012",
-      "q": "What war is a major setting for the first act?",
+      "q": "Which war provides the backdrop for Act One of Hamilton?",
       "choices": [
         "The Civil War",
-        "World War I",
+        "The American Revolution",
         "The War of 1812",
-        "The American Revolution"
+        "World War I"
       ],
-      "correct": 3,
+      "correct": 1,
       "confidence": "high",
-      "source": "musical canon / public performance"
+      "source": "Hamilton published synopsis / Wikipedia"
     },
     {
       "id": "ham-013",
-      "q": "Who is Hamilton's close friend and fellow soldier in the war?",
+      "q": "Who is Hamilton's closest friend in the musical, portrayed as a passionate abolitionist?",
       "choices": [
-        "John Laurens",
         "Marquis de Lafayette",
         "Hercules Mulligan",
-        "Thomas Jefferson"
-      ],
-      "correct": 0,
-      "confidence": "high",
-      "source": "musical canon / public performance"
-    },
-    {
-      "id": "ham-014",
-      "q": "What French hero helps in the war and is Hamilton's friend?",
-      "choices": [
-        "Napoleon Bonaparte",
-        "Marquis de Lafayette",
-        "Louis XVI",
-        "Charlemagne"
-      ],
-      "correct": 1,
-      "confidence": "high",
-      "source": "musical canon / public performance"
-    },
-    {
-      "id": "ham-015",
-      "q": "What is the name of the battle where Hamilton's friend Laurens is involved in war storylines?",
-      "choices": [
-        "Gettysburg",
-        "Bunker Hill only",
-        "Revolutionary War battles (Yorktown era)",
-        "Thermopylae"
-      ],
-      "correct": 2,
-      "confidence": "high",
-      "source": "musical canon / public performance"
-    },
-    {
-      "id": "ham-016",
-      "q": "What song celebrates winning a decisive battle in the war?",
-      "choices": [
-        "My Shot",
-        "Cabinet Battle #1",
-        "Burn",
-        "Yorktown (The World Turned Upside Down)"
-      ],
-      "correct": 3,
-      "confidence": "high",
-      "source": "musical canon / public performance"
-    },
-    {
-      "id": "ham-017",
-      "q": "Who becomes the first Secretary of the Treasury in the show?",
-      "choices": [
-        "Alexander Hamilton",
-        "Aaron Burr",
-        "Thomas Jefferson",
-        "James Madison"
-      ],
-      "correct": 0,
-      "confidence": "high",
-      "source": "musical canon / public performance"
-    },
-    {
-      "id": "ham-018",
-      "q": "What is the rap-battle style cabinet argument called?",
-      "choices": [
-        "Senate Showdown",
-        "Cabinet Battle",
-        "Floor Fight",
-        "Debate Club"
-      ],
-      "correct": 1,
-      "confidence": "high",
-      "source": "musical canon / public performance"
-    },
-    {
-      "id": "ham-019",
-      "q": "What musical style runs through much of Hamilton?",
-      "choices": [
-        "Only opera",
-        "Only country",
-        "Hip-hop, R&B, and show tunes",
-        "Only jazz"
-      ],
-      "correct": 2,
-      "confidence": "high",
-      "source": "musical canon / public performance"
-    },
-    {
-      "id": "ham-020",
-      "q": "What is Eliza's heartbreaking song about letters and betrayal?",
-      "choices": [
-        "It's Quiet Uptown",
-        "That Would Be Enough",
-        "Who Lives, Who Dies, Who Tells Your Story",
-        "Burn"
-      ],
-      "correct": 3,
-      "confidence": "high",
-      "source": "musical canon / public performance"
-    },
-    {
-      "id": "ham-021",
-      "q": "What is the tender song about grief and forgiveness after tragedy?",
-      "choices": [
-        "It's Quiet Uptown",
-        "My Shot",
-        "Guns and Ships",
-        "Non-Stop"
-      ],
-      "correct": 0,
-      "confidence": "high",
-      "source": "musical canon / public performance"
-    },
-    {
-      "id": "ham-022",
-      "q": "What is the finale about legacy and storytelling?",
-      "choices": [
-        "Wait for It",
-        "Who Lives, Who Dies, Who Tells Your Story",
-        "The Room Where It Happens",
-        "You'll Be Back"
-      ],
-      "correct": 1,
-      "confidence": "high",
-      "source": "musical canon / public performance"
-    },
-    {
-      "id": "ham-023",
-      "q": "Who shoots Alexander Hamilton in the famous duel?",
-      "choices": [
-        "Thomas Jefferson",
-        "James Madison",
         "Aaron Burr",
         "John Laurens"
       ],
+      "correct": 3,
+      "confidence": "high",
+      "source": "Hamilton original Broadway cast recording / published synopsis"
+    },
+    {
+      "id": "ham-014",
+      "q": "Which actor originated the dual role of Marquis de Lafayette and Thomas Jefferson on Broadway?",
+      "choices": [
+        "Okieriete Onaodowan",
+        "Daveed Diggs",
+        "Anthony Ramos",
+        "Christopher Jackson"
+      ],
+      "correct": 1,
+      "confidence": "high",
+      "source": "IBDB / Tony Awards 2016 Featured Actor in a Musical"
+    },
+    {
+      "id": "ham-015",
+      "q": "Whom does Philip Hamilton duel in the musical?",
+      "choices": [
+        "George Eacker",
+        "Aaron Burr",
+        "Thomas Jefferson",
+        "James Reynolds"
+      ],
+      "correct": 0,
+      "confidence": "high",
+      "source": "Hamilton original Broadway cast recording, 'Blow Us All Away'"
+    },
+    {
+      "id": "ham-016",
+      "q": "Which Act One song repeats the cry 'The world turned upside down'?",
+      "choices": [
+        "Guns and Ships",
+        "Stay Alive",
+        "Yorktown",
+        "What Comes Next?"
+      ],
       "correct": 2,
       "confidence": "high",
-      "source": "musical canon / public performance"
+      "source": "Hamilton original Broadway cast recording, Act I"
+    },
+    {
+      "id": "ham-017",
+      "q": "Which cabinet post does Hamilton take after the war in the musical?",
+      "choices": [
+        "Secretary of State",
+        "Secretary of the Treasury",
+        "Attorney General",
+        "Secretary of War"
+      ],
+      "correct": 1,
+      "confidence": "high",
+      "source": "Hamilton original Broadway cast recording, 'What'd I Miss' / Cabinet Battle"
+    },
+    {
+      "id": "ham-018",
+      "q": "What are the rap-style songs in which Hamilton debates Jefferson and Madison called?",
+      "choices": [
+        "The Room Where It Happens",
+        "Washington on Your Side",
+        "Non-Stop",
+        "Cabinet Battle"
+      ],
+      "correct": 3,
+      "confidence": "high",
+      "source": "Hamilton original Broadway cast recording, Act II"
+    },
+    {
+      "id": "ham-019",
+      "q": "Which musical style is at the heart of Hamilton's score?",
+      "choices": [
+        "Hip-hop and R&B",
+        "Baroque opera",
+        "Bluegrass and folk",
+        "Disco and funk"
+      ],
+      "correct": 0,
+      "confidence": "high",
+      "source": "Hamilton original Broadway cast recording / published reviews"
+    },
+    {
+      "id": "ham-020",
+      "q": "Which song does Eliza sing as she burns Alexander's letters?",
+      "choices": [
+        "Helpless",
+        "Non-Stop",
+        "Burn",
+        "Yorktown"
+      ],
+      "correct": 2,
+      "confidence": "high",
+      "source": "Hamilton original Broadway cast recording, 'Burn'"
+    },
+    {
+      "id": "ham-021",
+      "q": "Which song finds Alexander and Eliza grieving after Philip's death?",
+      "choices": [
+        "Blow Us All Away",
+        "It's Quiet Uptown",
+        "Stay Alive",
+        "Dear Theodosia"
+      ],
+      "correct": 1,
+      "confidence": "high",
+      "source": "Hamilton original Broadway cast recording, 'It's Quiet Uptown'"
+    },
+    {
+      "id": "ham-022",
+      "q": "What is the title of the musical's finale?",
+      "choices": [
+        "The Room Where It Happens",
+        "The World Was Wide Enough",
+        "Your Obedient Servant",
+        "Who Lives, Who Dies, Who Tells Your Story"
+      ],
+      "correct": 3,
+      "confidence": "high",
+      "source": "Hamilton original Broadway cast recording, Act II"
+    },
+    {
+      "id": "ham-023",
+      "q": "Who kills Alexander Hamilton in the duel at Weehawken?",
+      "choices": [
+        "Aaron Burr",
+        "Thomas Jefferson",
+        "James Madison",
+        "John Laurens"
+      ],
+      "correct": 0,
+      "confidence": "high",
+      "source": "Hamilton original Broadway cast recording, 'The World Was Wide Enough'"
     },
     {
       "id": "ham-024",
-      "q": "What is the name of Hamilton's son who is also in the story?",
+      "q": "What is the name of Alexander and Eliza Hamilton's eldest son in the musical?",
       "choices": [
         "William Hamilton",
         "Alexander Hamilton Jr.",
-        "George Hamilton",
-        "Philip Hamilton"
+        "Philip Hamilton",
+        "George Hamilton"
       ],
-      "correct": 3,
+      "correct": 2,
       "confidence": "high",
-      "source": "musical canon / public performance"
+      "source": "Hamilton original Broadway cast recording / George Eacker, Wikipedia"
     },
     {
       "id": "ham-025",
-      "q": "What is the Reynolds Pamphlet story about in the show?",
+      "q": "What does the Reynolds Pamphlet reveal in the musical?",
       "choices": [
-        "A scandal involving Maria Reynolds / personal letters",
-        "A bank crash",
-        "A war treaty",
-        "A real-estate deal"
+        "Burr's plot to seize the presidency",
+        "Jefferson's secret dealings with France",
+        "Washington's plan to resign his command",
+        "Hamilton's affair with Maria Reynolds"
       ],
-      "correct": 0,
+      "correct": 3,
       "confidence": "high",
-      "source": "musical canon / public performance"
+      "source": "Hamilton original Broadway cast recording, 'The Reynolds Pamphlet'"
     },
     {
       "id": "ham-026",
-      "q": "What song has the famous refrain I am not throwing away my shot?",
+      "q": "Who leads the song 'Guns and Ships' in the musical?",
       "choices": [
-        "Satisfied",
-        "My Shot",
-        "Non-Stop",
-        "Guns and Ships"
+        "Hercules Mulligan",
+        "Marquis de Lafayette",
+        "John Laurens",
+        "Aaron Burr"
       ],
       "correct": 1,
       "confidence": "high",
-      "source": "musical canon / public performance"
+      "source": "Hamilton original Broadway cast recording, 'Guns and Ships'"
     },
     {
       "id": "ham-027",
-      "q": "What song has Helpless / romantic duet vibes with Eliza?",
+      "q": "Which song do Hamilton and Eliza sing together after the winter's ball?",
       "choices": [
-        "Satisfied",
-        "Burn",
         "Helpless",
-        "Stay Alive"
+        "Satisfied",
+        "Take a Break",
+        "That Would Be Enough"
       ],
-      "correct": 2,
+      "correct": 0,
       "confidence": "high",
-      "source": "musical canon / public performance"
+      "source": "Hamilton original Broadway cast recording, 'Helpless'"
     },
     {
       "id": "ham-028",
-      "q": "What song is Angelica's showstopper about love and sacrifice?",
+      "q": "Which song does Angelica sing at the wedding, rewinding the night in her mind?",
       "choices": [
         "Helpless",
-        "Quiet Uptown",
-        "Take a Break",
-        "Satisfied"
+        "The Schuyler Sisters",
+        "Satisfied",
+        "Take a Break"
       ],
-      "correct": 3,
+      "correct": 2,
       "confidence": "high",
-      "source": "musical canon / public performance"
+      "source": "Hamilton original Broadway cast recording, 'Satisfied'"
     },
     {
       "id": "ham-029",
-      "q": "What is the show's big idea about history?",
+      "q": "At which Broadway theatre did Hamilton open in 2015?",
       "choices": [
-        "Who tells the story matters",
-        "Only money wins",
-        "Never compromise",
-        "Kings always win"
+        "Gershwin Theatre",
+        "Richard Rodgers Theatre",
+        "Marquis Theatre",
+        "Booth Theatre"
       ],
-      "correct": 0,
+      "correct": 1,
       "confidence": "high",
-      "source": "musical canon / public performance"
+      "source": "IBDB / Playbill, opening August 6 2015"
     },
     {
       "id": "ham-030",
-      "q": "Where does much of Hamilton's story start in America?",
+      "q": "Which city does the young Hamilton arrive in at the start of the musical?",
       "choices": [
         "Boston",
-        "New York",
         "Philadelphia",
-        "Richmond"
-      ],
-      "correct": 1,
-      "confidence": "high",
-      "source": "musical canon / public performance"
-    },
-    {
-      "id": "ham-031",
-      "q": "What office does Hamilton never achieve but Burr seeks?",
-      "choices": [
-        "King",
-        "General of the Navy",
-        "President (Burr runs; Hamilton is statesman/Secretary)",
-        "Mayor of Boston"
-      ],
-      "correct": 2,
-      "confidence": "high",
-      "source": "musical canon / public performance"
-    },
-    {
-      "id": "ham-032",
-      "q": "What is the show's mix of styles known for?",
-      "choices": [
-        "History told through hip-hop and theater",
-        "Silent film",
-        "Documentary only",
-        "Opera only"
-      ],
-      "correct": 0,
-      "confidence": "high",
-      "source": "musical canon / public performance"
-    },
-    {
-      "id": "ham-033",
-      "q": "What song deals with Hamilton stepping away from politics?",
-      "choices": [
-        "My Shot",
-        "One Last Time",
-        "Cabinet Battle",
-        "Guns and Ships"
-      ],
-      "correct": 1,
-      "confidence": "high",
-      "source": "musical canon / public performance"
-    },
-    {
-      "id": "ham-034",
-      "q": "Who succeeds Washington as president in history and the show's context?",
-      "choices": [
-        "Thomas Jefferson",
-        "Aaron Burr",
-        "John Adams",
-        "Alexander Hamilton"
-      ],
-      "correct": 2,
-      "confidence": "high",
-      "source": "musical canon / public performance"
-    },
-    {
-      "id": "ham-035",
-      "q": "What is a duel in the musical about?",
-      "choices": [
-        "A dance battle",
-        "A horse race",
-        "A bake-off",
-        "An honor conflict with pistols"
+        "Richmond",
+        "New York"
       ],
       "correct": 3,
       "confidence": "high",
-      "source": "musical canon / public performance"
+      "source": "Hamilton original Broadway cast recording, 'Aaron Burr, Sir'"
     },
     {
-      "id": "ham-036",
-      "q": "What Broadway milestone is Hamilton famous for?",
+      "id": "ham-031",
+      "q": "Which office did Aaron Burr hold at the time of his 1804 duel with Hamilton?",
       "choices": [
-        "First silent show",
-        "Massive hit / cultural phenomenon in the 2010s",
-        "Longest-running disaster epic",
-        "Only a jazz club piece"
+        "Vice President of the U.S.",
+        "Governor of New York",
+        "Secretary of State",
+        "Chief Justice"
+      ],
+      "correct": 0,
+      "confidence": "high",
+      "source": "American history / Hamilton 'The World Was Wide Enough'"
+    },
+    {
+      "id": "ham-032",
+      "q": "Who directed the original Broadway production of Hamilton?",
+      "choices": [
+        "Alex Lacamoire",
+        "Andy Blankenbuehler",
+        "Thomas Kail",
+        "Jeffrey Seller"
+      ],
+      "correct": 2,
+      "confidence": "high",
+      "source": "IBDB / Tony Awards 2016 Direction of a Musical"
+    },
+    {
+      "id": "ham-033",
+      "q": "In which song does George Washington tell Hamilton he will not run for president again?",
+      "choices": [
+        "Cabinet Battle",
+        "The Election of 1800",
+        "Stay Alive",
+        "One Last Time"
+      ],
+      "correct": 3,
+      "confidence": "high",
+      "source": "Hamilton original Broadway cast recording, 'One Last Time'"
+    },
+    {
+      "id": "ham-034",
+      "q": "Who succeeds George Washington as U.S. president, as referenced in the musical?",
+      "choices": [
+        "Thomas Jefferson",
+        "John Adams",
+        "Aaron Burr",
+        "James Madison"
       ],
       "correct": 1,
       "confidence": "high",
-      "source": "musical canon / public performance"
+      "source": "American history / Hamilton 'I Know Him'"
+    },
+    {
+      "id": "ham-035",
+      "q": "Where does the fatal duel between Hamilton and Burr take place?",
+      "choices": [
+        "Hoboken, New Jersey",
+        "Manhattan, New York",
+        "Weehawken, New Jersey",
+        "Philadelphia, Pennsylvania"
+      ],
+      "correct": 2,
+      "confidence": "high",
+      "source": "Hamilton 'The World Was Wide Enough' / Weehawken duel site"
+    },
+    {
+      "id": "ham-036",
+      "q": "How many Tony Awards did Hamilton win in 2016?",
+      "choices": [
+        "Eleven",
+        "Seven",
+        "Sixteen",
+        "Nine"
+      ],
+      "correct": 0,
+      "confidence": "high",
+      "source": "Tony Awards 2016 / American Theatre, 11 wins from 16 nominations"
     }
   ]
 }

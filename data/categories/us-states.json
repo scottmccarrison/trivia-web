@@ -11,11 +11,11 @@
         "Des Moines",
         "Little Rock"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "ust-002",
-      "q": "Which is the only US state located entirely within the Appalachia region?",
+      "q": "Which is the only US state located entirely within the Appalachian region?",
       "choices": [
         "West Virginia",
         "Pennsylvania",
@@ -41,7 +41,7 @@
       "choices": [
         "Medford, Oregon",
         "Fairfax County, Virginia",
-        "Braxton County, Virgina",
+        "Braxton County, West Virginia",
         "Lemon Grove, California"
       ],
       "correct": 1
@@ -53,7 +53,7 @@
         "Jackson",
         "Boston",
         "Honolulu",
-        "Q29445"
+        "Juneau"
       ],
       "correct": 3
     },
@@ -85,7 +85,7 @@
       "choices": [
         "Bismarck",
         "Phoenix",
-        "Q29445",
+        "Helena",
         "Dover"
       ],
       "correct": 1
@@ -110,7 +110,7 @@
         "Little Rock",
         "Denver"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "ust-011",
@@ -121,7 +121,7 @@
         "AR",
         "MD"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "ust-012",
@@ -174,7 +174,7 @@
         "Montpelier",
         "Hartford",
         "Phoenix",
-        "Q29445"
+        "Dover"
       ],
       "correct": 1
     },
@@ -196,9 +196,9 @@
         "Albany",
         "Frankfort",
         "Dover",
-        "Q29445"
+        "Concord"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "ust-019",
@@ -458,7 +458,7 @@
       "q": "What is the capital of the U.S. state of Maryland?",
       "choices": [
         "Madison",
-        "Q29445",
+        "Trenton",
         "Santa Fe",
         "Annapolis"
       ],
@@ -569,7 +569,7 @@
       "choices": [
         "Jefferson City",
         "Richmond",
-        "Q29445",
+        "Bismarck",
         "Pierre"
       ],
       "correct": 0
@@ -708,7 +708,7 @@
     },
     {
       "id": "ust-065",
-      "q": "Q29445 is the capital of which U.S. state?",
+      "q": "Juneau is the capital of which U.S. state?",
       "choices": [
         "Hawaii",
         "Alaska",

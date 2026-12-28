@@ -20,7 +20,7 @@
         "3",
         "1",
         "2",
-        "35"
+        "4"
       ],
       "correct": 1
     },
@@ -732,7 +732,7 @@
       "id": "chm-067",
       "q": "What is the chemical symbol for selenium?",
       "choices": [
-        "H",
+        "S",
         "Se",
         "Br",
         "As"
@@ -746,7 +746,7 @@
         "34",
         "35",
         "33",
-        "1"
+        "32"
       ],
       "correct": 0
     },
@@ -755,9 +755,9 @@
       "q": "What is the chemical symbol for bromine?",
       "choices": [
         "Br",
-        "H",
+        "B",
         "Se",
-        "He"
+        "Sr"
       ],
       "correct": 0
     },
@@ -765,9 +765,9 @@
       "id": "chm-070",
       "q": "What is the atomic number of bromine?",
       "choices": [
-        "1",
+        "33",
         "34",
-        "2",
+        "36",
         "35"
       ],
       "correct": 3

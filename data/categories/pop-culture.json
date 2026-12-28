@@ -4,43 +4,43 @@
   "questions": [
     {
       "id": "pop-001",
-      "q": "Who invented the first ever chocolate bar, in 1847?",
+      "q": "Which British company produced the first solid chocolate eating bar, in 1847?",
       "choices": [
-        "Andrew Johnson",
-        "Joseph Fry",
-        "John Cadbury",
-        "John Tyler"
+        "Cadbury",
+        "Fry's",
+        "Rowntree's",
+        "Lindt"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "pop-002",
-      "q": "Computer manufacturer Compaq was acquired for $25 billion dollars in 2002 by which company?",
+      "q": "Computer manufacturer Compaq was acquired in 2002 for about $25 billion by which company?",
       "choices": [
         "Toshiba",
         "Hewlett-Packard",
         "Asus",
         "Dell"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "pop-003",
       "q": "Which candy is NOT made by Mars?",
       "choices": [
-        "Almond Joy",
         "M&M's",
         "Twix",
-        "Snickers"
+        "Snickers",
+        "Almond Joy"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "pop-004",
-      "q": "This field is sometimes known as \"The Dismal Science.\"",
+      "q": "Which field of study was famously nicknamed \"the dismal science\"?",
       "choices": [
         "Philosophy",
-        "Politics",
+        "Political science",
         "Physics",
         "Economics"
       ],
@@ -48,91 +48,91 @@
     },
     {
       "id": "pop-005",
-      "q": "The Mexican Beer \"Corona\" is what type of beer?",
+      "q": "Mexican beer Corona is what type of beer?",
       "choices": [
-        "Pale Lager",
-        "India Pale Ale",
-        "Pilfsner",
-        "Baltic Porter"
+        "India pale ale",
+        "Pilsner",
+        "Baltic porter",
+        "Pale lager"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "pop-006",
-      "q": "Who invented Pastafarianism?",
+      "q": "Who founded the Church of the Flying Spaghetti Monster, the basis of Pastafarianism?",
       "choices": [
-        "Eric Tignor",
-        "Bobby Henderson",
         "Bill Nye",
-        "Zach Soldi"
+        "Penn Jillette",
+        "Neil deGrasse Tyson",
+        "Bobby Henderson"
       ],
       "correct": 3
     },
     {
       "id": "pop-007",
-      "q": "How would one say goodbye in Spanish?",
+      "q": "What is the usual Spanish word for \"goodbye\"?",
       "choices": [
         "Hola",
-        "Au Revoir",
         "Salir",
-        "Adis"
+        "Adiós",
+        "Gracias"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "pop-008",
-      "q": "What nation produces roughly 40% of the world's vanilla?",
+      "q": "Which island nation produces roughly 80% of the world's natural vanilla?",
       "choices": [
         "Indonesia",
         "Madagascar",
         "China",
         "Mexico"
       ],
-      "correct": 3
-    },
-    {
-      "id": "pop-009",
-      "q": "When was \"YouTube\" founded?",
-      "choices": [
-        "May 22, 2004",
-        "February 14, 2005",
-        "September 12, 2005",
-        "July 19, 2009"
-      ],
       "correct": 1
     },
     {
+      "id": "pop-009",
+      "q": "In what year was YouTube founded?",
+      "choices": [
+        "2003",
+        "2004",
+        "2005",
+        "2007"
+      ],
+      "correct": 2
+    },
+    {
       "id": "pop-010",
-      "q": "Macintosh has named six of its operating systems after big cats. What big cat did Macintosh name their 2007 release after?",
+      "q": "Which big cat gave its name to Apple's 2007 Mac OS X release?",
       "choices": [
         "Tiger",
         "Panther",
         "Leopard",
-        "Puma"
+        "Cheetah"
       ],
       "correct": 2
     },
     {
       "id": "pop-011",
-      "q": "What kind of aircraft was developed by Igor Sikorsky in the United States in 1942?",
+      "q": "Which company introduced the iPhone in 2007, reshaping the smartphone market?",
       "choices": [
-        "Stealth Blimp",
-        "Jet",
-        "Helicopter",
-        "Space Capsule"
+        "Nokia",
+        "BlackBerry",
+        "Motorola",
+        "Apple"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "pop-012",
-      "q": "What is the unit of currency in Laos?",
+      "q": "Which animated movie franchise features the Minions, small yellow creatures in overalls?",
       "choices": [
-        "Ruble",
-        "Konra",
-        "Dollar",
-        "Kip"
+        "Ice Age",
+        "Despicable Me",
+        "Madagascar",
+        "Kung Fu Panda"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "pop-013",
@@ -149,45 +149,45 @@
       "id": "pop-014",
       "q": "What is the official language of Brazil?",
       "choices": [
-        "Portuguese",
         "Brazilian",
         "Spanish",
-        "English"
+        "English",
+        "Portuguese"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "pop-015",
-      "q": "Which mountain has the highest peak in Africa?",
+      "q": "Which Disney film tells the story of a young mermaid princess who dreams of becoming human?",
       "choices": [
-        "Mount Kenya, Kenya",
-        "Mount Kilimanjaro, Tanzania",
-        "Mount Stanley, DR Congo/Uganda",
-        "Mount Speke, Uganda"
+        "Beauty and the Beast",
+        "The Little Mermaid",
+        "Pocahontas",
+        "Aladdin"
       ],
       "correct": 1
     },
     {
       "id": "pop-016",
-      "q": "If you planted the seeds of Quercus robur, what would grow?",
+      "q": "Who hosted and painted every episode of the TV series The Joy of Painting?",
       "choices": [
-        "Grains",
-        "Vegetables",
-        "Flowers",
-        "Trees"
+        "Bill Nye",
+        "Carl Sagan",
+        "Fred Rogers",
+        "Bob Ross"
       ],
       "correct": 3
     },
     {
       "id": "pop-017",
-      "q": "To which language family does Kazakh belong?",
+      "q": "Which TV show is set at the Scranton, Pennsylvania, branch of the Dunder Mifflin paper company?",
       "choices": [
-        "Turkic",
-        "Mongolic",
-        "Indo-European",
-        "Uralic"
+        "Parks and Recreation",
+        "The Office",
+        "30 Rock",
+        "Brooklyn Nine-Nine"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "pop-018",
@@ -204,43 +204,43 @@
       "id": "pop-019",
       "q": "What alcoholic drink is mainly made from juniper berries?",
       "choices": [
-        "Gin",
         "Vodka",
         "Rum",
-        "Tequila"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pop-020",
-      "q": "What is the Portuguese word for \"Brazil\"?",
-      "choices": [
-        "Brazil",
-        "Brasilia",
-        "Brasil",
-        "Brasl"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "pop-021",
-      "q": "What is the French word for \"hat\"?",
-      "choices": [
-        "Bonnet",
-        "charpe",
-        "Casque",
-        "Chapeau"
+        "Tequila",
+        "Gin"
       ],
       "correct": 3
     },
     {
-      "id": "pop-022",
-      "q": "What is the defining characteristic of someone who is described as hirsute?",
+      "id": "pop-020",
+      "q": "Which service does the company founded in 1997 as an online DVD rental business now offer?",
       "choices": [
-        "Rude",
-        "Funny",
-        "Hairy",
-        "Tall"
+        "Video game rentals",
+        "Video streaming",
+        "Music downloads",
+        "E-book sales"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pop-021",
+      "q": "Which children's TV show asks viewers to find three paw-print clues left by a blue spotted dog?",
+      "choices": [
+        "Dora the Explorer",
+        "Clifford the Big Red Dog",
+        "Blue's Clues",
+        "Bluey"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pop-022",
+      "q": "Which company did Rupert Murdoch's News Corporation buy in 2005, gaining MySpace in the process?",
+      "choices": [
+        "Friendster",
+        "Photobucket",
+        "Intermix Media",
+        "Last.fm"
       ],
       "correct": 2
     },
@@ -257,23 +257,23 @@
     },
     {
       "id": "pop-024",
-      "q": "What was the name of Sqiudward's bad painting in the Spongebob episode \"Artist Unknown?\"",
+      "q": "In SpongeBob SquarePants, which character is usually heard yelling \"My leg!\" whenever something goes wrong?",
       "choices": [
-        "Bold and Brash",
-        "Squidward en Repose",
-        "Rippy Bits",
-        "Tilted Perspectives"
+        "Tom",
+        "Harry",
+        "Fred",
+        "Scooter"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "pop-025",
-      "q": "What is the real name of viral internet meme Grumpy Cat?",
+      "q": "In what year did the cat Tardar Sauce, better known as \"Grumpy Cat\", first become an internet meme?",
       "choices": [
-        "Lil Bub",
-        "Tardar Sauce",
-        "Maru",
-        "Colonel Meow"
+        "2010",
+        "2012",
+        "2014",
+        "2016"
       ],
       "correct": 1
     },
@@ -312,223 +312,223 @@
     },
     {
       "id": "pop-029",
-      "q": "Which of these words refers to something made, distributed, or sold illegally?",
+      "q": "What does \"bootleg\" mean?",
       "choices": [
-        "Bootblack",
-        "Bootlace",
-        "Bootleg",
-        "Bootstrap"
+        "An illegal copy",
+        "A leather patch",
+        "A hiking trail",
+        "A type of dance"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "pop-030",
-      "q": "Gouda cheese is from which European country?",
+      "q": "Gouda cheese originally comes from which European country?",
       "choices": [
         "Belgium",
         "Germany",
-        "The Netherlands",
-        "France"
+        "Netherlands",
+        "Denmark"
       ],
       "correct": 2
     },
     {
       "id": "pop-031",
-      "q": "What is H2O?",
+      "q": "Which video game character, a yellow circle with a mouth, munches dots in a maze while four ghosts chase him?",
       "choices": [
-        "Oxygen",
-        "Water",
-        "Hydrogen",
-        "None"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "pop-032",
-      "q": "Out of these four buildings, which one is the tallest, with a height of 1,483 ft (451.9 m)?",
-      "choices": [
-        "Zifeng Tower, China",
-        "Petronas Twin Towers, Malaysia",
-        "Trump Intl. Hotel & Tower, United States",
-        "Al Hamra Tower, Kuwait"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "pop-033",
-      "q": "Which of the following is the IATA code for Manchester Airport?",
-      "choices": [
-        "EGLL",
-        "LHR",
-        "MAN",
-        "EGCC"
+        "Q*bert",
+        "Dig Dug",
+        "Pac-Man",
+        "Frogger"
       ],
       "correct": 2
     },
     {
-      "id": "pop-034",
-      "q": "In what year did Halley's Comet, which will not appear again until the year 2061, previously approach Earth?",
+      "id": "pop-032",
+      "q": "Which illustrator created the cheese-loving duo Wallace and Gromit?",
       "choices": [
-        "2001",
-        "1986",
-        "1942",
-        "1909"
+        "Nick Park",
+        "Chris Hoy",
+        "David Tennant",
+        "Andrew Lincoln"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pop-033",
+      "q": "Which candy bar, created in 1923, takes its name from a chocolate malted drink rather than a place?",
+      "choices": [
+        "Milky Way",
+        "Starburst",
+        "Skittles",
+        "3 Musketeers"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pop-034",
+      "q": "Which 1959 fashion doll's full name is Barbara Millicent Roberts?",
+      "choices": [
+        "Barbie",
+        "Sindy",
+        "Tressy",
+        "Chatty Cathy"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pop-035",
+      "q": "Who played bus passenger Annie opposite Keanu Reeves in the 1994 film Speed?",
+      "choices": [
+        "Julia Roberts",
+        "Sandra Bullock",
+        "Demi Moore",
+        "Meg Ryan"
       ],
       "correct": 1
     },
     {
-      "id": "pop-035",
-      "q": "Which is the second largest native language spoken in Spain by numbers of speakers?",
-      "choices": [
-        "Portuguese",
-        "Spanish",
-        "French",
-        "Catalan"
-      ],
-      "correct": 3
-    },
-    {
       "id": "pop-036",
-      "q": "Which of these companies does NOT manufacture automobiles?",
+      "q": "Which board game's classic editions use property names taken from the streets of Atlantic City, New Jersey?",
       "choices": [
-        "Ducati",
-        "Nissan",
-        "GMC",
-        "Fiat"
+        "Monopoly",
+        "The Game of Life",
+        "Clue",
+        "Risk"
       ],
       "correct": 0
     },
     {
       "id": "pop-037",
-      "q": "Xanthophobia is the fear of what color?",
+      "q": "Which board game's mascot is a mustachioed gentleman in a top hat known as Rich Uncle Pennybags?",
       "choices": [
-        "Blue",
-        "Yellow",
-        "Red",
-        "Green"
+        "Monopoly",
+        "Clue",
+        "Sorry!",
+        "Candy Land"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "pop-038",
-      "q": "What was the first ever London Underground line to be built?",
+      "q": "Which band released the album \"Rumours\" in 1977?",
       "choices": [
-        "Circle Line",
-        "Metropolitan Line",
-        "Bakerloo Line",
-        "Victoria Line"
+        "Fleetwood Mac",
+        "The Eagles",
+        "Heart",
+        "Lynyrd Skynyrd"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "pop-039",
-      "q": "Roughly how many ingested apple seeds would it take to receive a fatal dose of cyanide?",
+      "q": "Which toy company made the Cabbage Patch Kids dolls that caused 1983 holiday shopping frenzies?",
       "choices": [
-        "200",
-        "20",
-        "2,000",
-        "20,000"
+        "Coleco",
+        "Mattel",
+        "Hasbro",
+        "Kenner"
       ],
       "correct": 0
     },
     {
       "id": "pop-040",
-      "q": "When was the Playstation 3 released?",
+      "q": "Which handheld virtual pet first went on sale from Bandai in 1996?",
       "choices": [
-        "January 8, 2007",
-        "November 11, 2006",
-        "December 25, 2007",
-        "July 16, 2006"
+        "Tamagotchi",
+        "Furby",
+        "Giga Pet",
+        "Neopet"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "pop-041",
-      "q": "Rolex is a company that specializes in what type of product?",
+      "q": "Which city is home to Aoyama Gakuin University, a private Christian university founded in 1874?",
       "choices": [
-        "Cars",
-        "Computers",
-        "Sports equipment",
-        "Watches"
+        "Kyoto",
+        "Osaka",
+        "Yokohama",
+        "Tokyo"
       ],
       "correct": 3
     },
     {
       "id": "pop-042",
-      "q": "The Swedish word \"Grunka\" means what in English?",
+      "q": "Which party game has players twist and turn to put their hands and feet on colored dots?",
       "choices": [
-        "People",
-        "Place",
-        "Thing",
-        "Pineapple"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "pop-043",
-      "q": "What zodiac sign is represented by a pair of scales?",
-      "choices": [
-        "Libra",
-        "Aries",
-        "Capricorn",
-        "Sagittarius"
+        "Twister",
+        "Pictionary",
+        "Jenga",
+        "Connect Four"
       ],
       "correct": 0
     },
     {
-      "id": "pop-044",
-      "q": "Which best selling toy of 1983 caused hysteria, resulting in riots breaking out in stores?",
+      "id": "pop-043",
+      "q": "What royal title did Meghan Markle receive when she married Prince Harry in 2018?",
       "choices": [
-        "Transformers",
-        "Cabbage Patch Kids",
-        "Care Bears",
-        "Rubik's Cube"
+        "Duchess of Cambridge",
+        "Duchess of Sussex",
+        "Duchess of York",
+        "Duchess of Cornwall"
       ],
       "correct": 1
+    },
+    {
+      "id": "pop-044",
+      "q": "Which TV panel game has opposing teams decide whether a guest's story is true or a lie?",
+      "choices": [
+        "Would I Lie to You?",
+        "QI",
+        "Have I Got News for You",
+        "8 Out of 10 Cats"
+      ],
+      "correct": 0
     },
     {
       "id": "pop-045",
-      "q": "When was Hubba Bubba first introduced?",
+      "q": "Which director made the original 1974 film The Texas Chain Saw Massacre?",
       "choices": [
-        "1984",
-        "1979",
-        "1972",
-        "1980"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "pop-046",
-      "q": "What is the romanized Japanese word for \"university\"?",
-      "choices": [
-        "Toshokan",
-        "Jimusho",
-        "Shokudou",
-        "Daigaku"
+        "Wes Craven",
+        "George A. Romero",
+        "John Carpenter",
+        "Tobe Hooper"
       ],
       "correct": 3
     },
     {
-      "id": "pop-047",
-      "q": "The words \"bungalow\" and \"shampoo\" originate from the languages of which country?",
+      "id": "pop-046",
+      "q": "Which 2003 merger created the video game publisher behind Final Fantasy and Dragon Quest?",
       "choices": [
-        "India",
-        "Papua New Guinea",
-        "Ethiopia",
-        "China"
+        "Square Enix",
+        "Bandai Namco",
+        "Capcom",
+        "Sega Sammy"
       ],
       "correct": 0
     },
     {
-      "id": "pop-048",
-      "q": "\"Gum arabic\" is a natural gum consisting of the hardened sap of which tree species?",
+      "id": "pop-047",
+      "q": "Which giant ape climbs the Empire State Building in the classic 1933 film?",
       "choices": [
-        "Palm",
-        "Acacia",
-        "Ficus",
-        "Eucalyptus"
+        "Mighty Joe Young",
+        "King Kong",
+        "George of the Jungle",
+        "Curious George"
       ],
       "correct": 1
+    },
+    {
+      "id": "pop-048",
+      "q": "Which American brand introduced the \"Oreo\" cookie in 1912?",
+      "choices": [
+        "Nabisco",
+        "Kellogg's",
+        "Keebler",
+        "Little Debbie"
+      ],
+      "correct": 0
     },
     {
       "id": "pop-049",
@@ -543,14 +543,14 @@
     },
     {
       "id": "pop-050",
-      "q": "When was the Declaration of Independence approved by the Second Continental Congress?",
+      "q": "Who was the first person to set foot on the Moon?",
       "choices": [
-        "July 4, 1776",
-        "May 4, 1776",
-        "June 4, 1776",
-        "July 2, 1776"
+        "Buzz Aldrin",
+        "Yuri Gagarin",
+        "John Glenn",
+        "Neil Armstrong"
       ],
-      "correct": 0
+      "correct": 3
     }
   ]
 }

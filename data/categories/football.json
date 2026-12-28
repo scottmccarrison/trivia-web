@@ -4,276 +4,276 @@
   "questions": [
     {
       "id": "fbl-001",
-      "q": "How many players per team are on the field?",
+      "q": "Which NFL team plays its home games at Lambeau Field?",
       "choices": [
-        "Ten",
-        "Eleven",
-        "Twelve",
-        "Nine"
+        "The Green Bay Packers",
+        "The Chicago Bears",
+        "The Minnesota Vikings",
+        "The Detroit Lions"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fbl-002",
+      "q": "Which NFL team plays its home games at Soldier Field?",
+      "choices": [
+        "The Green Bay Packers",
+        "The Chicago Bears",
+        "The Kansas City Chiefs",
+        "The Denver Broncos"
       ],
       "correct": 1
     },
     {
-      "id": "fbl-002",
-      "q": "How many points is a touchdown worth?",
+      "id": "fbl-003",
+      "q": "In which city does the Pro Football Hall of Fame stand?",
       "choices": [
-        "Seven",
-        "Two",
-        "Six",
-        "Three"
+        "Pittsburgh, Pennsylvania",
+        "Green Bay, Wisconsin",
+        "Canton, Ohio",
+        "Columbus, Ohio"
       ],
       "correct": 2
     },
     {
-      "id": "fbl-003",
-      "q": "How many points is a field goal worth?",
-      "choices": [
-        "Six",
-        "Three",
-        "One",
-        "Two"
-      ],
-      "correct": 1
-    },
-    {
       "id": "fbl-004",
-      "q": "How many points is a safety worth?",
+      "q": "Which team did the Green Bay Packers beat in the very first Super Bowl?",
       "choices": [
-        "One",
-        "Three",
-        "Six",
-        "Two"
+        "The Oakland Raiders",
+        "The Dallas Cowboys",
+        "The New York Jets",
+        "The Kansas City Chiefs"
       ],
       "correct": 3
     },
     {
       "id": "fbl-005",
-      "q": "How many points is an extra point (PAT) worth?",
+      "q": "Which team completed the NFL's only perfect season, unbeaten and untied in 1972?",
       "choices": [
-        "Two",
-        "One",
-        "Three",
-        "Six"
+        "The Miami Dolphins",
+        "The Pittsburgh Steelers",
+        "The Oakland Raiders",
+        "The Dallas Cowboys"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fbl-006",
+      "q": "Which two NFL teams have shared MetLife Stadium in New Jersey?",
+      "choices": [
+        "The Giants and the Eagles",
+        "The Giants and the Jets",
+        "The Jets and the Patriots",
+        "The Jets and the Ravens"
       ],
       "correct": 1
     },
     {
-      "id": "fbl-006",
-      "q": "What is a two-point conversion?",
-      "choices": [
-        "A field goal",
-        "A safety",
-        "A try from the 2-yard line worth two points",
-        "A kickoff"
-      ],
-      "correct": 2
-    },
-    {
       "id": "fbl-007",
-      "q": "How many yards is the field (goal line to goal line)?",
+      "q": "How deep is each end zone on an NFL field?",
       "choices": [
-        "80",
-        "50",
-        "100",
-        "120"
+        "Five yards",
+        "Fifteen yards",
+        "Ten yards",
+        "Twenty yards"
       ],
       "correct": 2
     },
     {
       "id": "fbl-008",
-      "q": "What is a pick-six?",
+      "q": "How high above the ground is the crossbar of an NFL goalpost?",
       "choices": [
-        "A safety",
-        "A fumble returned for a score",
-        "A punt return touchdown",
-        "An interception returned for a touchdown"
+        "Eight feet",
+        "Twelve feet",
+        "Fifteen feet",
+        "Ten feet"
       ],
       "correct": 3
     },
     {
       "id": "fbl-009",
-      "q": "What is a first down?",
+      "q": "How many teams are there in the NFL?",
       "choices": [
-        "Earning a new set of downs by gaining 10 yards",
-        "Scoring",
-        "A kickoff",
-        "A timeout"
+        "Thirty-two",
+        "Twenty-eight",
+        "Thirty",
+        "Thirty-four"
       ],
       "correct": 0
     },
     {
       "id": "fbl-010",
-      "q": "How many downs does the offense get to gain 10 yards?",
+      "q": "How many rounds does the NFL Draft have?",
       "choices": [
         "Three",
-        "Two",
-        "Four",
-        "Five"
+        "Seven",
+        "Five",
+        "Ten"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "fbl-011",
-      "q": "What is a punt?",
+      "q": "In which quarters does the NFL stop the clock for a two-minute warning?",
       "choices": [
-        "A pass",
-        "A field goal",
-        "Kicking the ball to the other team on fourth down",
-        "A kickoff"
+        "The first and third",
+        "The first and fourth",
+        "The second and fourth",
+        "The third and fourth"
       ],
       "correct": 2
     },
     {
       "id": "fbl-012",
-      "q": "What is a fumble?",
+      "q": "What does the yellow line drawn across the field on television broadcasts mark?",
       "choices": [
-        "A pass",
-        "A kickoff",
-        "A field goal",
-        "Dropping the ball after having possession"
+        "The boundary of the end zone",
+        "The previous play's line of scrimmage",
+        "The limit of the kicker's range",
+        "The line to gain for a first down"
       ],
       "correct": 3
     },
     {
       "id": "fbl-013",
-      "q": "What is an interception?",
+      "q": "How many players may an NFL team carry on its roster during the regular season?",
       "choices": [
-        "A defender catching a pass meant for the offense",
-        "A fumble",
-        "A sack",
-        "A punt"
+        "Fifty-three",
+        "Forty-five",
+        "Sixty",
+        "Seventy-one"
       ],
       "correct": 0
     },
     {
       "id": "fbl-014",
-      "q": "What is a sack?",
+      "q": "What is the name of the NFL's all-star game?",
       "choices": [
-        "A touchdown",
-        "A safety",
-        "Tackling the quarterback behind the line of scrimmage",
-        "A kickoff"
+        "The Combine",
+        "The Pro Bowl",
+        "The Draft",
+        "The Hall of Fame Game"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "fbl-015",
-      "q": "What is the name of the NFL championship game?",
+      "q": "In which state is the NFL Scouting Combine traditionally held?",
       "choices": [
-        "The NBA Finals",
-        "The World Series",
-        "The Super Bowl",
-        "The Stanley Cup"
+        "Ohio",
+        "Texas",
+        "Indiana",
+        "Florida"
       ],
       "correct": 2
     },
     {
       "id": "fbl-016",
-      "q": "What is the name of the trophy given to the Super Bowl winner?",
+      "q": "Which NFL team is long known as America's Team?",
       "choices": [
-        "The Larry O'Brien Trophy",
-        "The Stanley Cup",
-        "The World Cup",
-        "The Vince Lombardi Trophy"
+        "The Pittsburgh Steelers",
+        "The Green Bay Packers",
+        "The New England Patriots",
+        "The Dallas Cowboys"
       ],
       "correct": 3
     },
     {
       "id": "fbl-017",
-      "q": "How many quarters are in a football game?",
+      "q": "What is a two-point conversion?",
+      "choices": [
+        "A single play from the two-yard line worth two points",
+        "A long kick from beyond fifty yards worth three points",
+        "A tackle of the ball carrier in his own end zone",
+        "A kick or interception returned for a touchdown"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fbl-018",
+      "q": "How many timeouts is each NFL team allowed in each half?",
       "choices": [
         "Two",
-        "Four",
         "Three",
+        "Four",
         "Five"
       ],
       "correct": 1
     },
     {
-      "id": "fbl-018",
-      "q": "How long is an NFL quarter?",
-      "choices": [
-        "12 minutes",
-        "20 minutes",
-        "15 minutes",
-        "10 minutes"
-      ],
-      "correct": 2
-    },
-    {
       "id": "fbl-019",
-      "q": "What is a blitz?",
+      "q": "Which NFL team's home stadium is the Superdome?",
       "choices": [
-        "A timeout",
-        "A kickoff",
-        "Extra defenders rushing the quarterback",
-        "A punt"
+        "The Atlanta Falcons",
+        "The Houston Texans",
+        "The New Orleans Saints",
+        "The Miami Dolphins"
       ],
       "correct": 2
     },
     {
       "id": "fbl-020",
-      "q": "What is a hail mary?",
+      "q": "How many points is a kicked extra point worth?",
       "choices": [
-        "A field goal",
-        "A long desperate pass at the end of a game",
-        "A screen pass",
-        "A punt"
+        "Two",
+        "Three",
+        "Six",
+        "One"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "fbl-021",
-      "q": "What is the line of scrimmage?",
+      "q": "Which team did the New York Giants beat in Super Bowl XLII to end an unbeaten season?",
       "choices": [
-        "Where the ball is spotted before the play",
-        "The end zone",
-        "The sideline",
-        "The bench"
+        "The New England Patriots",
+        "The Philadelphia Eagles",
+        "The Pittsburgh Steelers",
+        "The New York Jets"
       ],
       "correct": 0
     },
     {
       "id": "fbl-022",
-      "q": "What is a tight end?",
+      "q": "What color flag does an NFL official throw to signal a penalty?",
       "choices": [
-        "A kicker",
-        "A cornerback",
-        "A receiver who also blocks",
-        "A quarterback"
+        "Red",
+        "Yellow",
+        "Blue",
+        "Black"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "fbl-023",
-      "q": "What is the name of the league's annual draft?",
+      "q": "Which team drafted Peyton Manning first overall in 1998?",
       "choices": [
-        "The Scouting Camp",
-        "The Combine",
-        "The NFL Draft",
-        "The Pro Bowl"
+        "The New Orleans Saints",
+        "The Tennessee Titans",
+        "The Indianapolis Colts",
+        "The Atlanta Falcons"
       ],
       "correct": 2
     },
     {
       "id": "fbl-024",
-      "q": "How many players are on an NFL roster (active on game day)?",
+      "q": "Which Pittsburgh Steeler made the 1972 play known as the Immaculate Reception?",
       "choices": [
-        "About 11",
-        "About 30",
-        "About 75",
-        "About 48 to 53"
+        "Terry Bradshaw",
+        "Lynn Swann",
+        "John Stallworth",
+        "Franco Harris"
       ],
       "correct": 3
     },
     {
       "id": "fbl-025",
-      "q": "What is a safety when the offense is tackled in their own end zone?",
+      "q": "How long is one quarter of an NFL game?",
       "choices": [
-        "Two points for the defense",
-        "A touchdown",
-        "A field goal",
-        "An interception"
+        "Fifteen minutes",
+        "Ten minutes",
+        "Twelve minutes",
+        "Twenty minutes"
       ],
       "correct": 0
     }

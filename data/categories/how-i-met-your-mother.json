@@ -4,278 +4,278 @@
   "questions": [
     {
       "id": "him-001",
-      "q": "Who tells the long story in the show?",
+      "q": "Which character tells the story as an older man, looking back from 2030?",
       "choices": [
-        "Ted Mosby",
         "Barney Stinson",
+        "Ted Mosby",
         "Marshall Eriksen",
         "Robin Scherbatsky"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "him-002",
-      "q": "Who is Ted's best friend and lawyer roommate?",
+      "q": "Who is Ted's best friend from college, who becomes a lawyer?",
       "choices": [
-        "Lily",
+        "Ranjit",
         "Barney Stinson",
         "Marshall Eriksen",
-        "Robin"
+        "Carl the bartender"
       ],
       "correct": 2
     },
     {
       "id": "him-003",
-      "q": "Who is Marshall's wife / kindergarten teacher?",
+      "q": "Who is Marshall's wife, a kindergarten teacher?",
       "choices": [
-        "Tracy",
-        "Nora",
-        "Lily Aldrin",
-        "Robin"
+        "Victoria",
+        "Tracy McConnell",
+        "Robin Scherbatsky",
+        "Lily Aldrin"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "him-004",
-      "q": "Who is the Canadian news reporter friend?",
+      "q": "Which member of the group is a journalist from Canada?",
       "choices": [
-        "Tracy",
         "Robin Scherbatsky",
         "Lily Aldrin",
+        "Tracy McConnell",
         "Victoria"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "him-005",
-      "q": "Who is the suit-loving catchphrase friend?",
+      "q": "What is the name of the Irish pub where the group usually meets?",
       "choices": [
-        "Barney Stinson",
-        "Ted",
-        "Marshall",
-        "Ranjit"
+        "The Hoser Hut",
+        "MacLaren's Pub",
+        "McGee's Tavern",
+        "Puzzles"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "him-006",
-      "q": "What is one of Barney Stinson's famous catchphrases?",
+      "q": "Which of these catchphrases belongs to Barney Stinson?",
       "choices": [
-        "Bazinga",
         "How you doin'?",
-        "Yada yada yada",
-        "Suit up! / Legendary!"
+        "Yada, yada, yada",
+        "Suit up!",
+        "Bazinga!"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "him-007",
-      "q": "What is the group's favorite bar?",
+      "q": "What is the name of the bar that Barney and Ted open themselves?",
       "choices": [
-        "Monk's Cafe",
-        "The Peach Pit",
+        "The Hoser Hut",
         "MacLaren's Pub",
-        "Central Perk"
+        "McGee's",
+        "Puzzles"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "him-008",
-      "q": "What city is the show set in?",
+      "q": "In which US city is the series set?",
       "choices": [
-        "Seattle",
+        "New York City",
         "Chicago",
-        "Los Angeles",
-        "New York City"
+        "Boston",
+        "Philadelphia"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "him-009",
-      "q": "What is Marshall's dream job often?",
+      "q": "What kind of lawyer does Marshall dream of becoming?",
       "choices": [
-        "Environmental lawyer",
-        "Pilot",
-        "Baker",
-        "Farmer"
+        "A criminal defence lawyer",
+        "An environmental lawyer",
+        "A divorce lawyer",
+        "An entertainment lawyer"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "him-010",
-      "q": "What is Lily Aldrin's passion?",
+      "q": "What is Lily Aldrin's day job for most of the series?",
       "choices": [
-        "Trucking",
-        "Painting and art",
-        "Cooking",
-        "Teaching"
+        "Art gallery owner",
+        "Hospital nurse",
+        "Kindergarten teacher",
+        "Restaurant manager"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "him-011",
-      "q": "What is Ted's job?",
+      "q": "What is Ted Mosby's profession?",
       "choices": [
-        "Baker",
-        "Pilot",
-        "Architect",
-        "Doctor"
+        "Lawyer",
+        "Banker",
+        "Journalist",
+        "Architect"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "him-012",
-      "q": "Who is 'the Mother' (Tracy) on How I Met Your Mother?",
+      "q": "Which actress plays the Mother, Tracy McConnell?",
       "choices": [
-        "Robin",
-        "Lily Aldrin",
-        "Victoria",
-        "Tracy McConnell"
+        "Cristin Milioti",
+        "Sarah Chalke",
+        "Cobie Smulders",
+        "Alyson Hannigan"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "him-013",
-      "q": "What is one of Barney's loves?",
+      "q": "What is the title of Barney's book of plays for meeting women?",
       "choices": [
-        "Suits and elaborate schemes",
-        "Farming",
-        "Cooking",
-        "Laundry"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "him-014",
-      "q": "What is Marshall Eriksen known for being?",
-      "choices": [
-        "Silent",
-        "A lawyer",
-        "Funny and tall",
-        "Tall and a devoted husband"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "him-015",
-      "q": "What does the show use as a storytelling device?",
-      "choices": [
-        "News",
-        "Cooking",
-        "Future Ted telling the story",
-        "Space logs"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "him-016",
-      "q": "What is Robin Scherbatsky's job?",
-      "choices": [
-        "Judge",
-        "Teacher",
-        "Lawyer",
-        "News reporter / journalist"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "him-017",
-      "q": "What is a classic episode type?",
-      "choices": [
-        "Big city friend adventures / flash-forwards",
-        "Farm chores",
-        "War stories",
-        "Laundry"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "him-018",
-      "q": "Who is Ranjit on How I Met Your Mother?",
-      "choices": [
-        "A judge",
-        "A limo driver the group knows",
-        "Ted's boss",
-        "Barney's brother"
+        "The Bro Code",
+        "The Playbook",
+        "The Wingman's Guide",
+        "The Suit Guide"
       ],
       "correct": 1
     },
     {
-      "id": "him-019",
-      "q": "What is the show's full title about?",
+      "id": "him-014",
+      "q": "Which US state is Marshall Eriksen from?",
       "choices": [
-        "How to farm",
-        "How to race",
-        "How Ted met the mother of his kids",
-        "How to cook"
+        "Wisconsin",
+        "Iowa",
+        "Minnesota",
+        "Michigan"
       ],
       "correct": 2
     },
     {
-      "id": "him-020",
-      "q": "Who is the narrator of the show?",
+      "id": "him-015",
+      "q": "In the frame story, in which year is Ted telling his children the tale?",
       "choices": [
-        "Marshall Eriksen",
-        "Barney Stinson",
-        "Ted Mosby",
-        "Robin"
+        "2020",
+        "2025",
+        "2040",
+        "2030"
       ],
       "correct": 3
     },
     {
-      "id": "him-021",
-      "q": "What is the name of the group's favorite bar?",
+      "id": "him-016",
+      "q": "Which Canadian city is Robin Scherbatsky from?",
       "choices": [
-        "MacLaren's",
-        "Puzzles",
-        "The Hoser Hut",
-        "McGee's"
+        "Vancouver",
+        "Toronto",
+        "Montreal",
+        "Calgary"
       ],
       "correct": 0
     },
     {
-      "id": "him-022",
-      "q": "Who is the suit-loving legend of the group?",
+      "id": "him-017",
+      "q": "Who created the sitcom How I Met Your Mother?",
       "choices": [
-        "Marshall Eriksen",
-        "Ted Mosby",
-        "Robin",
-        "Barney Stinson"
+        "Chuck Lorre and Bill Prady",
+        "Carter Bays and Craig Thomas",
+        "Greg Daniels and Michael Schur",
+        "Matt Groening and James L. Brooks"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "him-023",
-      "q": "What is Barney's famous catchphrase?",
+      "id": "him-018",
+      "q": "Who is Ranjit in the series?",
       "choices": [
-        "Challenge accepted is also his",
-        "High five!",
-        "Legendary! / Suit up!",
-        "How I met your mother"
+        "Ted's boss at the architecture firm",
+        "The bartender at MacLaren's",
+        "The group's regular limo driver",
+        "Barney's brother James"
       ],
       "correct": 2
     },
     {
-      "id": "him-024",
-      "q": "What field does Ted Mosby work in?",
+      "id": "him-019",
+      "q": "What object is the Mother most associated with?",
       "choices": [
-        "Building",
-        "Bar",
-        "Architecture firm",
-        "Law office"
+        "A blue French horn",
+        "A yellow umbrella",
+        "A red baseball cap",
+        "A green violin case"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "him-020",
+      "q": "Which actor provides the voice of the future Ted who narrates the show?",
+      "choices": [
+        "Josh Radnor",
+        "Jason Segel",
+        "Bob Saget",
+        "Neil Patrick Harris"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "him-021",
+      "q": "What instrument does Ted steal from a restaurant for Robin after their first date?",
+      "choices": [
+        "A trumpet",
+        "A saxophone",
+        "A clarinet",
+        "A blue French horn"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "him-022",
+      "q": "Which actor plays Barney Stinson?",
+      "choices": [
+        "Neil Patrick Harris",
+        "Jason Segel",
+        "Josh Radnor",
+        "Wayne Brady"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "him-023",
+      "q": "What is the title of Barney's musical tribute to wearing suits?",
+      "choices": [
+        "Suit Up and Sing",
+        "Nothing Suits Me Like a Suit",
+        "The Legendary Suit Song",
+        "Suited for Success"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "him-024",
+      "q": "At which university did Ted, Marshall and Lily all study?",
+      "choices": [
+        "Columbia University",
+        "New York University",
+        "Wesleyan University",
+        "Yale University"
       ],
       "correct": 2
     },
     {
       "id": "him-025",
-      "q": "Who is the Canadian pop star / journalist?",
+      "q": "What stage name did Robin use as a Canadian teenage pop star?",
       "choices": [
-        "Robin Scherbatsky",
-        "Lily Aldrin",
-        "Tracy",
-        "Victoria"
+        "Robin Starlight",
+        "Robin Summit",
+        "Robin Chrome",
+        "Robin Sparkles"
       ],
-      "correct": 0
+      "correct": 3
     }
   ]
 }

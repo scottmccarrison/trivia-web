@@ -4,205 +4,205 @@
   "questions": [
     {
       "id": "dgn-001",
-      "q": "Who created Dog Man?",
+      "q": "Who created the Dog Man series?",
       "choices": [
         "Jeff Kinney",
         "Dav Pilkey",
         "Rick Riordan",
-        "Dr. Seuss"
+        "Lincoln Peirce"
       ],
       "correct": 1
     },
     {
       "id": "dgn-002",
-      "q": "What series does Dog Man spin off from?",
+      "q": "Dog Man began as a spin-off from which other Dav Pilkey series?",
       "choices": [
         "Diary of a Wimpy Kid",
         "Captain Underpants",
         "Percy Jackson",
-        "Wings of Fire"
+        "Big Nate"
       ],
       "correct": 1
     },
     {
       "id": "dgn-003",
-      "q": "Who is Dog Man's friend/ally often?",
+      "q": "Who is Li'l Petey's best friend, a telekinetic baby frog?",
       "choices": [
-        "Robots",
-        "Villains",
-        "Chief, Li'l Petey, and others",
-        "Sharks"
+        "Zuzu",
+        "Molly",
+        "Sarah Hatoff",
+        "Nurse Lady"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dgn-004",
+      "q": "Who is Li'l Petey in the Dog Man books?",
+      "choices": [
+        "A robot built by Petey",
+        "A reporter's pet poodle",
+        "A kind kitten cloned from Petey",
+        "A telekinetic cyborg fish"
       ],
       "correct": 2
     },
     {
-      "id": "dgn-004",
-      "q": "What is Li'l Petey?",
-      "choices": [
-        "A dog",
-        "A horse",
-        "A bird",
-        "A cat kid / young cat character"
-      ],
-      "correct": 3
-    },
-    {
       "id": "dgn-005",
-      "q": "What do the books mix together?",
+      "q": "What fictional comics company presents the Dog Man books?",
       "choices": [
-        "Comics, drawings, and funny chapters",
-        "Poems",
-        "Maps",
-        "Recipes"
+        "Tree-House Comix",
+        "Planet Pilkey Press",
+        "Supa Buddies Comics",
+        "Underpants Books"
       ],
       "correct": 0
     },
     {
       "id": "dgn-006",
-      "q": "What is one of Dog Man's jobs?",
+      "q": "What is Li'l Petey's superhero name?",
       "choices": [
-        "Baking",
-        "Flying",
-        "Fighting crime and being a hero",
-        "Farming"
+        "The Bark Knight",
+        "Commander Cupcake",
+        "Cat Kid",
+        "Lightning Dude"
       ],
       "correct": 2
     },
     {
       "id": "dgn-007",
-      "q": "Who is a common villain?",
+      "q": "In the Dog Man books, what does the villain team name F.L.E.A.S. stand for?",
       "choices": [
-        "A fish",
-        "Li'l Petey",
-        "Petey the Cat (sometimes)",
-        "Chief"
+        "Furry Little Evil Animal Squad",
+        "Fuzzy Little Evil Animal Squad",
+        "Fierce League of Evil Animal Sidekicks",
+        "Fuzzy League of Everyday Animal Squads"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dgn-008",
+      "q": "How is Dog Man described on the covers of his books?",
+      "choices": [
+        "One good dog, one great cop",
+        "Every dog eventually has its day",
+        "Part dog, part man, all hero",
+        "A badge, a bone, and a best friend"
       ],
       "correct": 2
     },
     {
-      "id": "dgn-008",
-      "q": "What is the tone of Dog Man?",
-      "choices": [
-        "Scary",
-        "Romance",
-        "Textbook",
-        "Silly and good-hearted"
-      ],
-      "correct": 3
-    },
-    {
       "id": "dgn-009",
-      "q": "What is Captain Underpants known for?",
+      "q": "What is the name of the robot who is one of Dog Man's Supa Buddies?",
       "choices": [
-        "Underpants and silly heroics",
-        "Space",
-        "Cooking",
-        "Golf"
+        "80-HD",
+        "Zuzu",
+        "Crunky",
+        "Big Jim"
       ],
       "correct": 0
     },
     {
       "id": "dgn-010",
-      "q": "What format are Dog Man books?",
+      "q": "What format are the Dog Man books written in?",
       "choices": [
-        "Poetry",
-        "Atlas",
-        "Graphic novel / comic style",
-        "Diary only"
+        "A chapter book with no pictures",
+        "A book of poems and riddles",
+        "A graphic novel told in comic panels",
+        "A choose-your-own-adventure story"
       ],
       "correct": 2
     },
     {
       "id": "dgn-011",
-      "q": "What is Petey's usual role?",
+      "q": "How does Petey change over the course of the Dog Man series?",
       "choices": [
-        "Pilot",
-        "Dog cop",
-        "Cat villain/antihero",
-        "Teacher"
+        "He becomes the new police chief",
+        "He gives up villainy to raise Li'l Petey",
+        "He moves away to another country",
+        "He is revealed to be a robot all along"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "dgn-012",
-      "q": "Who is the Chief?",
+      "q": "What is the name of reporter Sarah Hatoff's pet poodle?",
       "choices": [
-        "A baker",
-        "A fish",
-        "A plant",
-        "Police chief / boss figure"
+        "Molly",
+        "Zuzu",
+        "Bub",
+        "Daryl"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "dgn-013",
       "q": "What does Dog Man look like?",
       "choices": [
-        "Dog head with a man's body",
-        "All cat",
-        "All robot",
-        "All fish"
+        "A man's head on a dog's body",
+        "A robotic dog with a metal body",
+        "A boy who transforms into a dog",
+        "A dog's head on a man's body"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "dgn-014",
-      "q": "Who writes the stories in the book world sometimes?",
+      "q": "Who is credited with creating the comics within the Dog Man stories?",
       "choices": [
-        "Adults",
-        "Dogs",
-        "Kid creators like Harold and George",
-        "Robots"
+        "The police officers of the city",
+        "George and Harold, the schoolboys",
+        "Petey and his robot assistant",
+        "The reporters at the local station"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "dgn-015",
-      "q": "What kind of jokes do the books have?",
+      "q": "Which character is described as a reformed villain and a telekinetic cyborg fish?",
       "choices": [
-        "Horror",
-        "Adult comedy",
-        "Kid-friendly puns and slapstick",
-        "True crime"
+        "Petey",
+        "Crunky",
+        "Flippy",
+        "Piggy"
       ],
       "correct": 2
     },
     {
       "id": "dgn-016",
-      "q": "What is the name of the Dog Man character who is a reporter?",
+      "q": "Who is the investigative reporter who often helps Dog Man?",
       "choices": [
         "Sarah Hatoff",
         "Zuzu",
         "Li'l Petey",
-        "Petey"
+        "Molly"
       ],
       "correct": 0
     },
     {
       "id": "dgn-017",
-      "q": "Who is Dog Man's police chief?",
+      "q": "Who is Dog Man's boss at the police station and his loyal best friend?",
       "choices": [
         "Petey",
-        "Sarah",
-        "Harold",
+        "Big Jim",
+        "Grampa",
         "Chief"
       ],
       "correct": 3
     },
     {
       "id": "dgn-018",
-      "q": "Who is the evil cat villain?",
+      "q": "Who is described in the books as \"the world's most evilest cat\"?",
       "choices": [
-        "Petey the Cat",
+        "Grampa",
+        "Piggy",
         "Flippy",
-        "Li'l Petey",
-        "Zuzu"
+        "Petey"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "dgn-019",
-      "q": "What is Petey's good clone / son name?",
+      "q": "What is the name of Petey's good-hearted clone?",
       "choices": [
         "Petey Jr.",
         "Li'l Petey",
@@ -213,47 +213,47 @@
     },
     {
       "id": "dgn-020",
-      "q": "What is the name of the first book in the Dog Man series?",
+      "q": "Which of these Dog Man books was published first?",
       "choices": [
         "Dog Man",
-        "Dog Man: Unleashed",
-        "Dog Man: A Tale of Two Kitties",
-        "Dog Man: Lord of the Fleas"
+        "Unleashed",
+        "A Tale of Two Kitties",
+        "Lord of the Fleas"
       ],
       "correct": 0
     },
     {
       "id": "dgn-021",
-      "q": "What is Dog Man's favorite thing?",
+      "q": "How was Dog Man created in the series' origin story?",
       "choices": [
-        "Homework",
-        "Cars",
-        "Cats",
-        "Bones and being a good cop"
+        "A boy wished on a shooting star to become a hero",
+        "A scientist built a robot dog to patrol the city",
+        "A cop and his dog were hurt in an explosion and joined together",
+        "A cat cast a spell that merged two animals"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "dgn-022",
-      "q": "What other series did Dav Pilkey create?",
+      "q": "What superhero team do Dog Man, Li'l Petey, and 80-HD form?",
       "choices": [
-        "Dog Man only",
-        "Captain Underpants",
-        "Diary of a Wimpy Kid",
-        "Big Nate"
+        "The Friendly Friends",
+        "The Supa Buddies",
+        "The F.L.E.A.S.",
+        "The Bark Knights"
       ],
       "correct": 1
     },
     {
       "id": "dgn-023",
-      "q": "What is the name of the series author's other hero in underwear?",
+      "q": "What name does Dog Man use when he dresses up as a superhero?",
       "choices": [
-        "Captain Underpants",
-        "Diary Kid",
-        "Big Nate",
-        "Dog Boy"
+        "Commander Cupcake",
+        "Cat Kid",
+        "Lightning Dude",
+        "The Bark Knight"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "dgn-024",
@@ -268,14 +268,14 @@
     },
     {
       "id": "dgn-025",
-      "q": "What is Dog Man's job?",
+      "q": "Who is Petey's cellmate, a gentle giant who becomes a hero?",
       "choices": [
-        "Police officer",
-        "Firefighter",
-        "Doctor",
-        "Teacher"
+        "Piggy",
+        "Big Jim",
+        "Grampa",
+        "Daryl"
       ],
-      "correct": 0
+      "correct": 1
     }
   ]
 }

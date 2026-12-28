@@ -73,9 +73,9 @@
       "q": "What is the name of Percy's sword that turns into a pen?",
       "choices": [
         "Backbiter",
-        "Stygian Iron",
-        "Riptide (Anaklusmos)",
-        "The Sword of Hades"
+        "Stygian iron",
+        "Riptide",
+        "Kronos's scythe"
       ],
       "correct": 2
     },
@@ -117,7 +117,7 @@
       "q": "What is Percy's mom's name?",
       "choices": [
         "Maria di Angelo",
-        "Annabeth Chase",
+        "May Castellan",
         "Sally Jackson",
         "Hera"
       ],
@@ -158,10 +158,10 @@
     },
     {
       "id": "pjo-015",
-      "q": "What element does Percy often control?",
+      "q": "What element does Percy most often control?",
       "choices": [
         "Fire",
-        "Wind only",
+        "Air",
         "Water",
         "Earth"
       ],
@@ -169,12 +169,12 @@
     },
     {
       "id": "pjo-016",
-      "q": "What do campers wear as shirts?",
+      "q": "What color are the T-shirts worn at Camp Half-Blood?",
       "choices": [
-        "Green cloaks",
-        "Blue hoodies",
-        "Red capes",
-        "Camp Half-Blood orange T-shirts"
+        "Blue",
+        "Green",
+        "Purple",
+        "Orange"
       ],
       "correct": 3
     },
@@ -215,10 +215,10 @@
       "id": "pjo-020",
       "q": "What is a demigod?",
       "choices": [
-        "A satyr",
-        "A full god",
-        "A mortal only",
-        "A half-human, half-god"
+        "A mortal who becomes a god",
+        "A god living as a human",
+        "A spirit of nature",
+        "The child of a god and a mortal"
       ],
       "correct": 3
     },
@@ -235,10 +235,10 @@
     },
     {
       "id": "pjo-022",
-      "q": "What book series follows with Roman heroes?",
+      "q": "Which series focuses on Roman demigods?",
       "choices": [
         "The Kane Chronicles",
-        "The Heroes of Olympus series",
+        "The Heroes of Olympus",
         "Magnus Chase and the Gods of Asgard",
         "The Trials of Apollo"
       ],
@@ -246,7 +246,7 @@
     },
     {
       "id": "pjo-023",
-      "q": "What is the Roman camp in later books called?",
+      "q": "What is the Roman camp in the later books called?",
       "choices": [
         "Camp Roma",
         "Camp Mars",
@@ -290,7 +290,7 @@
     },
     {
       "id": "pjo-027",
-      "q": "What is the name of the titan who is a major villain?",
+      "q": "Which titan leads the uprising against the gods?",
       "choices": [
         "Atlas",
         "Hyperion",
@@ -312,11 +312,11 @@
     },
     {
       "id": "pjo-029",
-      "q": "What river must souls cross in the Underworld?",
+      "q": "What river do souls cross to enter the Underworld in the series?",
       "choices": [
         "The River Styx",
         "The River Lethe",
-        "The Mississippi",
+        "The River Acheron",
         "The River Oceanus"
       ],
       "correct": 0
@@ -334,7 +334,7 @@
     },
     {
       "id": "pjo-031",
-      "q": "What is Annabeth's mother?",
+      "q": "Who is Annabeth's godly mother?",
       "choices": [
         "Aphrodite",
         "Artemis",
@@ -349,60 +349,60 @@
       "choices": [
         "Overstreet",
         "Greenwood",
-        "Satyr",
+        "Chase",
         "Underwood"
       ],
       "correct": 3
     },
     {
       "id": "pjo-033",
-      "q": "Who is the camp director who is a god in disguise?",
+      "q": "Which god directs Camp Half-Blood and is known as Mr. D?",
       "choices": [
+        "Dionysus",
         "Zeus",
-        "Dionysus (Mr. D)",
         "Ares",
         "Apollo"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "pjo-034",
-      "q": "What is Percy's fatal flaw often discussed?",
+      "q": "What is Percy's fatal flaw?",
       "choices": [
-        "Personal loyalty to friends",
-        "Wanting too much power",
+        "Desire for power",
+        "Loyalty to friends",
         "Fear of the gods",
-        "Desire for gold"
+        "Greed for gold"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "pjo-035",
       "q": "What is the final book in the original Percy Jackson & The Olympians series?",
       "choices": [
-        "The Last Olympian",
         "The Battle of the Labyrinth",
         "The Titan's Curse",
+        "The Last Olympian",
         "The Sea of Monsters"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "pjo-036",
-      "q": "What metal are Greek demigod weapons often made from?",
+      "q": "What metal are Greek demigod weapons usually made from?",
       "choices": [
-        "Celestial bronze",
-        "Iron",
-        "Steel",
-        "Gold"
+        "Stygian iron",
+        "Imperial gold",
+        "Enchanted steel",
+        "Celestial bronze"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "pjo-037",
       "q": "What is a drakon?",
       "choices": [
-        "A huge serpent-like monster",
+        "A serpent-like monster",
         "A winged horse",
         "A three-headed dog",
         "A fire-breathing bull"
@@ -413,34 +413,34 @@
       "id": "pjo-038",
       "q": "Who is Luke Castellan's father?",
       "choices": [
-        "Hermes",
         "Ares",
+        "Hermes",
         "Apollo",
         "Hephaestus"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "pjo-039",
-      "q": "Which Greek god is the god of war?",
+      "q": "Which Olympian is the god of war who fights Percy in the first book?",
       "choices": [
-        "Ares",
         "Apollo",
         "Hermes",
+        "Ares",
         "Hephaestus"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "pjo-040",
       "q": "What Rick Riordan series is about Egyptian gods?",
       "choices": [
-        "The Kane Chronicles",
         "Magnus Chase and the Gods of Asgard",
         "The Heroes of Olympus",
-        "The Trials of Apollo"
+        "The Trials of Apollo",
+        "The Kane Chronicles"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "pjo-041",
@@ -457,34 +457,34 @@
       "id": "pjo-042",
       "q": "What missing god is Grover searching for?",
       "choices": [
-        "Pan",
         "Zeus",
+        "Pan",
         "Apollo",
         "Dionysus"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "pjo-043",
       "q": "Who becomes the Oracle at Camp Half-Blood?",
       "choices": [
-        "Rachel Elizabeth Dare",
         "Annabeth Chase",
         "Thalia Grace",
+        "Rachel Dare",
         "Bianca di Angelo"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "pjo-044",
-      "q": "What is the name of Luke's sword that can harm gods and mortals?",
+      "q": "What is the name of Luke's sword that can harm both mortals and gods?",
       "choices": [
-        "Backbiter",
         "Riptide",
-        "Stygian Iron",
-        "The Master Bolt"
+        "Stygian iron",
+        "Kronos's scythe",
+        "Backbiter"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "pjo-045",
@@ -501,34 +501,34 @@
       "id": "pjo-046",
       "q": "Who is the daughter of Hades who joins a quest?",
       "choices": [
-        "Bianca di Angelo",
         "Thalia Grace",
+        "Bianca di Angelo",
         "Rachel Dare",
         "Calypso"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "pjo-047",
       "q": "What protects Camp Half-Blood's borders in the form of a tree?",
       "choices": [
-        "Thalia's pine tree",
-        "Zeus's oak",
+        "Zeus's oak tree",
         "Athena's olive tree",
-        "The Golden Fleece tree"
+        "Thalia's pine tree",
+        "A sacred laurel"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "pjo-048",
       "q": "Which god is the god of the forge?",
       "choices": [
-        "Hephaestus",
         "Ares",
         "Hermes",
-        "Apollo"
+        "Apollo",
+        "Hephaestus"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "pjo-049",
@@ -545,12 +545,12 @@
       "id": "pjo-050",
       "q": "What three-headed monster guards the Underworld?",
       "choices": [
-        "Cerberus",
         "Chimera",
+        "Cerberus",
         "Minotaur",
         "Medusa"
       ],
-      "correct": 0
+      "correct": 1
     }
   ]
 }

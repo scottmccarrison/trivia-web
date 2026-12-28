@@ -4,232 +4,232 @@
   "questions": [
     {
       "id": "env-001",
-      "q": "What gas is the primary contributor to human-caused greenhouse warming?",
+      "q": "Which gas is the largest human-made contributor to the greenhouse effect?",
       "choices": [
-        "Helium",
-        "Nitrogen",
         "Carbon dioxide",
-        "Oxygen"
+        "Methane",
+        "Nitrous oxide",
+        "Water vapour"
       ],
       "correct": 0
     },
     {
       "id": "env-002",
-      "q": "What layer of the atmosphere protects Earth from ultraviolet radiation?",
+      "q": "Which part of the atmosphere absorbs most of the Sun's ultraviolet radiation?",
       "choices": [
-        "Mesosphere",
-        "Ionosphere",
-        "Troposphere",
-        "Ozone layer"
+        "The troposphere",
+        "The ozone layer",
+        "The ionosphere",
+        "The mesosphere"
       ],
       "correct": 1
     },
     {
       "id": "env-003",
-      "q": "What term describes the variety of life on Earth?",
+      "q": "What term describes the variety of species living in a habitat?",
       "choices": [
-        "Biome",
+        "A biome",
+        "An ecosystem",
         "Biodiversity",
-        "Ecology",
-        "Biosphere"
+        "A food web"
       ],
       "correct": 2
     },
     {
       "id": "env-004",
-      "q": "What process do plants use to convert sunlight into chemical energy?",
+      "q": "What process do plants use to turn sunlight into chemical energy?",
       "choices": [
         "Respiration",
-        "Photosynthesis",
         "Fermentation",
-        "Combustion"
+        "Germination",
+        "Photosynthesis"
       ],
       "correct": 3
     },
     {
       "id": "env-005",
-      "q": "What renewable energy source uses wind turbines?",
+      "q": "Which of these energy sources is renewable?",
       "choices": [
         "Wind power",
-        "Nuclear fission",
+        "Coal",
         "Natural gas",
-        "Coal"
+        "Uranium"
       ],
       "correct": 0
     },
     {
       "id": "env-006",
-      "q": "What practice reduces waste by processing used materials?",
+      "q": "What is processing used materials into new products called?",
       "choices": [
-        "Composting only",
         "Landfilling",
+        "Recycling",
         "Incineration",
-        "Recycling"
+        "Composting"
       ],
       "correct": 1
     },
     {
       "id": "env-007",
-      "q": "What 2015 international agreement aims to limit global warming?",
+      "q": "Which 2015 agreement committed countries to limiting global warming?",
       "choices": [
-        "Geneva Convention",
-        "Montreal Protocol",
-        "Paris Agreement",
-        "Kyoto Protocol"
+        "The Kyoto Protocol",
+        "The Montreal Protocol",
+        "The Paris Agreement",
+        "The Geneva Convention"
       ],
       "correct": 2
     },
     {
       "id": "env-008",
-      "q": "What phenomenon involves long-term shifts in temperature and weather patterns?",
+      "q": "What term describes a long-term shift in temperatures and weather patterns?",
       "choices": [
-        "Seasonal cycle",
-        "Climate change",
-        "Weather variation",
-        "El Nino"
+        "The seasonal cycle",
+        "El Niño",
+        "The water cycle",
+        "Climate change"
       ],
       "correct": 3
     },
     {
       "id": "env-009",
-      "q": "What is the largest rainforest on Earth?",
+      "q": "Which is the largest tropical rainforest on Earth?",
       "choices": [
-        "Amazon Rainforest",
-        "Daintree",
-        "Congo Rainforest",
-        "Taiga"
+        "The Amazon",
+        "The Congo Basin",
+        "The Daintree",
+        "The Sundarbans"
       ],
       "correct": 0
     },
     {
       "id": "env-010",
-      "q": "What species are at risk of disappearing forever?",
+      "q": "What term describes a species at serious risk of extinction?",
       "choices": [
-        "Keystone species",
-        "Invasive species",
-        "Domesticated species",
-        "Endangered species"
+        "Endemic",
+        "Endangered",
+        "Invasive",
+        "Keystone"
       ],
       "correct": 1
     },
     {
       "id": "env-011",
-      "q": "What human activity is a major source of greenhouse gas emissions?",
+      "q": "Which human activity adds the most carbon dioxide to the atmosphere?",
       "choices": [
-        "Wind power",
-        "Solar power",
-        "Burning fossil fuels",
-        "Reforestation"
+        "Flooding fields for rice paddies",
+        "Raising cattle for beef",
+        "Burning coal, oil and gas",
+        "Burying food waste in landfills"
       ],
       "correct": 2
     },
     {
       "id": "env-012",
-      "q": "What international treaty protected the ozone layer by phasing out CFCs?",
+      "q": "Which 1987 treaty phased out CFCs to protect the ozone layer?",
       "choices": [
-        "Paris Agreement",
-        "Montreal Protocol",
-        "Kyoto Protocol",
-        "Basel Convention"
+        "The Kyoto Protocol",
+        "The Basel Convention",
+        "The Ramsar Convention",
+        "The Montreal Protocol"
       ],
       "correct": 3
     },
     {
       "id": "env-013",
-      "q": "What term describes a species introduced outside its native range?",
+      "q": "What is a non-native species that spreads rapidly and harms its new habitat called?",
       "choices": [
-        "Invasive species",
-        "Keystone species",
-        "Endangered species",
-        "Endemic species"
+        "An invasive species",
+        "An endemic species",
+        "A keystone species",
+        "A migratory species"
       ],
       "correct": 0
     },
     {
       "id": "env-014",
-      "q": "What natural process returns carbon to the atmosphere from organisms?",
+      "q": "Which natural process releases carbon dioxide from living organisms?",
       "choices": [
-        "Transpiration",
         "Photosynthesis",
-        "Nitrogen fixation",
-        "Respiration"
+        "Respiration",
+        "Transpiration",
+        "Nitrogen fixation"
       ],
       "correct": 1
     },
     {
       "id": "env-015",
-      "q": "What is the practice of growing trees to absorb carbon called?",
+      "q": "What is replanting trees on land where forest was cleared called?",
       "choices": [
-        "Urbanization",
-        "Desertification",
+        "Afforestation",
+        "Deforestation",
         "Reforestation",
-        "Monoculture"
+        "Desertification"
       ],
       "correct": 2
     },
     {
       "id": "env-016",
-      "q": "What gas is a major greenhouse gas from burning fossil fuels?",
+      "q": "Which gas released by cattle and flooded rice fields is a potent greenhouse gas?",
       "choices": [
-        "Helium",
         "Carbon dioxide",
-        "Oxygen",
-        "Nitrogen"
+        "Ozone",
+        "Ammonia",
+        "Methane"
       ],
       "correct": 3
     },
     {
       "id": "env-017",
-      "q": "What is recycling?",
+      "q": "Which of these items takes the longest to break down in a landfill?",
       "choices": [
-        "Reprocessing materials into new products",
-        "Throwing trash away",
-        "Burning garbage",
-        "Burying trash"
+        "A glass bottle",
+        "A cotton T-shirt",
+        "A newspaper",
+        "A banana peel"
       ],
       "correct": 0
     },
     {
       "id": "env-018",
-      "q": "What is deforestation?",
+      "q": "What is the large-scale clearing of forests called?",
       "choices": [
-        "Planting trees",
-        "Saving animals",
-        "Cleaning rivers",
-        "Clearing forests"
+        "Afforestation",
+        "Deforestation",
+        "Urbanization",
+        "Crop rotation"
       ],
       "correct": 1
     },
     {
       "id": "env-019",
-      "q": "What is renewable energy?",
+      "q": "Which energy source harnesses heat from inside the Earth?",
       "choices": [
-        "Oil",
-        "Natural gas",
-        "Energy from sources that replenish (sun, wind, water)",
-        "Coal"
+        "Tidal",
+        "Hydroelectric",
+        "Geothermal",
+        "Biomass"
       ],
       "correct": 2
     },
     {
       "id": "env-020",
-      "q": "What layer of the atmosphere protects from UV rays?",
+      "q": "In which layer of the atmosphere does most weather occur?",
       "choices": [
-        "The core",
-        "The ozone layer",
-        "The crust",
-        "The mantle"
+        "The stratosphere",
+        "The mesosphere",
+        "The thermosphere",
+        "The troposphere"
       ],
       "correct": 3
     },
     {
       "id": "env-021",
-      "q": "What is climate change?",
+      "q": "What does a carbon footprint measure?",
       "choices": [
-        "Long-term shifts in global temperatures and weather",
-        "Daily weather only",
-        "A type of cloud",
-        "An earthquake"
+        "Greenhouse gases emitted by an activity",
+        "Carbon stored in a forest",
+        "Soot particles in the air",
+        "Topsoil lost from a field"
       ],
       "correct": 0
     },
@@ -237,43 +237,43 @@
       "id": "env-022",
       "q": "What is composting?",
       "choices": [
-        "Plastic recycling",
-        "Burning leaves",
-        "Driving electric",
-        "Turning organic waste into soil"
+        "Burning garden waste in the open",
+        "Turning organic scraps into a soil improver",
+        "Burying household rubbish in a landfill",
+        "Filtering chemicals out of water"
       ],
       "correct": 1
     },
     {
       "id": "env-023",
-      "q": "What is biodiversity?",
+      "q": "What term describes fertile land turning increasingly arid and desert-like?",
       "choices": [
-        "A climate zone",
-        "A food chain",
-        "The variety of life in an area",
-        "A type of pollution"
+        "Salinization",
+        "Soil erosion",
+        "Desertification",
+        "Leaching of nutrients"
       ],
       "correct": 2
     },
     {
       "id": "env-024",
-      "q": "What is a carbon footprint?",
+      "q": "What is growing the same crop on the same field year after year called?",
       "choices": [
-        "A fossil",
-        "The greenhouse gases caused by an activity",
-        "A shoe print",
-        "A type of tree"
+        "Crop rotation",
+        "Agroforestry",
+        "Polyculture",
+        "Monoculture"
       ],
       "correct": 3
     },
     {
       "id": "env-025",
-      "q": "What ocean problem is caused by plastic waste?",
+      "q": "What is the name of the huge zone of floating plastic debris in the North Pacific?",
       "choices": [
-        "Marine pollution / harm to sea life",
-        "Cleaner water",
-        "More fish",
-        "Less salt"
+        "The Great Pacific Garbage Patch",
+        "The Sargasso Sea",
+        "The Mariana Trench",
+        "The Coral Triangle"
       ],
       "correct": 0
     }

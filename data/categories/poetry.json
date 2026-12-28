@@ -4,88 +4,88 @@
   "questions": [
     {
       "id": "pot-001",
-      "q": "What is a haiku?",
+      "q": "Which poetic form traditionally has three lines of 5, 7, and 5 syllables?",
       "choices": [
-        "A short form often in 5-7-5 syllables about nature or moments",
-        "A 14-line love poem",
-        "A Greek epic",
-        "A free verse novel"
+        "Haiku",
+        "Tanka",
+        "Villanelle",
+        "Limerick"
       ],
       "correct": 0
     },
     {
       "id": "pot-002",
-      "q": "How many lines are in a traditional Shakespearean sonnet?",
+      "q": "How many lines are in a traditional sonnet?",
       "choices": [
+        "10",
         "12",
         "14",
-        "8",
-        "20"
+        "16"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "pot-003",
       "q": "What is alliteration?",
       "choices": [
-        "End rhyme only",
-        "A type of meter",
+        "Repetition of vowel sounds within words",
         "Repetition of initial consonant sounds",
-        "A stanza break"
+        "Rhyme occurring only at the ends of lines",
+        "A line repeated at intervals in a poem"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pot-004",
+      "q": "Who wrote the narrative poem \"The Raven\"?",
+      "choices": [
+        "Henry Wadsworth Longfellow",
+        "Walt Whitman",
+        "Edgar Allan Poe",
+        "William Cullen Bryant"
       ],
       "correct": 2
     },
     {
-      "id": "pot-004",
-      "q": "Which poet wrote \"The Raven\"?",
-      "choices": [
-        "Emily Dickinson",
-        "Walt Whitman",
-        "Robert Frost",
-        "Edgar Allan Poe"
-      ],
-      "correct": 3
-    },
-    {
       "id": "pot-005",
-      "q": "What is a stanza?",
+      "q": "What is a stanza in a poem?",
       "choices": [
-        "A grouped set of lines in a poem",
-        "A rhyme dictionary",
-        "A type of meter only",
-        "A poet’s pen name"
+        "A grouped set of lines, usually following a pattern",
+        "The pattern of stressed and unstressed syllables",
+        "A note explaining the poem's background",
+        "A line repeated at the end of each verse"
       ],
       "correct": 0
     },
     {
       "id": "pot-006",
-      "q": "Who wrote Leaves of Grass?",
+      "q": "Who first published the poetry collection \"Leaves of Grass\" in 1855?",
       "choices": [
         "Emily Dickinson",
-        "Walt Whitman",
-        "Langston Hughes",
-        "Pablo Neruda"
+        "John Greenleaf Whittier",
+        "Henry Wadsworth Longfellow",
+        "Walt Whitman"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "pot-007",
       "q": "What is iambic pentameter?",
       "choices": [
-        "A free verse style",
-        "A type of rhyme scheme",
-        "A meter with five iambs (unstressed-stressed) per line",
-        "A Japanese form"
+        "Lines built from five unstressed-stressed feet",
+        "Lines built from six stressed syllables",
+        "Lines built from four stressed-unstressed feet",
+        "Lines following a fixed rhyme scheme"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "pot-008",
-      "q": "Which poet wrote \"Hope is the thing with feathers\"?",
+      "q": "Which poet wrote the poem \"'Hope' is the thing with feathers\"?",
       "choices": [
-        "Sylvia Plath",
-        "Gwendolyn Brooks",
-        "Maya Angelou",
+        "Christina Rossetti",
+        "Emily Bronte",
+        "Elizabeth Barrett Browning",
         "Emily Dickinson"
       ],
       "correct": 3
@@ -94,76 +94,76 @@
       "id": "pot-009",
       "q": "What is a metaphor?",
       "choices": [
-        "A direct comparison without like or as",
-        "A question form",
-        "A spelling pattern",
-        "A line break"
+        "A comparison using \"like\" or \"as\"",
+        "A comparison stating one thing is another",
+        "A deliberate exaggeration for effect",
+        "A word formed to imitate a sound"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "pot-010",
-      "q": "Who wrote The Divine Comedy?",
+      "q": "Who wrote the epic poem \"The Divine Comedy\"?",
       "choices": [
         "Geoffrey Chaucer",
+        "Giovanni Boccaccio",
         "Dante Alighieri",
-        "Virgil",
-        "Homer"
+        "Francesco Petrarch"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "pot-011",
       "q": "What is free verse?",
       "choices": [
-        "A strict sonnet",
-        "A limerick only",
-        "Poetry without regular meter or rhyme",
-        "An epic catalog"
+        "Poetry written without regular meter or rhyme",
+        "Poetry written in strict iambic pentameter",
+        "Poetry written in a fixed number of stanzas",
+        "Poetry written entirely in rhyming couplets"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "pot-012",
-      "q": "Which form is a Japanese linked-verse tradition?",
+      "q": "Which Japanese form is a long poem written by several poets alternating stanzas?",
       "choices": [
-        "Sonnet",
-        "Villanelle",
-        "Ode only",
-        "Renga / haikai"
+        "Haiku",
+        "Renga",
+        "Tanka",
+        "Haibun"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "pot-013",
-      "q": "What is an oxymoron in poetry?",
+      "q": "Which poetic form uses interlocking three-line stanzas rhyming ABA BCB CDC?",
       "choices": [
-        "A phrase combining contradictory terms",
-        "A long epic catalog",
-        "A rhyme couplet",
-        "A line count"
+        "Villanelle",
+        "Sestina",
+        "Rondeau",
+        "Terza rima"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "pot-014",
       "q": "What is end rhyme?",
       "choices": [
-        "Internal spelling only",
-        "Rhyme at the ends of lines",
-        "Alliteration only",
-        "Meter only"
+        "Rhyme that occurs within a single line",
+        "Rhyme that occurs at the ends of lines",
+        "Repeated consonant sounds at the start of words",
+        "A pause falling in the middle of a line"
       ],
       "correct": 1
     },
     {
       "id": "pot-015",
-      "q": "Which poet is famous for Harlem Renaissance verse such as \"The Weary Blues\"?",
+      "q": "Which poet wrote the 1926 collection \"The Weary Blues\"?",
       "choices": [
-        "Claude McKay",
         "Countee Cullen",
+        "Claude McKay",
         "Langston Hughes",
-        "Gwendolyn Brooks"
+        "James Weldon Johnson"
       ],
       "correct": 2
     },
@@ -171,21 +171,21 @@
       "id": "pot-016",
       "q": "What is a couplet?",
       "choices": [
-        "A single line",
-        "Ten stanzas",
-        "A free verse block",
+        "A single line standing on its own",
+        "A three-line stanza",
+        "A four-line stanza",
         "Two successive rhyming lines"
       ],
       "correct": 3
     },
     {
       "id": "pot-017",
-      "q": "Who wrote the Odyssey as an epic poem?",
+      "q": "Who is traditionally named as the author of the epic poem \"The Odyssey\"?",
       "choices": [
         "Homer",
-        "Sophocles",
-        "Euripides",
-        "Aristophanes"
+        "Hesiod",
+        "Virgil",
+        "Sophocles"
       ],
       "correct": 0
     },
@@ -193,89 +193,89 @@
       "id": "pot-018",
       "q": "What is personification?",
       "choices": [
-        "A type of rhyme",
-        "Giving human traits to nonhuman things",
-        "A line count",
-        "A poetic foot"
+        "Exaggerating something for effect",
+        "Giving human qualities to nonhuman things",
+        "Comparing two things using \"like\" or \"as\"",
+        "Repeating a sound pattern across a line"
       ],
       "correct": 1
     },
     {
       "id": "pot-019",
-      "q": "Which poet wrote \"Do not go gentle into that good night\"?",
+      "q": "Who wrote the poem \"Do not go gentle into that good night\"?",
       "choices": [
+        "W. H. Auden",
         "Philip Larkin",
-        "Seamus Heaney",
-        "Dylan Thomas",
-        "W. H. Auden"
+        "Ted Hughes",
+        "Dylan Thomas"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "pot-020",
-      "q": "What is a refrain?",
+      "q": "What is a refrain in a poem?",
       "choices": [
-        "A margin note",
-        "A type of paper",
-        "A pen nib",
-        "A repeated line or phrase in a poem or song"
+        "A line or stanza repeated at intervals",
+        "The closing couplet of a sonnet",
+        "A footnote explaining an obscure word",
+        "A blank space between two stanzas"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "pot-021",
       "q": "What is a sestina?",
       "choices": [
-        "A form with six end-words repeated in a set pattern",
-        "A three-line stanza form",
-        "A Greek chorus",
-        "A rhyme dictionary"
+        "A fifteen-line poem in unrhymed iambic pentameter",
+        "A poem repeating six end-words in a set order",
+        "A five-line poem with an AABBA rhyme scheme",
+        "A three-line poem of 5, 7, and 5 syllables"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "pot-022",
-      "q": "Who wrote \"Still I Rise\"?",
+      "q": "Who wrote the poem \"Still I Rise\"?",
       "choices": [
-        "Rita Dove",
-        "Maya Angelou",
         "Nikki Giovanni",
-        "Audre Lorde"
+        "Audre Lorde",
+        "Maya Angelou",
+        "Gwendolyn Brooks"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "pot-023",
       "q": "What is anaphora?",
       "choices": [
-        "End rhyme only",
-        "A meter foot",
-        "Repetition of a word or phrase at the start of successive clauses",
-        "A title pattern"
+        "Repeating a word or phrase at the end of successive lines",
+        "Placing two apparently contradictory terms side by side",
+        "Addressing an absent person or abstract idea directly",
+        "Repeating a word or phrase at the start of successive lines"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "pot-024",
-      "q": "Which poetic device compares using \"like\" or \"as\"?",
+      "q": "Which poetic device compares two things using \"like\" or \"as\"?",
       "choices": [
+        "Simile",
         "Metaphor",
-        "Onomatopoeia",
-        "Hyperbole only",
-        "Simile"
+        "Synecdoche",
+        "Metonymy"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "pot-025",
       "q": "What is onomatopoeia?",
       "choices": [
-        "A word that imitates a sound",
-        "A rhyme scheme",
-        "A line length",
-        "A stanza name"
+        "A word carrying two opposite meanings",
+        "A line that breaks off before its end",
+        "A stanza consisting of four lines",
+        "A word that imitates the sound it names"
       ],
-      "correct": 0
+      "correct": 3
     }
   ]
 }

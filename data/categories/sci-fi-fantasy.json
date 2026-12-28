@@ -4,29 +4,29 @@
   "questions": [
     {
       "id": "sff-001",
-      "q": "What is the name of the robot in the 1951 science fiction film classic 'The Day the Earth Stood Still'?",
+      "q": "What is the name of the robot in the 1951 science fiction film classic \"The Day the Earth Stood Still\"?",
       "choices": [
         "Robby",
         "Colossus",
         "Box",
         "Gort"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "sff-002",
-      "q": "Which movie released in 2016 features Superman and Batman fighting?",
+      "q": "Which 2016 film features Batman fighting Superman?",
       "choices": [
         "Batman v Superman: Superapocalypse",
         "Batman v Superman: Black of Knight",
-        "Batman v Superman: Knightfall",
-        "Batman v Superman: Dawn of Justice"
+        "Batman v Superman: Dawn of Justice",
+        "Batman v Superman: Knightfall"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "sff-003",
-      "q": "Peter Jackson's film series \"The Lord of the Rings\" was shot entirely in which country?",
+      "q": "Peter Jackson's \"The Lord of the Rings\" films were shot entirely in which country?",
       "choices": [
         "Canada",
         "Iceland",
@@ -37,18 +37,18 @@
     },
     {
       "id": "sff-004",
-      "q": "Who voiced the character Draco in the 1996 movie 'DragonHeart'?",
+      "q": "Who provided the voice of the dragon Draco in the 1996 film \"DragonHeart\"?",
       "choices": [
         "Brian Thompson",
         "Sean Connery",
         "Dennis Quaid",
         "Pete Postlethwaite"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "sff-005",
-      "q": "In the 1984 movie \"The Terminator\", what model number is the Terminator portrayed by Arnold Schwarzenegger?",
+      "q": "In the 1984 film \"The Terminator\", what model is the cyborg played by Arnold Schwarzenegger?",
       "choices": [
         "T-800",
         "I-950",
@@ -59,18 +59,18 @@
     },
     {
       "id": "sff-006",
-      "q": "In \"Star Trek: Voyager\", which episode did Voyager establish real-time communication with Starfleet Headquarters?",
+      "q": "In \"Star Trek: Voyager\", which episode establishes real-time communication between the ship and Starfleet Command?",
       "choices": [
-        "Message In A Bottle",
-        "Someone To Watch Over Me",
+        "Message in a Bottle",
+        "Someone to Watch Over Me",
         "Counterpoint",
         "Pathfinder"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "sff-007",
-      "q": "What is the name of the planet that the Doctor from television series \"Doctor Who\" comes from?",
+      "q": "What is the name of the planet the Doctor in \"Doctor Who\" comes from?",
       "choices": [
         "Skaro",
         "Mondas",
@@ -81,62 +81,62 @@
     },
     {
       "id": "sff-008",
-      "q": "Which actor provided the voice for the main character's father in Fallout 3?",
+      "q": "Which actor provided the voice of the main character's father in the video game Fallout 3?",
       "choices": [
         "Robbie Coltrane",
         "Liam Neeson",
         "Kiefer Sutherland",
         "Brendan Gleeson"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "sff-009",
-      "q": "In Fallout: New Vegas, upon starting each one of the four campaign DLCs, which one of them does not have a warning screen/recommended level?",
+      "q": "In the Fallout video game series, what are the underground shelters where survivors live called?",
       "choices": [
-        "Honest Hearts",
-        "Old World Blues",
-        "Lonesome Road",
-        "Dead Money"
+        "Arks",
+        "Vaults",
+        "Enclaves",
+        "Bunkers"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "sff-010",
-      "q": "In the movie \"V for Vendetta,\" what is the date that masked vigilante \"V\" urges people to remember?",
+      "q": "In the film \"V for Vendetta\", what date does the masked vigilante V urge the public to remember?",
       "choices": [
         "November 6th",
         "November 4th",
         "September 5th",
         "November 5th"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "sff-011",
-      "q": "What was the first monster to appear alongside Godzilla?",
+      "q": "Which monster was the first to fight Godzilla on screen, in 1955's \"Godzilla Raids Again\"?",
       "choices": [
         "Mothra",
-        "King Ghidora",
+        "King Ghidorah",
         "Anguirus",
-        "King Kong"
+        "Rodan"
       ],
       "correct": 2
     },
     {
       "id": "sff-012",
-      "q": "In Big Hero 6, what were Baymax's motions modeled after?",
+      "q": "Which animal's waddle did Disney animators use as the model for Baymax's walk in \"Big Hero 6\"?",
       "choices": [
         "Baby bears",
         "Baby penguins",
         "Baby monkeys",
         "Baby ostriches"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "sff-013",
-      "q": "Who directed \"E.T. the Extra-Terrestrial\" (1982)?",
+      "q": "Who directed \"E.T. the Extra-Terrestrial\"?",
       "choices": [
         "Steven Spielberg",
         "Stanley Kubrick",
@@ -147,62 +147,62 @@
     },
     {
       "id": "sff-014",
-      "q": "Darth Vader's famous reveal to Luke is iconic. But which of these is the right one?",
+      "q": "What is Darth Vader's actual line revealing his relationship to Luke in \"The Empire Strikes Back\"?",
       "choices": [
         "\"Luke, I am your father.\"",
         "\"You're wrong. I am your father.\"",
         "\"The truth is that I am your father.\"",
         "\"No. I am your father.\""
       ],
-      "correct": 1
-    },
-    {
-      "id": "sff-015",
-      "q": "In Big Hero 6, what fictional city is the Big Hero 6 from?",
-      "choices": [
-        "Tokysisco",
-        "Sankyo",
-        "San Fransokyo",
-        "San Tokyo"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "sff-016",
-      "q": "What is the name of the Artificial Intelligence system in the 1983 film, \"WarGames\"?",
-      "choices": [
-        "West Campus Analog Computer",
-        "War Operation Plan Response",
-        "Self Evolving Thought Helix",
-        "Master Control Program"
-      ],
       "correct": 3
     },
     {
-      "id": "sff-017",
-      "q": "In the \"Jurassic Park\" universe, when did \"Jurassic Park: San Diego\" begin construction?",
+      "id": "sff-015",
+      "q": "In \"Big Hero 6\", what is the name of the fictional city where the story is set?",
       "choices": [
-        "1985",
-        "1988",
-        "1986",
-        "1993"
+        "San Tokyisco",
+        "San Fransokyo",
+        "San Tokyo",
+        "Tokyo Bay City"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "sff-016",
+      "q": "In the 1983 film \"WarGames\", what does the supercomputer's name WOPR stand for?",
+      "choices": [
+        "Worldwide Orbital Protection Radar",
+        "War Operation Plan Response",
+        "Weapons Operations Planning Roster",
+        "Warfare Operations Program Resource"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "sff-017",
+      "q": "In \"Jurassic Park\", on which island is the theme park located?",
+      "choices": [
+        "Isla Nublar",
+        "Isla Sorna",
+        "Isla Muerta",
+        "Isla Verde"
       ],
       "correct": 0
     },
     {
       "id": "sff-018",
-      "q": "In the film \"Interstellar\", how long did they spend on Miller's planet?",
+      "q": "In \"Interstellar\", roughly how much time passes for the crew aboard the Endurance while Cooper and Brand are on Miller's planet?",
       "choices": [
-        "15 years, 2 months, and 15 days",
-        "10 months and 6 days",
-        "26 years, 4 months, and 10 days",
-        "23 years, 4 months, and 8 days"
+        "About 3 years",
+        "About 7 years",
+        "About 23 years",
+        "About 51 years"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "sff-019",
-      "q": "In the movie \"Blade Runner\", what is the term used for human-like androids ?",
+      "q": "In the film \"Blade Runner\", what is the term used for human-like androids?",
       "choices": [
         "Synthetics",
         "Skinjobs",
@@ -213,69 +213,69 @@
     },
     {
       "id": "sff-020",
-      "q": "What genre features spaceships and future technology?",
+      "q": "Which genre is defined by stories of space travel and future technology?",
       "choices": [
-        "Sports",
+        "Historical fiction",
         "Science fiction",
-        "Romance",
-        "Western"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "sff-021",
-      "q": "What genre features magic, dragons, and quests?",
-      "choices": [
-        "Fantasy",
-        "Science fiction",
-        "Documentary",
-        "Sitcom"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "sff-022",
-      "q": "What is a lightsaber associated with?",
-      "choices": [
-        "Star Trek",
-        "Harry Potter",
-        "The Matrix",
-        "Star Wars"
+        "Crime",
+        "Romance"
       ],
       "correct": 1
     },
     {
-      "id": "sff-023",
-      "q": "What is the name of the wizard school in Harry Potter?",
+      "id": "sff-021",
+      "q": "Which genre typically features magic, dragons, and quests?",
       "choices": [
-        "Camp Half-Blood",
-        "Ilvermorny",
+        "Science fiction",
+        "Horror",
+        "Mystery",
+        "Fantasy"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "sff-022",
+      "q": "A lightsaber is a weapon associated with which franchise?",
+      "choices": [
+        "Star Trek",
+        "The Matrix",
+        "Star Wars",
+        "Battlestar Galactica"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "sff-023",
+      "q": "What is the name of the wizarding school Harry Potter attends?",
+      "choices": [
+        "Beauxbatons",
+        "Durmstrang",
         "Hogwarts",
-        "Narnia"
+        "Ilvermorny"
       ],
       "correct": 2
     },
     {
       "id": "sff-024",
-      "q": "What is the name of the ring saga by Tolkien?",
+      "q": "Which Tolkien work follows Frodo's quest to destroy the One Ring?",
       "choices": [
-        "The Hobbit only",
-        "The Lord of the Rings",
-        "Harry Potter",
-        "Narnia"
+        "The Hobbit",
+        "The Silmarillion",
+        "The Children of Hurin",
+        "The Lord of the Rings"
       ],
       "correct": 3
     },
     {
       "id": "sff-025",
-      "q": "What is a TARDIS?",
+      "q": "In \"Doctor Who\", what is the TARDIS?",
       "choices": [
-        "A time machine in Doctor Who",
-        "A spaceship in Star Wars",
-        "A wand",
-        "A ring"
+        "The Doctor's home planet",
+        "The Doctor's handheld sonic device",
+        "The Doctor's time machine and ship",
+        "A weapon carried by the Cybermen"
       ],
-      "correct": 0
+      "correct": 2
     }
   ]
 }

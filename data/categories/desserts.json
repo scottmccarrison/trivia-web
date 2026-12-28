@@ -4,12 +4,12 @@
   "questions": [
     {
       "id": "des-001",
-      "q": "What is the main flavor in a classic crème brûlée?",
+      "q": "What flavors the custard beneath the caramelized sugar in a classic crème brûlée?",
       "choices": [
-        "Vanilla custard with caramelized sugar",
-        "Lemon curd",
-        "Chocolate mousse",
-        "Pumpkin spice"
+        "Vanilla",
+        "Almond",
+        "Coffee",
+        "Rose water"
       ],
       "correct": 0
     },
@@ -26,124 +26,124 @@
     },
     {
       "id": "des-003",
-      "q": "What is meringue made from?",
+      "q": "What is a basic French meringue made from?",
       "choices": [
-        "Butter and flour",
-        "Cream and gelatin",
+        "Egg yolks and condensed milk",
+        "Cream cheese and heavy cream",
         "Whipped egg whites and sugar",
-        "Yeast and milk"
+        "Flour, butter, and sugar"
       ],
       "correct": 2
     },
     {
       "id": "des-004",
-      "q": "Which frozen dessert is churned with more cream than ice milk?",
+      "q": "Which frozen dessert is made from fruit purée and sugar, with no dairy at all?",
       "choices": [
+        "Sherbet",
         "Sorbet",
-        "Granita",
-        "Sherbet (often fruitier)",
-        "Ice cream"
+        "Gelato",
+        "Frozen custard"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "des-005",
-      "q": "What is a soufflé?",
+      "q": "What makes a dessert soufflé rise in the oven?",
       "choices": [
-        "A light baked dish that rises with beaten eggs",
-        "A deep-fried dough",
-        "A layered cake",
-        "A fruit jelly"
+        "Beaten egg whites",
+        "Baking powder",
+        "Yeast",
+        "Whipped cream folded in"
       ],
       "correct": 0
     },
     {
       "id": "des-006",
-      "q": "Which chocolate dessert is known for a gooey center?",
+      "q": "Which chocolate cake is deliberately underbaked so its center stays liquid?",
       "choices": [
-        "Shortbread",
+        "Flourless chocolate torte",
+        "Black forest cake",
         "Molten chocolate lava cake",
-        "Biscotti",
-        "Macaron shell only"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "des-007",
-      "q": "What is panna cotta?",
-      "choices": [
-        "A fried doughnut",
-        "A spice cookie",
-        "An Italian set cream dessert",
-        "A caramel apple"
+        "Chocolate angel food cake"
       ],
       "correct": 2
     },
     {
-      "id": "des-008",
-      "q": "Which pastry is a light choux dough filled with cream?",
+      "id": "des-007",
+      "q": "What does the Italian dessert name \"panna cotta\" mean?",
       "choices": [
-        "Croissant",
-        "Danish",
-        "Brioche loaf",
-        "Éclair or cream puff"
+        "Sweet bread",
+        "Cooked cream",
+        "Frozen milk",
+        "Layered cake"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "des-009",
-      "q": "What nut is traditional in baklava?",
+      "id": "des-008",
+      "q": "What is an éclair?",
       "choices": [
-        "Pistachio or walnut",
-        "Peanut only",
-        "Cashew only",
-        "Macadamia only"
+        "An oblong choux pastry filled with cream and iced on top",
+        "A layered almond sponge soaked in syrup",
+        "A fried dough ball rolled in cinnamon sugar",
+        "A shortcrust tart filled with lemon curd"
       ],
       "correct": 0
     },
     {
-      "id": "des-010",
-      "q": "Which dessert is made from sweetened condensed milk and egg yolks?",
+      "id": "des-009",
+      "q": "Which nuts are the most traditional filling in baklava?",
       "choices": [
-        "Angel food cake",
-        "Dulce de leche flan / key lime pie family",
-        "Rice pudding only",
-        "Bread pudding"
+        "Almonds and hazelnuts",
+        "Peanuts and cashews",
+        "Pecans and macadamias",
+        "Walnuts and pistachios"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "des-010",
+      "q": "Key lime pie is traditionally made with sweetened condensed milk and which other key ingredient?",
+      "choices": [
+        "Heavy cream",
+        "Egg yolks",
+        "Cream cheese",
+        "Mascarpone"
       ],
       "correct": 1
     },
     {
       "id": "des-011",
-      "q": "What is the main ingredient in traditional gelato besides milk?",
+      "q": "How does authentic Italian gelato differ from American-style ice cream?",
       "choices": [
-        "Only water",
-        "Only flour",
-        "Less air and more flavoring; often egg yolks in custard",
-        "Only baking powder"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "des-012",
-      "q": "Which cookie is a sandwich with ganache in the middle?",
-      "choices": [
-        "Snickerdoodle",
-        "Gingerbread man",
-        "Shortbread finger",
-        "Macaron (French)"
+        "It contains no sugar at all",
+        "It is made without any dairy",
+        "It is set with gelatin instead of being churned",
+        "It is churned more slowly, so it holds less air"
       ],
       "correct": 3
     },
     {
-      "id": "des-013",
-      "q": "What is crème caramel?",
+      "id": "des-012",
+      "q": "Which dessert sandwiches a filling between two almond meringue shells?",
       "choices": [
-        "Baked custard with a caramel top",
-        "A chocolate bar",
-        "A fruit tart",
-        "A yeast doughnut"
+        "Macaron",
+        "Madeleine",
+        "Financier",
+        "Meringue nest"
       ],
       "correct": 0
+    },
+    {
+      "id": "des-013",
+      "q": "Crème caramel is a baked custard turned out onto the plate with what on top?",
+      "choices": [
+        "Toasted meringue",
+        "Liquid caramel",
+        "Chocolate ganache",
+        "Fruit coulis"
+      ],
+      "correct": 1
     },
     {
       "id": "des-014",
@@ -169,7 +169,7 @@
     },
     {
       "id": "des-016",
-      "q": "Which dessert is a baked meringue with cream and fruit?",
+      "q": "Which dessert is a crisp meringue shell topped with cream and fresh fruit?",
       "choices": [
         "Brownie",
         "Tiramisu",
@@ -180,23 +180,23 @@
     },
     {
       "id": "des-017",
-      "q": "What is the classic flavor of a New York cheesecake?",
+      "q": "Which cheese forms the base of a classic New York cheesecake?",
       "choices": [
-        "Vanilla / plain cream cheese",
-        "Matcha",
-        "Ube",
-        "Mint chip"
+        "Cream cheese",
+        "Ricotta",
+        "Mascarpone",
+        "Cottage cheese"
       ],
       "correct": 0
     },
     {
       "id": "des-018",
-      "q": "Which confection is a smooth chocolate fudge-like square often with nuts?",
+      "q": "Which dense, smooth confection is made by cooking sugar, butter, and milk, often with chocolate?",
       "choices": [
-        "Biscotti",
         "Brownie",
-        "Meringue",
-        "Soufflé"
+        "Fudge",
+        "Truffle",
+        "Toffee"
       ],
       "correct": 1
     },
@@ -204,43 +204,43 @@
       "id": "des-019",
       "q": "What is a coulis?",
       "choices": [
-        "A type of cookie",
-        "A chocolate bar",
-        "A smooth fruit or vegetable puree sauce",
-        "A cream puff shell"
+        "A whipped custard filling",
+        "A caramel sugar syrup",
+        "A smooth strained fruit sauce",
+        "A set chocolate glaze"
       ],
       "correct": 2
     },
     {
       "id": "des-020",
-      "q": "Which French pastry is a flaky, buttery, laminated dough?",
+      "q": "What gives puff pastry its many flaky layers?",
       "choices": [
-        "Bagel",
-        "Pretzel",
-        "Scone (usually denser)",
-        "Croissant"
+        "Baking powder folded into the dough",
+        "A long rise with fresh yeast",
+        "Baking it in a hot water bath",
+        "Repeatedly folding butter into the dough"
       ],
       "correct": 3
     },
     {
       "id": "des-021",
-      "q": "What makes angel food cake so light?",
+      "q": "What makes angel food cake unusually light?",
       "choices": [
-        "Whipped egg whites, no fat",
-        "Lots of butter",
-        "Yeast",
-        "Heavy cream"
+        "Whipped egg whites and no added fat",
+        "Whole eggs beaten with melted butter",
+        "A long rise with fresh yeast",
+        "Heavy cream folded into the batter"
       ],
       "correct": 0
     },
     {
       "id": "des-022",
-      "q": "Which dessert is traditionally set with gelatin and layered?",
+      "q": "What is an English trifle?",
       "choices": [
-        "Apple pie",
-        "Panna cotta or jelly dessert",
-        "Cookies",
-        "Bread"
+        "A baked apple pastry with caramel",
+        "Layers of sponge, fruit, custard, and cream",
+        "A frozen mousse set in a mould",
+        "A fried dough dusted with sugar"
       ],
       "correct": 1
     },
@@ -248,32 +248,32 @@
       "id": "des-023",
       "q": "What is marzipan made from?",
       "choices": [
-        "Peanut butter",
-        "Coconut cream",
-        "Almond paste and sugar",
-        "Honey and flour only"
+        "Shredded coconut and cream",
+        "Ground hazelnuts and cocoa",
+        "Ground almonds and sugar",
+        "Egg whites and flour"
       ],
       "correct": 2
     },
     {
       "id": "des-024",
-      "q": "Which citrus dessert uses graham cracker crust?",
+      "q": "Which pie is traditionally made with sweetened condensed milk in a graham cracker crust?",
       "choices": [
-        "Tarte tatin",
-        "Baklava",
-        "Churros",
+        "Pumpkin pie",
+        "Pecan pie",
+        "Lemon meringue pie",
         "Key lime pie"
       ],
       "correct": 3
     },
     {
       "id": "des-025",
-      "q": "What is a choux pastry puffed hollow center filled with cream called?",
+      "q": "What is a profiterole?",
       "choices": [
-        "Cream puff / profiterole",
-        "Croissant",
-        "Baguette",
-        "Muffin"
+        "A small choux bun filled with cream",
+        "A small almond sponge cake",
+        "A crisp wafer tuile biscuit",
+        "A miniature fruit tartlet"
       ],
       "correct": 0
     }

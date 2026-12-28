@@ -4,84 +4,84 @@
   "questions": [
     {
       "id": "anm-001",
-      "q": "What is anime?",
+      "q": "Which animator co-founded Studio Ghibli with Isao Takahata?",
       "choices": [
-        "Japanese animation, or animated shows and films in that style",
-        "American comic books",
-        "Live-action television",
-        "Video games only"
+        "Hayao Miyazaki",
+        "Makoto Shinkai",
+        "Satoshi Kon",
+        "Mamoru Hosoda"
       ],
       "correct": 0
     },
     {
       "id": "anm-002",
-      "q": "What language are most anime originally produced in?",
+      "q": "In which country are most anime originally produced?",
       "choices": [
-        "English",
-        "Korean",
-        "Chinese",
-        "Japanese"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "anm-003",
-      "q": "What is a manga?",
-      "choices": [
-        "A live-action film",
-        "A music genre",
-        "Japanese comics or graphic novels",
-        "A type of anime only"
+        "South Korea",
+        "China",
+        "Japan",
+        "France"
       ],
       "correct": 2
     },
     {
-      "id": "anm-004",
-      "q": "What does Ash Ketchum try to catch in the Pokemon series?",
+      "id": "anm-003",
+      "q": "What is the Japanese word for comics and graphic novels?",
       "choices": [
-        "Beyblades",
-        "Pokemon",
-        "Digimon",
-        "Yu-Gi-Oh cards"
+        "Manhwa",
+        "Manhua",
+        "Doujinshi",
+        "Manga"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "anm-004",
+      "q": "What is the name of Ash Ketchum's first partner Pokemon?",
+      "choices": [
+        "Charmander",
+        "Pikachu",
+        "Bulbasaur",
+        "Squirtle"
       ],
       "correct": 1
     },
     {
       "id": "anm-005",
-      "q": "What is the name of the ninja anime with Naruto Uzumaki?",
+      "q": "What is the name of Naruto Uzumaki's home village?",
       "choices": [
-        "Naruto",
-        "Bleach",
-        "One Piece",
-        "Dragon Ball"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "anm-006",
-      "q": "What pirate anime follows Monkey D. Luffy?",
-      "choices": [
-        "Naruto",
-        "Bleach",
-        "My Hero Academia",
-        "One Piece"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "anm-007",
-      "q": "What is the name of the studio known for Spirited Away and Totoro?",
-      "choices": [
-        "Bones",
-        "Ufotable",
-        "Studio Ghibli",
-        "Toei"
+        "Hidden Sand Village",
+        "Hidden Mist Village",
+        "Hidden Leaf Village",
+        "Hidden Cloud Village"
       ],
       "correct": 2
     },
     {
+      "id": "anm-006",
+      "q": "Which anime series follows the Soul Reaper Ichigo Kurosaki?",
+      "choices": [
+        "Naruto",
+        "Bleach",
+        "Black Clover",
+        "Fairy Tail"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "anm-007",
+      "q": "Which studio produced the 1995 anime series Neon Genesis Evangelion?",
+      "choices": [
+        "Studio Bones",
+        "Kyoto Animation",
+        "Madhouse",
+        "Gainax"
+      ],
+      "correct": 3
+    },
+    {
       "id": "anm-008",
-      "q": "What is the spirit world girl in Spirited Away named?",
+      "q": "Who is the young heroine of Spirited Away?",
       "choices": [
         "San",
         "Chihiro",
@@ -92,188 +92,188 @@
     },
     {
       "id": "anm-009",
-      "q": "What is shonen?",
+      "q": "In anime and manga, what does the term \"shonen\" describe?",
       "choices": [
-        "A manga/anime genre aimed at young teen boys, often action and adventure",
-        "A cooking show",
-        "A music style",
-        "A sport"
+        "Stories aimed at teenage boys",
+        "Stories aimed at teenage girls",
+        "Stories about piloting giant robots",
+        "Stories set in a fantasy world"
       ],
       "correct": 0
     },
     {
       "id": "anm-010",
-      "q": "What is shojo?",
+      "q": "Which demographic of readers does \"shojo\" manga target?",
       "choices": [
-        "Action only",
-        "Horror only",
-        "Sports only",
-        "A manga/anime genre aimed at young teen girls, often romance or drama"
+        "Teenage girls",
+        "Teenage boys",
+        "Adult men",
+        "Adult women"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "anm-011",
+      "q": "Which anime genre centers on giant piloted robots?",
+      "choices": [
+        "Shonen",
+        "Slice of life",
+        "Isekai",
+        "Mecha"
       ],
       "correct": 3
     },
     {
-      "id": "anm-011",
-      "q": "What is the name of the giant robot genre?",
-      "choices": [
-        "Slice of life",
-        "Shonen",
-        "Mecha",
-        "Isekai"
-      ],
-      "correct": 2
-    },
-    {
       "id": "anm-012",
-      "q": "What is isekai?",
+      "q": "What defines the isekai genre of anime?",
       "choices": [
-        "A music video",
-        "A genre where a character is transported to another world",
-        "A cooking genre",
-        "A sports genre"
+        "Heroes who compete in national sports",
+        "Characters transported to another world",
+        "Students who attend magic schools",
+        "Warriors who pilot giant machines"
       ],
       "correct": 1
     },
     {
       "id": "anm-013",
-      "q": "What is the name of the Death Note antihero?",
+      "q": "What is the name of the student who finds the Death Note?",
       "choices": [
+        "L Lawliet",
+        "Misa Amane",
         "Light Yagami",
-        "Naruto",
-        "Luffy",
-        "Goku"
+        "Near"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "anm-014",
-      "q": "What is Dragon Ball's main hero name?",
+      "q": "What is the name of the Saiyan hero of Dragon Ball?",
       "choices": [
         "Vegeta",
-        "Naruto",
-        "Luffy",
+        "Gohan",
+        "Piccolo",
         "Goku"
       ],
       "correct": 3
     },
     {
       "id": "anm-015",
-      "q": "In fandom slang, what is a waifu or husbando?",
+      "q": "In anime fandom, what does the term \"waifu\" refer to?",
       "choices": [
-        "A studio",
-        "A genre",
-        "A favorite fictional character someone has a crush on",
-        "A type of anime"
+        "A favorite fictional character one is devoted to",
+        "A studio that produces animation",
+        "A genre of robot anime",
+        "The theme song of a series"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "anm-016",
-      "q": "What anime series follows the Elric brothers, who use alchemy?",
+      "q": "Which anime series follows the Elric brothers, who practice alchemy?",
       "choices": [
-        "Black Clover",
+        "The Seven Deadly Sins",
         "Fullmetal Alchemist",
-        "Bleach",
-        "Fairy Tail"
+        "Blue Exorcist",
+        "Soul Eater"
       ],
       "correct": 1
     },
     {
       "id": "anm-017",
-      "q": "What is the name of the hero academy anime with superpowers?",
+      "q": "In My Hero Academia, what is the name of the school that trains heroes?",
       "choices": [
-        "My Hero Academia",
-        "Naruto",
-        "One Punch Man",
-        "Mob Psycho 100"
+        "Shiketsu High School",
+        "U.A. High School",
+        "Ketsubutsu Academy",
+        "Seiai Academy"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "anm-018",
-      "q": "What is the name of the demon slayer anime with Tanjiro?",
+      "q": "In Demon Slayer, what is the name of Tanjiro's younger sister?",
       "choices": [
-        "Bleach",
-        "Naruto",
-        "Inuyasha",
-        "Demon Slayer (Kimetsu no Yaiba)"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "anm-019",
-      "q": "What is the name of the hero in One Punch Man who can defeat anyone with one punch?",
-      "choices": [
-        "Light",
-        "Luffy",
-        "Saitama",
-        "Goku"
+        "Kanao",
+        "Shinobu",
+        "Nezuko",
+        "Mitsuri"
       ],
       "correct": 2
     },
     {
-      "id": "anm-020",
-      "q": "What is an opening (OP) in anime?",
+      "id": "anm-019",
+      "q": "What is the name of the bald hero who is the protagonist of One Punch Man?",
       "choices": [
-        "A movie",
-        "The theme song and animation at the start of an episode",
-        "The ending credits",
-        "A filler arc"
+        "Genos",
+        "Saitama",
+        "Garou",
+        "King"
       ],
       "correct": 1
     },
     {
-      "id": "anm-021",
-      "q": "What is filler in anime?",
+      "id": "anm-020",
+      "q": "What is an \"opening\" in anime?",
       "choices": [
-        "Episodes not based on the original manga source",
-        "The main plot",
-        "The opening theme",
-        "A movie"
+        "The credits sequence that ends an episode",
+        "A film released between seasons",
+        "An episode not adapted from the manga",
+        "The song and animation that begin an episode"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "anm-021",
+      "q": "What are \"filler\" episodes in a long-running anime series?",
+      "choices": [
+        "Episodes that recap earlier storylines",
+        "Episodes aired only in Japan",
+        "Episodes not adapted from the source manga",
+        "Episodes produced for a film release"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "anm-022",
+      "q": "What is the name of the pirate crew led by Monkey D. Luffy?",
+      "choices": [
+        "The Heart Pirates",
+        "The Straw Hat Pirates",
+        "The Whitebeard Pirates",
+        "The Red Hair Pirates"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "anm-023",
+      "q": "What is cosplay in anime and fan culture?",
+      "choices": [
+        "Dressing up as a fictional character",
+        "Drawing unofficial fan comics",
+        "Collecting rare figurines",
+        "Dubbing a series into another language"
       ],
       "correct": 0
     },
     {
-      "id": "anm-022",
-      "q": "What is the name of the pirate treasure in One Piece?",
+      "id": "anm-024",
+      "q": "Which anime series follows Shoyo Hinata's high school volleyball team?",
       "choices": [
-        "The Dragon Ball",
-        "The Death Note",
-        "The Philosopher's Stone",
-        "The One Piece"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "anm-023",
-      "q": "What is cosplay?",
-      "choices": [
-        "A dance",
-        "A game",
-        "Dressing up as a fictional character",
-        "A type of anime"
+        "Kuroko's Basketball",
+        "Free!",
+        "Haikyu!!",
+        "Yowamushi Pedal"
       ],
       "correct": 2
     },
     {
-      "id": "anm-024",
-      "q": "What is the name of the sport anime about volleyball with Hinata?",
-      "choices": [
-        "Free!",
-        "Haikyuu!!",
-        "Slam Dunk",
-        "Kuroko no Basket"
-      ],
-      "correct": 1
-    },
-    {
       "id": "anm-025",
-      "q": "What is the name of the magical girl genre?",
+      "q": "Which of these is a classic example of the \"magical girl\" genre of anime?",
       "choices": [
-        "Mahou shoujo",
-        "Mecha",
-        "Shonen",
-        "Seinen"
+        "Sailor Moon",
+        "Mobile Suit Gundam",
+        "Berserk",
+        "Vinland Saga"
       ],
       "correct": 0
     }

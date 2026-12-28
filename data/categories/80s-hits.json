@@ -4,51 +4,51 @@
   "questions": [
     {
       "id": "eig-001",
-      "q": "What band sang Take On Me?",
+      "q": "Which band had the 1985 hit with Take On Me?",
       "choices": [
-        "a-ha",
         "Duran Duran",
+        "a-ha",
         "Wham!",
         "Culture Club"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "eig-002",
-      "q": "Who sang Like a Virgin in the 80s?",
-      "choices": [
-        "Cyndi Lauper",
-        "Pat Benatar",
-        "Tina Turner",
-        "Madonna"
       ],
       "correct": 1
     },
     {
-      "id": "eig-003",
-      "q": "What band sang Don't Stop Believin'?",
+      "id": "eig-002",
+      "q": "Who had the 1984 hit with Like a Virgin?",
       "choices": [
-        "Foreigner",
-        "Boston",
-        "Journey",
-        "REO Speedwagon"
+        "Pat Benatar",
+        "Tina Turner",
+        "Madonna",
+        "Cyndi Lauper"
       ],
       "correct": 2
     },
     {
-      "id": "eig-004",
-      "q": "Who is the Purple Rain superstar?",
+      "id": "eig-003",
+      "q": "Which band had the 1981 hit Don't Stop Believin'?",
       "choices": [
-        "Sting",
-        "Prince",
-        "Michael Jackson",
-        "David Bowie"
+        "Foreigner",
+        "Boston",
+        "REO Speedwagon",
+        "Journey"
       ],
       "correct": 3
     },
     {
+      "id": "eig-004",
+      "q": "Which star released the 1984 album and film Purple Rain?",
+      "choices": [
+        "Sting",
+        "Michael Jackson",
+        "Prince",
+        "David Bowie"
+      ],
+      "correct": 2
+    },
+    {
       "id": "eig-005",
-      "q": "What band sang Every Breath You Take?",
+      "q": "Which band had the 1983 hit Every Breath You Take?",
       "choices": [
         "The Police",
         "The Cure",
@@ -59,106 +59,106 @@
     },
     {
       "id": "eig-006",
-      "q": "Who sang Girls Just Want to Have Fun?",
+      "q": "Who had the 1983 hit with Girls Just Want to Have Fun?",
       "choices": [
         "Madonna",
         "Tiffany",
-        "Bon Jovi",
+        "Belinda Carlisle",
         "Cyndi Lauper"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "eig-007",
-      "q": "What MTV launch decade made music videos huge?",
+      "q": "The launch of MTV turned the music video into a mainstream art form in which decade?",
       "choices": [
-        "The 1990s",
         "The 1960s",
+        "The 1970s",
         "The 1980s",
-        "The 1970s"
+        "The 1990s"
       ],
       "correct": 2
     },
     {
       "id": "eig-008",
-      "q": "Who sang Billie Jean?",
+      "q": "Who had the 1983 hit Billie Jean?",
       "choices": [
-        "George Michael",
         "Michael Jackson",
+        "George Michael",
         "Prince",
         "Whitney Houston"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "eig-009",
-      "q": "What band sang Livin' on a Prayer?",
-      "choices": [
-        "Bon Jovi",
-        "Def Leppard",
-        "Poison",
-        "Van Halen"
       ],
       "correct": 0
     },
     {
+      "id": "eig-009",
+      "q": "Which band had the 1986 hit Livin' on a Prayer?",
+      "choices": [
+        "Def Leppard",
+        "Poison",
+        "Bon Jovi",
+        "Van Halen"
+      ],
+      "correct": 2
+    },
+    {
       "id": "eig-010",
-      "q": "Who sang I Wanna Dance with Somebody?",
+      "q": "Who had the 1987 hit I Wanna Dance with Somebody?",
       "choices": [
         "Tina Turner",
+        "Whitney Houston",
         "Gloria Estefan",
-        "Madonna",
-        "Whitney Houston"
+        "Madonna"
       ],
       "correct": 1
     },
     {
       "id": "eig-011",
-      "q": "What band sang Sweet Child O' Mine (late 80s)?",
+      "q": "Which band had the 1987 hit Sweet Child O' Mine?",
       "choices": [
-        "M\u00f6tley Cr\u00fce",
+        "Mötley Crüe",
         "Metallica",
-        "Guns N' Roses",
-        "Aerosmith"
+        "Aerosmith",
+        "Guns N' Roses"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "eig-012",
-      "q": "Who sang Faith?",
+      "q": "Who had the 1987 hit Faith?",
       "choices": [
-        "Sting",
         "George Michael",
+        "Sting",
         "Phil Collins",
+        "Rick Astley"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "eig-013",
+      "q": "Which band had the 1983 hit Karma Chameleon?",
+      "choices": [
+        "Spandau Ballet",
+        "Culture Club",
+        "A Flock of Seagulls",
+        "Simple Minds"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "eig-014",
+      "q": "Who had the 1987 hit Never Gonna Give You Up?",
+      "choices": [
+        "Alphaville",
+        "Modern Talking",
+        "Milli Vanilli",
         "Rick Astley"
       ],
       "correct": 3
     },
     {
-      "id": "eig-013",
-      "q": "What band is famous for Karma Chameleon?",
-      "choices": [
-        "Culture Club",
-        "Spandau Ballet",
-        "A Flock of Seagulls",
-        "Simple Minds"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "eig-014",
-      "q": "Who sang Never Gonna Give You Up?",
-      "choices": [
-        "Alphavilla",
-        "Modern Talking",
-        "Milli Vanilli",
-        "Rick Astley"
-      ],
-      "correct": 1
-    },
-    {
       "id": "eig-015",
-      "q": "What band sang Africa?",
+      "q": "Which band had the 1982 hit Africa?",
       "choices": [
         "Chicago",
         "Kansas",
@@ -169,111 +169,111 @@
     },
     {
       "id": "eig-016",
-      "q": "Who sang Walking on Sunshine (80s hit)?",
+      "q": "Who had the 1985 hit Walking on Sunshine?",
       "choices": [
         "Heart",
         "Katrina and the Waves",
         "The Bangles",
         "The Go-Go's"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "eig-017",
-      "q": "What band sang Sweet Dreams (Are Made of This)?",
+      "q": "Which act had the 1983 hit Sweet Dreams (Are Made of This)?",
       "choices": [
-        "Eurythmics",
         "Depeche Mode",
         "New Order",
+        "Eurythmics",
         "Pet Shop Boys"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "eig-018",
-      "q": "Who sang Time After Time?",
-      "choices": [
-        "Madonna",
-        "Pat Benatar",
-        "Kim Carnes",
-        "Cyndi Lauper"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "eig-019",
-      "q": "What band sang Should I Stay or Should I Go (80s hit)?",
-      "choices": [
-        "The Pretenders",
-        "Blondie",
-        "The Clash",
-        "The Ramones"
       ],
       "correct": 2
     },
     {
+      "id": "eig-018",
+      "q": "Who had the 1984 hit Time After Time?",
+      "choices": [
+        "Cyndi Lauper",
+        "Madonna",
+        "Pat Benatar",
+        "Kim Carnes"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "eig-019",
+      "q": "Which band had the 1982 hit Should I Stay or Should I Go?",
+      "choices": [
+        "The Pretenders",
+        "The Clash",
+        "Blondie",
+        "The Ramones"
+      ],
+      "correct": 1
+    },
+    {
       "id": "eig-020",
-      "q": "Who sang Flashdance... What a Feeling?",
+      "q": "Who sang the 1983 Flashdance theme What a Feeling?",
       "choices": [
         "Tina Turner",
-        "Irene Cara",
         "Laura Branigan",
+        "Irene Cara",
         "Sheena Easton"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "eig-021",
+      "q": "Which band had the 1982 hit Hungry Like the Wolf?",
+      "choices": [
+        "Spandau Ballet",
+        "Depeche Mode",
+        "The Human League",
+        "Duran Duran"
       ],
       "correct": 3
     },
     {
-      "id": "eig-021",
-      "q": "What band sang Hungry Like the Wolf?",
+      "id": "eig-022",
+      "q": "Which band had the 1986 hit Manic Monday, written by Prince?",
       "choices": [
-        "Duran Duran",
-        "Spandau Ballet",
-        "Depeche Mode",
-        "The Human League"
+        "The Bangles",
+        "The Go-Go's",
+        "Heart",
+        "The Pretenders"
       ],
       "correct": 0
     },
     {
-      "id": "eig-022",
-      "q": "Who sang Manic Monday (80s hit by The Bangles)",
+      "id": "eig-023",
+      "q": "Which synth-pop duo had the 1985 hit West End Girls?",
       "choices": [
-        "The Go-Go's",
-        "Heart",
-        "Heart (duo)",
-        "The Bangles"
+        "Erasure",
+        "Pet Shop Boys",
+        "OMD",
+        "Yazoo"
       ],
       "correct": 1
     },
     {
-      "id": "eig-023",
-      "q": "What synth-pop duo sang West End Girls?",
-      "choices": [
-        "Erasure",
-        "OMD",
-        "Pet Shop Boys",
-        "Yazoo"
-      ],
-      "correct": 2
-    },
-    {
       "id": "eig-024",
-      "q": "Who sang Alone?",
+      "q": "Which band had the 1987 ballad hit Alone?",
       "choices": [
-        "Tina Turner",
-        "Heart",
-        "Pat Benatar",
-        "Bonnie Tyler"
+        "Starship",
+        "Air Supply",
+        "Chicago",
+        "Heart"
       ],
       "correct": 3
     },
     {
       "id": "eig-025",
-      "q": "Who sang \"Take On Me\"?",
+      "q": "Which band had the 1985 hit Everybody Wants to Rule the World?",
       "choices": [
-        "a-ha",
-        "Duran Duran",
         "Tears for Fears",
-        "Wham!"
+        "Talk Talk",
+        "Duran Duran",
+        "Simple Minds"
       ],
       "correct": 0
     }

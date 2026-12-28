@@ -6,155 +6,155 @@
       "id": "acv-001",
       "q": "Which ancient civilization built the pyramids at Giza?",
       "choices": [
-        "Indus Valley",
         "Ancient Egypt",
+        "Indus Valley",
         "Ancient Rome",
         "Mesopotamia"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "acv-002",
       "q": "Which civilization built the Colosseum?",
       "choices": [
         "Ancient Greece",
-        "Ancient Egypt",
         "Ancient Rome",
+        "Ancient Egypt",
         "Phoenicia"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "acv-003",
-      "q": "What writing system did ancient Sumerians develop?",
-      "choices": [
-        "Linear B",
-        "Hieroglyphics",
-        "Cuneiform",
-        "Alphabet"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "acv-004",
-      "q": "Which ancient city was buried by Mount Vesuvius in 79 AD?",
-      "choices": [
-        "Athens",
-        "Pompeii",
-        "Carthage",
-        "Sparta"
       ],
       "correct": 1
     },
     {
-      "id": "acv-005",
-      "q": "What ancient wonder stood in Alexandria?",
+      "id": "acv-003",
+      "q": "What writing system did the ancient Sumerians develop?",
       "choices": [
-        "Lighthouse of Alexandria",
+        "Linear B",
+        "Hieroglyphics",
+        "Demotic",
+        "Cuneiform"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "acv-004",
+      "q": "Which ancient Roman city was buried by Mount Vesuvius in 79 AD?",
+      "choices": [
+        "Athens",
+        "Carthage",
+        "Pompeii",
+        "Sparta"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "acv-005",
+      "q": "What ancient wonder stood in the harbor of Alexandria?",
+      "choices": [
         "Colossus of Rhodes",
+        "Lighthouse of Alexandria",
         "Hanging Gardens",
         "Temple of Artemis"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "acv-006",
       "q": "Which civilization built Machu Picchu?",
       "choices": [
+        "Inca",
         "Olmec",
         "Aztec",
-        "Maya",
-        "Inca"
+        "Maya"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "acv-007",
       "q": "What ancient people built ziggurats in Mesopotamia?",
       "choices": [
-        "Sumerians",
         "Scythians",
         "Phoenicians",
+        "Sumerians",
         "Hittites"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "acv-008",
       "q": "Which Greek city-state was known for its military training?",
       "choices": [
         "Corinth",
-        "Sparta",
         "Thebes",
-        "Athens"
+        "Athens",
+        "Sparta"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "acv-009",
       "q": "What ancient empire was ruled by Cyrus the Great?",
       "choices": [
+        "Persian Empire",
         "Maurya Empire",
         "Roman Empire",
-        "Persian Empire",
         "Macedonian Empire"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "acv-010",
-      "q": "What ancient writing used pictures and was used in Egypt?",
+      "q": "Which picture-based writing system was used in ancient Egypt?",
       "choices": [
         "Cuneiform",
+        "Hieroglyphics",
         "Linear A",
-        "Runes",
-        "Hieroglyphics"
+        "Runes"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "acv-011",
+      "q": "Which ancient civilization developed democracy in the city of Athens?",
+      "choices": [
+        "Ancient Rome",
+        "Ancient Egypt",
+        "Phoenicia",
+        "Ancient Greece"
       ],
       "correct": 3
     },
     {
-      "id": "acv-011",
-      "q": "Which ancient civilization developed democracy in Athens?",
+      "id": "acv-012",
+      "q": "What was the earliest and most famous of the great Roman roads, begun in 312 BC?",
       "choices": [
-        "Ancient Rome",
-        "Ancient Egypt",
-        "Ancient Greece",
-        "Phoenicia"
+        "The Silk Road",
+        "The Royal Road",
+        "The Appian Way",
+        "The Amber Road"
       ],
       "correct": 2
-    },
-    {
-      "id": "acv-012",
-      "q": "What road connected the Roman Empire and was famous for its durability?",
-      "choices": [
-        "Silk Road",
-        "Roman roads such as the Appian Way",
-        "Royal Road",
-        "Amber Road"
-      ],
-      "correct": 1
     },
     {
       "id": "acv-013",
       "q": "Which ancient people were famous seafarers and created an alphabet?",
       "choices": [
-        "Phoenicians",
         "Minoans",
+        "Phoenicians",
         "Etruscans",
         "Numidians"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "acv-014",
-      "q": "What ancient city-state defeated Persia at Marathon?",
+      "q": "Which Greek city-state led the victory over Persia at Marathon in 490 BC?",
       "choices": [
+        "Athens",
         "Argos",
         "Corinth",
-        "Sparta",
-        "Athens"
+        "Sparta"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "acv-015",
@@ -171,41 +171,41 @@
       "id": "acv-016",
       "q": "What river was central to ancient Egyptian life?",
       "choices": [
-        "The Nile",
-        "The Amazon",
-        "The Danube",
-        "The Yellow River"
+        "The Tigris",
+        "The Yellow River",
+        "The Indus",
+        "The Nile"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "acv-017",
-      "q": "What ancient civilization lived in city-states like Athens and Sparta?",
+      "q": "Which ancient civilization carved the colossal stone heads found in the Gulf of Mexico region?",
       "choices": [
-        "The Romans",
-        "The Vikings",
-        "The Aztecs",
-        "The Greeks"
+        "The Olmec",
+        "The Maya",
+        "The Zapotec",
+        "The Inca"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "acv-018",
       "q": "What ancient civilization built roads and aqueducts across Europe?",
       "choices": [
         "The Egyptians",
-        "The Persians",
         "The Romans",
+        "The Persians",
         "The Greeks"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "acv-019",
       "q": "What was the center of public life in a Roman city?",
       "choices": [
-        "The pyramid",
-        "The coliseum",
+        "The amphitheater",
+        "The baths",
         "The temple",
         "The forum"
       ],
@@ -213,78 +213,78 @@
     },
     {
       "id": "acv-020",
-      "q": "What ancient civilization used a calendar with 365 days?",
+      "q": "Which ancient Mesopotamian city had gates decorated with blue glazed bricks and animals?",
       "choices": [
-        "The Vikings",
-        "The Celts",
-        "The Egyptians",
-        "The Romans"
+        "Ur",
+        "Nineveh",
+        "Babylon",
+        "Assur"
       ],
       "correct": 2
     },
     {
       "id": "acv-021",
-      "q": "What is an archaeologist?",
+      "q": "Which ancient library in Egypt was one of the largest collections of scrolls in the ancient world?",
       "choices": [
-        "Someone who studies past human cultures through remains",
-        "A doctor",
-        "A pilot",
-        "A chef"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "acv-022",
-      "q": "What ancient writing system used wedge-shaped marks on clay tablets?",
-      "choices": [
-        "Hieroglyphics",
-        "Cuneiform",
-        "Linear B",
-        "Runes"
+        "The Library of Pergamum",
+        "The Library of Alexandria",
+        "The Academy of Athens",
+        "The Royal Library of Nineveh"
       ],
       "correct": 1
     },
     {
-      "id": "acv-023",
-      "q": "Which civilization built Machu Picchu high in the Andes?",
+      "id": "acv-022",
+      "q": "Which ancient people left behind the still undeciphered script known as Linear A?",
       "choices": [
-        "The Maya",
-        "The Aztec",
-        "The Inca",
-        "The Olmec"
+        "The Minoans",
+        "The Mycenaeans",
+        "The Phoenicians",
+        "The Hittites"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "acv-023",
+      "q": "What was the capital city of the Inca Empire?",
+      "choices": [
+        "Tenochtitlan",
+        "Quito",
+        "Cusco",
+        "Chan Chan"
       ],
       "correct": 2
     },
     {
       "id": "acv-024",
-      "q": "What ancient people were famous seafarers and developed an early alphabet?",
+      "q": "Which ancient civilization built the planned brick city of Mohenjo-daro?",
       "choices": [
-        "Phoenicians",
-        "Minoans",
-        "Etruscans",
-        "Hittites"
+        "The Sumerians",
+        "The Hittites",
+        "The Minoans",
+        "The Indus Valley civilization"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "acv-025",
+      "q": "Which Egyptian pharaoh's tomb was discovered almost intact in the Valley of the Kings in 1922?",
+      "choices": [
+        "Tutankhamun",
+        "Ramesses II",
+        "Khufu",
+        "Akhenaten"
       ],
       "correct": 0
     },
     {
-      "id": "acv-025",
-      "q": "What is the name of the ancient Egyptian writing system that used picture symbols?",
-      "choices": [
-        "Cuneiform",
-        "Hieroglyphics",
-        "Linear B",
-        "Runes"
-      ],
-      "correct": 1
-    },
-    {
       "id": "acv-026",
-      "q": "What mountain buried the Roman city of Pompeii in 79 AD?",
+      "q": "Which Roman city, buried alongside Pompeii by Vesuvius in 79 AD, lay closer to the volcano?",
       "choices": [
-        "Mount Etna",
-        "Mount Vesuvius",
-        "Mount Olympus",
-        "Mount Fuji"
+        "Ostia",
+        "Herculaneum",
+        "Capua",
+        "Ravenna"
       ],
       "correct": 1
     }

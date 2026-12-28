@@ -11,22 +11,22 @@
         "Steven Spielberg",
         "George Lucas"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "mov-002",
-      "q": "What is the name of the assassin in the first \"Hellboy\" movie?",
+      "q": "In the 2004 film \"Hellboy,\" what is the name of Rasputin's masked, clockwork assassin?",
       "choices": [
         "Karl Ruprecht Kroenen",
-        "Klaus Werner von Krupt",
         "Grigori Efimovich Rasputin",
-        "Ilsa Haupstein"
+        "Ilsa Haupstein",
+        "Johann Kraus"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "mov-003",
-      "q": "Which 1939 film includes the line about Toto and Kansas?",
+      "q": "Which 1939 film includes the line \"Toto, I've a feeling we're not in Kansas anymore\"?",
       "choices": [
         "The Wizard of Oz",
         "Casablanca",
@@ -37,7 +37,7 @@
     },
     {
       "id": "mov-004",
-      "q": "In the movie \"The Iron Giant,\" this character is the protagonist.",
+      "q": "Who is the young protagonist of the 1999 film \"The Iron Giant\"?",
       "choices": [
         "Kent Mansley",
         "Dean McCoppin",
@@ -52,19 +52,19 @@
       "choices": [
         "Cars",
         "Toy Story",
-        "Up",
-        "Shrek"
+        "Inside Out",
+        "The Incredibles"
       ],
       "correct": 1
     },
     {
       "id": "mov-006",
-      "q": "In the film \"John Wick\" why does John Wick get out of retirement?",
+      "q": "In the film \"John Wick,\" what drives the retired hitman back into action?",
       "choices": [
-        "His puppy is killed and his car was stolen",
-        "He was punched in the face",
-        "He got mugged",
-        "He needed money"
+        "His puppy is killed and his car is stolen",
+        "His house is burned down by a rival",
+        "He is framed for a murder",
+        "He is blackmailed by an old boss"
       ],
       "correct": 0
     },
@@ -77,11 +77,11 @@
         "Tom Cruise",
         "Leonardo DiCaprio"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "mov-008",
-      "q": "What city did the monster attack in the film, \"Cloverfield\"?",
+      "q": "Which city does the monster attack in the film \"Cloverfield\"?",
       "choices": [
         "Las Vegas, Nevada",
         "Chicago, Illinois",
@@ -92,7 +92,7 @@
     },
     {
       "id": "mov-009",
-      "q": "What is the correct spelling of the protagonist of the book in The NeverEnding Story (1984)?",
+      "q": "In the 1984 film \"The NeverEnding Story,\" which is the correct spelling of the young warrior's name?",
       "choices": [
         "Atreyu",
         "Atrayu",
@@ -116,20 +116,20 @@
       "id": "mov-011",
       "q": "Which silent-era film won the first Academy Award for Outstanding Picture?",
       "choices": [
-        "Wings",
         "Sunrise",
+        "Wings",
         "The Jazz Singer",
         "Broadway Melody"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "mov-012",
-      "q": "In The Lord of the Rings: The Fellowship of the Ring, which one of the following characters from the book was left out of the film?",
+      "q": "In The Lord of the Rings: The Fellowship of the Ring, which of these characters from the book was left out of the film?",
       "choices": [
         "Strider",
         "Tom Bombadil",
-        "Barliman Butterbur",
+        "Haldir",
         "Celeborn"
       ],
       "correct": 1
@@ -143,7 +143,7 @@
         "Apollo 13",
         "Forrest Gump"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "mov-014",
@@ -169,7 +169,7 @@
     },
     {
       "id": "mov-016",
-      "q": "This movie contains the quote, \"I feel the need ... the need for speed!\"",
+      "q": "Which movie contains the quote \"I feel the need ... the need for speed!\"?",
       "choices": [
         "Days of Thunder",
         "The Color of Money",
@@ -213,11 +213,11 @@
     },
     {
       "id": "mov-020",
-      "q": "In the 1992 film \"Army of Darkness\", what name does Ash give to his double-barreled shotgun?",
+      "q": "In the cult film \"Army of Darkness,\" what name does Ash give to his double-barreled shotgun?",
       "choices": [
         "Bloomstick",
         "Blastbranch",
-        "2-Pump Chump",
+        "Doomstick",
         "Boomstick"
       ],
       "correct": 3
@@ -235,7 +235,7 @@
     },
     {
       "id": "mov-022",
-      "q": "In Avengers: Infinity War, the Reality Stone (aka the Aether) was kept under safe possession by who?",
+      "q": "Who is keeping the Reality Stone (the Aether) when Thanos comes for it in Avengers: Infinity War?",
       "choices": [
         "The Collector",
         "Doctor Strange",
@@ -246,7 +246,7 @@
     },
     {
       "id": "mov-023",
-      "q": "Which of the following is NOT a quote from the 1942 film Casablanca?",
+      "q": "Which of these is NOT a quote from the 1942 film Casablanca?",
       "choices": [
         "\"Here's lookin' at you, kid.\"",
         "\"Of all the gin joints, in all the towns, in all the world, she walks into mine...\"",
@@ -259,12 +259,12 @@
       "id": "mov-024",
       "q": "Which Pixar film is about a rat who dreams of becoming a chef in Paris?",
       "choices": [
-        "Up",
-        "Cars",
-        "WALL-E",
-        "Ratatouille"
+        "A Bug's Life",
+        "Ratatouille",
+        "Monsters, Inc.",
+        "Coco"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "mov-025",
@@ -290,7 +290,7 @@
     },
     {
       "id": "mov-027",
-      "q": "Which of the following actors has only been in a Quentin Tarantino directed film once?",
+      "q": "Across the nine feature films Quentin Tarantino directed through 2019, which of these actors appeared in exactly one?",
       "choices": [
         "Christoph Waltz",
         "Harvey Keitel",
@@ -312,7 +312,7 @@
     },
     {
       "id": "mov-029",
-      "q": "In which movie does Robin Williams' character have to disguise themselves into a woman?",
+      "q": "In which movie does Robin Williams' character disguise himself as a woman?",
       "choices": [
         "Old Dogs",
         "Jumanji",
@@ -325,23 +325,23 @@
       "id": "mov-030",
       "q": "What was the first James Bond film?",
       "choices": [
-        "Dr. No",
         "Goldfinger",
+        "Dr. No",
         "From Russia With Love",
         "Thunderball"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "mov-031",
       "q": "What is the name of the fictional beach town terrorized by a great white shark in Jaws?",
       "choices": [
-        "Amity Island",
         "Stars Hollow",
+        "Amity Island",
         "Twin Peaks",
         "Cabot Cove"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "mov-032",
@@ -389,7 +389,7 @@
     },
     {
       "id": "mov-036",
-      "q": "Who played Sgt. Gordon Elias in 'Platoon' (1986)?",
+      "q": "Who played Sgt. Elias in 'Platoon' (1986)?",
       "choices": [
         "Charlie Sheen",
         "Matt Damon",
@@ -413,7 +413,7 @@
       "id": "mov-038",
       "q": "In the 1971 film \"Willy Wonka & the Chocolate Factory\", who played Willy Wonka?",
       "choices": [
-        "Shia LeBouf",
+        "Shia LaBeouf",
         "Gene Wilder",
         "Peter Ostrum",
         "Johnny Depp"
@@ -433,10 +433,10 @@
     },
     {
       "id": "mov-040",
-      "q": "What is the oldest Disney film?",
+      "q": "What was Walt Disney's first feature-length animated film?",
       "choices": [
         "Pinocchio",
-        "Snow White and the Seven Dwarfs",
+        "Snow White",
         "Dumbo",
         "Fantasia"
       ],
@@ -444,7 +444,7 @@
     },
     {
       "id": "mov-041",
-      "q": "Which actor plays the role of the main antagonist in the 2011 movie \"Tower Heist?\"",
+      "q": "Which actor plays the main antagonist in the 2011 movie \"Tower Heist\"?",
       "choices": [
         "Eddie Murphy",
         "Alan Alda",
@@ -477,7 +477,7 @@
     },
     {
       "id": "mov-044",
-      "q": "Which of the following movies was not based on a novel by Stephen King?",
+      "q": "Which of these movies was not based on a novel by Stephen King?",
       "choices": [
         "The Thing",
         "Carrie",
@@ -510,7 +510,7 @@
     },
     {
       "id": "mov-047",
-      "q": "Which of the following actors does not play a role in the movie \"The Usual Suspects?\"",
+      "q": "Which of these actors does not appear in the movie \"The Usual Suspects\"?",
       "choices": [
         "Kevin Spacey",
         "Benicio Del Toro",
@@ -532,7 +532,7 @@
     },
     {
       "id": "mov-049",
-      "q": "What was the first superhero film James Gunn was involved with?",
+      "q": "Which of these superhero films was the first James Gunn worked on as a writer?",
       "choices": [
         "Super",
         "Guardians of the Galaxy",
@@ -558,7 +558,7 @@
       "choices": [
         "Casino Royale",
         "Skyfall",
-        "Quantum Solace",
+        "Quantum of Solace",
         "Spectre"
       ],
       "correct": 1
@@ -568,7 +568,7 @@
       "q": "What is the make and model of the tour vehicles in \"Jurassic Park\" (1993)?",
       "choices": [
         "1992 Toyota Land Cruiser",
-        "1992 Jeep Wrangler YJ Sahar",
+        "1992 Jeep Wrangler YJ Sahara",
         "1992 Ford Explorer XLT",
         "Mercedes M-Class"
       ],
@@ -576,12 +576,12 @@
     },
     {
       "id": "mov-053",
-      "q": "What is the name of the foley artist who designed the famous sounds of Star Wars, including Chewbacca's roar and R2-D2's beeps and whistles?",
+      "q": "Which sound designer created the sounds of Star Wars, including Chewbacca's roar and R2-D2's beeps?",
       "choices": [
         "Ken Burns",
         "Ralph McQuarrie",
         "Ben Burtt",
-        "Miranda Keyes"
+        "John Williams"
       ],
       "correct": 2
     },
@@ -589,12 +589,12 @@
       "id": "mov-054",
       "q": "Which of these Disney classics was released in 1970?",
       "choices": [
-        "The Aristocats",
         "One Hundred and One Dalmatians",
+        "The Aristocats",
         "The Fox and the Hound",
         "The Little Mermaid"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "mov-055",
@@ -609,18 +609,18 @@
     },
     {
       "id": "mov-056",
-      "q": "Which of the following films was directed by Ivan Reitman, written by Gary Ross, featured Kevin Kline, and was released in 1993?",
+      "q": "Which 1993 comedy, directed by Ivan Reitman and co-written by Gary Ross, stars Kevin Kline as a presidential look-alike?",
       "choices": [
         "Dave",
-        "John",
-        "Will",
-        "Carl"
+        "The American President",
+        "Primary Colors",
+        "Wag the Dog"
       ],
       "correct": 0
     },
     {
       "id": "mov-057",
-      "q": "Which of the following is not the name of a \"Bond Girl\"?",
+      "q": "Which of these is not the name of a \"Bond Girl\"?",
       "choices": [
         "Vanessa Kensington",
         "Pam Bouvier",
@@ -644,10 +644,10 @@
       "id": "mov-059",
       "q": "Which Pixar film follows a trash-compacting robot on an abandoned Earth?",
       "choices": [
-        "Up",
-        "Cars",
+        "Brave",
+        "Inside Out",
         "WALL-E",
-        "Inside Out"
+        "Finding Nemo"
       ],
       "correct": 2
     },

@@ -4,278 +4,278 @@
   "questions": [
     {
       "id": "pnr-001",
-      "q": "What department does Leslie Knope work for?",
+      "q": "In Parks and Recreation, which city department does Leslie Knope work for?",
       "choices": [
-        "Parks and Recreation",
-        "Police",
-        "Fire",
-        "Health"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pnr-002",
-      "q": "What town is the show set in?",
-      "choices": [
-        "Stars Hollow",
-        "Springfield",
-        "Chicago",
-        "Pawnee, Indiana"
+        "The Pawnee Police Department",
+        "The Pawnee Fire Department",
+        "The Pawnee Health Department",
+        "The Parks and Recreation Department"
       ],
       "correct": 3
     },
     {
-      "id": "pnr-003",
-      "q": "Who is Leslie's deadpan intern and later assistant?",
+      "id": "pnr-002",
+      "q": "In which fictional town is Parks and Recreation set?",
       "choices": [
-        "Donna",
+        "Stars Hollow, Connecticut",
+        "Pawnee, Indiana",
+        "Springfield, Illinois",
+        "Eagleton, Indiana"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pnr-003",
+      "q": "Which character starts as Leslie's apathetic intern and later becomes her assistant?",
+      "choices": [
+        "Ann Perkins",
         "Tom Haverford",
         "April Ludgate",
-        "Ann Perkins"
+        "Donna Meagle"
       ],
       "correct": 2
     },
     {
       "id": "pnr-004",
-      "q": "Who is the outdoorsy libertarian man?",
+      "q": "Who is Leslie's libertarian boss who runs the Pawnee parks department?",
       "choices": [
-        "Jerry",
-        "Ben",
-        "Chris",
-        "Ron Swanson"
+        "Chris Traeger",
+        "Ron Swanson",
+        "Ben Wyatt",
+        "Jerry Gergich"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "pnr-005",
-      "q": "Who is the nurse who becomes Leslie's best friend?",
+      "q": "Which character is a nurse and Leslie's best friend in the early seasons?",
       "choices": [
+        "April Ludgate",
+        "Donna Meagle",
         "Ann Perkins",
-        "April",
-        "Donna",
-        "Ethel"
+        "Chris Traeger"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "pnr-006",
-      "q": "Who is the fun entrepreneur with catchphrases?",
+      "q": "Which character is the swaggering Pawnee entrepreneur with big business ideas?",
       "choices": [
-        "Andy",
+        "Andy Dwyer",
+        "Ben Wyatt",
         "Tom Haverford",
-        "Jean-Ralphio",
-        "Ben Wyatt"
+        "Jerry Gergich"
       ],
       "correct": 2
     },
     {
       "id": "pnr-007",
-      "q": "Who is the sweet, goofy entertainer?",
+      "q": "Which actress plays Leslie Knope?",
       "choices": [
-        "Craig",
-        "Ben",
-        "Andy Dwyer",
-        "Chris"
+        "Tina Fey",
+        "Amy Poehler",
+        "Rashida Jones",
+        "Aubrey Plaza"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "pnr-008",
-      "q": "Who is the awkward man often teased?",
+      "q": "Which long-suffering parks employee is teased by coworkers and has his name constantly changed?",
       "choices": [
-        "Ron",
-        "Tom",
-        "Leslie",
-        "Jerry / Garry / Terry"
+        "Ron Swanson",
+        "Tom Haverford",
+        "Andy Dwyer",
+        "Jerry Gergich"
       ],
       "correct": 3
     },
     {
       "id": "pnr-009",
-      "q": "What is Ben Wyatt's role later in the show?",
+      "q": "What is Ben Wyatt's job when he first arrives in Pawnee?",
       "choices": [
-        "City auditor / Leslie's husband",
-        "Pawnee mascot",
-        "Chef",
-        "Doctor"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pnr-010",
-      "q": "What is Chris Traeger known for?",
-      "choices": [
-        "Farming",
-        "Cooking",
-        "Fishing",
-        "Fitness and optimism"
+        "A television reporter",
+        "A city planner",
+        "A school principal",
+        "A state auditor"
       ],
       "correct": 3
     },
     {
-      "id": "pnr-011",
-      "q": "What does Leslie want to do with her career?",
+      "id": "pnr-010",
+      "q": "What is Chris Traeger best known for?",
       "choices": [
-        "Race cars",
-        "Quit",
-        "Make Pawnee better / public service",
-        "Hide"
+        "His love of classic cars",
+        "His obsession with health and fitness",
+        "His skill at woodworking",
+        "His dislike of government"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pnr-011",
+      "q": "What is Pawnee's official town slogan on the show?",
+      "choices": [
+        "The greatest town in America",
+        "Home of the Wamapoke",
+        "Pawnee, heart of Indiana",
+        "First in friendship, fourth in obesity"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pnr-012",
+      "q": "What does Leslie Knope celebrate on February 13?",
+      "choices": [
+        "The Pawnee Harvest Festival fundraiser",
+        "Her birthday party at JJ's Diner",
+        "Galentine's Day breakfast with her friends",
+        "The town's annual Founder's Day parade"
       ],
       "correct": 2
     },
     {
-      "id": "pnr-012",
-      "q": "What is Galentine's Day?",
+      "id": "pnr-013",
+      "q": "What is the name of Pawnee's wealthy rival town?",
       "choices": [
-        "A sports final",
-        "A tax day",
-        "A car race",
-        "A girls' friendship celebration Leslie loves"
+        "Shelbyville",
+        "Eagleton",
+        "Stars Hollow",
+        "Quahog"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "pnr-013",
-      "q": "What is the name of the rival town often mentioned?",
+      "id": "pnr-014",
+      "q": "What company does Tom Haverford found with Jean-Ralphio?",
       "choices": [
-        "Eagleton",
-        "Shelbyville",
-        "Rivertown",
-        "Mapleton"
+        "Entertainment 720",
+        "Sweetums",
+        "The Snakehole Lounge",
+        "Gryzzl"
       ],
       "correct": 0
     },
     {
-      "id": "pnr-014",
-      "q": "What business does Tom Haverford often dream up?",
-      "choices": [
-        "A ferry",
-        "Restaurants and flashy business ideas",
-        "A farm",
-        "A school"
-      ],
-      "correct": 3
-    },
-    {
       "id": "pnr-015",
-      "q": "Who is April's husband?",
+      "q": "Who does April Ludgate marry?",
       "choices": [
-        "Tom",
-        "Ben",
+        "Tom Haverford",
+        "Ben Wyatt",
         "Andy Dwyer",
-        "Ron"
+        "Ron Swanson"
       ],
       "correct": 2
     },
     {
       "id": "pnr-016",
-      "q": "What is Ron's first name?",
+      "q": "What is the name of Ron Swanson's secret jazz musician persona?",
       "choices": [
-        "Robert",
-        "Richard",
-        "Ray",
-        "Ron"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "pnr-017",
-      "q": "What does Leslie often give friends?",
-      "choices": [
-        "Binders and thoughtful gifts / pep talks",
-        "Fines",
-        "Tickets",
-        "Detention"
+        "Duke Silver",
+        "Johnny Karate",
+        "Burt Macklin",
+        "Mouse Rat"
       ],
       "correct": 0
     },
     {
-      "id": "pnr-018",
-      "q": "What kind of show is Parks and Rec?",
+      "id": "pnr-017",
+      "q": "What do Donna and Tom call their annual day of extravagant self-indulgence?",
       "choices": [
-        "Cooking",
-        "A mockumentary-style sitcom",
-        "A police drama",
-        "A cooking show"
+        "Self-Care Saturday",
+        "The Pawnee Splurge",
+        "Me Day",
+        "Treat Yo Self"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pnr-018",
+      "q": "What filming style does Parks and Recreation use?",
+      "choices": [
+        "Multi-camera with a laugh track",
+        "Mockumentary with talking-head interviews",
+        "Animated sketch format",
+        "Live audience variety show"
       ],
       "correct": 1
     },
     {
       "id": "pnr-019",
-      "q": "Who is a city manager / boss figure at times?",
+      "q": "Which actor plays Ron Swanson?",
       "choices": [
-        "A shark",
-        "A pirate",
-        "Chris / various bosses",
-        "A wizard"
+        "Rob Lowe",
+        "Adam Scott",
+        "Nick Offerman",
+        "Jim O'Heir"
       ],
       "correct": 2
     },
     {
       "id": "pnr-020",
-      "q": "What is Ben's nerdy love often?",
+      "q": "What is the name of the complicated board game Ben Wyatt invents?",
       "choices": [
-        "Only cars",
-        "Nerdy games like Cones of Dunshire",
-        "Only sports",
-        "Only cooking"
+        "Cones of Dunshire",
+        "Settlers of Pawnee",
+        "The Harvest Game",
+        "Dunshire Cones"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "pnr-021",
-      "q": "What city government department do the characters work in?",
+      "q": "What is the name of the parks department's beloved miniature horse?",
       "choices": [
-        "Police",
-        "Parks and Recreation",
-        "Fire department",
-        "School board"
+        "Li'l Sebastian",
+        "Pawnee Pete",
+        "Biscuit",
+        "Tiny Ron"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "pnr-022",
-      "q": "Which character is famous for loving waffles?",
+      "q": "Which diner is Leslie Knope's favourite place to eat waffles?",
       "choices": [
-        "April Ludgate",
-        "Leslie Knope",
-        "Ron Swanson",
-        "Ann Perkins"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "pnr-023",
-      "q": "What is Ron Swanson's favorite food?",
-      "choices": [
-        "Sushi",
-        "Salad",
-        "Breakfast food, especially bacon and eggs",
-        "Pizza"
+        "Paunch Burger",
+        "The Snakehole Lounge",
+        "JJ's Diner",
+        "The Bulge"
       ],
       "correct": 2
     },
     {
-      "id": "pnr-024",
-      "q": "What is Parks and Recreation about?",
+      "id": "pnr-023",
+      "q": "Which food is Ron Swanson famously devoted to?",
       "choices": [
-        "A government comedy about a parks department",
-        "A cooking show",
-        "A war drama",
-        "A detective series"
+        "Sushi and rice",
+        "Fresh garden salads",
+        "Cheese and wine",
+        "Bacon and other meats"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pnr-024",
+      "q": "What is the name of Andy Dwyer's band?",
+      "choices": [
+        "Mouse Rat",
+        "The Pawnee Rangers",
+        "The Snakeholes",
+        "The Waffles"
       ],
       "correct": 0
     },
     {
       "id": "pnr-025",
-      "q": "What park project is Leslie passionate about in Pawnee?",
+      "q": "What is the name of the park built on the empty lot Leslie champions for years?",
       "choices": [
-        "The lot",
-        "The plaza",
-        "The Pawnee Commons / parks they work on",
-        "The lake"
+        "Pawnee Commons",
+        "Ramsett Park",
+        "The Bulge",
+        "Eagleton Green"
       ],
-      "correct": 2
+      "correct": 0
     }
   ]
 }

@@ -17,12 +17,12 @@
       "id": "ucn-002",
       "q": "What is the primary purpose of the Fourth Amendment to the US Constitution?",
       "choices": [
-        "Preventing unreasonable searches and seizures",
         "Protecting against imprisonment without due process",
+        "Preventing unreasonable searches and seizures",
         "Protecting the right to keep and bear arms",
         "Preventing cruel and unusual punishments"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "ucn-003",
@@ -39,12 +39,12 @@
       "id": "ucn-004",
       "q": "What are the first ten amendments to the Constitution called?",
       "choices": [
+        "Bill of Rights",
         "Emancipation Proclamation",
         "Federalist Papers",
-        "Bill of Rights",
         "Articles of Confederation"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "ucn-005",
@@ -94,23 +94,23 @@
       "id": "ucn-009",
       "q": "Which amendment abolished slavery?",
       "choices": [
-        "13th Amendment",
         "14th Amendment",
         "19th Amendment",
+        "13th Amendment",
         "15th Amendment"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "ucn-010",
       "q": "Which amendment granted women the right to vote?",
       "choices": [
         "15th Amendment",
-        "18th Amendment",
         "19th Amendment",
+        "18th Amendment",
         "21st Amendment"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "ucn-011",
@@ -118,10 +118,10 @@
       "choices": [
         "The Declaration of Independence",
         "Federal statute",
-        "The Constitution",
-        "The Bill of Rights"
+        "The Bill of Rights",
+        "The Constitution"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "ucn-012",
@@ -150,33 +150,33 @@
       "q": "What is the term length for a U.S. Senator?",
       "choices": [
         "8 years",
-        "4 years",
         "2 years",
-        "6 years"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "ucn-015",
-      "q": "Which branch can declare laws unconstitutional?",
-      "choices": [
-        "Executive",
-        "Federal",
-        "Judicial",
-        "Legislative"
+        "6 years",
+        "4 years"
       ],
       "correct": 2
     },
     {
-      "id": "ucn-016",
-      "q": "What fraction of Congress can override a presidential veto?",
+      "id": "ucn-015",
+      "q": "Which branch of government can declare laws unconstitutional?",
       "choices": [
-        "One-half",
-        "Two-thirds",
-        "Three-fourths",
-        "Three-fifths"
+        "The executive branch",
+        "The judicial branch",
+        "The legislative branch",
+        "The federal bureaucracy"
       ],
       "correct": 1
+    },
+    {
+      "id": "ucn-016",
+      "q": "What fraction of each house of Congress is needed to override a presidential veto?",
+      "choices": [
+        "One-half",
+        "Three-fourths",
+        "Three-fifths",
+        "Two-thirds"
+      ],
+      "correct": 3
     },
     {
       "id": "ucn-017",
@@ -194,15 +194,15 @@
       "q": "How many people are in the U.S. House of Representatives?",
       "choices": [
         "260",
+        "435",
         "415",
-        "50",
-        "435"
+        "50"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "ucn-019",
-      "q": "Who was the longest-serving senator in US history, serving from 1959 to 2010?",
+      "q": "Who is the longest-serving U.S. senator in history, with service from 1959 to 2010?",
       "choices": [
         "Strom Thurmond",
         "Joe Biden",
@@ -213,69 +213,69 @@
     },
     {
       "id": "ucn-020",
-      "q": "Which of these is NOT one of Donald Trump's children?",
+      "q": "What is the minimum age to serve in the U.S. House of Representatives?",
       "choices": [
-        "Eric",
-        "Julius",
-        "Donald Jr.",
-        "Ivanka"
+        "21",
+        "25",
+        "30",
+        "35"
       ],
       "correct": 1
     },
     {
       "id": "ucn-021",
-      "q": "What is centralism?",
+      "q": "Which amendment lowered the voting age to 18?",
       "choices": [
-        "Concentration of power and authority in a central organization.",
-        "Conforming to one single common political agenda.",
-        "Remaining politically neutral.",
-        "The grey area in the spectrum of political left and right."
+        "The 24th Amendment",
+        "The 19th Amendment",
+        "The 23rd Amendment",
+        "The 26th Amendment"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "ucn-022",
-      "q": "How many branches of government are there?",
+      "q": "Which article of the Constitution establishes the presidency?",
       "choices": [
-        "Two",
-        "Four",
-        "Five",
-        "Three"
+        "Article I",
+        "Article III",
+        "Article V",
+        "Article II"
       ],
       "correct": 3
     },
     {
       "id": "ucn-023",
-      "q": "What are the three branches?",
+      "q": "What are the three branches of the U.S. federal government?",
       "choices": [
-        "Army, navy, air force",
-        "Senate, House, President",
+        "Federal, state, and local",
+        "Senate, House, and President",
         "Legislative, executive, and judicial",
-        "State, local, and federal"
+        "Military, judicial, and civilian"
       ],
       "correct": 2
     },
     {
       "id": "ucn-024",
-      "q": "What document lists the first 10 amendments?",
+      "q": "Where did the Constitutional Convention of 1787 take place?",
       "choices": [
-        "The Federalist Papers",
-        "The Bill of Rights",
-        "The Declaration of Independence",
-        "The Constitution itself"
+        "Philadelphia",
+        "Boston",
+        "New York City",
+        "Annapolis"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "ucn-025",
-      "q": "Who is the head of the executive branch?",
+      "q": "Who is the head of the executive branch of the U.S. government?",
       "choices": [
-        "The President",
         "The Chief Justice",
-        "The Speaker",
-        "The Vice President only"
+        "The Speaker of the House",
+        "The President",
+        "The Vice President"
       ],
-      "correct": 0
+      "correct": 2
     }
   ]
 }

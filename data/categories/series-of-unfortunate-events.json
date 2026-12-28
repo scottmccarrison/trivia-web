@@ -4,432 +4,432 @@
   "questions": [
     {
       "id": "asoue-001",
-      "q": "Who wrote A Series of Unfortunate Events?",
+      "q": "Who wrote the A Series of Unfortunate Events books?",
       "choices": [
-        "Lemony Snicket (Daniel Handler)",
-        "Rick Riordan",
-        "Jeff Kinney",
-        "C.S. Lewis"
+        "Lemony Snicket",
+        "Jasper Fforde",
+        "Philip Pullman",
+        "Eoin Colfer"
       ],
       "correct": 0
     },
     {
       "id": "asoue-002",
-      "q": "What are the three siblings' names?",
+      "q": "What family name do the three orphans share?",
       "choices": [
-        "Only Violet",
-        "Katniss and Prim",
-        "Harry and Ron",
-        "Violet, Klaus, and Sunny Baudelaire"
+        "Snicket",
+        "Baudelaire",
+        "Quagmire",
+        "Denouement"
       ],
       "correct": 1
     },
     {
       "id": "asoue-003",
-      "q": "What is Violet known for?",
+      "q": "Which Baudelaire sibling is the inventor?",
       "choices": [
-        "Flying",
-        "Farming",
-        "Inventing / mechanical skill",
-        "Cooking"
+        "Klaus",
+        "Sunny",
+        "Violet",
+        "Duncan"
       ],
       "correct": 2
     },
     {
       "id": "asoue-004",
-      "q": "What is Klaus known for?",
+      "q": "Which Baudelaire sibling loves books and research?",
       "choices": [
-        "Farming",
-        "Reading and research",
-        "Boxing",
-        "Singing"
+        "Violet",
+        "Sunny",
+        "Isadora",
+        "Klaus"
       ],
       "correct": 3
     },
     {
       "id": "asoue-005",
-      "q": "What is Sunny known for?",
+      "q": "What is baby Sunny's most memorable feature in the books?",
       "choices": [
-        "Being a baby with surprising bites / skills",
-        "Being a coach",
-        "Being a pilot",
-        "Being a judge"
+        "Very sharp teeth",
+        "A pet snake",
+        "A tiny violin",
+        "A wooden leg"
       ],
       "correct": 0
     },
     {
       "id": "asoue-006",
-      "q": "Who is the terrible villain count?",
+      "q": "Who is the villain who hunts the Baudelaire fortune?",
       "choices": [
-        "Count Chocula",
-        "Dracula",
-        "Voldemort",
-        "Count Olaf"
+        "Uncle Monty",
+        "Count Olaf",
+        "Mr. Poe",
+        "Vice Principal Nero"
       ],
       "correct": 1
     },
     {
       "id": "asoue-007",
-      "q": "What do the Baudelaires face?",
+      "q": "What did the Baudelaire parents leave behind that Olaf is after?",
       "choices": [
-        "Farming",
-        "Cooking",
-        "Misfortune and ordeals with brains and heart",
-        "Easy wins"
+        "A mansion",
+        "A library",
+        "A large fortune",
+        "A sugar bowl"
       ],
       "correct": 2
     },
     {
       "id": "asoue-008",
-      "q": "What is Olaf known for?",
+      "q": "Which features identify Count Olaf?",
       "choices": [
-        "Farming",
-        "Disguises and scheming",
-        "Kindness",
-        "Sleeping"
+        "A hook and a wooden leg",
+        "A beard and a monocle",
+        "A scar and an eyepatch",
+        "A unibrow and an eye tattoo"
       ],
       "correct": 3
     },
     {
       "id": "asoue-009",
-      "q": "Who is Mr. Poe?",
+      "q": "Who is the banker who keeps placing the orphans with new guardians?",
       "choices": [
-        "The banker who helps (sometimes poorly)",
-        "A coach",
-        "A pilot",
-        "A chef"
+        "Mr. Poe",
+        "Uncle Monty",
+        "Count Olaf",
+        "Justice Strauss"
       ],
       "correct": 0
     },
     {
       "id": "asoue-010",
-      "q": "What is Sunny's baby talk often like?",
+      "q": "What is Mr. Poe known for doing constantly?",
       "choices": [
-        "Silent",
-        "Long speeches",
-        "Opera",
-        "Expressive bites / sounds"
+        "Losing his glasses",
+        "Coughing",
+        "Writing letters",
+        "Sleeping in meetings"
       ],
       "correct": 1
     },
     {
       "id": "asoue-011",
-      "q": "What is Count Olaf's goal?",
+      "q": "Why does Count Olaf keep chasing the Baudelaires?",
       "choices": [
-        "To sleep",
-        "To farm",
-        "To steal the fortune",
-        "To help"
+        "To recruit them for his troupe",
+        "To get revenge on Mr. Poe",
+        "To steal their inheritance",
+        "To recover the sugar bowl"
       ],
       "correct": 2
     },
     {
       "id": "asoue-012",
-      "q": "What are the names of the three Baudelaire orphans?",
+      "q": "What are the first names of the three Baudelaire orphans?",
       "choices": [
-        "The Snickets",
-        "Violet, Klaus, and Sunny",
-        "Violet, Klaus, and Sunny Baudelaire",
-        "Violet, Sunny, and Klaus"
+        "Violet, Sunny, and Duncan",
+        "Violet, Klaus, and Isadora",
+        "Klaus, Sunny, and Quigley",
+        "Violet, Klaus, and Sunny"
       ],
       "correct": 3
     },
     {
       "id": "asoue-013",
-      "q": "What is Violet's talent?",
+      "q": "How does Violet show she is working on an invention?",
       "choices": [
-        "Inventing",
-        "Reading",
-        "Biting",
-        "Singing"
+        "She ties up her hair",
+        "She bites her ribbon",
+        "She reads a blueprint",
+        "She hums a tune"
       ],
       "correct": 0
     },
     {
       "id": "asoue-014",
-      "q": "What is Klaus's talent?",
+      "q": "What is Klaus's talent that helps the siblings out of trouble?",
       "choices": [
-        "Inventing",
-        "Biting",
-        "Running",
-        "Reading and research"
+        "Repairing machines",
+        "Remembering what he has read",
+        "Cooking meals",
+        "Climbing buildings"
       ],
       "correct": 1
     },
     {
       "id": "asoue-015",
-      "q": "What is Sunny's talent (the baby)?",
+      "q": "How does baby Sunny usually get herself out of trouble?",
       "choices": [
-        "Reading",
-        "Cooking",
-        "Biting with very sharp teeth",
-        "Inventing"
+        "Shouting loudly",
+        "Hiding away",
+        "Biting things",
+        "Crying for help"
       ],
       "correct": 2
     },
     {
       "id": "asoue-016",
-      "q": "Who is the villain who wants their fortune?",
+      "q": "Which disguise does Count Olaf use in The Wide Window?",
       "choices": [
-        "Mr. Poe",
-        "Count Olaf",
-        "Uncle Monty",
-        "Aunt Josephine"
+        "Stefano the lab assistant",
+        "Coach Genghis",
+        "Shirley the receptionist",
+        "Captain Sham"
       ],
       "correct": 3
     },
     {
       "id": "asoue-017",
-      "q": "What is Count Olaf's famous disguise style?",
+      "q": "In which book does Olaf pose as Stefano, a lab assistant?",
       "choices": [
-        "Obvious disguises that somehow fool adults",
-        "Invisible cloaks",
-        "Magic spells",
-        "Perfect masks"
+        "The Reptile Room",
+        "The Wide Window",
+        "The Miserable Mill",
+        "The Austere Academy"
       ],
       "correct": 0
     },
     {
       "id": "asoue-018",
-      "q": "What is the name of the banker / family friend?",
+      "q": "Who is the reptile-loving guardian in The Reptile Room?",
       "choices": [
-        "Mr. Poe is the banker",
+        "Aunt Josephine",
         "Uncle Monty",
         "Sir",
-        "Mr. Poe"
+        "Vice Principal Nero"
       ],
       "correct": 1
     },
     {
       "id": "asoue-019",
-      "q": "What is the name of the first guardian who loves reptiles?",
+      "q": "What creature killed Aunt Josephine's husband at Lake Lachrymose?",
       "choices": [
-        "Count Olaf",
-        "Sir",
-        "Uncle Monty",
-        "Aunt Josephine"
+        "The vipers",
+        "The eels",
+        "The Lachrymose Leeches",
+        "The giant crabs"
       ],
       "correct": 2
     },
     {
       "id": "asoue-020",
-      "q": "What is the name of the aunt who is afraid of everything?",
+      "q": "What subject is Aunt Josephine passionate about?",
       "choices": [
-        "Aunt Julie",
-        "Aunt Josephine",
-        "Aunt Josephine is the lake aunt",
-        "Aunt Spats"
+        "Music",
+        "Cooking",
+        "Sailing",
+        "Grammar"
       ],
       "correct": 3
     },
     {
       "id": "asoue-021",
-      "q": "What is the name of the secret organization?",
+      "q": "What is the name of the secret society the orphans keep encountering?",
       "choices": [
-        "The Baudelaire Club",
+        "V.F.D.",
+        "The Daily Punctilio",
         "The Snicket Society",
-        "The Olaf Order",
-        "V.F.D."
+        "The Olaf Order"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "asoue-022",
-      "q": "What does V.F.D. stand for in the books?",
+      "q": "In the books, what does V.F.D. most commonly stand for?",
       "choices": [
-        "Villain Fighting Dept",
-        "Violet Family Dept",
-        "Volunteer Fire Department / secret society",
-        "Very Fine Detectives"
+        "Very Fine Detectives",
+        "Volunteer Fire Department",
+        "Violet Family Descendants",
+        "Villain Fighting Division"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "asoue-023",
-      "q": "What is the name of the author character who narrates?",
+      "q": "Who narrates the Baudelaires' story in the books?",
       "choices": [
         "Mr. Poe",
+        "Uncle Monty",
         "Lemony Snicket",
-        "Daniel Handler",
         "Count Olaf"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "asoue-024",
-      "q": "What is the name of Count Olaf's tattoo?",
+      "q": "What is the design of Count Olaf's tattoo?",
       "choices": [
-        "An eye",
         "A snake",
-        "A bird",
-        "A flower"
+        "An anchor",
+        "A raven",
+        "An eye"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "asoue-025",
-      "q": "What is the name of the eye tattoo meaning?",
+      "q": "Where does Count Olaf have his eye tattoo?",
       "choices": [
-        "A pirate mark",
-        "A birthmark",
-        "A sticker",
-        "Olaf / the fire / V.F.D. mysteries"
+        "On his ankle",
+        "On his wrist",
+        "On his neck",
+        "On his shoulder"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "asoue-026",
-      "q": "What is the name of the school with the terrible cafeteria?",
+      "q": "What is the name of the school in The Austere Academy?",
       "choices": [
-        "Olaf School",
         "Sunny Prep",
         "Prufrock Preparatory School",
-        "Baudelaire Academy"
+        "Baudelaire Academy",
+        "Olaf Academy"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "asoue-027",
-      "q": "What is the name of the island / carnival danger?",
+      "q": "Who runs Prufrock Preparatory School?",
       "choices": [
-        "Candy island",
-        "Carnival / The Grim Grotto / island books",
-        "Space island",
-        "Dino island"
+        "Coach Genghis",
+        "Carmelita Spats",
+        "Vice Principal Nero",
+        "Mr. Poe"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "asoue-028",
-      "q": "What is the name of the submarine book?",
+      "q": "What is the name of the submarine in The Grim Grotto?",
       "choices": [
-        "The Grim Grotto",
-        "The Slippery Slope",
-        "The End",
-        "The Vile Village"
+        "The Carmelita",
+        "The White Whale",
+        "The Denouement",
+        "The Queequeg"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "asoue-029",
-      "q": "What is the name of the village book where they are almost burned?",
+      "q": "In which book are the Baudelaires nearly burned at the stake?",
       "choices": [
+        "The Vile Village",
+        "The Hostile Hospital",
         "The Slippery Slope",
-        "The Carnivorous Carnival",
-        "The Austere Academy",
-        "The Vile Village"
+        "The Grim Grotto"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "asoue-030",
-      "q": "What is the name of the mountain / slope book?",
+      "q": "What is the title of the twelfth book, set largely in a hotel?",
       "choices": [
-        "The End",
+        "The Ersatz Elevator",
         "The Penultimate Peril",
-        "The Slippery Slope",
-        "The Vile Village"
+        "The End",
+        "The Hostile Hospital"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "asoue-031",
-      "q": "What is the name of the final book?",
+      "q": "What is the title of the thirteenth and final book?",
       "choices": [
-        "The End of Olaf",
-        "The End",
         "The Beginning",
-        "The Last"
+        "The Last Days",
+        "The End",
+        "The Final Peril"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "asoue-032",
-      "q": "What is the name of the carnival book?",
+      "q": "Which book takes place largely at Madame Lulu's carnival?",
       "choices": [
-        "The Carnivorous Carnival",
-        "The Freaky Carnival",
-        "The Circus",
-        "The Show"
+        "The Slippery Slope",
+        "The Vile Village",
+        "The Miserable Mill",
+        "The Carnivorous Carnival"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "asoue-033",
-      "q": "What is the name of the hotel / penthouse book?",
+      "q": "What is the name of the lumbermill in The Miserable Mill?",
       "choices": [
-        "The Hotel Olaf",
-        "The Last Resort",
-        "The Vile Hotel",
-        "The Penultimate Peril"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "asoue-034",
-      "q": "What is the name of the mill / hospital book?",
-      "choices": [
-        "The Hostile Hotel",
-        "The Hospital Hill",
-        "The Hostile Hospital",
-        "The Hospital of Doom"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "asoue-035",
-      "q": "What is the name of the elevator / building book?",
-      "choices": [
-        "The Building",
-        "The Ersatz Elevator",
-        "The Endless Elevator",
-        "The Elevator"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "asoue-036",
-      "q": "What is the name of the window / house book?",
-      "choices": [
-        "The Wide Window",
-        "The Wobbly Window",
-        "The Window",
-        "The House"
+        "The Lucky Smells Lumbermill",
+        "The Austere Lumbermill",
+        "The Grim Mill",
+        "The Paltryville Sawmill"
       ],
       "correct": 0
     },
     {
-      "id": "asoue-037",
-      "q": "What is the name of the reptile room?",
+      "id": "asoue-034",
+      "q": "What is the name of the hospital in The Hostile Hospital?",
       "choices": [
-        "The Snake Room",
-        "The Animal Room",
-        "The Lizard Lab",
-        "The Reptile Room"
+        "Hotel Denouement",
+        "Heimlich Hospital",
+        "Prufrock Infirmary",
+        "Mount Lachrymose"
       ],
       "correct": 1
     },
     {
-      "id": "asoue-038",
-      "q": "What is the name of the first book?",
+      "id": "asoue-035",
+      "q": "Which book is set in the fashionable penthouse at 667 Dark Avenue?",
       "choices": [
+        "The Vile Village",
         "The Wide Window",
-        "The Miserable Mill",
-        "The Bad Beginning",
-        "The Reptile Room"
+        "The Ersatz Elevator",
+        "The Bad Beginning"
       ],
       "correct": 2
     },
     {
-      "id": "asoue-039",
-      "q": "What is the name of the second book?",
+      "id": "asoue-036",
+      "q": "What is the title of the third book, set beside Lake Lachrymose?",
       "choices": [
-        "The Ersatz Elevator",
+        "The Miserable Mill",
         "The Reptile Room",
+        "The Bad Beginning",
+        "The Wide Window"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "asoue-037",
+      "q": "What is the title of the second book in the series?",
+      "choices": [
+        "The Reptile Room",
+        "The Wide Window",
         "The Bad Beginning",
         "The Austere Academy"
       ],
-      "correct": 3
+      "correct": 0
+    },
+    {
+      "id": "asoue-038",
+      "q": "In The Bad Beginning, what play does Count Olaf force Violet to appear in?",
+      "choices": [
+        "The Marvelous Marriage",
+        "The Dream Player",
+        "The Vile Village Pageant",
+        "The Austere Play"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "asoue-039",
+      "q": "Who plays Count Olaf in the television series of the books?",
+      "choices": [
+        "Jim Carrey",
+        "Daniel Handler",
+        "Neil Patrick Harris",
+        "Will Arnett"
+      ],
+      "correct": 2
     }
   ]
 }

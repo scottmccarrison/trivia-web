@@ -15,12 +15,12 @@
     },
     {
       "id": "mat-002",
-      "q": "What is Matilda's special talent / power?",
+      "q": "What is Matilda's special power?",
       "choices": [
-        "Flying",
+        "Flight",
         "Invisibility",
         "Super strength",
-        "Telekinesis / moving things with her mind"
+        "Telekinesis"
       ],
       "correct": 3
     },
@@ -37,58 +37,58 @@
     },
     {
       "id": "mat-004",
-      "q": "Who is the scary headmistress?",
+      "q": "Who is the scary headmistress of Crunchem Hall?",
       "choices": [
-        "Miss Piggy",
         "Miss Trunchbull",
         "Miss Honey",
-        "Miss Frizzle"
+        "Mrs. Wormwood",
+        "Mrs. Phelps"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "mat-005",
-      "q": "What does Matilda love to do?",
+      "q": "What does Matilda love to do more than anything?",
       "choices": [
         "Read books",
-        "Race cars",
-        "Farm",
-        "Cook"
+        "Play sports",
+        "Watch television",
+        "Bake cakes"
       ],
       "correct": 0
     },
     {
       "id": "mat-006",
-      "q": "What are Matilda's parents like at first?",
+      "q": "How do Matilda's parents treat her at the start of the story?",
       "choices": [
-        "Perfect",
-        "Silent",
-        "Royalty",
-        "Not very kind / neglectful of her gifts"
+        "They dote on her",
+        "They neglect and belittle her",
+        "They are strict but fair",
+        "They boast about her"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "mat-007",
-      "q": "What is Miss Trunchbull's favorite punishment?",
+      "q": "What is Miss Trunchbull's signature punishment for naughty pupils?",
       "choices": [
-        "No recess",
-        "Lines only",
-        "The Chokey / cruel locks",
-        "Extra homework"
+        "The Chokey",
+        "Extra homework",
+        "Loss of playtime",
+        "Writing lines"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "mat-008",
-      "q": "What is the name of Matilda's parents' attitude toward books?",
+      "q": "What do Matilda's parents think of her reading habits?",
       "choices": [
-        "They write books",
-        "They do not value reading",
-        "They run a library",
-        "They are teachers"
+        "A waste of time",
+        "A sign of genius",
+        "A marketable skill",
+        "A family tradition"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "mat-009",
@@ -103,45 +103,45 @@
     },
     {
       "id": "mat-010",
-      "q": "What is Miss Honey's relationship to Trunchbull?",
+      "q": "In Roald Dahl's book, what is Miss Honey's relationship to Miss Trunchbull?",
       "choices": [
         "Her mother",
-        "Her teacher only",
-        "Trunchbull is her aunt / cruel guardian",
-        "Her sister"
+        "Her sister",
+        "Her aunt",
+        "Her cousin"
       ],
       "correct": 2
     },
     {
       "id": "mat-011",
-      "q": "What does Matilda do to get back at her father?",
+      "q": "How does Matilda get back at her father for his meanness?",
       "choices": [
-        "Moves to school",
-        "Pranks with clever tricks",
-        "Runs away",
-        "Calls the police"
+        "Plays clever pranks on him",
+        "Runs away from home",
+        "Reports him to the police",
+        "Argues with him openly"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "mat-012",
-      "q": "What is the name of the library where Matilda reads?",
+      "q": "Where does young Matilda go to read widely?",
       "choices": [
-        "The public library / Mrs. Phelps's library",
-        "The school library only",
-        "Her closet",
-        "The bookstore"
+        "The public library",
+        "The school library",
+        "The village bookshop",
+        "The mobile library"
       ],
       "correct": 0
     },
     {
       "id": "mat-013",
-      "q": "Whose family home does Miss Trunchbull live in?",
+      "q": "What house does Miss Trunchbull live in?",
       "choices": [
         "Miss Honey's family home",
-        "The school",
-        "The library",
-        "Matilda's house"
+        "Matilda's family home",
+        "The school boarding house",
+        "The village hall"
       ],
       "correct": 0
     },
@@ -149,32 +149,32 @@
       "id": "mat-014",
       "q": "What does Miss Honey live in at first?",
       "choices": [
-        "The school",
-        "A castle",
         "A tiny cottage",
-        "A mansion"
+        "A large farmhouse",
+        "A town flat",
+        "A boarding house"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "mat-015",
-      "q": "What is the name of the cake-eating punishment scene?",
+      "q": "What does Miss Trunchbull force Bruce Bogtrotter to eat in front of the school?",
       "choices": [
-        "The lines",
-        "Bruce Bogtrotter and the chocolate cake",
-        "The Chokey",
-        "The hammer throw"
+        "A giant chocolate cake",
+        "A stack of jam tarts",
+        "A bowl of porridge",
+        "A plate of sausages"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "mat-016",
-      "q": "What is the name of the boy forced to eat a giant cake?",
+      "q": "Which boy is forced to eat an entire chocolate cake as a punishment?",
       "choices": [
         "Bruce Bogtrotter",
-        "Harry Wormwood",
         "Nigel",
-        "Lavender"
+        "Eric",
+        "Michael Wormwood"
       ],
       "correct": 0
     },
@@ -191,51 +191,51 @@
     },
     {
       "id": "mat-018",
-      "q": "What kind of school does Matilda go to?",
+      "q": "What is Crunchem Hall like under Miss Trunchbull?",
       "choices": [
-        "A boarding beach school",
-        "A music school",
-        "A strict school with a cruel headmistress",
-        "A magic school"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "mat-019",
-      "q": "What is the name of the author who also wrote Charlie and the Chocolate Factory?",
-      "choices": [
-        "Jeff Kinney",
-        "Roald Dahl",
-        "Judy Blume",
-        "Dav Pilkey"
+        "A gentle village school",
+        "A strictly run harsh school",
+        "A prestigious private academy",
+        "A tiny rural school"
       ],
       "correct": 1
     },
     {
+      "id": "mat-019",
+      "q": "Which of these books was also written by the author of Matilda?",
+      "choices": [
+        "Charlie and the Chocolate Factory",
+        "Charlotte's Web",
+        "The Jungle Book",
+        "Peter Pan"
+      ],
+      "correct": 0
+    },
+    {
       "id": "mat-020",
-      "q": "What does Matilda use to write on the blackboard with her mind?",
+      "q": "What does Matilda move with her mind to write on the blackboard?",
       "choices": [
         "Chalk",
-        "Ink",
-        "Paint",
-        "Charcoal"
+        "A pen",
+        "A brush",
+        "An eraser"
       ],
       "correct": 0
     },
     {
       "id": "mat-021",
-      "q": "What is the name of the movie with the cake scene and Trunchbull?",
+      "q": "What was the title of the 1996 film adaptation of Roald Dahl's book?",
       "choices": [
-        "Matilda the Musical",
-        "The Trunchbull",
-        "Honey",
+        "Miss Honey",
+        "The Wormwoods",
+        "Crunchem Hall",
         "Matilda"
       ],
       "correct": 3
     },
     {
       "id": "mat-022",
-      "q": "What is Miss Honey's first name in the book?",
+      "q": "What is Miss Honey's full first name in the book?",
       "choices": [
         "Jessica",
         "Joan",
@@ -246,23 +246,23 @@
     },
     {
       "id": "mat-023",
-      "q": "What does Matilda do at the end for Miss Honey?",
+      "q": "In Roald Dahl's book, how does Matilda help Miss Honey at the end?",
       "choices": [
-        "Moves away",
-        "Helps her get her house / freedom",
-        "Leaves school",
-        "Becomes headmistress"
+        "Helps her reclaim her home",
+        "Buys her a new house",
+        "Teaches her telekinesis",
+        "Makes her headmistress"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "mat-024",
-      "q": "What is the name of the wormwood family business?",
+      "q": "What is the Wormwood family business?",
       "choices": [
         "Used cars",
-        "Books",
-        "Bakery",
-        "Toys"
+        "Used furniture",
+        "A bakery",
+        "A toy shop"
       ],
       "correct": 0
     },
@@ -279,7 +279,7 @@
     },
     {
       "id": "mat-026",
-      "q": "What is the name of the cruel headmistress's first name?",
+      "q": "What is the cruel headmistress's first name?",
       "choices": [
         "Alice",
         "Amelia",
@@ -290,40 +290,40 @@
     },
     {
       "id": "mat-027",
-      "q": "What is the name of Matilda's classroom teacher who is not Miss Honey?",
+      "q": "What is the name of Miss Honey's father in the book?",
       "choices": [
-        "Miss Wormwood",
-        "Miss Trunchbull",
-        "Mrs. Phelps",
-        "Miss Honey"
+        "Dr. Magnus Honey",
+        "Dr. Harry Honey",
+        "Dr. Philip Honey",
+        "Dr. Stephen Honey"
       ],
       "correct": 0
     },
     {
       "id": "mat-028",
-      "q": "What is the name of the book-loving girl genius?",
+      "q": "What is Matilda's full name in Roald Dahl's book?",
       "choices": [
-        "Miss Honey",
-        "Lavender",
-        "Hortensia",
-        "Matilda Wormwood"
+        "Matilda Wormwood",
+        "Matilda Honey",
+        "Matilda Phelps",
+        "Matilda Trunchbull"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "mat-029",
-      "q": "What is the name of the scene where Trunchbull throws a girl?",
+      "q": "What does Miss Trunchbull grab hold of to throw Amanda Thripp?",
       "choices": [
-        "The Chokey",
-        "The lines",
-        "The pigtails hammer throw / Amanda Thripp",
-        "The cake scene"
+        "Her pigtails",
+        "Her school tie",
+        "Her wrist",
+        "Her collar"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "mat-030",
-      "q": "What is the name of the girl with pigtails who is thrown?",
+      "q": "Which girl does Miss Trunchbull throw by her pigtails?",
       "choices": [
         "Matilda",
         "Amanda Thripp",
@@ -334,51 +334,51 @@
     },
     {
       "id": "mat-031",
-      "q": "What is the name of the movie musical with songs?",
+      "q": "What is the stage musical based on Roald Dahl's book called?",
       "choices": [
         "Matilda the Musical",
-        "Matilda Sings",
-        "Roald Dahl's Music",
-        "The Trunchbull Songs"
+        "Oliver! the Musical",
+        "Annie the Musical",
+        "Billy Elliot the Musical"
       ],
       "correct": 0
     },
     {
       "id": "mat-032",
-      "q": "What is the name of the author's other famous chocolate book?",
+      "q": "What sport made Miss Trunchbull famous before she became a teacher?",
       "choices": [
-        "James and the Giant Peach",
-        "The BFG",
-        "Fantastic Mr. Fox",
-        "Charlie and the Chocolate Factory"
+        "Hammer throw",
+        "Shot put",
+        "Javelin throw",
+        "Discus throw"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "mat-033",
-      "q": "What is the name of the kind librarian / library patron?",
+      "q": "Who is the friendly librarian who encourages Matilda's reading?",
       "choices": [
-        "Mrs. Wormwood",
-        "Mrs. Trunchbull",
         "Mrs. Phelps",
-        "Mrs. Honey"
+        "Mrs. Wormwood",
+        "Mrs. Honey",
+        "Mrs. Trunchbull"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "mat-034",
-      "q": "What is the name of the parent who sells bad cars?",
+      "q": "Who is Matilda's father?",
       "choices": [
-        "Mr. Phelps",
         "Harry Wormwood",
-        "Mr. Honey",
-        "Mr. Trunchbull"
+        "Norman Wormwood",
+        "Walter Wormwood",
+        "Victor Wormwood"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "mat-035",
-      "q": "Who directed and starred in the 1996 Matilda film?",
+      "q": "Who directed the 1996 Matilda film and played Matilda's father?",
       "choices": [
         "Danny DeVito",
         "Robin Williams",
@@ -389,12 +389,12 @@
     },
     {
       "id": "mat-036",
-      "q": "What is the name of Roald Dahl's book about a giant peach?",
+      "q": "Who played Miss Trunchbull in the 1996 film?",
       "choices": [
-        "James and the Giant Peach",
-        "The BFG",
-        "Fantastic Mr. Fox",
-        "The Twits"
+        "Pam Ferris",
+        "Maggie Smith",
+        "Julie Walters",
+        "Emma Thompson"
       ],
       "correct": 0
     },
@@ -411,12 +411,12 @@
     },
     {
       "id": "mat-038",
-      "q": "What is the name of Matilda's big song in Matilda the Musical?",
+      "q": "In Matilda the Musical, which song does Matilda sing about characters such as Jack and Jill and Cinderella?",
       "choices": [
         "Naughty",
+        "Miracle",
         "When I Grow Up",
-        "Revolting Children",
-        "Quiet"
+        "Revolting Children"
       ],
       "correct": 0
     }

@@ -4,278 +4,278 @@
   "questions": [
     {
       "id": "tgp-001",
-      "q": "What is the name of the afterlife neighborhood?",
+      "q": "In the show, what is the heavenly afterlife destination called?",
       "choices": [
-        "The Mall",
+        "The Medium Place",
+        "The Neutral Place",
         "The Good Place",
-        "The Bad Place",
-        "The Medium Place"
+        "The High Place"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "tgp-002",
-      "q": "Who is the main character who ends up in the afterlife by mistake?",
+      "q": "Which actress plays Eleanor Shellstrop?",
       "choices": [
-        "Tahani Al-Jamil",
-        "Eleanor Shellstrop",
-        "Jason Mendoza",
-        "Chidi Anagonye"
+        "Kristen Bell",
+        "Jameela Jamil",
+        "D'Arcy Carden",
+        "Tiya Sircar"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "tgp-003",
-      "q": "Who is the ethics professor?",
+      "q": "Which actor plays the ethics professor Chidi Anagonye?",
       "choices": [
-        "Shawn",
-        "Chidi Anagonye",
-        "Derek",
-        "Michael"
+        "William Jackson Harper",
+        "Manny Jacinto",
+        "Marc Evan Jackson",
+        "Adam Scott"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "tgp-004",
-      "q": "Who is the architect and boss of the neighborhood?",
+      "q": "Who plays Michael, the architect who designs the neighborhood?",
       "choices": [
-        "Shawn",
-        "Michael",
-        "Janet",
-        "Tahani"
+        "Michael McKean",
+        "Mike O'Malley",
+        "Jason Mantzoukas",
+        "Ted Danson"
       ],
       "correct": 3
     },
     {
       "id": "tgp-005",
-      "q": "Who is Jason Mendoza's silly personality?",
+      "q": "Who does Jason Mendoza pretend to be in the fake Good Place?",
       "choices": [
-        "Former DJ / kind but clueless",
-        "Judge",
-        "Professor",
-        "Doctor"
+        "Pillboi, a Jacksonville DJ",
+        "Jianyu, a monk sworn to silence",
+        "Donkey Doug, a self-help guru",
+        "Trevor, a welcome host for newcomers"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tgp-006",
+      "q": "What was Tahani Al-Jamil known for during her life on Earth?",
+      "choices": [
+        "Hosting charity galas as a British socialite",
+        "Touring the world as a classical pianist",
+        "Running a chain of London restaurants",
+        "Presenting the evening news on television"
       ],
       "correct": 0
     },
     {
-      "id": "tgp-006",
-      "q": "What is Tahani known for?",
+      "id": "tgp-007",
+      "q": "Who created the sitcom The Good Place?",
       "choices": [
-        "Boxing",
-        "Charity and fame",
-        "Cooking",
-        "Being a wealthy philanthropist and socialite"
+        "Tina Fey",
+        "Greg Daniels",
+        "Mike Judge",
+        "Michael Schur"
       ],
       "correct": 3
     },
     {
-      "id": "tgp-007",
-      "q": "What show theme is huge?",
-      "choices": [
-        "Cooking",
-        "Sports",
-        "Ethics and being a better person",
-        "Space wars"
-      ],
-      "correct": 2
-    },
-    {
       "id": "tgp-008",
-      "q": "What food does Eleanor obsess over often?",
+      "q": "What do the neighborhood's many dessert shops sell instead of ice cream?",
       "choices": [
-        "Only water",
-        "Salad",
-        "Nothing",
+        "Sorbet",
+        "Gelato",
+        "Frozen custard",
         "Frozen yogurt"
       ],
       "correct": 3
     },
     {
       "id": "tgp-009",
-      "q": "What is a Bad Place?",
+      "q": "How does Eleanor Shellstrop die?",
       "choices": [
-        "Where bad souls go / a threat in the show",
-        "A mall",
-        "A school",
-        "A park"
+        "She is crushed by a falling air conditioner",
+        "She suffocates in a safe during a robbery",
+        "She is hit by a truck after runaway shopping carts",
+        "She is crushed by a falling golden statue"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "tgp-010",
-      "q": "Who is Janet on The Good Place?",
+      "q": "What kind of being is Janet?",
       "choices": [
-        "A chef",
-        "A demon",
-        "A human",
-        "An all-knowing assistant / being"
+        "A demon assigned to assist humans",
+        "A senior Good Place architect",
+        "A human soul who chose not to move on",
+        "An all-knowing being who makes anything"
       ],
       "correct": 3
     },
     {
       "id": "tgp-011",
-      "q": "What does Chidi struggle with?",
+      "q": "What personal flaw lands Chidi in the Bad Place?",
       "choices": [
-        "Running",
-        "Cooking",
-        "Making decisions / overthinking ethics",
-        "Singing"
+        "He is pathologically dishonest",
+        "He is consumed by jealousy",
+        "He cannot make decisions",
+        "He acts reckless and impulsive"
       ],
       "correct": 2
     },
     {
       "id": "tgp-012",
-      "q": "What is Michael's role in the neighborhood?",
+      "q": "What is Michael revealed to be at the end of season one?",
       "choices": [
-        "Baker",
-        "A human",
-        "A judge",
-        "The neighborhood architect (a demon)"
+        "A human who died and became an architect",
+        "A rogue angel who steals good souls",
+        "A demon designing an experimental torture",
+        "A simulation built by the real Good Place"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "tgp-013",
-      "q": "What must the characters learn?",
+      "q": "What nickname does the group of humans give themselves in later seasons?",
       "choices": [
-        "To grow and be good to each other",
-        "To quit",
-        "To cheat",
-        "To hide"
+        "The Soul Squad",
+        "The Ethics Committee",
+        "The Afterlife League",
+        "The Neighborhood Five"
       ],
       "correct": 0
     },
     {
       "id": "tgp-014",
-      "q": "What is the show's tone?",
+      "q": "On which network did the series originally air in the United States?",
       "choices": [
-        "War",
-        "Horror",
-        "Cooking",
-        "Thoughtful comedy about ethics and being good"
+        "ABC",
+        "NBC",
+        "Fox",
+        "CBS"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tgp-015",
+      "q": "Who plays Shawn, Michael's boss in the Bad Place?",
+      "choices": [
+        "Adam Scott",
+        "Jason Mantzoukas",
+        "Mike O'Malley",
+        "Marc Evan Jackson"
       ],
       "correct": 3
     },
     {
-      "id": "tgp-015",
-      "q": "Who is Shawn?",
+      "id": "tgp-016",
+      "q": "What does Michael call the way time works in the afterlife?",
       "choices": [
-        "A baker",
-        "A child",
-        "A Bad Place boss figure",
-        "A teacher"
+        "The Time Knife",
+        "The Burrito Rule",
+        "Jeremy Bearimy",
+        "The Pancake Fold"
       ],
       "correct": 2
     },
     {
-      "id": "tgp-016",
-      "q": "What do they do with big ideas in the show?",
+      "id": "tgp-017",
+      "q": "Which philosophy book recurs throughout the series as a running theme?",
       "choices": [
-        "Talk about plumbing",
-        "Play sports",
-        "Cook meals",
-        "Explore ethics and morality"
+        "John Rawls's A Theory of Justice",
+        "Derek Parfit's Reasons and Persons",
+        "Peter Singer's Animal Liberation",
+        "T. M. Scanlon's What We Owe to Each Other"
       ],
       "correct": 3
     },
     {
-      "id": "tgp-017",
-      "q": "What is Eleanor's best growth?",
+      "id": "tgp-018",
+      "q": "Which actress plays Gen, the Judge of the universe?",
       "choices": [
-        "Learning to care about others",
-        "Learning to hide",
-        "Learning to cheat",
-        "Learning to quit"
+        "Maya Rudolph",
+        "Amy Poehler",
+        "Tina Fey",
+        "Wanda Sykes"
       ],
       "correct": 0
     },
     {
-      "id": "tgp-018",
-      "q": "What is Janet able to do?",
-      "choices": [
-        "Bake cakes only",
-        "Nothing",
-        "Sleep",
-        "Make and do almost anything as a magical assistant"
-      ],
-      "correct": 3
-    },
-    {
       "id": "tgp-019",
-      "q": "Where does the story start?",
+      "q": "Who was granted a private Medium Place by the Judge?",
       "choices": [
-        "In space",
-        "Underwater",
-        "In a mysterious afterlife neighborhood",
-        "On a farm"
+        "Doug Forcett",
+        "Jeff the Doorman",
+        "Mindy St. Claire",
+        "Trevor the demon"
       ],
       "correct": 2
     },
     {
       "id": "tgp-020",
-      "q": "Who is the main character who wakes up in the afterlife?",
+      "q": "What is the name of the rebound boyfriend Janet creates for herself?",
       "choices": [
-        "Tahani Al-Jamil",
-        "Chidi Anagonye",
-        "Michael",
-        "Eleanor Shellstrop"
+        "Trevor",
+        "Glenn",
+        "Rufus",
+        "Derek"
       ],
       "correct": 3
     },
     {
       "id": "tgp-021",
-      "q": "What is the neighborhood called?",
+      "q": "In the show, what does IHOP stand for?",
       "choices": [
-        "The Good Place",
-        "The Bad Place",
-        "The Medium Place",
-        "Heaven"
+        "Interdimensional Hole of Pancakes",
+        "Interdimensional Hub of Portals",
+        "Infinite Hall of Possible Paths",
+        "Interplanetary House of Pancakes"
       ],
       "correct": 0
     },
     {
       "id": "tgp-022",
-      "q": "Who is the moral philosophy professor?",
+      "q": "What does Eleanor realise at the end of season one?",
       "choices": [
-        "Jason",
-        "Chidi Anagonye",
-        "Michael",
-        "Shawn"
+        "That Chidi is secretly a demon",
+        "That the neighborhood is the Bad Place",
+        "That Michael is really a human being",
+        "That she was sent there on purpose"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "tgp-023",
-      "q": "Who is the architect of the neighborhood?",
+      "q": "How many times had Michael rebooted his fake Good Place neighborhood?",
       "choices": [
-        "Trevor",
-        "Chidi",
-        "Michael",
-        "Shawn"
+        "802 times",
+        "108 times",
+        "500 times",
+        "1,000 times"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "tgp-024",
-      "q": "Who is the wealthy philanthropist?",
+      "q": "How do people in the Good Place choose to leave for good in the final season?",
       "choices": [
-        "Janet",
-        "Jason",
-        "Eleanor",
-        "Tahani Al-Jamil"
+        "By being reborn as a baby on Earth",
+        "By walking through a door when ready",
+        "By earning a final perfect point total",
+        "By dissolving into the ocean at sunset"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "tgp-025",
-      "q": "Who is the Florida DJ / monk?",
+      "q": "What does Chidi compare death to in the series finale?",
       "choices": [
-        "Jason Mendoza",
-        "Chidi",
-        "Michael",
-        "Tahani"
+        "A candle flame going out",
+        "A star slowly burning out",
+        "A leaf falling from a tree",
+        "A wave returning to the ocean"
       ],
-      "correct": 0
+      "correct": 3
     }
   ]
 }

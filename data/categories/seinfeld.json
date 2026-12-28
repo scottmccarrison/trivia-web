@@ -4,47 +4,47 @@
   "questions": [
     {
       "id": "sei-001",
-      "q": "What is Seinfeld often called about nothing?",
+      "q": "What is the name of the diner where the four friends regularly meet?",
       "choices": [
-        "A show about nothing",
-        "A cooking show",
-        "A war drama",
-        "A space show"
+        "Luke's Diner",
+        "Central Perk",
+        "Monk's Cafe",
+        "The Peach Pit"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "sei-002",
+      "q": "Which actor plays George Costanza?",
+      "choices": [
+        "Jason Alexander",
+        "Michael Richards",
+        "Jerry Stiller",
+        "Larry David"
       ],
       "correct": 0
     },
     {
-      "id": "sei-002",
-      "q": "Who is the main character based on a comedian?",
-      "choices": [
-        "Cosmo Kramer",
-        "George Costanza",
-        "Jerry Seinfeld",
-        "Newman"
-      ],
-      "correct": 2
-    },
-    {
       "id": "sei-003",
-      "q": "Who is Jerry's short, stressed best friend?",
+      "q": "Which actress plays Elaine Benes?",
       "choices": [
-        "Newman",
-        "Bania",
-        "George Costanza",
-        "Kramer"
+        "Heidi Swedberg",
+        "Julia Louis-Dreyfus",
+        "Liz Sheridan",
+        "Estelle Harris"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "sei-004",
-      "q": "Who is the wild neighbor who bursts into Jerry's apartment?",
+      "q": "Which actor plays the neighbor Cosmo Kramer?",
       "choices": [
-        "Newman",
-        "Jerry",
-        "George Costanza",
-        "Cosmo Kramer"
+        "Wayne Knight",
+        "Patrick Warburton",
+        "Jason Alexander",
+        "Michael Richards"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "sei-005",
@@ -52,230 +52,230 @@
       "choices": [
         "Cosmo",
         "Carl",
-        "Clark",
-        "Curtis"
+        "Cecil",
+        "Cory"
       ],
       "correct": 0
     },
     {
       "id": "sei-006",
-      "q": "What diner do they often visit?",
+      "q": "Who is Jerry's nemesis, the mailman?",
       "choices": [
-        "Luke's",
-        "Monk's Cafe",
-        "Reggie's",
-        "Pete's"
+        "Uncle Leo",
+        "David Puddy",
+        "Newman",
+        "Babu Bhatt"
       ],
       "correct": 2
     },
     {
       "id": "sei-007",
-      "q": "Who is Jerry's nemesis mailman?",
+      "q": "Which actor plays Newman?",
       "choices": [
-        "George",
-        "Puddy",
-        "Newman",
-        "Kramer"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "sei-008",
-      "q": "What is George's job situation often?",
-      "choices": [
-        "Firefighter",
-        "Doctor",
-        "Unemployed / struggling with jobs",
-        "Lawyer"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "sei-009",
-      "q": "What is Elaine's role?",
-      "choices": [
-        "Jerry's friend / coworker adventures",
-        "Jerry's sister",
-        "A coach",
-        "A judge"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "sei-010",
-      "q": "Who says 'No soup for you'?",
-      "choices": [
-        "Jerry",
-        "Elaine",
-        "George",
-        "The Soup Nazi"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "sei-011",
-      "q": "What is Elaine's last name?",
-      "choices": [
-        "Kramer",
-        "Seinfeld",
-        "Benes",
-        "Costanza"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "sei-012",
-      "q": "What is the last name of George's parents?",
-      "choices": [
-        "The Rosses",
-        "The Costanzas",
-        "The Benes family",
-        "The Newmans"
+        "Len Lesser",
+        "Wayne Knight",
+        "Phil Morris",
+        "Larry David"
       ],
       "correct": 1
     },
     {
-      "id": "sei-013",
-      "q": "What do they often do together?",
+      "id": "sei-008",
+      "q": "Who created Seinfeld alongside Jerry Seinfeld?",
       "choices": [
-        "Talk about tiny problems / eat / scheme",
-        "Build rockets",
-        "Farm",
-        "Fight wars"
+        "Larry Charles",
+        "George Shapiro",
+        "Jerry Stiller",
+        "Larry David"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "sei-009",
+      "q": "Which baseball team employs George Costanza?",
+      "choices": [
+        "The New York Mets",
+        "The Boston Red Sox",
+        "The New York Yankees",
+        "The Chicago Cubs"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "sei-010",
+      "q": "What is George's job with the Yankees?",
+      "choices": [
+        "Assistant to the traveling secretary",
+        "Spanish-language radio announcer",
+        "Director of ticket operations",
+        "Assistant to the grounds crew"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "sei-011",
+      "q": "What is the name of the fictional company George claims to work for?",
+      "choices": [
+        "Vandercamp Industries",
+        "Vandelay Industries",
+        "Pendelton and Company",
+        "Vandeveer Exports"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "sei-012",
+      "q": "Which actor plays George's father Frank Costanza in most of his appearances?",
+      "choices": [
+        "Barney Martin",
+        "Len Lesser",
+        "Phil Bruns",
+        "Jerry Stiller"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "sei-013",
+      "q": "Which actress plays George's mother Estelle Costanza?",
+      "choices": [
+        "Estelle Harris",
+        "Liz Sheridan",
+        "Heidi Swedberg",
+        "Estelle Parsons"
       ],
       "correct": 0
     },
     {
       "id": "sei-014",
-      "q": "What is Jerry's job?",
+      "q": "How does George's fiancee Susan Ross die?",
       "choices": [
-        "Doctor",
-        "Lawyer",
-        "Teacher",
-        "Stand-up comedian"
+        "She is killed in a car accident",
+        "She dies after licking toxic invitation envelopes",
+        "She moves to Memphis and is never seen again",
+        "She falls ill during a trip to Europe"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "sei-015",
-      "q": "What is a classic topic of their debates?",
+      "q": "In which episode is the holiday Festivus introduced?",
       "choices": [
-        "Chemistry",
-        "Astronomy",
-        "Social rules and small annoyances",
-        "Taxes only"
+        "\"The Contest\"",
+        "\"The Soup Nazi\"",
+        "\"The Strike\"",
+        "\"The Marine Biologist\""
       ],
       "correct": 2
     },
     {
       "id": "sei-016",
-      "q": "Who is David Puddy on Seinfeld?",
+      "q": "Who plays Elaine's on-again boyfriend David Puddy?",
       "choices": [
-        "A teacher",
-        "Elaine's boyfriend",
-        "Jerry's cousin",
-        "A mailman"
+        "Phil Morris",
+        "Patrick Warburton",
+        "John O'Hurley",
+        "Len Lesser"
       ],
       "correct": 1
     },
     {
       "id": "sei-017",
-      "q": "Seinfeld is set in which city?",
+      "q": "Which catalog company does Elaine work for in the later seasons?",
       "choices": [
-        "Los Angeles",
-        "Chicago",
-        "San Francisco",
-        "New York City"
+        "J. Peterman",
+        "L.L. Bean",
+        "Sharper Image",
+        "Sears"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "sei-018",
-      "q": "What does George often do?",
+      "q": "What do Jerry and George pitch to the NBC executives who consider hiring them?",
       "choices": [
-        "Sleep all day",
-        "Cook all day",
-        "Lie, scheme, and obsess over small things",
-        "Play sports"
+        "A sitcom pilot called \"Jerry\"",
+        "A stand-up television special",
+        "A late-night talk show format",
+        "A film about life on the road"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "sei-019",
-      "q": "What kind of show is Seinfeld?",
+      "q": "In the series finale, what law are the four friends convicted of violating?",
       "choices": [
-        "A cooking show",
-        "A sitcom about everyday life in New York",
-        "A detective drama",
-        "A sports show"
+        "A local noise ordinance",
+        "A Good Samaritan law",
+        "A zoning regulation",
+        "A contempt of court order"
       ],
       "correct": 1
     },
     {
       "id": "sei-020",
-      "q": "Who is the comedian at the center of the show?",
+      "q": "In which Massachusetts town does the Seinfeld finale take place?",
       "choices": [
-        "Cosmo Kramer",
-        "George Costanza",
-        "Jerry Seinfeld",
-        "Newman"
+        "Springfield",
+        "Salem",
+        "Stockbridge",
+        "Latham"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "sei-021",
-      "q": "Who is Jerry's best friend who is always scheming?",
+      "q": "Which actor plays Elaine's boss J. Peterman?",
       "choices": [
-        "George Costanza",
-        "Kramer",
-        "Newman",
-        "Puddy"
+        "John O'Hurley",
+        "Patrick Warburton",
+        "Phil Morris",
+        "Barney Martin"
       ],
       "correct": 0
     },
     {
       "id": "sei-022",
-      "q": "Who is the neighbor who slides into Jerry's apartment?",
+      "q": "Which episode revolves around the friends' wager over who can stay \"master of their domain\"?",
       "choices": [
-        "George",
-        "Newman",
-        "Elaine",
-        "Cosmo Kramer"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "sei-023",
-      "q": "Who is the ex-girlfriend / close friend?",
-      "choices": [
-        "Estelle",
-        "Marie",
-        "Elaine Benes",
-        "Susan"
+        "\"The Virgin\"",
+        "\"The Wager\"",
+        "\"The Contest\"",
+        "\"The Master\""
       ],
       "correct": 2
     },
     {
-      "id": "sei-024",
-      "q": "What is the show famously about?",
+      "id": "sei-023",
+      "q": "Who provides the voice of Yankees owner George Steinbrenner?",
       "choices": [
-        "Space",
-        "Cooking",
-        "War",
-        "Everyday life and small annoyances"
+        "Jerry Stiller",
+        "Larry David",
+        "Jason Alexander",
+        "George Shapiro"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "sei-024",
+      "q": "Which real New York restaurant was used for the exterior shots of Monk's Cafe?",
+      "choices": [
+        "Katz's Delicatessen",
+        "The Carnegie Deli",
+        "Russ and Daughters",
+        "Tom's Restaurant"
       ],
       "correct": 3
     },
     {
       "id": "sei-025",
-      "q": "What is George's famous lie about his job?",
+      "q": "How does Kramer usually enter Jerry's apartment?",
       "choices": [
-        "Marine biologist / architect lies",
-        "Doctor",
-        "Lawyer",
-        "Teacher"
+        "He knocks three times and waits",
+        "He slides straight in without knocking",
+        "He climbs in through the fire escape",
+        "He rings the downstairs buzzer"
       ],
-      "correct": 0
+      "correct": 1
     }
   ]
 }

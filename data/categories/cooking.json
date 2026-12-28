@@ -4,254 +4,254 @@
   "questions": [
     {
       "id": "cok-001",
-      "q": "What is the main ingredient in a classic French omelette?",
+      "q": "What is the base of a classic French omelette?",
       "choices": [
-        "Eggs",
-        "Flour",
-        "Cream cheese",
-        "Potato"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "cok-002",
-      "q": "Which cooking method uses hot fat to cook food quickly over high heat?",
-      "choices": [
-        "Braising",
-        "Sautéing or frying",
-        "Steaming",
-        "Poaching"
+        "Whipped cream",
+        "Beaten eggs",
+        "Mashed potato",
+        "Béchamel sauce"
       ],
       "correct": 1
     },
     {
-      "id": "cok-003",
-      "q": "What does \"al dente\" describe?",
+      "id": "cok-002",
+      "q": "Which method cooks food quickly in a small amount of hot fat?",
       "choices": [
-        "Vegetables pureed smooth",
-        "Bread baked twice",
-        "Pasta cooked firm to the bite",
-        "Meat cooked rare"
+        "Braising",
+        "Steaming",
+        "Sautéing",
+        "Poaching"
       ],
       "correct": 2
     },
     {
-      "id": "cok-004",
-      "q": "Which knife shape is best for rocking through herbs?",
+      "id": "cok-003",
+      "q": "What does it mean to sear meat?",
       "choices": [
-        "Boning knife",
-        "Cleaver",
-        "Paring knife",
-        "Chef's knife"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "cok-005",
-      "q": "What is mirepoix?",
-      "choices": [
-        "A mix of onion, carrot, and celery",
-        "A type of French pastry",
-        "A sugar syrup stage",
-        "A fish stock"
+        "Brown it quickly over high heat",
+        "Cook it gently in simmering stock",
+        "Steam it under a tight lid",
+        "Rest it before carving"
       ],
       "correct": 0
     },
     {
-      "id": "cok-006",
-      "q": "Which fat is used in a traditional roux?",
+      "id": "cok-004",
+      "q": "Which knife is the general-purpose choice for chopping vegetables?",
       "choices": [
-        "Milk only",
-        "Butter or oil",
-        "Olive oil only",
-        "Water"
+        "Chef's knife",
+        "Paring knife",
+        "Boning knife",
+        "Cleaver"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cok-005",
+      "q": "What traditional French mixture of vegetables is called a mirepoix?",
+      "choices": [
+        "Garlic, ginger and chili",
+        "Onion, carrot and celery",
+        "Tomato, pepper and onion",
+        "Leek, potato and cream"
       ],
       "correct": 1
+    },
+    {
+      "id": "cok-006",
+      "q": "What is a roux?",
+      "choices": [
+        "A syrup of sugar and water",
+        "A stock reduced until syrupy",
+        "Flour cooked in fat as a thickener",
+        "A paste of ground spices and oil"
+      ],
+      "correct": 2
     },
     {
       "id": "cok-007",
       "q": "What does it mean to blanch a vegetable?",
       "choices": [
-        "Marinate overnight",
-        "Cook in a slow oven",
-        "Briefly boil then cool in ice water",
-        "Fry until crisp"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "cok-008",
-      "q": "Which leavening agent makes bread rise by producing gas?",
-      "choices": [
-        "Salt",
-        "Baking soda only in ice water",
-        "Cornstarch",
-        "Yeast"
+        "Cook it slowly in a covered pot",
+        "Fry it until crisp and golden",
+        "Marinate it overnight in oil",
+        "Boil it briefly, then chill in ice water"
       ],
       "correct": 3
     },
     {
-      "id": "cok-009",
-      "q": "What is the term for cooking food in a sealed pouch in a water bath?",
+      "id": "cok-008",
+      "q": "What does it mean to zest a citrus fruit?",
       "choices": [
-        "Sous vide",
-        "Sauté",
-        "Flambé",
-        "Gratin"
+        "Grate away its colored outer peel",
+        "Squeeze out all of its juice",
+        "Trim off the white pith beneath the skin",
+        "Dry the slices slowly in an oven"
       ],
       "correct": 0
     },
     {
-      "id": "cok-010",
-      "q": "Which moist-heat method cooks food by submerging it in liquid just below a boil?",
+      "id": "cok-009",
+      "q": "What does it mean to braise meat?",
       "choices": [
-        "Deep-frying",
-        "Simmering or poaching",
-        "Grilling",
-        "Roasting"
+        "Brown it quickly in a very hot pan",
+        "Cook it slowly in a little liquid in a covered pot",
+        "Steam it over a pot of boiling water",
+        "Grill it directly over an open flame"
       ],
       "correct": 1
     },
     {
-      "id": "cok-011",
-      "q": "What does \"mise en place\" mean?",
+      "id": "cok-010",
+      "q": "Which moist-heat method cooks delicate food in liquid held just below simmering?",
       "choices": [
-        "Mix two batters",
-        "Cook at high heat",
-        "Everything in its place before cooking",
-        "Serve cold"
+        "Boiling",
+        "Deep-frying",
+        "Roasting",
+        "Poaching"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cok-011",
+      "q": "What does the French phrase \"mise en place\" mean in a kitchen?",
+      "choices": [
+        "Cooking over a very high flame",
+        "Plating food in restaurant style",
+        "Having everything prepared before cooking",
+        "Cleaning the kitchen after service"
       ],
       "correct": 2
     },
     {
       "id": "cok-012",
-      "q": "Which sugar stage is used for most hard candies?",
+      "q": "Which sugar stage is used for brittle hard candies that snap cleanly?",
       "choices": [
         "Soft ball",
         "Thread",
-        "Blonde caramel",
+        "Firm ball",
         "Hard crack"
       ],
       "correct": 3
     },
     {
       "id": "cok-013",
-      "q": "What is the primary thickener in a classic béchamel sauce?",
+      "q": "Which French mother sauce is made from milk thickened with a white roux?",
       "choices": [
-        "Flour (roux)",
-        "Gelatin",
-        "Egg yolk",
-        "Corn tortillas"
+        "Velouté",
+        "Béchamel",
+        "Hollandaise",
+        "Espagnole"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cok-014",
+      "q": "What does it mean to deglaze a pan?",
+      "choices": [
+        "Add liquid to dissolve the browned bits",
+        "Skim the fat from the surface",
+        "Cover the pan to trap the steam",
+        "Strain the sauce through a sieve"
       ],
       "correct": 0
     },
     {
-      "id": "cok-014",
-      "q": "What is cooking food in an oven called?",
-      "choices": [
-        "Grilling",
-        "Baking or roasting",
-        "Boiling",
-        "Sautéing"
-      ],
-      "correct": 1
-    },
-    {
       "id": "cok-015",
-      "q": "What is sautéing?",
+      "q": "What does it mean to fold an ingredient into a mixture?",
       "choices": [
-        "Grilling over flames",
-        "Boiling in water",
-        "Cooking quickly in a little fat over high heat",
-        "Baking slowly"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "cok-016",
-      "q": "What is the term for cooking food in hot fat in a pan?",
-      "choices": [
-        "Steaming",
-        "Poaching",
-        "Braising",
-        "Frying"
+        "Beat quickly until stiff",
+        "Heat until the mixture thickens",
+        "Chop finely and stir in",
+        "Combine gently so the air is kept in"
       ],
       "correct": 3
     },
     {
-      "id": "cok-017",
-      "q": "What does it mean to fold ingredients together?",
+      "id": "cok-016",
+      "q": "What is deep-frying?",
       "choices": [
-        "Pasta cooked so it is still slightly firm",
-        "Gently combining without deflating",
-        "Boiling hard",
-        "Chopping finely"
+        "Cooking food in a spoonful of oil",
+        "Cooking food over an open flame",
+        "Cooking food fully submerged in hot fat",
+        "Cooking food in a sealed pouch"
       ],
-      "correct": 1
+      "correct": 2
+    },
+    {
+      "id": "cok-017",
+      "q": "What does it mean to reduce a sauce?",
+      "choices": [
+        "Simmer it until it thickens",
+        "Thicken it with cornstarch",
+        "Sweeten it with honey",
+        "Cool it quickly over ice"
+      ],
+      "correct": 0
     },
     {
       "id": "cok-018",
-      "q": "What is a roux?",
+      "q": "What is a bain-marie?",
       "choices": [
-        "A spice",
-        "A paste of flour cooked in fat",
-        "A type of cheese",
-        "A kind of pasta"
+        "A flameproof dish for grilling",
+        "A water bath used for gentle, even heating",
+        "A rack used for cooling bread",
+        "A sieve used for straining stock"
       ],
       "correct": 1
     },
     {
       "id": "cok-019",
-      "q": "What temperature is water at a rolling boil (sea level)?",
+      "q": "At sea level, at what temperature does water boil?",
       "choices": [
-        "200°C / 392°F",
-        "50°C / 122°F",
+        "90°C / 194°F",
+        "110°C / 230°F",
         "100°C / 212°F",
-        "0°C / 32°F"
+        "120°C / 248°F"
       ],
       "correct": 2
     },
     {
       "id": "cok-020",
-      "q": "What is kneading?",
+      "q": "What is kneading dough for?",
       "choices": [
-        "Chopping vegetables",
-        "Whipping cream",
-        "Caramelizing onions",
-        "Working dough to develop gluten"
+        "Beating egg whites until stiff",
+        "Resting the dough in the fridge",
+        "Dusting a surface with flour",
+        "Working it to develop gluten"
       ],
       "correct": 3
     },
     {
       "id": "cok-021",
-      "q": "What does it mean to whip cream?",
+      "q": "What happens when cream is whipped?",
       "choices": [
-        "Boil it",
-        "Beat it until fluffy",
-        "Freeze it",
-        "Bake it"
+        "It traps air and thickens into soft peaks",
+        "It separates into butter and buttermilk",
+        "It caramelizes and turns brown",
+        "It curdles and becomes grainy"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "cok-022",
-      "q": "What is blanching?",
+      "q": "Why is cooked meat rested before carving?",
       "choices": [
-        "Frying food",
-        "Briefly boiling food then cooling it in ice water",
-        "Baking slowly",
-        "Grilling over charcoal"
+        "So it cools enough to slice paper-thin",
+        "So the juices redistribute",
+        "So it cooks further in residual heat",
+        "So excess salt leaves the surface"
       ],
       "correct": 1
     },
     {
       "id": "cok-023",
-      "q": "What is a chef's knife used for?",
+      "q": "What is a mandoline used for in the kitchen?",
       "choices": [
-        "Opening cans",
-        "Only bread",
-        "General chopping and slicing",
-        "Only meat"
+        "Grinding spices into a fine powder",
+        "Whisking sauces over a low heat",
+        "Slicing vegetables paper-thin and evenly",
+        "Zesting citrus fruit"
       ],
       "correct": 2
     },
@@ -259,21 +259,21 @@
       "id": "cok-024",
       "q": "What is caramelization?",
       "choices": [
-        "Melting cheese only",
-        "Freezing sugar",
-        "Boiling milk",
-        "Browning sugars in food"
+        "The melting of cheese under a grill",
+        "The setting of egg proteins",
+        "The souring of milk with acid",
+        "The browning of sugars when heated"
       ],
       "correct": 3
     },
     {
       "id": "cok-025",
-      "q": "What is whisking?",
+      "q": "What does whisking egg whites do?",
       "choices": [
-        "Beating ingredients to add air / combine",
-        "Chopping",
-        "Baking",
-        "Freezing"
+        "Beats in air until they hold peaks",
+        "Cooks them gently into a custard",
+        "Separates the yolks from the whites",
+        "Dissolves sugar into them"
       ],
       "correct": 0
     }

@@ -4,278 +4,278 @@
   "questions": [
     {
       "id": "osp-001",
-      "q": "How many pins are in a standard bowling lane?",
+      "q": "How many pins are racked at the start of a frame in ten-pin bowling?",
       "choices": [
-        "Ten",
         "Nine",
-        "Twelve",
-        "Eight"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "osp-002",
-      "q": "What is a strike in bowling?",
-      "choices": [
-        "Two balls",
-        "A spare",
-        "A gutter ball",
-        "Knocking down all the pins on the first ball"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "osp-003",
-      "q": "What is a spare in bowling?",
-      "choices": [
-        "A gutter ball",
-        "An open frame",
-        "Knocking down all the pins in two balls",
-        "A strike"
+        "Eleven",
+        "Ten",
+        "Twelve"
       ],
       "correct": 2
     },
     {
-      "id": "osp-004",
-      "q": "How many frames in a bowling game?",
+      "id": "osp-002",
+      "q": "In ten-pin bowling, what is a strike?",
       "choices": [
-        "6",
-        "10",
-        "12",
-        "8"
+        "Clearing all ten pins with two balls",
+        "Clearing all ten pins with the first ball",
+        "Leaving one pin standing after two balls",
+        "Rolling the ball into the gutter"
       ],
       "correct": 1
     },
     {
-      "id": "osp-005",
-      "q": "How many balls are on a pool table at the start of 8-ball?",
+      "id": "osp-003",
+      "q": "In ten-pin bowling, what is a spare?",
       "choices": [
-        "16 (including the cue ball)",
-        "8",
-        "15",
-        "10"
+        "Clearing all ten pins with the first ball",
+        "Three strikes bowled in a row",
+        "A ball that rolls into the gutter",
+        "Clearing the remaining pins with the second ball"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "osp-004",
+      "q": "How many frames are there in a standard ten-pin bowling game?",
+      "choices": [
+        "Eight",
+        "Twelve",
+        "Ten",
+        "Nine"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "osp-005",
+      "q": "How many object balls are racked at the start of a game of 8-ball pool?",
+      "choices": [
+        "Fifteen",
+        "Sixteen",
+        "Seven",
+        "Twenty-one"
       ],
       "correct": 0
     },
     {
       "id": "osp-006",
-      "q": "What is the black ball called in pool?",
+      "q": "In 8-ball pool, which ball must be legally pocketed last?",
       "choices": [
-        "The cue ball",
         "The 1-ball",
-        "A stripe",
-        "The 8-ball"
+        "The cue ball",
+        "The 8-ball",
+        "The 15-ball"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "osp-007",
-      "q": "How many pockets are on a pool table?",
+      "q": "How many pockets does a standard pool table have?",
       "choices": [
-        "Eight",
-        "Two",
+        "Four",
         "Six",
-        "Four"
+        "Eight",
+        "Two"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "osp-008",
-      "q": "What is a hole-in-one in golf?",
+      "q": "In darts, what is the highest score possible with three darts?",
       "choices": [
-        "A par",
-        "Getting the ball in the hole in one shot from the tee",
-        "A birdie",
-        "An eagle"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "osp-009",
-      "q": "What is a marathon distance?",
-      "choices": [
-        "About 26.2 miles (42.195 km)",
-        "10 miles",
-        "5 kilometers",
-        "100 miles"
+        "180",
+        "170",
+        "160",
+        "200"
       ],
       "correct": 0
     },
     {
-      "id": "osp-010",
-      "q": "What is a sprint?",
+      "id": "osp-009",
+      "q": "How many players does a team have on court in team handball, including the goalkeeper?",
       "choices": [
-        "A marathon",
-        "A relay",
-        "A race walk",
-        "A short-distance race at high speed"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "osp-011",
-      "q": "What is a triathlon?",
-      "choices": [
-        "Biking only",
-        "Four sports",
-        "Swimming, biking, and running",
-        "Running and swimming only"
+        "Five",
+        "Nine",
+        "Seven",
+        "Eleven"
       ],
       "correct": 2
     },
     {
-      "id": "osp-012",
-      "q": "How many rings are on the Olympic symbol?",
+      "id": "osp-010",
+      "q": "Which of these distances is a sprint event in outdoor track and field?",
       "choices": [
-        "Three",
-        "Five",
-        "Four",
-        "Six"
+        "100 metres",
+        "1,500 metres",
+        "5,000 metres",
+        "10,000 metres"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "osp-011",
+      "q": "Which three events make up a standard triathlon?",
+      "choices": [
+        "Swimming, cycling, and running",
+        "Swimming, rowing, and running",
+        "Cycling, running, and skating",
+        "Swimming, cycling, and canoeing"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "osp-012",
+      "q": "Which three weapons are used in competitive fencing?",
+      "choices": [
+        "Foil, lance, and sabre",
+        "Épée, sabre, and cutlass",
+        "Foil, épée, and rapier",
+        "Foil, épée, and sabre"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "osp-013",
+      "q": "How many points are needed to win a game of badminton under rally-point scoring?",
+      "choices": [
+        "Fifteen",
+        "Twenty-one",
+        "Twenty-five",
+        "Thirty"
       ],
       "correct": 1
     },
     {
-      "id": "osp-013",
-      "q": "What sport uses a shuttlecock?",
+      "id": "osp-014",
+      "q": "Which racket sport is played on a walled court where the ball may be played off the walls?",
       "choices": [
-        "Badminton",
-        "Tennis",
         "Squash",
+        "Badminton",
+        "Table tennis",
         "Pickleball"
       ],
       "correct": 0
     },
     {
-      "id": "osp-014",
-      "q": "Which sport uses a paddle smaller than a tennis racket and a plastic ball with holes?",
-      "choices": [
-        "Golf",
-        "Cricket",
-        "Rugby",
-        "Pickleball"
-      ],
-      "correct": 3
-    },
-    {
       "id": "osp-015",
-      "q": "What is table tennis also called?",
+      "q": "Table tennis is also commonly known by which name?",
       "choices": [
-        "Squash",
-        "Badminton",
+        "Paddleball",
+        "Racquetball",
         "Ping-pong",
-        "Paddleball"
+        "Fives"
       ],
       "correct": 2
     },
     {
       "id": "osp-016",
-      "q": "What is the goal in volleyball?",
+      "q": "In volleyball, what is a hard downward hit over the net intended to end the rally called?",
       "choices": [
-        "Sinking a putt",
-        "Grounding the ball on the opponent's side",
-        "Scoring a touchdown",
-        "Hitting a home run"
+        "A dig",
+        "A spike",
+        "A set",
+        "A block"
       ],
       "correct": 1
     },
     {
       "id": "osp-017",
-      "q": "How many players per team on a volleyball court?",
+      "q": "How many players does one team have on the court in indoor volleyball?",
       "choices": [
+        "Seven",
+        "Nine",
         "Six",
-        "Five",
-        "Eleven",
-        "Two"
+        "Eleven"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "osp-018",
-      "q": "What is a serve in volleyball / tennis?",
+      "q": "In rugby union, what is the contested formation that restarts play after a minor infringement?",
       "choices": [
-        "A foul",
-        "A substitution",
-        "A timeout",
-        "Starting play by hitting the ball to the other side"
+        "A ruck",
+        "A maul",
+        "A lineout",
+        "A scrum"
       ],
       "correct": 3
     },
     {
       "id": "osp-019",
-      "q": "What is cricket played with?",
+      "q": "How many players does a cricket team have on the field?",
       "choices": [
-        "A stick only",
-        "A hoop",
-        "A bat and ball",
-        "A racket"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "osp-020",
-      "q": "How many stumps are in cricket wickets?",
-      "choices": [
-        "One",
-        "Three",
-        "Two",
-        "Four"
+        "Nine",
+        "Eleven",
+        "Ten",
+        "Thirteen"
       ],
       "correct": 1
     },
     {
-      "id": "osp-021",
-      "q": "What is a hat trick in cricket?",
+      "id": "osp-020",
+      "q": "In cricket, how many stumps make up a wicket?",
       "choices": [
-        "Three wickets in three balls",
-        "Three goals",
-        "Three runs",
-        "Three sixes"
+        "Two",
+        "Four",
+        "Three",
+        "Five"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
-      "id": "osp-022",
-      "q": "What sport is the Super Bowl?",
+      "id": "osp-021",
+      "q": "In cricket, what is a hat trick?",
       "choices": [
-        "Baseball",
-        "Basketball",
-        "Soccer",
-        "American football"
+        "A batter scoring three boundaries in one over",
+        "A team winning three matches in a row",
+        "A fielder holding three catches in one innings",
+        "A bowler taking three wickets with three consecutive balls"
       ],
       "correct": 3
     },
     {
-      "id": "osp-023",
-      "q": "What is MMA?",
+      "id": "osp-022",
+      "q": "How many Grand Tours are there in professional road cycling each season?",
       "choices": [
-        "A water sport",
-        "A winter sport",
-        "Mixed martial arts",
-        "A ball sport"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "osp-024",
-      "q": "What is a marathon runner's typical pace goal for elite men?",
-      "choices": [
-        "30 minutes per mile",
-        "About 5 minutes per mile or faster",
-        "15 minutes per mile",
-        "1 minute per mile"
+        "Two",
+        "Three",
+        "Four",
+        "Five"
       ],
       "correct": 1
     },
     {
-      "id": "osp-025",
-      "q": "What is pickleball played with?",
+      "id": "osp-023",
+      "q": "What does the acronym MMA stand for?",
       "choices": [
-        "A paddle and a plastic ball with holes",
-        "A racket and a felt ball",
-        "A bat",
-        "A golf club"
+        "Mixed martial arts",
+        "Modern martial arts",
+        "Mixed match athletics",
+        "Martial arts alliance"
       ],
       "correct": 0
+    },
+    {
+      "id": "osp-024",
+      "q": "How long is a standard round in men's professional boxing?",
+      "choices": [
+        "Two minutes",
+        "Four minutes",
+        "Three minutes",
+        "Five minutes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "osp-025",
+      "q": "Pickleball is played with which equipment?",
+      "choices": [
+        "Strung rackets and a felt ball",
+        "Solid paddles and a perforated plastic ball",
+        "Wooden bats and a cork ball",
+        "Mallets and a wooden ball"
+      ],
+      "correct": 1
     }
   ]
 }

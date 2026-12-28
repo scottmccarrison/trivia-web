@@ -8,10 +8,10 @@
       "choices": [
         "Taiwan",
         "Brazil",
-        "People's Republic of China",
+        "China",
         "Sweden"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "wct-002",
@@ -59,14 +59,14 @@
     },
     {
       "id": "wct-006",
-      "q": "How many countries share a land border with Russia? (Not including disputed territories)",
+      "q": "How many countries share a land border with Russia?",
       "choices": [
         "12",
         "10",
         "14",
         "8"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "wct-007",
@@ -77,7 +77,7 @@
         "Indonesia",
         "Lebanon"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "wct-008",
@@ -108,7 +108,7 @@
         "Vatican City",
         "Nauru",
         "Marshall Islands",
-        "Lichtenstein"
+        "Liechtenstein"
       ],
       "correct": 0
     },
@@ -125,14 +125,14 @@
     },
     {
       "id": "wct-012",
-      "q": "Which nation claims ownership of Antarctica?",
+      "q": "Which of these countries has never made a territorial claim in Antarctica?",
       "choices": [
-        "No one, but there are claims.",
-        "United States of America",
-        "United Nations",
-        "Australia"
+        "Australia",
+        "Norway",
+        "Canada",
+        "Argentina"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "wct-013",
@@ -147,7 +147,7 @@
     },
     {
       "id": "wct-014",
-      "q": "Santorini is an island belonging to what European Country?",
+      "q": "Santorini is an island belonging to which European country?",
       "choices": [
         "Italy",
         "Spain",
@@ -158,12 +158,12 @@
     },
     {
       "id": "wct-015",
-      "q": "Which country is Saint Petersburg the capital of?",
+      "q": "Saint Petersburg was the capital of which country from 1712 to 1918?",
       "choices": [
-        "Australia",
+        "Ottoman Empire",
         "Russian Empire",
-        "Israel",
-        "Norway"
+        "Swedish Empire",
+        "Austro-Hungarian Empire"
       ],
       "correct": 1
     },
@@ -213,7 +213,7 @@
     },
     {
       "id": "wct-020",
-      "q": "What event led to Liechenstein adding a crown to its flag?",
+      "q": "What event led to Liechtenstein adding a crown to its flag?",
       "choices": [
         "Coronation of Prince Johann I Joseph in 1805",
         "The 1936 Olympics",
@@ -235,7 +235,7 @@
     },
     {
       "id": "wct-022",
-      "q": "With which country does France share its largest land border",
+      "q": "With which country does France share its largest land border?",
       "choices": [
         "Brazil",
         "Germany",
@@ -301,14 +301,14 @@
     },
     {
       "id": "wct-028",
-      "q": "What is the name of the Canadian national anthem?",
+      "q": "What is the national anthem of Canada?",
       "choices": [
-        "O Red Maple",
-        "Leaf-Spangled Banner",
-        "March of the Puck Drop",
-        "O Canada"
+        "God Save the King",
+        "The Maple Leaf Forever",
+        "O Canada",
+        "Advance Australia Fair"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "wct-029",
@@ -336,10 +336,10 @@
       "id": "wct-031",
       "q": "Which country is Kinshasa the capital of?",
       "choices": [
-        "Lebanon",
+        "Republic of the Congo",
         "Turkey",
         "Iraq",
-        "Democratic Republic of the Congo"
+        "DR Congo"
       ],
       "correct": 3
     },
@@ -435,7 +435,7 @@
       "id": "wct-040",
       "q": "What is the official national language of Pakistan?",
       "choices": [
-        "Indian",
+        "Arabic",
         "Punjabi",
         "Urdu",
         "Pashto"
@@ -455,7 +455,7 @@
     },
     {
       "id": "wct-042",
-      "q": "Bir Tawil, an uninhabited track of land claimed by no country, is located along the border of which two countries?",
+      "q": "Bir Tawil, an uninhabited tract of land claimed by no country, is located along the border of which two countries?",
       "choices": [
         "Israel and Jordan",
         "Chad and Libya",
@@ -543,7 +543,7 @@
     },
     {
       "id": "wct-050",
-      "q": "Which UK country features a dragon on their flag?",
+      "q": "Which UK country features a dragon on its flag?",
       "choices": [
         "England",
         "Wales",
@@ -609,14 +609,14 @@
     },
     {
       "id": "wct-056",
-      "q": "What is the official German name of the Swiss Federal Railways?",
+      "q": "Which two countries share the longest international land border in the world?",
       "choices": [
-        "Schweizerische Nationalbahnen",
-        "Bundesbahnen der Schweiz",
-        "Schweizerische Staatsbahnen",
-        "Schweizerische Bundesbahnen"
+        "Russia and Kazakhstan",
+        "Canada and the United States",
+        "Chile and Argentina",
+        "China and Mongolia"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "wct-057",

@@ -4,14 +4,14 @@
   "questions": [
     {
       "id": "bkb-001",
-      "q": "How many players per team are on the court?",
+      "q": "What is the maximum number of steps a player may take without dribbling before it is a travel?",
       "choices": [
-        "Five",
-        "Six",
-        "Seven",
+        "One",
+        "Two",
+        "Three",
         "Four"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "bkb-002",
@@ -26,12 +26,12 @@
     },
     {
       "id": "bkb-003",
-      "q": "How many points is a free throw worth?",
+      "q": "How many team fouls in one quarter put an NBA team into the penalty?",
       "choices": [
         "Three",
         "Four",
-        "One",
-        "Two"
+        "Five",
+        "Six"
       ],
       "correct": 2
     },
@@ -48,25 +48,25 @@
     },
     {
       "id": "bkb-005",
-      "q": "What is it called when you score without the ball touching the rim or backboard?",
+      "q": "How far is the NBA three-point line from the basket at its shortest point, in the corners?",
       "choices": [
-        "A swish",
-        "An airball",
-        "A brick",
-        "A foul"
+        "18 feet",
+        "20 feet",
+        "22 feet",
+        "25 feet"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "bkb-006",
-      "q": "What is an airball?",
+      "q": "How many seconds does an NBA team have to get the ball past half court?",
       "choices": [
-        "A swish",
-        "A dunk",
-        "A block",
-        "A shot that misses the rim and backboard"
+        "8",
+        "10",
+        "15",
+        "24"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "bkb-007",
@@ -92,25 +92,25 @@
     },
     {
       "id": "bkb-009",
-      "q": "How long is an NBA quarter?",
+      "q": "What happens when a player commits a personal foul while shooting and misses the shot?",
       "choices": [
-        "12 minutes",
-        "10 minutes",
-        "15 minutes",
-        "8 minutes"
+        "The team loses possession",
+        "The player shoots free throws",
+        "The foul is ignored",
+        "The opponent inbounds"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "bkb-010",
-      "q": "What is a double dribble?",
+      "q": "What is the inner diameter of a basketball hoop, in inches, according to the official rules?",
       "choices": [
-        "Two free throws",
-        "Two fouls",
-        "Two points",
-        "Dribbling with two hands or restarting a dribble"
+        "12",
+        "15",
+        "18",
+        "21"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "bkb-011",
@@ -125,23 +125,23 @@
     },
     {
       "id": "bkb-012",
-      "q": "What is a layup?",
+      "q": "How many personal fouls does an NBA player get before fouling out?",
       "choices": [
-        "A block",
-        "A close shot made near the basket",
-        "A long three-pointer",
-        "A free throw"
+        "Four",
+        "Five",
+        "Six",
+        "Seven"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "bkb-013",
-      "q": "What is a slam dunk?",
+      "q": "What is it called when a player scores a basket and is fouled on the same play, earning one extra free throw?",
       "choices": [
-        "Stuffing the ball through the hoop",
-        "A free throw",
-        "A pass",
-        "A foul"
+        "A three-point play",
+        "A four-point play",
+        "A technical free throw",
+        "A flagrant free throw"
       ],
       "correct": 0
     },
@@ -149,34 +149,34 @@
       "id": "bkb-014",
       "q": "What is a blocked shot?",
       "choices": [
-        "A steal",
-        "A rebound",
-        "A foul",
-        "Deflecting a shot before it reaches the hoop"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "bkb-015",
-      "q": "What is a rebound?",
-      "choices": [
-        "A steal",
-        "A timeout",
-        "Gaining possession after a missed shot",
-        "A block"
+        "Taking the ball from a dribbler",
+        "Catching the ball off a missed shot",
+        "Knocking a shot away on its way up",
+        "Stepping in front of a ball handler"
       ],
       "correct": 2
     },
     {
-      "id": "bkb-016",
-      "q": "What is a steal?",
+      "id": "bkb-015",
+      "q": "In what year was basketball invented by James Naismith?",
       "choices": [
-        "A foul",
-        "Taking the ball from the other team",
-        "A block",
-        "A rebound"
+        "1876",
+        "1891",
+        "1905",
+        "1921"
       ],
       "correct": 1
+    },
+    {
+      "id": "bkb-016",
+      "q": "What is the distance from the baseline to the free-throw line on an NBA court, in feet?",
+      "choices": [
+        "12 feet",
+        "15 feet",
+        "19 feet",
+        "22 feet"
+      ],
+      "correct": 2
     },
     {
       "id": "bkb-017",
@@ -191,14 +191,14 @@
     },
     {
       "id": "bkb-018",
-      "q": "What is a triple-double?",
+      "q": "How many seconds does an NBA team have to shoot after an offensive rebound that hits the rim?",
       "choices": [
-        "Making three three-pointers",
-        "Getting three fouls",
-        "Calling three timeouts",
-        "Double digits in three statistical categories"
+        "10",
+        "14",
+        "20",
+        "30"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "bkb-019",
@@ -224,14 +224,14 @@
     },
     {
       "id": "bkb-021",
-      "q": "What is the name of the league's All-Star weekend contest for dunks?",
+      "q": "Which basketball position is traditionally the tallest player on the floor, playing closest to the basket on offense and defense?",
       "choices": [
-        "The Slam Dunk Contest",
-        "The Three-Point Contest",
-        "The Skills Challenge",
-        "The Rising Stars Game"
+        "Point guard",
+        "Shooting guard",
+        "Small forward",
+        "Center"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "bkb-022",
@@ -246,23 +246,23 @@
     },
     {
       "id": "bkb-023",
-      "q": "What is a screen / pick?",
+      "q": "What is a screen, or pick, in basketball?",
       "choices": [
-        "A dunk",
-        "A timeout",
-        "Blocking a defender to free a teammate",
-        "A foul"
+        "A jump shot from close range",
+        "A pass between a defender's legs",
+        "A legal pick that frees a teammate",
+        "A timeout called to stop the clock"
       ],
       "correct": 2
     },
     {
       "id": "bkb-024",
-      "q": "What happens if the game is tied at the end of regulation?",
+      "q": "What happens if an NBA game is tied at the end of regulation?",
       "choices": [
-        "Both teams get a win",
-        "Overtime is played",
-        "The game is cancelled",
-        "A coin flip decides the winner"
+        "A single free throw decides it",
+        "A five-minute overtime period is played",
+        "The final score stands as a tie",
+        "The team with more rebounds wins"
       ],
       "correct": 1
     },

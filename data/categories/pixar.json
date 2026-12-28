@@ -28,16 +28,16 @@
       "id": "pxr-003",
       "q": "Who is the space ranger toy in Toy Story?",
       "choices": [
-        "Woody",
-        "Rex",
+        "Sheriff Woody",
+        "Rex the Dinosaur",
         "Buzz Lightyear",
-        "Hamm"
+        "Hamm the Piggy Bank"
       ],
       "correct": 2
     },
     {
       "id": "pxr-004",
-      "q": "What does Buzz always say about flying?",
+      "q": "What is Buzz Lightyear's famous catchphrase?",
       "choices": [
         "Let it go!",
         "Just keep swimming!",
@@ -70,7 +70,7 @@
     },
     {
       "id": "pxr-007",
-      "q": "In Monsters, Inc., what city is powered by screams (then laughs)?",
+      "q": "In Monsters, Inc., what city is powered by screams?",
       "choices": [
         "Zootopia",
         "Radiator Springs",
@@ -83,21 +83,21 @@
       "id": "pxr-008",
       "q": "Who is the big blue monster in Monsters, Inc.?",
       "choices": [
-        "Sully / James P. Sullivan",
+        "James P. Sullivan",
         "Mike Wazowski",
-        "Randall",
-        "Boo"
+        "Randall Boggs",
+        "Henry Waternoose"
       ],
       "correct": 0
     },
     {
       "id": "pxr-009",
-      "q": "What is Mike Wazowski mostly?",
+      "q": "What does Mike Wazowski look like?",
       "choices": [
-        "A train",
-        "A small green one-eyed monster",
-        "A bear",
-        "A horse"
+        "A huge blue monster with horns",
+        "A small green monster with one eye",
+        "A purple monster with stripes",
+        "A round yellow monster with fur"
       ],
       "correct": 1
     },
@@ -114,7 +114,7 @@
     },
     {
       "id": "pxr-011",
-      "q": "What is the old man's name in Up?",
+      "q": "What is the name of the retired balloon salesman in Up?",
       "choices": [
         "Charles Muntz",
         "Russell",
@@ -125,40 +125,40 @@
     },
     {
       "id": "pxr-012",
-      "q": "What kind of dog is Dug in Up?",
+      "q": "What breed of dog is Dug in Up?",
       "choices": [
-        "A talking dog (collar translates)",
-        "A cat",
-        "A wolf",
-        "A rabbit"
+        "Golden Retriever",
+        "Labrador Retriever",
+        "Dalmatian",
+        "Bulldog"
       ],
       "correct": 0
     },
     {
       "id": "pxr-013",
-      "q": "In The Incredibles, what is the family name?",
+      "q": "What is the last name of the family in The Incredibles?",
       "choices": [
-        "Incredibile",
+        "Rivera",
+        "Fredricksen",
         "Parr",
-        "Dash",
-        "Parrs"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "pxr-014",
-      "q": "What is Dash's super speed power?",
-      "choices": [
-        "Flying",
-        "Invisibility",
-        "Running very fast",
-        "Fire"
+        "Sullivan"
       ],
       "correct": 2
     },
     {
+      "id": "pxr-014",
+      "q": "What is Dash's superpower in The Incredibles?",
+      "choices": [
+        "Super speed",
+        "Super strength",
+        "Invisibility",
+        "Elasticity"
+      ],
+      "correct": 0
+    },
+    {
       "id": "pxr-015",
-      "q": "In Ratatouille, what does the rat want to be?",
+      "q": "In Ratatouille, what does Remy dream of becoming?",
       "choices": [
         "A dancer",
         "A pilot",
@@ -180,12 +180,12 @@
     },
     {
       "id": "pxr-017",
-      "q": "In Coco, what is the Land of the Dead connected to?",
+      "q": "Which holiday inspires the Land of the Dead in Coco?",
       "choices": [
-        "Halloween candy",
-        "D\u00eda de los Muertos / family memories",
-        "Valentines",
-        "Birthdays only"
+        "Carnival in Brazil",
+        "Día de los Muertos",
+        "Chinese New Year",
+        "Thanksgiving Day"
       ],
       "correct": 1
     },
@@ -202,11 +202,11 @@
     },
     {
       "id": "pxr-019",
-      "q": "What is the name of the family remembering in Coco?",
+      "q": "What is Miguel's family name in Coco?",
       "choices": [
-        "The Smiths",
-        "The Jones",
-        "The Kims",
+        "The Marquez family",
+        "The Salazar family",
+        "The de la Cruz family",
         "The Rivera family"
       ],
       "correct": 3
@@ -224,18 +224,18 @@
     },
     {
       "id": "pxr-021",
-      "q": "What car is Lightning McQueen?",
+      "q": "What kind of vehicle is Lightning McQueen in Cars?",
       "choices": [
-        "A bus",
-        "A bike",
-        "A race car",
-        "A train"
+        "A tow truck",
+        "A school bus",
+        "A racing car",
+        "A police car"
       ],
       "correct": 2
     },
     {
       "id": "pxr-022",
-      "q": "What town does McQueen get stuck in in Cars?",
+      "q": "What town is Lightning McQueen stuck in in Cars?",
       "choices": [
         "Motor City",
         "Bumper",
@@ -246,34 +246,34 @@
     },
     {
       "id": "pxr-023",
-      "q": "In Up, what is the adventure club badge system?",
+      "q": "What is the name of the scout-like group Russell belongs to in Up?",
       "choices": [
-        "Space badges",
-        "Cooking badges",
-        "Wilderness Explorer badges",
-        "Dance badges"
+        "Junior Rangers",
+        "Adventure Scouts",
+        "Wilderness Explorers",
+        "Nature Brigade"
       ],
       "correct": 2
     },
     {
       "id": "pxr-024",
-      "q": "In Soul, what does Joe love most?",
+      "q": "What is Joe's greatest passion in Soul?",
       "choices": [
-        "Soccer",
-        "Farming",
-        "Laundry",
+        "Playing soccer",
+        "Working on a farm",
+        "Doing laundry",
         "Jazz music"
       ],
       "correct": 3
     },
     {
       "id": "pxr-025",
-      "q": "In Soul, what is 22's journey about?",
+      "q": "What must 22 find in order to go to Earth in Soul?",
       "choices": [
-        "Finding a reason to live on Earth",
-        "Becoming a chef",
-        "Winning a race",
-        "Building a boat"
+        "Her spark",
+        "A mentor",
+        "A body",
+        "A name"
       ],
       "correct": 0
     },
@@ -281,27 +281,27 @@
       "id": "pxr-026",
       "q": "In Turning Red, what does Mei turn into?",
       "choices": [
-        "A wolf",
+        "A grey wolf",
         "A giant red panda",
-        "A bear cub",
-        "A cat"
+        "A small bear cub",
+        "A fluffy house cat"
       ],
       "correct": 1
     },
     {
       "id": "pxr-027",
-      "q": "In Luca, what do the boys discover on land?",
+      "q": "In Luca, what secret do the boys hide from the townspeople?",
       "choices": [
-        "They are robots",
-        "They are horses",
-        "They are sea monsters who can look human",
-        "They are birds"
+        "They are runaways from the city",
+        "They are hiding a treasure",
+        "They are sea monsters in disguise",
+        "They are competing for a prize"
       ],
       "correct": 2
     },
     {
       "id": "pxr-028",
-      "q": "In Inside Out 2, which new emotion is often red/anxiety?",
+      "q": "Which new emotion joins Riley's mind in Inside Out 2?",
       "choices": [
         "Anxiety",
         "Joy",
@@ -312,23 +312,23 @@
     },
     {
       "id": "pxr-029",
-      "q": "In Monsters University, what school do they attend?",
+      "q": "Where do Mike and Sulley study in the prequel to Monsters, Inc.?",
       "choices": [
-        "Hogwarts",
+        "Fear Tech Institute",
         "Monsters University",
-        "Caltech",
-        "Greendale"
+        "Scare College",
+        "Monstropolis High"
       ],
       "correct": 1
     },
     {
       "id": "pxr-030",
-      "q": "In Brave, what does Merida want?",
+      "q": "What tradition does Merida defy in Brave?",
       "choices": [
-        "To choose her own path / archery freedom",
-        "To quit",
-        "To sleep",
-        "To cook"
+        "The betrothal of the clan's first-born",
+        "The ban on leaving the kingdom",
+        "The law against hunting in the forest",
+        "The rule that only men may compete"
       ],
       "correct": 0
     },

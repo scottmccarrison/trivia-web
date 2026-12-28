@@ -4,23 +4,23 @@
   "questions": [
     {
       "id": "nin-001",
-      "q": "Who is the Baby One More Time pop star?",
+      "q": "What was the title of Britney Spears' 1998 debut album?",
       "choices": [
-        "Britney Spears",
-        "Christina Aguilera",
-        "Jessica Simpson",
-        "Mandy Moore"
+        "...Baby One More Time",
+        "Oops!... I Did It Again",
+        "Britney",
+        "In the Zone"
       ],
       "correct": 0
     },
     {
       "id": "nin-002",
-      "q": "Who sang Wannabe with the Spice Girls?",
+      "q": "Which girl group had the 1996 debut hit \"Wannabe\"?",
       "choices": [
         "All Saints",
+        "Spice Girls",
         "TLC",
-        "Destiny's Child",
-        "Spice Girls"
+        "Destiny's Child"
       ],
       "correct": 1
     },
@@ -37,12 +37,12 @@
     },
     {
       "id": "nin-004",
-      "q": "Who sang I Will Always Love You (90s hit version)?",
+      "q": "Who released the hit 1992 version of \"I Will Always Love You\"?",
       "choices": [
         "Toni Braxton",
-        "Whitney Houston",
         "Celine Dion",
-        "Mariah Carey"
+        "Mariah Carey",
+        "Whitney Houston"
       ],
       "correct": 3
     },
@@ -59,14 +59,14 @@
     },
     {
       "id": "nin-006",
-      "q": "Who sang ...Baby One More Time?",
+      "q": "Who sang \"...Baby One More Time\"?",
       "choices": [
         "Christina Aguilera",
         "Mandy Moore",
-        "Tiffany",
-        "Britney Spears"
+        "Britney Spears",
+        "Jessica Simpson"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "nin-007",
@@ -88,7 +88,7 @@
         "Britney Spears",
         "Jessica Simpson"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "nin-009",
@@ -107,21 +107,21 @@
       "choices": [
         "Whitney Houston",
         "Mariah Carey",
-        "Shania Twain",
-        "Celine Dion"
+        "Celine Dion",
+        "Shania Twain"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "nin-011",
-      "q": "What rapper/actor was big with Fresh Prince music?",
+      "q": "Which rapper released the 1997 hit \"Men in Black\"?",
       "choices": [
-        "Notorious B.I.G.",
-        "Jay-Z",
+        "LL Cool J",
         "Will Smith",
-        "Tupac"
+        "Ice Cube",
+        "Queen Latifah"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "nin-012",
@@ -132,33 +132,33 @@
         "Destiny's Child",
         "Spice Girls"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "nin-013",
-      "q": "What band sang Creep?",
+      "q": "Which British band released \"Creep\" in 1992?",
       "choices": [
         "Radiohead",
         "Oasis",
         "Blur",
-        "Weezer"
+        "Suede"
       ],
       "correct": 0
     },
     {
       "id": "nin-014",
-      "q": "Who sang Vision of Love / big 90s ballads?",
+      "q": "Who scored her first US No. 1 with \"Vision of Love\" in 1990?",
       "choices": [
         "Whitney Houston",
         "Celine Dion",
         "Toni Braxton",
         "Mariah Carey"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "nin-015",
-      "q": "What boy band was famous for Bye Bye Bye (late 90s/early 00s)?",
+      "q": "What boy band was famous for \"Bye Bye Bye\" (late 90s/early 00s)?",
       "choices": [
         "O-Town",
         "98 Degrees",
@@ -176,11 +176,11 @@
         "Sheryl Crow",
         "Jewel"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "nin-017",
-      "q": "What rapper sang Mo Money Mo Problems era / Juicy?",
+      "q": "Which rapper had 1990s hits with \"Juicy\" and \"Mo Money Mo Problems\"?",
       "choices": [
         "Notorious B.I.G.",
         "Tupac",
@@ -194,18 +194,18 @@
       "q": "Who sang Sunny Came Home?",
       "choices": [
         "Sarah McLachlan",
+        "Shawn Colvin",
         "Jewel",
-        "Sheryl Crow",
-        "Shawn Colvin"
+        "Sheryl Crow"
       ],
       "correct": 1
     },
     {
       "id": "nin-019",
-      "q": "What country star had 90s hits like Man! I Feel Like a Woman (late 90s)?",
+      "q": "What country star had 90s hits like \"Man! I Feel Like a Woman!\" (late 90s)?",
       "choices": [
         "Reba McEntire",
-        "The Chicks",
+        "Dixie Chicks",
         "Shania Twain",
         "Faith Hill"
       ],
@@ -220,7 +220,7 @@
         "*NSYNC",
         "Boyz II Men"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "nin-021",
@@ -235,25 +235,25 @@
     },
     {
       "id": "nin-022",
-      "q": "Who sang Believe (90s dance hit)?",
+      "q": "Who had a huge 1998 comeback hit with \"Believe\"?",
       "choices": [
         "Madonna",
         "Paula Abdul",
         "Celine Dion",
         "Cher"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "nin-023",
-      "q": "What hip-hop duo/act was huge with Jump Around era?",
+      "q": "Which hip-hop group had the 1992 hit \"Jump Around\"?",
       "choices": [
-        "Beastie Boys only",
-        "N.W.A only",
-        "House of Pain / Cypress Hill era",
-        "Run-DMC only"
+        "Cypress Hill",
+        "House of Pain",
+        "Naughty by Nature",
+        "Arrested Development"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "nin-024",
@@ -264,18 +264,18 @@
         "Liz Phair",
         "Sheryl Crow"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "nin-025",
-      "q": "Which band sang \"...Baby One More Time\"?",
+      "q": "Which brother trio had the 1997 hit \"MMMBop\"?",
       "choices": [
-        "Britney Spears",
-        "Spice Girls",
         "Backstreet Boys",
-        "TLC"
+        "98 Degrees",
+        "Hanson",
+        "Boyz II Men"
       ],
-      "correct": 0
+      "correct": 2
     }
   ]
 }

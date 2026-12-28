@@ -4,122 +4,122 @@
   "questions": [
     {
       "id": "mlb-001",
-      "q": "Who is the main hero in the red suit with spots?",
+      "q": "Which hero wears a red suit covered in black spots?",
       "choices": [
-        "Ladybug / Marinette",
+        "Ladybug",
         "Cat Noir",
-        "Queen Bee",
-        "Hawk Moth"
+        "Rena Rouge",
+        "Queen Bee"
       ],
       "correct": 0
     },
     {
       "id": "mlb-002",
-      "q": "Who is the cat-themed hero?",
+      "q": "Who is the black cat-themed superhero of the show?",
       "choices": [
+        "Carapace",
         "Ladybug",
-        "Alya",
-        "Chloe",
-        "Cat Noir / Adrien"
+        "Cat Noir",
+        "Queen Bee"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "mlb-003",
-      "q": "What city is the show set in?",
+      "q": "What city is Miraculous: Tales of Ladybug & Cat Noir set in?",
       "choices": [
-        "Tokyo",
         "New York",
         "Paris",
-        "London"
+        "London",
+        "Tokyo"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "mlb-004",
-      "q": "What is the main villain's goal?",
+      "q": "What does the main villain want the combined power of the Ladybug and Cat Miraculouses for?",
       "choices": [
-        "To sleep",
-        "To steal Miraculouses / cause trouble",
-        "To bake",
-        "To farm"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "mlb-005",
-      "q": "What is Marinette's secret hero name?",
-      "choices": [
-        "Ladybug",
-        "Tikki",
-        "Alya",
-        "Rena"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "mlb-006",
-      "q": "What is Adrien's secret hero name?",
-      "choices": [
-        "Plagg",
-        "Nino",
-        "Gabe",
-        "Cat Noir"
+        "To become the mayor of Paris",
+        "To seize the Guardian's box",
+        "To rule the entire world",
+        "To save his comatose wife"
       ],
       "correct": 3
     },
     {
-      "id": "mlb-007",
-      "q": "What are the heroes' special items called?",
+      "id": "mlb-005",
+      "q": "What is the name of Marinette's kwami?",
       "choices": [
-        "Rings",
-        "Hats",
-        "Miraculouses and magical jewels",
-        "Amulets"
+        "Nooroo",
+        "Tikki",
+        "Plagg",
+        "Wayzz"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mlb-006",
+      "q": "What is the name of Adrien's cousin who looks just like him?",
+      "choices": [
+        "Félix",
+        "Nino",
+        "Luka",
+        "Nathaniel"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mlb-007",
+      "q": "What weapon does Ladybug fight with?",
+      "choices": [
+        "A staff",
+        "A flute",
+        "An umbrella",
+        "A yo-yo"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mlb-008",
+      "q": "Who runs the 'Ladyblog' blog about the Paris heroes?",
+      "choices": [
+        "Sabrina Raincomprix",
+        "Rose Lavillant",
+        "Alya Césaire",
+        "Chloé Bourgeois"
       ],
       "correct": 2
     },
     {
-      "id": "mlb-008",
-      "q": "Who is Marinette's best friend / blogger?",
-      "choices": [
-        "Rose",
-        "Alya Césaire",
-        "Chloe",
-        "Sabrina"
-      ],
-      "correct": 1
-    },
-    {
       "id": "mlb-009",
-      "q": "What is Cat Noir's famous pun energy?",
+      "q": "What food does the kwami of the Cat Miraculous refuse to live without?",
       "choices": [
-        "Cat puns and charm",
-        "Cowboy jokes",
-        "Chef jokes",
-        "Silent"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "mlb-010",
-      "q": "What does Ladybug say when she purifies villains?",
-      "choices": [
-        "Bazinga",
-        "Pivot",
-        "Ew David",
-        "Miraculous Ladybug! / time to de-evilize"
+        "Strawberries",
+        "Croissants",
+        "Macarons",
+        "Cheese"
       ],
       "correct": 3
     },
     {
-      "id": "mlb-011",
-      "q": "Who is the Guardian helper kwami of Ladybug?",
+      "id": "mlb-010",
+      "q": "What does Ladybug shout to repair the damage after defeating a villain?",
       "choices": [
+        "Lucky Charm, return!",
+        "Miraculous Ladybug!",
+        "Time to de-evilize!",
+        "Bye-bye, little butterfly!"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mlb-011",
+      "q": "What is the name of the kwami who gives the Fox Miraculous its power of Illusion?",
+      "choices": [
+        "Duusu",
         "Wayzz",
-        "Nooroo",
-        "Tikki",
-        "Plagg"
+        "Trixx",
+        "Pollen"
       ],
       "correct": 2
     },
@@ -127,247 +127,247 @@
       "id": "mlb-012",
       "q": "Who is Cat Noir's kwami?",
       "choices": [
-        "Bunny",
         "Plagg",
         "Tikki",
-        "Trixx"
+        "Trixx",
+        "Fluff"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "mlb-013",
-      "q": "What is Chloe known for?",
+      "q": "Who is Chloé Bourgeois's loyal friend and follower at school?",
       "choices": [
-        "Rich mean-girl energy / rivalry",
-        "Kindness",
-        "Sleeping",
-        "Farming"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "mlb-014",
-      "q": "What is the name of the main villain's civilian identity?",
-      "choices": [
-        "Gabriel Agreste",
-        "Tomoe Tsurugi",
-        "Andre Bourgeois",
-        "Nino Lahiffe"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "mlb-015",
-      "q": "What is one of Hawk Moth's methods?",
-      "choices": [
-        "Farming",
-        "Singing",
-        "Akumatizing people into villains",
-        "Baking"
+        "Mylène Haprèle",
+        "Alix Kubdel",
+        "Sabrina Raincomprix",
+        "Rose Lavillant"
       ],
       "correct": 2
     },
     {
-      "id": "mlb-016",
-      "q": "What do the heroes learn?",
+      "id": "mlb-014",
+      "q": "What is the civilian identity of the main villain of the first five seasons?",
       "choices": [
-        "To cheat",
-        "To balance school and hero work",
-        "To quit",
-        "To hide"
+        "Tomoe Tsurugi",
+        "André Bourgeois",
+        "Denis Damocles",
+        "Gabriel Agreste"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mlb-015",
+      "q": "What is the name of Marinette's father, the Paris baker?",
+      "choices": [
+        "Tom Dupain",
+        "André Bourgeois",
+        "Denis Damocles",
+        "Gabriel Agreste"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mlb-016",
+      "q": "What is the name of the school that Marinette and Adrien attend?",
+      "choices": [
+        "Collège Marie Curie",
+        "Collège Françoise Dupont",
+        "Collège Jean Moulin",
+        "Lycée Victor Hugo"
       ],
       "correct": 1
     },
     {
       "id": "mlb-017",
-      "q": "What is Plagg?",
+      "q": "What abstract concept does the Cat Miraculous's kwami embody?",
       "choices": [
-        "A chef",
-        "A pilot",
-        "A judge",
-        "Cat Noir's kwami helper"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "mlb-018",
-      "q": "What is Marinette's superhero name?",
-      "choices": [
-        "Queen Bee",
-        "Ladybug",
-        "Cat Noir",
-        "Rena Rouge"
+        "Protection",
+        "Destruction",
+        "Creation",
+        "Illusion"
       ],
       "correct": 1
     },
     {
-      "id": "mlb-019",
-      "q": "What is Adrien's superhero name?",
+      "id": "mlb-018",
+      "q": "What is Marinette's greatest passion outside of hero work?",
       "choices": [
-        "Cat Noir",
-        "Ladybug",
-        "Carapace",
-        "Viperion"
+        "Classical piano",
+        "Robotics",
+        "Ballet dancing",
+        "Fashion design"
       ],
-      "correct": 0
+      "correct": 3
+    },
+    {
+      "id": "mlb-019",
+      "q": "What is the name of Adrien's mother, kept in a glass coffin beneath the family home?",
+      "choices": [
+        "Tomoe Tsurugi",
+        "Amélie Graham de Vanily",
+        "Émilie Agreste",
+        "Sabine Cheng"
+      ],
+      "correct": 2
     },
     {
       "id": "mlb-020",
-      "q": "What is the name of the main villain in the early seasons?",
+      "q": "What name does the main villain go by in the show's early seasons?",
       "choices": [
         "Hawk Moth",
-        "Monarch",
         "Shadow Moth",
-        "Volpina"
+        "Monarch",
+        "Mayura"
       ],
       "correct": 0
     },
     {
       "id": "mlb-021",
-      "q": "What are the magical jewels the heroes use called?",
+      "q": "What are the magical jewels the heroes wear called?",
       "choices": [
+        "Akumas",
         "Kwamis",
         "Amulets",
-        "Miraculouses",
-        "Akumas"
+        "Miraculouses"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "mlb-022",
-      "q": "What are the magical creatures who help the heroes called?",
+      "q": "What are the small magical beings who help the heroes called?",
       "choices": [
-        "Pixies",
         "Kwamis",
         "Akumas",
-        "Spirits"
+        "Spirits",
+        "Pixies"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "mlb-023",
-      "q": "What is the name of the butterfly villain's targets called?",
+      "q": "What are the ordinary people transformed into superpowered villains by the butterfly villain called?",
       "choices": [
-        "Shadow bats",
-        "Hawk puppets",
+        "Kwami hosts",
         "Akumatized villains",
-        "Villain bugs"
+        "Sentimonsters",
+        "Miraculized heroes"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "mlb-024",
-      "q": "What is the name of the classmate who is often mean and rich?",
+      "q": "Which of Marinette's classmates is the spoiled daughter of the mayor of Paris?",
       "choices": [
-        "Chloe Bourgeois",
-        "Alya",
-        "Marinette",
-        "Mylene"
+        "Mylène Haprèle",
+        "Kagami Tsurugi",
+        "Chloé Bourgeois",
+        "Alya Césaire"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "mlb-025",
-      "q": "What is Adrien's father's job?",
+      "q": "What is Adrien's father's profession?",
       "choices": [
-        "A baker",
-        "A mayor",
-        "A teacher",
-        "A famous fashion designer"
+        "A fashion designer",
+        "A Paris baker",
+        "A school principal",
+        "The city mayor"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "mlb-026",
-      "q": "What is the name of the Guardian of the Miraculouses?",
+      "q": "Who serves as the Guardian of the Miraculouses at the start of the series?",
       "choices": [
-        "Tomoe",
-        "Su-Han",
+        "André Bourgeois",
         "Master Fu",
-        "Nino"
+        "Su-Han",
+        "Gabriel Agreste"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "mlb-027",
-      "q": "What animal does the Cat Miraculous represent?",
+      "q": "What everyday object is the Cat Miraculous disguised as when not in use?",
       "choices": [
-        "A turtle",
-        "A black cat",
-        "A fox",
-        "A bee"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "mlb-028",
-      "q": "What animal does the Ladybug Miraculous represent?",
-      "choices": [
-        "A ladybug",
-        "A butterfly",
-        "A peacock",
-        "A dragon"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "mlb-029",
-      "q": "What is the name of the fox hero who is Alya's alter ego?",
-      "choices": [
-        "Queen Bee",
-        "Vesperia",
-        "Polymouse",
-        "Rena Rouge"
+        "A pair of earrings",
+        "A bracelet",
+        "A necklace",
+        "A ring"
       ],
       "correct": 3
     },
     {
-      "id": "mlb-030",
-      "q": "What is the name of Chloe's hero form when she gets a Miraculous?",
+      "id": "mlb-028",
+      "q": "In what object does the Guardian hide the Miracle Box at the start of the series?",
       "choices": [
-        "Rena Rouge",
-        "Bunnyx",
-        "Queen Bee",
-        "Vesperia"
+        "A sewing box",
+        "A tea chest",
+        "A gramophone",
+        "A grandfather clock"
       ],
       "correct": 2
     },
     {
-      "id": "mlb-031",
-      "q": "What is the name of the turtle hero who is Nino?",
+      "id": "mlb-029",
+      "q": "What is the name of the fox-themed heroine who is Alya's alter ego?",
       "choices": [
-        "Pegasus",
-        "Carapace",
-        "Viperion",
-        "King Monkey"
+        "Vesperia",
+        "Polymouse",
+        "Rena Rouge",
+        "Queen Bee"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mlb-030",
+      "q": "Which hero name does the first Bee Miraculous holder use?",
+      "choices": [
+        "Bunnyx",
+        "Queen Bee",
+        "Vesperia",
+        "Rena Rouge"
       ],
       "correct": 1
     },
     {
-      "id": "mlb-032",
-      "q": "What is the name of the snake hero with a second chance power?",
+      "id": "mlb-031",
+      "q": "What is the turtle-powered superhero name of Nino Lahiffe?",
       "choices": [
-        "Viperion",
         "Carapace",
-        "Ryuko",
-        "Aspik"
+        "Viperion",
+        "King Monkey",
+        "Pegasus"
       ],
       "correct": 0
     },
     {
-      "id": "mlb-033",
-      "q": "What power does Cat Noir use to destroy things?",
+      "id": "mlb-032",
+      "q": "Which hero identity does Luka Couffaine use with the Snake Miraculous?",
       "choices": [
-        "Lucky Charm",
-        "Mirage",
-        "Shell-ter",
-        "Cataclysm"
+        "Carapace",
+        "Ryuko",
+        "Aspik",
+        "Viperion"
       ],
       "correct": 3
     },
     {
+      "id": "mlb-033",
+      "q": "What is the name of Cat Noir's destructive superpower?",
+      "choices": [
+        "Shell-ter",
+        "Cataclysm",
+        "Lucky Charm",
+        "Mirage"
+      ],
+      "correct": 1
+    },
+    {
       "id": "mlb-034",
-      "q": "What power does Ladybug use to summon an object?",
+      "q": "What power does Ladybug use to summon a helpful object?",
       "choices": [
         "Akumatize",
         "De-evilize",
@@ -378,18 +378,18 @@
     },
     {
       "id": "mlb-035",
-      "q": "What is the name of the kwami who helps the Butterfly Miraculous?",
+      "q": "Which kwami is bound to the Butterfly Miraculous?",
       "choices": [
-        "Nooroo",
         "Duusu",
         "Wayzz",
-        "Trixx"
+        "Trixx",
+        "Nooroo"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "mlb-036",
-      "q": "What is the name of the monkey-themed hero?",
+      "q": "Which hero uses the monkey Miraculous's power 'Uproar'?",
       "choices": [
         "King Monkey",
         "Carapace",
@@ -400,25 +400,25 @@
     },
     {
       "id": "mlb-037",
-      "q": "What is the name of the rabbit-themed hero?",
+      "q": "What is the name of the time-travelling hero who guards the Burrow?",
       "choices": [
-        "Bunnyx",
         "Polymouse",
         "Vesperia",
-        "Rena Rouge"
+        "Rena Rouge",
+        "Bunnyx"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "mlb-038",
-      "q": "What is the name of the horse-themed hero?",
+      "q": "Which hero uses the power 'Voyage' to open portals?",
       "choices": [
-        "Pegasus",
-        "King Monkey",
         "Carapace",
-        "Viperion"
+        "Viperion",
+        "Pegasus",
+        "King Monkey"
       ],
-      "correct": 0
+      "correct": 2
     }
   ]
 }

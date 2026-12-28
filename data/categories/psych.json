@@ -4,278 +4,278 @@
   "questions": [
     {
       "id": "psy-001",
-      "q": "Who pretends to be a psychic detective?",
+      "q": "Which actor plays fake psychic detective Shawn Spencer?",
       "choices": [
-        "Burton Guster",
-        "Shawn Spencer",
-        "Lassiter",
-        "Juliet"
+        "Dulé Hill",
+        "Timothy Omundson",
+        "Corbin Bernsen",
+        "James Roday Rodriguez"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "psy-002",
-      "q": "Who is Shawn's best friend and partner?",
+      "q": "Which actor plays Shawn's best friend Burton \"Gus\" Guster?",
       "choices": [
-        "Henry",
-        "Burton 'Gus' Guster",
-        "Juliet",
-        "Lassiter"
+        "Dulé Hill",
+        "James Roday Rodriguez",
+        "Kurt Fuller",
+        "Sage Brocklebank"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "psy-003",
-      "q": "What is the detective agency name?",
+      "q": "In which California city is Psych set?",
       "choices": [
-        "SBPD",
-        "Psych",
-        "Gus Snacks",
-        "Spencer & Co"
+        "San Diego",
+        "Santa Barbara",
+        "Santa Cruz",
+        "Monterey"
       ],
       "correct": 1
     },
     {
       "id": "psy-004",
-      "q": "Where is the show set?",
+      "q": "Which actor plays the charming art thief Pierre Despereaux?",
       "choices": [
-        "Chicago",
-        "Los Angeles",
-        "New York",
-        "Santa Barbara, California"
+        "Tim Curry",
+        "John Cleese",
+        "Cary Elwes",
+        "Martin Short"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "psy-005",
-      "q": "Who is the strict detective / rival?",
+      "q": "What was Henry Spencer's job before he retired?",
       "choices": [
-        "Carlton Lassiter",
-        "Shawn",
-        "Gus",
-        "Henry"
+        "High school teacher",
+        "Defense attorney",
+        "Fire captain",
+        "Police detective"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "psy-006",
-      "q": "Who is the kind detective and love interest?",
+      "q": "Who is the SBPD head detective most skeptical of Shawn's powers?",
       "choices": [
-        "Maddie",
-        "Juliet O'Hara",
-        "Karen Vick",
-        "Abigail"
+        "Carlton Lassiter",
+        "Buzz McNab",
+        "Woody Strode",
+        "Henry Spencer"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "psy-007",
-      "q": "Who is Shawn's dad / ex-cop mentor?",
+      "q": "Which actress plays Juliet O'Hara?",
       "choices": [
-        "Woody",
-        "Buzz",
-        "Henry Spencer",
-        "Lassiter"
+        "Kirsten Nelson",
+        "Maggie Lawson",
+        "Anne Dudek",
+        "Rachael Leigh Cook"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "psy-008",
-      "q": "What is Shawn's real talent actually?",
+      "q": "Which actor plays Carlton Lassiter?",
       "choices": [
-        "Cooking",
-        "Football",
-        "Painting",
-        "Observation and deduction like a real detective"
+        "Corbin Bernsen",
+        "Kurt Fuller",
+        "Timothy Omundson",
+        "Sage Brocklebank"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "psy-009",
-      "q": "What is Gus's day job often?",
+      "q": "What is the name of the quirky SBPD coroner played by Kurt Fuller?",
       "choices": [
-        "Pharmaceutical sales / serious friend",
-        "Chef",
-        "Pilot",
-        "Coach"
+        "Buzz McNab",
+        "Mary Lightly",
+        "Pierre Despereaux",
+        "Woody Strode"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "psy-010",
-      "q": "What is one of Shawn's catchphrases?",
+      "q": "Which company employs Gus as a pharmaceutical sales representative?",
       "choices": [
-        "How you doin'",
-        "Bazinga",
-        "Legendary",
-        "I've heard it both ways / suck it!"
+        "Central Coast Pharmaceuticals",
+        "Pacific Ridge Pharmaceuticals",
+        "Santa Barbara Medical Supply",
+        "Coastal Biogen Labs"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "psy-011",
-      "q": "Who is Woody?",
+      "q": "Which fruit is hidden in nearly every episode as a running gag?",
       "choices": [
-        "A chef",
-        "A coach",
-        "The quirky coroner",
-        "A pilot"
+        "Mango",
+        "Pineapple",
+        "Coconut",
+        "Watermelon"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "psy-012",
-      "q": "What kind of cases do they take?",
+      "q": "Which Shawn catchphrase does he use when two accounts of a story differ?",
       "choices": [
-        "Cooking",
-        "Sports",
-        "War",
-        "Murder and mystery cases"
+        "\"You know that's right\"",
+        "\"Wait for iiiit\"",
+        "\"I've heard it both ways\"",
+        "\"Come on, son\""
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "psy-013",
-      "q": "What is Shawn's relationship with Lassiter?",
+      "q": "On which cable network did Psych originally air?",
       "choices": [
-        "Annoying but mutual respect",
-        "Father/son",
-        "Twins",
-        "Coach"
+        "TNT",
+        "TBS",
+        "ABC",
+        "USA Network"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "psy-014",
-      "q": "What is Shawn's agency gimmick?",
+      "q": "Who created the series Psych?",
       "choices": [
-        "Cooking",
-        "Dancing",
-        "Painting",
-        "He pretends to be psychic using real detective skills"
+        "Steve Franks",
+        "Andy Berman",
+        "Bill Lawrence",
+        "Shawn Ryan"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "psy-015",
-      "q": "What does Juliet do?",
+      "q": "What is the title of the Psych theme song performed by the Friendly Indians?",
       "choices": [
-        "Pilot",
-        "Judge",
-        "Police detective work",
-        "Chef"
+        "\"Santa Barbara Skies\"",
+        "\"I Know You Know\"",
+        "\"The Best Man Lies\"",
+        "\"Psych You Out\""
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "psy-016",
-      "q": "What is the show's tone?",
+      "q": "How many seasons of Psych originally aired between 2006 and 2014?",
       "choices": [
-        "War",
-        "Horror",
-        "Cooking",
-        "Comedy / mystery buddy-cop style"
+        "6",
+        "9",
+        "8",
+        "10"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "psy-017",
-      "q": "What is one of Shawn's skills besides 'psychic' work?",
+      "q": "Which actor was originally offered the role of Shawn Spencer?",
       "choices": [
-        "Noticing tiny details",
-        "Boxing",
-        "Farming",
-        "Singing"
+        "Matthew Lillard",
+        "Matthew Fox",
+        "Matthew Broderick",
+        "Matthew Perry"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "psy-018",
-      "q": "What is Shawn Spencer's fake job?",
+      "q": "Which actress plays Shawn's mother, Madeleine Spencer?",
       "choices": [
-        "Lawyer",
-        "Chef",
-        "Doctor",
-        "Psychic detective"
+        "Cybill Shepherd",
+        "Phylicia Rashad",
+        "Kirsten Nelson",
+        "Rachael Leigh Cook"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "psy-019",
-      "q": "What is Shawn's best friend's name?",
+      "q": "What is the profession of Shawn's mother, Madeleine Spencer?",
       "choices": [
-        "Juliet O'Hara",
-        "Lassiter",
-        "Burton \"Gus\" Guster",
-        "Henry Spencer"
+        "Defense attorney",
+        "Police psychiatrist",
+        "Television journalist",
+        "Hospital administrator"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "psy-020",
-      "q": "What city is Psych set in?",
+      "q": "Which actress plays the serial killer known as Mr. Yang?",
       "choices": [
-        "San Diego",
-        "Los Angeles",
-        "Chicago",
-        "Santa Barbara"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "psy-021",
-      "q": "What is Shawn's dad's job?",
-      "choices": [
-        "A retired police officer",
-        "A chef",
-        "A doctor",
-        "A teacher"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "psy-022",
-      "q": "Who is the junior detective Shawn works with?",
-      "choices": [
-        "Lassiter",
-        "Henry",
-        "Woody",
-        "Juliet O'Hara"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "psy-023",
-      "q": "Who is the strict head detective?",
-      "choices": [
-        "Gus",
-        "Buzz",
-        "Carlton Lassiter",
-        "Henry Spencer"
+        "Mena Suvari",
+        "Kristy Swanson",
+        "Ally Sheedy",
+        "Mira Sorvino"
       ],
       "correct": 2
     },
     {
-      "id": "psy-024",
-      "q": "What is Shawn's talent besides faking psychic powers?",
+      "id": "psy-021",
+      "q": "Which Psych episode is a tribute to the television series Twin Peaks?",
       "choices": [
-        "Football",
-        "Cooking",
-        "Painting",
-        "Observation and photographic memory"
+        "\"Tuesday the 17th\"",
+        "\"American Duos\"",
+        "\"Feet Don't Kill Me Now\"",
+        "\"Dual Spires\""
       ],
       "correct": 3
     },
     {
-      "id": "psy-025",
-      "q": "What is Gus's job at a pharmaceutical company?",
+      "id": "psy-022",
+      "q": "Which detective was Lassiter's partner in the pilot episode?",
       "choices": [
-        "Pharmaceutical sales",
-        "Detective",
-        "Chef",
-        "Teacher"
+        "Lucinda Barry",
+        "Juliet O'Hara",
+        "Karen Vick",
+        "Betsy Brannigan"
       ],
       "correct": 0
+    },
+    {
+      "id": "psy-023",
+      "q": "Juliet O'Hara joined the SBPD from the police force of which city?",
+      "choices": [
+        "San Diego",
+        "Miami Beach",
+        "Denver",
+        "Portland"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "psy-024",
+      "q": "What was the title of the first Psych reunion film, released in 2017?",
+      "choices": [
+        "Psych 2: Lassie Come Home",
+        "Psych 3: This Is Gus",
+        "Psych: The Movie",
+        "Psych: Back in Santa Barbara"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "psy-025",
+      "q": "Which group performed an a cappella version of the theme song for episodes about Gus's singing group?",
+      "choices": [
+        "98 Degrees",
+        "All-4-One",
+        "Bell Biv DeVoe",
+        "Boyz II Men"
+      ],
+      "correct": 3
     }
   ]
 }

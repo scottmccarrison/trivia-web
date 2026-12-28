@@ -4,67 +4,67 @@
   "questions": [
     {
       "id": "ten-001",
-      "q": "How many players in a singles match?",
+      "q": "How many players compete in a singles match?",
       "choices": [
-        "Two",
         "Four",
+        "Two",
         "One",
         "Three"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "ten-002",
-      "q": "How many players in a doubles match?",
+      "q": "How many players are on court in a doubles match?",
       "choices": [
+        "Four",
         "Two",
         "Six",
-        "Three",
-        "Four"
+        "Three"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "ten-003",
       "q": "What is the score called when both players have 40?",
       "choices": [
         "Advantage",
+        "Love",
         "Set point",
-        "Deuce",
-        "Love"
+        "Deuce"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "ten-004",
       "q": "What is \"love\" in tennis scoring?",
       "choices": [
-        "Forty",
-        "Zero",
+        "Fifteen",
         "One",
-        "Fifteen"
+        "Zero",
+        "Forty"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "ten-005",
       "q": "What comes after deuce if one player wins the next point?",
       "choices": [
-        "Advantage",
         "Game",
+        "Advantage",
         "Set",
-        "Love"
+        "Deuce again"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "ten-006",
-      "q": "How many games make a set (usually)?",
+      "q": "How many games are normally needed to win a standard set?",
       "choices": [
         "Four",
         "Eight",
         "Ten",
-        "Six (win by two)"
+        "Six"
       ],
       "correct": 3
     },
@@ -72,10 +72,10 @@
       "id": "ten-007",
       "q": "What is a Grand Slam tournament?",
       "choices": [
-        "A serve",
-        "A tiebreak",
+        "A tournament only for top-10 players",
+        "The season-ending championship",
         "One of the four major championships",
-        "A type of racket"
+        "A team competition between nations"
       ],
       "correct": 2
     },
@@ -83,172 +83,172 @@
       "id": "ten-008",
       "q": "Which Grand Slam is played on clay?",
       "choices": [
-        "The Australian Open",
         "The French Open",
+        "The Australian Open",
         "Wimbledon",
         "The US Open"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "ten-009",
       "q": "Which Grand Slam is played on grass?",
       "choices": [
-        "Wimbledon",
         "The French Open",
         "The US Open",
-        "The Australian Open"
+        "The Australian Open",
+        "Wimbledon"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "ten-010",
-      "q": "Which Grand Slam is played on hard court (often)?",
+      "q": "Which two Grand Slams are played on hard courts?",
       "choices": [
-        "Wimbledon",
-        "The French Open",
-        "None of them",
-        "The US Open and Australian Open"
+        "Wimbledon and the French Open",
+        "The French Open and the Australian Open",
+        "The US Open and the Australian Open",
+        "Wimbledon and the US Open"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "ten-011",
       "q": "What is an ace?",
       "choices": [
-        "A volley",
-        "A break point",
-        "A serve the receiver cannot touch",
-        "A double fault"
+        "A serve that must be replayed",
+        "A serve the receiver never touches",
+        "A volley struck at the net",
+        "A double fault on second serve"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "ten-012",
       "q": "What is a double fault?",
       "choices": [
-        "A tiebreak",
-        "Two missed serves in a row",
-        "An ace",
+        "An untouched serve",
+        "A tiebreak game",
+        "Two faults in a row",
         "A break of serve"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "ten-013",
-      "q": "What is a volley?",
+      "q": "In tennis, what is a volley?",
       "choices": [
-        "Hitting the ball before it bounces",
-        "A serve",
-        "A lob",
-        "A slice"
+        "A serve to start the point",
+        "A lob over the opponent",
+        "A slice with backspin",
+        "Hitting the ball before it bounces"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "ten-014",
       "q": "What is a lob?",
       "choices": [
-        "A volley",
-        "An ace",
-        "A foot fault",
-        "A high arcing shot over the opponent"
+        "A low slice shot with backspin",
+        "A high arcing shot over the opponent",
+        "A shot hit before it bounces",
+        "A serve aimed at the body"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "ten-015",
       "q": "What is a tiebreak?",
       "choices": [
-        "A racket",
-        "A net",
-        "Extra points to decide a set at 6-6",
-        "A type of serve"
+        "A serve that clips the net and lands in",
+        "A shot struck before the ball bounces",
+        "A procedure to decide a set tied at 6-6",
+        "A penalty point for wasting time"
       ],
       "correct": 2
     },
     {
       "id": "ten-016",
-      "q": "What is \"break point\"?",
+      "q": "What is a break point?",
       "choices": [
-        "A foul",
-        "A chance for the returner to win the game",
-        "A broken racket",
-        "A rest break"
+        "A point that could win the server the set",
+        "A replayed serve after touching the net",
+        "A penalty for wasting time",
+        "A point that could win the returner the game"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ten-017",
+      "q": "In which city is the Australian Open held?",
+      "choices": [
+        "Sydney",
+        "Melbourne",
+        "Brisbane",
+        "Perth"
       ],
       "correct": 1
     },
     {
-      "id": "ten-017",
-      "q": "What surface is Wimbledon famous for?",
+      "id": "ten-018",
+      "q": "How high is the tennis net at its centre?",
       "choices": [
-        "Grass",
-        "Clay",
-        "Hard court",
-        "Carpet"
+        "About 3 feet",
+        "About 4 feet",
+        "About 5 feet",
+        "About 2 feet"
       ],
       "correct": 0
-    },
-    {
-      "id": "ten-018",
-      "q": "What is the net height roughly in the middle?",
-      "choices": [
-        "About 10 feet",
-        "About 1 foot",
-        "About 6 feet",
-        "About 3 feet (36 inches)"
-      ],
-      "correct": 3
     },
     {
       "id": "ten-019",
       "q": "What is a foot fault?",
       "choices": [
-        "An ace",
-        "A let",
-        "Stepping on or over the baseline while serving",
-        "A double fault"
+        "Hitting the ball into the net on serve",
+        "Missing two serves in a row",
+        "Stepping on the baseline while serving",
+        "Touching the net during a rally"
       ],
       "correct": 2
     },
     {
       "id": "ten-020",
-      "q": "What is a let?",
+      "q": "In tennis, what is a let?",
       "choices": [
-        "A break of serve",
-        "A serve that clips the net and lands in, which is replayed",
-        "A fault",
-        "An ace"
+        "A serve that misses the service box",
+        "A serve that clips the net and lands in, replayed",
+        "A shot landing on the line that is disputed",
+        "A point replayed because of crowd noise"
       ],
       "correct": 1
     },
     {
       "id": "ten-021",
-      "q": "What is a Grand Slam / calendar Grand Slam?",
+      "q": "What is a calendar Grand Slam in tennis?",
       "choices": [
-        "Winning all four majors in one year",
-        "Winning one major",
-        "A doubles title",
-        "A junior title"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "ten-022",
-      "q": "How many sets do men usually play in Grand Slams?",
-      "choices": [
-        "Best of three sets",
-        "One set",
-        "Best of seven sets",
-        "Best of five sets"
+        "Winning all four majors over a career",
+        "Winning three majors in a row",
+        "Winning an Olympic gold and a major",
+        "Winning all four majors in the same year"
       ],
       "correct": 3
     },
     {
-      "id": "ten-023",
-      "q": "How many sets do women usually play in Grand Slams?",
+      "id": "ten-022",
+      "q": "How are men's singles matches played at Grand Slam tournaments?",
       "choices": [
-        "One set",
+        "Best of five sets",
+        "Best of three sets",
+        "Best of seven sets",
+        "A single set"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ten-023",
+      "q": "How are women's singles matches played at Grand Slam tournaments?",
+      "choices": [
+        "A single set",
         "Best of seven sets",
         "Best of three sets",
         "Best of five sets"
@@ -259,21 +259,98 @@
       "id": "ten-024",
       "q": "What is a forehand?",
       "choices": [
-        "A volley",
-        "A stroke on the dominant side of the body",
-        "A backhand",
-        "A serve"
+        "A stroke hit on the non-dominant side",
+        "A stroke hit on the dominant side",
+        "A shot hit before the bounce",
+        "A shot hit with heavy backspin"
       ],
       "correct": 1
     },
     {
       "id": "ten-025",
-      "q": "What is a backhand?",
+      "q": "Who is the only player to win two calendar Grand Slams in singles?",
       "choices": [
-        "A stroke on the non-dominant side of the body",
-        "A forehand",
-        "An ace",
-        "A let"
+        "Don Budge",
+        "Fred Perry",
+        "Roy Emerson",
+        "Rod Laver"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ten-026",
+      "q": "Who became the first player to achieve the Golden Slam in 1988?",
+      "choices": [
+        "Steffi Graf",
+        "Martina Navratilova",
+        "Chris Evert",
+        "Serena Williams"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ten-027",
+      "q": "Which Grand Slam was the first to admit professionals, in 1968?",
+      "choices": [
+        "Wimbledon",
+        "The US Open",
+        "The French Open",
+        "The Australian Open"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ten-028",
+      "q": "Rod Laver completed his second calendar Grand Slam in which year?",
+      "choices": [
+        "1962",
+        "1969",
+        "1967",
+        "1971"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ten-029",
+      "q": "The Wimbledon Championships are held at which club?",
+      "choices": [
+        "The Queen's Club",
+        "The West Side Tennis Club",
+        "The All England Club",
+        "The Kooyong Club"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ten-030",
+      "q": "In tennis slang, what is a set won 6-0 called?",
+      "choices": [
+        "A breadstick",
+        "A bagel",
+        "A shutout",
+        "A clean sheet"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ten-031",
+      "q": "How many points must a player reach to win a standard tiebreak, with a two-point margin?",
+      "choices": [
+        "Five",
+        "Ten",
+        "Seven",
+        "Six"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ten-032",
+      "q": "Who won the men's singles Olympic title at the London 2012 Games, held at Wimbledon?",
+      "choices": [
+        "Andy Murray",
+        "Roger Federer",
+        "Novak Djokovic",
+        "Rafael Nadal"
       ],
       "correct": 0
     }

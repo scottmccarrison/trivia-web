@@ -4,119 +4,119 @@
   "questions": [
     {
       "id": "vnm-001",
-      "q": "What 1964 incident led to increased U.S. involvement in Vietnam?",
+      "q": "What 1964 incident led to a major escalation of U.S. involvement in Vietnam?",
       "choices": [
         "Fall of Saigon",
         "Gulf of Tonkin incident",
         "Tet Offensive",
-        "My Lai incident"
+        "My Lai massacre"
       ],
       "correct": 1
     },
     {
       "id": "vnm-002",
-      "q": "What 1968 coordinated North Vietnamese attacks shocked U.S. forces?",
+      "q": "What were the coordinated surprise attacks launched across South Vietnam in January 1968 called?",
       "choices": [
-        "Gulf of Tonkin",
+        "Gulf of Tonkin incident",
         "Paris Peace Accords",
-        "My Lai",
+        "Easter Offensive",
         "Tet Offensive"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vnm-003",
+      "q": "Who was the last president of South Vietnam, who announced the surrender in April 1975?",
+      "choices": [
+        "Nguyen Van Thieu",
+        "Duong Van Minh",
+        "Ngo Dinh Diem",
+        "Nguyen Cao Ky"
       ],
       "correct": 1
     },
     {
-      "id": "vnm-003",
-      "q": "What was the capital of South Vietnam during the Vietnam War?",
-      "choices": [
-        "Da Nang",
-        "Hanoi",
-        "Hue",
-        "Saigon"
-      ],
-      "correct": 3
-    },
-    {
       "id": "vnm-004",
-      "q": "Who was the North Vietnamese leader whose name is on the former Saigon?",
+      "q": "Whose name did Saigon receive when it was renamed in 1976?",
       "choices": [
-        "Ngo Dinh Diem",
-        "Ho Chi Minh",
+        "Le Duan",
         "Vo Nguyen Giap",
-        "Le Duan"
+        "Ho Chi Minh",
+        "Pham Van Dong"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "vnm-005",
-      "q": "In what year did Saigon fall, ending the Vietnam War?",
+      "q": "In what year did Saigon fall?",
       "choices": [
-        "1973",
         "1968",
         "1970",
+        "1973",
         "1975"
       ],
       "correct": 3
     },
     {
       "id": "vnm-006",
-      "q": "What 1973 agreement intended to end direct U.S. military involvement in Vietnam?",
+      "q": "Which 1973 agreement ended direct U.S. military involvement in Vietnam?",
       "choices": [
-        "Camp David Accords",
-        "Paris Peace Accords",
         "Geneva Accords",
+        "Paris Peace Accords",
+        "Camp David Accords",
         "Dayton Accords"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "vnm-007",
-      "q": "What was the communist-led guerrilla force in South Vietnam called?",
+      "q": "What was the communist guerrilla force in South Vietnam called?",
       "choices": [
         "Khmer Rouge",
-        "People's Army of Vietnam",
         "Viet Minh",
+        "Pathet Lao",
         "Viet Cong"
       ],
       "correct": 3
     },
     {
       "id": "vnm-008",
-      "q": "What U.S. military operation bombed North Vietnam starting in 1965?",
+      "q": "What was the 1965 U.S. bombing campaign against North Vietnam called?",
       "choices": [
-        "Operation Niagara",
         "Operation Rolling Thunder",
         "Operation Linebacker",
-        "Operation Menu"
+        "Operation Menu",
+        "Operation Niagara"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "vnm-009",
-      "q": "What controversial defoliant was used by U.S. forces in Vietnam?",
+      "q": "What controversial defoliant did U.S. forces spray in Vietnam?",
       "choices": [
         "Agent Orange",
-        "Napalm only",
-        "White phosphorus only",
+        "Napalm",
+        "White phosphorus",
         "DDT"
       ],
       "correct": 0
     },
     {
       "id": "vnm-010",
-      "q": "What 1968 massacre by U.S. soldiers became a major scandal?",
+      "q": "Which 1968 mass killing by U.S. soldiers became a landmark scandal?",
       "choices": [
         "Hue massacre",
-        "My Lai massacre",
         "Tet Offensive",
-        "Kent State"
+        "My Lai massacre",
+        "Battle of Dak To"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "vnm-011",
-      "q": "Which U.S. president significantly escalated U.S. troop levels in Vietnam?",
+      "q": "Which U.S. president authorized large-scale combat troop deployments to Vietnam in 1965?",
       "choices": [
-        "John F. Kennedy only",
+        "John F. Kennedy",
         "Richard Nixon",
         "Lyndon B. Johnson",
         "Dwight D. Eisenhower"
@@ -125,40 +125,40 @@
     },
     {
       "id": "vnm-012",
-      "q": "What 1970 U.S. incursion into Cambodia sparked campus protests?",
+      "q": "Which U.S. president ordered the 1970 incursion into Cambodia?",
       "choices": [
-        "Fall of Saigon",
-        "Tet Offensive",
-        "Paris Peace Accords",
-        "Cambodian Incursion"
+        "Lyndon B. Johnson",
+        "Richard Nixon",
+        "Gerald Ford",
+        "John F. Kennedy"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "vnm-013",
-      "q": "What river was a major strategic boundary during the Vietnam War?",
+      "q": "The demilitarized zone between North and South Vietnam ran along which river?",
       "choices": [
+        "Ben Hai River",
         "Mekong River",
         "Red River",
-        "Irrawaddy",
-        "Yangtze"
+        "Perfume River"
       ],
       "correct": 0
     },
     {
       "id": "vnm-014",
-      "q": "What was the North Vietnamese army formally called?",
+      "q": "What was North Vietnam's army officially called?",
       "choices": [
-        "Viet Cong",
+        "Army of the Republic of Vietnam",
         "People's Army of Vietnam",
-        "Khmer Rouge",
-        "ARVN"
+        "National Liberation Front",
+        "Lao People's Army"
       ],
       "correct": 1
     },
     {
       "id": "vnm-015",
-      "q": "In what year did the U.S. Congress pass the War Powers Resolution after Vietnam?",
+      "q": "In which year did the U.S. Congress pass the War Powers Resolution?",
       "choices": [
         "1964",
         "1968",
@@ -169,111 +169,111 @@
     },
     {
       "id": "vnm-016",
-      "q": "In which country was the Vietnam War fought?",
+      "q": "The Ho Chi Minh Trail ran through Laos and which other country?",
       "choices": [
-        "Iraq",
-        "Afghanistan",
-        "Korea",
-        "Vietnam"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "vnm-017",
-      "q": "What years is the main US involvement in Vietnam?",
-      "choices": [
-        "1950s-1975",
-        "1914-1918",
-        "1939-1945",
-        "1990-1991"
+        "Cambodia",
+        "Thailand",
+        "Burma",
+        "China"
       ],
       "correct": 0
     },
     {
+      "id": "vnm-017",
+      "q": "In which year did the last U.S. combat troops leave Vietnam under the Paris Peace Accords?",
+      "choices": [
+        "1968",
+        "1972",
+        "1973",
+        "1975"
+      ],
+      "correct": 2
+    },
+    {
       "id": "vnm-018",
-      "q": "What is Ho Chi Minh City's former name?",
+      "q": "What was Ho Chi Minh City called before 1976?",
       "choices": [
         "Da Nang",
         "Hanoi",
-        "Ho Chi Minh City",
+        "Hue",
         "Saigon"
       ],
       "correct": 3
     },
     {
       "id": "vnm-019",
-      "q": "What jungle warfare tactic was used in Vietnam?",
+      "q": "What was the U.S. tactic of sweeping through Viet Cong-held villages to destroy their bases called?",
       "choices": [
-        "Naval blockades",
-        "Cavalry charges",
-        "Guerrilla warfare",
-        "Trench warfare only"
+        "Search and destroy",
+        "Island hopping",
+        "Blitzkrieg",
+        "Trench warfare"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "vnm-020",
-      "q": "What famous waterway ran through Vietnam?",
+      "q": "Which river delta in southern Vietnam was a major Viet Cong stronghold?",
       "choices": [
-        "The Amazon",
-        "The Nile",
-        "The Mississippi",
-        "The Mekong River"
+        "Red River Delta",
+        "Mekong Delta",
+        "Irrawaddy Delta",
+        "Chao Phraya Delta"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "vnm-021",
-      "q": "What is the DMZ?",
+      "q": "The dividing line between North and South Vietnam is commonly associated with which parallel?",
       "choices": [
-        "The demilitarized zone near the 17th parallel",
-        "A type of weapon",
-        "A city",
-        "A treaty only"
+        "17th parallel",
+        "38th parallel",
+        "49th parallel",
+        "23rd parallel"
       ],
       "correct": 0
     },
     {
       "id": "vnm-022",
-      "q": "What U.S. holiday honors military veterans?",
+      "q": "Which 1970 National Guard shooting at an Ohio campus became a symbol of the anti-war movement?",
       "choices": [
-        "Groundhog Day",
-        "Veterans Day",
-        "Memorial Day",
-        "Independence Day"
+        "Ohio State University",
+        "University of Alabama",
+        "Columbia University",
+        "Kent State University"
       ],
       "correct": 3
     },
     {
       "id": "vnm-023",
-      "q": "What is a veteran?",
+      "q": "Which U.S. general commanded American forces in Vietnam from 1964 to 1968?",
       "choices": [
-        "A general only",
-        "A pilot only",
-        "Someone who served in the military",
-        "A type of medal"
+        "Creighton Abrams",
+        "Douglas MacArthur",
+        "William Westmoreland",
+        "Maxwell Taylor"
       ],
       "correct": 2
     },
     {
       "id": "vnm-024",
-      "q": "What was the draft?",
+      "q": "Which U.S. secretary of defense oversaw much of the early escalation in Vietnam?",
       "choices": [
-        "A sports pick",
-        "A military conscription system",
-        "A kind of treaty",
-        "A battle plan"
+        "Dean Rusk",
+        "Henry Kissinger",
+        "Curtis LeMay",
+        "Robert McNamara"
       ],
       "correct": 3
     },
     {
       "id": "vnm-025",
-      "q": "What country was Vietnam part of before independence struggles?",
+      "q": "Before independence, Vietnam was the core of which colonial territory?",
       "choices": [
         "French Indochina",
-        "British India",
-        "Spanish Mexico",
-        "Dutch East Indies only"
+        "British Malaya",
+        "Dutch East Indies",
+        "Spanish Philippines"
       ],
       "correct": 0
     }

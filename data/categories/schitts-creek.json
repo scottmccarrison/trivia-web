@@ -4,278 +4,278 @@
   "questions": [
     {
       "id": "sct-001",
-      "q": "What happens to the Rose family at the start?",
+      "q": "How did Johnny Rose come to own the town of Schitt's Creek?",
       "choices": [
-        "They win the lottery",
-        "They lose their fortune",
-        "They move to space",
-        "They open a school"
+        "He inherited it from his father",
+        "He won it in a card game",
+        "He bought it as a joke gift for David",
+        "He purchased it as a tax shelter"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "sct-002",
-      "q": "What town do they have to live in?",
+      "q": "What was the Rose family business before they lost their fortune?",
       "choices": [
-        "Pawnee",
-        "Schitt's Creek",
-        "Stars Hollow",
-        "Springfield"
+        "Rose Estates, a property company",
+        "Rose Video, a chain of video stores",
+        "Rose Media, a television studio",
+        "Rose and Co., a fashion house"
       ],
       "correct": 1
     },
     {
       "id": "sct-003",
-      "q": "Who is the dad of the Rose family?",
+      "q": "Which actor plays Rose family patriarch Johnny Rose?",
       "choices": [
-        "David Rose",
-        "Stevie",
-        "Johnny Rose",
-        "Roland"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "sct-004",
-      "q": "Who is the mom of the Rose family?",
-      "choices": [
-        "Jocelyn",
-        "Alexis",
-        "Twyla",
-        "Moira Rose"
+        "Daniel Levy",
+        "Chris Elliott",
+        "John Hemphill",
+        "Eugene Levy"
       ],
       "correct": 3
     },
     {
-      "id": "sct-005",
-      "q": "Who is the dramatic actress mom?",
+      "id": "sct-004",
+      "q": "Which actress plays Moira Rose?",
       "choices": [
-        "Moira Rose",
-        "Alexis",
-        "Stevie",
-        "Twyla"
+        "Catherine O'Hara",
+        "Jennifer Robertson",
+        "Robin Duke",
+        "Annie Murphy"
       ],
       "correct": 0
     },
     {
-      "id": "sct-006",
-      "q": "Which siblings love fashion?",
+      "id": "sct-005",
+      "q": "What was Moira Rose famous for before the family lost its money?",
       "choices": [
-        "Johnny and Roland",
-        "David and Alexis",
-        "Stevie and Twyla",
-        "Mutt and Patrick"
+        "Hosting a daytime television talk show",
+        "Starring on the soap opera Sunrise Bay",
+        "Fronting a nationally touring rock band",
+        "Headlining a long-running Broadway show"
       ],
       "correct": 1
     },
     {
-      "id": "sct-007",
-      "q": "Who is the motel clerk who becomes family friend?",
+      "id": "sct-006",
+      "q": "Which actor plays David Rose?",
       "choices": [
-        "Twyla",
-        "Jocelyn",
-        "Stevie Budd",
-        "Mutt"
+        "Noah Reid",
+        "Dustin Milligan",
+        "Daniel Levy",
+        "Tim Rozon"
       ],
       "correct": 2
     },
     {
-      "id": "sct-008",
-      "q": "What does David open?",
+      "id": "sct-007",
+      "q": "Which actress plays Alexis Rose?",
       "choices": [
-        "A bank",
-        "A restaurant",
-        "A hotel",
-        "A store called Rose Apothecary"
+        "Emily Hampshire",
+        "Sarah Levy",
+        "Jennifer Robertson",
+        "Annie Murphy"
       ],
       "correct": 3
     },
     {
-      "id": "sct-009",
-      "q": "What is Alexis known for saying?",
+      "id": "sct-008",
+      "q": "Why does the Rose family end up living in Schitt's Creek?",
       "choices": [
-        "Ew, David",
-        "How you doin'",
-        "No soup for you",
-        "Pivot!"
+        "Their business manager embezzled the family fortune",
+        "Their mansion was destroyed in a fire",
+        "Johnny lost everything in a costly lawsuit",
+        "They left New York to escape a scandal"
       ],
       "correct": 0
     },
     {
-      "id": "sct-010",
-      "q": "What kind of town is it?",
+      "id": "sct-009",
+      "q": "Who is the mayor of Schitt's Creek?",
       "choices": [
-        "Huge city",
-        "Beach town",
-        "Capital city",
-        "Small town they bought as a joke"
+        "Bob Currie",
+        "Roland Schitt",
+        "Ray Butani",
+        "Mutt Schitt"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "sct-010",
+      "q": "Which actor plays mayor Roland Schitt?",
+      "choices": [
+        "John Hemphill",
+        "Rizwan Manji",
+        "Tim Rozon",
+        "Chris Elliott"
       ],
       "correct": 3
     },
     {
       "id": "sct-011",
-      "q": "Who is the mayor / town figure?",
+      "q": "What is the name of the motel where the Roses live?",
       "choices": [
-        "David",
-        "Johnny Rose",
-        "Roland Schitt",
-        "Alexis"
+        "The Creek Side Inn",
+        "The Schitt Motor Lodge",
+        "The Rosebud Motel",
+        "The Tropical Motel"
       ],
       "correct": 2
     },
     {
       "id": "sct-012",
-      "q": "What is Twyla's job?",
+      "q": "Who is the motel clerk who becomes one of David's closest friends?",
       "choices": [
-        "Pilot",
-        "Judge",
-        "Coach",
-        "Cafe waitress"
+        "Stevie Budd",
+        "Twyla Sands",
+        "Jocelyn Schitt",
+        "Ronnie Lee"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "sct-013",
-      "q": "What do the Roses learn?",
+      "q": "What is the name of the café where Twyla Sands works?",
       "choices": [
-        "To cheat",
-        "To run away",
-        "To give up",
-        "Humility, family, and real relationships"
+        "The Rose Café",
+        "Café Tropical",
+        "The Creek Diner",
+        "The Blouse Barn"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "sct-014",
-      "q": "What is David and Patrick's relationship arc?",
+      "q": "What is the name of the store David opens in town?",
       "choices": [
-        "They never meet",
-        "They hate each other forever",
-        "They are siblings",
-        "They fall in love and get married"
+        "The Blouse Barn",
+        "Rose General Store",
+        "The Creek Emporium",
+        "Rose Apothecary"
       ],
       "correct": 3
     },
     {
       "id": "sct-015",
-      "q": "What is Alexis' love life often like?",
+      "q": "Who becomes David's business partner and later his husband?",
       "choices": [
-        "Boring",
-        "Nonexistent",
-        "Only about fashion",
-        "Full of dramatic romances and growth"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "sct-016",
-      "q": "Where do they live in town?",
-      "choices": [
-        "A castle",
-        "A spaceship",
-        "A boat",
-        "At a motel"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "sct-017",
-      "q": "What is the Rose family's last name?",
-      "choices": [
-        "Dust",
-        "Schitt",
-        "Rose",
-        "Rose family"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "sct-018",
-      "q": "What is the name of the town they are forced to live in?",
-      "choices": [
-        "Rose Creek",
-        "Schittsville",
-        "Elm Valley",
-        "Schitt's Creek"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "sct-019",
-      "q": "Who is the actor who plays the family patriarch?",
-      "choices": [
-        "Eugene Levy",
-        "Chris Elliott",
-        "Dan Levy",
-        "Noah Reid"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "sct-020",
-      "q": "Who is the former soap star mother?",
-      "choices": [
-        "Alexis Rose",
-        "Twyla",
-        "Jocelyn",
-        "Moira Rose"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "sct-021",
-      "q": "Who is the fashion-obsessed son?",
-      "choices": [
-        "Stevie",
-        "Alexis",
-        "Patrick",
-        "David"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "sct-022",
-      "q": "Who is the socialite daughter?",
-      "choices": [
-        "Moira Rose",
-        "David",
-        "Stevie",
-        "Alexis"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "sct-023",
-      "q": "Who runs the motel?",
-      "choices": [
-        "Twyla",
-        "Johnny",
-        "Roland",
-        "Stevie Budd"
+        "Ted Mullens",
+        "Mutt Schitt",
+        "Patrick Brewer",
+        "Jake"
       ],
       "correct": 2
     },
     {
-      "id": "sct-024",
-      "q": "What is the motel called?",
+      "id": "sct-016",
+      "q": "Which actor plays Patrick Brewer?",
       "choices": [
-        "The Schitt Motel",
-        "The Creek Inn",
-        "The Rose Motel",
-        "The Rosebud Motel"
+        "Noah Reid",
+        "Dustin Milligan",
+        "Steve Lund",
+        "Rizwan Manji"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "sct-017",
+      "q": "What is Jocelyn Schitt's profession?",
+      "choices": [
+        "Nurse",
+        "Schoolteacher",
+        "Real estate agent",
+        "Town clerk"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "sct-018",
+      "q": "What is the name of the town's women's a cappella group?",
+      "choices": [
+        "The Creek Singers",
+        "The Rosebuds",
+        "The Jazzagals",
+        "The Aca-Schitts"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "sct-019",
+      "q": "Which song does Patrick sing to David as a declaration of love?",
+      "choices": [
+        "\"Always Be My Baby\"",
+        "\"Precious Love\"",
+        "\"Let's Get Married\"",
+        "\"Simply the Best\""
       ],
       "correct": 3
     },
     {
-      "id": "sct-025",
-      "q": "What is David's store called?",
+      "id": "sct-020",
+      "q": "What is Ted Mullens's job in town?",
       "choices": [
-        "Rose Apothecary",
-        "The Rose Shop",
-        "General Store",
-        "The Creek Store"
+        "Veterinarian",
+        "Family doctor",
+        "Lawyer",
+        "Mayor's assistant"
       ],
       "correct": 0
+    },
+    {
+      "id": "sct-021",
+      "q": "What is the title of Moira's horror film comeback?",
+      "choices": [
+        "The Owls Have Eyes",
+        "The Crows Have Eyes 3: The Crowening",
+        "The Ravens Have Eyes 3",
+        "The Birds Have Eyes 2: The Flockening"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "sct-022",
+      "q": "What song does Alexis perform, drawn from her own fictional reality series?",
+      "choices": [
+        "\"Simple Alexis\"",
+        "\"Alexis, Actually\"",
+        "\"A Little Bit Alexis\"",
+        "\"That's So Alexis\""
+      ],
+      "correct": 2
+    },
+    {
+      "id": "sct-023",
+      "q": "Where does David work before opening his own store?",
+      "choices": [
+        "Rose Apothecary",
+        "Bob's Garage",
+        "Café Tropical",
+        "The Blouse Barn"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "sct-024",
+      "q": "Which Canadian network originally aired Schitt's Creek?",
+      "choices": [
+        "CBC Television",
+        "CTV",
+        "Global Television",
+        "Citytv"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "sct-025",
+      "q": "Which town council member runs Bob's Garage?",
+      "choices": [
+        "Ray Butani",
+        "Bob Currie",
+        "Ronnie Lee",
+        "Roland Schitt"
+      ],
+      "correct": 1
     }
   ]
 }

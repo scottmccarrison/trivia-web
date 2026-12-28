@@ -4,278 +4,278 @@
   "questions": [
     {
       "id": "pho-001",
-      "q": "What does ISO control in a camera?",
+      "q": "What does the ISO setting control on a digital camera?",
       "choices": [
-        "Sensitivity to light",
-        "Color temperature only",
-        "Focus distance",
-        "Battery life"
+        "The focal length of the lens",
+        "The number of pixels in the image",
+        "The sensor's sensitivity to light",
+        "The speed of the autofocus motor"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "pho-002",
-      "q": "Which camera part controls how much light hits the sensor?",
+      "q": "Which camera setting controls the size of the opening in the lens?",
       "choices": [
-        "The strap",
-        "Aperture (and shutter / ISO system)",
-        "The tripod head",
-        "The lens hood"
+        "Shutter speed",
+        "Aperture",
+        "ISO",
+        "White balance"
       ],
       "correct": 1
     },
     {
       "id": "pho-003",
-      "q": "What is a wide aperture number like f/1.8 associated with?",
+      "q": "What does a small f-number such as f/1.8 give you?",
       "choices": [
-        "Less light always",
-        "Only black and white",
-        "More light and shallower depth of field",
-        "Longer exposure only"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "pho-004",
-      "q": "Which process develops film images in a darkroom?",
-      "choices": [
-        "Laser printing",
-        "Inkjet spray",
-        "Thermal fax",
-        "Chemical development of light-sensitive emulsion"
+        "A narrower aperture and deeper depth of field",
+        "A lower ISO sensitivity and less grain",
+        "A slower shutter speed and more motion blur",
+        "A wider aperture and shallower depth of field"
       ],
       "correct": 3
     },
     {
-      "id": "pho-005",
-      "q": "What is the rule of thirds in photography?",
+      "id": "pho-004",
+      "q": "In traditional film photography, what must happen to exposed film before an image is visible?",
       "choices": [
-        "Composing with a 3x3 grid for balanced framing",
-        "Using three cameras",
-        "Shooting only at f/3",
-        "Three-minute exposures"
+        "It must be developed in chemical baths",
+        "It must be rinsed in plain water",
+        "It must be exposed to bright sunlight",
+        "It must be frozen for several hours"
       ],
       "correct": 0
+    },
+    {
+      "id": "pho-005",
+      "q": "What is the rule of thirds in photographic composition?",
+      "choices": [
+        "Taking three identical exposures of every subject",
+        "Setting the aperture to f/3 all day",
+        "Placing key elements along lines that divide the frame into thirds",
+        "Printing every image as a set of three copies"
+      ],
+      "correct": 2
     },
     {
       "id": "pho-006",
       "q": "What does shutter speed control?",
       "choices": [
-        "The brand of camera",
-        "How long the sensor is exposed to light",
-        "The megapixel count",
-        "The zoom brand"
+        "How wide the lens opening is",
+        "How sensitive the sensor is",
+        "How colours are recorded",
+        "How long light is allowed to reach the sensor"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "pho-007",
-      "q": "Which photographer is famous for black-and-white landscape work of the American West?",
+      "q": "Which photographer is famous for black-and-white landscapes of the American West?",
       "choices": [
-        "Annie Leibovitz",
         "Dorothea Lange",
+        "Richard Avedon",
         "Ansel Adams",
-        "Richard Avedon"
+        "Henri Cartier-Bresson"
       ],
       "correct": 2
     },
     {
       "id": "pho-008",
-      "q": "What is bokeh?",
+      "q": "What does the photographic term \"bokeh\" describe?",
       "choices": [
-        "A camera strap",
-        "A filter type",
-        "A studio light",
-        "The aesthetic quality of out-of-focus blur"
+        "The quality of the out-of-focus areas of an image",
+        "The grain visible at high ISO settings",
+        "The colour fringing along high-contrast edges",
+        "The darkening in the corners of a frame"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "pho-009",
-      "q": "Which type of lens is typically used for portraits to flatter features?",
+      "q": "Which focal length is a classic choice for portraits on a full-frame camera?",
       "choices": [
-        "Medium telephoto (e.g. 85mm)",
-        "Ultra fisheye only",
-        "Tilt-shift only",
-        "Pinhole"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pho-010",
-      "q": "What is white balance?",
-      "choices": [
-        "Exposure compensation only",
-        "Adjusting color so whites look white under the light",
-        "A type of flash",
-        "A lens cap"
+        "14mm",
+        "85mm",
+        "24mm",
+        "300mm"
       ],
       "correct": 1
     },
     {
-      "id": "pho-011",
-      "q": "What is a RAW photo file?",
+      "id": "pho-010",
+      "q": "What does adjusting white balance do?",
       "choices": [
-        "A printed photo",
-        "A compressed JPEG only",
-        "Unprocessed sensor data with more edit latitude",
-        "A scanned negative only"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "pho-012",
-      "q": "Which composition technique uses lines to lead the eye?",
-      "choices": [
-        "Double exposure only",
-        "Clipping",
-        "Bracketing",
-        "Leading lines"
+        "Increases the overall brightness of the image",
+        "Sharpens detail in the shadows",
+        "Reduces noise in long exposures",
+        "Makes whites look neutral under the lighting"
       ],
       "correct": 3
     },
     {
-      "id": "pho-013",
-      "q": "What does a polarizing filter help reduce?",
+      "id": "pho-011",
+      "q": "What is a RAW image file?",
       "choices": [
-        "Glare and reflections",
-        "Megapixels",
-        "ISO noise only",
-        "Battery drain"
+        "Minimally processed sensor data with the most editing latitude",
+        "A heavily compressed image ready for web use",
+        "A black-and-white scan of a print",
+        "A small preview stored inside a JPEG"
       ],
       "correct": 0
     },
     {
-      "id": "pho-014",
-      "q": "What is a golden hour in photography?",
+      "id": "pho-012",
+      "q": "Which composition technique uses roads, fences, or edges to draw the eye into an image?",
       "choices": [
-        "Noon harsh light",
-        "Soft warm light near sunrise or sunset",
-        "Midnight blue hour only",
-        "Studio strobe only"
+        "Negative space",
+        "Leading lines",
+        "High key lighting",
+        "Bracketing"
       ],
       "correct": 1
     },
     {
-      "id": "pho-015",
-      "q": "Which photographer is known for powerful Great Depression documentary images?",
+      "id": "pho-013",
+      "q": "What does a circular polarizing filter mainly reduce?",
       "choices": [
-        "Annie Leibovitz",
-        "Helmut Newton",
-        "Dorothea Lange",
-        "Sebastião Salgado"
+        "Noise at high ISO",
+        "Camera shake",
+        "Reflections and glare",
+        "Colour fringing"
       ],
       "correct": 2
+    },
+    {
+      "id": "pho-014",
+      "q": "What is the golden hour in photography?",
+      "choices": [
+        "The harsh, bright light around the middle of the day",
+        "The first hour of a studio photo session",
+        "The dim light in the hour after nightfall",
+        "Warm, soft light just after sunrise or just before sunset"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pho-015",
+      "q": "Who took the iconic Great Depression photograph \"Migrant Mother\"?",
+      "choices": [
+        "Dorothea Lange",
+        "Annie Leibovitz",
+        "Diane Arbus",
+        "Margaret Bourke-White"
+      ],
+      "correct": 0
     },
     {
       "id": "pho-016",
       "q": "What is depth of field?",
       "choices": [
-        "The color gamut",
-        "The battery depth",
-        "A camera case",
-        "The range of distance that appears acceptably sharp"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "pho-017",
-      "q": "What is a tripod used for?",
-      "choices": [
-        "Stabilizing the camera for sharp long exposures",
-        "Printing photos",
-        "Developing film",
-        "Changing lenses only"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pho-018",
-      "q": "Which exposure mode lets you set aperture while the camera sets shutter?",
-      "choices": [
-        "Manual focus only",
-        "Aperture priority",
-        "Scene auto only",
-        "Movie mode"
+        "The distance from the camera to the subject",
+        "The range of distances that appears acceptably sharp",
+        "The number of frames shot per second",
+        "The range of tones from black to white"
       ],
       "correct": 1
     },
     {
-      "id": "pho-019",
-      "q": "What is a stop in exposure terms?",
+      "id": "pho-017",
+      "q": "Why do photographers use a tripod?",
       "choices": [
-        "A camera brand",
-        "A trip hazard",
-        "A doubling or halving of light",
-        "A type of flash"
+        "To make the lens lock on to a subject faster",
+        "To increase the total resolution of the sensor",
+        "To keep the camera steady for sharp long exposures",
+        "To reduce flare from bright light sources"
       ],
       "correct": 2
+    },
+    {
+      "id": "pho-018",
+      "q": "Which exposure mode lets you set the aperture while the camera picks the shutter speed?",
+      "choices": [
+        "Shutter priority",
+        "Program auto",
+        "Full manual",
+        "Aperture priority"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pho-019",
+      "q": "In exposure terms, what is one \"stop\"?",
+      "choices": [
+        "A doubling or halving of the light reaching the sensor",
+        "An exposure of exactly one second",
+        "A change of one f-number on any lens",
+        "One step of autofocus adjustment"
+      ],
+      "correct": 0
     },
     {
       "id": "pho-020",
       "q": "What is chromatic aberration?",
       "choices": [
-        "A darkroom chemical",
-        "A type of memory card",
-        "A lens flare only",
-        "Color fringing from imperfect light refraction"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "pho-021",
-      "q": "Which format is common for motion pictures in cinema cameras?",
-      "choices": [
-        "Digital cinema / film formats like 35mm historically",
-        "Only instant film",
-        "Only polaroid",
-        "Only 8mm consumer"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pho-022",
-      "q": "What is long-exposure photography used for?",
-      "choices": [
-        "Only sports freezes",
-        "Light trails, smooth water, low-light scenes",
-        "Only macro bugs",
-        "Only studio portraits"
+        "A colour shift deliberately set by white balance",
+        "Colour fringing caused by a lens focusing wavelengths differently",
+        "Overall blur caused by camera shake",
+        "Loss of fine detail caused by JPEG compression"
       ],
       "correct": 1
     },
     {
-      "id": "pho-023",
-      "q": "What does megapixel describe?",
+      "id": "pho-021",
+      "q": "Which film format, larger than 35mm, is used by classic medium-format cameras such as the Hasselblad 500 series?",
       "choices": [
-        "Battery mAh",
-        "Lens focal length",
-        "Approximately one million pixels in the image",
-        "ISO rating"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "pho-024",
-      "q": "Which style uses bold lighting and contrast in black and white?",
-      "choices": [
-        "Only fisheye",
-        "Only panorama",
-        "Only drone",
-        "Low-key / high-contrast portraiture"
+        "110 film",
+        "126 film",
+        "APS film",
+        "120 film"
       ],
       "correct": 3
     },
     {
-      "id": "pho-025",
-      "q": "What is a memory card used for?",
+      "id": "pho-022",
+      "q": "Which effect is long-exposure photography commonly used to create?",
       "choices": [
-        "Storing captured digital photos",
-        "Printing film",
-        "Changing aperture",
-        "Focusing the lens"
+        "Frozen sports action",
+        "Sharper portraits in bright sun",
+        "Light trails from moving vehicles",
+        "Higher-resolution files"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pho-023",
+      "q": "What does a megapixel measure?",
+      "choices": [
+        "About a million pixels in an image",
+        "The widest aperture of a lens",
+        "The width of the sensor in millimetres",
+        "The number of frames shot per second"
       ],
       "correct": 0
+    },
+    {
+      "id": "pho-024",
+      "q": "What information is stored in a photo's EXIF data?",
+      "choices": [
+        "The photographer's signed model release form",
+        "The camera settings and capture details saved with the image",
+        "A licensed high-resolution copy of the photo",
+        "The lens warranty and purchase record"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pho-025",
+      "q": "What is a memory card used for in a digital camera?",
+      "choices": [
+        "Powering the flash",
+        "Stabilising the lens",
+        "Connecting the camera to Wi-Fi",
+        "Storing captured photos and video"
+      ],
+      "correct": 3
     }
   ]
 }

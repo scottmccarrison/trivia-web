@@ -4,278 +4,278 @@
   "questions": [
     {
       "id": "ngl-001",
-      "q": "Who is the main woman who moves in with guys?",
+      "q": "Who plays Jessica \"Jess\" Day on New Girl?",
       "choices": [
-        "Jess Day",
-        "Cece",
-        "Nick",
-        "Schmidt"
+        "Lake Bell",
+        "Zooey Deschanel",
+        "Casey Wilson",
+        "Lizzy Caplan"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "ngl-002",
-      "q": "Who is the grumpy bartender roommate?",
+      "q": "Who plays Nick Miller, the loft's grumpy bartender?",
       "choices": [
-        "Schmidt",
-        "Nick Miller",
-        "Winston",
-        "Coach"
+        "Max Greenfield",
+        "Lamorne Morris",
+        "Jake Johnson",
+        "Damon Wayans Jr."
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "ngl-003",
-      "q": "Who is the flashy roommate known for style?",
+      "q": "Who plays Schmidt on New Girl?",
       "choices": [
-        "Nick",
-        "Winston",
-        "Schmidt",
-        "Jess"
+        "Jake Johnson",
+        "Nelson Franklin",
+        "Lamorne Morris",
+        "Max Greenfield"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "ngl-004",
-      "q": "Who is Jess's model best friend?",
+      "q": "Who plays Cece, Jess's best friend on New Girl?",
       "choices": [
-        "A teacher",
-        "Cece",
-        "Schmidt",
-        "Winston"
+        "Hannah Simone",
+        "Nasim Pedrad",
+        "Brenda Song",
+        "Sonequa Martin-Green"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "ngl-005",
-      "q": "Who is the former basketball player / roommate era guy?",
+      "q": "What is Winston's last name?",
       "choices": [
-        "Winston Bishop",
-        "Nick",
+        "Miller",
+        "Bishop",
         "Schmidt",
-        "Coach"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "ngl-006",
-      "q": "What is Nick's job?",
-      "choices": [
-        "Doctor",
-        "Bartender / writer attempts",
-        "Farmer",
-        "Judge"
+        "Day"
       ],
       "correct": 1
     },
     {
-      "id": "ngl-007",
-      "q": "What is Schmidt known for saying?",
+      "id": "ngl-006",
+      "q": "What is Nick Miller's job for most of the series?",
       "choices": [
-        "How you doin'",
-        "Pivot",
-        "Schmidt-isms / fancy self",
-        "Ew David"
+        "Teacher",
+        "Lawyer",
+        "Bartender",
+        "Personal trainer"
       ],
       "correct": 2
+    },
+    {
+      "id": "ngl-007",
+      "q": "What turns out to be Schmidt's long-hidden first name?",
+      "choices": [
+        "Nicholas",
+        "Maxwell",
+        "Julius",
+        "Winston"
+      ],
+      "correct": 3
     },
     {
       "id": "ngl-008",
-      "q": "Where do Jess and the guys live?",
+      "q": "In which city does New Girl take place?",
       "choices": [
-        "A farm",
-        "A house",
-        "A loft apartment",
-        "A dorm"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "ngl-009",
-      "q": "Who is Coach?",
-      "choices": [
-        "A coach / roommate friend",
-        "A pilot",
-        "A chef",
-        "A judge"
+        "Los Angeles",
+        "Chicago",
+        "New York City",
+        "Portland"
       ],
       "correct": 0
     },
     {
-      "id": "ngl-010",
-      "q": "What is Jess' personality?",
+      "id": "ngl-009",
+      "q": "Which actor plays Coach, the roommate who leaves early in season one and returns later?",
       "choices": [
-        "Mean",
-        "Quirky, kind, and upbeat",
-        "Cold",
-        "Silent"
+        "Lamorne Morris",
+        "Jake Johnson",
+        "Nelson Franklin",
+        "Damon Wayans Jr."
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ngl-010",
+      "q": "What is Jess Day's profession for most of the series?",
+      "choices": [
+        "Nurse",
+        "Teacher",
+        "Chef",
+        "Model"
       ],
       "correct": 1
     },
     {
       "id": "ngl-011",
-      "q": "What does Nick often do?",
+      "q": "What is the name of the loftmates' chaotic, patriotic house drinking game?",
       "choices": [
-        "Win always",
-        "Sleep always",
-        "Get into stubborn silly messes",
-        "Fly jets"
+        "Patriot Pong",
+        "Freedom Fighter",
+        "True American",
+        "Liberty Lava"
       ],
       "correct": 2
     },
     {
       "id": "ngl-012",
-      "q": "What is Cece's world like?",
+      "q": "What is Cece's career?",
       "choices": [
-        "Trucking",
-        "Cooking",
-        "Fashion and modeling",
-        "Teaching"
+        "Teaching",
+        "Nursing",
+        "Law",
+        "Modeling"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "ngl-013",
-      "q": "What is Winston's competitive streak about?",
+      "q": "What pet does Winston dote on for much of the series?",
       "choices": [
-        "Games and being the best",
-        "Laundry",
-        "Sleep",
-        "Fishing"
+        "A cat named Furguson",
+        "A dog named Miller",
+        "A turtle named Prank",
+        "A parrot named Winnie"
       ],
       "correct": 0
     },
     {
       "id": "ngl-014",
-      "q": "What does the loft group learn over the series?",
+      "q": "Which loftmate joins the police academy and becomes an LAPD officer?",
       "choices": [
-        "To quit",
-        "To move out",
-        "To give up",
-        "To grow as friends"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "ngl-015",
-      "q": "What is one of Jess's loves?",
-      "choices": [
-        "Only cars",
-        "Music and teaching",
-        "Cooking",
-        "Sports"
+        "Schmidt",
+        "Winston",
+        "Nick",
+        "Coach"
       ],
       "correct": 1
     },
     {
-      "id": "ngl-016",
-      "q": "Who is the loft's group really to each other?",
+      "id": "ngl-015",
+      "q": "What is the title of the hard-boiled detective novel Nick Miller writes?",
       "choices": [
-        "Strangers",
-        "Family",
-        "Roommates who become family",
-        "Coworkers"
+        "Z Is for Zombie",
+        "The Chicago Diaries",
+        "The Pepperwood Chronicles",
+        "Tales of the Loft"
       ],
       "correct": 2
     },
     {
+      "id": "ngl-016",
+      "q": "Which country did Winston play professional basketball in before returning to the loft?",
+      "choices": [
+        "Germany",
+        "Lithuania",
+        "Spain",
+        "Latvia"
+      ],
+      "correct": 3
+    },
+    {
       "id": "ngl-017",
-      "q": "Who is the main character who moves into the apartment?",
+      "q": "Who is the main character, an offbeat teacher who moves into the loft?",
       "choices": [
         "Jessica \"Jess\" Day",
-        "Winston Bishop",
-        "Nick Miller",
-        "Cece Parekh"
+        "Cece Parekh",
+        "Abby Day",
+        "Nadia"
       ],
       "correct": 0
     },
     {
       "id": "ngl-018",
-      "q": "Who are the three male roommates?",
+      "q": "Which three men are Jess's roommates in the loft?",
       "choices": [
-        "Schmidt, Nick, and Paul",
-        "Nick, Schmidt, and Coach",
-        "Winston, Nick, and Robby",
-        "Nick, Schmidt, and Winston"
+        "Nick, Schmidt, and Robby",
+        "Nick, Schmidt, and Winston",
+        "Schmidt, Winston, and Russell",
+        "Nick, Coach, and Paul"
       ],
       "correct": 1
     },
     {
       "id": "ngl-019",
-      "q": "What is Jess's job?",
+      "q": "What field does Schmidt work in?",
       "choices": [
-        "Chef",
-        "Doctor",
-        "Teacher",
-        "Lawyer"
+        "Medicine",
+        "Law",
+        "Marketing",
+        "Teaching"
       ],
       "correct": 2
     },
     {
       "id": "ngl-020",
-      "q": "What is Schmidt known for?",
+      "q": "Who plays Reagan Lucas, the pharmaceutical sales rep who sublets Jess's room?",
       "choices": [
-        "Sports",
-        "Science",
-        "Cooking",
-        "Fancy grooming and confidence"
+        "Olivia Munn",
+        "Lake Bell",
+        "January Jones",
+        "Megan Fox"
       ],
       "correct": 3
     },
     {
       "id": "ngl-021",
-      "q": "What is Winston's hobby / skill?",
+      "q": "Who plays Aly Nelson, Winston's police partner who becomes his wife?",
       "choices": [
-        "Painting",
-        "Police work",
-        "Cooking",
-        "Farming"
+        "Nasim Pedrad",
+        "Hannah Simone",
+        "Brenda Song",
+        "Sonequa Martin-Green"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "ngl-022",
-      "q": "Who is Nick Miller on New Girl?",
+      "q": "How many seasons did New Girl run on Fox?",
       "choices": [
-        "Jess Day",
-        "Schmidt",
-        "The grumpy bartender roommate",
-        "Coach"
+        "Five",
+        "Six",
+        "Seven",
+        "Eight"
       ],
       "correct": 2
     },
     {
       "id": "ngl-023",
-      "q": "What is Schmidt's last name?",
+      "q": "Who plays Russell Schiller, the wealthy father of one of Jess's students?",
       "choices": [
-        "Schmidt",
-        "Miller",
-        "Bishop",
-        "Day"
+        "Dermot Mulroney",
+        "Nelson Franklin",
+        "David Walton",
+        "Justin Long"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "ngl-024",
-      "q": "What is Winston's last name?",
+      "q": "Which city did Nick Miller and Winston grow up in together?",
       "choices": [
-        "Schmidt",
-        "Bishop",
-        "Miller",
-        "Day"
+        "Boston",
+        "Chicago",
+        "Detroit",
+        "Cleveland"
       ],
       "correct": 1
     },
     {
       "id": "ngl-025",
-      "q": "What is Cece's job?",
+      "q": "Who performs the New Girl theme song \"Hey Girl\"?",
       "choices": [
-        "Model",
-        "Teacher",
-        "Doctor",
-        "Lawyer"
+        "Hannah Simone",
+        "Brenda Song",
+        "Linda Cardellini",
+        "Zooey Deschanel"
       ],
-      "correct": 0
+      "correct": 3
     }
   ]
 }
