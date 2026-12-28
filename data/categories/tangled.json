@@ -1,0 +1,281 @@
+{
+  "id": "tangled",
+  "name": "Tangled",
+  "questions": [
+    {
+      "id": "tng-001",
+      "q": "What is the name of the lost princess with magical long hair?",
+      "choices": [
+        "Rapunzel",
+        "Rosalind",
+        "Rosa",
+        "Rapunzette"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tng-002",
+      "q": "What is Flynn Rider's real name?",
+      "choices": [
+        "Edward Flynn",
+        "Eugene Fitzherbert",
+        "Eugene Porter",
+        "Franklin Rider"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tng-003",
+      "q": "What kind of pet is Pascal?",
+      "choices": [
+        "A frog",
+        "A gecko",
+        "A chameleon",
+        "A parrot"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tng-004",
+      "q": "What kind of animal is Maximus?",
+      "choices": [
+        "A dog",
+        "A goat",
+        "A donkey",
+        "A horse"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tng-005",
+      "q": "Who pretends to be Rapunzel's mother and keeps her locked away?",
+      "choices": [
+        "Mother Gothel",
+        "Lady Tremaine",
+        "Mother Goose",
+        "Mother Nature"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tng-006",
+      "q": "What kingdom is Rapunzel secretly the princess of?",
+      "choices": [
+        "Arendelle",
+        "Corona",
+        "Avalon",
+        "Camelot"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tng-007",
+      "q": "What can Rapunzel's magical hair do?",
+      "choices": [
+        "Shoot fire",
+        "Grow flowers on command",
+        "Heal wounds and reverse aging",
+        "Play music"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tng-008",
+      "q": "What does Rapunzel dream of seeing every year from the tower?",
+      "choices": [
+        "A fireworks show",
+        "A harvest parade",
+        "A snow festival",
+        "The floating lanterns"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tng-009",
+      "q": "What object does Rapunzel use as her signature weapon?",
+      "choices": [
+        "A frying pan",
+        "A broomstick",
+        "A lantern",
+        "A hairbrush"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tng-010",
+      "q": "What is the name of the rough pub filled with friendly thugs?",
+      "choices": [
+        "The Blue Duck",
+        "The Snuggly Duckling",
+        "The Thirsty Bear",
+        "The Rusty Flagon"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tng-011",
+      "q": "Which thug dreams of becoming a concert pianist?",
+      "choices": [
+        "Big Nose",
+        "Ulf",
+        "Hook Hand",
+        "Attila"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tng-012",
+      "q": "What song does Rapunzel sing about life stuck in the tower?",
+      "choices": [
+        "I See the Light",
+        "Mother Knows Best",
+        "Healing Incantation",
+        "When Will My Life Begin?"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tng-013",
+      "q": "Which song do Rapunzel and Flynn sing on the lake during the lantern festival?",
+      "choices": [
+        "I See the Light",
+        "Light the Sky",
+        "Floating Lanterns",
+        "Kingdom Lights"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tng-014",
+      "q": "What song does Mother Gothel sing to keep Rapunzel afraid of the world?",
+      "choices": [
+        "Stay With Me",
+        "Mother Knows Best",
+        "No Way Out",
+        "The Tower Song"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tng-015",
+      "q": "How long has Rapunzel been gone from Corona when the story begins?",
+      "choices": [
+        "Ten years",
+        "Five years",
+        "Eighteen years",
+        "One year"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tng-016",
+      "q": "What magical object is tied to the origin of Rapunzel's hair?",
+      "choices": [
+        "A moonstone",
+        "A magic rose",
+        "A star fragment",
+        "A golden sun drop"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tng-017",
+      "q": "Who are the twin criminals who work with Flynn in the opening?",
+      "choices": [
+        "The Stabbington Brothers",
+        "The Hook Brothers",
+        "The Smuggler Twins",
+        "The Ruffian Brothers"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tng-018",
+      "q": "What happens to Rapunzel's hair at the end of the movie?",
+      "choices": [
+        "It turns black and curly",
+        "It turns short and brown",
+        "It stays long and golden",
+        "It turns red"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tng-019",
+      "q": "What does Flynn say he wants if he gets out of the thief life?",
+      "choices": [
+        "A bakery",
+        "A ferry business",
+        "His own castle",
+        "A palace job"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tng-020",
+      "q": "What does Rapunzel name her pet chameleon?",
+      "choices": [
+        "Pierre",
+        "Patton",
+        "Pasquale",
+        "Pascal"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tng-021",
+      "q": "What is the name of the kingdom's famous lantern celebration?",
+      "choices": [
+        "The Lantern Festival",
+        "Corona Day",
+        "The Sun Festival",
+        "The Lost Princess Festival"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tng-022",
+      "q": "What does Mother Gothel do to stay young for years?",
+      "choices": [
+        "Drinks a potion",
+        "Uses Rapunzel's healing hair",
+        "Uses a magic flower only",
+        "Wears a disguise"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tng-023",
+      "q": "What does Rapunzel use to keep her hair from dragging everywhere?",
+      "choices": [
+        "Cutting it short",
+        "Hiding it in a bag",
+        "Wrapping and braiding it",
+        "Tying it to Pascal"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tng-024",
+      "q": "Where is the tower located relative to the kingdom?",
+      "choices": [
+        "On a mountain in Corona",
+        "Under the palace",
+        "On an island",
+        "Hidden in the forest cliffs outside Corona"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tng-025",
+      "q": "Who helps Rapunzel see that she is the missing princess?",
+      "choices": [
+        "Eugene",
+        "Gothel",
+        "Pascal only",
+        "Hook Hand"
+      ],
+      "correct": 0
+    }
+  ]
+}

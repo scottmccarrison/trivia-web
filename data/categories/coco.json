@@ -1,0 +1,281 @@
+{
+  "id": "coco",
+  "name": "Coco",
+  "questions": [
+    {
+      "id": "coc-001",
+      "q": "Who is the young musician at the heart of Coco?",
+      "choices": [
+        "Miguel Rivera",
+        "Hector Rivera",
+        "Tio Carlos",
+        "Ernesto Miguel"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "coc-002",
+      "q": "What holiday is the movie built around?",
+      "choices": [
+        "Halloween",
+        "Día de los Muertos",
+        "Christmas",
+        "Día de la Independencia"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "coc-003",
+      "q": "What is Miguel's hometown called?",
+      "choices": [
+        "Santa Clara",
+        "San Miguel",
+        "Santa Cecilia",
+        "Santa Rosa"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "coc-004",
+      "q": "Who is the star musician Miguel believes is his relative?",
+      "choices": [
+        "Hector",
+        "Papa Julio",
+        "Tio Oscar",
+        "Ernesto de la Cruz"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "coc-005",
+      "q": "What is the name of the scruffy dog who becomes Miguel's guide?",
+      "choices": [
+        "Dante",
+        "Pancho",
+        "Chorizo",
+        "Pepita"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "coc-006",
+      "q": "What flower petals guide spirits to the ofrenda?",
+      "choices": [
+        "Rose petals",
+        "Marigold petals",
+        "Lily petals",
+        "Sunflower petals"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "coc-007",
+      "q": "What family rule does Miguel break?",
+      "choices": [
+        "No dogs allowed",
+        "No candles",
+        "No music in the Rivera family",
+        "No fireworks"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "coc-008",
+      "q": "What trade is the Rivera family known for?",
+      "choices": [
+        "Bread baking",
+        "Farming",
+        "Pottery",
+        "Shoe making"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "coc-009",
+      "q": "Who is Miguel's very old great-grandmother?",
+      "choices": [
+        "Mama Coco",
+        "Mama Imelda",
+        "Mama Rosa",
+        "Mama Lupita"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "coc-010",
+      "q": "What is the song that keeps a spirit remembered?",
+      "choices": [
+        "Sing Me Home",
+        "Remember Me",
+        "Forever Song",
+        "My Guitar"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "coc-011",
+      "q": "Who is the stern Rivera matriarch in the Land of the Dead?",
+      "choices": [
+        "Mama Coco",
+        "Mama Elena",
+        "Mama Imelda",
+        "Mama Ines"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "coc-012",
+      "q": "What kind of spirit guide does Dante become?",
+      "choices": [
+        "A ghost",
+        "A guardian angel",
+        "A nagual",
+        "An alebrije"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "coc-013",
+      "q": "What happens to spirits who are completely forgotten?",
+      "choices": [
+        "They disappear forever",
+        "They become animals",
+        "They move to the surface",
+        "They go to heaven"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "coc-014",
+      "q": "What instrument does Miguel love to play?",
+      "choices": [
+        "A trumpet",
+        "A guitar",
+        "A violin",
+        "A drum"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "coc-015",
+      "q": "Who is Hector in the story?",
+      "choices": [
+        "A museum guard",
+        "Ernesto's twin",
+        "Miguel's real great-great-grandfather",
+        "A random fan"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "coc-016",
+      "q": "What must Miguel earn to return to the living world?",
+      "choices": [
+        "A gold trophy",
+        "A new guitar",
+        "A shoe contract",
+        "His family's blessing"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "coc-017",
+      "q": "What is Ernesto de la Cruz's signature song?",
+      "choices": [
+        "Remember Me",
+        "La Llorona",
+        "Un Poco Loco",
+        "The World Is My Stage"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "coc-018",
+      "q": "What is the bridge of flowers between the worlds called?",
+      "choices": [
+        "The bone bridge",
+        "The marigold bridge",
+        "The star bridge",
+        "The music bridge"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "coc-019",
+      "q": "Who are Hector's funny skeleton relatives who help Miguel?",
+      "choices": [
+        "Tio Pedro and Tio Jorge",
+        "Cousins Arturo and Luis",
+        "Tio Oscar and Tio Felipe",
+        "The Bones Brothers"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "coc-020",
+      "q": "What does Miguel promise Hector he will do?",
+      "choices": [
+        "Leave him behind",
+        "Destroy Ernesto's statue",
+        "Give up music forever",
+        "Help him be remembered"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "coc-021",
+      "q": "What does the ofrenda do for the family?",
+      "choices": [
+        "Welcomes ancestor spirits home",
+        "Pays the shoe shop",
+        "Wins a contest",
+        "Heals Dante"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "coc-022",
+      "q": "How does Mama Coco help Miguel at the end?",
+      "choices": [
+        "She finds a guitar",
+        "She remembers Hector and sings Remember Me",
+        "She lights the bridge",
+        "She leaves the house"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "coc-023",
+      "q": "What does Miguel hide in when he first meets the dead?",
+      "choices": [
+        "A shoe box",
+        "A guitar case",
+        "A skeleton disguise",
+        "A flower cart"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "coc-024",
+      "q": "What kind of celebrity is Ernesto de la Cruz?",
+      "choices": [
+        "A shoe salesman",
+        "A baker",
+        "A firefighter",
+        "A famous singer and performer"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "coc-025",
+      "q": "What time limit does Miguel have in the Land of the Dead?",
+      "choices": [
+        "He must get home before sunrise",
+        "One hour only",
+        "Until the next full moon",
+        "Three days"
+      ],
+      "correct": 0
+    }
+  ]
+}
