@@ -1,0 +1,281 @@
+{
+  "id": "minecraft",
+  "name": "Minecraft",
+  "questions": [
+    {
+      "id": "mct-001",
+      "q": "What is the name of the blocky sandbox game?",
+      "choices": [
+        "Minecraft",
+        "Fortnite",
+        "Roblox",
+        "Terraria"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mct-002",
+      "q": "What is the default player character name?",
+      "choices": [
+        "Alex",
+        "Steve",
+        "Herobrine",
+        "Notch"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mct-003",
+      "q": "What is the name of the tall green enemy that explodes?",
+      "choices": [
+        "Zombie",
+        "Skeleton",
+        "Creeper",
+        "Enderman"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mct-004",
+      "q": "What is the name of the tall black teleporting enemy?",
+      "choices": [
+        "Creeper",
+        "Zombie",
+        "Spider",
+        "Enderman"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mct-005",
+      "q": "What is the name of the night monsters?",
+      "choices": [
+        "Hostile mobs",
+        "Passive mobs",
+        "Neutral mobs",
+        "Boss mobs"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mct-006",
+      "q": "What is the name of the flying dragon boss?",
+      "choices": [
+        "Wither",
+        "Ender Dragon",
+        "Elder Guardian",
+        "Warden"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mct-007",
+      "q": "What is the name of the three-headed boss?",
+      "choices": [
+        "Ender Dragon",
+        "Elder Guardian",
+        "Wither",
+        "Warden"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mct-008",
+      "q": "What do you mine in Minecraft?",
+      "choices": [
+        "Rocks only",
+        "Trees only",
+        "Sand only",
+        "Blocks"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mct-009",
+      "q": "What is the name of the crafting system?",
+      "choices": [
+        "Crafting table",
+        "Workbench only",
+        "Forge",
+        "Anvil"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mct-010",
+      "q": "What is the name of the green ore used for tools?",
+      "choices": [
+        "Wood",
+        "Emerald / iron / diamond ores",
+        "Dirt",
+        "Sand"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mct-011",
+      "q": "What is the name of the strongest tool material?",
+      "choices": [
+        "Wood",
+        "Stone",
+        "Netherite / diamond",
+        "Iron"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mct-012",
+      "q": "What is the name of the hell-like dimension?",
+      "choices": [
+        "The End",
+        "The Overworld",
+        "The Aether",
+        "The Nether"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mct-013",
+      "q": "What is the name of the dimension where the dragon lives?",
+      "choices": [
+        "The End",
+        "The Nether",
+        "The Overworld",
+        "The Aether"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mct-014",
+      "q": "What is the name of the pig-like trading mob?",
+      "choices": [
+        "Villager",
+        "Piglin",
+        "Zombie",
+        "Creeper"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mct-015",
+      "q": "What is the name of the village NPCs?",
+      "choices": [
+        "Piglins",
+        "Endermen",
+        "Villagers",
+        "Creepers"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mct-016",
+      "q": "What is the name of the tameable wolf?",
+      "choices": [
+        "Cat",
+        "Parrot",
+        "Horse",
+        "Wolf"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mct-017",
+      "q": "What is the name of the flying rideable mob?",
+      "choices": [
+        "Elytra / bees / horses",
+        "Creeper",
+        "Zombie",
+        "Enderman"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mct-018",
+      "q": "What is the name of the red dust used for circuits?",
+      "choices": [
+        "Gold",
+        "Redstone",
+        "Iron",
+        "Coal"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mct-019",
+      "q": "What is the name of the music disc item?",
+      "choices": [
+        "Trophy",
+        "Gem",
+        "Music disc",
+        "Scroll"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mct-020",
+      "q": "What is the name of the game mode with no enemies?",
+      "choices": [
+        "Survival",
+        "Hardcore",
+        "Adventure",
+        "Creative mode"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mct-021",
+      "q": "What is the name of the game mode with health and hunger?",
+      "choices": [
+        "Survival mode",
+        "Creative",
+        "Spectator",
+        "Peaceful"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mct-022",
+      "q": "What is the name of the game mode with one life?",
+      "choices": [
+        "Survival",
+        "Hardcore mode",
+        "Creative",
+        "Adventure"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mct-023",
+      "q": "What is the name of the tall plant used for building?",
+      "choices": [
+        "Creeper",
+        "Enderman",
+        "Bamboo / cactus / sugar cane",
+        "Zombie"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mct-024",
+      "q": "What is the name of the food you can grow?",
+      "choices": [
+        "Rocks",
+        "Sand",
+        "Dirt",
+        "Wheat and crops"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mct-025",
+      "q": "What is the name of the bed's use at night?",
+      "choices": [
+        "Sleep to skip night",
+        "Cook",
+        "Fly",
+        "Mine only"
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "id": "mario",
+  "name": "Mario",
+  "questions": [
+    {
+      "id": "mar-001",
+      "q": "What is Mario's brother's name?",
+      "choices": [
+        "Luigi",
+        "Wario",
+        "Toadsworth",
+        "Daisy"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mar-002",
+      "q": "What is Mario's occupation?",
+      "choices": [
+        "Chef",
+        "Plumber",
+        "Pilot",
+        "Teacher"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mar-003",
+      "q": "Who is Mario's princess?",
+      "choices": [
+        "Princess Daisy",
+        "Princess Rosalina",
+        "Princess Peach",
+        "Princess Zelda"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mar-004",
+      "q": "Who is Mario's main enemy?",
+      "choices": [
+        "Ganon",
+        "Eggman",
+        "Ridley",
+        "Bowser"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mar-005",
+      "q": "What is Mario's hometown?",
+      "choices": [
+        "Mushroom Kingdom",
+        "Hyrule",
+        "Mobius",
+        "Kanto"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mar-006",
+      "q": "What power-up makes Mario grow?",
+      "choices": [
+        "Fire Flower",
+        "Super Mushroom",
+        "Super Star",
+        "Ice Flower"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mar-007",
+      "q": "What power-up lets Mario shoot fire?",
+      "choices": [
+        "Super Mushroom",
+        "Super Star",
+        "Fire Flower",
+        "Leaf"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mar-008",
+      "q": "What power-up makes Mario invincible?",
+      "choices": [
+        "Fire Flower",
+        "Super Mushroom",
+        "Ice Flower",
+        "Super Star"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mar-009",
+      "q": "What is the name of Mario's dinosaur friend?",
+      "choices": [
+        "Yoshi",
+        "Bowser",
+        "Toad",
+        "Koopa"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mar-010",
+      "q": "What is the name of the small mushroom helper?",
+      "choices": [
+        "Yoshi",
+        "Toad",
+        "Bowser",
+        "Wario"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mar-011",
+      "q": "What is Luigi's color?",
+      "choices": [
+        "Red",
+        "Blue",
+        "Green",
+        "Yellow"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mar-012",
+      "q": "What is Mario's color?",
+      "choices": [
+        "Green",
+        "Blue",
+        "Orange",
+        "Red"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mar-013",
+      "q": "What is the name of the racing game series?",
+      "choices": [
+        "Mario Kart",
+        "Mario Party",
+        "Mario Tennis",
+        "Mario Golf"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mar-014",
+      "q": "What is the name of the party game series?",
+      "choices": [
+        "Mario Kart",
+        "Mario Party",
+        "Mario Maker",
+        "Mario Tennis"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mar-015",
+      "q": "What is the name of the villain's son?",
+      "choices": [
+        "Wario",
+        "Waluigi",
+        "Bowser Jr.",
+        "Toadsworth"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mar-016",
+      "q": "What is the name of the store owner?",
+      "choices": [
+        "Toad",
+        "Kamek",
+        "Koopa",
+        "Toadsworth"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mar-017",
+      "q": "What is the name of Mario's evil counterpart?",
+      "choices": [
+        "Wario",
+        "Luigi",
+        "Waluigi",
+        "Bowser"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mar-018",
+      "q": "What is the name of Luigi's evil counterpart?",
+      "choices": [
+        "Wario",
+        "Waluigi",
+        "Bowser",
+        "Toad"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mar-019",
+      "q": "What is the name of the princess of the Mushroom Kingdom castle?",
+      "choices": [
+        "Daisy",
+        "Rosalina",
+        "Peach",
+        "Zelda"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mar-020",
+      "q": "What is the name of the snow level power-up?",
+      "choices": [
+        "Fire Flower",
+        "Super Leaf",
+        "Starman",
+        "Ice Flower"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mar-021",
+      "q": "What is the name of the raccoon power-up?",
+      "choices": [
+        "Super Leaf / Tanooki",
+        "Fire Flower",
+        "Ice Flower",
+        "Starman"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mar-022",
+      "q": "What is the name of the ghost house enemy?",
+      "choices": [
+        "Goomba",
+        "Boo",
+        "Koopa",
+        "Shy Guy"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mar-023",
+      "q": "What is the name of the turtle enemy?",
+      "choices": [
+        "Goomba",
+        "Boo",
+        "Koopa Troopa",
+        "Piranha Plant"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mar-024",
+      "q": "What is the name of the mushroom enemy?",
+      "choices": [
+        "Koopa",
+        "Boo",
+        "Shy Guy",
+        "Goomba"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mar-025",
+      "q": "What is the name of the Nintendo console family Mario stars on?",
+      "choices": [
+        "Nintendo",
+        "Sony",
+        "Microsoft",
+        "Sega"
+      ],
+      "correct": 0
+    }
+  ]
+}

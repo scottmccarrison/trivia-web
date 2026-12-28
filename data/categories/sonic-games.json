@@ -1,0 +1,281 @@
+{
+  "id": "sonic-games",
+  "name": "Sonic Games",
+  "questions": [
+    {
+      "id": "sng-001",
+      "q": "What is Sonic's main ability?",
+      "choices": [
+        "Super speed",
+        "Flying",
+        "Invisibility",
+        "Fire breath"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "sng-002",
+      "q": "What is the name of Sonic's two-tailed friend?",
+      "choices": [
+        "Knuckles",
+        "Tails",
+        "Shadow",
+        "Silver"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "sng-003",
+      "q": "What is the name of Sonic's red echidna rival/friend?",
+      "choices": [
+        "Tails",
+        "Shadow",
+        "Knuckles",
+        "Silver"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "sng-004",
+      "q": "What is the name of Sonic's evil scientist enemy?",
+      "choices": [
+        "Dr. Wily",
+        "Dr. Cortex",
+        "Dr. Nefario",
+        "Dr. Eggman"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "sng-005",
+      "q": "What is the name of Sonic's home world?",
+      "choices": [
+        "Mobius / Earth depending on version",
+        "Kanto",
+        "Hyrule",
+        "Mushroom Kingdom"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "sng-006",
+      "q": "What is the name of the collectible rings?",
+      "choices": [
+        "Coins",
+        "Rings",
+        "Gems",
+        "Seeds"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "sng-007",
+      "q": "What is the name of the green first zone?",
+      "choices": [
+        "Chemical Plant",
+        "Sky Sanctuary",
+        "Green Hill Zone",
+        "City Escape"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "sng-008",
+      "q": "What is the name of the blue hedgehog's attitude?",
+      "choices": [
+        "Shy and quiet",
+        "Angry and mean",
+        "Sleepy",
+        "Cool and cocky"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "sng-009",
+      "q": "What is the name of the black and red hedgehog?",
+      "choices": [
+        "Shadow",
+        "Silver",
+        "Blaze",
+        "Metal Sonic"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "sng-010",
+      "q": "What is the name of the silver hedgehog from the future?",
+      "choices": [
+        "Shadow",
+        "Silver",
+        "Blaze",
+        "Metal Sonic"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "sng-011",
+      "q": "What is the name of the fire cat princess?",
+      "choices": [
+        "Amy",
+        "Rouge",
+        "Blaze",
+        "Cream"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "sng-012",
+      "q": "What is the name of Sonic's pink friend with a hammer?",
+      "choices": [
+        "Blaze",
+        "Rouge",
+        "Cream",
+        "Amy Rose"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "sng-013",
+      "q": "What is the name of the bat treasure hunter?",
+      "choices": [
+        "Rouge",
+        "Amy",
+        "Blaze",
+        "Cream"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "sng-014",
+      "q": "What is the name of the robot Sonic?",
+      "choices": [
+        "Silver Sonic",
+        "Metal Sonic",
+        "Robo Sonic",
+        "Mecha Sonic"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "sng-015",
+      "q": "What is the name of the Chaos Emeralds?",
+      "choices": [
+        "Power Emeralds",
+        "Time Emeralds",
+        "Chaos Emeralds",
+        "Space Emeralds"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "sng-016",
+      "q": "What is the name of Sonic's super form?",
+      "choices": [
+        "Ultra Sonic",
+        "Hyper Sonic",
+        "Mega Sonic",
+        "Super Sonic"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "sng-017",
+      "q": "What is the name of the spin dash move?",
+      "choices": [
+        "Spin dash",
+        "Fire dash",
+        "Light dash",
+        "Air dash"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "sng-018",
+      "q": "What is the name of the loop-de-loop zones?",
+      "choices": [
+        "Cave zones",
+        "Loop zones",
+        "Forest zones",
+        "Space zones"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "sng-019",
+      "q": "Which Sonic game is a kart-style racer?",
+      "choices": [
+        "Sonic Racing",
+        "Sonic Cooking",
+        "Sonic Farming",
+        "Sonic Flying"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "sng-020",
+      "q": "What is the name of the game about racing?",
+      "choices": [
+        "Sonic Cooking",
+        "Sonic Farming",
+        "Sonic Flying",
+        "Sonic Racing"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "sng-021",
+      "q": "What is the name of the 3D adventure series?",
+      "choices": [
+        "Sonic Adventure",
+        "Sonic Cooking",
+        "Sonic Farming",
+        "Sonic Flying"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "sng-022",
+      "q": "What is the name of the bird friend?",
+      "choices": [
+        "Amy and Tails",
+        "Cream and Cheese",
+        "Rouge and Knuckles",
+        "Shadow and Silver"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "sng-023",
+      "q": "What is the name of the rabbit friend?",
+      "choices": [
+        "Amy",
+        "Rouge",
+        "Cream",
+        "Blaze"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "sng-024",
+      "q": "What is the name of the game's loops and springs?",
+      "choices": [
+        "Card battles",
+        "Cooking",
+        "Farming",
+        "Platforming action"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "sng-025",
+      "q": "What is the name of Sonic's favorite food?",
+      "choices": [
+        "Chili dogs",
+        "Sushi",
+        "Salad",
+        "Broccoli"
+      ],
+      "correct": 0
+    }
+  ]
+}
