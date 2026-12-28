@@ -1,0 +1,281 @@
+{
+  "id": "jazz",
+  "name": "Jazz",
+  "questions": [
+    {
+      "id": "jaz-001",
+      "q": "What city is jazz most associated with at its birth?",
+      "choices": [
+        "New Orleans",
+        "Chicago",
+        "New York",
+        "Memphis"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "jaz-002",
+      "q": "What is the name of jazz's early trumpet king?",
+      "choices": [
+        "Duke Ellington",
+        "Louis Armstrong",
+        "Miles Davis",
+        "John Coltrane"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "jaz-003",
+      "q": "What is the name of the famous jazz big band leader?",
+      "choices": [
+        "Louis Armstrong",
+        "Miles Davis",
+        "Duke Ellington",
+        "Benny Goodman"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "jaz-004",
+      "q": "What is the name of the trumpet player with a cool jazz style?",
+      "choices": [
+        "Louis Armstrong",
+        "Duke Ellington",
+        "John Coltrane",
+        "Miles Davis"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "jaz-005",
+      "q": "What is the name of the saxophone giant of hard bop?",
+      "choices": [
+        "John Coltrane",
+        "Miles Davis",
+        "Louis Armstrong",
+        "Duke Ellington"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "jaz-006",
+      "q": "What is the name of the jazz piano great?",
+      "choices": [
+        "Miles Davis",
+        "Thelonious Monk",
+        "John Coltrane",
+        "Louis Armstrong"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "jaz-007",
+      "q": "What is the name of the jazz swing era?",
+      "choices": [
+        "The Rock Era",
+        "The Pop Era",
+        "The Swing Era",
+        "The Hip-Hop Era"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "jaz-008",
+      "q": "What is the name of the famous clarinet swing star?",
+      "choices": [
+        "Louis Armstrong",
+        "Duke Ellington",
+        "Miles Davis",
+        "Benny Goodman"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "jaz-009",
+      "q": "What is the name of the jazz improvisation style?",
+      "choices": [
+        "Improvisation",
+        "Reading only",
+        "Cooking",
+        "Painting"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "jaz-010",
+      "q": "What is the name of the brass instrument most famous in jazz?",
+      "choices": [
+        "Tuba only",
+        "Trumpet",
+        "Trombone only",
+        "French horn"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "jaz-011",
+      "q": "What is the name of the jazz woodwind favorite?",
+      "choices": [
+        "Flute only",
+        "Clarinet only",
+        "Saxophone",
+        "Bassoon"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "jaz-012",
+      "q": "What is the name of the jazz rhythm instrument?",
+      "choices": [
+        "Piano only",
+        "Guitar only",
+        "Violin only",
+        "Drums and bass"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "jaz-013",
+      "q": "What is the name of the famous jazz singing style?",
+      "choices": [
+        "Scat singing",
+        "Opera",
+        "Rap",
+        "Country"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "jaz-014",
+      "q": "Where do jazz musicians often play late at night?",
+      "choices": [
+        "Jazz clubs",
+        "Morning cafes",
+        "School gyms",
+        "Farms"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "jaz-015",
+      "q": "What music style is jazz closely related to?",
+      "choices": [
+        "The blues",
+        "Country",
+        "Opera",
+        "Classical"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "jaz-016",
+      "q": "What is the name of the bebop revolution?",
+      "choices": [
+        "Swing only",
+        "Ragtime only",
+        "Rock only",
+        "Bebop"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "jaz-017",
+      "q": "What is the name of the jazz standard form?",
+      "choices": [
+        "Head-solo-head",
+        "Verse-chorus only",
+        "Bridge only",
+        "Intro only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "jaz-018",
+      "q": "What is the name of the famous trumpet nickname?",
+      "choices": [
+        "The Duke",
+        "Satchmo / Pops",
+        "Trane",
+        "Bird"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "jaz-019",
+      "q": "What is the name of the saxophone giant nickname?",
+      "choices": [
+        "Satchmo",
+        "The Duke",
+        "Trane / Bird",
+        "Pops"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "jaz-020",
+      "q": "What is the name of the piano giant nickname?",
+      "choices": [
+        "Satchmo",
+        "Trane",
+        "Bird",
+        "The Duke"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "jaz-021",
+      "q": "What is the name of the jazz dance that matches swing?",
+      "choices": [
+        "The Lindy Hop",
+        "The waltz",
+        "The tango",
+        "The foxtrot only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "jaz-022",
+      "q": "What is the name of the jazz festival city?",
+      "choices": [
+        "Only school gyms",
+        "Newport / Monterey festivals",
+        "Only farms",
+        "Only banks"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "jaz-023",
+      "q": "What is the name of the jazz instrument that glides?",
+      "choices": [
+        "Triangle",
+        "Cymbal",
+        "Trombone",
+        "Tambourine"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "jaz-024",
+      "q": "What is the name of the jazz era of the 1920s?",
+      "choices": [
+        "The Rock Age",
+        "The Pop Age",
+        "The Hip-Hop Age",
+        "The Jazz Age"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "jaz-025",
+      "q": "What is the name of the jazz big band section?",
+      "choices": [
+        "Brass, reeds, and rhythm",
+        "Only guitars",
+        "Only drums",
+        "Only singers"
+      ],
+      "correct": 0
+    }
+  ]
+}
