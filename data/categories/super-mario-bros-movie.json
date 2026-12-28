@@ -1,0 +1,281 @@
+{
+  "id": "super-mario-bros-movie",
+  "name": "The Super Mario Bros. Movie",
+  "questions": [
+    {
+      "id": "mro-001",
+      "q": "What is the name of Mario's brother?",
+      "choices": [
+        "Luigi",
+        "Wario",
+        "Toadsworth",
+        "Daisy"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mro-002",
+      "q": "What city do Mario and Luigi start in?",
+      "choices": [
+        "Tokyo",
+        "New York City",
+        "Paris",
+        "Chicago"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mro-003",
+      "q": "What job do Mario and Luigi work as at the start?",
+      "choices": [
+        "Chefs",
+        "Teachers",
+        "Plumbers",
+        "Pilots"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mro-004",
+      "q": "What kingdom does Mario get transported to?",
+      "choices": [
+        "The Flower Kingdom",
+        "The Koopa Kingdom",
+        "The Beanbean Kingdom",
+        "The Mushroom Kingdom"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mro-005",
+      "q": "Who is the princess of the Mushroom Kingdom?",
+      "choices": [
+        "Princess Peach",
+        "Princess Daisy",
+        "Princess Rosalina",
+        "Princess Toadstool"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mro-006",
+      "q": "Who is the turtle-like king of the Koopas?",
+      "choices": [
+        "Bowser Jr.",
+        "Bowser",
+        "Wario",
+        "King Boo"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mro-007",
+      "q": "What power-up does Mario often use?",
+      "choices": [
+        "Fire Flower",
+        "Super Star",
+        "Super Mushroom",
+        "Ice Flower"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mro-008",
+      "q": "What does the Super Mushroom do for Mario?",
+      "choices": [
+        "Makes him fly",
+        "Makes him tiny",
+        "Makes him invisible",
+        "Makes him grow into Super Mario"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mro-009",
+      "q": "What is the name of the small mushroom helper who guides the brothers?",
+      "choices": [
+        "Toad",
+        "Koopa",
+        "Goomba",
+        "Yoshi"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mro-010",
+      "q": "What does Bowser want the super star power for?",
+      "choices": [
+        "To bake a cake",
+        "To conquer kingdoms",
+        "To plant flowers",
+        "To win a race"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mro-011",
+      "q": "What happens to Luigi in the adventure?",
+      "choices": [
+        "He becomes the villain",
+        "He becomes king",
+        "He gets captured and needs rescuing",
+        "He becomes a chef"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mro-012",
+      "q": "What is the name of the brothers' plumbing business?",
+      "choices": [
+        "Mario Pizza Bros.",
+        "Luigi's Pipes",
+        "Mushroom Fix-It",
+        "Super Mario Bros. Plumbing"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mro-013",
+      "q": "What kind of creature is the green dinosaur-like friend?",
+      "choices": [
+        "A dinosaur-like helper in the kingdom",
+        "A dog",
+        "A cat",
+        "A horse"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mro-014",
+      "q": "What does Peach ask Mario to do to prove himself?",
+      "choices": [
+        "Get married",
+        "Train and help the kingdom",
+        "Bake a cake",
+        "Win a spelling bee"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mro-015",
+      "q": "How do the brothers travel through the kingdom?",
+      "choices": [
+        "By elevators",
+        "By catapults",
+        "Through green warp pipes",
+        "By ladders"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mro-016",
+      "q": "What funny musical bit does Bowser have?",
+      "choices": [
+        "He dances ballet",
+        "He paints",
+        "He juggles",
+        "He plays piano and sings"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mro-017",
+      "q": "Who is the strong ape-like ally Mario meets?",
+      "choices": [
+        "Donkey Kong",
+        "Sonic",
+        "Link",
+        "Kirby"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mro-018",
+      "q": "What happens when Mario first fights Donkey Kong?",
+      "choices": [
+        "They bake together",
+        "They battle in an arena",
+        "They go fishing",
+        "They hide"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mro-019",
+      "q": "What does the Fire Flower let Mario do?",
+      "choices": [
+        "Turn invisible",
+        "Fly",
+        "Shoot fireballs",
+        "Ice breathe"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mro-020",
+      "q": "What item makes Mario temporarily invincible?",
+      "choices": [
+        "Green Shell",
+        "Red Coin",
+        "Green Pipe",
+        "Super Star"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mro-021",
+      "q": "What color is Mario's classic hat and shirt?",
+      "choices": [
+        "Red",
+        "Green",
+        "Blue",
+        "Orange"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mro-022",
+      "q": "What color is Luigi's classic hat and shirt?",
+      "choices": [
+        "Red",
+        "Green",
+        "Blue",
+        "Yellow"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mro-023",
+      "q": "What do Mario and Luigi learn is their real strength?",
+      "choices": [
+        "Cooking",
+        "Singing",
+        "Working together as brothers",
+        "Driving"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mro-024",
+      "q": "What is Bowser's fortress like?",
+      "choices": [
+        "A beach hut",
+        "A school",
+        "A garden",
+        "A dark lava-filled Koopa castle"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mro-025",
+      "q": "What does Peach teach Mario about being a hero?",
+      "choices": [
+        "Believe in yourself and train hard",
+        "Give up early",
+        "Always cheat",
+        "Stay home"
+      ],
+      "correct": 0
+    }
+  ]
+}

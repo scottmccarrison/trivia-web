@@ -1,0 +1,281 @@
+{
+  "id": "big-hero-6",
+  "name": "Big Hero 6",
+  "questions": [
+    {
+      "id": "bh6-001",
+      "q": "What is the name of the boy genius hero?",
+      "choices": [
+        "Hiro Hamada",
+        "Tadashi Hamada",
+        "Wasabi",
+        "Fred"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bh6-002",
+      "q": "Who is Hiro's older brother?",
+      "choices": [
+        "Hiro",
+        "Tadashi",
+        "Robert",
+        "Alistair"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bh6-003",
+      "q": "What is the name of the inflatable healthcare robot?",
+      "choices": [
+        "Baymax 2.0",
+        "Baymax Jr.",
+        "Baymax",
+        "Baymax Prime"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bh6-004",
+      "q": "What university does Tadashi attend?",
+      "choices": [
+        "MIT",
+        "Caltech",
+        "Tokyo Tech",
+        "San Fransokyo Institute of Technology"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bh6-005",
+      "q": "What city is the movie set in?",
+      "choices": [
+        "San Fransokyo",
+        "San Francisco",
+        "Tokyo",
+        "Los Angeles"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bh6-006",
+      "q": "Who is the friend who is into conspiracy theories and wears a cat costume?",
+      "choices": [
+        "GoGo",
+        "Fred",
+        "Honey Lemon",
+        "Wasabi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bh6-007",
+      "q": "Who is the speed-loving friend with maglev discs?",
+      "choices": [
+        "Honey Lemon",
+        "Karmi",
+        "GoGo Tomago",
+        "Aunt Cass"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bh6-008",
+      "q": "Who is the chemistry-loving friend?",
+      "choices": [
+        "GoGo",
+        "Cass",
+        "Megan",
+        "Honey Lemon"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bh6-009",
+      "q": "Who is the neat, nervous friend with plasma blades?",
+      "choices": [
+        "Wasabi",
+        "Fred",
+        "Tadashi",
+        "Yama"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bh6-010",
+      "q": "Who is Hiro's aunt who helps raise him?",
+      "choices": [
+        "Aunt May",
+        "Aunt Cass",
+        "Aunt Meg",
+        "Aunt Mary"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bh6-011",
+      "q": "What is Baymax built to do?",
+      "choices": [
+        "Provide healthcare",
+        "Build robots",
+        "Teach school",
+        "Run a cafe"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bh6-012",
+      "q": "What does Hiro say to activate Baymax's battle mode chip?",
+      "choices": [
+        "Off",
+        "Sleep",
+        "Pizza",
+        "Uses the fighting chip / karate chip"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bh6-013",
+      "q": "Who is the main villain in the mask?",
+      "choices": [
+        "Yokai / Professor Callaghan",
+        "Yama",
+        "Krei",
+        "Fred"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bh6-014",
+      "q": "What company does Alistair Krei run?",
+      "choices": [
+        "Hamada Robotics",
+        "Krei Tech",
+        "SFT",
+        "Big Tech"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bh6-015",
+      "q": "What project is stolen / dangerous at the tech showcase?",
+      "choices": [
+        "Nanobots",
+        "Megabots",
+        "Microbots",
+        "Microchips"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bh6-016",
+      "q": "What happens to Tadashi in the story?",
+      "choices": [
+        "He moves away",
+        "He becomes a villain",
+        "He goes to space",
+        "He dies in a fire at the showcase"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bh6-017",
+      "q": "What is Hiro's big emotional arc?",
+      "choices": [
+        "Grief, revenge, and choosing heroism",
+        "Winning a race",
+        "Learning to cook",
+        "Getting a car"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bh6-018",
+      "q": "What does Baymax say when he scans and sees someone needs help?",
+      "choices": [
+        "Hello",
+        "I cannot deactivate until you say you are satisfied with your care",
+        "Goodbye",
+        "Fight"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bh6-019",
+      "q": "What kind of team does Hiro build?",
+      "choices": [
+        "A rock band",
+        "A baseball team",
+        "A superhero team with tech suits",
+        "A cooking club"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bh6-020",
+      "q": "What color is Baymax?",
+      "choices": [
+        "Blue",
+        "Green",
+        "Black",
+        "White / red and white armor later"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bh6-021",
+      "q": "What does Fred's family wealth allow?",
+      "choices": [
+        "A big mansion and kaiju-ish hero vibes",
+        "A spaceship",
+        "A school",
+        "A bakery"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bh6-022",
+      "q": "What is the name of the robot fighting underground ring?",
+      "choices": [
+        "Krei's lab",
+        "Yama's bot fights",
+        "Cass's cafe",
+        "SFIT gym"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bh6-023",
+      "q": "What does Hiro put in Baymax that changes his mission?",
+      "choices": [
+        "A music chip",
+        "A dance chip",
+        "A fighting chip / warrior chip",
+        "A sleep chip"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bh6-024",
+      "q": "What is the team's city name again combined with?",
+      "choices": [
+        "San London",
+        "San Paris",
+        "Tokyo York",
+        "San Francisco + Tokyo = San Fransokyo"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bh6-025",
+      "q": "What is Baymax's famous caring line about health?",
+      "choices": [
+        "On a scale of 1 to 10, how would you rate your pain?",
+        "Who goes there",
+        "Let's fight",
+        "Good morning only"
+      ],
+      "correct": 0
+    }
+  ]
+}

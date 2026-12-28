@@ -1,0 +1,281 @@
+{
+  "id": "luca",
+  "name": "Luca",
+  "questions": [
+    {
+      "id": "lca-001",
+      "q": "What seaside town is Luca set in?",
+      "choices": [
+        "Portorosso",
+        "Portofino",
+        "Positano",
+        "Amalfi"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lca-002",
+      "q": "What kind of sea creature is Luca?",
+      "choices": [
+        "A dolphin",
+        "A sea monster",
+        "A mermaid",
+        "A shark"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "lca-003",
+      "q": "Who is Luca's new friend from the sea monster world?",
+      "choices": [
+        "Lorenzo",
+        "Massimo",
+        "Alberto",
+        "Ciccio"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "lca-004",
+      "q": "What happens when Luca and Alberto get wet?",
+      "choices": [
+        "They fly",
+        "They grow",
+        "They vanish",
+        "They turn into humans / lose monster form"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "lca-005",
+      "q": "What is the annual competition in Portorosso?",
+      "choices": [
+        "A pasta / triathlon-style kids race",
+        "A pie contest",
+        "A dance-off",
+        "A car race"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lca-006",
+      "q": "Who is the tough local girl who teams up with the boys?",
+      "choices": [
+        "Gina",
+        "Giulia",
+        "Lucia",
+        "Paola"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "lca-007",
+      "q": "What is Giulia's father's name?",
+      "choices": [
+        "Lorenzo",
+        "Alberto",
+        "Massimo",
+        "Vincenzo"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "lca-008",
+      "q": "What food is Massimo famous for cooking?",
+      "choices": [
+        "Pizza",
+        "Pasta only",
+        "Gelato",
+        "Fish / seafood"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "lca-009",
+      "q": "What do Luca and Alberto dream of getting?",
+      "choices": [
+        "A Vespa / a motor scooter",
+        "A boat",
+        "A horse",
+        "A bicycle"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lca-010",
+      "q": "Who is the bully-ish town kid in the race?",
+      "choices": [
+        "Ciccio",
+        "Ercole",
+        "Giacomo",
+        "Marco"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "lca-011",
+      "q": "What does Alberto teach Luca about the human world?",
+      "choices": [
+        "How to fish",
+        "How to cook pasta",
+        "How humans live and how to blend in",
+        "How to fly"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "lca-012",
+      "q": "What is the name of the sea monster kids' secret cove life?",
+      "choices": [
+        "Living on a train",
+        "Living in a castle",
+        "Living in space",
+        "Living in the water and sneaking to shore"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "lca-013",
+      "q": "What does Luca want that his parents fear?",
+      "choices": [
+        "To explore the human town",
+        "To become a fish",
+        "To move to Milan",
+        "To quit school"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lca-014",
+      "q": "What is the school subject Giulia is excited about?",
+      "choices": [
+        "PE only",
+        "Science / the stars and school",
+        "Cooking only",
+        "Music only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "lca-015",
+      "q": "What does the town believe about sea monsters?",
+      "choices": [
+        "They are teachers",
+        "They are pets",
+        "They are dangerous legends",
+        "They are kings"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "lca-016",
+      "q": "What does Luca's family call the forbidden shore world?",
+      "choices": [
+        "The moon",
+        "The desert",
+        "The mountain",
+        "The town above / human world"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "lca-017",
+      "q": "What is the prize for the Portorosso race that matters to the kids?",
+      "choices": [
+        "Money / a Vespa fund and pride",
+        "A crown",
+        "A castle",
+        "A spaceship"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lca-018",
+      "q": "What does Alberto sacrifice / learn in the friendship story?",
+      "choices": [
+        "Nothing",
+        "Jealousy and letting Luca grow",
+        "His voice",
+        "His tail only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "lca-019",
+      "q": "What kind of animals live under the water near Portorosso?",
+      "choices": [
+        "Dinosaurs",
+        "Bears",
+        "Sea monsters and fish",
+        "Eagles"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "lca-020",
+      "q": "What does Luca compare school to when he first hears about it?",
+      "choices": [
+        "A punishment forever",
+        "A game only",
+        "A war",
+        "A new adventure / scary and exciting"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "lca-021",
+      "q": "What happens to Luca and Alberto when they get wet?",
+      "choices": [
+        "They look human",
+        "They fly",
+        "They shrink",
+        "They turn green"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lca-022",
+      "q": "What does Massimo teach the kids through work?",
+      "choices": [
+        "Nothing",
+        "Tough love and craft/honesty",
+        "Magic",
+        "How to steal"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "lca-023",
+      "q": "What is the final big choice Luca makes?",
+      "choices": [
+        "Moving to America",
+        "Giving up friends",
+        "Going to school in Genoa / growing up beyond the cove",
+        "Becoming a baker"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "lca-024",
+      "q": "What do the boys use to try to look human in town?",
+      "choices": [
+        "Paint",
+        "Masks",
+        "Suits of armor",
+        "Dry clothes and staying dry"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "lca-025",
+      "q": "What is the emotional heart of Luca?",
+      "choices": [
+        "Friendship, courage, and letting go",
+        "Winning money",
+        "Becoming famous",
+        "Finding gold"
+      ],
+      "correct": 0
+    }
+  ]
+}
