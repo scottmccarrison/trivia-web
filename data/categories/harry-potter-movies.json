@@ -4,7 +4,7 @@
   "questions": [
     {
       "id": "hpm-001",
-      "q": "What is the wizard school Harry attends?",
+      "q": "What wizard school does Harry Potter attend?",
       "choices": [
         "Hogwarts",
         "Beauxbatons",
@@ -15,7 +15,7 @@
     },
     {
       "id": "hpm-002",
-      "q": "What house is Harry sorted into?",
+      "q": "Which house is Harry Potter sorted into?",
       "choices": [
         "Hufflepuff",
         "Gryffindor",
@@ -26,7 +26,7 @@
     },
     {
       "id": "hpm-003",
-      "q": "What are Harry's two best friends' names?",
+      "q": "Who are Harry Potter's two best friends?",
       "choices": [
         "Draco and Neville",
         "Fred and George",
@@ -37,7 +37,7 @@
     },
     {
       "id": "hpm-004",
-      "q": "What sport is played on broomsticks?",
+      "q": "What broomstick sport do the students play at Hogwarts?",
       "choices": [
         "Quadball",
         "Bludgerball",
@@ -48,7 +48,7 @@
     },
     {
       "id": "hpm-005",
-      "q": "Who is the wise headmaster of Hogwarts?",
+      "q": "Who is the headmaster of Hogwarts in the first two films?",
       "choices": [
         "Albus Dumbledore",
         "Severus Snape",
@@ -59,7 +59,7 @@
     },
     {
       "id": "hpm-006",
-      "q": "What platform at King's Cross is famous for the Hogwarts train?",
+      "q": "Which King's Cross platform does the Hogwarts Express leave from?",
       "choices": [
         "Platform 4",
         "Platform 9¾",
@@ -70,7 +70,7 @@
     },
     {
       "id": "hpm-007",
-      "q": "What is Harry's pet owl called?",
+      "q": "What is Harry Potter's pet owl called?",
       "choices": [
         "Errol",
         "Pigwidgeon",
@@ -81,7 +81,7 @@
     },
     {
       "id": "hpm-008",
-      "q": "What is the ball that ends a Quidditch match called?",
+      "q": "Which ball must be caught to end a Quidditch match?",
       "choices": [
         "The Bludger",
         "The Quaffle",
@@ -92,12 +92,12 @@
     },
     {
       "id": "hpm-009",
-      "q": "Who is the dark wizard Harry must face?",
+      "q": "What is the name of the dark wizard Harry Potter must defeat?",
       "choices": [
         "Voldemort",
         "Grindelwald",
         "Bellatrix",
-        "Draco Malfoy"
+        "Lucius Malfoy"
       ],
       "correct": 0
     },
@@ -114,7 +114,7 @@
     },
     {
       "id": "hpm-011",
-      "q": "Which house values hard work and loyalty?",
+      "q": "Which Hogwarts house values loyalty and hard work?",
       "choices": [
         "Gryffindor",
         "Ravenclaw",
@@ -125,7 +125,7 @@
     },
     {
       "id": "hpm-012",
-      "q": "Who are the red-haired Weasley twins famous for jokes?",
+      "q": "Which pair are the red-haired Weasley twins?",
       "choices": [
         "Bill and Charlie",
         "Percy and Ron",
@@ -136,7 +136,7 @@
     },
     {
       "id": "hpm-013",
-      "q": "What cloak lets Harry move around unseen?",
+      "q": "What does Harry inherit that lets him become invisible?",
       "choices": [
         "The Invisibility Cloak",
         "The Cloak of Shadows",
@@ -158,7 +158,7 @@
     },
     {
       "id": "hpm-015",
-      "q": "What is the three-headed dog's name?",
+      "q": "What is the three-headed dog called in the first film?",
       "choices": [
         "Fang",
         "Norbert",
@@ -180,7 +180,7 @@
     },
     {
       "id": "hpm-017",
-      "q": "What does Hagrid offer Harry when they first meet?",
+      "q": "What drink does Hagrid share with Harry at their first meeting?",
       "choices": [
         "Tea",
         "Butterbeer",
@@ -191,7 +191,7 @@
     },
     {
       "id": "hpm-018",
-      "q": "What is the bank run by goblins?",
+      "q": "What is the wizarding bank run by goblins called?",
       "choices": [
         "Diagon Exchange",
         "Gringotts",
@@ -202,7 +202,7 @@
     },
     {
       "id": "hpm-019",
-      "q": "What is the street of shops wizards visit before school?",
+      "q": "What is the street of wizarding shops where students buy school supplies?",
       "choices": [
         "Nocturne Alley",
         "Knockturn Row",
@@ -213,7 +213,7 @@
     },
     {
       "id": "hpm-020",
-      "q": "What is the dark alley for dark arts called?",
+      "q": "What is the dark alley off Diagon Alley devoted to the Dark Arts?",
       "choices": [
         "Diagon Alley",
         "Borgin Alley",
@@ -224,7 +224,7 @@
     },
     {
       "id": "hpm-021",
-      "q": "Who teaches Care of Magical Creatures?",
+      "q": "Who teaches Care of Magical Creatures in the films?",
       "choices": [
         "Hagrid",
         "Professor Sprout",
@@ -235,11 +235,11 @@
     },
     {
       "id": "hpm-022",
-      "q": "What is Harry's lightning-bolt scar a mark of?",
+      "q": "How did Harry Potter get his lightning-bolt scar?",
       "choices": [
-        "His Quidditch injury",
+        "A Quidditch injury",
         "Voldemort's curse",
-        "A birthmark from his parents",
+        "A childhood accident",
         "The Sorting Hat"
       ],
       "correct": 1
@@ -260,20 +260,20 @@
       "q": "What does the Marauder's Map show?",
       "choices": [
         "The future",
-        "The contents of Gringotts",
+        "The layout of Gringotts",
         "Only secret passages",
-        "Everyone's footsteps at Hogwarts"
+        "Everyone's whereabouts in Hogwarts"
       ],
       "correct": 3
     },
     {
       "id": "hpm-025",
-      "q": "Who gave Harry the Marauder's Map?",
+      "q": "Who gives Harry the Marauder's Map in Prisoner of Azkaban?",
       "choices": [
         "Fred and George Weasley",
         "Remus Lupin",
-        "Hermione",
-        "Dumbledore"
+        "Hermione Granger",
+        "Albus Dumbledore"
       ],
       "correct": 0
     },
@@ -290,7 +290,7 @@
     },
     {
       "id": "hpm-027",
-      "q": "What is the magical newspaper Harry reads?",
+      "q": "What is the main wizarding newspaper in the films?",
       "choices": [
         "The Quibbler",
         "The Hogwarts Herald",
@@ -312,7 +312,7 @@
     },
     {
       "id": "hpm-029",
-      "q": "What creature pulls the Hogwarts carriages once Harry can see them?",
+      "q": "What creatures pull the carriages to Hogwarts that only some can see?",
       "choices": [
         "Thestrals",
         "Hippogriffs",
@@ -323,7 +323,7 @@
     },
     {
       "id": "hpm-030",
-      "q": "What is under the trap door with the three-headed dog in the first story?",
+      "q": "What is hidden beneath the trapdoor guarded by the three-headed dog in the first film?",
       "choices": [
         "A Horcrux",
         "The Philosopher's Stone",
@@ -345,7 +345,7 @@
     },
     {
       "id": "hpm-032",
-      "q": "What color is Harry's owl Hedwig?",
+      "q": "What color is Harry Potter's owl Hedwig?",
       "choices": [
         "Brown",
         "Gray",
@@ -378,11 +378,11 @@
     },
     {
       "id": "hpm-035",
-      "q": "What does Harry need to enter his parents' Gringotts vault?",
+      "q": "What does Hagrid use to open Harry's parents' vault at Gringotts?",
       "choices": [
         "A password",
         "A dragon scale",
-        "A key from Hagrid",
+        "A small golden key",
         "A letter from Dumbledore"
       ],
       "correct": 2
@@ -400,12 +400,12 @@
     },
     {
       "id": "hpm-037",
-      "q": "What does the Sorting Hat consider besides bravery and smarts?",
+      "q": "What does the Sorting Hat take into account when placing a student?",
       "choices": [
-        "Your choices and values",
-        "Your blood status only",
-        "Your broom skills",
-        "Your family's vault"
+        "The student's own choice",
+        "The student's blood status",
+        "The student's flying skills",
+        "The family's vault number"
       ],
       "correct": 0
     },
@@ -433,7 +433,7 @@
     },
     {
       "id": "hpm-040",
-      "q": "What is the Black family house that becomes headquarters?",
+      "q": "Which Black family house becomes the Order of the Phoenix headquarters?",
       "choices": [
         "The Burrow",
         "Shell Cottage",
@@ -499,10 +499,10 @@
     },
     {
       "id": "hpm-046",
-      "q": "What is the first movie in the series called?",
+      "q": "What is the first film in the Harry Potter series called?",
       "choices": [
         "Harry Potter and the Chamber of Secrets",
-        "Harry Potter and the Sorcerer's Stone",
+        "Harry Potter and the Philosopher's Stone",
         "Harry Potter and the Prisoner of Azkaban",
         "Harry Potter and the Goblet of Fire"
       ],
@@ -510,7 +510,7 @@
     },
     {
       "id": "hpm-047",
-      "q": "What tournament is Harry entered into against his will?",
+      "q": "What tournament is Harry entered into against his will in Goblet of Fire?",
       "choices": [
         "The Quidditch Cup",
         "The House Cup",
@@ -532,7 +532,7 @@
     },
     {
       "id": "hpm-049",
-      "q": "What potion grants luck?",
+      "q": "What potion grants luck to whoever drinks it?",
       "choices": [
         "Felix Felicis",
         "Amortentia",
@@ -543,7 +543,7 @@
     },
     {
       "id": "hpm-050",
-      "q": "What is the name of the wizard prison where Sirius Black is held?",
+      "q": "In which wizard prison is Sirius Black held prisoner?",
       "choices": [
         "Azkaban",
         "Nurmengard",

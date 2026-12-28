@@ -9,7 +9,7 @@
         "Mary Pope Osborne",
         "Rick Riordan",
         "Jeff Kinney",
-        "Dr. Seuss"
+        "Beverly Cleary"
       ],
       "correct": 0
     },
@@ -22,110 +22,110 @@
         "Phineas and Ferb",
         "Jack and Annie"
       ],
-      "correct": 1
-    },
-    {
-      "id": "mth-003",
-      "q": "What do they find in the woods?",
-      "choices": [
-        "A spaceship",
-        "A mall",
-        "A magic tree house",
-        "A castle"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "mth-004",
-      "q": "What does Jack often do?",
-      "choices": [
-        "Race",
-        "Read and take notes",
-        "Fight",
-        "Cook"
-      ],
       "correct": 3
     },
     {
-      "id": "mth-005",
-      "q": "What does Annie often do?",
+      "id": "mth-003",
+      "q": "What do Jack and Annie find in the woods near their home?",
       "choices": [
-        "Jump into action with heart",
-        "Sleep",
-        "Quit",
-        "Hide"
+        "A magic tree house",
+        "A hidden cave",
+        "An abandoned cabin",
+        "A buried treasure"
       ],
       "correct": 0
     },
     {
-      "id": "mth-006",
-      "q": "Who is Morgan le Fay sometimes involved?",
+      "id": "mth-004",
+      "q": "What does Jack like to do on their adventures?",
       "choices": [
-        "A coach",
-        "A pilot",
-        "A chef",
-        "A magical helper / librarian figure"
+        "Collect small souvenirs",
+        "Draw maps of the town",
+        "Take notes in his notebook",
+        "Sing songs about their trips"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mth-005",
+      "q": "How does Annie usually approach their adventures?",
+      "choices": [
+        "She hangs back nervously",
+        "She charges in bravely",
+        "She complains the whole time",
+        "She follows Jack's plan exactly"
       ],
       "correct": 1
     },
     {
-      "id": "mth-007",
-      "q": "What is the tree house filled with?",
+      "id": "mth-006",
+      "q": "Who is Morgan le Fay in the series?",
       "choices": [
-        "Tools",
-        "Books",
-        "Toys only",
-        "Food"
+        "Jack and Annie's school teacher",
+        "A pirate captain in the Caribbean",
+        "A circus magician from Frog Creek",
+        "An enchanted librarian from Camelot"
       ],
       "correct": 3
     },
     {
+      "id": "mth-007",
+      "q": "What is the magic tree house filled with?",
+      "choices": [
+        "Tools",
+        "Books",
+        "Toys",
+        "Food"
+      ],
+      "correct": 1
+    },
+    {
       "id": "mth-008",
-      "q": "Who sends them on missions?",
+      "q": "Who owns the magic tree house that Jack and Annie discover?",
       "choices": [
         "Morgan le Fay",
-        "Merlin only",
-        "A wizard named Tom",
-        "The Queen"
+        "Merlin the Magician",
+        "Their next-door neighbour",
+        "The Frog Creek librarian"
       ],
       "correct": 0
     },
     {
       "id": "mth-009",
-      "q": "What is Jack known for?",
+      "q": "In which town do Jack and Annie live?",
       "choices": [
-        "Sports",
-        "Cooking",
-        "Sleeping",
-        "Reading and taking notes"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "mth-010",
-      "q": "What is Annie known for?",
-      "choices": [
-        "Being mean",
-        "Being a coach",
-        "Being brave and loving animals",
-        "Being shy"
+        "Maple Falls, Vermont",
+        "Pine Hollow, Oregon",
+        "Frog Creek, Pennsylvania",
+        "Riverbend, Ohio"
       ],
       "correct": 2
     },
     {
-      "id": "mth-011",
-      "q": "What do they use to travel?",
+      "id": "mth-010",
+      "q": "What is Annie's attitude toward the animals they meet?",
       "choices": [
-        "A boat",
-        "The magic tree house books / wish for a place and time",
-        "A train",
-        "A car"
+        "She adores them",
+        "She is wary of them",
+        "She finds them boring",
+        "She only likes dogs"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mth-011",
+      "q": "How do Jack and Annie travel to different times and places?",
+      "choices": [
+        "They recite a magic spell in the tree house",
+        "They follow a hidden map left by their parents",
+        "They use a magic key found in the woods",
+        "They point to a book's picture and wish to go there"
       ],
       "correct": 3
     },
     {
       "id": "mth-012",
-      "q": "What is the name of the first book?",
+      "q": "What is the first Magic Tree House book?",
       "choices": [
         "Dinosaurs Before Dark",
         "The Knight at Dawn",
@@ -136,91 +136,91 @@
     },
     {
       "id": "mth-013",
-      "q": "What is the name of the dinosaur book?",
+      "q": "What is the title of the Magic Tree House book about saber-toothed cats?",
       "choices": [
-        "Dinosaur Dan",
-        "The Dino House",
-        "Before Dark Dinos",
-        "Dinosaurs Before Dark"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "mth-014",
-      "q": "What is the name of the castle / knight book?",
-      "choices": [
-        "Castle Quest",
-        "The Knight House",
-        "The Knight at Dawn",
-        "Knight School"
+        "Afternoon on the Amazon",
+        "Sunset on the Prairie",
+        "Sunset of the Sabertooth",
+        "Sabertooth at Sundown"
       ],
       "correct": 2
     },
     {
-      "id": "mth-015",
-      "q": "What is the name of the Egypt / mummy book?",
+      "id": "mth-014",
+      "q": "What is the title of the castle and knight book?",
       "choices": [
-        "The Pyramid",
-        "Mummies in the Morning",
-        "Mummy Magic",
-        "Egypt House"
+        "Castle Quest",
+        "The Knight at Dawn",
+        "Knight School",
+        "The Knight House"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "mth-016",
-      "q": "What is the name of the pirate book?",
+      "id": "mth-015",
+      "q": "What is the title of the book set in ancient Egypt?",
       "choices": [
-        "Pirates Past Noon",
-        "Pirate Party",
-        "The Pirate House",
-        "Captain Jack"
+        "Mummies in the Morning",
+        "Pyramids at Dawn",
+        "The Pharaoh's Tomb",
+        "Voyage on the Nile"
       ],
       "correct": 0
     },
     {
-      "id": "mth-017",
-      "q": "What is the name of the dog they sometimes help?",
+      "id": "mth-016",
+      "q": "What is the title of the pirate book?",
       "choices": [
-        "Rin Tin",
-        "Spot",
-        "Blue",
-        "Teddy / a little dog"
+        "Treasure at Twilight",
+        "The Pirate House",
+        "Captain's Quest",
+        "Pirates Past Noon"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mth-017",
+      "q": "What is the name of the young magician who is turned into a dog in the series?",
+      "choices": [
+        "Peanut",
+        "Teddy",
+        "Kathleen",
+        "Oki"
       ],
       "correct": 1
     },
     {
       "id": "mth-018",
-      "q": "What is the name of the moon / space book?",
+      "q": "What is the title of the book set on the moon?",
       "choices": [
-        "The Rocket",
+        "The Lunar Tower",
         "Midnight on the Moon",
-        "Moon Walk",
-        "Space Tree"
+        "Blast Off to Space",
+        "Mission to Mars"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "mth-019",
-      "q": "What is the name of the ninja / Japan book?",
+      "q": "What is the title of the book set in ancient Japan with ninjas?",
       "choices": [
-        "Ninja of the Twilight",
-        "Samurai House",
-        "Tokyo Tree",
-        "Ninja Noon"
+        "Night of the Ninjas",
+        "Ninja at Noon",
+        "House of the Samurai",
+        "Tokyo at Twilight"
       ],
       "correct": 0
     },
     {
       "id": "mth-020",
-      "q": "What is the name of the dog magic later books?",
+      "q": "What is the title of the book set in the Amazon rainforest?",
       "choices": [
-        "Jack and Annie Only",
-        "The Morgan Books",
-        "The Queen Books",
-        "Magic Tree House Merlin Missions"
+        "Morning in the Jungle",
+        "River of Monkeys",
+        "Afternoon on the Amazon",
+        "Amazon Adventure"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "mth-021",
@@ -235,29 +235,29 @@
     },
     {
       "id": "mth-022",
-      "q": "What does the tree house look like?",
+      "q": "Where do Jack and Annie find the magic tree house?",
       "choices": [
-        "A cave",
-        "A tree house with books inside",
-        "A spaceship",
-        "A castle"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "mth-023",
-      "q": "What is the name of the bookmark / gold medal style?",
-      "choices": [
-        "They earn medals / find special things",
-        "Money",
-        "Candy",
-        "Toys"
+        "In the woods near their home",
+        "In their own backyard",
+        "On the school playground",
+        "In a park in the city"
       ],
       "correct": 0
     },
     {
+      "id": "mth-023",
+      "q": "What does Jack find in the first book that hints at the tree house's owner?",
+      "choices": [
+        "A silver key shaped like a star",
+        "A map showing the tree house",
+        "A signed letter from a wizard",
+        "A gold medallion engraved with an M"
+      ],
+      "correct": 3
+    },
+    {
       "id": "mth-024",
-      "q": "What is the name of the famous nonfiction companion series?",
+      "q": "What is the name of the nonfiction companion series?",
       "choices": [
         "Magic Guides",
         "Jack's Notes",
@@ -268,100 +268,100 @@
     },
     {
       "id": "mth-025",
-      "q": "What is the name of Jack's notebook habit?",
+      "q": "In which book do Jack and Annie visit the ancient Olympics?",
       "choices": [
-        "He sleeps",
-        "He takes notes in a notebook",
-        "He paints",
-        "He sings"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "mth-026",
-      "q": "What is the name of Annie's animal habit?",
-      "choices": [
-        "She loves animals / talks to them",
-        "She hates animals",
-        "She only eats",
-        "She only sleeps"
+        "Hour of the Olympics",
+        "Lions at Lunchtime",
+        "Viking Ships at Sunrise",
+        "High Tide in Hawaii"
       ],
       "correct": 0
     },
     {
-      "id": "mth-027",
-      "q": "What is the name of the first mission giver?",
+      "id": "mth-026",
+      "q": "What is the title of the book in which Jack and Annie travel to the American Civil War?",
       "choices": [
-        "Merlin",
-        "Jack's dad",
-        "Morgan le Fay",
-        "King Arthur"
+        "Thanksgiving on Thursday",
+        "Civil War on Sunday",
+        "Twister on Tuesday",
+        "Earthquake in the Early Morning"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mth-027",
+      "q": "What does Morgan le Fay ask Jack and Annie to do in the early books?",
+      "choices": [
+        "Come and live in Camelot",
+        "Write a book about their town",
+        "Help her with missions across time",
+        "Find her missing necklace"
       ],
       "correct": 2
     },
     {
       "id": "mth-028",
-      "q": "What is the name of the famous dog who is a little dog?",
+      "q": "In which book do Jack and Annie travel to the Hawaiian islands?",
       "choices": [
-        "Max",
-        "Teddy",
-        "Pal",
-        "Buster"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "mth-029",
-      "q": "What is the name of the tree house's magic rule?",
-      "choices": [
-        "Point to a picture and wish",
-        "Snap fingers",
-        "Say a spell",
-        "Ring a bell"
+        "High Tide in Hawaii",
+        "Dingoes at Dinnertime",
+        "Twister on Tuesday",
+        "Buffalo Before Breakfast"
       ],
       "correct": 0
     },
     {
-      "id": "mth-030",
-      "q": "What is the name of the Christmas / holiday book?",
+      "id": "mth-029",
+      "q": "Which wizard gives Jack and Annie their quests in the Merlin Missions?",
       "choices": [
-        "Holiday Magic",
-        "Snow Day",
-        "Winter Tree",
-        "Christmas in Camelot"
+        "Gandalf",
+        "Merlin",
+        "Dumbledore",
+        "Rincewind"
       ],
       "correct": 1
     },
     {
-      "id": "mth-031",
-      "q": "What is the name of the volcano / Pompeii book?",
+      "id": "mth-030",
+      "q": "What is the title of the Christmas-themed Magic Tree House book?",
       "choices": [
-        "Fire Mountain",
-        "Ash House",
+        "Winter Holiday Magic",
+        "The Snow Day Book",
+        "Tales of the Winter Tree",
+        "Christmas in Camelot"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mth-031",
+      "q": "What is the title of the book set near the volcano in Pompeii?",
+      "choices": [
+        "Fire Mountain at Night",
+        "The Ash House Mystery",
         "Vacation Under the Volcano",
-        "Volcano Day"
+        "A Day of Fire and Ash"
       ],
       "correct": 2
     },
     {
       "id": "mth-032",
-      "q": "What is the name of the Titanic book?",
+      "q": "In which book do Jack and Annie sail on a famous doomed ship?",
       "choices": [
-        "Iceberg Ahead",
+        "Iceberg Ahead at Midnight",
         "Tonight on the Titanic",
-        "Ship of Dreams",
-        "The Big Ship"
+        "Ship of Dreams at Sea",
+        "The Great Shipwreck"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "mth-033",
-      "q": "What is the name of the dragon / China book?",
+      "q": "What is the title of the Magic Tree House book set in ancient China?",
       "choices": [
-        "China Tree",
-        "The Dragon House",
+        "The China Tree Quest",
+        "The Dragon House Mystery",
         "Day of the Dragon King",
-        "Dragon Day"
+        "A Dragon Day Festival"
       ],
       "correct": 2
     }

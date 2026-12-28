@@ -59,69 +59,69 @@
     },
     {
       "id": "soc-006",
-      "q": "What is a clean sheet?",
+      "q": "When is a goalkeeper said to 'keep a clean sheet'?",
       "choices": [
-        "A hat trick",
-        "A penalty kick",
-        "A corner kick",
-        "A match with no goals conceded"
+        "Their team concedes no goals",
+        "They save a penalty kick",
+        "They score from a corner",
+        "They make ten saves in a match"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "soc-007",
-      "q": "What is offside?",
+      "q": "What is offside in soccer?",
       "choices": [
-        "A handball foul",
-        "A corner kick",
-        "Being closer to the goal than the ball and the second-last defender when the ball is played",
-        "Kicking the ball out of bounds"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "soc-008",
-      "q": "What can only the goalkeeper use inside their own penalty area?",
-      "choices": [
-        "Their knees",
-        "Their hands",
-        "Their head only",
-        "Their chest only"
+        "Deliberately handling the ball inside your own penalty area during open play",
+        "Being nearer the opponents' goal than the ball and second-last defender when it is played",
+        "Taking a corner kick from outside the marked quadrant of the corner area",
+        "Kicking the ball deliberately out of play over your own goal line under pressure"
       ],
       "correct": 1
     },
     {
-      "id": "soc-009",
-      "q": "What is a penalty kick?",
+      "id": "soc-008",
+      "q": "What may only the goalkeeper use inside their own penalty area?",
       "choices": [
-        "A free kick from the penalty spot",
-        "A corner kick",
-        "A throw-in",
-        "A goal kick"
+        "Their hands",
+        "Their head",
+        "Their chest",
+        "Their feet"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "soc-009",
+      "q": "How far is the penalty spot from the goal line?",
+      "choices": [
+        "12 yards",
+        "6 yards",
+        "18 yards",
+        "24 yards"
       ],
       "correct": 0
     },
     {
       "id": "soc-010",
-      "q": "What is a corner kick?",
+      "q": "When is a corner kick awarded?",
       "choices": [
-        "A penalty kick",
-        "A throw-in",
-        "A free kick",
-        "A kick from the corner after the defense puts the ball out over their goal line"
+        "When a defender last touches the ball over their own goal line",
+        "When an attacker last touches the ball over the opponents' goal line",
+        "When a defender handles the ball inside their own penalty area",
+        "When a goalkeeper holds on to the ball for too long"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "soc-011",
-      "q": "What is a throw-in?",
+      "q": "How is play restarted after the ball crosses the sideline?",
       "choices": [
-        "A penalty kick",
+        "A throw-in",
         "A goal kick",
-        "Restarting play by throwing the ball from the sideline",
-        "A free kick"
+        "A corner kick",
+        "A dropped ball"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "soc-012",
@@ -136,7 +136,7 @@
     },
     {
       "id": "soc-013",
-      "q": "How many points is a draw worth?",
+      "q": "How many points is a draw worth in league play?",
       "choices": [
         "One",
         "Zero",
@@ -147,18 +147,18 @@
     },
     {
       "id": "soc-014",
-      "q": "What is the name of the World Cup trophy?",
+      "q": "What was the first FIFA World Cup trophy, used from 1930 to 1970, called?",
       "choices": [
-        "The Stanley Cup",
-        "The Lombardi Trophy",
-        "The Ryder Cup",
-        "The FIFA World Cup Trophy"
+        "The Henri Delaunay Trophy",
+        "The Jules Rimet Trophy",
+        "The Thomas Lipton Trophy",
+        "The FIFA Fair Play Trophy"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "soc-015",
-      "q": "How often is the FIFA World Cup?",
+      "q": "How often is the FIFA World Cup held?",
       "choices": [
         "Every two years",
         "Every six years",
@@ -182,21 +182,21 @@
       "id": "soc-017",
       "q": "What happens if a player gets two yellow cards in one match?",
       "choices": [
+        "They receive a final warning",
+        "They are substituted off",
         "They are sent off with a red card",
-        "They score a goal",
-        "They get a penalty kick",
-        "Nothing happens"
+        "Their team forfeits the match"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "soc-018",
       "q": "What is a red card?",
       "choices": [
-        "A caution",
-        "A goal",
-        "A substitution",
-        "Immediate send-off from the match"
+        "A caution from the referee",
+        "A signal to award a penalty kick",
+        "A signal to allow a substitution",
+        "An immediate send-off from the match"
       ],
       "correct": 3
     },
@@ -213,23 +213,23 @@
     },
     {
       "id": "soc-020",
-      "q": "What is a nutmeg?",
+      "q": "In soccer, what is a nutmeg?",
       "choices": [
-        "A volley",
         "Kicking the ball through an opponent's legs",
-        "A hat trick",
-        "A penalty"
+        "Scoring three goals in one game",
+        "Striking the ball before it bounces",
+        "A penalty kick from the spot"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "soc-021",
-      "q": "What is a volley?",
+      "q": "In soccer, what is a volley?",
       "choices": [
-        "Kicking the ball before it hits the ground",
-        "A header",
-        "A throw-in",
-        "A goal kick"
+        "Striking the ball before it bounces",
+        "Striking the ball with the head",
+        "Controlling the ball with the chest",
+        "Passing the ball back to a teammate"
       ],
       "correct": 0
     },
@@ -237,43 +237,43 @@
       "id": "soc-022",
       "q": "What is a header?",
       "choices": [
-        "A kick",
-        "A throw",
-        "A save",
-        "Striking the ball with the head"
+        "Striking the ball with the head",
+        "Striking the ball on the volley",
+        "Controlling the ball with the chest",
+        "Shooting with the weaker foot"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "soc-023",
+      "q": "What is added time in soccer?",
+      "choices": [
+        "Extra time played after a match finishes level",
+        "A replay of the match on a later date",
+        "A shootout used to decide a drawn match",
+        "Minutes added at the end of a half for stoppages"
       ],
       "correct": 3
     },
     {
-      "id": "soc-023",
-      "q": "What is added time?",
-      "choices": [
-        "A penalty shootout",
-        "A replay match",
-        "Extra minutes at the end for stoppages",
-        "Overtime"
-      ],
-      "correct": 2
-    },
-    {
       "id": "soc-024",
-      "q": "What is a penalty shootout used for?",
+      "q": "When is a penalty shootout used?",
       "choices": [
-        "A corner kick",
-        "Breaking a knockout-stage tie",
-        "Starting the match",
-        "A substitution"
+        "To break a tie in a knockout match",
+        "To punish a foul in the penalty area",
+        "To restart play after a handball",
+        "To decide group standings after a draw"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "soc-025",
-      "q": "What color is the traditional soccer ball pattern often?",
+      "q": "What is the classic color scheme of a traditional soccer ball?",
       "choices": [
-        "Black and white (the classic pattern)",
-        "All red",
-        "All blue",
-        "All green"
+        "Black and white",
+        "Red and white",
+        "Blue and yellow",
+        "Green and gold"
       ],
       "correct": 0
     }

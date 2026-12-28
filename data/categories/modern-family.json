@@ -6,49 +6,49 @@
       "id": "mfy-001",
       "q": "What style is Modern Family filmed in?",
       "choices": [
-        "Mockumentary / talking-head interviews",
-        "Live audience only",
-        "Silent film",
-        "News report"
+        "Multi-camera with a laugh track",
+        "Fully animated sketch comedy",
+        "Mockumentary with talking-head interviews",
+        "Live improvised theater"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "mfy-002",
       "q": "Who is the big family patriarch?",
       "choices": [
+        "Jay Pritchett",
         "Mitchell",
         "Phil Dunphy",
-        "Cameron Tucker",
-        "Jay Pritchett"
+        "Cameron Tucker"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "mfy-003",
       "q": "Who is Jay's young wife from Colombia?",
       "choices": [
-        "Manny's twin",
+        "Dede",
         "Claire",
-        "Gloria",
-        "Haley"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "mfy-004",
-      "q": "Who is the real-estate dad who loves fun?",
-      "choices": [
-        "Jay",
-        "Cameron",
-        "Luke",
-        "Phil Dunphy"
+        "Haley",
+        "Gloria"
       ],
       "correct": 3
     },
     {
+      "id": "mfy-004",
+      "q": "Who is Claire's husband?",
+      "choices": [
+        "Jay",
+        "Phil Dunphy",
+        "Cameron",
+        "Luke"
+      ],
+      "correct": 1
+    },
+    {
       "id": "mfy-005",
-      "q": "Who is Phil's wife / Jay's daughter?",
+      "q": "Who is Phil's wife and Jay's daughter?",
       "choices": [
         "Claire Dunphy",
         "Gloria",
@@ -59,25 +59,25 @@
     },
     {
       "id": "mfy-006",
-      "q": "Who is the fun theater-loving dad partnered with Mitchell?",
+      "q": "Who is the fun, theater-loving dad partnered with Mitchell?",
       "choices": [
         "Manny",
-        "Cameron Tucker",
         "Mitchell",
+        "Cameron Tucker",
         "Phil Dunphy"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "mfy-007",
       "q": "Who is the lawyer son of Jay?",
       "choices": [
         "Manny",
-        "Phil",
         "Mitchell Pritchett",
+        "Phil",
         "Cameron"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "mfy-008",
@@ -92,69 +92,69 @@
     },
     {
       "id": "mfy-009",
-      "q": "Who are Claire and Phil's kids?",
+      "q": "Who are Claire and Phil's three children?",
       "choices": [
-        "Haley, Alex, and Luke",
-        "Only Luke",
-        "Manny and Jay",
-        "Cam and Mitch"
+        "Manny, Joe, and Lily",
+        "Haley and Alex only",
+        "Luke and Manny",
+        "Haley, Alex, and Luke"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "mfy-010",
-      "q": "What is one of Phil Dunphy's silly skills?",
+      "q": "What is Phil Dunphy known for doing to amuse the kids?",
       "choices": [
-        "Boxing",
-        "Magic tricks and being a cool dad",
-        "Cooking",
-        "Painting"
+        "Playing professional baseball",
+        "Performing magic tricks",
+        "Competing in rodeos",
+        "Writing comic operas"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "mfy-011",
       "q": "What is Haley Dunphy known for?",
       "choices": [
-        "Surgery",
         "Fashion and social media",
-        "Being a chef",
-        "Being a teacher"
+        "Chess championships",
+        "Auto repair",
+        "Classical ballet"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "mfy-012",
       "q": "What is Alex Dunphy known for?",
       "choices": [
-        "Being a horse",
-        "Being the smart middle daughter",
+        "Being the family prankster",
         "Being a chef",
+        "Being the smart middle daughter",
         "Being a coach"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "mfy-013",
       "q": "What is Luke Dunphy known for?",
       "choices": [
-        "Being the coach",
-        "Being the goofy son",
-        "Being the dad",
-        "Being the teacher"
+        "Being the strict principal",
+        "Being the family lawyer",
+        "Being the goofy youngest child",
+        "Being the oldest sibling"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "mfy-014",
       "q": "Who is Lily on Modern Family?",
       "choices": [
+        "Mitchell and Cameron's adopted daughter",
         "A teacher",
         "Cameron's sister",
-        "Mitchell and Cameron's adopted daughter",
         "Jay's mother"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "mfy-015",
@@ -162,120 +162,120 @@
       "choices": [
         "The silent one",
         "A serious lawyer",
-        "A cool, fun dad",
-        "A chef"
+        "A chef",
+        "A cool, fun dad"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "mfy-016",
       "q": "What city is Modern Family set in?",
       "choices": [
         "Miami",
+        "Los Angeles",
         "Chicago",
-        "New York",
-        "Los Angeles"
+        "New York"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "mfy-017",
-      "q": "Which three families make up Modern Family?",
+      "q": "Which three households make up the family in Modern Family?",
       "choices": [
-        "The Pritchetts, the Dunphys, and the Tucker-Pritchetts",
-        "The Gellers",
-        "The Banks",
-        "The Tanners"
+        "The Pritchetts, Dunphys and Tucker-Pritchetts",
+        "The Gellers, Hop-Hummels and Muellers",
+        "The Banks, Jacksons and Jeffersons",
+        "The Tanners, Gladstones and Katsopolis"
       ],
       "correct": 0
     },
     {
       "id": "mfy-018",
-      "q": "Who are the three families?",
+      "q": "Which actor plays Jay Pritchett?",
       "choices": [
-        "The Pritchetts, Dunphys, and Tucker-Pritchetts",
-        "The Gellers",
-        "The Banks family",
-        "The Tanner family"
+        "Craig T. Nelson",
+        "Tom Selleck",
+        "Ed O'Neill",
+        "Sam Elliott"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "mfy-019",
-      "q": "Who is the patriarch of the family?",
+      "q": "Which actress plays Gloria Pritchett?",
       "choices": [
-        "Cameron Tucker",
-        "Phil Dunphy",
-        "Mitchell Pritchett",
-        "Jay Pritchett"
+        "Penélope Cruz",
+        "Sofia Vergara",
+        "Salma Hayek",
+        "Eva Longoria"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "mfy-020",
       "q": "What is the name of Jay and Gloria's young son?",
       "choices": [
-        "Haley Dunphy",
-        "Luke Dunphy",
-        "Manny Delgado",
-        "Mitchell Pritchett"
+        "Manny",
+        "Luke",
+        "Dylan",
+        "Joe"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "mfy-021",
       "q": "What is Phil Dunphy's job?",
       "choices": [
         "Lawyer",
-        "Real estate agent",
         "Doctor",
-        "Chef"
+        "Chef",
+        "Real estate agent"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "mfy-022",
       "q": "Who is Claire and Phil's eldest daughter?",
       "choices": [
-        "Manny",
         "Alex",
-        "Gloria",
-        "Haley"
+        "Haley",
+        "Lily",
+        "Claire"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "mfy-023",
-      "q": "Who is the smart middle daughter?",
+      "q": "What is the name of Jay and Gloria's French bulldog?",
       "choices": [
-        "Claire",
-        "Alex",
-        "Haley",
-        "Gloria"
+        "Stella",
+        "Bruno",
+        "Bella",
+        "Duke"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "mfy-024",
-      "q": "Who is the lovable clumsy son of Claire and Phil?",
+      "q": "What sport does Cameron coach?",
       "choices": [
-        "Manny",
-        "Luke",
-        "Phil",
-        "Jay"
+        "Basketball",
+        "Soccer",
+        "Football",
+        "Baseball"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "mfy-025",
-      "q": "What is Claire's role in the family?",
+      "q": "What family business does Claire come to run?",
       "choices": [
-        "Mom of the Dunphy kids",
-        "The mayor",
-        "A doctor",
-        "A singer"
+        "Phil's real estate firm",
+        "A family restaurant",
+        "Jay's closet business",
+        "A dance studio"
       ],
-      "correct": 0
+      "correct": 2
     }
   ]
 }

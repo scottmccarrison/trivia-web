@@ -15,7 +15,7 @@
     },
     {
       "id": "hgd-002",
-      "q": "Who volunteers to take her sister's place at the reaping?",
+      "q": "Who volunteers to take her sister Prim's place at the reaping?",
       "choices": [
         "Peeta Mellark",
         "Katniss Everdeen",
@@ -41,7 +41,7 @@
       "choices": [
         "The Quarter Quell",
         "The Reaping",
-        "The Training",
+        "The Victory Tour",
         "The Hunger Games"
       ],
       "correct": 3
@@ -64,7 +64,7 @@
         "The Arena",
         "The Capitol",
         "The Hob",
-        "District 1"
+        "The Victor's Village"
       ],
       "correct": 1
     },
@@ -85,7 +85,7 @@
       "choices": [
         "Portia",
         "Flavius",
-        "Venelia",
+        "Venia",
         "Cinna"
       ],
       "correct": 3
@@ -136,7 +136,7 @@
     },
     {
       "id": "hgd-013",
-      "q": "How many tributes enter each Hunger Games?",
+      "q": "How many tributes normally enter the Hunger Games?",
       "choices": [
         "24",
         "12",
@@ -235,7 +235,7 @@
     },
     {
       "id": "hgd-022",
-      "q": "Who is the president of Panem?",
+      "q": "Who is the tyrannical president of Panem during the original trilogy?",
       "choices": [
         "Alma Coin",
         "Coriolanus Snow",
@@ -400,23 +400,23 @@
     },
     {
       "id": "hgd-037",
-      "q": "What event sends the two tributes from each district to the Capitol?",
+      "q": "What event selects the one boy and one girl tribute from each district?",
       "choices": [
         "The reaping",
+        "The tribute parade",
         "The Victory Tour",
-        "The training center",
-        "The parade"
+        "The Quarter Quell"
       ],
       "correct": 0
     },
     {
       "id": "hgd-038",
-      "q": "What do Katniss and Peeta threaten so there is no single winner?",
+      "q": "What do Katniss and Peeta threaten to do rather than kill each other?",
       "choices": [
         "To burn the arena",
-        "They threaten to eat deadly nightlock berries together",
-        "To free the other tributes",
-        "To call in District 13"
+        "To eat deadly nightlock berries",
+        "To flood the arena",
+        "To destroy the Cornucopia"
       ],
       "correct": 1
     },
@@ -466,14 +466,14 @@
     },
     {
       "id": "hgd-043",
-      "q": "What are the Capitol's genetically engineered wolf-like creatures called?",
+      "q": "What are the wolf-like monsters released in the first Games' arena called?",
       "choices": [
-        "Muttations",
         "Tracker jackers",
+        "Muttations",
         "Jabberjays",
         "Peacekeepers"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "hgd-044",
@@ -521,7 +521,7 @@
     },
     {
       "id": "hgd-048",
-      "q": "Who directed the later Hunger Games films?",
+      "q": "Who directed Catching Fire and the Mockingjay films?",
       "choices": [
         "Gary Ross",
         "Peter Jackson",

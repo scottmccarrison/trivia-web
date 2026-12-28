@@ -4,7 +4,7 @@
   "questions": [
     {
       "id": "frz-001",
-      "q": "Who is the queen with ice powers?",
+      "q": "In Disney's \"Frozen\", which queen has ice powers?",
       "choices": [
         "Elsa",
         "Anna",
@@ -17,60 +17,60 @@
       "id": "frz-002",
       "q": "What is Elsa's younger sister's name?",
       "choices": [
-        "Elsa",
+        "Iduna",
         "Anna",
-        "Belle",
-        "Moana"
+        "Gerda",
+        "Bulda"
       ],
       "correct": 1
     },
     {
       "id": "frz-003",
-      "q": "What is the kingdom called?",
+      "q": "What is the name of the kingdom where Anna and Elsa grow up?",
       "choices": [
         "Atlantis",
         "Motunui",
-        "Arendelle",
-        "Corona"
+        "Corona",
+        "Arendelle"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "frz-004",
-      "q": "What is Anna's adventure goal early on?",
+      "q": "After Elsa flees the coronation, what does Anna set out to do?",
       "choices": [
-        "To win a race",
-        "To bake a cake",
-        "To find a car",
-        "To bring Elsa back / find Elsa"
+        "Rule Arendelle alone",
+        "Find the trolls' valley",
+        "Bring Elsa home",
+        "Travel to Corona"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "frz-005",
       "q": "What is Kristoff's job?",
       "choices": [
+        "Blacksmith",
         "Ice harvester",
-        "Baker",
-        "Doctor",
-        "Pilot"
+        "Fisherman",
+        "Ship's captain"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "frz-006",
       "q": "What is the name of Kristoff's reindeer?",
       "choices": [
-        "Olaf",
         "Sven",
+        "Olaf",
         "Hans",
         "Kai"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "frz-007",
-      "q": "Who is the happy snowman?",
+      "q": "What is the name of the happy snowman brought to life by Elsa's magic?",
       "choices": [
         "Sven",
         "Hans",
@@ -83,221 +83,221 @@
       "id": "frz-008",
       "q": "What power does Elsa have?",
       "choices": [
-        "Ice and snow magic",
         "Fire magic",
-        "Flying",
-        "Invisibility"
+        "Water magic",
+        "Wind magic",
+        "Ice and snow magic"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "frz-009",
+      "q": "What is the signature song Elsa sings in the first \"Frozen\" film?",
+      "choices": [
+        "Let It Go",
+        "Into the Unknown",
+        "For the First Time in Forever",
+        "Show Yourself"
       ],
       "correct": 0
     },
     {
-      "id": "frz-009",
-      "q": "What song is Elsa famous for singing?",
+      "id": "frz-010",
+      "q": "Who is the main villain in the first \"Frozen\" film?",
       "choices": [
-        "Just Keep Swimming",
-        "Let It Go",
-        "Hakuna Matata",
-        "How Far I'll Go"
+        "The Duke of Weselton",
+        "Hans",
+        "King Runeard",
+        "Marshmallow"
       ],
       "correct": 1
-    },
-    {
-      "id": "frz-010",
-      "q": "Who is the villain with a sneaky plan?",
-      "choices": [
-        "Kristoff",
-        "Olaf",
-        "Hans",
-        "Sven"
-      ],
-      "correct": 2
     },
     {
       "id": "frz-011",
       "q": "What is the name of the snow monster Elsa creates?",
       "choices": [
-        "Marshmallow",
         "Frosty",
         "Yeti",
-        "Glacier"
+        "Glacier",
+        "Marshmallow"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "frz-012",
       "q": "What is the name of the friendly shopkeeper who runs a trading post?",
       "choices": [
-        "Oaken",
         "Kai",
         "Gerda",
+        "Oaken",
         "Hans"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "frz-013",
-      "q": "What do the trolls help with?",
+      "q": "How do the trolls help young Anna after Elsa accidentally strikes her?",
       "choices": [
-        "Cooking",
-        "Farming",
-        "Magic / healing and advice",
-        "Building houses"
+        "They take her to the royal doctor",
+        "They heal her and change her memories",
+        "They teach her to use ice magic",
+        "They hide her in the mountains"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "frz-014",
-      "q": "What does Elsa build out of ice?",
+      "q": "What does Elsa build in the mountains during \"Let It Go\"?",
       "choices": [
-        "A sandcastle",
-        "A treehouse",
-        "A boat",
-        "A palace / ice structures"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "frz-015",
-      "q": "What season is dangerous in Arendelle's story?",
-      "choices": [
-        "A magical winter",
-        "Summer beach",
-        "Spring picnic",
-        "Fall festival"
+        "An ice palace",
+        "A frozen harbor",
+        "A snow fortress",
+        "An ice bridge"
       ],
       "correct": 0
     },
     {
-      "id": "frz-016",
-      "q": "Who does Anna think she can marry quickly at first?",
+      "id": "frz-015",
+      "q": "What does Elsa accidentally plunge Arendelle into on her coronation day?",
       "choices": [
-        "Kristoff",
-        "Hans",
-        "Olaf",
-        "Sven"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "frz-017",
-      "q": "What is Kristoff's relationship to Sven?",
-      "choices": [
-        "Enemy",
-        "Teacher",
-        "Best friend / reindeer companion",
-        "Boss"
+        "A violent storm",
+        "A heat wave",
+        "An eternal winter",
+        "A long drought"
       ],
       "correct": 2
     },
     {
-      "id": "frz-018",
-      "q": "What does Elsa try to protect people from at first?",
+      "id": "frz-016",
+      "q": "Who does Anna become engaged to on the night of the coronation?",
       "choices": [
-        "A dragon",
-        "A shark",
-        "A tornado",
-        "Her own powers"
+        "Kristoff",
+        "Olaf",
+        "The Duke of Weselton",
+        "Hans"
       ],
       "correct": 3
     },
     {
-      "id": "frz-019",
-      "q": "What is the name of the second film?",
+      "id": "frz-017",
+      "q": "What is the title of Kristoff's solo song in \"Frozen II\"?",
       "choices": [
-        "Frozen Forever",
-        "Frozen II",
-        "Ice Cold",
-        "Snow Day"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "frz-020",
-      "q": "What is the name of the song young Anna sings to ask Elsa to build a snowman?",
-      "choices": [
-        "Do You Want to Build a Snowman?",
-        "Let It Go",
-        "For the First Time in Forever",
+        "Lost in the Woods",
+        "Fixer Upper",
+        "In Summer",
         "Love Is an Open Door"
       ],
       "correct": 0
     },
     {
-      "id": "frz-021",
-      "q": "Who provides the voice of Elsa in Frozen?",
+      "id": "frz-018",
+      "q": "Why does Elsa shut Anna out as the two sisters grow up?",
       "choices": [
-        "Idina Menzel",
-        "Kristen Bell",
-        "Josh Gad",
-        "Jonathan Groff"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "frz-022",
-      "q": "What is the name of the enchanted forest in Frozen II?",
-      "choices": [
-        "The Dark Woods",
-        "The Enchanted Forest",
-        "The Whispering Woods",
-        "The Northwood"
+        "To prepare to rule alone",
+        "To hide and control her powers",
+        "To train with the trolls",
+        "To guard the enchanted forest"
       ],
       "correct": 1
     },
     {
-      "id": "frz-023",
-      "q": "What spirit does Elsa meet that is a horse?",
+      "id": "frz-019",
+      "q": "What was the 2019 sequel to \"Frozen\" titled?",
       "choices": [
-        "A unicorn",
-        "A dragon",
-        "The Nokk (water spirit)",
-        "A pegasus"
+        "Frozen Forever",
+        "The Snow Queen",
+        "Frozen: Winter Magic",
+        "Frozen II"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "frz-020",
+      "q": "What is the title of the song young Anna sings outside Elsa's door?",
+      "choices": [
+        "For the First Time in Forever",
+        "Love Is an Open Door",
+        "Do You Want to Build a Snowman?",
+        "Some Things Never Change"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "frz-021",
+      "q": "Who provides the voice of Elsa in Frozen?",
+      "choices": [
+        "Kristen Bell",
+        "Idina Menzel",
+        "Josh Gad",
+        "Jonathan Groff"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "frz-022",
+      "q": "In \"Frozen II\", which forest is hidden behind a wall of magical mist?",
+      "choices": [
+        "The Enchanted Forest",
+        "The Black Forest",
+        "The Whispering Woods",
+        "The Forbidden Forest"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "frz-023",
+      "q": "In \"Frozen II\", who or what is the Nokk?",
+      "choices": [
+        "An earth giant made of stone",
+        "A wind spirit that guides Elsa",
+        "A water spirit in the form of a horse",
+        "A fire lizard from the forest"
       ],
       "correct": 2
     },
     {
       "id": "frz-024",
-      "q": "What is the name of the kingdom's neighboring group in Frozen II?",
+      "q": "In \"Frozen II\", what is the name of the people living in the enchanted forest?",
       "choices": [
         "The Arendellians",
         "The Atlanteans",
-        "The Olympus",
+        "The Southern Isles",
         "The Northuldra"
       ],
       "correct": 3
     },
     {
       "id": "frz-025",
-      "q": "What lullaby does Anna and Elsa's mom sing?",
+      "q": "What is the title of the lullaby their mother sings to young Anna and Elsa?",
       "choices": [
         "All Is Found",
-        "Let It Go",
-        "Into the Unknown",
-        "Do You Want to Build a Snowman"
+        "Show Yourself",
+        "The Next Right Thing",
+        "Some Things Never Change"
       ],
       "correct": 0
     },
     {
       "id": "frz-026",
-      "q": "What is the name of the song where Elsa hears a mysterious voice calling her?",
+      "q": "What song does Elsa sing when she answers the mysterious voice calling her in \"Frozen II\"?",
       "choices": [
+        "Show Yourself",
         "Into the Unknown",
         "Let It Go",
-        "All Is Found",
-        "Show Yourself"
+        "The Next Right Thing"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "frz-027",
-      "q": "What is Kristoff trying to do in Frozen II?",
+      "q": "What is Kristoff hoping to do throughout \"Frozen II\"?",
       "choices": [
-        "Quit",
-        "Hide",
-        "Propose to Anna",
-        "Sleep"
+        "Become king of Arendelle",
+        "Join the Northuldra",
+        "Sell his sleigh",
+        "Propose to Anna"
       ],
-      "correct": 2
+      "correct": 3
     }
   ]
 }

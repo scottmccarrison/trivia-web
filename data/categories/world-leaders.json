@@ -4,21 +4,21 @@
   "questions": [
     {
       "id": "wld-001",
-      "q": "Who was the first Prime Minister of India after independence?",
+      "q": "Who became the first Prime Minister of India in 1947?",
       "choices": [
         "Indira Gandhi",
         "Jawaharlal Nehru",
         "Mahatma Gandhi",
         "Sardar Patel"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "wld-002",
-      "q": "Who led India's nonviolent independence movement?",
+      "q": "Who led India's nonviolent campaign for independence from British rule?",
       "choices": [
-        "Mahatma Gandhi",
         "Jawaharlal Nehru",
+        "Mahatma Gandhi",
         "B. R. Ambedkar",
         "Subhas Chandra Bose"
       ],
@@ -26,18 +26,18 @@
     },
     {
       "id": "wld-003",
-      "q": "Who was the first black president of South Africa?",
+      "q": "Which apartheid-era president of South Africa shared the 1993 Nobel Peace Prize with Nelson Mandela?",
       "choices": [
-        "Desmond Tutu",
-        "Nelson Mandela",
+        "P. W. Botha",
         "F. W. de Klerk",
-        "Thabo Mbeki"
+        "Thabo Mbeki",
+        "Desmond Tutu"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "wld-004",
-      "q": "Who was the British Prime Minister during most of World War II?",
+      "q": "Who was the British Prime Minister for most of the Second World War?",
       "choices": [
         "Clement Attlee",
         "Anthony Eden",
@@ -48,40 +48,40 @@
     },
     {
       "id": "wld-005",
-      "q": "Who led the Soviet Union during the Cuban Missile Crisis?",
+      "q": "Who led the Soviet Union during the Cuban Missile Crisis of 1962?",
       "choices": [
         "Joseph Stalin",
         "Nikita Khrushchev",
         "Mikhail Gorbachev",
         "Leonid Brezhnev"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "wld-006",
-      "q": "Who was the leader of the Cuban Revolution in 1959?",
+      "q": "Who led the July 26 Movement that took power in Cuba in 1959?",
       "choices": [
         "Fidel Castro",
-        "Raul Castro",
-        "Fulgencio Batista",
-        "Che Guevara"
+        "Raúl Castro",
+        "Che Guevara",
+        "Fulgencio Batista"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wld-007",
+      "q": "Who was the first woman to serve as Prime Minister of the United Kingdom?",
+      "choices": [
+        "Theresa May",
+        "Margaret Thatcher",
+        "Angela Merkel",
+        "Barbara Castle"
       ],
       "correct": 1
     },
     {
-      "id": "wld-007",
-      "q": "Who was the first woman Prime Minister of the United Kingdom?",
-      "choices": [
-        "Angela Merkel",
-        "Queen Victoria",
-        "Margaret Thatcher",
-        "Theresa May"
-      ],
-      "correct": 2
-    },
-    {
       "id": "wld-008",
-      "q": "Who was the French emperor defeated at Waterloo?",
+      "q": "Which French emperor was defeated at the Battle of Waterloo in 1815?",
       "choices": [
         "Louis XIV",
         "Napoleon III",
@@ -92,23 +92,23 @@
     },
     {
       "id": "wld-009",
-      "q": "Who was the civil rights leader known for \"I Have a Dream\"?",
+      "q": "Who delivered the \"I Have a Dream\" speech at the 1963 March on Washington?",
       "choices": [
-        "Martin Luther King Jr.",
-        "Rosa Parks",
+        "Martin Luther King",
+        "A. Philip Randolph",
         "John Lewis",
-        "Malcolm X"
+        "Medgar Evers"
       ],
       "correct": 0
     },
     {
       "id": "wld-010",
-      "q": "Who was the first Chancellor of a unified Germany in 1871?",
+      "q": "Who served as the first Chancellor of the German Empire from 1871?",
       "choices": [
-        "Konrad Adenauer",
         "Wilhelm I",
         "Otto von Bismarck",
-        "Adolf Hitler"
+        "Konrad Adenauer",
+        "Helmuth von Moltke"
       ],
       "correct": 1
     },
@@ -125,7 +125,7 @@
     },
     {
       "id": "wld-012",
-      "q": "Who led China's Communist Party to power in 1949?",
+      "q": "Who led the Chinese Communist Party to power in 1949?",
       "choices": [
         "Chiang Kai-shek",
         "Deng Xiaoping",
@@ -136,7 +136,7 @@
     },
     {
       "id": "wld-013",
-      "q": "Who was the first President of the Russian Federation after the USSR?",
+      "q": "Who was the first President of the Russian Federation, elected in 1991?",
       "choices": [
         "Boris Yeltsin",
         "Mikhail Gorbachev",
@@ -154,126 +154,126 @@
         "Madeleine Albright",
         "Condoleezza Rice"
       ],
-      "correct": 1
-    },
-    {
-      "id": "wld-015",
-      "q": "Who was the first president of the United States?",
-      "choices": [
-        "John Adams",
-        "Thomas Jefferson",
-        "George Washington",
-        "Abraham Lincoln"
-      ],
       "correct": 2
     },
     {
-      "id": "wld-016",
-      "q": "Who was the British prime minister during much of WWII?",
+      "id": "wld-015",
+      "q": "Who led Ghana to independence in 1957 and became its first president?",
       "choices": [
-        "Neville Chamberlain",
-        "Margaret Thatcher",
-        "Tony Blair",
-        "Winston Churchill"
+        "Jomo Kenyatta",
+        "Julius Nyerere",
+        "Léopold Senghor",
+        "Kwame Nkrumah"
       ],
       "correct": 3
     },
     {
-      "id": "wld-017",
-      "q": "Who was the leader of the Soviet Union during much of the Cold War?",
+      "id": "wld-016",
+      "q": "Which Labour leader defeated Winston Churchill in the 1945 British general election?",
       "choices": [
-        "Joseph Stalin (then later leaders)",
-        "Winston Churchill",
-        "Charles de Gaulle",
-        "Mao only"
+        "Ernest Bevin",
+        "Clement Attlee",
+        "Herbert Morrison",
+        "Hugh Dalton"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wld-017",
+      "q": "Who led the Soviet Union from 1964 until his death in 1982?",
+      "choices": [
+        "Leonid Brezhnev",
+        "Yuri Andropov",
+        "Alexei Kosygin",
+        "Nikita Khrushchev"
       ],
       "correct": 0
     },
     {
       "id": "wld-018",
-      "q": "Who was the first president of South Africa elected in a fully democratic election?",
+      "q": "Who became South Africa's first president elected in a fully democratic national vote in 1994?",
       "choices": [
-        "F.W. de Klerk",
+        "F. W. de Klerk",
         "Cyril Ramaphosa",
         "Nelson Mandela",
         "Desmond Tutu"
       ],
-      "correct": 1
-    },
-    {
-      "id": "wld-019",
-      "q": "Who was the French leader during the French Revolution era (later emperor)?",
-      "choices": [
-        "Robespierre",
-        "Louis XVI",
-        "Napoleon Bonaparte",
-        "Charles de Gaulle"
-      ],
       "correct": 2
     },
     {
-      "id": "wld-020",
-      "q": "Who is the head of state of the United Kingdom (as of recent years)?",
+      "id": "wld-019",
+      "q": "Which French king was executed during the Revolution in 1793?",
       "choices": [
-        "The president",
-        "The prime minister only",
-        "The speaker",
-        "The monarch (King Charles III as of 2022)"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "wld-021",
-      "q": "Who was the first woman prime minister of the UK?",
-      "choices": [
-        "Margaret Thatcher",
-        "Queen Victoria",
-        "Theresa May",
-        "Angela Merkel"
+        "Louis XVI",
+        "Louis XIV",
+        "Charles X",
+        "Napoleon III"
       ],
       "correct": 0
     },
     {
+      "id": "wld-020",
+      "q": "Which British monarch reigned from 1952 until 2022?",
+      "choices": [
+        "Queen Elizabeth II",
+        "King George VI",
+        "Queen Victoria",
+        "King Edward VII"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wld-021",
+      "q": "Which British prime minister took the United Kingdom into the European Economic Community in 1973?",
+      "choices": [
+        "Harold Wilson",
+        "Edward Heath",
+        "James Callaghan",
+        "Alec Douglas-Home"
+      ],
+      "correct": 1
+    },
+    {
       "id": "wld-022",
-      "q": "Who was the first emperor of Rome?",
+      "q": "Who was the first emperor of Rome, ruling from 27 BC?",
       "choices": [
         "Julius Caesar",
         "Nero",
         "Constantine",
         "Augustus"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "wld-023",
-      "q": "Who was the first president of modern Turkey?",
+      "q": "Who was the first President of the Republic of Turkey, founded in 1923?",
       "choices": [
-        "Attila",
-        "Suleiman",
-        "Mustafa Kemal Atat\u00fcrk",
-        "Sultan Mehmet"
+        "İsmet İnönü",
+        "Suleiman the Magnificent",
+        "Mustafa Kemal Atatürk",
+        "Abdülhamid II"
       ],
       "correct": 2
     },
     {
       "id": "wld-024",
-      "q": "Who was the first female chancellor of Germany?",
+      "q": "Who became Germany's first female Chancellor in 2005?",
       "choices": [
         "Indira Gandhi",
         "Angela Merkel",
         "Golda Meir",
         "Margaret Thatcher"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "wld-025",
-      "q": "Who was the first prime minister of India?",
+      "q": "Who was the first President of India?",
       "choices": [
+        "Rajendra Prasad",
+        "Sardar Patel",
         "Jawaharlal Nehru",
-        "Mahatma Gandhi",
-        "Indira Gandhi",
-        "Rajiv Gandhi"
+        "B. R. Ambedkar"
       ],
       "correct": 0
     }

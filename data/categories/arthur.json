@@ -3,279 +3,279 @@
   "name": "Arthur",
   "questions": [
     {
-      "id": "art-001",
+      "id": "arth-001",
       "q": "What kind of animal is Arthur Read?",
       "choices": [
         "An aardvark",
         "A bear",
         "A rabbit",
-        "A cat"
+        "A mouse"
       ],
       "correct": 0
     },
     {
-      "id": "art-002",
-      "q": "What is Arthur's little sister's name?",
+      "id": "arth-002",
+      "q": "What is the name of Arthur's younger sister?",
       "choices": [
-        "Muffy",
-        "Francine",
-        "D.W. (Dora Winifred)",
-        "Buster"
+        "Muffy Crosswire",
+        "Francine Frensky",
+        "D.W. Read",
+        "Sue Ellen Armstrong"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
-      "id": "art-003",
-      "q": "Who is Arthur's best friend / bunny?",
+      "id": "arth-003",
+      "q": "Who is Arthur's best friend, a rabbit?",
       "choices": [
         "The Brain",
-        "Binky",
+        "Binky Barnes",
         "Buster Baxter",
-        "George"
+        "George Lundgren"
       ],
       "correct": 2
     },
     {
-      "id": "art-004",
-      "q": "What is Arthur's dog's name?",
+      "id": "arth-004",
+      "q": "What is the name of the Read family's dog?",
       "choices": [
-        "Sue Ellen",
         "Nemo",
+        "Pal",
         "Kazoo",
-        "Pal"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "art-005",
-      "q": "Where does Arthur live?",
-      "choices": [
-        "Elwood City",
-        "Springfield",
-        "Pawnee",
-        "Bedrock"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "art-006",
-      "q": "What does Arthur love to do?",
-      "choices": [
-        "Surgery",
-        "Farming",
-        "Read books / learn and have adventures",
-        "Flying"
+        "Katy"
       ],
       "correct": 1
     },
     {
-      "id": "art-007",
-      "q": "Who is the tough but soft friend?",
+      "id": "arth-005",
+      "q": "In which fictional city does Arthur live?",
       "choices": [
-        "Muffy",
-        "Buster",
-        "Binky Barnes",
-        "Francine"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "art-008",
-      "q": "Who is the smart friend / Brain?",
-      "choices": [
-        "Arthur",
-        "D.W.",
-        "Pal",
-        "Alan Powers (The Brain)"
+        "Springfield",
+        "Maplewood",
+        "Brookvale",
+        "Elwood City"
       ],
       "correct": 3
     },
     {
-      "id": "art-009",
-      "q": "Who is Arthur's teacher?",
+      "id": "arth-006",
+      "q": "What is the name of Arthur's favorite comic book superhero?",
+      "choices": [
+        "Captain Elwood",
+        "Bionic Bunny",
+        "Super Squirrel",
+        "The Amazing Aardvark"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "arth-007",
+      "q": "Which of Arthur's classmates begins the series as the school bully?",
+      "choices": [
+        "Binky Barnes",
+        "Muffy Crosswire",
+        "Buster Baxter",
+        "The Brain"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "arth-008",
+      "q": "What is the real name of the classmate nicknamed The Brain?",
+      "choices": [
+        "George Lundgren",
+        "Binky Barnes",
+        "Ricky Read",
+        "Alan Powers"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "arth-009",
+      "q": "Who is Arthur's third-grade teacher at Lakewood Elementary?",
       "choices": [
         "Mr. Ratburn",
-        "Mr. Garrison",
-        "Miss Frizzle",
-        "Mrs. Puff"
+        "Mr. Haney",
+        "Mr. Morris",
+        "Mr. Marco"
       ],
       "correct": 0
     },
     {
-      "id": "art-010",
-      "q": "What is D.W. known for?",
+      "id": "arth-010",
+      "q": "What is the name of D.W.'s imaginary friend?",
       "choices": [
-        "Being a coach",
-        "Being a chef",
-        "Being a little sister with big opinions",
-        "Being a pilot"
+        "Maxine",
+        "Nadine",
+        "Kate",
+        "Prunella"
       ],
       "correct": 1
     },
     {
-      "id": "art-011",
-      "q": "Who is Muffy?",
+      "id": "arth-011",
+      "q": "What does Muffy's father Ed Crosswire own in Elwood City?",
       "choices": [
-        "A boat",
-        "A coach",
-        "A fancy friend",
-        "A plant"
+        "The local newspaper",
+        "A television station",
+        "A car dealership",
+        "The town hospital"
       ],
       "correct": 2
     },
     {
-      "id": "art-012",
-      "q": "What is the show's style?",
+      "id": "arth-012",
+      "q": "Arthur is based on a picture book series by which author and illustrator?",
       "choices": [
-        "Live cop show",
-        "Horror",
-        "Cooking",
-        "Animated kids series based on books"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "art-013",
-      "q": "What is one classic Arthur story idea?",
-      "choices": [
-        "A heist",
-        "A war",
-        "A race",
-        "A small kid problem solved with heart"
+        "Marc Brown",
+        "Dav Pilkey",
+        "Mo Willems",
+        "Chris Van Allsburg"
       ],
       "correct": 0
     },
     {
-      "id": "art-014",
+      "id": "arth-013",
+      "q": "Who performs Arthur's theme song \"Believe in Yourself\"?",
+      "choices": [
+        "Lauryn Hill",
+        "Wyclef Jean",
+        "Ziggy Marley",
+        "Sean Paul"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "arth-014",
       "q": "What is Arthur's last name?",
       "choices": [
         "Ratburn",
         "Barnes",
-        "Reed",
+        "Crosswire",
         "Read"
       ],
+      "correct": 3
+    },
+    {
+      "id": "arth-015",
+      "q": "What was the very first Arthur picture book, published in 1976?",
+      "choices": [
+        "Arthur's Eyes",
+        "Arthur's Nose",
+        "Arthur's Pet Business",
+        "Arthur's TV Trouble"
+      ],
       "correct": 1
     },
     {
-      "id": "art-015",
-      "q": "What is Pal?",
+      "id": "arth-016",
+      "q": "What grade does Arthur stay in throughout the series?",
       "choices": [
-        "Arthur's dog",
-        "Arthur's teacher",
-        "Arthur's coach",
-        "Arthur's boat"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "art-016",
-      "q": "What animal is Arthur Read?",
-      "choices": [
-        "A cat",
-        "An aardvark",
-        "A rabbit",
-        "A bear"
+        "First grade",
+        "Second grade",
+        "Fourth grade",
+        "Third grade"
       ],
       "correct": 3
     },
     {
-      "id": "art-017",
-      "q": "Who is Arthur's best friend?",
+      "id": "arth-017",
+      "q": "What is Mr. Ratburn's first name?",
       "choices": [
-        "Muffy Crosswire",
-        "Francine Frensky",
-        "The Brain",
-        "Buster Baxter"
+        "Herbert",
+        "Nigel",
+        "Francis",
+        "David"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
-      "id": "art-018",
+      "id": "arth-018",
       "q": "What is the name of Arthur's school?",
       "choices": [
-        "Third Grade Academy",
-        "Read Elementary",
+        "Lakewood Elementary",
         "Elwood City High",
-        "Lakewood Elementary"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "art-019",
-      "q": "What city is Arthur set in?",
-      "choices": [
-        "Elwood City",
-        "Springfield",
-        "Brookvale",
-        "Maplewood"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "art-020",
-      "q": "What does Arthur wear often?",
-      "choices": [
-        "A green vest",
-        "Glasses and a yellow sweater",
-        "A red hat",
-        "A blue cape"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "art-021",
-      "q": "Who is the smart classmate nicknamed The Brain?",
-      "choices": [
-        "Binky Barnes",
-        "Buster Baxter",
-        "George Lundgren",
-        "Alan Powers"
+        "Read Elementary",
+        "Glenbrook Elementary"
       ],
       "correct": 0
     },
     {
-      "id": "art-022",
-      "q": "Who is the tough kid who is secretly soft?",
+      "id": "arth-019",
+      "q": "Who is the absentminded principal of Lakewood Elementary?",
       "choices": [
-        "Francine",
-        "Muffy",
-        "Buster Baxter",
-        "Binky Barnes"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "art-023",
-      "q": "Who is the fashion-loving friend?",
-      "choices": [
-        "Muffy Crosswire",
-        "Francine Frensky",
-        "D.W.",
-        "Sue Ellen"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "art-024",
-      "q": "Who is Arthur's dog?",
-      "choices": [
-        "Buster",
-        "Pal",
-        "Katy",
-        "Snowy"
+        "Mr. Ratburn",
+        "Ed Crosswire",
+        "Mr. Morris",
+        "Principal Haney"
       ],
       "correct": 3
     },
     {
-      "id": "art-025",
-      "q": "What is D.W.'s full name?",
+      "id": "arth-020",
+      "q": "What eyewear does Arthur Read wear in the series?",
       "choices": [
-        "Dora Winifred Read",
+        "Round brown glasses",
+        "Rectangular sunglasses",
+        "A black eye patch",
+        "No glasses at all"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "arth-021",
+      "q": "In a 2019 episode of Arthur, whom did Mr. Ratburn marry?",
+      "choices": [
+        "Patrick",
+        "Mr. Haney",
+        "Ed Crosswire",
+        "David Read"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "arth-022",
+      "q": "What is the name of the spinoff series in which Buster travels with his father?",
+      "choices": [
+        "Arthur's Missing Pal",
+        "Buster's Big Trip",
+        "Postcards from Buster",
+        "The Elwood City Gazette"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "arth-023",
+      "q": "Which of Arthur's friends comes from the wealthiest family in Elwood City?",
+      "choices": [
+        "Francine Frensky",
+        "Muffy Crosswire",
+        "Sue Ellen Armstrong",
+        "Buster Baxter"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "arth-024",
+      "q": "What is the name of Arthur's paternal grandmother?",
+      "choices": [
+        "Thora Read",
+        "Jane Read",
+        "Bitzi Baxter",
+        "Loretta Read"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "arth-025",
+      "q": "What do the initials in D.W. stand for?",
+      "choices": [
         "Daisy Wilhelmina",
         "Dorothy Anne",
-        "Dana Wilma"
+        "Dora Winifred",
+        "Dana Wendy"
       ],
-      "correct": 0
+      "correct": 2
     }
   ]
 }

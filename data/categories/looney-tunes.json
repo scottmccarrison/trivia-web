@@ -4,276 +4,276 @@
   "questions": [
     {
       "id": "ltn-001",
-      "q": "What kind of comedy is Looney Tunes?",
+      "q": "Which studio made the classic Looney Tunes theatrical cartoons?",
       "choices": [
-        "Classic cartoon slapstick",
-        "Horror",
-        "War",
-        "Cooking"
+        "Warner Bros.",
+        "Walt Disney",
+        "MGM",
+        "Fleischer Studios"
       ],
       "correct": 0
     },
     {
       "id": "ltn-002",
-      "q": "Who is the famous rabbit trickster?",
+      "q": "What vegetable is Bugs Bunny famous for munching?",
       "choices": [
-        "Daffy Duck",
-        "Tweety",
-        "Sylvester",
-        "Bugs Bunny"
+        "A celery stick",
+        "A carrot",
+        "A radish",
+        "An apple"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "ltn-003",
-      "q": "What is Bugs Bunny's famous line?",
+      "q": "Which actor munches a carrot in a 1934 comedy scene that inspired Bugs Bunny's habit?",
       "choices": [
-        "Bazinga",
-        "Ew, David",
-        "What's up, Doc?",
-        "How you doin'"
+        "Humphrey Bogart",
+        "Cary Grant",
+        "Clark Gable",
+        "James Cagney"
       ],
       "correct": 2
     },
     {
       "id": "ltn-004",
-      "q": "Who is the greedy / angry duck?",
+      "q": "In which 1940 short did Bugs Bunny make his official debut?",
       "choices": [
-        "Taz",
-        "Daffy Duck",
-        "Bugs",
-        "Porky"
+        "Hare Trigger",
+        "Rabbit of Seville",
+        "What's Opera, Doc?",
+        "A Wild Hare"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "ltn-005",
-      "q": "Who is the lisping pig?",
+      "q": "What is Bugs Bunny's famous greeting?",
       "choices": [
-        "Porky Pig",
-        "Bugs",
-        "Foghorn",
-        "Yosemite Sam"
+        "Eh, what's up, Doc?",
+        "Th-th-that's all, folks!",
+        "Sufferin' succotash!",
+        "You're despicable!"
       ],
       "correct": 0
     },
     {
       "id": "ltn-006",
-      "q": "Who is the cat always after the bird?",
+      "q": "In which 1937 short did Daffy Duck first appear?",
       "choices": [
-        "Tweety",
-        "Taz",
-        "Wile E.",
-        "Sylvester"
+        "Duck Amuck",
+        "Porky's Duck Hunt",
+        "Rabbit Fire",
+        "Duck Dodgers in the 24½th Century"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "ltn-007",
-      "q": "Who is the little yellow bird?",
+      "q": "Which character says 'Th-th-th-that's all, folks!' at the end of the cartoons?",
       "choices": [
-        "Daffy",
-        "Bugs",
-        "Tweety",
-        "Road Runner"
+        "Daffy Duck",
+        "Bugs Bunny",
+        "Porky Pig",
+        "Tweety"
       ],
       "correct": 2
     },
     {
       "id": "ltn-008",
-      "q": "Who is the slow-speaking rooster?",
+      "q": "In which 1935 short did Porky Pig first appear?",
       "choices": [
-        "Daffy",
-        "Foghorn Leghorn",
-        "Yosemite Sam",
-        "Bugs"
+        "Porky in Wackyland",
+        "The Scarlet Pumpernickel",
+        "Kitty Kornered",
+        "I Haven't Got a Hat"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "ltn-009",
-      "q": "Who is the coyote always chasing the bird?",
+      "q": "What is the name of the mail-order company whose products always fail Wile E. Coyote?",
       "choices": [
-        "Wile E. Coyote",
-        "Sylvester",
-        "Taz",
-        "Elmer Fudd"
+        "ACME",
+        "Ajax",
+        "Zenith",
+        "Globex"
       ],
       "correct": 0
     },
     {
       "id": "ltn-010",
-      "q": "What is the Road Runner's sound?",
+      "q": "Which animation director created Wile E. Coyote and the Road Runner?",
       "choices": [
-        "Meep meep!",
-        "Quack!",
-        "Roar!",
-        "Beep beep!"
+        "Tex Avery",
+        "Chuck Jones",
+        "Friz Freleng",
+        "Bob Clampett"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "ltn-011",
-      "q": "Who is the hunter with the speech pattern?",
+      "q": "What is Foghorn Leghorn's catchphrase?",
       "choices": [
-        "Bugs",
-        "Marvin",
-        "Elmer Fudd",
-        "Yosemite Sam"
+        "Sufferin' succotash!",
+        "That's all, folks!",
+        "I say, I say, son!",
+        "Be vewy vewy quiet"
       ],
       "correct": 2
     },
     {
       "id": "ltn-012",
-      "q": "Who is the little devil who spins?",
+      "q": "Which hunter is famous for the line 'Be vewy vewy quiet, I'm hunting wabbits'?",
       "choices": [
-        "Sylvester",
-        "The Tasmanian Devil (Taz)",
-        "Bugs",
-        "Daffy"
+        "Yosemite Sam",
+        "Marvin the Martian",
+        "Elmer Fudd",
+        "Wile E. Coyote"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "ltn-013",
-      "q": "Who is Marvin the Martian?",
+      "q": "What is the name of Tweety's owner?",
       "choices": [
-        "A space alien with a helmet",
-        "A cowboy",
-        "A chef",
-        "A coach"
+        "Granny",
+        "Witch Hazel",
+        "Petunia Pig",
+        "Miss Prissy"
       ],
       "correct": 0
     },
     {
       "id": "ltn-014",
-      "q": "What is Bugs often doing?",
+      "q": "What does Tweety exclaim when he sees a cat?",
       "choices": [
-        "Sleeping",
-        "Farming",
-        "Cooking",
-        "Outsmarting hunters and rivals"
+        "Sufferin' succotash!",
+        "I tawt I taw a puddy tat!",
+        "You're despicable!",
+        "Ain't I a stinker?"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "ltn-015",
-      "q": "What is one classic gadget joke?",
+      "q": "Which cat spends his time trying to catch Tweety?",
       "choices": [
-        "Cars",
-        "Cakes",
-        "ACME products backfire",
-        "Phones"
+        "Tom",
+        "Claude Cat",
+        "Sylvester",
+        "Hector the Bulldog"
       ],
       "correct": 2
     },
     {
       "id": "ltn-016",
-      "q": "Who says Th-th-th-that's all folks?",
+      "q": "What kind of animal is the spinning character Taz?",
       "choices": [
-        "Taz",
-        "Porky Pig",
-        "Bugs",
-        "Daffy"
+        "A wolverine",
+        "A Tasmanian tiger",
+        "A wild dog",
+        "A Tasmanian devil"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "ltn-017",
-      "q": "What kind of shorts are they?",
+      "q": "Why does Marvin the Martian want to destroy the Earth?",
       "choices": [
-        "Animated comedy shorts",
-        "Documentary",
-        "News",
-        "Cooking"
+        "It blocks his view of Venus",
+        "It is in the way of his highway",
+        "Its atmosphere is too noisy",
+        "It stole his planet's moon"
       ],
       "correct": 0
     },
     {
       "id": "ltn-018",
-      "q": "What is Bugs Bunny's catchphrase?",
+      "q": "Which short-tempered cowboy character has a huge red moustache?",
       "choices": [
-        "Eh, what's cooking?",
-        "That's all folks!",
-        "Howdy, Doc!",
-        "What's up, Doc?"
+        "Foghorn Leghorn",
+        "Yosemite Sam",
+        "Pepé Le Pew",
+        "Elmer Fudd"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "ltn-019",
-      "q": "What does Daffy Duck often say?",
+      "q": "What kind of animal is Pepé Le Pew?",
       "choices": [
-        "Th-th-th-that's all folks!",
-        "I'tawt I taw a puddy tat!",
-        "You're despicable!",
-        "What's up, Doc?"
+        "A fox",
+        "A poodle",
+        "A skunk",
+        "A cat"
       ],
       "correct": 2
     },
     {
       "id": "ltn-020",
-      "q": "Who is the hunter who chases Bugs?",
+      "q": "Which character is billed as 'the fastest mouse in all Mexico'?",
       "choices": [
-        "Taz",
-        "Elmer Fudd",
-        "Yosemite Sam",
-        "Marvin"
+        "Speedy Gonzales",
+        "Slowpoke Rodriguez",
+        "Marvin the Martian",
+        "Sniffles"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "ltn-021",
-      "q": "What is Taz's full nickname?",
+      "q": "Which 1957 Bugs Bunny cartoon parodies Wagner's operas and features 'Kill the wabbit'?",
       "choices": [
-        "The Tasmanian Devil",
-        "The Tornado",
-        "The Whirlwind",
-        "The Devil Dog"
+        "What's Opera, Doc?",
+        "Rabbit of Seville",
+        "Long-Haired Hare",
+        "High Note"
       ],
       "correct": 0
     },
     {
       "id": "ltn-022",
-      "q": "Who is the stuttering pig?",
+      "q": "What is the classic Looney Tunes theme music called?",
       "choices": [
-        "Petunia Pig",
-        "Pepé Le Pew",
-        "Foghorn",
-        "Porky Pig"
+        "Merrily We Roll Along",
+        "The Merry-Go-Round Broke Down",
+        "The Barber of Seville Overture",
+        "Powerhouse"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "ltn-023",
-      "q": "What does Porky Pig say at the end?",
+      "q": "Which voice actor originated Bugs Bunny, Daffy Duck and Porky Pig?",
       "choices": [
-        "You're dethpicable!",
-        "Sufferin' succotash!",
-        "Th-th-th-that's all, folks!",
-        "What's up, Doc?"
+        "June Foray",
+        "Daws Butler",
+        "Mel Blanc",
+        "Paul Frees"
       ],
       "correct": 2
     },
     {
       "id": "ltn-024",
-      "q": "Who is the singing skunk?",
+      "q": "Which basketball star appeared with Bugs Bunny in the 1996 film Space Jam?",
       "choices": [
-        "Foghorn",
-        "Pepé Le Pew",
-        "Sylvester",
-        "Tweety"
+        "LeBron James",
+        "Kobe Bryant",
+        "Shaquille O'Neal",
+        "Michael Jordan"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "ltn-025",
-      "q": "What is Sylvester's catchphrase?",
+      "q": "Which 1953 cartoon shows Daffy Duck arguing with an unseen animator?",
       "choices": [
-        "Sufferin' succotash!",
-        "What's up, Doc?",
-        "Th-th-th-that's all!",
-        "You're despicable!"
+        "Duck Amuck",
+        "Rabbit Fire",
+        "One Froggy Evening",
+        "Duck! Rabbit, Duck!"
       ],
       "correct": 0
     }

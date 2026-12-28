@@ -6,23 +6,23 @@
       "id": "med-001",
       "q": "Who discovered penicillin in 1928?",
       "choices": [
-        "Alexander Fleming",
         "Joseph Lister",
         "Robert Koch",
+        "Alexander Fleming",
         "Louis Pasteur"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "med-002",
       "q": "What imaging technique uses X-rays to create cross-sectional body images?",
       "choices": [
-        "Ultrasound",
         "CT scan",
-        "MRI only",
+        "Ultrasound",
+        "MRI",
         "PET scan"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "med-003",
@@ -30,19 +30,19 @@
       "choices": [
         "MMR",
         "Smallpox",
-        "Polio",
-        "Influenza"
+        "Influenza",
+        "Polio"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "med-004",
-      "q": "What organ is replaced in a kidney transplant?",
+      "q": "What is the medical term for high blood pressure?",
       "choices": [
-        "Heart",
-        "Kidney",
-        "Liver",
-        "Lung"
+        "Hypotension",
+        "Hypertension",
+        "Anemia",
+        "Arrhythmia"
       ],
       "correct": 1
     },
@@ -62,81 +62,81 @@
       "q": "What condition is characterized by high blood sugar?",
       "choices": [
         "Anemia",
-        "Hypotension",
-        "Influenza",
-        "Diabetes (high blood sugar)"
+        "Hypoglycemia",
+        "Diabetes",
+        "Asthma"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "med-007",
       "q": "What medical specialty focuses on the heart?",
       "choices": [
         "Dermatology",
-        "Oncology",
         "Cardiology",
+        "Oncology",
         "Neurology"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "med-008",
       "q": "What infection-fighting proteins does the immune system produce?",
       "choices": [
         "Enzymes",
-        "Antibodies",
         "Antigens",
-        "Hormones"
+        "Hormones",
+        "Antibodies"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "med-009",
-      "q": "What 1953 discovery revealed DNA's structure?",
+      "q": "What shape did Watson and Crick reveal DNA to have in 1953?",
       "choices": [
-        "Double helix",
-        "RNA chain",
-        "Single helix",
-        "Triple helix"
+        "A single ribbon",
+        "A triple helix",
+        "A flat ladder",
+        "A double helix"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "med-010",
       "q": "What procedure uses sound waves to image the body?",
       "choices": [
         "CT scan",
+        "Ultrasound",
         "MRI",
-        "X-ray",
-        "Ultrasound"
+        "X-ray"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "med-011",
-      "q": "What was the first successful organ transplant in a human in modern medicine?",
+      "q": "What was the first organ successfully transplanted between humans in 1954?",
       "choices": [
+        "Kidney transplant",
         "Lung transplant",
         "Liver transplant",
-        "Kidney transplant",
         "Heart transplant"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "med-012",
       "q": "What type of physician performs surgery?",
       "choices": [
         "Pediatrician",
-        "Surgeon",
         "Dermatologist",
+        "Surgeon",
         "Radiologist"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "med-013",
-      "q": "What public health measure separates sick people to stop disease spread?",
+      "q": "What public health practice restricts the movement of people exposed to a contagious disease?",
       "choices": [
         "Triage",
         "Vaccination",
@@ -149,12 +149,12 @@
       "id": "med-014",
       "q": "What vitamin deficiency causes scurvy?",
       "choices": [
+        "Vitamin C",
         "Vitamin D",
         "Vitamin A",
-        "Vitamin C",
         "Vitamin B12"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "med-015",
@@ -162,120 +162,120 @@
       "choices": [
         "Antivirals",
         "Analgesics",
-        "Antibiotics",
-        "Antifungals"
+        "Antifungals",
+        "Antibiotics"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "med-016",
       "q": "What is a doctor who treats children called?",
       "choices": [
         "A dermatologist",
+        "A pediatrician",
         "A cardiologist",
-        "A neurologist",
-        "A pediatrician"
+        "A neurologist"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "med-017",
-      "q": "What is a vaccine?",
+      "q": "What does a vaccine do?",
       "choices": [
-        "A shot that helps the body fight a disease",
-        "A type of surgery",
-        "A bandage",
-        "A vitamin"
+        "Trains the immune system to fight a disease",
+        "Kills germs on contact like soap",
+        "Lowers a fever directly",
+        "Replaces antibiotics entirely"
       ],
       "correct": 0
     },
     {
       "id": "med-018",
-      "q": "What organs are commonly replaced by transplants?",
+      "q": "What is replacing a damaged organ with a healthy one called?",
       "choices": [
-        "Hair",
-        "Heart or kidney",
-        "Skin",
-        "Tooth"
+        "A transfusion",
+        "A biopsy",
+        "A transplant",
+        "An autopsy"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "med-019",
       "q": "What is the study of drugs called?",
       "choices": [
         "Dermatology",
-        "Cardiology",
         "Pharmacology",
+        "Cardiology",
         "Pediatrics"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "med-020",
       "q": "What do antibiotics treat?",
       "choices": [
-        "Broken bones only",
-        "Bacterial infections",
-        "Cancer only",
-        "Colds only"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "med-021",
-      "q": "What is CPR?",
-      "choices": [
-        "Emergency rescue breathing and chest compressions",
-        "A type of pill",
-        "A scan",
-        "A vaccine"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "med-022",
-      "q": "What does a blood test often check for?",
-      "choices": [
-        "Health markers in the blood",
-        "Hair growth",
-        "Bone length",
-        "Shoe size"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "med-023",
-      "q": "What is an X-ray used for?",
-      "choices": [
-        "Measuring height",
-        "Listening to music",
-        "Imaging bones and some tissues",
-        "Cooking food"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "med-024",
-      "q": "What is a specialist for the heart called?",
-      "choices": [
-        "A dentist",
-        "A pediatrician",
-        "A surgeon",
-        "A cardiologist"
+        "Viral infections",
+        "Broken bones",
+        "Vitamin deficiencies",
+        "Bacterial infections"
       ],
       "correct": 3
     },
     {
-      "id": "med-025",
-      "q": "What is a neurologist?",
+      "id": "med-021",
+      "q": "What does CPR stand for?",
       "choices": [
-        "A doctor who treats the nervous system",
-        "A heart doctor",
-        "A bone doctor",
-        "A skin doctor"
+        "Cardiac pressure relief",
+        "Clinical patient recovery",
+        "Chest protection routine",
+        "Cardiopulmonary resuscitation"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "med-022",
+      "q": "What substance in red blood cells carries oxygen?",
+      "choices": [
+        "Melanin",
+        "Hemoglobin",
+        "Keratin",
+        "Insulin"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "med-023",
+      "q": "Who discovered X-rays in 1895?",
+      "choices": [
+        "Wilhelm Röntgen",
+        "Marie Curie",
+        "Alexander Fleming",
+        "Edward Jenner"
       ],
       "correct": 0
+    },
+    {
+      "id": "med-024",
+      "q": "What instrument do doctors use to listen to the heart and lungs?",
+      "choices": [
+        "A thermometer",
+        "A scalpel",
+        "A stethoscope",
+        "A syringe"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "med-025",
+      "q": "What part of the body does a neurologist treat?",
+      "choices": [
+        "The bones",
+        "The skin",
+        "The nervous system",
+        "The kidneys"
+      ],
+      "correct": 2
     }
   ]
 }

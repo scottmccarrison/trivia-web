@@ -4,432 +4,432 @@
   "questions": [
     {
       "id": "mlp-001",
-      "q": "What is the town many ponies live in?",
+      "q": "What is the main town where the Mane Six live?",
       "choices": [
         "Ponyville",
         "Canterlot",
-        "Manehattan",
-        "Baltimare"
+        "Cloudsdale",
+        "Manehattan"
       ],
       "correct": 0
     },
     {
       "id": "mlp-002",
-      "q": "Who is the studious purple unicorn / princess of friendship?",
+      "q": "Which Element of Harmony does Applejack represent?",
       "choices": [
-        "Rainbow Dash",
-        "Pinkie Pie",
-        "Rarity",
-        "Twilight Sparkle"
+        "Kindness",
+        "Honesty",
+        "Loyalty",
+        "Laughter"
       ],
       "correct": 1
     },
     {
       "id": "mlp-003",
-      "q": "Who is the loyal pegasus who loves flying and speed?",
+      "q": "Which pegasus dreams of joining the Wonderbolts?",
       "choices": [
-        "Applejack",
-        "Twilight",
+        "Fluttershy",
+        "Princess Luna",
         "Rainbow Dash",
-        "Fluttershy"
+        "Derpy"
       ],
       "correct": 2
     },
     {
       "id": "mlp-004",
-      "q": "Who is the kind pegasus who loves animals?",
+      "q": "What is the name of Fluttershy's pet rabbit?",
       "choices": [
-        "Pinkie",
-        "Fluttershy",
-        "Rainbow Dash",
-        "Rarity"
+        "Opalescence",
+        "Winona",
+        "Tank",
+        "Angel"
       ],
       "correct": 3
     },
     {
       "id": "mlp-005",
-      "q": "Who is the orange earth pony who loves her farm?",
-      "choices": [
-        "Applejack",
-        "Pinkie",
-        "Rarity",
-        "Twilight"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "mlp-006",
-      "q": "Who is the party-loving pink pony?",
-      "choices": [
-        "Fluttershy",
-        "Applejack",
-        "Rarity",
-        "Pinkie Pie"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "mlp-007",
-      "q": "Who is the fashion-loving white unicorn?",
-      "choices": [
-        "Applejack",
-        "Twilight",
-        "Rarity",
-        "Pinkie"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "mlp-008",
-      "q": "What is the friendship concept sometimes called?",
-      "choices": [
-        "The Red Shoes",
-        "The Elements of Harmony",
-        "The Rings of Power",
-        "The Golden Apples"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "mlp-009",
-      "q": "Who is the dragon friend of Twilight?",
-      "choices": [
-        "Spike",
-        "Toothless",
-        "Mushu",
-        "Spyro"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "mlp-010",
-      "q": "What is one of Applejack's farm vibes?",
-      "choices": [
-        "A boat",
-        "A mall",
-        "A fort",
-        "Sweet Apple Acres"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "mlp-011",
-      "q": "What is one of Rainbow Dash's dreams?",
-      "choices": [
-        "To be a farmer",
-        "To be a judge",
-        "To join the Wonderbolts",
-        "To be a chef"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "mlp-012",
-      "q": "What is one of Pinkie's best skills?",
-      "choices": [
-        "Cooking only",
-        "Throwing parties / joy",
-        "Sleeping",
-        "Farming"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "mlp-013",
-      "q": "What is one of Rarity's talents?",
-      "choices": [
-        "Fashion design",
-        "Flying",
-        "Karate",
-        "Farming"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "mlp-014",
-      "q": "What is the name of the show with friendship ponies?",
-      "choices": [
-        "Pony Power",
-        "Friendship Ponies",
-        "My Little Pony: Friendship Is Magic",
-        "My Little Pony Tales"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "mlp-015",
-      "q": "What is the name of the purple unicorn who studies friendship?",
-      "choices": [
-        "Rarity",
-        "Twilight Sparkle",
-        "Rainbow Dash",
-        "Pinkie Pie"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "mlp-016",
-      "q": "What is Twilight's assistant / baby dragon?",
-      "choices": [
-        "Spike",
-        "Smolder",
-        "Owlowiscious",
-        "Tank"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "mlp-017",
-      "q": "What is the name of the athletic Pegasus who loves to fly fast?",
-      "choices": [
-        "Fluttershy",
-        "Twilight Sparkle",
-        "Applejack",
-        "Rainbow Dash"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "mlp-018",
-      "q": "What is the name of the shy Pegasus who loves animals?",
-      "choices": [
-        "Pinkie Pie",
-        "Rarity",
-        "Fluttershy",
-        "Rainbow Dash"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "mlp-019",
-      "q": "What is the name of the party-loving pink pony?",
-      "choices": [
-        "Applejack",
-        "Pinkie Pie",
-        "Rarity",
-        "Twilight"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "mlp-020",
-      "q": "What is the name of the fashion unicorn?",
-      "choices": [
-        "Rarity",
-        "Pinkie Pie",
-        "Fluttershy",
-        "Applejack"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "mlp-021",
-      "q": "What is the name of the hardworking Earth pony on a farm?",
-      "choices": [
-        "Pinkie Pie",
-        "Rarity",
-        "Twilight",
-        "Applejack"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "mlp-022",
-      "q": "What is the name of the town where many live?",
-      "choices": [
-        "Cloudsdale",
-        "Manehattan",
-        "Ponyville",
-        "Canterlot"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "mlp-023",
-      "q": "What is the name of the princess unicorn who is Twilight's mentor?",
-      "choices": [
-        "Princess Twilight",
-        "Princess Celestia",
-        "Princess Luna",
-        "Princess Cadance"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "mlp-024",
-      "q": "What is the name of the night princess?",
-      "choices": [
-        "Princess Luna",
-        "Princess Celestia",
-        "Princess Cadance",
-        "Princess Twilight"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "mlp-025",
-      "q": "What is the name of the Crystal Empire princess?",
-      "choices": [
-        "Princess Luna",
-        "Princess Celestia",
-        "Princess Cadance is correct",
-        "Princess Cadance"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "mlp-026",
-      "q": "What is the name of the magic school / castle?",
-      "choices": [
-        "Pony School",
-        "Apple School",
-        "Twilight's castle / the Crystal Castle",
-        "Canterlot High"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "mlp-027",
-      "q": "What is the name of the villain who wants to take over Equestria?",
-      "choices": [
-        "Spike",
-        "Queen Chrysalis / Nightmare Moon / Discord arc villains",
-        "Pinkie Pie",
-        "Applejack"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "mlp-028",
-      "q": "What is the name of the chaos spirit turned friend?",
-      "choices": [
-        "Discord",
-        "Chrysalis",
-        "Tirek",
-        "Sombra"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "mlp-029",
-      "q": "What is the name of the changeling queen?",
-      "choices": [
-        "Princess Luna",
-        "Rarity",
-        "Fluttershy",
-        "Queen Chrysalis"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "mlp-030",
-      "q": "What is the name of the show's main theme / song style?",
-      "choices": [
-        "Power is magic",
-        "Speed is magic",
-        "Friendship is magic",
-        "Winning is magic"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "mlp-031",
-      "q": "What is the name of Twilight's special talent?",
-      "choices": [
-        "Farming",
-        "Magic",
-        "Flying",
-        "Fashion"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "mlp-032",
       "q": "What is the name of Applejack's family farm?",
       "choices": [
         "Sweet Apple Acres",
         "Sugarcube Corner",
         "Carousel Boutique",
-        "Fluttershy's Cottage"
+        "Golden Oak Library"
       ],
       "correct": 0
+    },
+    {
+      "id": "mlp-006",
+      "q": "What is Pinkie Pie's daily job in Ponyville?",
+      "choices": [
+        "She teaches at the school",
+        "She bakes at Sugarcube Corner",
+        "She designs clothes",
+        "She patrols the weather"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mlp-007",
+      "q": "What is the name of Rarity's shop?",
+      "choices": [
+        "Sugarcube Corner",
+        "Sweet Apple Acres",
+        "Carousel Boutique",
+        "The Crystal Empire"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mlp-008",
+      "q": "What are the six magical objects the ponies use against villains?",
+      "choices": [
+        "The Royal Gems",
+        "The Six Stones",
+        "The Crystals of Equestria",
+        "The Elements of Harmony"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mlp-009",
+      "q": "What kind of animal is Twilight Sparkle's assistant Spike?",
+      "choices": [
+        "A dragon",
+        "A griffon",
+        "A baby phoenix",
+        "A changeling"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mlp-010",
+      "q": "What is the capital city of Equestria, ruled by Princess Celestia?",
+      "choices": [
+        "Ponyville",
+        "Canterlot",
+        "Cloudsdale",
+        "Fillydelphia"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mlp-011",
+      "q": "What is Princess Luna's nightly task in Equestria?",
+      "choices": [
+        "She raises the sun each morning",
+        "She makes the weather for Equestria",
+        "She raises the moon each night",
+        "She grows the food for Ponyville"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mlp-012",
+      "q": "What is Princess Luna's villainous alter ego?",
+      "choices": [
+        "Daybreaker",
+        "Queen Chrysalis",
+        "Mistress Moon",
+        "Nightmare Moon"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mlp-013",
+      "q": "Who rules the Crystal Empire?",
+      "choices": [
+        "Princess Cadance",
+        "Princess Luna",
+        "Princess Celestia",
+        "Princess Ember"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mlp-014",
+      "q": "What is the title of the 2010 animated series featuring the Mane Six?",
+      "choices": [
+        "My Little Pony Tales",
+        "My Little Pony: Friendship Is Magic",
+        "My Little Pony: A New Generation",
+        "Pony Life"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mlp-015",
+      "q": "Which three ponies make up the Cutie Mark Crusaders?",
+      "choices": [
+        "Twilight Sparkle, Rarity, and Pinkie Pie",
+        "Diamond Tiara, Silver Spoon, and Twist",
+        "Apple Bloom, Sweetie Belle, and Scootaloo",
+        "Flurry Heart, Pound Cake, and Pumpkin Cake"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mlp-016",
+      "q": "What is the name of Twilight Sparkle's brother?",
+      "choices": [
+        "Big McIntosh",
+        "Braeburn",
+        "Sunburst",
+        "Shining Armor"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mlp-017",
+      "q": "What is Rainbow Dash's famous aerial trick called?",
+      "choices": [
+        "The Sonic Rainboom",
+        "The Wonder Bolt",
+        "The Cloud Break",
+        "The Rainbow Blitz"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mlp-018",
+      "q": "What is the name of the cloud city where Equestria's weather is made?",
+      "choices": [
+        "Canterlot",
+        "Cloudsdale",
+        "Manehattan",
+        "Appleloosa"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mlp-019",
+      "q": "Who is the spirit of chaos who eventually befriends the ponies?",
+      "choices": [
+        "Lord Tirek",
+        "King Sombra",
+        "Discord",
+        "Queen Chrysalis"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mlp-020",
+      "q": "What is the name of the queen of the changelings?",
+      "choices": [
+        "Princess Ember",
+        "Nightmare Moon",
+        "Queen Novo",
+        "Queen Chrysalis"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mlp-021",
+      "q": "Which zebra in Equestria speaks entirely in rhyme?",
+      "choices": [
+        "Zecora",
+        "Zephyr Breeze",
+        "Cheerilee",
+        "Trixie Lulamoon"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mlp-022",
+      "q": "What is the name of the school Twilight Sparkle starts in Ponyville?",
+      "choices": [
+        "Canterlot High",
+        "The School of Friendship",
+        "Celestia's Academy",
+        "Ponyville School of Magic"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mlp-023",
+      "q": "Who was Twilight Sparkle's teacher in Canterlot before she moved to Ponyville?",
+      "choices": [
+        "Princess Luna",
+        "Princess Cadance",
+        "Princess Celestia",
+        "Cheerilee"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mlp-024",
+      "q": "What is the name of the human-world school in Equestria Girls?",
+      "choices": [
+        "Crystal Prep Academy",
+        "Ponyville High",
+        "Cloudsdale High",
+        "Canterlot High School"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mlp-025",
+      "q": "What is the name of Pinkie Pie's pet alligator?",
+      "choices": [
+        "Gummy",
+        "Tank",
+        "Philomena",
+        "Owlowiscious"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mlp-026",
+      "q": "What is Twilight Sparkle's special talent?",
+      "choices": [
+        "Singing",
+        "Magic",
+        "Flying",
+        "Farm work"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mlp-027",
+      "q": "What are the three main types of ponies in Equestria?",
+      "choices": [
+        "Earth ponies, dragons, and griffons",
+        "Unicorns, alicorns, and zebras",
+        "Earth ponies, unicorns, and pegasi",
+        "Pegasi, changelings, and yaks"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mlp-028",
+      "q": "What is the name of the mysterious forest near Ponyville?",
+      "choices": [
+        "The Whispering Woods",
+        "The Froggy Bottom Bogg",
+        "The Apple Wood",
+        "The Everfree Forest"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mlp-029",
+      "q": "Which of these characters is a student at Twilight Sparkle's School of Friendship?",
+      "choices": [
+        "Smolder",
+        "Garble",
+        "Thorax",
+        "Cranky Doodle"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mlp-030",
+      "q": "Which of Pinkie Pie's sisters is deadpan and obsessed with rocks?",
+      "choices": [
+        "Marble Pie",
+        "Maud Pie",
+        "Limestone Pie",
+        "Apple Bloom"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mlp-031",
+      "q": "What does Applejack wear on her head in almost every episode?",
+      "choices": [
+        "A ribbon bow",
+        "A golden crown",
+        "A brown stetson hat",
+        "A flower wreath"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mlp-032",
+      "q": "Which villain drains the ponies of their magic in the fourth season finale?",
+      "choices": [
+        "Discord",
+        "Queen Chrysalis",
+        "Nightmare Moon",
+        "Lord Tirek"
+      ],
+      "correct": 3
     },
     {
       "id": "mlp-033",
-      "q": "What is the name of Pinkie Pie's bakery?",
+      "q": "Who is the broken-horned unicorn lieutenant of the Storm King in the 2017 movie?",
       "choices": [
-        "Sweet Apple Acres",
-        "Carousel Boutique",
-        "The Cake Shop",
-        "Sugarcube Corner"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "mlp-034",
-      "q": "What is the name of Rarity's shop?",
-      "choices": [
-        "Sweet Apple Acres",
-        "Fashion House",
-        "Carousel Boutique",
-        "Sugarcube Corner"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "mlp-035",
-      "q": "What is the name of the school in Equestria Girls?",
-      "choices": [
-        "Equestria High",
-        "Canterlot High",
-        "Ponyville High",
-        "Crystal Prep"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "mlp-036",
-      "q": "What is the name of the dragon who is a mail / assistant?",
-      "choices": [
-        "Spike",
-        "Smolder",
-        "Garble",
-        "Thorax"
+        "Tempest Shadow",
+        "Sunset Shimmer",
+        "Starlight Glimmer",
+        "Trixie Lulamoon"
       ],
       "correct": 0
     },
     {
-      "id": "mlp-037",
-      "q": "What is the name of the six main friends?",
+      "id": "mlp-034",
+      "q": "What is the name of the holiday that celebrates the founding of Equestria?",
       "choices": [
-        "The Pony Pack",
-        "The Friendship Five",
-        "The Crystal Six",
-        "The Mane Six"
+        "Nightmare Night",
+        "Hearth's Warming Eve",
+        "Winter Wrap Up",
+        "The Summer Sun Celebration"
       ],
       "correct": 1
     },
     {
-      "id": "mlp-038",
-      "q": "What is the name of the Pegasus cloud city?",
+      "id": "mlp-035",
+      "q": "What do the ponies of Ponyville do during Winter Wrap Up?",
       "choices": [
-        "Skyville",
-        "Manehattan",
-        "Cloudsdale",
-        "Cloud City"
+        "Celebrate the apple harvest",
+        "Crown a new princess",
+        "Clear away winter to bring in spring",
+        "Race across the frozen lake"
       ],
       "correct": 2
     },
     {
-      "id": "mlp-039",
-      "q": "What is the name of the Earth pony / unicorn / Pegasus types?",
+      "id": "mlp-036",
+      "q": "Which reformed unicorn becomes principal of Twilight Sparkle's school?",
       "choices": [
-        "Only dragons",
-        "Earth pony, unicorn, Pegasus",
-        "Only unicorns",
-        "Only Pegasi"
+        "Trixie Lulamoon",
+        "Sunset Shimmer",
+        "Cozy Glow",
+        "Starlight Glimmer"
       ],
       "correct": 3
+    },
+    {
+      "id": "mlp-037",
+      "q": "What are the names of the Cake family's baby foals?",
+      "choices": [
+        "Pound Cake and Pumpkin Cake",
+        "Apple Bloom and Sweetie Belle",
+        "Flurry Heart and Sunny Skies",
+        "Diamond Tiara and Silver Spoon"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mlp-038",
+      "q": "What kind of creature is Gallus, one of the School of Friendship students?",
+      "choices": [
+        "A young dragon",
+        "A griffon",
+        "A yak",
+        "A changeling"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mlp-039",
+      "q": "How many seasons did My Little Pony: Friendship Is Magic run for?",
+      "choices": [
+        "Four",
+        "Six",
+        "Nine",
+        "Twelve"
+      ],
+      "correct": 2
     }
   ]
 }

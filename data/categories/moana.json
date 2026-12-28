@@ -4,25 +4,25 @@
   "questions": [
     {
       "id": "mna-001",
-      "q": "What ocean is Moana's home near?",
+      "q": "What ocean is Moana's home island in?",
       "choices": [
+        "The Atlantic Ocean",
+        "The Indian Ocean",
         "The Pacific Ocean",
-        "The Arctic Ocean",
-        "The Dead Sea",
-        "The Black Sea"
+        "The Mediterranean Sea"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "mna-002",
       "q": "What is Moana's island called?",
       "choices": [
-        "Agrabah",
         "Motunui",
+        "Agrabah",
         "Neverland",
         "Corona"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "mna-003",
@@ -30,10 +30,10 @@
       "choices": [
         "Heihei",
         "Tamatoa",
-        "Maui",
-        "Tom"
+        "Tui",
+        "Maui"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "mna-004",
@@ -63,98 +63,98 @@
       "choices": [
         "A dog",
         "A cat",
-        "A horse",
-        "A pig"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "mna-007",
-      "q": "What does Moana sail to save her island?",
-      "choices": [
-        "A rocket",
-        "A horse",
-        "The ocean / wayfinding voyage",
-        "A train"
+        "A pig",
+        "A horse"
       ],
       "correct": 2
     },
     {
-      "id": "mna-008",
-      "q": "What restores the heart of Te Fiti?",
+      "id": "mna-007",
+      "q": "How does Moana voyage to save her island?",
       "choices": [
-        "A magic flower",
-        "The heart stone returned",
-        "A golden apple",
-        "A red shoe"
+        "Under the sea in a submarine",
+        "Across the ocean in a canoe",
+        "Through the air on a raft",
+        "Over land on horseback"
       ],
       "correct": 1
     },
     {
-      "id": "mna-009",
-      "q": "What is Te Kā's connection to the story?",
+      "id": "mna-008",
+      "q": "What does Moana return to restore Te Fiti?",
       "choices": [
-        "A lava / fiery antagonist tied to Te Fiti",
-        "A bakery",
-        "A school",
-        "A ship"
+        "Maui's magic fishhook",
+        "Gramma Tala's necklace",
+        "A shell from the reef",
+        "The heart of Te Fiti"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mna-009",
+      "q": "What is the fiery Te Kā revealed to be?",
+      "choices": [
+        "Maui's mother",
+        "Moana's ancestor",
+        "The ocean itself",
+        "Te Fiti without her heart"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mna-010",
+      "q": "Why do the people of Motunui avoid sailing beyond the reef at first?",
+      "choices": [
+        "Their canoes are all broken",
+        "They fear the dangers of the open ocean",
+        "Their chief forbids fishing too",
+        "The reef blocks large boats"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mna-011",
+      "q": "What song does Maui sing about his deeds?",
+      "choices": [
+        "You're Welcome",
+        "Just Keep Swimming",
+        "A Whole New World",
+        "Let It Go"
       ],
       "correct": 0
     },
     {
-      "id": "mna-010",
-      "q": "What do the people of Motunui love at the start?",
+      "id": "mna-012",
+      "q": "How does the ocean treat Moana?",
       "choices": [
-        "Space travel",
-        "City clubs",
-        "Skiing",
-        "Their island life (and not voyaging at first)"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "mna-011",
-      "q": "What does Maui sing about?",
-      "choices": [
-        "Just Keep Swimming",
-        "A Whole New World",
-        "You're Welcome",
-        "Let It Go"
+        "It ignores her completely",
+        "It tries to sink her canoe",
+        "It chooses to help her",
+        "It freezes around her"
       ],
       "correct": 2
-    },
-    {
-      "id": "mna-012",
-      "q": "What is the ocean like toward Moana?",
-      "choices": [
-        "It is invisible",
-        "It seems alive / helps her",
-        "It is frozen",
-        "It is dry"
-      ],
-      "correct": 1
     },
     {
       "id": "mna-013",
       "q": "What is Moana's role in her village?",
       "choices": [
-        "Chief's daughter / future leader",
-        "Jester",
-        "Cook only",
-        "Farmer only"
+        "The village's master navigator",
+        "The island's healer",
+        "The chief's daughter and future leader",
+        "The temple's priestess"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "mna-014",
-      "q": "What voyage tradition is important?",
+      "q": "What seafaring tradition is central to the film?",
       "choices": [
-        "Train hopping",
+        "Polynesian wayfinding",
         "Desert caravans",
-        "Space jumping",
-        "Polynesian wayfinding / voyaging"
+        "Steam rail travel",
+        "Amateur radio"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "mna-015",
@@ -162,87 +162,87 @@
       "choices": [
         "A teacher at school",
         "A pirate",
-        "Moana's wise grandmother",
-        "A pet"
+        "A pet",
+        "Moana's wise grandmother"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "mna-016",
-      "q": "What does Moana want to do beyond the reef?",
+      "q": "What calls to Moana from beyond the reef?",
       "choices": [
-        "Move to another island",
-        "Sail and explore to save her home",
-        "Stay inside forever",
-        "Become a fisherman"
+        "A booming modern city",
+        "The ocean and the voyagers' legacy",
+        "A frozen kingdom",
+        "A desert caravan route"
       ],
       "correct": 1
     },
     {
       "id": "mna-017",
-      "q": "What animal often provides comic relief?",
+      "q": "What does Chief Tui forbid the villagers from doing?",
       "choices": [
-        "Heihei the chicken",
-        "A shark",
-        "A bear",
-        "A wolf"
+        "Sailing beyond the reef",
+        "Dancing at the festival",
+        "Keeping pigs as pets",
+        "Fishing in the lagoon"
       ],
       "correct": 0
     },
     {
       "id": "mna-018",
-      "q": "What is Maui's famous line when he helps?",
+      "q": "Who voices Maui in the original 2016 film?",
       "choices": [
-        "Thank U Next",
-        "See ya",
-        "My bad",
-        "You're Welcome"
+        "Temuera Morrison",
+        "Alan Tudyk",
+        "Dwayne Johnson",
+        "Jemaine Clement"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "mna-019",
       "q": "What culture inspires Moana's world?",
       "choices": [
-        "Cowboy",
-        "Medieval knight",
+        "Norse Viking legend",
         "Polynesian Pacific Islander culture",
-        "Viking only"
+        "Ancient Egyptian myth",
+        "Medieval European folklore"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "mna-020",
       "q": "What does Moana learn about leadership?",
       "choices": [
-        "To trust herself and her people",
-        "To become a demigod",
-        "To rule the ocean",
-        "To never sail again"
+        "To obey the ocean without question",
+        "To never leave her island",
+        "To hand all rule to Maui",
+        "To trust herself and lead her people"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "mna-021",
-      "q": "What is the name of Moana's grandmother?",
+      "q": "What is Tamatoa in the film?",
       "choices": [
-        "Gramma Tala",
-        "Gramma Nana",
-        "Auntie Sina",
-        "Mama Motunui"
+        "A wise old sea turtle",
+        "A shapeshifting demigod",
+        "A lava demon",
+        "A giant treasure-loving crab"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "mna-022",
       "q": "What does Moana restore to Te Fiti at the end?",
       "choices": [
         "Her flower",
+        "Her heart",
         "Her island",
-        "Her fish hook",
-        "Her heart"
+        "Her fish hook"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "mna-023",
@@ -260,22 +260,22 @@
       "q": "What is Maui's magical hook used for?",
       "choices": [
         "Flying",
-        "Shapeshifting and strength",
         "Cooking",
+        "Shapeshifting and strength",
         "Fishing"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "mna-025",
       "q": "Who is Te Fiti?",
       "choices": [
-        "A life-giving island goddess",
         "A lava monster only",
         "A sailor",
+        "A life-giving island goddess",
         "A chief"
       ],
-      "correct": 0
+      "correct": 2
     }
   ]
 }

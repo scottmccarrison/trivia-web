@@ -4,12 +4,12 @@
   "questions": [
     {
       "id": "toy-001",
-      "q": "What is Woody's job in the toy world?",
+      "q": "Who is the leader of Andy's toys before Buzz Lightyear arrives?",
       "choices": [
-        "Andy's favorite cowboy toy / leader",
-        "A space ranger",
-        "A dinosaur",
-        "A potato"
+        "Woody",
+        "Hamm",
+        "Slinky Dog",
+        "Mr. Potato Head"
       ],
       "correct": 0
     },
@@ -26,278 +26,278 @@
     },
     {
       "id": "toy-003",
-      "q": "What is Buzz's toy identity?",
+      "q": "What kind of toy is Buzz Lightyear?",
       "choices": [
-        "A cowboy",
-        "A dinosaur",
-        "A space ranger action figure",
-        "A potato"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "toy-004",
-      "q": "What is Rex?",
-      "choices": [
-        "A dog",
-        "A horse",
-        "A train",
-        "A green toy dinosaur"
+        "A cowboy doll",
+        "A dinosaur figure",
+        "A porcelain doll",
+        "A space ranger action figure"
       ],
       "correct": 3
     },
     {
-      "id": "toy-005",
-      "q": "What is Mr. Potato Head known for?",
+      "id": "toy-004",
+      "q": "What kind of toy is Rex in \"Toy Story\"?",
       "choices": [
-        "Removable face parts",
-        "Flying",
-        "Swimming",
-        "Singing"
+        "A plastic cowboy",
+        "A slinky dog",
+        "A green dinosaur",
+        "A piggy bank"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "toy-005",
+      "q": "What is Mr. Potato Head's defining feature as a toy?",
+      "choices": [
+        "A pull-string voice box",
+        "Mix-and-match facial parts",
+        "Pop-out wings",
+        "A wind-up key"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "toy-006",
+      "q": "In the first \"Toy Story\", what is the name of the boy next door who destroys toys?",
+      "choices": [
+        "Sid",
+        "Andy",
+        "Al",
+        "Bonnie"
       ],
       "correct": 0
     },
     {
-      "id": "toy-006",
-      "q": "Who is the scary next-door kid in Toy Story 1?",
+      "id": "toy-007",
+      "q": "What is the name of the boy who owns the toys in the first \"Toy Story\"?",
       "choices": [
-        "Andy",
-        "Al",
         "Sid",
+        "Molly",
+        "Andy",
         "Bonnie"
       ],
       "correct": 2
     },
     {
-      "id": "toy-007",
-      "q": "What is the name of the human boy in Toy Story?",
-      "choices": [
-        "Sid",
-        "Andy",
-        "Molly",
-        "Bonnie"
-      ],
-      "correct": 1
-    },
-    {
       "id": "toy-008",
-      "q": "What movie is the Toy Story sequel with a daycare?",
+      "q": "Which \"Toy Story\" film takes place largely in a daycare center?",
       "choices": [
-        "Cars",
-        "Up",
+        "Toy Story",
+        "Toy Story 2",
         "Toy Story 3",
-        "Coco"
+        "Toy Story 4"
       ],
       "correct": 2
     },
     {
       "id": "toy-009",
-      "q": "Who is Jessie?",
+      "q": "What kind of toy is Jessie, introduced in \"Toy Story 2\"?",
       "choices": [
+        "A cowgirl doll",
         "A space ranger",
+        "A porcelain doll",
+        "A troll doll"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "toy-010",
+      "q": "What kind of toy is Bullseye in \"Toy Story\"?",
+      "choices": [
+        "A dog",
+        "A horse",
         "A dinosaur",
-        "A potato",
-        "A yodeling cowgirl toy"
+        "A penguin"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "toy-011",
+      "q": "What does Buzz believe himself to be when he first arrives in Andy's room?",
+      "choices": [
+        "A real sheriff",
+        "A real soldier",
+        "A real pilot",
+        "A real Space Ranger"
       ],
       "correct": 3
     },
     {
-      "id": "toy-010",
-      "q": "What is Bullseye?",
-      "choices": [
-        "Woody's toy horse",
-        "A dog",
-        "A cat",
-        "A bird"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "toy-011",
-      "q": "What does Buzz think he is at first?",
-      "choices": [
-        "A cowboy",
-        "A real space ranger",
-        "A chef",
-        "A doctor"
-      ],
-      "correct": 1
-    },
-    {
       "id": "toy-012",
-      "q": "What is the name of the toy store in Toy Story 2?",
+      "q": "What is the name of the toy store in \"Toy Story 2\"?",
       "choices": [
-        "Al's Toy Barn",
         "Pizza Planet",
         "Sunnyside Daycare",
+        "Al's Toy Barn",
         "Toy Kingdom"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "toy-013",
-      "q": "What is Pizza Planet?",
+      "q": "In \"Toy Story\", what kind of place is Pizza Planet?",
       "choices": [
-        "A fun arcade restaurant in the films",
-        "A rocket",
-        "A school",
-        "A museum"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "toy-014",
-      "q": "Who is Lotso?",
-      "choices": [
-        "A dinosaur",
-        "A strawberry-scented bear in Toy Story 3",
-        "A cowboy",
-        "A potato"
+        "The toy store where Buzz was bought",
+        "A pizza restaurant with arcade games",
+        "Andy's elementary school",
+        "The daycare the toys escape to"
       ],
       "correct": 1
     },
     {
-      "id": "toy-015",
-      "q": "What is Forky made from?",
+      "id": "toy-014",
+      "q": "What kind of toy is Lotso, the villain of \"Toy Story 3\"?",
       "choices": [
-        "Gold",
-        "Ice",
-        "Craft supplies / spork",
-        "Stone"
+        "A strawberry-scented teddy bear",
+        "A ventriloquist dummy",
+        "A porcelain clown",
+        "A wind-up monkey"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "toy-015",
+      "q": "What is Forky made from in \"Toy Story 4\"?",
+      "choices": [
+        "A wooden spoon and yarn",
+        "A tin can and bottle caps",
+        "A plastic spork and craft supplies",
+        "A broken toy umbrella"
       ],
       "correct": 2
     },
     {
       "id": "toy-016",
-      "q": "What does Forky worry about?",
+      "q": "What does Forky keep trying to do in \"Toy Story 4\"?",
       "choices": [
-        "Flying",
-        "Cooking",
-        "Driving",
-        "Being trash vs a toy"
+        "Run away to the carnival",
+        "Find his way to Andy's house",
+        "Hide from the other toys",
+        "Throw himself away as trash"
       ],
       "correct": 3
     },
     {
       "id": "toy-017",
-      "q": "What are the aliens in Toy Story like?",
+      "q": "Where do the three-eyed little green aliens in \"Toy Story\" come from?",
       "choices": [
-        "Real aliens",
-        "Toy claw-machine aliens who say the claw",
-        "Cars",
-        "Horses"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "toy-018",
-      "q": "What is the name of the Toy Story theme song?",
-      "choices": [
-        "You've Got a Friend in Me",
-        "Let It Go",
-        "You're Welcome",
-        "Just Keep Swimming"
+        "A claw machine at Pizza Planet",
+        "Andy's toy chest",
+        "Al's Toy Barn",
+        "Sunnyside Daycare"
       ],
       "correct": 0
     },
     {
-      "id": "toy-019",
-      "q": "What is Buzz Lightyear's wing feature?",
+      "id": "toy-018",
+      "q": "What is the name of the \"Toy Story\" theme song?",
       "choices": [
-        "Rocket boots",
-        "Cape",
-        "Fins",
-        "Pop-out wings"
+        "Let It Go",
+        "You've Got a Friend in Me",
+        "You're Welcome",
+        "Just Keep Swimming"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "toy-019",
+      "q": "What pops out of the back of a Buzz Lightyear toy when his button is pressed?",
+      "choices": [
+        "A parachute",
+        "A laser sword",
+        "A jet pack",
+        "Wings"
       ],
       "correct": 3
     },
     {
       "id": "toy-020",
-      "q": "What is the daycare called in Toy Story 3?",
+      "q": "What is the daycare called in \"Toy Story 3\"?",
       "choices": [
         "Pine Tree Preschool",
-        "Sunnyside Daycare",
         "Happy Club",
+        "Sunnyside Daycare",
         "Toy Club"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "toy-021",
-      "q": "Who helps the toys escape in Toy Story 3?",
-      "choices": [
-        "Woody alone",
-        "Buzz alone",
-        "The daycare toys and friends",
-        "Nobody"
       ],
       "correct": 2
     },
     {
-      "id": "toy-022",
-      "q": "What phrase do the claw-machine aliens repeat about the claw?",
+      "id": "toy-021",
+      "q": "Who is the baby-faced doll who acts as Lotso's enforcer at Sunnyside?",
       "choices": [
-        "The claw chooses",
+        "Chuckles",
+        "Big Baby",
+        "Trixie",
+        "Slinky Dog"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "toy-022",
+      "q": "Which phrase do the three-eyed aliens in \"Toy Story\" repeat?",
+      "choices": [
+        "The Claw is our master",
         "To infinity and beyond",
-        "You've got a friend in me",
-        "Reach for the sky"
+        "There's a snake in my boot",
+        "You are a toy"
       ],
       "correct": 0
     },
     {
       "id": "toy-023",
-      "q": "What is Bo Peep's role in Toy Story 4?",
+      "q": "How has Bo Peep changed when Woody reunites with her in \"Toy Story 4\"?",
       "choices": [
-        "A villain",
-        "A lost toy adventurer",
-        "A chef",
-        "A pilot"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "toy-024",
-      "q": "What is Gabby Gabby's wish?",
-      "choices": [
-        "To be a boat",
-        "To be a plant",
-        "To be loved by a child",
-        "To be a rock"
+        "She is a carnival prize",
+        "She is Gabby Gabby's assistant",
+        "She is a confident lost toy",
+        "She runs the antique shop"
       ],
       "correct": 2
     },
     {
-      "id": "toy-025",
-      "q": "What is Duke Caboom?",
+      "id": "toy-024",
+      "q": "What does Gabby Gabby want from Woody in \"Toy Story 4\"?",
       "choices": [
-        "A nurse toy",
-        "A chef toy",
-        "A farmer toy",
-        "A daredevil stuntman toy"
+        "His cowboy hat",
+        "His pull-string",
+        "His place in Bonnie's room",
+        "His working voice box"
       ],
       "correct": 3
     },
     {
-      "id": "toy-026",
-      "q": "What does Woody always try to do?",
+      "id": "toy-025",
+      "q": "What kind of toy is Duke Caboom in \"Toy Story 4\"?",
       "choices": [
-        "Quit",
-        "Hide",
-        "Keep the toys together",
-        "Sleep"
+        "A Canadian stuntman",
+        "A French circus acrobat",
+        "A medieval knight",
+        "A deep-sea diver"
       ],
-      "correct": 2
+      "correct": 0
+    },
+    {
+      "id": "toy-026",
+      "q": "What motivates Woody throughout the \"Toy Story\" films?",
+      "choices": [
+        "Becoming a valuable collector's item",
+        "Loyalty to his kid and the other toys",
+        "Getting sold to a new store",
+        "Winning prizes at the carnival"
+      ],
+      "correct": 1
     },
     {
       "id": "toy-027",
-      "q": "What is Buzz's Spanish mode fun bit?",
+      "q": "What happens when Buzz is reset to a different language setting in \"Toy Story 3\"?",
       "choices": [
-        "Spanish Buzz mode",
-        "French Buzz",
-        "Robot Buzz",
-        "Silent Buzz"
+        "He speaks only in robot beeps",
+        "He believes he is a pirate",
+        "He forgets all the toys' names",
+        "He switches into Spanish mode"
       ],
-      "correct": 0
+      "correct": 3
     }
   ]
 }

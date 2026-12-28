@@ -4,278 +4,278 @@
   "questions": [
     {
       "id": "nba2-001",
-      "q": "How many players are on the court for one NBA team?",
+      "q": "Which NBA team plays its home games at Madison Square Garden?",
       "choices": [
-        "5",
-        "6",
-        "7",
-        "4"
+        "Brooklyn Nets",
+        "New York Knicks",
+        "Boston Celtics",
+        "Philadelphia 76ers"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "nba2-002",
-      "q": "How many points is a regular shot worth?",
+      "q": "With which team did Michael Jordan win all six of his NBA championships?",
       "choices": [
-        "1",
-        "3",
-        "4",
-        "2"
+        "Detroit Pistons",
+        "New York Knicks",
+        "Washington Wizards",
+        "Chicago Bulls"
       ],
       "correct": 3
     },
     {
       "id": "nba2-003",
-      "q": "How many points is a three-pointer worth?",
+      "q": "Which NBA team, led by Magic Johnson, played the up-tempo style known as \"Showtime\" in the 1980s?",
       "choices": [
-        "1",
-        "4",
-        "3",
-        "2"
+        "Boston Celtics",
+        "Philadelphia 76ers",
+        "Los Angeles Lakers",
+        "Detroit Pistons"
       ],
       "correct": 2
     },
     {
       "id": "nba2-004",
-      "q": "How many periods (halves) in a college-style vs NBA game? NBA uses:",
+      "q": "Who scored 100 points in a single NBA game in 1962?",
       "choices": [
-        "5 quarters",
-        "4 quarters",
-        "2 halves",
-        "3 periods"
+        "Bill Russell",
+        "Wilt Chamberlain",
+        "Elgin Baylor",
+        "Bob Pettit"
       ],
       "correct": 1
     },
     {
       "id": "nba2-005",
-      "q": "What is a slam dunk?",
+      "q": "Which Bulls forward won all six Chicago championships alongside Michael Jordan?",
       "choices": [
-        "Scoring by putting the ball through the hoop from above",
-        "A free throw",
-        "A bounce pass",
-        "A timeout"
+        "Horace Grant",
+        "Dennis Rodman",
+        "Scottie Pippen",
+        "Toni Kukoc"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "nba2-006",
-      "q": "What is a free throw?",
+      "q": "Which franchise drafted Tim Duncan with the first overall pick in 1997?",
       "choices": [
-        "A three-pointer",
-        "A dunk",
-        "A jump ball",
-        "An uncontested shot from the free-throw line"
+        "Houston Rockets",
+        "Dallas Mavericks",
+        "San Antonio Spurs",
+        "Memphis Grizzlies"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "nba2-007",
-      "q": "How long is an NBA shot clock (roughly)?",
-      "choices": [
-        "35 seconds",
-        "20 seconds",
-        "24 seconds",
-        "30 seconds"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "nba2-008",
-      "q": "What is a triple-double?",
-      "choices": [
-        "Making three free throws",
-        "Double digits in three stat categories",
-        "Making three dunks",
-        "Playing three quarters"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "nba2-009",
-      "q": "What is the NBA championship trophy called?",
-      "choices": [
-        "Larry O'Brien Trophy",
-        "Vince Lombardi Trophy",
-        "Stanley Cup",
-        "Commissioner's Trophy"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "nba2-010",
-      "q": "What is a pick and roll?",
-      "choices": [
-        "A dance move",
-        "A kick",
-        "A free throw",
-        "A screen then a cut to the basket"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "nba2-011",
-      "q": "What is a layup?",
-      "choices": [
-        "A steal",
-        "A block",
-        "A shot made close to the rim",
-        "A three-pointer"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "nba2-012",
-      "q": "What is a block?",
-      "choices": [
-        "A foul always",
-        "Deflecting a shot",
-        "A dunk",
-        "A pass"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "nba2-013",
-      "q": "What is a rebound?",
-      "choices": [
-        "Gaining the ball after a missed shot",
-        "A dunk",
-        "A steal",
-        "A timeout"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "nba2-014",
-      "q": "What is a steal?",
-      "choices": [
-        "A block",
-        "A rebound",
-        "A free throw",
-        "Taking the ball from the offense"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "nba2-015",
-      "q": "What is overtime?",
-      "choices": [
-        "A trade",
-        "A draft pick",
-        "An extra period if the game is tied",
-        "A foul"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "nba2-016",
-      "q": "What is a jump ball?",
-      "choices": [
-        "A free throw",
-        "A toss to start or resolve possession",
-        "A dunk",
-        "A three-pointer"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "nba2-017",
-      "q": "What is the three-second rule area often called?",
-      "choices": [
-        "The paint or key",
-        "The logo",
-        "The bench",
-        "The tunnel"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "nba2-018",
-      "q": "What is a fast break?",
-      "choices": [
-        "A slow walk",
-        "A timeout",
-        "Halftime",
-        "Quick offense moving toward the basket"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "nba2-019",
-      "q": "What is a double dribble?",
-      "choices": [
-        "A free throw",
-        "A block",
-        "An illegal dribble (stopping and restarting)",
-        "A dunk"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "nba2-020",
-      "q": "What is a travel?",
-      "choices": [
-        "A shot",
-        "Illegal steps without dribbling",
-        "A dunk",
-        "A pass"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "nba2-021",
-      "q": "What is a technical foul?",
-      "choices": [
-        "An unsportsmanlike or rule-violation foul",
-        "A dunk",
-        "A three-pointer",
-        "A rebound"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "nba2-022",
-      "q": "What is a free-agent / draft idea?",
-      "choices": [
-        "Players can only be added by trade",
-        "Players can only be added by lottery win",
-        "Players can only be added by coin flip",
-        "Teams add players through the draft or free agency"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "nba2-023",
-      "q": "What is a buzzer beater?",
-      "choices": [
-        "A timeout",
-        "A free throw only",
-        "A shot made as time expires",
-        "A foul"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "nba2-024",
-      "q": "How many players are on the court per team in basketball?",
+      "q": "How many NBA titles did the Chicago Bulls win during the 1990s?",
       "choices": [
         "Four",
         "Five",
         "Six",
         "Seven"
       ],
+      "correct": 2
+    },
+    {
+      "id": "nba2-008",
+      "q": "Which NBA guard was nicknamed \"The Answer\"?",
+      "choices": [
+        "Allen Iverson",
+        "Steve Nash",
+        "Tracy McGrady",
+        "Jason Kidd"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nba2-009",
+      "q": "For which team did Allen Iverson win the 2001 NBA MVP award?",
+      "choices": [
+        "Denver Nuggets",
+        "Philadelphia 76ers",
+        "Detroit Pistons",
+        "Los Angeles Lakers"
+      ],
       "correct": 1
     },
     {
-      "id": "nba2-025",
-      "q": "How many points is a free throw worth?",
+      "id": "nba2-010",
+      "q": "Which player held the NBA's all-time scoring record from 1984 until it was broken in 2023?",
       "choices": [
-        "One",
-        "Two",
-        "Three",
-        "Four"
+        "Karl Malone",
+        "Michael Jordan",
+        "Kareem Abdul-Jabbar",
+        "Wilt Chamberlain"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nba2-011",
+      "q": "Which franchise became the Oklahoma City Thunder after relocating in 2008?",
+      "choices": [
+        "Seattle SuperSonics",
+        "Vancouver Grizzlies",
+        "Charlotte Bobcats",
+        "New Orleans Hornets"
       ],
       "correct": 0
+    },
+    {
+      "id": "nba2-012",
+      "q": "In what year was the Basketball Association of America founded, the league that later became the NBA?",
+      "choices": [
+        "1936",
+        "1946",
+        "1951",
+        "1960"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nba2-013",
+      "q": "Which NBA franchise won eight consecutive league championships from 1959 to 1966?",
+      "choices": [
+        "Los Angeles Lakers",
+        "Boston Celtics",
+        "Chicago Bulls",
+        "San Antonio Spurs"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nba2-014",
+      "q": "Which Houston Rockets center was famous for the \"Dream Shake\"?",
+      "choices": [
+        "Shaquille O'Neal",
+        "David Robinson",
+        "Patrick Ewing",
+        "Hakeem Olajuwon"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nba2-015",
+      "q": "Which team selected Hakeem Olajuwon first overall in the 1984 NBA Draft?",
+      "choices": [
+        "Houston Rockets",
+        "Portland Trail Blazers",
+        "Chicago Bulls",
+        "Philadelphia 76ers"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nba2-016",
+      "q": "Which team picked Sam Bowie second overall in the famous 1984 NBA Draft?",
+      "choices": [
+        "Chicago Bulls",
+        "Houston Rockets",
+        "Dallas Mavericks",
+        "Portland Trail Blazers"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nba2-017",
+      "q": "Which NBA team plays its home games at the United Center?",
+      "choices": [
+        "Cleveland Cavaliers",
+        "Chicago Bulls",
+        "Detroit Pistons",
+        "Milwaukee Bucks"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nba2-018",
+      "q": "Which guard won the NBA MVP award three times between 1987 and 1990?",
+      "choices": [
+        "Larry Bird",
+        "Magic Johnson",
+        "Michael Jordan",
+        "Isiah Thomas"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nba2-019",
+      "q": "Magic Johnson and Larry Bird starred for which rival teams during the 1980s?",
+      "choices": [
+        "Lakers and Celtics",
+        "Bulls and Pistons",
+        "Spurs and Rockets",
+        "Knicks and 76ers"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nba2-020",
+      "q": "Who scored 81 points against the Toronto Raptors in a single NBA game in 2006?",
+      "choices": [
+        "LeBron James",
+        "Michael Jordan",
+        "Kobe Bryant",
+        "Wilt Chamberlain"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nba2-021",
+      "q": "Which franchise began as the Rochester Royals and later played in Cincinnati and Kansas City?",
+      "choices": [
+        "Atlanta Hawks",
+        "Sacramento Kings",
+        "Detroit Pistons",
+        "Philadelphia 76ers"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nba2-022",
+      "q": "Which NBA center was nicknamed \"The Big Diesel\"?",
+      "choices": [
+        "Charles Barkley",
+        "Dikembe Mutombo",
+        "Tim Duncan",
+        "Shaquille O'Neal"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nba2-023",
+      "q": "Dirk Nowitzki spent his entire NBA career with which franchise?",
+      "choices": [
+        "Dallas Mavericks",
+        "San Antonio Spurs",
+        "Milwaukee Bucks",
+        "Miami Heat"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nba2-024",
+      "q": "Which San Antonio Spurs center was nicknamed \"The Admiral\"?",
+      "choices": [
+        "Patrick Ewing",
+        "Robert Parish",
+        "David Robinson",
+        "Karl Malone"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nba2-025",
+      "q": "Which franchise drafted Stephen Curry with the seventh pick of the 2009 NBA Draft?",
+      "choices": [
+        "New York Knicks",
+        "Charlotte Bobcats",
+        "Toronto Raptors",
+        "Golden State Warriors"
+      ],
+      "correct": 3
     }
   ]
 }

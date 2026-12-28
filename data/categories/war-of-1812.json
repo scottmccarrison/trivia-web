@@ -4,47 +4,47 @@
   "questions": [
     {
       "id": "w12-001",
-      "q": "In what year did the War of 1812 begin?",
+      "q": "On what date did the United States declare war on Britain, starting the War of 1812?",
       "choices": [
-        "1815",
-        "1812",
-        "1800",
-        "1810"
+        "June 18, 1812",
+        "July 4, 1812",
+        "September 13, 1814",
+        "December 24, 1814"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "w12-002",
-      "q": "Which U.S. national anthem was written during the War of 1812?",
+      "q": "Which song, written after the bombardment of Fort McHenry, became the U.S. national anthem?",
       "choices": [
-        "My Country, 'Tis of Thee",
+        "Hail, Columbia",
         "The Star-Spangled Banner",
-        "Yankee Doodle",
-        "America the Beautiful"
+        "America the Beautiful",
+        "My Country, 'Tis of Thee"
       ],
       "correct": 1
     },
     {
       "id": "w12-003",
-      "q": "Who wrote 'The Star-Spangled Banner' after the attack on Baltimore?",
+      "q": "Who wrote 'The Star-Spangled Banner' after watching the attack on Baltimore?",
       "choices": [
         "Dolley Madison",
-        "Thomas Jefferson",
-        "James Madison",
+        "Francis Hopkinson",
+        "John Philip Sousa",
         "Francis Scott Key"
       ],
       "correct": 3
     },
     {
       "id": "w12-004",
-      "q": "What did the British force do to Washington, D.C. in 1814?",
+      "q": "Which city did British forces capture and burn in 1814 after winning the Battle of Bladensburg?",
       "choices": [
-        "Blocked the Mississippi",
-        "Sank the Constitution",
-        "Won at New Orleans",
-        "Burned Washington, D.C."
+        "Baltimore",
+        "Washington, D.C.",
+        "Philadelphia",
+        "Alexandria"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "w12-005",
@@ -59,223 +59,223 @@
     },
     {
       "id": "w12-006",
-      "q": "Which president was in office when the War of 1812 began?",
+      "q": "Which U.S. president was in office when the War of 1812 began?",
       "choices": [
-        "John Adams",
         "Thomas Jefferson",
-        "George Washington",
+        "James Monroe",
+        "John Adams",
         "James Madison"
       ],
       "correct": 3
     },
     {
       "id": "w12-007",
-      "q": "What 1814 treaty ended the War of 1812?",
+      "q": "Which treaty signed in December 1814 ended the War of 1812?",
       "choices": [
-        "Treaty of Versailles",
+        "Treaty of Paris",
         "Jay Treaty",
         "Treaty of Ghent",
-        "Treaty of Paris"
+        "Treaty of Versailles"
       ],
       "correct": 2
     },
     {
       "id": "w12-008",
-      "q": "Which Great Lakes naval victory gave the U.S. control of Lake Erie?",
+      "q": "Which 1813 naval victory gave the United States control of Lake Erie?",
       "choices": [
-        "Battle of Plattsburgh",
-        "Battle of New Orleans",
         "Battle of Lake Erie",
-        "Battle of Baltimore"
+        "Battle of Lake Huron",
+        "Battle of Plattsburgh",
+        "Battle of York"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "w12-009",
-      "q": "What nickname was given to the U.S. frigate Constitution after its victories?",
+      "q": "What nickname did the USS Constitution earn during the War of 1812?",
       "choices": [
         "Old Ironsides",
-        "The Wasp",
-        "The Flying Cloud",
-        "The Eagle"
+        "The Ironclad",
+        "Old Reliable",
+        "The Wooden Wall"
       ],
       "correct": 0
     },
     {
       "id": "w12-010",
-      "q": "Which country was a British ally of Native American forces in the Northwest?",
+      "q": "Which 1814 battle saw Andrew Jackson defeat the Red Stick Creek?",
       "choices": [
-        "Spanish Florida",
-        "The Sioux Nation only",
-        "French Canada",
-        "Tecumseh's confederacy"
+        "Battle of Tippecanoe",
+        "Battle of the Thames",
+        "Battle of Chippewa",
+        "Battle of Horseshoe Bend"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "w12-011",
-      "q": "What city did U.S. forces capture and burn in 1813 in Canada?",
+      "q": "What city in Canada did U.S. forces capture and burn in 1813?",
       "choices": [
-        "Halifax",
         "Montreal",
-        "York (Toronto)",
+        "Halifax",
+        "York (now Toronto)",
         "Quebec City"
       ],
       "correct": 2
     },
     {
       "id": "w12-012",
-      "q": "Who was the U.S. naval hero known for 'We have met the enemy and they are ours'?",
+      "q": "Which naval officer reported, 'We have met the enemy and they are ours'?",
       "choices": [
         "Stephen Decatur",
         "Oliver Hazard Perry",
-        "John Paul Jones",
-        "Thomas Macdonough"
+        "Thomas Macdonough",
+        "Isaac Hull"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "w12-013",
-      "q": "What was the U.S. declaration that preceded the War of 1812?",
+      "q": "Which British general led the troops that burned Washington, D.C., in 1814?",
       "choices": [
-        "War declaration of 1812",
-        "Embargo Act",
-        "Non-Intercourse Act",
-        "Macon's Bill No. 2"
+        "Robert Ross",
+        "Isaac Brock",
+        "Gordon Drummond",
+        "Arthur Wellesley"
       ],
       "correct": 0
     },
     {
       "id": "w12-014",
-      "q": "Which city successfully defended Fort McHenry in September 1814?",
+      "q": "Which city's defenders held Fort McHenry during the British attack of September 1814?",
       "choices": [
-        "New Orleans",
-        "Washington, D.C.",
         "Philadelphia",
+        "Annapolis",
+        "Norfolk",
         "Baltimore"
       ],
       "correct": 3
     },
     {
       "id": "w12-015",
-      "q": "What practice by Britain angered Americans before the War of 1812?",
+      "q": "Which British practice of forcing sailors into service angered Americans before the war?",
       "choices": [
-        "Stamp taxes",
-        "Blockade of France only",
+        "Forced quartering of troops",
+        "Blockade of neutral harbors",
         "Impressment of sailors",
-        "Tea duties"
+        "Seizure of merchant cargoes"
       ],
       "correct": 2
     },
     {
       "id": "w12-016",
-      "q": "What war was fought between the US and Britain from 1812 to 1815?",
+      "q": "Which European war was the War of 1812 fought alongside?",
       "choices": [
-        "The Civil War",
-        "The Revolutionary War",
-        "The War of 1812",
-        "World War I"
+        "The Seven Years' War",
+        "The Napoleonic Wars",
+        "The Crimean War",
+        "The Thirty Years' War"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "w12-017",
-      "q": "What building was burned by British troops in Washington in 1814?",
+      "q": "Which first lady saved a famous portrait of George Washington before the British burned the White House?",
       "choices": [
-        "The White House / Capitol",
-        "The Alamo",
-        "Independence Hall",
-        "The Statue of Liberty"
+        "Dolley Madison",
+        "Martha Washington",
+        "Abigail Adams",
+        "Elizabeth Monroe"
       ],
       "correct": 0
     },
     {
       "id": "w12-018",
-      "q": "What national anthem was written during the War of 1812?",
+      "q": "Which American frigate defeated HMS Guerriere in August 1812?",
       "choices": [
-        "God Bless America",
-        "America the Beautiful",
-        "The Star-Spangled Banner",
-        "My Country 'Tis of Thee"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "w12-019",
-      "q": "Who was the US president during the War of 1812?",
-      "choices": [
-        "Thomas Jefferson",
-        "Abraham Lincoln",
-        "James Madison",
-        "George Washington"
+        "USS United States",
+        "USS Chesapeake",
+        "USS Constitution",
+        "USS Constellation"
       ],
       "correct": 2
     },
     {
-      "id": "w12-020",
-      "q": "What sea battle did Oliver Hazard Perry win?",
+      "id": "w12-019",
+      "q": "Which state was admitted to the Union in April 1812, weeks before the war began?",
       "choices": [
-        "The Battle of Midway",
-        "The Battle of Gettysburg",
-        "The Battle of Lake Erie",
-        "The Battle of the Bulge"
+        "Louisiana",
+        "Indiana",
+        "Mississippi",
+        "Illinois"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "w12-020",
+      "q": "Which U.S. commander won the Battle of Plattsburgh on Lake Champlain in 1814?",
+      "choices": [
+        "Oliver Hazard Perry",
+        "Stephen Decatur",
+        "Isaac Hull",
+        "Thomas Macdonough"
       ],
       "correct": 3
     },
     {
       "id": "w12-021",
-      "q": "What Native American leader fought with the British in the Northwest?",
+      "q": "Which Shawnee leader fought alongside the British in the Northwest until his death in 1813?",
       "choices": [
         "Tecumseh",
         "Sitting Bull",
         "Geronimo",
-        "Crazy Horse"
+        "Chief Joseph"
       ],
       "correct": 0
     },
     {
       "id": "w12-022",
-      "q": "What treaty ended the War of 1812?",
+      "q": "What did the Treaty of Ghent do to the borders of the United States and Canada?",
       "choices": [
-        "The Treaty of Versailles",
-        "The Treaty of Ghent",
-        "The Treaty of Paris",
-        "The Treaty of Ghent and Paris"
+        "Drew a new border at the Ohio River",
+        "Restored the pre-war boundaries",
+        "Transferred Canada to the United States",
+        "Closed the Great Lakes to shipping"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "w12-023",
-      "q": "What is the US national anthem's famous opening word?",
+      "q": "Who commanded USS Constitution when it defeated HMS Java in December 1812?",
       "choices": [
-        "Oh beautiful",
-        "America",
-        "O",
-        "Hail"
+        "Isaac Hull",
+        "Stephen Decatur",
+        "William Bainbridge",
+        "James Lawrence"
       ],
       "correct": 2
     },
     {
       "id": "w12-024",
-      "q": "What city did the British try to capture in 1814 and where Fort McHenry held?",
+      "q": "Who succeeded James Madison as U.S. president in 1817 after serving as his secretary of state?",
       "choices": [
-        "Denver",
-        "New York",
-        "Philadelphia",
-        "Baltimore"
+        "John Quincy Adams",
+        "James Monroe",
+        "Henry Clay",
+        "Andrew Jackson"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "w12-025",
-      "q": "What future president won the Battle of New Orleans?",
+      "q": "Which U.S. naval captain cried 'Don't give up the ship' during the War of 1812?",
       "choices": [
-        "Andrew Jackson",
-        "James Madison",
-        "James Monroe",
-        "John Adams"
+        "Stephen Decatur",
+        "Isaac Hull",
+        "Oliver Hazard Perry",
+        "James Lawrence"
       ],
-      "correct": 0
+      "correct": 3
     }
   ]
 }

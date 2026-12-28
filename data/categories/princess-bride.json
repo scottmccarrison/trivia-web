@@ -4,7 +4,7 @@
   "questions": [
     {
       "id": "pb-001",
-      "q": "Who is the farm boy turned hero?",
+      "q": "Who is the farm boy turned hero in The Princess Bride?",
       "choices": [
         "Westley",
         "Fezzik",
@@ -15,18 +15,18 @@
     },
     {
       "id": "pb-002",
-      "q": "Who is the princess / true love?",
+      "q": "Who is the princess who is Westley's true love?",
       "choices": [
         "Aurora",
         "Jasmine",
         "Fiona",
         "Buttercup"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "pb-003",
-      "q": "Who says Inconceivable!?",
+      "q": "Who says \"Inconceivable!\" in The Princess Bride?",
       "choices": [
         "Fezzik",
         "Inigo",
@@ -37,18 +37,18 @@
     },
     {
       "id": "pb-004",
-      "q": "Who is the kind giant?",
+      "q": "Who is the gentle giant who travels with Vizzini?",
       "choices": [
         "Vizzini",
         "Fezzik",
         "Inigo",
         "Westley"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "pb-005",
-      "q": "Who is the swordsman seeking revenge?",
+      "q": "Who is the swordsman seeking revenge for his father?",
       "choices": [
         "Inigo Montoya",
         "Westley",
@@ -59,18 +59,18 @@
     },
     {
       "id": "pb-006",
-      "q": "What is Inigo's famous speech about?",
+      "q": "What physical feature gives Count Rugen his name in the story?",
       "choices": [
-        "Cooking",
-        "Farming",
-        "Laundry",
-        "His father / revenge and honor"
+        "He has a scarred face",
+        "He walks with a limp",
+        "He has six fingers on one hand",
+        "He wears an iron mask"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "pb-007",
-      "q": "What is Westley's nickname when masked?",
+      "q": "What name does Westley take when he is masked as a pirate?",
       "choices": [
         "The Red Baron",
         "The Grey Fox",
@@ -81,69 +81,69 @@
     },
     {
       "id": "pb-008",
-      "q": "Who is Prince Humperdinck?",
+      "q": "What pastime is Prince Humperdinck obsessed with?",
       "choices": [
-        "The cook",
-        "The scheming prince",
-        "The hero",
-        "The giant"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "pb-009",
-      "q": "Who is the farm boy turned hero in The Princess Bride?",
-      "choices": [
-        "Westley",
-        "Inigo",
-        "Fezzik",
-        "Humperdinck"
+        "Hunting",
+        "Sailing",
+        "Gambling",
+        "Falconry"
       ],
       "correct": 0
     },
     {
-      "id": "pb-010",
-      "q": "Who says \"Inconceivable!\"?",
+      "id": "pb-009",
+      "q": "Which actor plays Westley in the 1987 film?",
       "choices": [
-        "Inigo",
-        "Fezzik",
-        "Humperdinck",
-        "Vizzini"
+        "Mandy Patinkin",
+        "Cary Elwes",
+        "Chris Sarandon",
+        "Christopher Guest"
       ],
       "correct": 1
     },
     {
-      "id": "pb-011",
-      "q": "Who is the six-fingered man Count?",
+      "id": "pb-010",
+      "q": "Which actor plays Vizzini in the 1987 film?",
       "choices": [
-        "Count Vizzini",
-        "Count Fezzik",
-        "Count Rugen",
-        "Count Humperdinck"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "pb-012",
-      "q": "What does Westley say a lot?",
-      "choices": [
-        "Hello, my name is",
-        "As you wish",
-        "Inconceivable",
-        "Have fun storming the castle"
+        "André the Giant",
+        "Chris Sarandon",
+        "Billy Crystal",
+        "Wallace Shawn"
       ],
       "correct": 3
     },
     {
-      "id": "pb-013",
-      "q": "Who is Miracle Max?",
+      "id": "pb-011",
+      "q": "Who is the six-fingered man that Inigo Montoya seeks to kill?",
       "choices": [
-        "A miracle worker who revives Westley",
-        "A priest",
-        "A coach",
-        "A giant"
+        "Prince Humperdinck",
+        "Count Rugen",
+        "The Dread Pirate Roberts",
+        "The Albino"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pb-012",
+      "q": "What phrase does Westley repeatedly say to Buttercup?",
+      "choices": [
+        "As you wish",
+        "As you command",
+        "At your service",
+        "If you insist"
       ],
       "correct": 0
+    },
+    {
+      "id": "pb-013",
+      "q": "Who is Miracle Max in The Princess Bride?",
+      "choices": [
+        "A village priest",
+        "A stagecoach driver",
+        "A healer who revives Westley",
+        "A castle guard"
+      ],
+      "correct": 2
     },
     {
       "id": "pb-014",
@@ -154,172 +154,172 @@
         "Jack Black",
         "Billy Crystal"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "pb-015",
-      "q": "What is the name of the book / story framing device?",
+      "q": "How is the story framed in The Princess Bride?",
       "choices": [
-        "A movie only",
-        "A letter",
-        "A grandfather reads the book to a boy",
-        "A diary"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "pb-016",
-      "q": "What is the name of the Cliffs of Insanity?",
-      "choices": [
-        "A desert",
-        "A giant cliff they climb",
-        "A castle",
-        "A forest"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "pb-017",
-      "q": "What is the name of the Fire Swamp?",
-      "choices": [
-        "A dangerous swamp with R.O.U.S.s",
-        "A candy land",
-        "A beach",
-        "A city"
+        "A grandfather reads to his sick grandson",
+        "A historian recounts a royal chronicle",
+        "A sailor tells tales to his crew",
+        "A witch narrates from a magic mirror"
       ],
       "correct": 0
     },
     {
-      "id": "pb-018",
-      "q": "What are R.O.U.S.s?",
+      "id": "pb-016",
+      "q": "What are the Cliffs of Insanity?",
       "choices": [
-        "Racing horses",
-        "Royal guards",
-        "Rope snakes",
-        "Rodents Of Unusual Size"
+        "A cursed desert of shifting sands",
+        "A towering sea cliff the rivals climb",
+        "A labyrinth beneath the castle",
+        "A haunted forest on the frontier"
       ],
       "correct": 1
     },
     {
-      "id": "pb-019",
-      "q": "What is the name of the sword fight on the cliffs?",
+      "id": "pb-017",
+      "q": "What is the Fire Swamp?",
       "choices": [
-        "Inigo vs Rugen",
-        "Vizzini vs Westley",
-        "Westley vs Inigo",
-        "Westley vs Fezzik"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "pb-020",
-      "q": "Who wins the sword fight on the cliffs?",
-      "choices": [
-        "Rugen",
-        "Westley and Inigo (they respect each other / Westley wins but Inigo survives)",
-        "Fezzik",
-        "Humperdinck"
+        "A barren desert with scorching sandstorms",
+        "A frozen bog patrolled by castle guards",
+        "A dense jungle full of poisonous vines",
+        "A treacherous marsh with fire spouts and giant rodents"
       ],
       "correct": 3
     },
     {
-      "id": "pb-021",
-      "q": "What is the name of the Battle of Wits?",
+      "id": "pb-018",
+      "q": "What does the acronym R.O.U.S. stand for in the story?",
       "choices": [
-        "The poisoned cup scene with Vizzini",
-        "The sword fight",
-        "The fire swamp",
-        "The wedding"
+        "Rats Of Unusual Strength",
+        "Rodents Of Uncanny Speed",
+        "Rodents Of Unusual Size",
+        "Rats Of Underground Sewers"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pb-019",
+      "q": "Who fights the sword duel atop the Cliffs of Insanity?",
+      "choices": [
+        "Inigo and Count Rugen",
+        "Westley and Inigo Montoya",
+        "Westley and Prince Humperdinck",
+        "Fezzik and Westley"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pb-020",
+      "q": "Who wins the sword fight with Inigo on the cliffs?",
+      "choices": [
+        "Westley",
+        "Fezzik",
+        "Prince Humperdinck",
+        "Count Rugen"
       ],
       "correct": 0
     },
     {
+      "id": "pb-021",
+      "q": "What is the \"battle of wits\" in The Princess Bride?",
+      "choices": [
+        "A riddle contest with the clergyman",
+        "A chess match with the prince",
+        "A poisoned-cup bluff with Vizzini",
+        "A truce negotiated with Fezzik"
+      ],
+      "correct": 2
+    },
+    {
       "id": "pb-022",
-      "q": "What is the poison called in the Battle of Wits?",
+      "q": "What is the deadly powder used in the battle of wits?",
       "choices": [
         "Deadly nightshade",
         "Miracle dust",
         "Truth serum",
         "Iocane powder"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "pb-023",
-      "q": "Who is Buttercup's true love before the prince?",
+      "q": "Who is Buttercup's true love?",
       "choices": [
-        "Fezzik",
-        "Vizzini",
+        "Prince Humperdinck",
         "Westley",
-        "Humperdinck"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "pb-024",
-      "q": "What is the name of the giant's favorite rhyme style?",
-      "choices": [
-        "Max raps",
-        "Fezzik rhymes",
-        "Inigo poems",
-        "Vizzini songs"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "pb-025",
-      "q": "What does Inigo say when he finds Westley mostly dead?",
-      "choices": [
-        "He seeks Miracle Max",
-        "He gives up",
-        "He marries Buttercup",
-        "He becomes a pirate"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pb-026",
-      "q": "What is the name of the swamp creatures?",
-      "choices": [
-        "ROUS rats only",
-        "Fire eels",
-        "Mud dragons",
-        "R.O.U.S.s"
+        "Count Rugen",
+        "Vizzini"
       ],
       "correct": 1
     },
     {
-      "id": "pb-027",
-      "q": "What is the name of the villain's torture machine?",
+      "id": "pb-024",
+      "q": "How does Fezzik famously like to use words?",
       "choices": [
-        "The Rack",
-        "The Needle",
-        "The Machine",
-        "The Pit"
+        "Making up rhymes",
+        "Telling long stories",
+        "Singing sea shanties",
+        "Reciting royal decrees"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pb-025",
+      "q": "What do Inigo and Fezzik do when they find Westley \"mostly dead\"?",
+      "choices": [
+        "They challenge Humperdinck to a duel",
+        "They sail to Guilder for a doctor",
+        "They carry him to Miracle Max",
+        "They hide him in the Fire Swamp"
       ],
       "correct": 2
     },
     {
-      "id": "pb-028",
-      "q": "What is the name of the story's famous line about true love?",
+      "id": "pb-026",
+      "q": "Who says the line \"Have fun storming the castle!\"?",
       "choices": [
-        "Winter is coming",
-        "True love / as you wish",
-        "To infinity",
-        "May the odds"
+        "Prince Humperdinck",
+        "The Albino",
+        "Buttercup",
+        "Miracle Max's wife"
       ],
       "correct": 3
     },
     {
-      "id": "pb-029",
-      "q": "What is the name of the Impressive Clergyman?",
+      "id": "pb-027",
+      "q": "What is Count Rugen's torture device called?",
       "choices": [
-        "The Impressive Clergyman",
-        "The Priest",
-        "The Bishop",
-        "The Pastor"
+        "The Rack",
+        "The Machine",
+        "The Needle",
+        "The Pit"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pb-028",
+      "q": "What does Westley really mean when he says \"As you wish\" to Buttercup?",
+      "choices": [
+        "I love you",
+        "I obey your orders",
+        "I promise to return",
+        "I forgive you"
       ],
       "correct": 0
+    },
+    {
+      "id": "pb-029",
+      "q": "What does the Impressive Clergyman mispronounce as \"mawage\"?",
+      "choices": [
+        "Carriage",
+        "Courage",
+        "Marriage",
+        "Vegetable"
+      ],
+      "correct": 2
     },
     {
       "id": "pb-030",
@@ -330,11 +330,11 @@
         "Vizzini",
         "The Impressive Clergyman"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "pb-031",
-      "q": "What is the name of the prince's kingdom?",
+      "q": "What is the name of Prince Humperdinck's kingdom?",
       "choices": [
         "Arendelle",
         "Agrabah",
@@ -345,102 +345,102 @@
     },
     {
       "id": "pb-032",
-      "q": "What is the neighboring kingdom?",
+      "q": "Which kingdom neighbors Prince Humperdinck's realm of Florin?",
       "choices": [
         "Narnia",
         "Guilder",
-        "Florin",
-        "Agrabah"
+        "Agrabah",
+        "Arendelle"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "pb-033",
-      "q": "What is the name of the swamp / fire pits?",
+      "q": "Which actor plays Inigo Montoya in the 1987 film?",
       "choices": [
-        "The Fire Swamp",
-        "The Dark Forest",
-        "The Sand Sea",
-        "The Ice Caves"
+        "Cary Elwes",
+        "Chris Sarandon",
+        "Christopher Guest",
+        "Mandy Patinkin"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "pb-034",
-      "q": "What is the name of the famous swordsman's quest?",
+      "q": "What is Inigo Montoya's lifelong quest?",
       "choices": [
-        "Find a princess",
-        "Win a race",
-        "Cook a meal",
-        "Kill the six-fingered man"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "pb-035",
-      "q": "What is the name of the giant's strength scene?",
-      "choices": [
-        "A race",
-        "A dance",
-        "Fezzik's strength / boulder",
-        "A sword fight"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "pb-036",
-      "q": "What is the name of the mostly dead / all dead joke?",
-      "choices": [
-        "The wedding",
-        "Miracle Max's \"mostly dead\" line",
-        "The poison scene",
-        "The fire swamp"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "pb-037",
-      "q": "What is the name of the author?",
-      "choices": [
-        "William Goldman",
-        "Rob Reiner",
-        "Cary Elwes",
-        "Mandy Patinkin"
+        "To avenge his father's death",
+        "To win a royal tournament",
+        "To rescue a captured princess",
+        "To become a pirate"
       ],
       "correct": 0
     },
     {
-      "id": "pb-038",
-      "q": "What is the name of the movie director?",
+      "id": "pb-035",
+      "q": "Who is Fezzik's boss when we first meet him?",
       "choices": [
-        "Steven Spielberg",
-        "John Hughes",
-        "Wes Anderson",
-        "Rob Reiner"
+        "Prince Humperdinck",
+        "Vizzini",
+        "Count Rugen",
+        "The Dread Pirate Roberts"
       ],
       "correct": 1
     },
     {
-      "id": "pb-039",
-      "q": "What is the name of the boy in the framing story?",
+      "id": "pb-036",
+      "q": "What does Miracle Max say \"mostly dead\" means?",
       "choices": [
-        "The son",
-        "The student",
-        "The grandson",
-        "The nephew"
+        "Mostly dead is completely hopeless",
+        "Mostly dead is beyond all aid",
+        "Mostly dead is slightly alive",
+        "Mostly dead is only sleeping"
       ],
       "correct": 2
     },
     {
-      "id": "pb-040",
-      "q": "What is the name of the famous sword phrase Inigo says?",
+      "id": "pb-037",
+      "q": "Who wrote the novel The Princess Bride?",
       "choices": [
-        "Mawage",
-        "Hello. My name is Inigo Montoya. You killed my father. Prepare to die.",
-        "As you wish",
-        "Inconceivable"
+        "Rob Reiner",
+        "Cary Elwes",
+        "Mandy Patinkin",
+        "William Goldman"
       ],
       "correct": 3
+    },
+    {
+      "id": "pb-038",
+      "q": "Who directed the 1987 film The Princess Bride?",
+      "choices": [
+        "Rob Reiner",
+        "Steven Spielberg",
+        "John Hughes",
+        "Wes Anderson"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pb-039",
+      "q": "How is the boy in the framing story related to the grandfather?",
+      "choices": [
+        "He is the grandfather's nephew",
+        "He is the grandfather's grandson",
+        "He is the grandfather's student",
+        "He is the grandfather's neighbor"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pb-040",
+      "q": "What completes Inigo Montoya's famous line, \"Hello! My name is Inigo Montoya. You killed my father...\"?",
+      "choices": [
+        "Have at you!",
+        "En garde!",
+        "Prepare to die.",
+        "Defend yourself!"
+      ],
+      "correct": 2
     }
   ]
 }

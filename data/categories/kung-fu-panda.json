@@ -4,410 +4,410 @@
   "questions": [
     {
       "id": "kfp-001",
-      "q": "Who is the panda hero?",
+      "q": "What is the name of the panda who becomes the Dragon Warrior in the first film?",
       "choices": [
         "Po",
-        "Tigress",
-        "Shifu",
-        "Tai Lung"
+        "Li Shan",
+        "Mr. Ping",
+        "Zhen"
       ],
       "correct": 0
     },
     {
       "id": "kfp-002",
-      "q": "What is Po's favorite food?",
+      "q": "In which year was the first Kung Fu Panda film released?",
       "choices": [
-        "Salad",
-        "Soap",
-        "Rocks",
-        "Noodles and dumplings"
+        "2004",
+        "2006",
+        "2008",
+        "2010"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "kfp-003",
-      "q": "Who is the wise red panda master?",
+      "q": "Who is the strict red panda master who trains the Furious Five?",
       "choices": [
-        "Tigress",
-        "Mantis",
+        "Master Oogway",
         "Master Shifu",
-        "Oogway"
+        "Master Thundering Rhino",
+        "Master Storming Ox"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "kfp-004",
-      "q": "Who is the wise tortoise master?",
+      "q": "What kind of animal is Grand Master Oogway?",
       "choices": [
-        "Crane",
-        "Master Oogway",
-        "Shifu",
-        "Po"
+        "A Galapagos tortoise",
+        "A red panda",
+        "A snow leopard",
+        "A golden monkey"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "kfp-005",
-      "q": "What is Po's dream early on?",
+      "q": "What does Po dream of becoming at the start of the first film?",
       "choices": [
-        "To do kung fu and be a hero",
-        "To be a chef",
-        "To sleep",
-        "To farm"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "kfp-006",
-      "q": "Who is the fierce tiger warrior?",
-      "choices": [
-        "Viper",
-        "Crane",
-        "Monkey",
-        "Tigress"
+        "A traveling storyteller",
+        "A palace guard",
+        "A noodle shop owner",
+        "A kung fu master"
       ],
       "correct": 3
     },
     {
-      "id": "kfp-007",
-      "q": "Who is the villain snow leopard in the first film?",
+      "id": "kfp-006",
+      "q": "Which actress voices Tigress in the Kung Fu Panda films?",
       "choices": [
-        "Chameleon",
-        "Shen",
-        "Tai Lung",
-        "Kai"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "kfp-008",
-      "q": "What is the Dragon Warrior idea?",
-      "choices": [
-        "A farmer",
-        "A chosen kung fu hero",
-        "A chef title",
-        "A pilot"
+        "Lucy Liu",
+        "Angelina Jolie",
+        "Kate Hudson",
+        "Awkwafina"
       ],
       "correct": 1
     },
     {
-      "id": "kfp-009",
-      "q": "Who is Master Oogway known for?",
+      "id": "kfp-007",
+      "q": "Who is the snow leopard villain of the first Kung Fu Panda film?",
       "choices": [
-        "Jokes",
-        "Sleeping",
-        "Farming",
-        "Wisdom and calm quotes"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "kfp-010",
-      "q": "What is the Jade Palace?",
-      "choices": [
-        "A farm",
-        "A boat",
-        "Where the kung fu masters train",
-        "A mall"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "kfp-011",
-      "q": "What is one of Shifu's early doubts?",
-      "choices": [
-        "Whether Po can be the hero",
-        "Who to cook for",
-        "Where to sleep",
-        "What to farm"
+        "Tai Lung",
+        "Lord Shen",
+        "General Kai",
+        "The Chameleon"
       ],
       "correct": 0
     },
     {
-      "id": "kfp-012",
-      "q": "What is Po's skill growth?",
+      "id": "kfp-008",
+      "q": "What title does Oogway unexpectedly bestow on Po in the first film?",
       "choices": [
-        "Quit",
-        "Hide",
-        "Sleep",
-        "From noodle fan to Dragon Warrior"
+        "Grand Master",
+        "Spiritual Leader",
+        "Dragon Warrior",
+        "Master of Chi"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kfp-009",
+      "q": "Which actor voices Grand Master Oogway in the films?",
+      "choices": [
+        "James Hong",
+        "Randall Duk Kim",
+        "George Takei",
+        "Pat Morita"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kfp-010",
+      "q": "What is the Jade Palace in the films?",
+      "choices": [
+        "The masters' mountain training hall",
+        "Mr. Ping's noodle restaurant",
+        "The prison built to hold Tai Lung",
+        "Shen's royal palace in Gongmen City"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kfp-011",
+      "q": "Why is Shifu unhappy when Oogway names Po the Dragon Warrior?",
+      "choices": [
+        "He wanted Tigress to get the title",
+        "He thought the title had been abolished",
+        "He doubted the panda deserved it",
+        "He was no longer allowed to teach"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kfp-012",
+      "q": "What does the Dragon Scroll actually contain when Po opens it?",
+      "choices": [
+        "A list of secret fighting techniques",
+        "A map to the hidden panda village",
+        "The history of kung fu in China",
+        "A blank, reflective surface"
       ],
       "correct": 3
     },
     {
       "id": "kfp-013",
-      "q": "What kind of animal is Po?",
+      "q": "What does Mr. Ping want Po to do instead of becoming a kung fu master?",
       "choices": [
-        "A crane",
-        "A panda",
-        "A tiger",
-        "A monkey"
+        "Train at the Jade Palace full-time",
+        "Take over the family noodle shop",
+        "Move to Gongmen City",
+        "Lead the Furious Five"
       ],
       "correct": 1
     },
     {
       "id": "kfp-014",
-      "q": "Who is Po's father figure / noodle shop dad?",
+      "q": "Which actor voices Po's adoptive father, Mr. Ping?",
       "choices": [
-        "Shifu",
-        "Oogway",
-        "Tigress",
-        "Mr. Ping"
+        "James Hong",
+        "Randall Duk Kim",
+        "Jackie Chan",
+        "Seth Rogen"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "kfp-015",
-      "q": "What does Mr. Ping sell?",
+      "q": "What does Mr. Ping's shop in the Valley of Peace mainly sell?",
       "choices": [
-        "Bread",
-        "Sushi",
-        "Noodles",
-        "Pizza"
+        "Steamed buns and tea",
+        "Roast meats and rice",
+        "Noodles and soup",
+        "Dumplings and cakes"
       ],
       "correct": 2
     },
     {
       "id": "kfp-016",
-      "q": "Who is the red panda master who trains Po?",
+      "q": "Which actor voices Master Shifu in the first two films?",
       "choices": [
-        "Shifu",
-        "Oogway",
-        "Tigress",
-        "Crane"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "kfp-017",
-      "q": "Who is the fierce tiger in the Furious Five?",
-      "choices": [
-        "Viper",
-        "Mantis",
-        "Crane",
-        "Tigress"
+        "Ian McShane",
+        "Gary Oldman",
+        "J.K. Simmons",
+        "Dustin Hoffman"
       ],
       "correct": 3
     },
     {
-      "id": "kfp-018",
-      "q": "Who is the monkey in the Furious Five?",
+      "id": "kfp-017",
+      "q": "Who is the tiger member of the Furious Five?",
       "choices": [
-        "Crane",
-        "Viper",
-        "Monkey",
-        "Mantis"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "kfp-019",
-      "q": "Who is the snake in the Furious Five?",
-      "choices": [
-        "Monkey",
         "Viper",
         "Tigress",
+        "Crane",
         "Mantis"
       ],
       "correct": 1
     },
     {
-      "id": "kfp-020",
-      "q": "Who is the crane in the Furious Five?",
+      "id": "kfp-018",
+      "q": "Which actor voices Monkey in the Furious Five?",
       "choices": [
-        "Crane",
-        "Viper",
-        "Monkey",
-        "Mantis"
+        "Jackie Chan",
+        "Seth Rogen",
+        "David Cross",
+        "James Hong"
       ],
       "correct": 0
     },
     {
-      "id": "kfp-021",
-      "q": "Who is the tiny insect kung fu master?",
+      "id": "kfp-019",
+      "q": "Which actress voices Viper in the Furious Five?",
       "choices": [
-        "Crane",
-        "Viper",
-        "Tigress",
-        "Mantis"
+        "Angelina Jolie",
+        "Kate Hudson",
+        "Awkwafina",
+        "Lucy Liu"
       ],
       "correct": 3
     },
     {
-      "id": "kfp-022",
-      "q": "What is the name of the legendary dragon scroll?",
+      "id": "kfp-020",
+      "q": "Which actor voices Crane in the Furious Five?",
       "choices": [
-        "The Jade Scroll",
-        "The Noodle Scroll",
-        "The Dragon Scroll",
-        "The Peach Scroll"
+        "Seth Rogen",
+        "Jackie Chan",
+        "David Cross",
+        "Danny McBride"
       ],
       "correct": 2
     },
     {
-      "id": "kfp-023",
-      "q": "What is the name of the evil peacock villain in Kung Fu Panda 2?",
+      "id": "kfp-021",
+      "q": "Which of these is not a member of the Furious Five?",
       "choices": [
-        "Lord Shen",
+        "Viper",
         "Tai Lung",
-        "Kai",
-        "Oogway"
+        "Mantis",
+        "Crane"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kfp-022",
+      "q": "Which of his students did Shifu once believe would become the Dragon Warrior?",
+      "choices": [
+        "Tai Lung",
+        "Tigress",
+        "Crane",
+        "Monkey"
       ],
       "correct": 0
     },
     {
+      "id": "kfp-023",
+      "q": "Who is the villain who tries to conquer China with cannons in Kung Fu Panda 2?",
+      "choices": [
+        "General Kai",
+        "Tai Lung",
+        "Lord Shen",
+        "The Chameleon"
+      ],
+      "correct": 2
+    },
+    {
       "id": "kfp-024",
-      "q": "What is the name of the villain in Kung Fu Panda 3?",
+      "q": "Which villain escapes the Spirit Realm in Kung Fu Panda 3?",
       "choices": [
         "Tai Lung",
         "Lord Shen",
-        "Shifu",
-        "Kai"
+        "The Chameleon",
+        "General Kai"
       ],
       "correct": 3
     },
     {
       "id": "kfp-025",
-      "q": "What is the name of the panda village / panda family?",
+      "q": "What does Po learn about his origins in Kung Fu Panda 2?",
       "choices": [
-        "The Jade Palace",
-        "The Valley of Peace",
-        "The panda village",
-        "The noodle shop"
+        "His mother hid him in a radish crate to save him",
+        "He was raised in the Jade Palace as a cub",
+        "He was born and raised in Gongmen City",
+        "He was trained as a cub by Master Rhino"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "kfp-026",
-      "q": "What is the name of the city / valley where Po lives?",
+      "q": "What is the name of the valley where Po lives in the films?",
       "choices": [
-        "The Spirit Realm",
+        "Gongmen Valley",
         "The Valley of Peace",
-        "Gongmen City",
-        "The Panda Village"
+        "The Jade Valley",
+        "Juniper Valley"
       ],
       "correct": 1
     },
     {
       "id": "kfp-027",
-      "q": "What is the name of Po's secret to kung fu?",
+      "q": "What is the secret ingredient in Mr. Ping's famous soup?",
       "choices": [
-        "His love of food and heart / be yourself",
-        "Super strength",
-        "Flying",
-        "Invisibility"
+        "Peach kernels from the palace garden",
+        "Water from the Jade Palace spring",
+        "Nothing at all",
+        "A sauce passed down for generations"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "kfp-028",
-      "q": "What is the name of the Furious Five as a team?",
+      "q": "Which studio produced the original 2008 Kung Fu Panda film?",
       "choices": [
-        "The Dragon Five",
-        "The Kung Fu Five",
-        "The Jade Five",
-        "The Furious Five"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "kfp-029",
-      "q": "What is the name of the dumpling / noodle training scene style?",
-      "choices": [
-        "Chopstick dumpling training",
-        "Sword training",
-        "Archery",
-        "Cooking"
+        "DreamWorks Animation",
+        "Pixar Animation Studios",
+        "Blue Sky Studios",
+        "Illumination Entertainment"
       ],
       "correct": 0
     },
     {
-      "id": "kfp-030",
-      "q": "What is the name of the spirit realm / afterlife in KFP 3?",
+      "id": "kfp-029",
+      "q": "How does Shifu train Po in the first film?",
       "choices": [
-        "The Dragon Realm",
-        "The Jade Realm",
-        "The Panda Realm",
-        "The Spirit Realm"
+        "By making him copy the Five in silence",
+        "By drilling him with wooden dummies",
+        "By having him read the palace scrolls",
+        "By luring him with food during practice"
       ],
       "correct": 3
     },
     {
-      "id": "kfp-031",
-      "q": "What is the name of Po's long-lost father?",
+      "id": "kfp-030",
+      "q": "Where does Oogway banish Kai after defeating him in Kung Fu Panda 3?",
       "choices": [
-        "Oogway",
-        "Shifu",
+        "The Jade Palace",
+        "The Spirit Realm",
+        "Gongmen City",
+        "The hidden panda village"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kfp-031",
+      "q": "What is the name of Po's biological father?",
+      "choices": [
+        "Mr. Ping",
+        "Master Shifu",
         "Li Shan",
-        "Mr. Ping"
+        "Grand Master Oogway"
       ],
       "correct": 2
     },
     {
       "id": "kfp-032",
-      "q": "What is the name of the goose who raised Po?",
+      "q": "What kind of animal is Po's adoptive father, Mr. Ping?",
       "choices": [
-        "Oogway",
-        "Mr. Ping",
-        "Li Shan",
-        "Shifu"
+        "A goose",
+        "A duck",
+        "A swan",
+        "A crane"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kfp-033",
+      "q": "Which actor provides the voice of Po?",
+      "choices": [
+        "Seth Rogen",
+        "Jackie Chan",
+        "Dustin Hoffman",
+        "Jack Black"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "kfp-034",
+      "q": "Who is the shapeshifting sorceress villain of Kung Fu Panda 4?",
+      "choices": [
+        "Zhen",
+        "The Chameleon",
+        "The Soothsayer",
+        "Mei Mei"
       ],
       "correct": 1
     },
     {
-      "id": "kfp-033",
-      "q": "Who provides the voice of Po?",
+      "id": "kfp-035",
+      "q": "In which film does Po meet his biological father for the first time?",
       "choices": [
-        "Jack Black",
-        "Seth Rogen",
-        "Dustin Hoffman",
+        "Kung Fu Panda 2",
+        "Kung Fu Panda 3",
+        "Kung Fu Panda 4",
+        "Kung Fu Panda"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kfp-036",
+      "q": "Which actress voices the Chameleon in Kung Fu Panda 4?",
+      "choices": [
+        "Viola Davis",
+        "Awkwafina",
+        "Lucy Liu",
         "Angelina Jolie"
       ],
       "correct": 0
     },
     {
-      "id": "kfp-034",
-      "q": "What is the name of the villain in Kung Fu Panda 4?",
-      "choices": [
-        "The Chameleon",
-        "Kai",
-        "Lord Shen",
-        "Tai Lung"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "kfp-035",
-      "q": "What is the name of the Kung Fu Panda movie where Po meets his panda family?",
-      "choices": [
-        "Kung Fu Panda 3",
-        "Kung Fu Panda 2",
-        "Kung Fu Panda 4",
-        "Kung Fu Panda"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "kfp-036",
-      "q": "Who is the leader of the Furious Five?",
-      "choices": [
-        "Tigress",
-        "Monkey",
-        "Crane",
-        "Viper"
-      ],
-      "correct": 0
-    },
-    {
       "id": "kfp-037",
-      "q": "What is the name of the move Po uses to defeat Tai Lung?",
+      "q": "What finishing move does Po use to defeat Tai Lung in the first film?",
       "choices": [
-        "The Wuxi Finger Hold",
-        "The Dragon Strike",
-        "The Panda Punch",
-        "The Noodle Slam"
+        "The Jade Finger Lock",
+        "The Dragon Palm Strike",
+        "The Belly Thunder Clap",
+        "The Wuxi Finger Hold"
       ],
-      "correct": 0
+      "correct": 3
     }
   ]
 }

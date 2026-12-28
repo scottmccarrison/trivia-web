@@ -4,278 +4,278 @@
   "questions": [
     {
       "id": "cld-001",
-      "q": "In what year did the Berlin Wall fall?",
+      "q": "How long did the Berlin Wall stand, from its building in 1961 to its opening in 1989?",
       "choices": [
-        "1989",
-        "1961",
-        "1991",
-        "1979"
+        "Twenty years",
+        "Twenty-five years",
+        "Twenty-eight years",
+        "Thirty-one years"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "cld-002",
-      "q": "What was the 1962 nuclear standoff between the U.S. and Soviet Union called?",
+      "q": "What was the 1962 standoff over Soviet missiles in Cuba called?",
       "choices": [
-        "Suez Crisis",
-        "Bay of Pigs",
-        "Berlin Airlift",
-        "Cuban Missile Crisis"
+        "The Suez Crisis",
+        "The Cuban Missile Crisis",
+        "The Berlin Blockade",
+        "The Prague Spring"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "cld-003",
-      "q": "The Korean War started in what year?",
+      "q": "In which year did the Korean War begin?",
       "choices": [
+        "1945",
         "1950",
-        "1912",
-        "1960",
-        "1945"
+        "1953",
+        "1960"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "cld-004",
-      "q": "Who was the first person to walk on the Moon?",
+      "q": "The 1969 Apollo 11 Moon landing was the high point of which Cold War rivalry?",
       "choices": [
-        "John Glenn",
-        "Neil Armstrong",
-        "Buzz Aldrin",
-        "Yuri Gagarin"
+        "The arms race",
+        "The Berlin airlift",
+        "The Marshall Plan",
+        "The space race"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "cld-005",
-      "q": "What policy aimed to contain the spread of communism after World War II?",
+      "q": "Which US policy aimed to stop the spread of communism after World War II?",
       "choices": [
-        "Isolationism",
-        "Manifest Destiny",
         "Containment",
-        "Appeasement"
+        "Isolationism",
+        "Appeasement",
+        "Manifest Destiny"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "cld-006",
-      "q": "Who was the first human to travel into space in 1961?",
+      "q": "Who became the first human in space in April 1961?",
       "choices": [
         "Alan Shepard",
+        "John Glenn",
         "Yuri Gagarin",
-        "Neil Armstrong",
-        "John Glenn"
+        "Gherman Titov"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "cld-007",
-      "q": "What wall divided Berlin from 1961 to 1989?",
+      "q": "What was the 1961 failed invasion of Cuba by CIA-backed exiles called?",
       "choices": [
-        "Brandenburg Gate",
-        "Checkpoint Charlie wall",
-        "Berlin Wall",
-        "Iron Curtain fence"
+        "The Havana Landing",
+        "The Bay of Pigs",
+        "The Santiago Invasion",
+        "The Cuban Intervention"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "cld-008",
-      "q": "What was the U.S. program that put men on the Moon called?",
+      "q": "Which military alliance was created by the Washington Treaty of 1949?",
       "choices": [
-        "Skylab",
-        "Apollo program",
-        "Gemini program",
-        "Mercury program"
+        "NATO",
+        "SEATO",
+        "CENTO",
+        "ANZUS"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "cld-009",
-      "q": "Which U.S. president delivered the \"Ich bin ein Berliner\" speech?",
+      "q": "Which US president declared \"Ich bin ein Berliner\" in 1963?",
       "choices": [
-        "John F. Kennedy",
-        "Ronald Reagan",
         "Harry Truman",
-        "Richard Nixon"
+        "Dwight Eisenhower",
+        "John F. Kennedy",
+        "Lyndon Johnson"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "cld-010",
-      "q": "What military alliance was formed by Western powers in 1949?",
+      "q": "What was the Soviet-led military alliance formed in 1955?",
       "choices": [
-        "Warsaw Pact",
-        "United Nations",
-        "League of Nations",
-        "NATO"
+        "The Warsaw Pact",
+        "Comecon",
+        "The Comintern",
+        "The Non-Aligned Movement"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "cld-011",
-      "q": "What was the Soviet-led military alliance formed in 1955?",
+      "q": "Which 1947 doctrine pledged US support for nations resisting communism?",
       "choices": [
-        "Warsaw Pact",
-        "Comecon",
-        "Comintern",
-        "NATO"
+        "The Monroe Doctrine",
+        "The Truman Doctrine",
+        "The Eisenhower Doctrine",
+        "The Brezhnev Doctrine"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "cld-012",
-      "q": "What 1947 doctrine pledged U.S. support for nations resisting communism?",
+      "q": "What US program sent aid to rebuild Western Europe after World War II?",
       "choices": [
-        "Monroe Doctrine",
-        "Truman Doctrine",
-        "Roosevelt Corollary",
-        "Marshall Plan"
+        "Lend-Lease",
+        "The Point Four Program",
+        "The Marshall Plan",
+        "The New Deal"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "cld-013",
-      "q": "What U.S. program sent economic aid to rebuild Western Europe?",
+      "q": "How many days did the Cuban Missile Crisis last in October 1962?",
       "choices": [
-        "Marshall Plan",
-        "Lend-Lease",
-        "Point Four Program",
-        "New Deal"
+        "Six days",
+        "Thirteen days",
+        "Twenty-one days",
+        "Thirty days"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "cld-014",
-      "q": "Who was the Soviet leader during the Cuban Missile Crisis?",
+      "q": "Which phrase did Winston Churchill use in 1946 for the divide across Europe?",
       "choices": [
-        "Leonid Brezhnev",
-        "Mikhail Gorbachev",
-        "Joseph Stalin",
-        "Nikita Khrushchev"
+        "The Bamboo Curtain",
+        "The Iron Curtain",
+        "The Eastern Front",
+        "The Berlin Divide"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "cld-015",
-      "q": "What 1991 event dissolved the Soviet Union?",
+      "q": "Which US senator gave his name to the anti-communist campaign of the early 1950s?",
       "choices": [
-        "Velvet Revolution",
-        "Tiananmen protests",
-        "Dissolution of the USSR",
-        "Fall of the Berlin Wall"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "cld-016",
-      "q": "What term described the U.S.-Soviet nuclear arms competition?",
-      "choices": [
-        "Space race",
-        "Arms race",
-        "Red scare",
-        "Cold front"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "cld-017",
-      "q": "What 1950-1953 conflict was a major Cold War hot war?",
-      "choices": [
-        "Korean War",
-        "Falklands War",
-        "Vietnam War",
-        "Gulf War"
+        "Joseph McCarthy",
+        "J. Edgar Hoover",
+        "Richard Nixon",
+        "Dean Acheson"
       ],
       "correct": 0
     },
     {
-      "id": "cld-018",
-      "q": "When was the United States National Security Agency established?",
+      "id": "cld-016",
+      "q": "How did the Western powers answer the Soviet blockade of West Berlin in 1948?",
       "choices": [
-        "July 26, 1908",
-        "July 1, 1973",
-        "November 25, 2002",
-        "November 4, 1952"
+        "With a naval convoy through the Baltic",
+        "With an immediate armored advance",
+        "With a trade embargo on the Soviet Union",
+        "With a year-long airlift of supplies"
       ],
       "correct": 3
     },
     {
-      "id": "cld-019",
-      "q": "What two superpowers were the main rivals in the Cold War?",
+      "id": "cld-017",
+      "q": "Which 1956 uprising was crushed by Soviet tanks in Budapest?",
       "choices": [
-        "China and Japan",
-        "Germany and Italy",
-        "The United States and the Soviet Union",
-        "Britain and France"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "cld-020",
-      "q": "What was the Iron Curtain?",
-      "choices": [
-        "The divide between Western and Eastern Europe",
-        "A type of armor",
-        "A theater curtain",
-        "A trade route"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "cld-021",
-      "q": "What space race achievement did the USSR make first?",
-      "choices": [
-        "First Mars rover",
-        "First satellite (Sputnik) and first human in space",
-        "First moon landing",
-        "First space station"
+        "The Prague Spring",
+        "The Hungarian Revolution",
+        "The Polish October",
+        "The East German uprising"
       ],
       "correct": 1
     },
     {
-      "id": "cld-022",
-      "q": "What was the Cuban Missile Crisis?",
+      "id": "cld-018",
+      "q": "What did the Soviet Union launch in October 1957, opening the space age?",
       "choices": [
-        "A 1962 standoff over Soviet missiles in Cuba",
-        "A Berlin Wall construction event",
-        "A moon landing race",
-        "A Korean War battle"
+        "Sputnik 1, the first artificial satellite",
+        "Vostok 1, the first crewed spacecraft",
+        "Luna 2, the first probe to reach the Moon",
+        "Salyut 1, the first space station"
       ],
       "correct": 0
     },
     {
-      "id": "cld-023",
-      "q": "What policy aimed to stop the spread of communism during the Cold War?",
+      "id": "cld-019",
+      "q": "Which US president warned of the growing power of the military-industrial complex in his 1961 farewell address?",
       "choices": [
-        "Appeasement",
-        "Isolationism",
-        "Containment",
-        "Globalism"
+        "Harry Truman",
+        "Dwight Eisenhower",
+        "Lyndon Johnson",
+        "Richard Nixon"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cld-020",
+      "q": "Which 1968 reform movement in Czechoslovakia ended with a Warsaw Pact invasion?",
+      "choices": [
+        "The Velvet Revolution",
+        "Solidarity",
+        "Glasnost",
+        "The Prague Spring"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cld-021",
+      "q": "What was the 1975 joint US-Soviet mission whose crews shook hands in orbit?",
+      "choices": [
+        "Apollo-Soyuz",
+        "Salyut-Shuttle",
+        "Vostok-Gemini",
+        "Mir-Apollo"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cld-022",
+      "q": "What were Mikhail Gorbachev's two signature reforms called?",
+      "choices": [
+        "Détente and Ostpolitik",
+        "Glasnost and perestroika",
+        "Containment and brinkmanship",
+        "Collectivization and industrialization"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cld-023",
+      "q": "Which US president called the Soviet Union an \"evil empire\" in 1983?",
+      "choices": [
+        "Jimmy Carter",
+        "Gerald Ford",
+        "Ronald Reagan",
+        "George H. W. Bush"
       ],
       "correct": 2
     },
     {
       "id": "cld-024",
-      "q": "What U.S. program successfully landed humans on the Moon?",
+      "q": "Which 1972 agreement, signed in Moscow, capped US and Soviet strategic missiles?",
       "choices": [
-        "Apollo",
-        "Gemini",
-        "Mercury",
-        "Soyuz"
+        "The INF Treaty",
+        "The START I treaty",
+        "The Partial Test Ban Treaty",
+        "The SALT I agreement"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "cld-025",
-      "q": "What was the space race?",
+      "q": "Who climbed onto a tank outside the Russian parliament building during the failed coup of August 1991?",
       "choices": [
-        "A competition between the US and USSR in spaceflight",
-        "A car race",
-        "A Cold War spy ring",
-        "A trade agreement"
+        "Mikhail Gorbachev",
+        "Boris Yeltsin",
+        "Vladimir Putin",
+        "Nikolai Ryzhkov"
       ],
-      "correct": 0
+      "correct": 1
     }
   ]
 }

@@ -4,47 +4,47 @@
   "questions": [
     {
       "id": "ger-001",
-      "q": "Who is the famous mouse author character?",
+      "q": "Who is the mouse journalist who narrates the Geronimo Stilton books?",
       "choices": [
         "Geronimo Stilton",
-        "Jerry Mouse",
-        "Mickey",
-        "Stuart Little"
+        "Thea Stilton",
+        "Trap Stilton",
+        "Benjamin Stilton"
       ],
       "correct": 0
     },
     {
       "id": "ger-002",
-      "q": "What is Geronimo's job?",
+      "q": "What is Geronimo Stilton's job in New Mouse City?",
       "choices": [
-        "Pilot",
-        "Chef",
-        "Judge",
-        "Newspaper editor / writer"
+        "Newspaper editor",
+        "Bank manager",
+        "Museum curator",
+        "Fire chief"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "ger-003",
-      "q": "Where do the stories often start?",
+      "q": "What is the name of the newspaper that Geronimo Stilton edits?",
       "choices": [
-        "A moon",
-        "Mouse Island / New Mouse City",
-        "A fort",
-        "A desert"
+        "The Daily Rat",
+        "The Mouse Times",
+        "The Rodent's Gazette",
+        "The Whisker Post"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "ger-004",
-      "q": "What is Geronimo Stilton's job?",
+      "q": "The Rodent's Gazette is described as the most famous newspaper on which island?",
       "choices": [
-        "He is a newspaper editor / author mouse",
-        "He is a baker",
-        "He is a detective only",
-        "He is a teacher"
+        "Cat Island",
+        "Whale Island",
+        "Mouse Island",
+        "Rat Island"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "ger-005",
@@ -55,121 +55,121 @@
         "A rabbit",
         "A mouse"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "ger-006",
-      "q": "Where do the Stilton family stories often begin?",
+      "q": "In which city do Geronimo Stilton and his family live?",
       "choices": [
-        "Rat Town",
-        "Cheeseville",
+        "Mouseford",
+        "Old Mouse City",
         "New Mouse City",
-        "Mouseburg"
+        "Cheddar Bay"
       ],
       "correct": 2
     },
     {
       "id": "ger-007",
-      "q": "What is the name of Geronimo's sister who is adventurous?",
+      "q": "What is the name of Geronimo's younger sister?",
       "choices": [
-        "Pandora",
         "Thea Stilton",
-        "Trap Stilton",
-        "Benjamin"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "ger-008",
-      "q": "What is the name of Geronimo's nephew?",
-      "choices": [
-        "Benjamin",
-        "Trap",
-        "Thea",
-        "William"
+        "Pandora",
+        "Creepella von Cacklefur",
+        "Sally Ratmousen"
       ],
       "correct": 0
     },
     {
+      "id": "ger-008",
+      "q": "What is the name of Geronimo's young nephew?",
+      "choices": [
+        "Trap",
+        "Hercule",
+        "Benjamin",
+        "Bruce"
+      ],
+      "correct": 2
+    },
+    {
       "id": "ger-009",
-      "q": "What is the name of Geronimo's cousin who is a bit of a trickster?",
+      "q": "What is the name of Geronimo's prank-loving cousin?",
       "choices": [
         "Thea Stilton",
         "Benjamin",
         "Bruce",
         "Trap Stilton"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "ger-010",
-      "q": "What does Geronimo often say he prefers over adventures?",
+      "q": "What does Geronimo say he prefers to going on adventures?",
       "choices": [
-        "Racing cars",
-        "Mountain climbing",
-        "Staying home with a good book and cheese",
-        "Skydiving"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "ger-011",
-      "q": "What is the name of the Stilton family newspaper?",
-      "choices": [
-        "The Whisker",
-        "The Rodent's Gazette",
-        "The Daily Cheese",
-        "The Mouse Times"
+        "Parachute jumping",
+        "Sailing around the world",
+        "Climbing high mountains",
+        "Staying home with a book"
       ],
       "correct": 3
     },
     {
-      "id": "ger-012",
-      "q": "What are the books full of besides the story?",
+      "id": "ger-011",
+      "q": "What is the name of the rival newspaper published by Sally Ratmousen?",
       "choices": [
-        "Colorful fonts, maps, and pictures",
-        "Recipes only",
-        "Blank pages",
-        "Maps only"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "ger-013",
-      "q": "What is Thea known for besides adventure?",
-      "choices": [
-        "Being shy",
-        "Being a chef",
-        "Being a teacher",
-        "Being sporty and brave"
+        "The Rodent's Gazette",
+        "The Daily Rat",
+        "The Mouse Times",
+        "The Cheese Chronicle"
       ],
       "correct": 1
     },
     {
-      "id": "ger-014",
-      "q": "What is Benjamin known for?",
+      "id": "ger-012",
+      "q": "What are the Geronimo Stilton books famous for on the page?",
       "choices": [
-        "Being a chef",
-        "Being a coach",
-        "Being a curious young mouse",
-        "Being a villain"
+        "Black-and-white photographs of real mice",
+        "Playful, colorful lettering shaped like its meaning",
+        "Full-page crossword puzzles to solve",
+        "Comic-strip speech bubbles on every page"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ger-013",
+      "q": "What is Thea Stilton's job at The Rodent's Gazette?",
+      "choices": [
+        "Special correspondent",
+        "Sports coach",
+        "Crossword compiler",
+        "Weather presenter"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ger-014",
+      "q": "How is Benjamin Stilton described in the stories?",
+      "choices": [
+        "A grumpy retired sailor",
+        "A strict school principal",
+        "A cheerful, curious young mouse",
+        "A famous football star"
       ],
       "correct": 2
     },
     {
       "id": "ger-015",
-      "q": "What country / city feel do the Stilton books often have?",
+      "q": "In which language were the Geronimo Stilton books originally written?",
       "choices": [
-        "The Wild West",
-        "Italian / New Mouse City with European flair",
-        "Tokyo",
-        "Paris only"
+        "English",
+        "Spanish",
+        "Italian",
+        "French"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "ger-016",
-      "q": "Who is the author of the Geronimo Stilton series?",
+      "q": "Who created and wrote the Geronimo Stilton series?",
       "choices": [
         "Elisabetta Dami",
         "Jeff Kinney",
@@ -180,161 +180,150 @@
     },
     {
       "id": "ger-017",
-      "q": "What is Geronimo afraid of in many stories?",
+      "q": "Which food does Geronimo Stilton famously dislike?",
       "choices": [
         "Cheese",
-        "Mice",
-        "Books",
-        "Danger and adventure"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "ger-018",
-      "q": "What is the name of the Stilton family friend who is a detective sometimes?",
-      "choices": [
-        "Hercule",
-        "Watson",
-        "Pandora / various pals",
-        "Sherlock"
+        "Chocolate",
+        "Bananas",
+        "Pizza"
       ],
       "correct": 2
     },
     {
-      "id": "ger-019",
-      "q": "What is the name of the book series spinoff starring Thea and friends?",
+      "id": "ger-018",
+      "q": "Who is the private investigator friend of Geronimo, named in tribute to a famous fictional detective?",
       "choices": [
-        "Mouse Girls",
-        "Thea Stilton",
-        "Thea Adventures",
-        "Geronimo Jr."
-      ],
-      "correct": 3
-    },
-    {
-      "id": "ger-020",
-      "q": "What do the Stilton books teach about friendship?",
-      "choices": [
-        "Helping each other through adventures",
-        "Winning at all costs",
-        "Staying home only",
-        "Never trusting anyone"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "ger-021",
-      "q": "What is Geronimo's favorite snack often?",
-      "choices": [
-        "Chocolate",
-        "Pizza",
-        "Apples",
-        "Cheese"
+        "Bruce Hyena",
+        "Hercule Poirat",
+        "Professor Paws von Volt",
+        "William Shortpaws"
       ],
       "correct": 1
     },
     {
-      "id": "ger-022",
-      "q": "What is the name of the city where the Gazette is published?",
+      "id": "ger-019",
+      "q": "What is the spin-off series starring Thea and the five young mice she mentors?",
       "choices": [
-        "Gouda City",
-        "Cheddar Bay",
-        "New Mouse City",
-        "Old Mouse Town"
+        "Creepella von Cacklefur",
+        "Thea Stilton",
+        "Cavemice",
+        "Journey Through Time"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ger-020",
+      "q": "What is the name of the series in which Geronimo travels to a magical fantasy kingdom?",
+      "choices": [
+        "Journey Through Time",
+        "Kingdom of Fantasy",
+        "Classic Tales",
+        "The Heromice"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ger-021",
+      "q": "What is Geronimo Stilton's favorite snack?",
+      "choices": [
+        "Cheese",
+        "Chocolate",
+        "Pizza",
+        "Apples"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ger-022",
+      "q": "What is the name of Geronimo's pet fish?",
+      "choices": [
+        "Max",
+        "Nibbles",
+        "Hannibal",
+        "Bitewing"
       ],
       "correct": 2
     },
     {
       "id": "ger-023",
-      "q": "What is the name of the secret / special agent energy of Thea?",
+      "q": "Which adventurous friend keeps signing Geronimo up for wild outings?",
       "choices": [
-        "She is a coach",
-        "She runs missions with a team",
-        "She is a baker",
-        "She is a librarian"
+        "Trap Stilton",
+        "Bruce Hyena",
+        "Hercule Poirat",
+        "William Shortpaws"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "ger-024",
-      "q": "What is the name of the time-travel related villain group sometimes?",
+      "q": "Which time-traveling villains are Geronimo's archenemies in his comic-book adventures?",
       "choices": [
-        "Team Gouda",
-        "The Whiskers",
-        "The Cheddar Club",
-        "The Pirate Cats"
+        "The Bandit Cats",
+        "The Saber-Toothed Squad",
+        "The Pirate Cats",
+        "The Dark Fairies"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "ger-025",
-      "q": "What is the format of the Geronimo books?",
+      "q": "What was the first Geronimo Stilton book published in English?",
       "choices": [
-        "Plays",
-        "Newspaper only",
-        "Illustrated chapter books with fun type",
-        "Poetry"
+        "The Curse of the Cheese Pyramid",
+        "Lost Treasure of the Emerald Eye",
+        "Cat and Mouse in a Haunted House",
+        "The Discovery of America"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "ger-026",
-      "q": "What is the name of the young readers who love these books often?",
+      "q": "The original Geronimo Stilton chapter books are written mainly for which readers?",
       "choices": [
-        "Kids who like funny illustrated adventures",
-        "Teens only",
-        "Adults only",
-        "Toddlers only"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "ger-027",
-      "q": "What does Trap often do to Geronimo?",
-      "choices": [
-        "Teach him to bake",
-        "Give him cheese",
-        "Ignore him",
-        "Drag him into adventures"
+        "Preschoolers",
+        "Primary-school children",
+        "Teenagers",
+        "University students"
       ],
       "correct": 1
     },
     {
-      "id": "ger-028",
-      "q": "What is the name of the Stilton family home city landmark style?",
+      "id": "ger-027",
+      "q": "What is Geronimo's cousin Trap best known for?",
       "choices": [
-        "Castle of stone only",
-        "Underwater city",
-        "New Mouse City landmarks",
-        "Space station"
+        "Reporting the weather",
+        "Collecting rare stamps",
+        "Playing jokes and pranks",
+        "Training racehorses"
       ],
       "correct": 2
     },
     {
-      "id": "ger-029",
-      "q": "What is the name of the mouse who writes the stories as if he is the author?",
+      "id": "ger-028",
+      "q": "Who founded the newspaper The Rodent's Gazette?",
       "choices": [
+        "William Shortpaws",
         "Geronimo Stilton",
-        "Thea Stilton",
-        "Trap Stilton",
-        "Benjamin Stilton"
+        "Sally Ratmousen",
+        "Hercule Poirat"
       ],
       "correct": 0
     },
     {
-      "id": "ger-030",
-      "q": "What is the name of the spinoff about the Thea Sisters at a school?",
+      "id": "ger-029",
+      "q": "What is the name of Geronimo's young assistant editor at The Rodent's Gazette?",
       "choices": [
-        "Mouse Academy",
-        "Stilton School",
-        "Thea Prep",
-        "Thea Stilton and the Thea Sisters"
+        "Pandora Woz",
+        "Pinky Pick",
+        "Nicky",
+        "Violet"
       ],
       "correct": 1
     },
     {
-      "id": "ger-031",
-      "q": "What is the name of the Thea Sisters school?",
+      "id": "ger-030",
+      "q": "At which school did Thea Stilton teach the young mice called the Thea Sisters?",
       "choices": [
         "Gouda Prep",
         "New Mouse High",
@@ -344,59 +333,70 @@
       "correct": 2
     },
     {
-      "id": "ger-032",
-      "q": "What sport is Thea often good at?",
+      "id": "ger-031",
+      "q": "How many young mice make up the Thea Sisters?",
       "choices": [
-        "Baking",
-        "Adventure sports and teamwork",
-        "Chess only",
-        "Golf only"
+        "Three",
+        "Four",
+        "Five",
+        "Six"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
-      "id": "ger-033",
-      "q": "What is the name of the cheese-loving family?",
+      "id": "ger-032",
+      "q": "Which martial art is Thea Stilton said to hold a black belt in?",
       "choices": [
-        "The Stiltons",
-        "The Cheddars",
-        "The Bries",
-        "The Goudas"
+        "Karate",
+        "Judo",
+        "Kendo",
+        "Taekwondo"
       ],
       "correct": 0
     },
     {
-      "id": "ger-034",
-      "q": "What is the name of the newspaper headline style in the books?",
+      "id": "ger-033",
+      "q": "What does Geronimo Stilton collect as a hobby?",
       "choices": [
-        "Plain black text only",
-        "Handwritten only",
-        "Tiny print only",
-        "Big bold colorful type"
+        "Rare postage stamps",
+        "Vintage motorbikes",
+        "Antique cheese rinds",
+        "Antique golf clubs"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ger-034",
+      "q": "Whose time machine carries Geronimo and friends through history in the Journey Through Time books?",
+      "choices": [
+        "Hercule Poirat",
+        "Professor Paws von Volt",
+        "William Shortpaws",
+        "Bruce Hyena"
       ],
       "correct": 1
     },
     {
       "id": "ger-035",
-      "q": "What is Benjamin's relationship to Geronimo?",
+      "q": "In what year were Geronimo Stilton books first published in English?",
       "choices": [
-        "His cousin",
-        "His uncle",
-        "His nephew",
-        "His brother"
+        "1997",
+        "2000",
+        "2004",
+        "2009"
       ],
       "correct": 2
     },
     {
       "id": "ger-036",
-      "q": "What is Trap's relationship to Geronimo?",
+      "q": "In what year did the animated Geronimo Stilton TV series first air in Italy?",
       "choices": [
-        "His uncle",
-        "His cousin",
-        "His brother",
-        "His nephew"
+        "1997",
+        "2004",
+        "2009",
+        "2016"
       ],
-      "correct": 3
+      "correct": 2
     }
   ]
 }

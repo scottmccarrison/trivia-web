@@ -3,227 +3,227 @@
   "name": "Movie Musicals",
   "questions": [
     {
-      "id": "mus-001",
+      "id": "mmus-001",
       "q": "What song is Elsa famous for in Frozen?",
       "choices": [
-        "Let It Go",
         "How Far I'll Go",
         "A Whole New World",
+        "Let It Go",
         "Beauty and the Beast"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "mus-002",
-      "q": "What movie has the song Supercalifragilisticexpialidocious?",
-      "choices": [
-        "Sound of Music",
-        "Encanto",
-        "Mary Poppins",
-        "Grease"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "mus-003",
-      "q": "What movie has You're the One That I Want?",
-      "choices": [
-        "Grease",
-        "Hairspray",
-        "Mamma Mia!",
-        "Chicago"
       ],
       "correct": 2
     },
     {
-      "id": "mus-004",
-      "q": "What Disney movie has A Whole New World?",
+      "id": "mmus-002",
+      "q": "What movie features the song Supercalifragilisticexpialidocious?",
+      "choices": [
+        "Mary Poppins",
+        "The Sound of Music",
+        "Encanto",
+        "Grease"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mmus-003",
+      "q": "What movie features the song You're the One That I Want?",
+      "choices": [
+        "Hairspray",
+        "Mamma Mia!",
+        "Chicago",
+        "Grease"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mmus-004",
+      "q": "What Disney movie features A Whole New World?",
       "choices": [
         "Hercules",
         "Aladdin",
         "Mulan",
         "Pocahontas"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "mus-005",
-      "q": "What movie has Do You Want to Build a Snowman?",
+      "id": "mmus-005",
+      "q": "What movie features Do You Want to Build a Snowman?",
       "choices": [
+        "Frozen",
         "Tangled",
         "Moana",
-        "Encanto",
-        "Frozen"
+        "Encanto"
       ],
       "correct": 0
     },
     {
-      "id": "mus-006",
-      "q": "What movie has Be Our Guest?",
+      "id": "mmus-006",
+      "q": "What movie features Be Our Guest?",
       "choices": [
         "Cinderella",
-        "Little Mermaid",
-        "Aladdin",
-        "Beauty and the Beast"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "mus-007",
-      "q": "What musical features the Hamilton stage story?",
-      "choices": [
-        "Hamilton",
-        "Wicked",
-        "Les Mis\u00e9rables",
-        "Phantom"
+        "The Little Mermaid",
+        "Beauty and the Beast",
+        "Aladdin"
       ],
       "correct": 2
     },
     {
-      "id": "mus-008",
-      "q": "What movie has the song Do-Re-Mi?",
+      "id": "mmus-007",
+      "q": "Which historical figure is the musical Hamilton about?",
       "choices": [
-        "Annie (2014)",
-        "The Sound of Music",
+        "Aaron Burr",
+        "Alexander Hamilton",
+        "George Washington",
+        "Benjamin Franklin"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mmus-008",
+      "q": "What movie features the song Do-Re-Mi?",
+      "choices": [
+        "The Music Man",
         "Annie",
-        "Matilda"
+        "Matilda",
+        "The Sound of Music"
       ],
       "correct": 3
     },
     {
-      "id": "mus-009",
-      "q": "What movie has Hakuna Matata?",
+      "id": "mmus-009",
+      "q": "What movie features Hakuna Matata?",
       "choices": [
         "Tarzan",
         "Madagascar",
         "Hercules",
         "The Lion King"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
-      "id": "mus-010",
-      "q": "What movie has We Don't Talk About Bruno?",
+      "id": "mmus-010",
+      "q": "What movie features We Don't Talk About Bruno?",
       "choices": [
         "Moana",
+        "Encanto",
         "Frozen II",
-        "Coco",
-        "Encanto"
+        "Coco"
       ],
       "correct": 1
     },
     {
-      "id": "mus-011",
-      "q": "What musical is about a nanny in London?",
+      "id": "mmus-011",
+      "q": "What movie musical is about a magical nanny in London?",
       "choices": [
         "Mary Poppins",
         "Chicago",
         "Cabaret",
         "Rent"
       ],
+      "correct": 0
+    },
+    {
+      "id": "mmus-012",
+      "q": "What movie features Go the Distance?",
+      "choices": [
+        "Pocahontas",
+        "Mulan",
+        "Hercules",
+        "Tarzan"
+      ],
       "correct": 2
     },
     {
-      "id": "mus-012",
-      "q": "What movie has Go the Distance?",
-      "choices": [
-        "Pocahontas",
-        "Hercules",
-        "Mulan",
-        "Tarzan"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "mus-013",
-      "q": "What movie has Colors of the Wind?",
+      "id": "mmus-013",
+      "q": "What movie features Colors of the Wind?",
       "choices": [
         "Brave",
         "Mulan",
-        "Moana",
-        "Pocahontas"
+        "Pocahontas",
+        "Moana"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
-      "id": "mus-014",
-      "q": "What movie musical family story has Mamma Mia ABBA songs?",
+      "id": "mmus-014",
+      "q": "Which movie musical is built around ABBA songs?",
       "choices": [
+        "Mamma Mia!",
         "Chicago",
         "Hairspray",
-        "Grease",
-        "Mamma Mia!"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "mus-015",
-      "q": "What is the name of the fairy tale princess who talks to animals and sings \"I Won't Say I'm in Love\"?",
-      "choices": [
-        "Megara / Meg in Hercules",
-        "Ariel",
-        "Belle",
-        "Jasmine"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "mus-016",
-      "q": "Who sings \"Let It Go\"?",
-      "choices": [
-        "Moana",
-        "Elsa",
-        "Anna",
-        "Rapunzel"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "mus-017",
-      "q": "What is the name of the candy man in Willy Wonka?",
-      "choices": [
-        "Grandpa Joe",
-        "Charlie",
-        "Augustus",
-        "Willy Wonka"
+        "Grease"
       ],
       "correct": 0
     },
     {
-      "id": "mus-018",
-      "q": "What is the name of the nanny with a magic umbrella?",
+      "id": "mmus-015",
+      "q": "Who sings \"I Won't Say (I'm in Love)\" in Disney's Hercules?",
       "choices": [
-        "Annie",
-        "Eliza",
-        "Maria",
-        "Mary Poppins"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "mus-019",
-      "q": "Who sings \"Supercalifragilisticexpialidocious\"?",
-      "choices": [
-        "Mary Poppins and Bert",
-        "Annie and Daddy Warbucks",
-        "Elsa and Anna",
-        "Belle and Beast"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "mus-020",
-      "q": "What is the name of the orphan who sings \"Tomorrow\"?",
-      "choices": [
-        "Dorothy",
-        "Annie",
-        "Matilda",
-        "Pippi"
+        "Ariel",
+        "Belle",
+        "Jasmine",
+        "Megara"
       ],
       "correct": 3
     },
     {
-      "id": "mus-021",
+      "id": "mmus-016",
+      "q": "Who provides Elsa's singing voice in Frozen?",
+      "choices": [
+        "Kristen Bell",
+        "Idina Menzel",
+        "Demi Lovato",
+        "Megan Hilty"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mmus-017",
+      "q": "What is the name of the boy who finds a golden ticket in Willy Wonka & the Chocolate Factory?",
+      "choices": [
+        "Charlie Bucket",
+        "Augustus Gloop",
+        "Mike Teavee",
+        "Veruca Salt"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mmus-018",
+      "q": "Who plays Mary Poppins in the classic 1964 film?",
+      "choices": [
+        "Audrey Hepburn",
+        "Debbie Reynolds",
+        "Julie Andrews",
+        "Doris Day"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mmus-019",
+      "q": "Who sings Supercalifragilisticexpialidocious in Mary Poppins?",
+      "choices": [
+        "Annie and Daddy Warbucks",
+        "Mary Poppins and Bert",
+        "Elsa and Anna",
+        "Belle and the Beast"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mmus-020",
+      "q": "Which orphan sings \"Tomorrow\" in the movie musical Annie?",
+      "choices": [
+        "Dorothy",
+        "Matilda",
+        "Pippi",
+        "Annie"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mmus-021",
       "q": "What is the name of the high school in High School Musical?",
       "choices": [
         "North High",
@@ -231,51 +231,51 @@
         "Central High",
         "East High"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
-      "id": "mus-022",
-      "q": "What is the name of the Greek hero in the Disney musical Hercules?",
+      "id": "mmus-022",
+      "q": "What is the name of Hercules' flying horse?",
       "choices": [
-        "Perseus",
-        "Achilles",
-        "Zeus",
-        "Hercules"
+        "Phoenix",
+        "Pegasus",
+        "Apollo",
+        "Orion"
       ],
       "correct": 1
     },
     {
-      "id": "mus-023",
-      "q": "What show is about cats singing on a stage?",
+      "id": "mmus-023",
+      "q": "Which movie musical is based on T. S. Eliot's poetry about cats?",
       "choices": [
         "Cats",
-        "Dogs",
-        "Mice",
-        "Bats"
+        "Wicked",
+        "Rent",
+        "Chicago"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mmus-024",
+      "q": "What is the name of the musical about a phantom haunting an opera house?",
+      "choices": [
+        "The Hunchback of Notre Dame",
+        "The Man in the Iron Mask",
+        "The Phantom of the Opera",
+        "The Scarlet Pimpernel"
       ],
       "correct": 2
     },
     {
-      "id": "mus-024",
-      "q": "What is the name of the opera-style musical about a phantom?",
+      "id": "mmus-025",
+      "q": "In which classic musical does Gene Kelly dance in the rain?",
       "choices": [
-        "The Music Man",
-        "The Phantom of the Opera",
-        "The Ghost",
-        "The Mask"
+        "An American in Paris",
+        "Meet Me in St. Louis",
+        "Singin' in the Rain",
+        "The Band Wagon"
       ],
-      "correct": 3
-    },
-    {
-      "id": "mus-025",
-      "q": "What is the name of the Disney movie with \"A Whole New World\"?",
-      "choices": [
-        "Aladdin",
-        "Frozen",
-        "Moana",
-        "Tangled"
-      ],
-      "correct": 0
+      "correct": 2
     }
   ]
 }

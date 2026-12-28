@@ -4,139 +4,139 @@
   "questions": [
     {
       "id": "wea-001",
-      "q": "What instrument measures atmospheric pressure?",
+      "q": "Which instrument measures atmospheric pressure?",
       "choices": [
         "Barometer",
         "Anemometer",
-        "Thermometer",
-        "Hygrometer"
+        "Hygrometer",
+        "Thermometer"
       ],
       "correct": 0
     },
     {
       "id": "wea-002",
-      "q": "What scale is commonly used to rate tornado intensity?",
+      "q": "Which scale is used to rate tornado intensity in the United States?",
       "choices": [
         "Saffir-Simpson scale",
-        "Richter scale",
+        "Enhanced Fujita scale",
         "Beaufort scale",
-        "Fujita scale"
+        "Richter scale"
       ],
       "correct": 1
     },
     {
       "id": "wea-003",
-      "q": "What scale rates hurricane wind intensity?",
+      "q": "Which scale classifies hurricanes by sustained wind speed?",
       "choices": [
-        "Richter scale",
-        "Mercalli scale",
-        "Fujita scale",
-        "Saffir-Simpson scale"
+        "Enhanced Fujita scale",
+        "Beaufort scale",
+        "Saffir-Simpson scale",
+        "Mercalli scale"
       ],
       "correct": 2
     },
     {
       "id": "wea-004",
-      "q": "What weather phenomenon is a rapidly rotating column of air over land?",
+      "q": "What is a violently rotating column of air that touches the ground called?",
       "choices": [
         "Hurricane",
-        "Tornado",
+        "Monsoon",
         "Blizzard",
-        "Monsoon"
+        "Tornado"
       ],
       "correct": 3
     },
     {
       "id": "wea-005",
-      "q": "What tropical storm system is called a hurricane in the Atlantic?",
+      "q": "What is the general term for a rotating tropical storm over warm ocean water?",
       "choices": [
-        "Typhoon only",
         "Tropical cyclone",
-        "Tornado",
-        "Cyclonic wave"
+        "Thunderstorm",
+        "Nor'easter",
+        "Sea breeze"
       ],
       "correct": 0
     },
     {
       "id": "wea-006",
-      "q": "What frozen precipitation falls as ice crystals?",
+      "q": "What precipitation falls as ice crystals formed in clouds?",
       "choices": [
-        "Graupel only",
         "Hail",
         "Sleet",
-        "Snow"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "wea-007",
-      "q": "What electrical discharge during a storm is called lightning?",
-      "choices": [
-        "Aurora",
-        "Thunder",
-        "Lightning",
-        "St. Elmo's fire"
+        "Snow",
+        "Freezing rain"
       ],
       "correct": 2
     },
     {
-      "id": "wea-008",
-      "q": "What instrument measures wind speed?",
+      "id": "wea-007",
+      "q": "What causes the sound of thunder?",
       "choices": [
+        "Clouds colliding high in the sky",
+        "Lightning heating and expanding the air",
+        "Rain freezing inside the cloud",
+        "Wind shear inside the storm"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wea-008",
+      "q": "Which instrument measures wind speed?",
+      "choices": [
+        "Wind vane",
         "Barometer",
-        "Anemometer",
-        "Thermometer",
-        "Rain gauge"
+        "Rain gauge",
+        "Anemometer"
       ],
       "correct": 3
     },
     {
       "id": "wea-009",
-      "q": "What weather condition involves falling ice pellets larger than 5 mm?",
+      "q": "What are the balls of ice that fall from thunderstorm clouds called?",
       "choices": [
-        "Snow",
         "Hail",
         "Sleet",
-        "Graupel"
+        "Graupel",
+        "Freezing rain"
       ],
       "correct": 0
     },
     {
       "id": "wea-010",
-      "q": "What warm ocean current influences global weather patterns?",
+      "q": "What is the warm phase of the Pacific climate pattern known as ENSO called?",
       "choices": [
-        "Gulf Stream only",
-        "La Nina",
-        "Humboldt Current",
-        "El Nino"
+        "El Ni\u00f1o",
+        "La Ni\u00f1a",
+        "The Gulf Stream",
+        "The jet stream"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "wea-011",
-      "q": "What cloud type is often associated with thunderstorms?",
+      "q": "Which cloud type grows tall and produces thunderstorms?",
       "choices": [
-        "Altostratus",
         "Cirrus",
         "Stratus",
-        "Cumulonimbus"
+        "Cumulonimbus",
+        "Altostratus"
       ],
       "correct": 2
     },
     {
       "id": "wea-012",
-      "q": "What temperature scale sets water freezing at 32 degrees?",
+      "q": "In which temperature scale does water freeze at 32 degrees?",
       "choices": [
-        "Rankine",
-        "Fahrenheit",
         "Celsius",
-        "Kelvin"
+        "Fahrenheit",
+        "Kelvin",
+        "Rankine"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "wea-013",
-      "q": "What seasonal wind shift brings heavy rains to South Asia?",
+      "q": "What is the seasonal wind shift that brings heavy summer rain to South Asia?",
       "choices": [
         "Monsoon",
         "Trade winds",
@@ -147,133 +147,133 @@
     },
     {
       "id": "wea-014",
-      "q": "What instrument measures humidity?",
+      "q": "Which instrument measures humidity?",
       "choices": [
-        "Thermometer",
         "Barometer",
         "Anemometer",
+        "Thermometer",
         "Hygrometer"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "wea-015",
-      "q": "What phenomenon is a prolonged period of abnormally low rainfall?",
-      "choices": [
-        "Blizzard",
-        "Tornado outbreak",
-        "Flood",
-        "Drought"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "wea-016",
-      "q": "What instrument measures temperature?",
-      "choices": [
-        "A rain gauge",
-        "A thermometer",
-        "A barometer",
-        "An anemometer"
       ],
       "correct": 3
     },
     {
-      "id": "wea-017",
-      "q": "What instrument measures air pressure?",
+      "id": "wea-015",
+      "q": "What is a long period of abnormally low rainfall called?",
       "choices": [
-        "A barometer",
-        "A thermometer",
-        "A hygrometer only",
-        "A compass"
+        "Downburst",
+        "Drought",
+        "Cold snap",
+        "Whiteout"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wea-016",
+      "q": "Which instrument measures temperature?",
+      "choices": [
+        "Rain gauge",
+        "Barometer",
+        "Thermometer",
+        "Anemometer"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wea-017",
+      "q": "What does a rapidly falling barometer usually suggest?",
+      "choices": [
+        "An approaching low-pressure system",
+        "Several days of dry, sunny weather",
+        "A steady rise in temperature",
+        "The start of a heat wave"
       ],
       "correct": 0
     },
     {
       "id": "wea-018",
-      "q": "What is a hurricane?",
+      "q": "Where does a hurricane get the energy that powers it?",
       "choices": [
-        "A snowstorm",
-        "A dust storm",
-        "A tornado only",
-        "A large rotating tropical storm"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "wea-019",
-      "q": "What is a tornado?",
-      "choices": [
-        "A type of rain",
-        "A type of snow",
-        "A violently rotating column of air",
-        "A type of cloud"
+        "Cold Arctic air",
+        "Dry desert winds",
+        "Warm ocean water",
+        "Melting glaciers"
       ],
       "correct": 2
     },
     {
-      "id": "wea-020",
-      "q": "What is humidity?",
+      "id": "wea-019",
+      "q": "What is the calm centre of a tropical cyclone called?",
       "choices": [
-        "Temperature only",
-        "The amount of water vapor in the air",
-        "Air pressure",
-        "Wind speed"
+        "The eyewall",
+        "The storm surge",
+        "The rainband",
+        "The eye"
       ],
       "correct": 3
     },
     {
-      "id": "wea-021",
-      "q": "What cloud type is tall and can bring thunderstorms?",
+      "id": "wea-020",
+      "q": "At what relative humidity is the air said to be fully saturated?",
       "choices": [
-        "Cumulonimbus",
-        "Stratus",
+        "50 percent",
+        "100 percent",
+        "75 percent",
+        "200 percent"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wea-021",
+      "q": "Which cloud type is high, thin, and wispy?",
+      "choices": [
         "Cirrus",
-        "Fog"
+        "Stratus",
+        "Cumulonimbus",
+        "Nimbostratus"
       ],
       "correct": 0
     },
     {
       "id": "wea-022",
-      "q": "What is snow?",
+      "q": "What is freezing rain?",
       "choices": [
-        "Liquid rain",
-        "Hail only",
-        "Sleet only",
-        "Frozen water crystals"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "wea-023",
-      "q": "What is hail?",
-      "choices": [
-        "Fog",
-        "Dew",
-        "Balls of ice from thunderstorm clouds",
-        "Soft snow"
+        "Snow that melts before it lands",
+        "Ice pellets that bounce off the ground",
+        "Rain that freezes when it hits cold surfaces",
+        "Frost that forms on car windows"
       ],
       "correct": 2
     },
     {
-      "id": "wea-024",
-      "q": "What season is typically hottest in the Northern Hemisphere?",
+      "id": "wea-023",
+      "q": "What does the Beaufort scale measure?",
       "choices": [
-        "Fall",
-        "Summer",
-        "Winter",
-        "Spring"
+        "Rainfall totals",
+        "Wind force",
+        "Snow depth",
+        "Air pressure"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wea-024",
+      "q": "What is the boundary where a cold air mass pushes under a warm one called?",
+      "choices": [
+        "Warm front",
+        "Stationary front",
+        "Dry line",
+        "Cold front"
       ],
       "correct": 3
     },
     {
       "id": "wea-025",
-      "q": "What is a forecast?",
+      "q": "Which National Weather Service term means severe weather is possible but not certain?",
       "choices": [
-        "A prediction of future weather",
-        "A type of storm",
-        "A thermometer",
-        "A wind gauge"
+        "Watch",
+        "Warning",
+        "Advisory",
+        "Outlook"
       ],
       "correct": 0
     }

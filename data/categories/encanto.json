@@ -4,7 +4,7 @@
   "questions": [
     {
       "id": "enc-001",
-      "q": "What is the name of the magical family's home?",
+      "q": "What is the name of the Madrigal family's magical house?",
       "choices": [
         "The Pearl",
         "Casita",
@@ -19,91 +19,91 @@
       "choices": [
         "The Parrs",
         "The Madrigal family",
-        "The Flynns",
-        "The Rivieras"
+        "The Rivera family",
+        "The Flynns"
       ],
       "correct": 1
     },
     {
       "id": "enc-003",
-      "q": "What gift does Mirabel seem to have?",
+      "q": "How is Mirabel different from the rest of the Madrigal family?",
       "choices": [
-        "Fire",
-        "None at first / she is special another way",
-        "Super speed",
-        "Flying"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "enc-004",
-      "q": "What powers does Luisa have?",
-      "choices": [
-        "Invisibility",
-        "Super strength",
-        "Fire",
-        "Flying"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "enc-005",
-      "q": "What power does Isabela often show?",
-      "choices": [
-        "Making flowers / plants",
-        "Ice",
-        "Thunder",
-        "Shapeshifting into animals"
+        "She never received a magical gift",
+        "She is the eldest of the grandchildren",
+        "She was born far outside the Encanto",
+        "She hides her real gift from everyone"
       ],
       "correct": 0
     },
     {
-      "id": "enc-006",
-      "q": "What is Abuela's role?",
+      "id": "enc-004",
+      "q": "What is Luisa's magical gift?",
       "choices": [
-        "A dancer",
-        "A baker",
-        "The family matriarch",
-        "A pilot"
+        "Being able to heal with her cooking",
+        "Control over the weather",
+        "Super strength",
+        "Hearing sounds from far away"
       ],
       "correct": 2
     },
     {
-      "id": "enc-007",
-      "q": "What is the town near the family?",
+      "id": "enc-005",
+      "q": "What gift does Isabela show at the start of the film?",
       "choices": [
-        "Corona",
-        "Radiator Springs",
-        "Encanto (the protected place)",
-        "Arendelle"
+        "She can shape-shift into other people",
+        "She can hear everything for miles",
+        "She can predict what happens next",
+        "She can make plants and flowers grow"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "enc-006",
+      "q": "What object holds the magic behind the Madrigal miracle?",
+      "choices": [
+        "A miracle candle",
+        "A silver locket",
+        "A woven blanket",
+        "A brick from Casita"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "enc-007",
+      "q": "What is the name of Abuela Alma's husband, whose sacrifice sparked the miracle?",
+      "choices": [
+        "Félix",
+        "Agustín",
+        "Pedro",
+        "Mariano"
       ],
       "correct": 2
     },
     {
       "id": "enc-008",
-      "q": "What does Mirabel try to do?",
+      "q": "What does Mirabel set out to do when the miracle begins to fade?",
       "choices": [
-        "Win a race",
-        "Build a car",
-        "Leave forever",
-        "Save the family magic"
+        "Run away to a faraway city",
+        "Save the family's magic and Casita",
+        "Win a contest against a rival family",
+        "Take over as the leader of the village"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "enc-009",
-      "q": "What is the name of the song the family sings about their magical gifts?",
+      "q": "Which song introduces the family and their magical gifts?",
       "choices": [
         "The Family Madrigal",
         "We Don't Talk About Bruno",
         "Surface Pressure",
-        "What Else Can I Do?"
+        "Waiting on a Miracle"
       ],
       "correct": 0
     },
     {
       "id": "enc-010",
-      "q": "What song does Luisa sing about the pressure of being the strong one?",
+      "q": "Which song does Luisa sing about the burden of always having to be strong?",
       "choices": [
         "Surface Pressure",
         "We Don't Talk About Bruno",
@@ -114,150 +114,150 @@
     },
     {
       "id": "enc-011",
-      "q": "Which song says not to talk about Bruno?",
+      "q": "Which Encanto song reached number one on the US Billboard Hot 100 in 2022?",
       "choices": [
-        "How Far I'll Go",
-        "Let It Go",
+        "Surface Pressure",
         "We Don't Talk About Bruno",
-        "Try Everything"
+        "The Family Madrigal",
+        "A Whole New World"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "enc-012",
+      "q": "Why do the Madrigals avoid talking about Bruno?",
+      "choices": [
+        "He stole the miracle candle",
+        "He left to live in another country",
+        "His visions often predicted trouble",
+        "He refused to help the village"
       ],
       "correct": 2
     },
     {
-      "id": "enc-012",
-      "q": "Who is Bruno?",
+      "id": "enc-013",
+      "q": "What is Dolores's magical gift?",
       "choices": [
-        "A chef",
-        "A dog",
-        "A coach",
-        "An uncle with visions"
+        "She can see events in the future",
+        "She can change the weather outside",
+        "She can heal people with her food",
+        "She can hear sounds from far away"
       ],
       "correct": 3
-    },
-    {
-      "id": "enc-013",
-      "q": "What can Dolores hear?",
-      "choices": [
-        "Everything / super hearing",
-        "Colors",
-        "Nothing",
-        "Only music"
-      ],
-      "correct": 0
     },
     {
       "id": "enc-014",
       "q": "What is Camilo's gift?",
       "choices": [
-        "Ice",
-        "Flowers",
-        "Shapeshifting",
-        "Strength"
+        "He can turn invisible at will",
+        "He can make plants grow instantly",
+        "He can shape-shift into other people",
+        "He can talk to any animal"
       ],
       "correct": 2
     },
     {
       "id": "enc-015",
-      "q": "What happens when the magic fades?",
+      "q": "What happens to Casita as the Madrigal miracle fades?",
       "choices": [
-        "The town disappears",
-        "The house flies",
-        "The family must figure it out together",
-        "Everyone sleeps"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "enc-016",
-      "q": "What is Mirabel's main job in the family early on?",
-      "choices": [
-        "Fighting dragons",
-        "Piloting",
-        "Doctor only",
-        "Helping everyone / being caring"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "enc-017",
-      "q": "What do the magical gifts represent?",
-      "choices": [
-        "Family roles and expectations",
-        "Money only",
-        "Sports",
-        "Cars"
+        "Cracks spread through the house",
+        "It floats up into the sky",
+        "It becomes completely invisible",
+        "It shrinks to the size of a candle"
       ],
       "correct": 0
     },
     {
-      "id": "enc-018",
-      "q": "What does the house do?",
+      "id": "enc-016",
+      "q": "Which Madrigal can heal people with her cooking?",
       "choices": [
-        "It is a boat",
-        "It is a tent",
-        "It is alive and helps the family (Casita)",
-        "It is a school bus"
+        "Pepa",
+        "Julieta",
+        "Dolores",
+        "Isabela"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "enc-017",
+      "q": "What gift does Antonio receive on his gift night?",
+      "choices": [
+        "The power to control water",
+        "The gift of super strength",
+        "The ability to fly",
+        "The ability to speak with animals"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "enc-018",
+      "q": "How does Casita help the Madrigal family?",
+      "choices": [
+        "It sings songs to warn them of danger",
+        "It cooks meals for the whole village",
+        "It moves its own tiles, doors, and shutters",
+        "It grows flowers across the courtyard"
       ],
       "correct": 2
     },
     {
       "id": "enc-019",
-      "q": "What culture inspires Encanto?",
+      "q": "Which country's culture and landscape inspire Encanto?",
       "choices": [
-        "Japanese",
-        "Norwegian",
-        "Colombian culture",
-        "Kenyan"
+        "Mexico",
+        "Colombia",
+        "Chile",
+        "Peru"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "enc-020",
-      "q": "What is Pepa's gift?",
+      "q": "How does Pepa's gift work?",
       "choices": [
-        "Strength",
-        "Flowers",
-        "Shape shifting",
-        "Weather tied to emotions"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "enc-021",
-      "q": "What must Mirabel learn?",
-      "choices": [
-        "Her worth is not only a gift",
-        "To be invisible",
-        "To never help",
-        "To quit"
+        "Her moods change the weather",
+        "She can make flowers bloom",
+        "She can predict earthquakes",
+        "She can breathe underwater"
       ],
       "correct": 0
     },
     {
-      "id": "enc-022",
-      "q": "What is Mirabel's last name?",
+      "id": "enc-021",
+      "q": "Which young Madrigal receives his magical gift in a ceremony early in the film?",
       "choices": [
-        "Garcia",
-        "Santos",
-        "Madrigal",
-        "Rivera"
+        "Camilo",
+        "Mariano",
+        "Antonio",
+        "Pedro"
       ],
       "correct": 2
     },
     {
-      "id": "enc-023",
-      "q": "What gift does Bruno have?",
+      "id": "enc-022",
+      "q": "Who wrote the songs for Encanto?",
       "choices": [
-        "Weather control",
-        "Super strength",
-        "Visions of the future",
-        "Shape-shifting"
+        "Alan Menken",
+        "Lin-Manuel Miranda",
+        "Elton John",
+        "Pharrell Williams"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "enc-023",
+      "q": "How does Bruno conjure his visions of the future?",
+      "choices": [
+        "He gazes into a magic mirror",
+        "He reads the flame of the miracle candle",
+        "He draws a circle of sand and burns leaves",
+        "He listens to the whispers of Casita"
       ],
       "correct": 2
     },
     {
       "id": "enc-024",
-      "q": "What song do the sisters sing about perfection and change?",
+      "q": "Which song do Isabela and Mirabel sing together among the growing plants?",
       "choices": [
         "We Don't Talk About Bruno",
         "The Family Madrigal",
@@ -268,12 +268,12 @@
     },
     {
       "id": "enc-025",
-      "q": "What is the name of the town the Madrigals protect?",
+      "q": "What is the name of the charmed mountain place where the Madrigals live?",
       "choices": [
-        "The Encanto / the mountain town",
-        "Bogota",
-        "Cartagena",
-        "Medellin"
+        "The Encanto",
+        "Casita",
+        "The Cocora Valley",
+        "Valle de las Flores"
       ],
       "correct": 0
     }

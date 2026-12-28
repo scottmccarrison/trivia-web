@@ -4,14 +4,14 @@
   "questions": [
     {
       "id": "cmc-001",
-      "q": "What is the full first name of the babysitter in Calvin and Hobbes?",
+      "q": "What is the first name of Calvin's babysitter in 'Calvin and Hobbes'?",
       "choices": [
         "Rose",
         "Ruby",
         "Rosalyn",
         "Rachel"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "cmc-002",
@@ -26,7 +26,7 @@
     },
     {
       "id": "cmc-003",
-      "q": "Who is Batman?",
+      "q": "What is Batman's real identity in DC Comics?",
       "choices": [
         "Clark Kent",
         "Barry Allen",
@@ -48,7 +48,7 @@
     },
     {
       "id": "cmc-005",
-      "q": "Which of these game-based comics were published in 2011 by DC Comics?",
+      "q": "Which video game did DC Comics adapt into a six-issue comic series in 2011, written by William Harms?",
       "choices": [
         "Left 4 Dead: The Sacrifice",
         "Infamous",
@@ -73,31 +73,31 @@
       "q": "Who authored The Adventures of Tintin?",
       "choices": [
         "E.P. Jacobs",
-        "Rin Tin Tin",
+        "René Goscinny",
         "Chic Young",
-        "Herg"
+        "Hergé"
       ],
       "correct": 3
     },
     {
       "id": "cmc-008",
-      "q": "Which superhero is known for his super speed?",
+      "q": "Which DC superhero is known as 'The Fastest Man Alive'?",
       "choices": [
-        "Superman",
         "Flash",
-        "Batman",
-        "Spiderman"
+        "Superman",
+        "Shazam",
+        "Quicksilver"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "cmc-009",
-      "q": "What is the real hair colour of the mainstream comic book version (Earth-616) of Daredevil?",
+      "q": "What is the name of the law firm founded by Matt Murdock and Foggy Nelson?",
       "choices": [
-        "Auburn",
-        "Brown",
-        "Blonde",
-        "Black"
+        "Nelson and Murdock",
+        "Murdock and Pierce",
+        "Nelson and Rand",
+        "Hogarth and Nelson"
       ],
       "correct": 0
     },
@@ -121,7 +121,7 @@
         "Makara",
         "Makrea"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "cmc-012",
@@ -136,14 +136,14 @@
     },
     {
       "id": "cmc-013",
-      "q": "Who was the first American Vampire (Scott Snyder's American Vampire)?",
+      "q": "Which character is the first American vampire in Scott Snyder's comic series 'American Vampire'?",
       "choices": [
         "Hattie Hargrove",
         "Pearl Jones",
         "Skinner Sweet",
         "James \"Jim\" Book"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "cmc-014",
@@ -154,11 +154,11 @@
         "Thomas Wayne Jr.",
         "Joseph Chill"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "cmc-015",
-      "q": "What is the real name of the \"Master Of Magnetism\" Magneto?",
+      "q": "What was the birth name of Magneto, the 'Master of Magnetism'?",
       "choices": [
         "Charles Xavier",
         "Max Eisenhardt",
@@ -174,7 +174,7 @@
         "Asgard",
         "Midgard",
         "Jotunheim",
-        "Sovengarde"
+        "Vanaheim"
       ],
       "correct": 0
     },
@@ -209,40 +209,40 @@
         "Steven Grant Rogers",
         "Steven William Rogers"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "cmc-020",
-      "q": "In \"Sonic the Hedgehog\" comic, who was the creator of Roboticizer?",
+      "q": "In the Archie 'Sonic the Hedgehog' comics, who invented the Roboticizer?",
       "choices": [
-        "Julian Robotnik",
         "Ivo Robotnik",
-        "Snively Robotnik",
-        "Professor Charles the Hedgehog"
+        "Snively",
+        "Antoine D'Coolette",
+        "Uncle Chuck"
       ],
       "correct": 3
     },
     {
       "id": "cmc-021",
-      "q": "Which universe crossover was introduced in the \"Sonic the Hedgehog\" comic issue #247?",
+      "q": "Which video-game franchise crossed over with the Archie 'Sonic the Hedgehog' comics in the 'Worlds Collide' storyline launched around issue #247?",
       "choices": [
         "Super Mario Brothers",
         "Alex Kidd",
         "Mega Man",
         "Super Monkey Ball"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "cmc-022",
-      "q": "In the comics, which Sonic character took command of the Dark Legion after Luger's assassination?",
+      "q": "In the Archie 'Sonic the Hedgehog' comics, who became Grandmaster of the Dark Legion immediately after Luger's assassination?",
       "choices": [
         "Lien-Da",
         "Kragok",
         "Dimitri",
         "Remington"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "cmc-023",
@@ -268,7 +268,7 @@
     },
     {
       "id": "cmc-025",
-      "q": "In the \"Archie\" comics, who was Jughead's first girlfriend?",
+      "q": "In the 'Archie' comics, who was Jughead's childhood sweetheart and very first girlfriend?",
       "choices": [
         "Ethel",
         "Debbi",
@@ -279,7 +279,7 @@
     },
     {
       "id": "cmc-026",
-      "q": "What's the weakness of american vampires (Scott Snyder's American Vampire)?",
+      "q": "What is the weakness of the American vampires in Scott Snyder's 'American Vampire'?",
       "choices": [
         "Sunlight",
         "Wood",
@@ -356,7 +356,7 @@
     },
     {
       "id": "cmc-033",
-      "q": "What's the name of Batman's parents?",
+      "q": "What are the names of Batman's parents?",
       "choices": [
         "Joey & Jackie",
         "Jason & Sarah",
@@ -367,7 +367,7 @@
     },
     {
       "id": "cmc-034",
-      "q": "In the DC Comics 2016 reboot, Rebirth, which speedster escaped from the Speed Force after he had been erased from existance?",
+      "q": "In the DC Comics 2016 reboot, Rebirth, which speedster escaped from the Speed Force after he had been erased from existence?",
       "choices": [
         "Johnny Quick",
         "Jay Garrick",
@@ -411,7 +411,7 @@
     },
     {
       "id": "cmc-038",
-      "q": "Found in the Marvel Comics fictional universe, what is the name of the nearly indestructible metal that coats Wolverine's bones and claws?",
+      "q": "What nearly indestructible metal coats Wolverine's bones and claws in Marvel Comics?",
       "choices": [
         "Titanium",
         "Vibranium",
@@ -477,7 +477,7 @@
     },
     {
       "id": "cmc-044",
-      "q": "In what Homestuck Update was [S] Game Over released?",
+      "q": "When was the '[S] Game Over' animation released on the Homestuck website?",
       "choices": [
         "October 25th, 2014",
         "April 13th, 2009",
@@ -488,7 +488,7 @@
     },
     {
       "id": "cmc-045",
-      "q": "This Marvel superhero is often called \"The man without fear\".",
+      "q": "Which Marvel superhero is known as 'The Man Without Fear'?",
       "choices": [
         "Thor",
         "Wolverine",
@@ -554,7 +554,7 @@
     },
     {
       "id": "cmc-051",
-      "q": "The main six year old protagonist in Calvin and Hobbes is named after what theologian?",
+      "q": "The six-year-old protagonist of 'Calvin and Hobbes' is named after which theologian?",
       "choices": [
         "John Calvin",
         "Calvin Klein",
@@ -576,18 +576,18 @@
     },
     {
       "id": "cmc-053",
-      "q": "In \"Homestuck\" the \"Kingdom of Darkness\" is also known as?",
+      "q": "Who created the comic strip 'Peanuts'?",
       "choices": [
-        "Derse",
-        "Skaia",
-        "Prospit",
-        "The Medium"
+        "Charles M. Schulz",
+        "Bill Watterson",
+        "Jim Davis",
+        "Gary Larson"
       ],
       "correct": 0
     },
     {
       "id": "cmc-054",
-      "q": "In Pre-Super Genesis universe of \"Sonic the Hedgehog\" comic, what was the name of Sally Acorn's brother?",
+      "q": "In the pre-Super Genesis 'Sonic the Hedgehog' comics, what was the name of Sally Acorn's brother?",
       "choices": [
         "Maximillian Acorn",
         "Alexis Acorn",
@@ -620,7 +620,7 @@
     },
     {
       "id": "cmc-057",
-      "q": "Which issue of the \"Sonic the Hedgehog\" comic did Scourge the Hedgehog make his first appearance?",
+      "q": "Which issue of the Archie 'Sonic the Hedgehog' comic featured the first appearance of the character who later became Scourge the Hedgehog?",
       "choices": [
         "Sonic Universe #32",
         "Sonic the Hedgehog #161",
@@ -664,7 +664,7 @@
     },
     {
       "id": "cmc-061",
-      "q": "Who wrote the Batman comic series \"The Killing Joke\"?",
+      "q": "Who wrote the Batman graphic novel 'The Killing Joke'?",
       "choices": [
         "Bill Finger",
         "Frank Miller",
@@ -675,7 +675,7 @@
     },
     {
       "id": "cmc-062",
-      "q": "In the webcomic \"Ava's Demon\", what sin is \"Nevy Nervine\" based off of?",
+      "q": "In the webcomic 'Ava's Demon', which of the seven deadly sins is the demon Nevy based on?",
       "choices": [
         "Sloth",
         "Wrath",

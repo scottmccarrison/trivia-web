@@ -4,18 +4,18 @@
   "questions": [
     {
       "id": "fsh-001",
-      "q": "What is haute couture?",
+      "q": "What does the French term haute couture refer to?",
       "choices": [
-        "Custom high-end fashion made to measure",
-        "Fast fashion only",
-        "Sportswear only",
-        "A fabric dye"
+        "Custom high fashion made to measure",
+        "Factory-made clothing sold in bulk",
+        "Second-hand clothing from past decades",
+        "Clothing designed only for sport"
       ],
       "correct": 0
     },
     {
       "id": "fsh-002",
-      "q": "Which natural fiber comes from silkworms?",
+      "q": "Which natural fiber is produced by silkworms?",
       "choices": [
         "Nylon",
         "Silk",
@@ -26,12 +26,12 @@
     },
     {
       "id": "fsh-003",
-      "q": "What is a little black dress associated with?",
+      "q": "Which designer popularized the little black dress in the 1920s?",
       "choices": [
-        "A uniform only",
-        "A type of shoe",
-        "Timeless versatile fashion (popularized by Chanel/audrey era)",
-        "A hat"
+        "Christian Dior",
+        "Hubert de Givenchy",
+        "Coco Chanel",
+        "Yves Saint Laurent"
       ],
       "correct": 2
     },
@@ -39,21 +39,21 @@
       "id": "fsh-004",
       "q": "What does a tailor do?",
       "choices": [
-        "Dyes hair",
-        "Designs cars",
-        "Makes shoes only",
+        "Blends and sells perfume",
+        "Makes and repairs shoes",
+        "Cuts and styles hair",
         "Fits and alters clothing"
       ],
       "correct": 3
     },
     {
       "id": "fsh-005",
-      "q": "Which fabric is made from cotton plants?",
+      "q": "Which fabric takes its name from the French city of Nîmes?",
       "choices": [
-        "Cotton",
-        "Wool",
-        "Silk",
-        "Leather"
+        "Denim",
+        "Chambray",
+        "Tweed",
+        "Muslin"
       ],
       "correct": 0
     },
@@ -61,163 +61,163 @@
       "id": "fsh-006",
       "q": "What is a runway show?",
       "choices": [
-        "A track meet",
-        "A fashion show where models display new collections",
-        "A shoe polish",
-        "A sewing machine"
+        "A competition between tailoring apprentices",
+        "A show where models display new clothing designs",
+        "A factory tour organized for wholesale buyers",
+        "A display of historic costume in a museum"
       ],
       "correct": 1
     },
     {
       "id": "fsh-007",
-      "q": "What is denim?",
+      "q": "What is a hem on a garment?",
       "choices": [
-        "A silk blend only",
-        "A leather type",
-        "A sturdy cotton twill fabric often used for jeans",
-        "A rubber"
+        "The band of fabric that fastens at the waist",
+        "The stiffening placed inside a shirt collar",
+        "The edge of the cloth folded over and sewn down",
+        "The loop that holds a belt in place"
       ],
       "correct": 2
     },
     {
       "id": "fsh-008",
-      "q": "Which accessory is worn around the neck and can be a tie or scarf?",
+      "q": "What is a cravat?",
       "choices": [
-        "Belt",
-        "Socks",
-        "Gloves",
-        "Neckwear"
+        "A pleated band worn around the waist",
+        "A folded square worn in a breast pocket",
+        "A decorative pin fastened to a tie",
+        "A fabric band wrapped around the neck"
       ],
       "correct": 3
     },
     {
       "id": "fsh-009",
-      "q": "What is vintage clothing?",
+      "q": "What makes clothing count as vintage?",
       "choices": [
-        "Clothing from a previous era",
-        "Brand-new only",
-        "Sportswear only",
-        "A fabric brand"
+        "It comes from an earlier era",
+        "It has never been worn before",
+        "It is made only from natural fibers",
+        "It was designed for a particular sport"
       ],
       "correct": 0
     },
     {
       "id": "fsh-010",
-      "q": "Who is famous for the Chanel brand?",
+      "q": "Which designer founded the house famous for red-soled shoes?",
       "choices": [
-        "Giorgio Armani",
-        "Coco Chanel",
-        "Calvin Klein",
-        "Ralph Lauren"
+        "Jimmy Choo",
+        "Christian Louboutin",
+        "Manolo Blahnik",
+        "Salvatore Ferragamo"
       ],
       "correct": 1
     },
     {
       "id": "fsh-011",
-      "q": "What is a mannequin used for?",
+      "q": "What is a shop-window mannequin used for?",
       "choices": [
-        "Sewing",
-        "Dyeing fabric",
-        "Displaying clothing in stores",
-        "Shipping boxes"
+        "Measuring a customer's size",
+        "Mending torn seams",
+        "Displaying clothes in a store",
+        "Dyeing fabric evenly"
       ],
       "correct": 2
     },
     {
       "id": "fsh-012",
-      "q": "Which shoe type has a thick sole and ankle support?",
+      "q": "Which type of shoe covers the foot and the ankle?",
       "choices": [
-        "Ballet flat",
-        "Flip-flop",
-        "Loafer only",
-        "Boot"
+        "A loafer",
+        "A sandal",
+        "A pump",
+        "A boot"
       ],
       "correct": 3
     },
     {
       "id": "fsh-013",
-      "q": "What is pleating?",
+      "q": "What is pleating in sewing?",
       "choices": [
         "Folding fabric into regular folds",
-        "Stretching elastic",
-        "Cutting leather",
-        "Knitting"
+        "Stretching fabric over a frame to dry",
+        "Stitching two layers together invisibly",
+        "Cutting cloth on the diagonal"
       ],
       "correct": 0
     },
     {
       "id": "fsh-014",
-      "q": "What does \"bespoke\" mean in fashion?",
+      "q": "What does \"bespoke\" mean for a suit?",
       "choices": [
-        "Off-the-rack only",
-        "Custom-made to individual measurements",
-        "Clearance only",
-        "A color name"
+        "Sold ready-made in standard sizes",
+        "Made to one customer's individual measurements",
+        "Sewn from recycled fabric",
+        "Designed for a single fashion show"
       ],
       "correct": 1
     },
     {
       "id": "fsh-015",
-      "q": "Which season’s collections are often shown in spring and fall?",
+      "q": "Which two cities complete the big four fashion weeks with London and Milan?",
       "choices": [
-        "Only winter",
-        "Only monsoon",
-        "Spring/Summer and Fall/Winter",
-        "Only holiday"
+        "Berlin and Madrid",
+        "Tokyo and Seoul",
+        "Paris and New York",
+        "Rome and Florence"
       ],
       "correct": 2
     },
     {
       "id": "fsh-016",
-      "q": "What is a pattern in sewing?",
+      "q": "What is a sewing pattern?",
       "choices": [
-        "A perfume",
-        "A runway walk",
-        "A brand logo",
-        "A template for cutting fabric pieces"
+        "A decorative motif printed on cloth",
+        "The stitching used to finish a seam",
+        "A sample card of fabric colors",
+        "A paper template for cutting fabric pieces"
       ],
       "correct": 3
     },
     {
       "id": "fsh-017",
-      "q": "What is wool made from?",
+      "q": "Most of the world's wool for clothing comes from which animal?",
       "choices": [
-        "Animal fleece, often sheep",
-        "Cotton plant",
-        "Silkworm",
-        "Polyester oil"
+        "Sheep",
+        "Alpaca",
+        "Angora goat",
+        "Cashmere goat"
       ],
       "correct": 0
     },
     {
       "id": "fsh-018",
-      "q": "What is a clutch in fashion?",
+      "q": "What is a clutch bag?",
       "choices": [
-        "A type of shoe",
-        "A small handheld bag",
-        "A hat pin",
-        "A belt buckle"
+        "A large bag carried over the shoulder",
+        "A small bag carried in the hand with no strap",
+        "A rigid box-shaped travelling case",
+        "A drawstring bag worn on the wrist"
       ],
       "correct": 1
     },
     {
       "id": "fsh-019",
-      "q": "Which type of collar stands up around the neck?",
+      "q": "Which shirt collar is a short stand-up band that does not fold down?",
       "choices": [
-        "Peter Pan only",
-        "Shawl only",
-        "Mandarin / band collar",
-        "No collar"
+        "A spread collar",
+        "A button-down collar",
+        "A mandarin collar",
+        "A shawl collar"
       ],
       "correct": 2
     },
     {
       "id": "fsh-020",
-      "q": "What is prêt-à-porter?",
+      "q": "What does the French term prêt-à-porter mean?",
       "choices": [
-        "Haute couture only",
-        "Vintage only",
-        "A fabric",
+        "Made-to-measure couture",
+        "Clothing from a previous era",
+        "Clothing designed for sport",
         "Ready-to-wear clothing"
       ],
       "correct": 3
@@ -226,21 +226,21 @@
       "id": "fsh-021",
       "q": "What does a zipper do?",
       "choices": [
-        "Fastens clothing or bags with interlocking teeth",
-        "Irons fabric",
-        "Hem pants",
-        "Dye cloth"
+        "Fastens two edges with interlocking teeth",
+        "Stiffens the collar of a shirt",
+        "Keeps a jacket's shoulders in shape",
+        "Holds a rolled trouser leg in place"
       ],
       "correct": 0
     },
     {
       "id": "fsh-022",
-      "q": "Which item is a classic piece of menswear worn over a shirt?",
+      "q": "Which of these is a classic tailored jacket worn over a shirt?",
       "choices": [
-        "Beach towel",
-        "Suit jacket / blazer",
-        "Apron only",
-        "Scarf only"
+        "A cardigan",
+        "A blazer",
+        "A parka",
+        "A sweatshirt"
       ],
       "correct": 1
     },
@@ -248,32 +248,32 @@
       "id": "fsh-023",
       "q": "What is a textile?",
       "choices": [
-        "A shoe sole",
-        "A perfume note",
-        "A woven or knitted material used for clothing",
-        "A runway light"
+        "A tool used for cutting cloth",
+        "A dye used on natural fibers",
+        "Any woven or knitted fabric",
+        "A style of decorative stitching"
       ],
       "correct": 2
     },
     {
       "id": "fsh-024",
-      "q": "Which style era is known for flappers and Art Deco?",
+      "q": "In which decade did flapper dresses and Art Deco style define fashion?",
       "choices": [
-        "1880s",
-        "1970s only",
-        "2000s only",
-        "1920s"
+        "The 1880s",
+        "The 1940s",
+        "The 1970s",
+        "The 1920s"
       ],
       "correct": 3
     },
     {
       "id": "fsh-025",
-      "q": "What is sustainable fashion aimed at?",
+      "q": "What is sustainable fashion mainly trying to reduce?",
       "choices": [
-        "Reducing environmental and social harm",
-        "Faster trends only",
-        "Cheaper plastics only",
-        "Ignoring labor"
+        "Environmental harm from making and discarding clothes",
+        "The number of collections brands show each year",
+        "The range of clothing sizes a brand offers",
+        "The cost of raw materials such as cotton"
       ],
       "correct": 0
     }

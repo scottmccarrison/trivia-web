@@ -15,117 +15,117 @@
     },
     {
       "id": "won-002",
-      "q": "What is the name of the famous chocolate factory owner?",
+      "q": "Who is the reclusive owner of the chocolate factory?",
       "choices": [
         "Charlie Bucket",
+        "Willy Wonka",
         "Grandpa Joe",
-        "Augustus Gloop",
-        "Willy Wonka"
+        "Arthur Slugworth"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "won-003",
-      "q": "What is Charlie's last name?",
+      "q": "What is Charlie's surname?",
       "choices": [
         "Wonka",
         "Gloop",
         "Bucket",
-        "Brown"
+        "Salt"
       ],
       "correct": 2
     },
     {
       "id": "won-004",
-      "q": "What is the golden ticket for?",
+      "q": "What does finding a golden ticket win you?",
       "choices": [
-        "A boat",
-        "A tour of the chocolate factory",
-        "A school dance",
-        "A bicycle"
+        "A lifetime supply of chocolate",
+        "A job in the factory",
+        "A ride in the glass elevator",
+        "A tour of Wonka's factory"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "won-005",
-      "q": "Who is the kid who loves chocolate so much?",
+      "q": "What is the name of Charlie's mother?",
       "choices": [
-        "Augustus Gloop",
-        "Violet Beauregarde",
-        "Veruca Salt",
-        "Mike Teavee"
+        "Mrs. Bucket",
+        "Grandma Georgina",
+        "Aunt Josephine",
+        "Mrs. Salt"
       ],
       "correct": 0
     },
     {
       "id": "won-006",
-      "q": "What is one of Charlie's qualities?",
+      "q": "Which of these qualities does Charlie show, impressing Wonka?",
       "choices": [
-        "Greedy",
-        "Mean",
-        "Lazy",
-        "Humble and good-hearted"
+        "Pride",
+        "Honesty",
+        "Vanity",
+        "Impatience"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "won-007",
-      "q": "Who is Grandpa Joe?",
+      "q": "How is Grandpa Joe related to Charlie?",
       "choices": [
-        "A pilot",
-        "A judge",
-        "Charlie's grandfather / adventure buddy",
-        "A coach"
+        "His great-uncle",
+        "His neighbour",
+        "His grandfather",
+        "His teacher"
       ],
       "correct": 2
     },
     {
       "id": "won-008",
-      "q": "What is one of Wonka's traits?",
+      "q": "What is the title of the 1964 Roald Dahl book that started the story?",
       "choices": [
-        "Boring",
-        "Mysterious and imaginative",
-        "Mean",
-        "Sleepy"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "won-009",
-      "q": "What is the name of Charlie's poor family home?",
-      "choices": [
-        "A mansion",
-        "A chocolate shop",
-        "A hotel",
-        "A tiny house near the factory"
+        "Willy Wonka's Golden Ticket",
+        "The Chocolate Prince",
+        "Charlie's Chocolate Works",
+        "Charlie and the Chocolate Factory"
       ],
       "correct": 3
     },
     {
-      "id": "won-010",
-      "q": "How many golden tickets are hidden?",
+      "id": "won-009",
+      "q": "What is the Buckets' family home like?",
       "choices": [
-        "One",
-        "Five",
+        "A tiny cramped house",
+        "A large farmhouse",
+        "A flat above the factory",
+        "A houseboat"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "won-010",
+      "q": "How many golden tickets does Wonka hide in the chocolate bars?",
+      "choices": [
         "Three",
+        "Five",
+        "Seven",
         "Ten"
       ],
       "correct": 1
     },
     {
       "id": "won-011",
-      "q": "What is the name of the girl who is a brat about gum?",
+      "q": "Which golden ticket winner is obsessed with chewing gum?",
       "choices": [
-        "Violet Beauregarde",
         "Veruca Salt",
         "Augustus Gloop",
+        "Violet Beauregarde",
         "Mike Teavee"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "won-012",
-      "q": "What is the name of the boy who falls into the chocolate river?",
+      "q": "Who falls into the chocolate river?",
       "choices": [
         "Mike Teavee",
         "Charlie Bucket",
@@ -136,18 +136,18 @@
     },
     {
       "id": "won-013",
-      "q": "What is the name of the girl who wants everything now?",
+      "q": "Which golden ticket winner demands everything immediately?",
       "choices": [
-        "Charlie Bucket",
-        "Augustus Gloop",
         "Veruca Salt",
-        "Violet Beauregarde"
+        "Violet Beauregarde",
+        "Augustus Gloop",
+        "Mike Teavee"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "won-014",
-      "q": "What is the name of the boy who loves TV?",
+      "q": "Which golden ticket winner is obsessed with television?",
       "choices": [
         "Grandpa Joe",
         "Mike Teavee",
@@ -158,278 +158,278 @@
     },
     {
       "id": "won-015",
-      "q": "Who goes to the factory with Charlie?",
+      "q": "Which relative accompanies Charlie on the factory tour?",
       "choices": [
-        "Grandpa Joe",
         "Grandpa George",
-        "His dad",
-        "His mom"
+        "His mother",
+        "Grandpa Joe",
+        "His father"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "won-016",
-      "q": "What happens to Violet after chewing the gum?",
+      "q": "What does the experimental chewing gum do to Violet Beauregarde?",
       "choices": [
-        "She turns into a candy",
-        "She floats away",
-        "She shrinks",
-        "She turns blue / becomes a blueberry"
+        "Makes her float",
+        "Shrinks her",
+        "Turns her invisible",
+        "Turns her into a blueberry"
       ],
       "correct": 3
     },
     {
       "id": "won-017",
-      "q": "What happens to Augustus in the chocolate river?",
+      "q": "What happens to Augustus Gloop at the chocolate river?",
       "choices": [
-        "He wins chocolate",
+        "He is sucked up a pipe",
         "He turns into chocolate",
-        "He falls in and gets sucked up a pipe",
-        "He swims away"
+        "He shrinks",
+        "He wins a prize"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "won-018",
-      "q": "What happens to Veruca Salt?",
+      "q": "What is Veruca Salt's famous demand in the factory?",
       "choices": [
-        "She leaves early happy",
-        "She falls down a garbage chute",
-        "She wins a prize",
-        "She turns into candy"
+        "More chocolate please",
+        "I want it now",
+        "Let me out",
+        "Pick me, pick me"
       ],
       "correct": 1
     },
     {
       "id": "won-019",
-      "q": "What happens to Mike Teavee?",
+      "q": "What does Wonka's television machine do to Mike Teavee?",
       "choices": [
-        "He is shrunk by the TV machine",
-        "He becomes giant",
-        "He wins a car",
-        "He becomes candy"
+        "Turns him blue",
+        "Makes him float",
+        "Shrinks him",
+        "Covers him in chocolate"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "won-020",
-      "q": "What does Charlie win at the end?",
+      "q": "What does Wonka give Charlie at the end of the tour?",
       "choices": [
-        "A chocolate bar",
-        "A golden goose",
-        "A trip to space",
+        "A lifetime of chocolate",
+        "A house by the factory",
+        "A golden ticket",
         "The chocolate factory"
       ],
       "correct": 3
     },
     {
       "id": "won-021",
-      "q": "What is the name of the Oompa-Loompas' song style?",
+      "q": "What do the Oompa-Loompas do after each child's mishap?",
       "choices": [
-        "They only dance",
-        "They cry",
-        "They sing songs after each bad kid",
-        "They are silent"
+        "Sing a moral song",
+        "Hand out candy",
+        "Lock the doors",
+        "Wake up Wonka"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "won-022",
-      "q": "What is the name of the room where Wonka invents new candies?",
+      "q": "What is the name of the room where Wonka invents new sweets?",
       "choices": [
-        "The Inventing Room",
         "The Nut Room",
+        "The Inventing Room",
         "The Television Room",
         "The Chocolate Room"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "won-023",
-      "q": "What drink makes you float?",
-      "choices": [
-        "Fizzy Lifting Drinks",
-        "Chocolate river",
-        "Gum juice",
-        "Fudge soda"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "won-024",
-      "q": "What do the squirrels do in the nut room?",
-      "choices": [
-        "They sort good nuts from bad nuts",
-        "They crack coconuts",
-        "They climb trees",
-        "They make candy"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "won-025",
-      "q": "What happens to Veruca in the nut room?",
-      "choices": [
-        "She becomes a squirrel",
-        "The squirrels think she is a bad nut and send her down the chute",
-        "She gets nuts",
-        "She wins a squirrel"
       ],
       "correct": 1
     },
     {
-      "id": "won-026",
-      "q": "What is the name of the famous chocolate bar Charlie finds?",
+      "id": "won-023",
+      "q": "Which drink makes you float inside the factory?",
       "choices": [
-        "A Wonka bar",
-        "A Bucket bar",
-        "A Golden chocolate",
-        "A Fizzy bar"
+        "Gum juice",
+        "Fudge soda",
+        "Fizzy Lifting Drinks",
+        "Warm chocolate"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "won-024",
+      "q": "What do the squirrels do in the Nut Room?",
+      "choices": [
+        "They crack coconuts",
+        "They climb the trees",
+        "They make toffee",
+        "They sort good nuts from bad"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "won-025",
+      "q": "In the Nut Room, what do the squirrels decide about Veruca?",
+      "choices": [
+        "That she is a bad nut",
+        "That she is their queen",
+        "That she is too small",
+        "That she is Wonka's daughter"
       ],
       "correct": 0
+    },
+    {
+      "id": "won-026",
+      "q": "What is the name of the chocolate bar that hides the golden tickets?",
+      "choices": [
+        "A Bucket bar",
+        "A Wonka bar",
+        "A Fizzy bar",
+        "A Golden bar"
+      ],
+      "correct": 1
     },
     {
       "id": "won-027",
       "q": "How many grandparents live with Charlie's family?",
       "choices": [
-        "Four",
         "Two",
         "Three",
+        "Four",
         "One"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "won-028",
-      "q": "What does Charlie's family eat most nights?",
+      "q": "What do the Buckets eat most evenings?",
       "choices": [
-        "Cabbage soup",
-        "Chocolate cake",
         "Bread and cheese",
-        "Pizza"
+        "Chocolate cake",
+        "Potato pie",
+        "Cabbage soup"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "won-029",
-      "q": "Who plays Willy Wonka in the 1971 movie?",
+      "q": "Who plays Willy Wonka in the 1971 film?",
       "choices": [
-        "Willy Wonka actor 3",
         "Gene Wilder",
         "Johnny Depp",
-        "Timothée Chalamet"
+        "Peter Sellers",
+        "Dick Van Dyke"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "won-030",
-      "q": "What is the name of the 2023 movie about young Wonka?",
+      "q": "What is the title of the 2023 film about a young Willy Wonka?",
       "choices": [
-        "Wonka",
         "Charlie",
-        "The Chocolate Man",
-        "Young Wonka"
+        "Wonka",
+        "Young Wonka",
+        "The Chocolate Man"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "won-031",
       "q": "Who plays young Wonka in the 2023 film?",
       "choices": [
         "Gene Wilder",
-        "Johnny Depp",
         "Tom Holland",
-        "Timothée Chalamet"
+        "Timothée Chalamet",
+        "Johnny Depp"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "won-032",
+      "q": "What is the name of Wonka's glass lifting machine?",
+      "choices": [
+        "The Wonka Lift",
+        "The Fizzy Elevator",
+        "The Glass Chute",
+        "The Great Glass Elevator"
       ],
       "correct": 3
     },
     {
-      "id": "won-032",
-      "q": "What is the name of the TV / media machine room?",
-      "choices": [
-        "The Nut Room",
-        "The Gum Room",
-        "The Television Chocolate Room",
-        "The Fizzy Room"
-      ],
-      "correct": 2
-    },
-    {
       "id": "won-033",
-      "q": "What is the name of the chewing gum meal invention?",
+      "q": "What meal does Wonka's experimental chewing gum taste like?",
       "choices": [
-        "Magic gum",
-        "Three-course dinner gum",
-        "Fizzy gum",
-        "Blueberry gum"
+        "A three-course dinner",
+        "A Sunday breakfast",
+        "A Thanksgiving feast",
+        "A royal banquet"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "won-034",
-      "q": "What is the name of the famous chocolate river?",
+      "q": "In the 1971 film, which rival chocolatier offers children money for Wonka's secrets?",
       "choices": [
-        "The Chocolate River",
-        "The Fudge River",
-        "The Cocoa Stream",
-        "The Sweet River"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "won-035",
-      "q": "What colour is the boat on the chocolate river in the 1971 film?",
-      "choices": [
-        "The chocolate train",
-        "Pink",
-        "The fudge ferry",
-        "Blue"
+        "Mr. Prodnose",
+        "Arthur Slugworth",
+        "Mr. Fickelgruber",
+        "Mr. Salt"
       ],
       "correct": 1
     },
     {
-      "id": "won-036",
-      "q": "What is the name of the bad kid who is a big TV fan?",
+      "id": "won-035",
+      "q": "What is the name of Wonka's paddleboat on the chocolate river in the 1971 film?",
       "choices": [
-        "Veruca Salt",
-        "Violet Beauregarde",
-        "Mike Teavee",
-        "Augustus Gloop"
+        "The Fudge Ferry",
+        "The Chocolate Express",
+        "The SS Wonkatania",
+        "The Sweet Sea"
       ],
       "correct": 2
     },
     {
-      "id": "won-037",
-      "q": "What is the name of the bad kid who chews gum constantly?",
+      "id": "won-036",
+      "q": "What is the name of Charlie's other grandfather?",
       "choices": [
-        "Mike Teavee",
-        "Violet Beauregarde",
-        "Veruca Salt",
-        "Charlie Bucket"
+        "Grandpa Henry",
+        "Grandpa William",
+        "Grandpa Albert",
+        "Grandpa George"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "won-037",
+      "q": "What happens to Charlie and Grandpa Joe after drinking Fizzy Lifting Drinks?",
+      "choices": [
+        "They float up toward the fan",
+        "They turn blue",
+        "They shrink to tiny size",
+        "They fall in the river"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "won-038",
+      "q": "Who plays Willy Wonka in the 2005 film?",
+      "choices": [
+        "Gene Wilder",
+        "Johnny Depp",
+        "Timothée Chalamet",
+        "Bradley Cooper"
       ],
       "correct": 1
     },
     {
-      "id": "won-038",
-      "q": "Who plays Willy Wonka in the 2005 movie?",
-      "choices": [
-        "Johnny Depp",
-        "Gene Wilder",
-        "Timothée Chalamet",
-        "Bradley Cooper"
-      ],
-      "correct": 0
-    },
-    {
       "id": "won-039",
-      "q": "What is the name of the Oompa-Loompas' homeland?",
+      "q": "Where do the Oompa-Loompas come from?",
       "choices": [
-        "Loompaland",
-        "Chocolate Land",
         "Candyland",
-        "The Orange Room"
+        "Chocolate Land",
+        "Loompaland",
+        "The Orange Valley"
       ],
-      "correct": 0
+      "correct": 2
     }
   ]
 }

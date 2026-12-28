@@ -4,7 +4,7 @@
   "questions": [
     {
       "id": "gsb-001",
-      "q": "Who writes the Goosebumps series?",
+      "q": "Who wrote the original Goosebumps book series?",
       "choices": [
         "R.L. Stine",
         "Stephen King",
@@ -15,7 +15,7 @@
     },
     {
       "id": "gsb-002",
-      "q": "What is the first Goosebumps book published?",
+      "q": "What was the first Goosebumps book published?",
       "choices": [
         "The Haunted Mask",
         "Welcome to Dead House",
@@ -26,18 +26,18 @@
     },
     {
       "id": "gsb-003",
-      "q": "What is the evil dummy's name?",
+      "q": "What is the name of Goosebumps' most famous evil ventriloquist dummy?",
       "choices": [
         "Mr. Wood",
-        "Captain Cutler",
+        "Snappy",
         "Slappy",
-        "Eddie"
+        "Wally"
       ],
       "correct": 2
     },
     {
       "id": "gsb-004",
-      "q": "Which book introduces Slappy the Dummy?",
+      "q": "Which book first introduces Slappy the Dummy?",
       "choices": [
         "The Haunted Mask",
         "Monster Blood",
@@ -51,8 +51,8 @@
       "q": "What grows out of a can and causes trouble?",
       "choices": [
         "Monster Blood",
-        "Slug Slime",
         "Creepy Crawlers",
+        "Slug Slime",
         "Night Light Gel"
       ],
       "correct": 0
@@ -70,7 +70,7 @@
     },
     {
       "id": "gsb-007",
-      "q": "What is the camera book where photos predict trouble?",
+      "q": "Which Goosebumps book features a camera whose photographs show frightening events?",
       "choices": [
         "Click",
         "Flash Frame",
@@ -81,7 +81,7 @@
     },
     {
       "id": "gsb-008",
-      "q": "What is the name of R.L. Stine's other popular horror series?",
+      "q": "What is R.L. Stine's other best-known horror series?",
       "choices": [
         "Fear Street",
         "The Nightmare Room",
@@ -94,12 +94,12 @@
       "id": "gsb-009",
       "q": "What kind of ending are Goosebumps books famous for?",
       "choices": [
-        "A twist",
-        "A musical number",
-        "A wedding",
-        "A long epilogue"
+        "A dream reveal",
+        "A cliffhanger",
+        "A twist ending",
+        "A happy reunion"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "gsb-010",
@@ -114,7 +114,7 @@
     },
     {
       "id": "gsb-011",
-      "q": "What is the later Goosebumps spinoff with a scary park?",
+      "q": "Which Goosebumps spin-off series is set in a terrifying theme park?",
       "choices": [
         "Goosebumps World",
         "Goosebumps Land",
@@ -125,18 +125,18 @@
     },
     {
       "id": "gsb-012",
-      "q": "What TV series brought Goosebumps to the screen in the 1990s?",
+      "q": "Which 1990s TV series was based on R.L. Stine's books?",
       "choices": [
         "Are You Afraid of the Dark?",
         "Eerie, Indiana",
         "Round the Twist",
-        "Goosebumps (1995 TV series)"
+        "Goosebumps"
       ],
       "correct": 3
     },
     {
       "id": "gsb-013",
-      "q": "Who plays R.L. Stine in the Goosebumps movie?",
+      "q": "Who plays R.L. Stine in the 2015 Goosebumps movie?",
       "choices": [
         "Jack Black",
         "Steve Carell",
@@ -147,7 +147,7 @@
     },
     {
       "id": "gsb-014",
-      "q": "What is the mask book's main character?",
+      "q": "Who is the main character of The Haunted Mask?",
       "choices": [
         "Sarah",
         "Carly Beth",
@@ -158,18 +158,18 @@
     },
     {
       "id": "gsb-015",
-      "q": "What happens to the kids who play with the monster blood?",
+      "q": "What happens to Evan's dog Trigger after he eats Monster Blood?",
       "choices": [
-        "It makes them fly",
-        "It turns them invisible",
-        "It grows out of control",
-        "It disappears"
+        "He turns invisible",
+        "He learns to talk",
+        "He shrinks to insect size",
+        "He grows to giant size"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "gsb-016",
-      "q": "What is the book set in a haunted tower in London?",
+      "q": "What is the Goosebumps book set in a haunted tower in London?",
       "choices": [
         "Ghost Beach",
         "The Scarecrow Walks at Midnight",
@@ -180,29 +180,29 @@
     },
     {
       "id": "gsb-017",
-      "q": "What is the swamp werewolf book?",
+      "q": "Which Goosebumps book follows a boy who suspects a swamp-dwelling neighbor of being a werewolf?",
       "choices": [
         "The Werewolf of Fever Swamp",
-        "The Werewolf of Fever Creek",
-        "How I Met My Werewolf",
-        "Werewolf Skin"
+        "Werewolf Skin",
+        "The Barking Ghost",
+        "Deep Trouble"
       ],
       "correct": 0
     },
     {
       "id": "gsb-018",
-      "q": "What is the book where kids visit a ghost beach?",
+      "q": "Which Goosebumps book follows siblings spending a frightening summer in a New England coastal town?",
       "choices": [
-        "Dead House",
+        "Deep Trouble",
         "Ghost Beach",
-        "Camp Nightmare",
-        "Terror Tower"
+        "The Ghost Next Door",
+        "Welcome to Dead House"
       ],
       "correct": 1
     },
     {
       "id": "gsb-019",
-      "q": "What is the book with a carnival of horrors?",
+      "q": "Which Goosebumps book follows a family whose vacation turns into a visit to a deadly amusement park?",
       "choices": [
         "Escape from the Carnival of Horrors",
         "Carnival of the Creeps",
@@ -213,29 +213,29 @@
     },
     {
       "id": "gsb-020",
-      "q": "What is the book where a boy gets a shrunken head?",
+      "q": "What was the title of the 39th book in the original Goosebumps series?",
       "choices": [
-        "Headless",
-        "The Head",
-        "Monster Head",
+        "How I Learned to Fly",
+        "My Best Friend Is Invisible",
+        "Bad Hare Day",
         "How I Got My Shrunken Head"
       ],
       "correct": 3
     },
     {
       "id": "gsb-021",
-      "q": "What is the book where kids stay out of a basement lab?",
+      "q": "Which Goosebumps book features a father's dangerous plant experiments in the basement?",
       "choices": [
-        "Stay Out of the Basement",
         "Monster Blood",
+        "Stay Out of the Basement",
         "The Werewolf of Fever Swamp",
         "Ghost Beach"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "gsb-022",
-      "q": "What is the book with a cuckoo clock that controls time?",
+      "q": "Which Goosebumps book features a clock that sends a boy back in time?",
       "choices": [
         "Time Twister",
         "The Cuckoo Clock of Doom",
@@ -246,18 +246,18 @@
     },
     {
       "id": "gsb-023",
-      "q": "What is the book where a boy turns invisible?",
+      "q": "Which Goosebumps book centers on a magic mirror in an attic?",
       "choices": [
         "Invisible Boy",
         "The Invisible",
-        "Let's Get Invisible",
+        "Let's Get Invisible!",
         "See-Through"
       ],
       "correct": 2
     },
     {
       "id": "gsb-024",
-      "q": "What is the book with egg monsters from space?",
+      "q": "Which Goosebumps book involves strange eggs that hatch Martian creatures?",
       "choices": [
         "Attack of the Jack-O'-Lanterns",
         "Deep Trouble",
@@ -268,7 +268,7 @@
     },
     {
       "id": "gsb-025",
-      "q": "What is the book where a boy gets piano lessons from a ghost?",
+      "q": "Which Goosebumps book features a boy taking terrifying piano lessons?",
       "choices": [
         "Piano Lessons Can Be Murder",
         "Music of the Dead",
@@ -279,29 +279,29 @@
     },
     {
       "id": "gsb-026",
-      "q": "What is the book with a mummy at a museum?",
+      "q": "Which Goosebumps book is set in Egypt, where a boy joins his archaeologist uncle in a pyramid?",
       "choices": [
         "Mummy Dearest",
         "Return of the Mummy",
-        "The Mummy's Tomb",
-        "Curse of the Mummy"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "gsb-027",
-      "q": "What is the book set at a scary summer camp?",
-      "choices": [
-        "Fright Camp",
-        "Monster Camp",
-        "Camp Nightmare",
-        "Camp Firewood"
+        "The Curse of the Mummy's Tomb",
+        "Terror in the Tomb"
       ],
       "correct": 2
     },
     {
+      "id": "gsb-027",
+      "q": "Which Goosebumps book is set at Camp Nightmoon, where campers keep disappearing?",
+      "choices": [
+        "Ghost Camp",
+        "Welcome to Camp Nightmare",
+        "The Horror at Camp Jellyjam",
+        "The Curse of Camp Cold Lake"
+      ],
+      "correct": 1
+    },
+    {
       "id": "gsb-028",
-      "q": "What is the book where a boy becomes a dog?",
+      "q": "Which Goosebumps book reveals that its young narrator is actually a dog?",
       "choices": [
         "Dog Days",
         "Werewolf Skin",
@@ -312,7 +312,7 @@
     },
     {
       "id": "gsb-029",
-      "q": "What is the book where kids find a blob that eats everything?",
+      "q": "Which Goosebumps book features a boy whose horror story about a blob starts coming true?",
       "choices": [
         "The Blob That Ate Everyone",
         "Monster Blood",
@@ -323,7 +323,7 @@
     },
     {
       "id": "gsb-030",
-      "q": "What is the book where a boy is afraid of bees?",
+      "q": "Which Goosebumps book follows a boy whose mind is swapped into the body of a bee?",
       "choices": [
         "Bee Day",
         "Why I'm Afraid of Bees",
@@ -334,7 +334,7 @@
     },
     {
       "id": "gsb-031",
-      "q": "What is the book with a scarecrow that walks at midnight?",
+      "q": "Which Goosebumps book features a farm whose scarecrows come alive after dark?",
       "choices": [
         "Field of Fear",
         "Harvest of Horror",
@@ -345,7 +345,7 @@
     },
     {
       "id": "gsb-032",
-      "q": "What is the book where a girl gets a cursed wish?",
+      "q": "Which Goosebumps book follows a clumsy basketball player who is granted three wishes?",
       "choices": [
         "The Wish",
         "Wishful Thinking",
@@ -356,7 +356,7 @@
     },
     {
       "id": "gsb-033",
-      "q": "What is the book where kids call all creeps?",
+      "q": "Which Goosebumps book begins with a prank ad in the school newspaper?",
       "choices": [
         "Calling All Creeps!",
         "Creep Call",
@@ -367,7 +367,7 @@
     },
     {
       "id": "gsb-034",
-      "q": "What is the book where a boy and chick get mixed up?",
+      "q": "Which Goosebumps book features siblings cursed to turn into chickens?",
       "choices": [
         "Cluck Cluck",
         "Chicken Chicken",
@@ -381,7 +381,7 @@
       "q": "Who illustrated the original Goosebumps book covers?",
       "choices": [
         "Tim Jacobus",
-        "R.L. Stine",
+        "Brett Helquist",
         "Stephen Gammell",
         "Edward Gorey"
       ],
@@ -389,157 +389,157 @@
     },
     {
       "id": "gsb-036",
-      "q": "What is the name of the Goosebumps book with a haunted car?",
+      "q": "How many books were in the original Goosebumps series, published from 1992 to 1997?",
       "choices": [
-        "The Haunted Car",
-        "Monster Blood",
-        "Ghost Beach",
-        "The Haunted Mask"
+        "42",
+        "52",
+        "62",
+        "72"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "gsb-037",
-      "q": "What is the name of the Goosebumps book with lawn gnomes that come to life?",
+      "q": "What was the last book in the original Goosebumps series?",
       "choices": [
-        "Revenge of the Lawn Gnomes",
-        "Attack of the Jack-O'-Lanterns",
-        "Ghost Camp",
-        "Deep Trouble"
+        "Werewolf Skin",
+        "The Haunted School",
+        "I Live in Your Basement!",
+        "Monster Blood IV"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "gsb-038",
-      "q": "What is the name of the Goosebumps book with Vampire Breath?",
+      "q": "Which Goosebumps book was adapted as the first episode of the 1995 TV series?",
       "choices": [
-        "Vampire Breath",
+        "Welcome to Dead House",
         "The Haunted Mask",
-        "Ghost Beach",
-        "Monster Blood"
+        "Night of the Living Dummy",
+        "Say Cheese and Die!"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "gsb-039",
-      "q": "What is the name of the Goosebumps book set on a creepy movie street?",
+      "q": "What two words begin the famous Goosebumps tagline printed on the books?",
       "choices": [
-        "A Shocker on Shock Street",
-        "Phantom of the Auditorium",
-        "Ghost Camp",
-        "Deep Trouble"
+        "Reader beware",
+        "Enter if you dare",
+        "Abandon all hope",
+        "Do not read after dark"
       ],
       "correct": 0
     },
     {
       "id": "gsb-040",
-      "q": "What is the name of the Goosebumps book with a headless ghost?",
+      "q": "Who voiced Slappy the Dummy in the 2015 Goosebumps movie?",
       "choices": [
-        "The Headless Ghost",
-        "Ghost Beach",
-        "Ghost Camp",
-        "The Haunted Mask"
+        "Tim Curry",
+        "Mark Hamill",
+        "R.L. Stine",
+        "Jack Black"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "gsb-041",
-      "q": "What is the name of the Goosebumps book called Werewolf Skin?",
+      "q": "What does the 'R.L.' in author R.L. Stine's name stand for?",
       "choices": [
-        "Werewolf Skin",
-        "The Werewolf of Fever Swamp",
-        "My Hairiest Adventure",
-        "Monster Blood"
+        "Robert Lawrence",
+        "Richard Louis",
+        "Robert Lee",
+        "Raymond Lewis"
       ],
       "correct": 0
     },
     {
       "id": "gsb-042",
-      "q": "What is the name of the Goosebumps book set at a camp full of ghosts?",
+      "q": "In what year did the Goosebumps TV series debut?",
       "choices": [
-        "Ghost Camp",
-        "Camp Nightmare",
-        "Monster Camp",
-        "Fright Camp"
+        "1991",
+        "1993",
+        "1995",
+        "1997"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "gsb-043",
-      "q": "What is the name of the Goosebumps book with a phantom in an auditorium?",
+      "q": "What was the title of the 2018 sequel to the Goosebumps movie?",
       "choices": [
-        "Phantom of the Auditorium",
-        "A Shocker on Shock Street",
-        "Ghost Camp",
-        "Deep Trouble"
+        "Goosebumps: HorrorLand",
+        "Goosebumps 2: Haunted Halloween",
+        "Goosebumps: The Return of Slappy",
+        "Goosebumps: Night of the Dummy"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "gsb-044",
-      "q": "What is the name of the Goosebumps book with trouble under the sea?",
+      "q": "Which Goosebumps spin-off series centers on the evil dummy Slappy?",
       "choices": [
-        "Deep Trouble",
-        "The Blob That Ate Everyone",
-        "Monster Blood",
-        "Ghost Beach"
+        "Goosebumps SlappyWorld",
+        "Goosebumps Most Wanted",
+        "Goosebumps Hall of Horrors",
+        "Give Yourself Goosebumps"
       ],
       "correct": 0
     },
     {
       "id": "gsb-045",
-      "q": "What is the name of the Goosebumps book with attacking jack-o'-lanterns?",
+      "q": "Which Goosebumps book involves a school play stalked by a real phantom?",
       "choices": [
-        "Attack of the Jack-O'-Lanterns",
-        "Revenge of the Lawn Gnomes",
-        "Ghost Camp",
-        "Monster Blood"
+        "Phantom of the Auditorium",
+        "The Haunted School",
+        "A Shocker on Shock Street",
+        "The Headless Ghost"
       ],
       "correct": 0
     },
     {
       "id": "gsb-046",
-      "q": "What is the name of the Goosebumps book where a boy learns to fly?",
+      "q": "How many seasons did the 1990s Goosebumps TV series run?",
       "choices": [
-        "How I Learned to Fly",
-        "My Hairiest Adventure",
-        "Let's Get Invisible",
-        "The Haunted Mask"
+        "Two",
+        "Three",
+        "Four",
+        "Five"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "gsb-047",
-      "q": "What is the name of the Goosebumps book called The Beast from the East?",
+      "q": "Which actor played the teen hero Zach Cooper in the 2015 Goosebumps movie?",
       "choices": [
-        "The Beast from the East",
-        "Deep Trouble",
-        "Monster Blood",
-        "Ghost Camp"
+        "Logan Lerman",
+        "Nick Robinson",
+        "Dylan Minnette",
+        "Ryan Gosling"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "gsb-048",
-      "q": "What is the name of the Goosebumps book with the Abominable Snowman of Pasadena?",
+      "q": "Which Goosebumps book was adapted as the final episode of the 1990s TV series?",
       "choices": [
-        "The Abominable Snowman of Pasadena",
-        "The Beast from the East",
+        "Monster Blood",
         "Deep Trouble",
-        "Ghost Camp"
+        "Ghost Beach",
+        "The Haunted Mask"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "gsb-049",
-      "q": "What is the name of the Goosebumps book called Legend of the Lost Legend?",
+      "q": "By what pen name did R.L. Stine write his early joke and humor books?",
       "choices": [
-        "Legend of the Lost Legend",
-        "Be Careful What You Wish For",
-        "The Scarecrow Walks at Midnight",
-        "Ghost Camp"
+        "Bob the Storyteller",
+        "Captain Bob",
+        "Eric Stine",
+        "Jovial Bob Stine"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "gsb-050",

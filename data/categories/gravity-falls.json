@@ -4,168 +4,168 @@
   "questions": [
     {
       "id": "grv-001",
-      "q": "What town is Gravity Falls set in?",
+      "q": "In which US state is the town of Gravity Falls located?",
       "choices": [
-        "Gravity Falls, Oregon",
-        "Springfield",
-        "Hill Valley",
-        "Bedrock"
+        "Colorado",
+        "Oregon",
+        "California",
+        "Washington"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "grv-002",
-      "q": "Who are the twin siblings?",
+      "q": "Who are the twin siblings at the centre of the show?",
       "choices": [
-        "Phineas and Ferb",
         "Anna and Elsa",
         "Sofia and Amber",
-        "Dipper and Mabel"
+        "Dipper and Mabel",
+        "Phineas and Ferb"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "grv-003",
-      "q": "What is Grunkle Stan's role?",
+      "q": "What is Grunkle Stan's relation to Dipper and Mabel?",
       "choices": [
-        "A pilot",
-        "A chef",
-        "Great-uncle / owner of the Mystery Shack",
-        "A teacher"
+        "Their grandfather",
+        "Their cousin",
+        "Their older brother",
+        "Their great-uncle"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "grv-004",
       "q": "What is the Mystery Shack?",
       "choices": [
-        "A stadium",
-        "A tourist trap full of oddities",
-        "A school",
-        "A hospital"
+        "A tourist trap full of fake oddities",
+        "The Pines family's old farm",
+        "A summer camp in the woods",
+        "The town's logging museum"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "grv-005",
       "q": "What is the name of the town diner in Gravity Falls?",
       "choices": [
+        "The Tent of Telepathy",
         "Greasy's Diner",
         "The Mystery Shack",
-        "Dusk 2 Dawn",
-        "The Tent of Telepathy"
+        "Dusk 2 Dawn"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "grv-006",
-      "q": "What is one of Dipper's goals?",
+      "q": "What is Dipper's main goal during the summer?",
       "choices": [
-        "Win a race",
-        "Bake bread",
-        "Build cars",
-        "Solve the town's mysteries"
+        "Earn money for a new car",
+        "Learn to run the Mystery Shack",
+        "Uncover the town's supernatural secrets",
+        "Win the state baseball championship"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "grv-007",
-      "q": "What is Soos's role?",
+      "q": "What is Soos's role at the Mystery Shack?",
       "choices": [
-        "Mayor",
-        "Coach",
-        "Handyman/friend at the Shack",
-        "Principal"
+        "The tour guide's boss",
+        "The town's mayor",
+        "The twins' school principal",
+        "The handyman"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "grv-008",
-      "q": "What does Wendy work as in the show?",
+      "q": "What is Wendy's job in the show?",
       "choices": [
-        "Pilot",
-        "Cashier / teen friend",
-        "Doctor",
-        "Judge"
+        "Cashier at the Mystery Shack",
+        "Waitress at Greasy's Diner",
+        "Librarian in Gravity Falls",
+        "Deputy at the police station"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "grv-009",
-      "q": "What is the journal for?",
+      "q": "What is Journal 3 filled with?",
       "choices": [
-        "Recording supernatural secrets",
-        "Homework",
-        "Recipes only",
-        "Car logs"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "grv-010",
-      "q": "What is Stan's business?",
-      "choices": [
-        "A bank",
-        "A farm",
-        "A factory",
-        "The Mystery Shack"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "grv-011",
-      "q": "What kind of codes appear?",
-      "choices": [
-        "Tax codes",
-        "Zip codes",
-        "Ciphers/codes to solve",
-        "Dress codes"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "grv-012",
-      "q": "Where is Oregon?",
-      "choices": [
-        "In Mars",
-        "In the Pacific Northwest USA",
-        "In Australia",
-        "In Egypt"
+        "Stan's business accounts",
+        "Notes on the town's supernatural creatures",
+        "Maps of the Oregon hiking trails",
+        "Recipes from Greasy's Diner"
       ],
       "correct": 1
     },
     {
-      "id": "grv-013",
-      "q": "What do Dipper and Mabel learn?",
+      "id": "grv-010",
+      "q": "What is the name of Lil' Gideon's psychic attraction in town?",
       "choices": [
-        "To trust each other",
-        "To ignore everyone",
-        "To cheat",
-        "To hide"
+        "The Dusk 2 Dawn",
+        "The Northwest Mansion",
+        "The Tent of Telepathy",
+        "The Mystery Shack"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
-      "id": "grv-014",
-      "q": "What is one mystery type?",
+      "id": "grv-011",
+      "q": "What is hidden in the end credits of each episode?",
       "choices": [
-        "Math",
-        "Cooking",
-        "Sports",
-        "Hidden secrets in the woods and town"
+        "A preview of the next episode",
+        "A song sung by Mabel",
+        "A letter from the journal's author",
+        "A cryptogram to be decoded"
       ],
       "correct": 3
     },
     {
-      "id": "grv-015",
-      "q": "What does Grunkle Stan sell?",
+      "id": "grv-012",
+      "q": "How long do Dipper and Mabel stay in Gravity Falls at the start?",
       "choices": [
-        "Houses",
-        "Airplanes",
-        "Odd souvenirs and attractions",
-        "Cars"
+        "For the whole summer",
+        "For one long weekend",
+        "For a single school week",
+        "For an entire year"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "grv-013",
+      "q": "Who is the child psychic who rivals the Mystery Shack?",
+      "choices": [
+        "Toby Determined",
+        "Gideon Gleeful",
+        "Robbie Valentino",
+        "Bud Gleeful"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "grv-014",
+      "q": "What does Dipper wear on his head?",
+      "choices": [
+        "A blue batting helmet",
+        "A headband with antlers",
+        "A white cap with a blue pine tree",
+        "A red trucker cap"
       ],
       "correct": 2
+    },
+    {
+      "id": "grv-015",
+      "q": "What is the name of Mabel's pet pig?",
+      "choices": [
+        "Truffles",
+        "Hamlet",
+        "Gompers",
+        "Waddles"
+      ],
+      "correct": 3
     },
     {
       "id": "grv-016",
@@ -182,12 +182,12 @@
       "id": "grv-017",
       "q": "What is Dipper's real first name?",
       "choices": [
+        "Mitchell",
         "Mason",
         "Mark",
-        "Michael",
-        "Mitchell"
+        "Michael"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "grv-018",
@@ -204,78 +204,78 @@
       "id": "grv-019",
       "q": "Who wrote the mysterious journals?",
       "choices": [
+        "Stanley Pines",
         "Dipper",
         "Bill Cipher",
-        "Stanford \"Ford\" Pines",
-        "Stanley Pines"
+        "Stanford \"Ford\" Pines"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "grv-020",
-      "q": "What is the name of the dream demon / villain?",
+      "q": "What is the name of the dream demon who is the main villain?",
       "choices": [
-        "Robbie",
         "Bill Cipher",
         "Gideon",
-        "Soos"
+        "Soos",
+        "Robbie"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "grv-021",
       "q": "What shape is Bill Cipher?",
       "choices": [
-        "A triangle / eye in a triangle",
-        "A circle",
-        "A square",
-        "A star"
+        "A spinning square",
+        "A one-eyed triangle",
+        "A circle with horns",
+        "A five-pointed star"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "grv-022",
       "q": "What is Grunkle Stan's real first name?",
       "choices": [
-        "Stanford",
         "Sam",
         "Steven",
-        "Stanley"
+        "Stanley",
+        "Stanford"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "grv-023",
       "q": "What is the name of Stan's twin brother?",
       "choices": [
+        "Stanley",
         "Steven",
         "Simon",
-        "Stanford",
-        "Stanley"
+        "Stanford"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "grv-024",
-      "q": "What does Soos love besides the Mystery Shack?",
+      "q": "What is the name of the merman Mabel falls for?",
       "choices": [
-        "Painting",
-        "Video games",
-        "Cooking",
-        "Football"
+        "Mermando",
+        "Gabble",
+        "Splashio",
+        "Aquarius"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "grv-025",
       "q": "What is Wendy's last name?",
       "choices": [
+        "Northwest",
         "Corduroy",
         "Pines",
-        "Gleeful",
-        "North"
+        "Gleeful"
       ],
-      "correct": 0
+      "correct": 1
     }
   ]
 }

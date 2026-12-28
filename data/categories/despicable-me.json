@@ -4,315 +4,315 @@
   "questions": [
     {
       "id": "dgm-001",
-      "q": "Who is the reformed supervillain dad?",
+      "q": "Which reformed supervillain adopts three orphaned girls?",
       "choices": [
         "Gru",
         "Vector",
-        "Wild Knuckles",
-        "Dr. Nefario"
+        "Dr. Nefario",
+        "Wild Knuckles"
       ],
       "correct": 0
     },
     {
       "id": "dgm-002",
-      "q": "What are Gru's little helpers?",
+      "q": "What are Gru's little yellow helpers called?",
       "choices": [
         "Elves",
-        "Robots",
-        "Puppies",
-        "Minions"
+        "Minions",
+        "Gremlins",
+        "Imps"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "dgm-003",
-      "q": "Who are the three girls Gru adopts?",
+      "q": "What are the names of the three sisters Gru adopts?",
       "choices": [
-        "The twins",
-        "The twins and a cat",
+        "Margo, Edith, and Lucy",
+        "Agnes, Edith, and Poppy",
         "Margo, Edith, and Agnes",
-        "Just Agnes"
+        "Margo, Lucy, and Agnes"
       ],
       "correct": 2
     },
     {
       "id": "dgm-004",
-      "q": "What is Agnes famous for loving?",
+      "q": "What is Agnes obsessed with throughout the films?",
       "choices": [
-        "Laundry",
-        "Unicorns / fluffy things",
-        "Soccer",
-        "Farming"
+        "Dinosaurs",
+        "Pandas",
+        "Mermaids",
+        "Unicorns"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "dgm-005",
-      "q": "Who is the rival villain with a vector?",
+      "q": "Who is Gru's young, tracksuit-wearing rival in the first film?",
       "choices": [
-        "Gru",
-        "Lucy",
-        "Wild Knuckles",
-        "Vector"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "dgm-006",
-      "q": "What is Gru's job later?",
-      "choices": [
-        "Farmer",
-        "Pilot",
-        "Anti-villain / spy family life",
-        "Baker"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "dgm-007",
-      "q": "What is Lucy's role?",
-      "choices": [
-        "A pilot",
-        "Agent / Gru's partner",
-        "A coach",
-        "A judge"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "dgm-008",
-      "q": "What do Minions wear?",
-      "choices": [
-        "Blue overalls / goggles",
-        "Tuxedos",
-        "Pajamas",
-        "Armor"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "dgm-009",
-      "q": "What is one of Agnes' sayings?",
-      "choices": [
-        "Bazinga",
-        "Pivot",
-        "Ew David",
-        "It's so fluffy! / unicorn love"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "dgm-010",
-      "q": "What is the girls' last name connection?",
-      "choices": [
-        "They are strangers",
-        "They are horses",
-        "They become Gru's family",
-        "They leave forever"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "dgm-011",
-      "q": "What is Vector known for?",
-      "choices": [
-        "Being a plant",
-        "Being a nerdy villain",
-        "Being kind",
-        "Being sleepy"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "dgm-012",
-      "q": "What color are the Minions?",
-      "choices": [
-        "Yellow",
-        "Blue",
-        "Red",
-        "Green"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "dgm-013",
-      "q": "Who is Gru's partner / agent wife?",
-      "choices": [
-        "Lucy Wilde",
-        "Silas Ramsbottom",
-        "Mrs. Hattie",
-        "Vector"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "dgm-014",
-      "q": "What is Gru's job after he turns good?",
-      "choices": [
-        "Baker",
-        "Teacher",
-        "Pilot",
-        "Anti-Villain League agent"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "dgm-015",
-      "q": "Who is the rival villain with a vector theme?",
-      "choices": [
-        "El Macho",
-        "Scarlet Overkill",
         "Vector",
-        "Balthazar Bratt"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "dgm-016",
-      "q": "What is the name of the villain in Despicable Me 2?",
-      "choices": [
-        "Wild Knuckles",
+        "Dr. Nefario",
         "El Macho",
-        "Vector",
-        "Balthazar Bratt"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "dgm-017",
-      "q": "What is the name of the 80s-themed villain in Despicable Me 3?",
-      "choices": [
-        "Balthazar Bratt",
-        "El Macho",
-        "Vector",
         "Scarlet Overkill"
       ],
       "correct": 0
     },
     {
-      "id": "dgm-018",
-      "q": "What is the name of the Minions' own movie?",
+      "id": "dgm-006",
+      "q": "What does Gru plan to steal in the first Despicable Me film?",
       "choices": [
-        "Despicable Me",
-        "The Yellow Movie",
-        "Gru and Friends",
-        "Minions"
+        "The sun",
+        "The moon",
+        "The Eiffel Tower",
+        "The Crown Jewels"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dgm-007",
+      "q": "Who voices Lucy Wilde in the Despicable Me films?",
+      "choices": [
+        "Kristen Bell",
+        "Tina Fey",
+        "Kristen Wiig",
+        "Maya Rudolph"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dgm-008",
+      "q": "What do the Minions wear?",
+      "choices": [
+        "Purple capes and hats",
+        "Green uniforms and helmets",
+        "Orange coats and scarves",
+        "Blue overalls and goggles"
       ],
       "correct": 3
     },
     {
+      "id": "dgm-009",
+      "q": "What do Margo, Edith, and Agnes sell door to door?",
+      "choices": [
+        "Cookies",
+        "Lemonade",
+        "Flowers",
+        "Newspapers"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dgm-010",
+      "q": "What does Gru use the adopted girls to do in the first film?",
+      "choices": [
+        "Cook for the Minions",
+        "Infiltrate Vector's lair",
+        "Clean the whole house",
+        "Guard the secret lab"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dgm-011",
+      "q": "Who is Vector's father, the president of the Bank of Evil?",
+      "choices": [
+        "Mr. Nefario",
+        "Mr. Ramsbottom",
+        "Mr. Perkins",
+        "Mr. Bratt"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dgm-012",
+      "q": "What color are the Minions?",
+      "choices": [
+        "Blue",
+        "Red",
+        "Green",
+        "Yellow"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dgm-013",
+      "q": "Who does Gru marry in Despicable Me 2?",
+      "choices": [
+        "Lucy Wilde",
+        "Scarlet Overkill",
+        "Miss Hattie",
+        "Marlena"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dgm-014",
+      "q": "What is the name of Gru and Lucy's baby son in Despicable Me 4?",
+      "choices": [
+        "Dru Jr.",
+        "Gru Jr.",
+        "Kevin Jr.",
+        "Bob Jr."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dgm-015",
+      "q": "What does Vector steal from Gru early in the first film?",
+      "choices": [
+        "The freeze ray",
+        "The piranha gun",
+        "The shrink ray",
+        "The cookie robot"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dgm-016",
+      "q": "Who is the villain in Despicable Me 2?",
+      "choices": [
+        "Vector",
+        "Balthazar Bratt",
+        "Scarlet Overkill",
+        "El Macho"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dgm-017",
+      "q": "Who is the 1980s-themed villain in Despicable Me 3?",
+      "choices": [
+        "Balthazar Bratt",
+        "Eduardo Pérez",
+        "Scarlet Overkill",
+        "Maxime Le Mal"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dgm-018",
+      "q": "In which year was the first Despicable Me film released?",
+      "choices": [
+        "2008",
+        "2010",
+        "2013",
+        "2016"
+      ],
+      "correct": 1
+    },
+    {
       "id": "dgm-019",
-      "q": "What is the name of the Minions' prequel villain?",
+      "q": "Who is the villain in the 2015 film Minions?",
       "choices": [
         "El Macho",
-        "Gru",
+        "Wild Knuckles",
         "Scarlet Overkill",
-        "Vector"
+        "Balthazar Bratt"
       ],
       "correct": 2
     },
     {
       "id": "dgm-020",
-      "q": "What do Minions love to eat?",
+      "q": "What food do the Minions love most?",
       "choices": [
         "Tacos",
-        "Bananas",
         "Pizza",
-        "Apples"
+        "Apples",
+        "Bananas"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "dgm-021",
-      "q": "What do Minions speak?",
+      "q": "What is the Minions' language called?",
       "choices": [
-        "Minionese / gibberish with some words",
-        "Spanish",
-        "French",
-        "English"
+        "Minionese",
+        "Esperanto",
+        "Klingon",
+        "Simlish"
       ],
       "correct": 0
     },
     {
       "id": "dgm-022",
-      "q": "What is Gru's house / lair style?",
+      "q": "What lies beneath Gru's suburban house?",
       "choices": [
-        "A spaceship",
-        "A castle",
-        "A tent",
-        "A suburban house with a lair"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "dgm-023",
-      "q": "What is the name of the shrink ray gadget?",
-      "choices": [
-        "The Jelly Gun",
-        "The Shrink Ray",
-        "The Freeze Ray",
-        "The Cookie Robot"
+        "A swimming pool",
+        "A secret lair",
+        "A subway station",
+        "A shopping mall"
       ],
       "correct": 1
     },
     {
-      "id": "dgm-024",
-      "q": "What is the name of Gru's scientist / old partner?",
+      "id": "dgm-023",
+      "q": "Who provides the voices of the Minions?",
       "choices": [
-        "Dr. Nefario",
-        "Dr. Gru",
-        "Dr. Vector",
-        "Dr. Minion"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "dgm-025",
-      "q": "What is the name of the girls' unicorn toy obsession?",
-      "choices": [
-        "Sparkle horse",
-        "Magic cat",
-        "Rainbow bear",
-        "Fluffy the unicorn toy"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "dgm-026",
-      "q": "What is the name of the Agnes line about fluffy?",
-      "choices": [
-        "It's so shiny!",
-        "It's so soft!",
-        "It's so fluffy!",
-        "It's so sparkly!"
+        "Chris Renaud",
+        "Kyle Balda",
+        "Pierre Coffin",
+        "Steve Coogan"
       ],
       "correct": 2
     },
     {
-      "id": "dgm-027",
-      "q": "What is the name of the AVL / secret agent organization?",
+      "id": "dgm-024",
+      "q": "Who is Gru's gadget-inventing scientist partner?",
       "choices": [
-        "The League",
-        "Anti-Villain League",
-        "Vector League",
-        "Gru League"
+        "Silas Ramsbottom",
+        "Mr. Perkins",
+        "Wild Knuckles",
+        "Dr. Nefario"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dgm-025",
+      "q": "What is Agnes's beloved stuffed unicorn called?",
+      "choices": [
+        "Fluffy",
+        "Sparkle",
+        "Rainbow",
+        "Twinkle"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dgm-026",
+      "q": "What does Agnes famously exclaim about a unicorn?",
+      "choices": [
+        "It's so shiny!",
+        "It's so fluffy!",
+        "It's so soft!",
+        "It's so sparkly!"
       ],
       "correct": 1
     },
     {
-      "id": "dgm-028",
-      "q": "What is the name of the Minions' goggles?",
+      "id": "dgm-027",
+      "q": "In Despicable Me 2, what does AVL stand for?",
       "choices": [
-        "Sunglasses",
-        "Masks",
-        "Hats",
-        "Goggles / safety glasses"
+        "Anti-Villain Legion",
+        "Allied Villain League",
+        "Anti-Villain League",
+        "Agent Vanguard League"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dgm-028",
+      "q": "What is the name of the evil bank in the first film?",
+      "choices": [
+        "First Villains Bank",
+        "Evil Savings and Loan",
+        "The Villains' Trust",
+        "Bank of Evil"
       ],
       "correct": 3
     },
     {
       "id": "dgm-029",
-      "q": "Who voices Gru in the Despicable Me movies?",
+      "q": "Who voices Gru in the Despicable Me films?",
       "choices": [
         "Steve Carell",
         "Will Ferrell",
@@ -323,80 +323,80 @@
     },
     {
       "id": "dgm-030",
-      "q": "What is the name of the girls' last name after adoption?",
+      "q": "What serum turns the Minions into purple monsters in Despicable Me 2?",
       "choices": [
-        "Gru",
-        "Wilde",
-        "Vector",
-        "Nefario"
+        "PX-38",
+        "PX-41",
+        "VR-41",
+        "LM-41"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "dgm-031",
-      "q": "Which Minion is the tall leader of the group?",
+      "q": "Which Minion is the tall leader of the Minion trio?",
       "choices": [
+        "Bob",
+        "Stuart",
         "Kevin",
-        "Bob",
-        "Stuart",
         "Dave"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "dgm-032",
-      "q": "What is the name of the tiny Minion with two eyes / short?",
-      "choices": [
-        "Stuart",
-        "Dave",
-        "Bob",
-        "Kevin"
       ],
       "correct": 2
     },
     {
-      "id": "dgm-033",
-      "q": "What is the name of the one-eyed tall-ish Minion?",
+      "id": "dgm-032",
+      "q": "What is the name of the smallest Minion in the trio?",
       "choices": [
-        "Dave",
         "Stuart",
+        "Dave",
+        "Kevin",
+        "Bob"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dgm-033",
+      "q": "What is the name of the one-eyed Minion in the trio?",
+      "choices": [
+        "Stuart",
+        "Dave",
         "Bob",
         "Kevin"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "dgm-034",
       "q": "What is the name of the orphanage where the three girls live?",
       "choices": [
+        "Miss Hattie's Home for Children",
         "Miss Hattie's Home for Girls",
-        "The Girls' Home",
-        "Sunshine Orphanage",
-        "Happy Hills"
+        "Miss Hattie's School for Girls",
+        "Miss Hattie's House of Hope"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "dgm-035",
-      "q": "What is the name of the Anti-Villain League's chief?",
+      "q": "Who is the director of the Anti-Villain League in Despicable Me 2?",
       "choices": [
-        "Silas Ramsbottom",
         "Wild Knuckles",
         "Dr. Nefario",
-        "Vector"
+        "Silas Ramsbottom",
+        "Mr. Perkins"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "dgm-036",
       "q": "What is the name of Gru's oldest adopted daughter?",
       "choices": [
-        "Margo",
         "Edith",
         "Agnes",
-        "Lucy"
+        "Poppy",
+        "Margo"
       ],
-      "correct": 0
+      "correct": 3
     }
   ]
 }

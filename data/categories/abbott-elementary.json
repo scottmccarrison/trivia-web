@@ -4,276 +4,276 @@
   "questions": [
     {
       "id": "abe-001",
-      "q": "What is Abbott Elementary?",
+      "q": "What format does the sitcom Abbott Elementary use?",
       "choices": [
-        "A public school sitcom",
-        "A police show",
-        "A space show",
-        "A cooking show"
+        "A mockumentary workplace comedy",
+        "A multi-camera show with a laugh track",
+        "An animated musical series",
+        "A live sketch comedy show"
       ],
       "correct": 0
     },
     {
       "id": "abe-002",
-      "q": "Who is the sweet, determined young teacher?",
+      "q": "Who created and stars in Abbott Elementary?",
       "choices": [
-        "Ava Coleman",
-        "Janine Teagues",
-        "Barbara",
-        "Gregory"
+        "Issa Rae",
+        "Quinta Brunson",
+        "Mindy Kaling",
+        "Lena Waithe"
       ],
       "correct": 1
     },
     {
       "id": "abe-003",
-      "q": "Who is the veteran teacher mentor figure?",
+      "q": "What is the full name of the school in Abbott Elementary?",
       "choices": [
-        "Janine",
-        "Ava",
-        "Barbara Howard",
-        "Jacob"
+        "Bayard Rustin Elementary",
+        "Thaddeus Stevens Elementary",
+        "Willard R. Abbott Elementary",
+        "Benjamin Comegys Elementary"
       ],
       "correct": 2
     },
     {
       "id": "abe-004",
-      "q": "Who is the principal with big confidence?",
+      "q": "Which city is Abbott Elementary set in?",
       "choices": [
-        "Barbara",
-        "Janine Teagues",
-        "Ava Coleman",
-        "Melissa Schemmenti"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "abe-005",
-      "q": "Who is the substitute / love-interest teacher?",
-      "choices": [
-        "Gregory Eddie",
-        "Jacob",
-        "Mr. Johnson",
-        "Barbara"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "abe-006",
-      "q": "What city is the school in?",
-      "choices": [
-        "Chicago",
-        "Philadelphia",
-        "Austin",
-        "Seattle"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "abe-007",
-      "q": "Who is the funny history teacher friend?",
-      "choices": [
-        "Gregory",
-        "Johnson",
-        "Jacob Hill",
-        "Ava"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "abe-008",
-      "q": "What does Janine want for her school?",
-      "choices": [
-        "To hide",
-        "To quit",
-        "To move away",
-        "To make the school better"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "abe-009",
-      "q": "What kind of show format is Abbott Elementary?",
-      "choices": [
-        "War drama",
-        "Mockumentary-style sitcom",
-        "Cooking show",
-        "Space adventure"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "abe-010",
-      "q": "What do the teachers face in the show?",
-      "choices": [
-        "Alien invasions",
-        "Budget cuts, tough classrooms, and school life",
-        "Zombie outbreaks",
-        "Space missions"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "abe-011",
-      "q": "What is Melissa's role?",
-      "choices": [
-        "Doctor",
-        "Principal only",
-        "Tough Philly teacher friend",
-        "Student"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "abe-012",
-      "q": "What does the show celebrate?",
-      "choices": [
-        "Space only",
-        "War",
-        "Cooking",
-        "Dedicated public school teachers and their students"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "abe-013",
-      "q": "What is Janine's energy?",
-      "choices": [
-        "Hopeful and scrappy",
-        "Empty",
-        "Sleepy",
-        "Mean"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "abe-014",
-      "q": "What city flavor does the show have?",
-      "choices": [
-        "LA beach",
-        "New York winter",
-        "Chicago pizza",
+        "Baltimore",
+        "Newark",
+        "Pittsburgh",
         "Philadelphia"
       ],
       "correct": 3
     },
     {
-      "id": "abe-015",
-      "q": "What city is Abbott Elementary set in?",
+      "id": "abe-005",
+      "q": "Which network originally airs Abbott Elementary?",
       "choices": [
-        "Newark",
-        "Baltimore",
-        "Philadelphia",
-        "Chicago"
+        "NBC",
+        "ABC",
+        "CBS",
+        "Fox"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
-      "id": "abe-016",
-      "q": "What kind of school is Abbott Elementary?",
+      "id": "abe-006",
+      "q": "What grade does Janine Teagues teach?",
       "choices": [
-        "A college",
-        "A private school",
-        "A preschool",
-        "A public elementary school"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "abe-017",
-      "q": "Who is the main young teacher who is idealistic?",
-      "choices": [
-        "Janine Teagues",
-        "Barbara Howard",
-        "Melissa Schemmenti",
-        "Ava Coleman"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "abe-018",
-      "q": "Who is the principal who is often distracted?",
-      "choices": [
-        "Janine Teagues",
-        "Barbara Howard",
-        "Ava Coleman",
-        "Jacob Hill"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "abe-019",
-      "q": "Who is the veteran teacher who is polished and strict?",
-      "choices": [
-        "Jacob Hill",
-        "Janine Teagues",
-        "Barbara Howard",
-        "Ava Coleman"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "abe-020",
-      "q": "Who is the substitute and later teacher who is awkward and kind?",
-      "choices": [
-        "Barbara Howard",
-        "Janine Teagues",
-        "Melissa Schemmenti",
-        "Gregory Eddie"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "abe-021",
-      "q": "What is the name of the history / social studies teacher?",
-      "choices": [
-        "Jacob Hill",
-        "Barbara Howard",
-        "Ava Coleman",
-        "Gregory Eddie"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "abe-022",
-      "q": "What grade does Janine teach?",
-      "choices": [
+        "First grade",
+        "Third grade",
         "Fifth grade",
-        "Second grade",
+        "Second grade"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "abe-007",
+      "q": "What subject does Jacob Hill teach at Abbott?",
+      "choices": [
+        "History",
+        "Mathematics",
+        "Art",
+        "Music"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "abe-008",
+      "q": "How does Ava Coleman become principal of Abbott Elementary?",
+      "choices": [
+        "She is promoted from the teaching staff",
+        "She wins a school board election",
+        "She blackmails the superintendent",
+        "She transfers from another district"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "abe-009",
+      "q": "Which actor plays principal Ava Coleman?",
+      "choices": [
+        "Sheryl Lee Ralph",
+        "Janelle James",
+        "Lisa Ann Walter",
+        "Quinta Brunson"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "abe-010",
+      "q": "Which actress plays veteran teacher Barbara Howard?",
+      "choices": [
+        "Lisa Ann Walter",
+        "Janelle James",
+        "Tatyana Ali",
+        "Sheryl Lee Ralph"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "abe-011",
+      "q": "What grade does Barbara Howard teach?",
+      "choices": [
+        "Pre-kindergarten",
         "Kindergarten",
+        "First grade",
         "Fourth grade"
       ],
       "correct": 1
     },
     {
-      "id": "abe-023",
-      "q": "Who created the show?",
+      "id": "abe-012",
+      "q": "Who plays Gregory Eddie, the substitute who becomes a full-time teacher?",
       "choices": [
-        "Michael Schur",
-        "Tina Fey",
-        "Quinta Brunson",
-        "Kenan Thompson"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "abe-024",
-      "q": "What is the name of the school nurse or support staff energy?",
-      "choices": [
-        "The principal",
-        "The cook",
-        "The janitor only",
-        "The school staff / support crew"
+        "Chris Perfetti",
+        "Orlando Jones",
+        "William Stanford Davis",
+        "Tyler James Williams"
       ],
       "correct": 3
     },
     {
-      "id": "abe-025",
-      "q": "What is Gregory's job at the school?",
+      "id": "abe-013",
+      "q": "In the pilot episode, what does Ava spend the school's emergency funding on?",
       "choices": [
-        "Teacher / principal-in-training",
-        "Janitor",
-        "Coach",
-        "Cafeteria worker"
+        "A new school sign",
+        "New classroom rugs",
+        "Two teaching aides",
+        "A playground rebuild"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "abe-014",
+      "q": "What does Janine want the school to buy for her classroom in the pilot?",
+      "choices": [
+        "A class pet",
+        "A smartboard",
+        "A set of new rugs",
+        "A new projector"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "abe-015",
+      "q": "Who arrives as a substitute teacher in the show's first episode?",
+      "choices": [
+        "Mr. Johnson",
+        "Jacob Hill",
+        "Gregory Eddie",
+        "Tariq Temple"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "abe-016",
+      "q": "What is Melissa Schemmenti famous for always having?",
+      "choices": [
+        "A laminated lesson binder",
+        "A useful connection around the city",
+        "A seat on the school board",
+        "A second teaching certificate"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "abe-017",
+      "q": "Which part of Philadelphia is Melissa Schemmenti from?",
+      "choices": [
+        "South Philadelphia",
+        "North Philadelphia",
+        "West Philadelphia",
+        "Northeast Philadelphia"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "abe-018",
+      "q": "Quinta Brunson won a 2022 Emmy for writing which Abbott Elementary episode?",
+      "choices": [
+        "\"Desking\"",
+        "\"Wishlist\"",
+        "\"Step Class\"",
+        "\"Pilot\""
+      ],
+      "correct": 3
+    },
+    {
+      "id": "abe-019",
+      "q": "Who won the 2022 Emmy for Supporting Actress in a Comedy Series for Abbott Elementary?",
+      "choices": [
+        "Janelle James",
+        "Sheryl Lee Ralph",
+        "Lisa Ann Walter",
+        "Quinta Brunson"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "abe-020",
+      "q": "The title Abbott Elementary honors one of Quinta Brunson's real teachers. Which grade did that teacher teach her in?",
+      "choices": [
+        "Sixth grade",
+        "Third grade",
+        "Kindergarten",
+        "Tenth grade"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "abe-021",
+      "q": "Which FXX comedy's cast volunteers at Abbott in a 2025 crossover episode?",
+      "choices": [
+        "What We Do in the Shadows",
+        "It's Always Sunny in Philadelphia",
+        "You're the Worst",
+        "Man Seeking Woman"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "abe-022",
+      "q": "What is Mr. Johnson's job at Abbott Elementary?",
+      "choices": [
+        "The assistant principal",
+        "The school nurse",
+        "The crossing guard",
+        "The school custodian"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "abe-023",
+      "q": "What does custodian Mr. Johnson frequently share with students that unsettles the teachers?",
+      "choices": [
+        "Conspiracy theories",
+        "Budget spreadsheets",
+        "Spelling rules",
+        "Bus timetables"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "abe-024",
+      "q": "Which Philadelphia NFL team is Ava Coleman a devoted fan of?",
+      "choices": [
+        "The Steelers",
+        "The Eagles",
+        "The Giants",
+        "The Commanders"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "abe-025",
+      "q": "Before creating Abbott Elementary, Quinta Brunson produced videos for which company?",
+      "choices": [
+        "BuzzFeed",
+        "Vice Media",
+        "Vox Media",
+        "Refinery29"
       ],
       "correct": 0
     }

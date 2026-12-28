@@ -4,7 +4,7 @@
   "questions": [
     {
       "id": "oly-001",
-      "q": "How many rings are on the Olympic symbol?",
+      "q": "How many interlaced rings make up the Olympic symbol?",
       "choices": [
         "Five",
         "Four",
@@ -15,128 +15,128 @@
     },
     {
       "id": "oly-002",
-      "q": "What colors are the Olympic rings?",
+      "q": "Which of these colors does not appear among the five Olympic rings?",
       "choices": [
-        "Red, white, and blue only",
-        "Green and gold only",
-        "Black and white only",
-        "Blue, yellow, black, green, and red"
+        "Green",
+        "Black",
+        "Orange",
+        "Yellow"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "oly-003",
-      "q": "How often are the Summer Olympics held?",
+      "q": "How often are the Summer Olympic Games held?",
       "choices": [
         "Every year",
-        "Every six years",
+        "Every two years",
         "Every four years",
-        "Every two years"
+        "Every six years"
       ],
       "correct": 2
     },
     {
       "id": "oly-004",
-      "q": "How often are the Winter Olympics held?",
+      "q": "Which town hosted the first Olympic Winter Games in 1924?",
       "choices": [
-        "Only once",
-        "Every four years, offset from the Summer Games",
-        "Every year",
-        "Every ten years"
+        "Chamonix",
+        "St. Moritz",
+        "Garmisch-Partenkirchen",
+        "Oslo"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "oly-005",
-      "q": "What country started the ancient Olympic Games?",
+      "q": "In which country did the ancient Olympic Games originate?",
       "choices": [
-        "Greece",
-        "Rome",
+        "Italy",
         "Egypt",
+        "Greece",
         "China"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "oly-006",
-      "q": "What is the Olympic motto?",
+      "q": "How is the Olympic motto \"Citius, Altius, Fortius\" traditionally translated into English?",
       "choices": [
-        "Just Do It",
-        "To Infinity and Beyond",
-        "Win Forever",
-        "Citius, Altius, Fortius (Faster, Higher, Stronger)"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "oly-007",
-      "q": "What is lit at the opening of the Olympic Games?",
-      "choices": [
-        "A lighthouse",
-        "A campfire",
-        "The Olympic cauldron and flame",
-        "A candle"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "oly-008",
-      "q": "What city hosted the 2012 Summer Olympics?",
-      "choices": [
-        "Rio de Janeiro",
-        "London",
-        "Paris",
-        "Tokyo"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "oly-009",
-      "q": "What city hosted the 2020 Summer Olympics (held in 2021)?",
-      "choices": [
-        "Tokyo",
-        "Beijing",
-        "Paris",
-        "Los Angeles"
+        "Faster, Higher, Stronger",
+        "Swifter, Higher, Braver",
+        "Stronger, Deeper, Faster",
+        "Higher, Further, Stronger"
       ],
       "correct": 0
     },
     {
-      "id": "oly-010",
-      "q": "What city hosted the 2016 Summer Olympics?",
+      "id": "oly-007",
+      "q": "Where is the Olympic flame traditionally lit before each Games?",
       "choices": [
-        "London",
-        "Athens",
-        "Sydney",
-        "Rio de Janeiro"
+        "Olympia, Greece",
+        "Athens, Greece",
+        "Lausanne, Switzerland",
+        "Rome, Italy"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "oly-008",
+      "q": "Which city hosted the 2012 Summer Olympic Games?",
+      "choices": [
+        "Rio de Janeiro",
+        "Paris",
+        "Tokyo",
+        "London"
       ],
       "correct": 3
     },
     {
-      "id": "oly-011",
-      "q": "What city hosted the 2008 Summer Olympics?",
+      "id": "oly-009",
+      "q": "Which city hosted the 2020 Summer Olympics, held in 2021?",
       "choices": [
-        "Atlanta",
-        "Seoul",
         "Beijing",
-        "Athens"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "oly-012",
-      "q": "What sport is NOT typically a Summer Olympic sport?",
-      "choices": [
-        "Gymnastics",
-        "Ice hockey",
-        "Athletics",
-        "Swimming"
+        "Tokyo",
+        "Paris",
+        "Los Angeles"
       ],
       "correct": 1
     },
     {
+      "id": "oly-010",
+      "q": "Which country hosted the 2016 Summer Olympic Games?",
+      "choices": [
+        "Spain",
+        "Brazil",
+        "Japan",
+        "Argentina"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "oly-011",
+      "q": "Which city hosted the 2008 Summer Olympic Games?",
+      "choices": [
+        "Atlanta",
+        "Seoul",
+        "Athens",
+        "Beijing"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "oly-012",
+      "q": "Which of these sports is contested at the Winter Games rather than the Summer Games?",
+      "choices": [
+        "Gymnastics",
+        "Athletics",
+        "Swimming",
+        "Ice hockey"
+      ],
+      "correct": 3
+    },
+    {
       "id": "oly-013",
-      "q": "What Winter Olympic sport uses skates and a puck?",
+      "q": "Which Winter Olympic sport is played with skates and a puck?",
       "choices": [
         "Ice hockey",
         "Curling",
@@ -147,135 +147,135 @@
     },
     {
       "id": "oly-014",
-      "q": "What Winter Olympic sport uses stones on ice?",
+      "q": "Which Winter Olympic sport is played by sliding granite stones towards a target on ice?",
       "choices": [
-        "Hockey",
+        "Ice hockey",
         "Figure skating",
-        "Bobsled",
+        "Bobsleigh",
         "Curling"
       ],
       "correct": 3
     },
     {
       "id": "oly-015",
-      "q": "What is the marathon distance at the Olympics?",
+      "q": "What is the official distance of the Olympic marathon?",
       "choices": [
-        "100 meters",
-        "1 mile",
-        "About 26.2 miles (42.195 km)",
-        "10 kilometers"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "oly-016",
-      "q": "What race is 100 meters?",
-      "choices": [
-        "A steeplechase",
-        "A sprint",
-        "A marathon",
-        "A relay"
+        "41.285 km",
+        "42.195 km",
+        "45.000 km",
+        "38.500 km"
       ],
       "correct": 1
     },
     {
-      "id": "oly-017",
-      "q": "What is a relay race?",
+      "id": "oly-016",
+      "q": "In which year did the women's 100 m first become an Olympic event?",
       "choices": [
-        "A team race where runners pass a baton",
-        "A solo sprint",
-        "A swimming race only",
-        "A cycling time trial"
+        "1900",
+        "1936",
+        "1952",
+        "1928"
       ],
-      "correct": 0
+      "correct": 3
+    },
+    {
+      "id": "oly-017",
+      "q": "Which country won the men's 4 x 100 m relay gold medal at the Tokyo 2020 Olympics?",
+      "choices": [
+        "Jamaica",
+        "Great Britain",
+        "Italy",
+        "United States"
+      ],
+      "correct": 2
     },
     {
       "id": "oly-018",
-      "q": "What Olympic sport has floor, beam, bars, and vault?",
+      "q": "Which Olympic sport uses the floor, beam, bars and vault as apparatus?",
       "choices": [
-        "Swimming",
+        "Modern pentathlon",
+        "Diving",
         "Fencing",
-        "Rowing",
         "Gymnastics"
       ],
       "correct": 3
     },
     {
       "id": "oly-019",
-      "q": "What Olympic sport races on water in boats?",
+      "q": "Over what distance are Olympic rowing races contested?",
       "choices": [
-        "Cricket",
-        "Baseball",
-        "Rowing, canoe, and kayak events",
-        "Golf"
+        "1,500 metres",
+        "4,000 metres",
+        "2,000 metres",
+        "5,000 metres"
       ],
       "correct": 2
     },
     {
       "id": "oly-020",
-      "q": "What is the Olympic village?",
+      "q": "What is the Olympic Village?",
       "choices": [
-        "A press center",
-        "Housing for athletes during the Games",
-        "A stadium",
-        "A museum"
+        "The main stadium for the opening ceremonies",
+        "The headquarters of the IOC",
+        "The main media and broadcast centre",
+        "The housing complex for athletes at the Games"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "oly-021",
-      "q": "Who won the most Olympic gold medals historically (as of recent tallies)?",
+      "q": "Who has won the most Olympic gold medals in Olympic history?",
       "choices": [
-        "Michael Phelps (swimming)",
+        "Michael Phelps",
         "Usain Bolt",
         "Carl Lewis",
-        "Nadia Comaneci"
+        "Larisa Latynina"
       ],
       "correct": 0
     },
     {
       "id": "oly-022",
-      "q": "What sport is Usain Bolt famous for?",
+      "q": "Which events did Usain Bolt win individual Olympic gold medals in?",
       "choices": [
-        "Swimming",
-        "Gymnastics",
-        "Boxing",
-        "Sprint running"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "oly-023",
-      "q": "What is the Paralympics?",
-      "choices": [
-        "A city",
-        "A mascot",
-        "Games for athletes with disabilities",
-        "A type of medal"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "oly-024",
-      "q": "What city will host the 2028 Summer Olympics?",
-      "choices": [
-        "London",
-        "Los Angeles",
-        "Paris",
-        "Tokyo"
+        "The 400 m and 800 m",
+        "The 100 m and 200 m sprints",
+        "The long jump and triple jump",
+        "The 110 m hurdles and javelin"
       ],
       "correct": 1
     },
     {
-      "id": "oly-025",
-      "q": "What country hosted the first modern Olympics in 1896?",
+      "id": "oly-023",
+      "q": "What are the Paralympic Games?",
       "choices": [
-        "Greece",
-        "France",
-        "The United States",
-        "The United Kingdom"
+        "The qualifying rounds for the Olympic Games",
+        "A multi-sport event for athletes with disabilities",
+        "The Olympic competition for under-18 athletes",
+        "A winter sports festival held every four years"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "oly-024",
+      "q": "Which city was awarded the 2028 Summer Olympic Games?",
+      "choices": [
+        "Los Angeles",
+        "San Francisco",
+        "Toronto",
+        "Madrid"
       ],
       "correct": 0
+    },
+    {
+      "id": "oly-025",
+      "q": "Which country hosted the first modern Olympic Games in 1896?",
+      "choices": [
+        "France",
+        "The United States",
+        "Greece",
+        "The United Kingdom"
+      ],
+      "correct": 2
     }
   ]
 }

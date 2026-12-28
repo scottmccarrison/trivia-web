@@ -4,230 +4,230 @@
   "questions": [
     {
       "id": "ww1-001",
-      "q": "In what year did Third Battle of Krithia take place?",
+      "q": "In what year did the Third Battle of Krithia take place?",
       "choices": [
-        "1917",
         "1914",
         "1915",
-        "1920"
+        "1916",
+        "1917"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "ww1-002",
-      "q": "John Moses Browning, the designer of the M1918 BAR (Browning Automatic Rifle) was a part of which religion?",
+      "q": "Which army adopted the M1918 Browning Automatic Rifle during the First World War?",
       "choices": [
-        "Catholic",
-        "Jewish",
-        "Atheist",
-        "Mormon"
+        "The British Army",
+        "The United States Army",
+        "The German Army",
+        "The French Army"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "ww1-003",
-      "q": "In what year did Battle of Antivari take place?",
+      "q": "In what year did the naval Battle of Antivari, off the Montenegrin coast, take place?",
       "choices": [
-        "1918",
-        "1920",
+        "1915",
+        "1916",
         "1914",
-        "1915"
+        "1917"
       ],
       "correct": 2
     },
     {
       "id": "ww1-004",
-      "q": "Who assassinated Archduke Franz Ferdinand?",
+      "q": "Who assassinated Archduke Franz Ferdinand in Sarajevo in 1914?",
       "choices": [
-        "Nedeljko abrinovi",
+        "Nedeljko Čabrinović",
+        "Trifko Grabež",
         "Oskar Potiorek",
-        "Ferdinand Cohen-Blind",
         "Gavrilo Princip"
       ],
       "correct": 3
     },
     {
       "id": "ww1-005",
-      "q": "In what year did the Massacre of Tamines take place?",
+      "q": "In what year did the massacre of civilians at Tamines in Belgium take place?",
       "choices": [
-        "1918",
         "1915",
+        "1914",
         "1916",
-        "1914"
+        "1917"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "ww1-006",
       "q": "When did the Battle of the Somme begin?",
       "choices": [
-        "July 1st, 1916",
         "August 1st, 1916",
         "July 2nd, 1916",
+        "July 1st, 1916",
         "June 30th, 1916"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "ww1-007",
-      "q": "In what year did Myth of Langemarck take place?",
+      "q": "The German 'Langemarck myth' in wartime propaganda surrounded young volunteers killed in which year?",
       "choices": [
         "1915",
-        "1920",
         "1916",
+        "1917",
         "1914"
       ],
       "correct": 3
     },
     {
       "id": "ww1-008",
-      "q": "In what year did Battle of Festubert take place?",
+      "q": "In what year did the Battle of Festubert take place?",
       "choices": [
-        "1918",
+        "1914",
         "1915",
-        "1920",
-        "1914"
+        "1916",
+        "1917"
       ],
       "correct": 1
     },
     {
       "id": "ww1-009",
-      "q": "In what year did the Battle of Moreuil Wood take place?",
+      "q": "In what year did the Battle of Moreuil Wood, famous for a Canadian cavalry charge, take place?",
       "choices": [
-        "1916",
-        "1914",
         "1915",
+        "1916",
+        "1917",
         "1918"
       ],
       "correct": 3
     },
     {
       "id": "ww1-010",
-      "q": "In what year did Battle of Kostiuchnwka take place?",
+      "q": "In what year did the Battle of Kostiuchnówka, fought in part by Polish Legionnaires, take place?",
       "choices": [
-        "1917",
-        "1920",
         "1914",
-        "1916"
+        "1915",
+        "1916",
+        "1917"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "ww1-011",
-      "q": "In what year did Battle of Dogger Bank take place?",
+      "q": "In what year did the naval Battle of Dogger Bank take place?",
       "choices": [
-        "1917",
-        "1916",
+        "1914",
         "1915",
-        "1920"
+        "1916",
+        "1917"
       ],
       "correct": 1
     },
     {
       "id": "ww1-012",
-      "q": "In what year did Armenian-Azerbaijani War take place?",
+      "q": "In what year did the naval Battle of Jutland take place?",
       "choices": [
-        "1918",
-        "1920",
         "1914",
-        "1916"
+        "1915",
+        "1916",
+        "1917"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "ww1-013",
-      "q": "In what year did Battle of Givenchy take place?",
+      "q": "In what year did the Battle of Verdun begin?",
       "choices": [
         "1914",
-        "1917",
-        "1918",
-        "1916"
+        "1915",
+        "1916",
+        "1917"
       ],
       "correct": 2
     },
     {
       "id": "ww1-015",
-      "q": "In what year did Battle of Cantigny take place?",
+      "q": "In what year did the Battle of Cantigny, the first major American offensive of the war, take place?",
       "choices": [
-        "1920",
         "1915",
-        "1918",
-        "1916"
+        "1916",
+        "1917",
+        "1918"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "ww1-016",
-      "q": "In what year did Sochi conflict take place?",
+      "q": "Which weapon made its battlefield debut at the Battle of the Somme in September 1916?",
       "choices": [
+        "Poison gas",
+        "The tank",
+        "The flamethrower",
+        "The military aeroplane"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ww1-017",
+      "q": "In what year did the Kaocen revolt against French rule in Niger begin?",
+      "choices": [
+        "1914",
         "1915",
         "1916",
-        "1918",
         "1917"
       ],
       "correct": 2
     },
     {
-      "id": "ww1-017",
-      "q": "In what year did Kaocen Revolt take place?",
-      "choices": [
-        "1916",
-        "1915",
-        "1918",
-        "1917"
-      ],
-      "correct": 0
-    },
-    {
       "id": "ww1-018",
-      "q": "In what year did Battle of Zwinin take place?",
+      "q": "In what year did the Battle of Zwinin in the Carpathians take place?",
       "choices": [
+        "1914",
         "1915",
-        "1920",
-        "1918",
+        "1916",
         "1917"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "ww1-019",
-      "q": "In what year did Raid on the Suez Canal take place?",
+      "q": "In what year did Ottoman forces raid the Suez Canal?",
       "choices": [
         "1914",
+        "1915",
         "1916",
-        "1920",
-        "1915"
+        "1917"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "ww1-020",
-      "q": "In what year did Battle of Ginchy take place?",
+      "q": "In what year did the Battle of Ginchy, fought during the Somme offensive, take place?",
       "choices": [
-        "1917",
-        "1920",
+        "1914",
         "1915",
-        "1916"
+        "1916",
+        "1917"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "ww1-021",
-      "q": "In what year did Battle of Bolimw take place?",
+      "q": "In what year did the Battle of Bolimów, where German forces used gas shells on the Eastern Front, take place?",
       "choices": [
-        "1918",
+        "1914",
         "1915",
-        "1917",
-        "1920"
+        "1916",
+        "1917"
       ],
       "correct": 1
     },
     {
       "id": "ww1-022",
-      "q": "In what year did Battle off Texel take place?",
+      "q": "In what year did the naval Battle off Texel take place?",
       "choices": [
         "1915",
-        "1920",
+        "1916",
         "1914",
         "1917"
       ],
@@ -235,230 +235,230 @@
     },
     {
       "id": "ww1-023",
-      "q": "In what year did Battle of Senlis take place?",
+      "q": "In what year did the Battle of Senlis, fought during the German advance on Paris, take place?",
       "choices": [
-        "1914",
-        "1920",
+        "1915",
+        "1916",
         "1917",
-        "1916"
+        "1914"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "ww1-024",
-      "q": "In what year did Alberich take place?",
+      "q": "In what year did the German strategic withdrawal known as Operation Alberich take place?",
       "choices": [
-        "1917",
         "1914",
-        "1920",
-        "1915"
+        "1915",
+        "1916",
+        "1917"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "ww1-025",
-      "q": "In what year did Second Battle of Cambrai take place?",
+      "q": "In what year did the Second Battle of Cambrai take place?",
       "choices": [
-        "1914",
+        "1915",
+        "1916",
         "1917",
-        "1920",
         "1918"
       ],
       "correct": 3
     },
     {
       "id": "ww1-026",
-      "q": "In what year did Battle of Markem take place?",
+      "q": "Who took over command of the British Expeditionary Force on the Western Front in December 1915?",
       "choices": [
-        "1917",
-        "1916",
-        "1918",
-        "1920"
+        "John French",
+        "Douglas Haig",
+        "Herbert Kitchener",
+        "William Robertson"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "ww1-027",
-      "q": "In what year did Battle of Cape Sarych take place?",
+      "q": "In what year did the naval Battle of Cape Sarych in the Black Sea take place?",
       "choices": [
         "1914",
+        "1915",
         "1916",
-        "1918",
         "1917"
       ],
       "correct": 0
     },
     {
       "id": "ww1-029",
-      "q": "In what year did raid on Yarmouth take place?",
+      "q": "In what year did the German naval Raid on Yarmouth take place?",
       "choices": [
         "1914",
-        "1917",
         "1915",
-        "1916"
+        "1916",
+        "1917"
       ],
       "correct": 0
     },
     {
       "id": "ww1-030",
-      "q": "In what year did Second Ostend Raid take place?",
+      "q": "Which 1916 act introduced conscription in Britain during the First World War?",
       "choices": [
-        "1918",
-        "1920",
-        "1915",
-        "1914"
+        "The Military Service Act",
+        "The Defence of the Realm Act",
+        "The Munitions of War Act",
+        "The Representation of the People Act"
       ],
       "correct": 0
     },
     {
       "id": "ww1-032",
-      "q": "In what year did Raid on Scarborough, Hartlepool and Whitby take place?",
+      "q": "In what year did the German naval raid on Scarborough, Hartlepool and Whitby take place?",
       "choices": [
         "1914",
-        "1918",
         "1915",
-        "1916"
+        "1916",
+        "1917"
       ],
       "correct": 0
     },
     {
       "id": "ww1-033",
-      "q": "In what year did Battle of Penang take place?",
+      "q": "In what year did the German cruiser SMS Emden sink the Russian cruiser Zhemchug off Penang?",
       "choices": [
-        "1917",
         "1914",
         "1915",
-        "1920"
+        "1916",
+        "1917"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "ww1-034",
-      "q": "In what year did occupation of Istanbul take place?",
+      "q": "In what year did Allied forces begin occupying Constantinople?",
       "choices": [
-        "1918",
-        "1920",
         "1915",
-        "1917"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "ww1-035",
-      "q": "In what year did North Sea Mine Barrage take place?",
-      "choices": [
-        "1914",
-        "1917",
-        "1918",
-        "1916"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "ww1-036",
-      "q": "In what year did Battle of Beringia take place?",
-      "choices": [
-        "1918",
-        "1914",
-        "1917",
-        "1916"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "ww1-037",
-      "q": "In what year did Battle of Dornach take place?",
-      "choices": [
         "1916",
-        "1914",
         "1917",
         "1918"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "ww1-038",
-      "q": "In what year did Battle of Gibeon take place?",
+      "id": "ww1-035",
+      "q": "In what year did the laying of the North Sea Mine Barrage by US and British forces take place?",
       "choices": [
+        "1915",
         "1916",
-        "1918",
         "1917",
-        "1915"
+        "1918"
       ],
       "correct": 3
     },
     {
-      "id": "ww1-039",
-      "q": "In what year did Battle of Magdhaba take place?",
+      "id": "ww1-036",
+      "q": "In what year did the Battle of Beringia, fought in Darfur during the war, take place?",
       "choices": [
-        "1918",
-        "1916",
         "1914",
-        "1915"
+        "1915",
+        "1916",
+        "1917"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
-      "id": "ww1-040",
-      "q": "In what year did Battle of Pozires take place?",
+      "id": "ww1-037",
+      "q": "In what year did the Battle of Dornach, fought in a suburb of Mulhouse, take place?",
       "choices": [
-        "1916",
-        "1917",
         "1914",
-        "1915"
+        "1915",
+        "1916",
+        "1917"
       ],
       "correct": 0
     },
     {
-      "id": "ww1-041",
-      "q": "In what year did Battle of Salaita Hill take place?",
+      "id": "ww1-038",
+      "q": "Which German fighter ace, nicknamed the Red Baron, was credited with 80 aerial victories in World War I?",
+      "choices": [
+        "Manfred von Richthofen",
+        "Oswald Boelcke",
+        "Max Immelmann",
+        "Hermann Göring"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ww1-039",
+      "q": "In what year did the Battle of Magdhaba in the Sinai Desert take place?",
       "choices": [
         "1914",
-        "1916",
         "1915",
+        "1916",
         "1917"
       ],
-      "correct": 1
+      "correct": 2
+    },
+    {
+      "id": "ww1-040",
+      "q": "In what year did the Battle of Pozières, fought by Australian troops on the Somme, take place?",
+      "choices": [
+        "1914",
+        "1915",
+        "1916",
+        "1917"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ww1-041",
+      "q": "In what year did the Battle of Salaita Hill in East Africa take place?",
+      "choices": [
+        "1914",
+        "1915",
+        "1916",
+        "1917"
+      ],
+      "correct": 2
     },
     {
       "id": "ww1-042",
-      "q": "In what year did Battle of Chipotte take place?",
+      "q": "In what year did the Battle of La Chipotte, fought in the Vosges, take place?",
       "choices": [
-        "1917",
-        "1920",
         "1914",
-        "1916"
+        "1915",
+        "1916",
+        "1917"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "ww1-043",
-      "q": "In what year did Battle of the Troue de Charmes take place?",
+      "q": "In what year was the Battle of the Trouée de Charmes, part of the Battle of Lorraine, fought?",
       "choices": [
-        "1915",
-        "1918",
         "1914",
-        "1916"
+        "1915",
+        "1916",
+        "1917"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "ww1-044",
-      "q": "During World War I, Kaiser Wilhelm II was associated with which country or empire?",
+      "q": "Kaiser Wilhelm II was the ruler of which empire during World War I?",
       "choices": [
-        "the United States",
         "Germany",
+        "The United States",
         "France",
         "Russia"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "ww1-045",
-      "q": "During World War I, Tsar Nicholas II was associated with which country or empire?",
+      "q": "Tsar Nicholas II was the ruler of which empire during World War I?",
       "choices": [
         "Germany",
-        "the United States",
+        "The United States",
         "Austria-Hungary",
         "Russia"
       ],
@@ -466,9 +466,9 @@
     },
     {
       "id": "ww1-046",
-      "q": "During World War I, Georges Clemenceau was associated with which country or empire?",
+      "q": "Georges Clemenceau, nicknamed 'the Tiger', led which country during World War I?",
       "choices": [
-        "the United States",
+        "The United States",
         "Germany",
         "Austria-Hungary",
         "France"
@@ -477,9 +477,9 @@
     },
     {
       "id": "ww1-047",
-      "q": "During World War I, David Lloyd George was associated with which country or empire?",
+      "q": "David Lloyd George became prime minister of which country in 1916?",
       "choices": [
-        "the United Kingdom",
+        "The United Kingdom",
         "Russia",
         "France",
         "Austria-Hungary"
@@ -488,22 +488,22 @@
     },
     {
       "id": "ww1-048",
-      "q": "During World War I, Woodrow Wilson was associated with which country or empire?",
+      "q": "Woodrow Wilson, whose Fourteen Points outlined his peace aims, was president of which country?",
       "choices": [
-        "the United Kingdom",
+        "The United Kingdom",
         "Russia",
         "Austria-Hungary",
-        "the United States"
+        "The United States"
       ],
       "correct": 3
     },
     {
       "id": "ww1-049",
-      "q": "During World War I, Archduke Franz Ferdinand was associated with which country or empire?",
+      "q": "Archduke Franz Ferdinand was heir presumptive to the throne of which empire?",
       "choices": [
         "Austria-Hungary",
-        "the United States",
-        "the United Kingdom",
+        "The United States",
+        "The United Kingdom",
         "Germany"
       ],
       "correct": 0

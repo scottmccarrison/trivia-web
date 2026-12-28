@@ -8,14 +8,14 @@
       "choices": [
         "2",
         "6",
-        "5",
-        "4"
+        "4",
+        "5"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "mus-002",
-      "q": "Which of the music artists did NOT perform in the Live Aid concert in Wembley Stadium, London in 1985?",
+      "q": "Which of these artists did not perform at the 1985 Live Aid concert at Wembley Stadium?",
       "choices": [
         "The Rolling Stones",
         "Queen",
@@ -59,7 +59,7 @@
     },
     {
       "id": "mus-006",
-      "q": "What year was Min Yoongi from South Korea boy band \"BTS\" born in?",
+      "q": "In what year was BTS member Min Yoongi (Suga) born?",
       "choices": [
         "1992",
         "1995",
@@ -129,10 +129,10 @@
       "choices": [
         "\"Vogue\" by Madonna",
         "\"Can't Stop This Thing We Started\" by Bryan Adams",
-        "\"King of Wishful Thinking\" by Go West",
-        "\"I Want It All\" by Queen"
+        "\"I Want It All\" by Queen",
+        "\"King of Wishful Thinking\" by Go West"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "mus-013",
@@ -161,22 +161,22 @@
       "q": "Who was the lead singer of the rock band Queen?",
       "choices": [
         "Brian May",
-        "Roger Taylor",
         "John Deacon",
-        "Freddie Mercury"
+        "Freddie Mercury",
+        "Roger Taylor"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "mus-016",
       "q": "Who had hits in the 70s with the songs \"Lonely Boy\" and \"Never Let Her Slip Away\"?",
       "choices": [
         "Elton John",
-        "Leo Sayer",
+        "Andrew Gold",
         "Barry White",
-        "Andrew Gold"
+        "Leo Sayer"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "mus-017",
@@ -224,14 +224,14 @@
     },
     {
       "id": "mus-021",
-      "q": "Which Italian Baroque composer wrote The Four Seasons?",
+      "q": "Which Baroque composer wrote L'Orfeo, one of the earliest operas?",
       "choices": [
-        "Bach",
-        "Handel",
-        "Haydn",
-        "Vivaldi"
+        "Claudio Monteverdi",
+        "Antonio Vivaldi",
+        "George Frideric Handel",
+        "Henry Purcell"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "mus-022",
@@ -257,7 +257,7 @@
     },
     {
       "id": "mus-024",
-      "q": "What is the English title of the vaporwave track \"420 / \" by Macintosh Plus (Vektroid)?",
+      "q": "What is the English title of the best-known track from Macintosh Plus (Vektroid)'s vaporwave album \"Floral Shoppe\"?",
       "choices": [
         "Smoke Weed 420 / Everyday",
         "Make Your Move 420 / My Mind",
@@ -301,7 +301,7 @@
     },
     {
       "id": "mus-028",
-      "q": "Which famous rapper is featured in Jack (Skrillex and Diplo)'s 2015 single called \"Febreze\"?",
+      "q": "Which rapper is featured on \"Febreze,\" a 2015 collaboration between Skrillex and Diplo?",
       "choices": [
         "Kendrick Lamar",
         "Future",
@@ -315,9 +315,9 @@
       "q": "Which instrument has a neck with frets and typically six strings?",
       "choices": [
         "Guitar",
-        "Trombone",
-        "Oboe",
-        "Cello"
+        "Banjo",
+        "Mandolin",
+        "Ukulele"
       ],
       "correct": 0
     },
@@ -356,14 +356,14 @@
     },
     {
       "id": "mus-033",
-      "q": "Which composer wrote the opera The Magic Flute?",
+      "q": "Which composer wrote the opera La bohème?",
       "choices": [
-        "Verdi",
-        "Puccini",
-        "Wagner",
-        "Mozart"
+        "Giacomo Puccini",
+        "Giuseppe Verdi",
+        "Gioachino Rossini",
+        "Georges Bizet"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "mus-034",
@@ -389,7 +389,7 @@
     },
     {
       "id": "mus-036",
-      "q": "According to their 1974 hit, what were Brownsville Station doing \"In The Boys' Room\"?",
+      "q": "According to their 1970s hit, what were Brownsville Station doing \"In The Boys' Room\"?",
       "choices": [
         "Hangin'",
         "Lovin'",
@@ -411,7 +411,7 @@
     },
     {
       "id": "mus-038",
-      "q": "What is the name of Death Grips Front Man, MC Ride?",
+      "q": "What is the real name of Death Grips frontman MC Ride?",
       "choices": [
         "Stefan Burnett",
         "Zach Hill",
@@ -433,7 +433,7 @@
     },
     {
       "id": "mus-040",
-      "q": "Which song on Daft Punk's \"Random Access Memories\" features Pharrell Williams?",
+      "q": "Which of these songs from Daft Punk's \"Random Access Memories\" features Pharrell Williams?",
       "choices": [
         "Doin' It Right",
         "Get Lucky",
@@ -477,9 +477,9 @@
     },
     {
       "id": "mus-044",
-      "q": "The Who's eponymous line, \"Teenage Wasteland\", appears in which of their songs?",
+      "q": "The phrase \"teenage wasteland\" appears in which song by The Who?",
       "choices": [
-        "Baba O' Riley",
+        "Baba O'Riley",
         "The Seeker",
         "Won't Get Fooled Again",
         "Pinball Wizard"
@@ -499,7 +499,7 @@
     },
     {
       "id": "mus-046",
-      "q": "\"The Genius\" is the original and secondary name of which Wu-Tang Clan member?",
+      "q": "Which Wu-Tang Clan member originally performed under the name \"The Genius\"?",
       "choices": [
         "Ghostface Killah",
         "GZA",
@@ -512,16 +512,16 @@
       "id": "mus-047",
       "q": "What does the musical term a cappella mean?",
       "choices": [
-        "With instruments",
+        "Sung without instruments",
+        "Sung in a chapel",
         "Played on a cello",
-        "Sung without instrumental accompaniment",
-        "Performed in a choir loft"
+        "Sung very softly"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "mus-048",
-      "q": "Which one of these Pink Floyd albums were also a movie?",
+      "q": "Which of these Pink Floyd albums was also made into a movie?",
       "choices": [
         "The Dark Side of the Moon",
         "Wish You Were Here",
@@ -587,7 +587,7 @@
     },
     {
       "id": "mus-054",
-      "q": "The song \"Caramelldansen\" is commonly mistaken as a Japanese song, what language is the song actually sung in?",
+      "q": "Although often mistaken for a Japanese song, what language is \"Caramelldansen\" actually sung in?",
       "choices": [
         "Hungarian",
         "Finnish",
@@ -598,11 +598,11 @@
     },
     {
       "id": "mus-055",
-      "q": "Which of the following songs did Elton John perform following Princess Diane's passing?",
+      "q": "Which song did Elton John perform at Princess Diana's funeral in 1997?",
       "choices": [
         "I Guess That's Why They Call It The Blues",
         "Your Song",
-        "Candles in the Wind",
+        "Candle in the Wind",
         "Island Girl"
       ],
       "correct": 2
@@ -614,24 +614,24 @@
         "Eminem & Rihanna",
         "Usher & Pitbull",
         "Sean Kingston & Justin Bieber",
-        "Lady Gaga & Beyonc"
+        "Lady Gaga & Beyoncé"
       ],
       "correct": 2
     },
     {
       "id": "mus-057",
-      "q": "How many copies have Metallica album \"Metallica\" (A.K.A The Black Album) sold worldwide (in Millions of Copies)?",
+      "q": "Which band's 1991 self-titled fifth album is commonly known as \"The Black Album\"?",
       "choices": [
-        "19.5",
-        "20.5",
-        "22.5",
-        "25.5"
+        "Metallica",
+        "Megadeth",
+        "Slayer",
+        "Anthrax"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "mus-058",
-      "q": "Which Beatles album does NOT feature any of the band members on it's cover?",
+      "q": "Which Beatles album cover does not feature any of the band members?",
       "choices": [
         "Rubber Soul",
         "Abbey Road",
@@ -653,12 +653,12 @@
     },
     {
       "id": "mus-060",
-      "q": "Who is a pioneer of \"Minimal Music\" in 1960s?",
+      "q": "Who was a pioneer of minimal music in the 1960s?",
       "choices": [
         "Steve Reich",
-        "Wolfgang Amadeus Mozart",
         "Brian Eno",
-        "Sigur Rs"
+        "John Cage",
+        "Karlheinz Stockhausen"
       ],
       "correct": 0
     },
@@ -686,34 +686,34 @@
     },
     {
       "id": "mus-063",
-      "q": "What musician made the song \"F**kin` Perfect\" in 2010?",
+      "q": "Which artist recorded the 2010 song \"F**kin' Perfect\"?",
       "choices": [
         "P!nk",
-        "Mitis",
-        "Adam lambert",
-        "Koven"
+        "Kelly Clarkson",
+        "Adam Lambert",
+        "Avril Lavigne"
       ],
       "correct": 0
     },
     {
       "id": "mus-064",
-      "q": "Who was the original drummer for The Beatles?",
+      "q": "Which drummer did The Beatles replace with Ringo Starr in 1962?",
       "choices": [
         "Ringo Starr",
         "Stuart Sutcliffe",
         "Pete Best",
         "Tommy Moore"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "mus-065",
       "q": "In an orchestra, what is the lowest member of the brass family?",
       "choices": [
         "Trombone",
-        "Contrabass",
+        "French horn",
         "Tuba",
-        "Bassoon"
+        "Trumpet"
       ],
       "correct": 2
     },
@@ -796,7 +796,7 @@
     },
     {
       "id": "mus-073",
-      "q": "The key of sharps does the key of G# minor contain?",
+      "q": "How many sharps does the key of G# minor contain?",
       "choices": [
         "3",
         "5",
@@ -820,10 +820,10 @@
       "id": "mus-075",
       "q": "Who is the bassist of the British rock band Queen?",
       "choices": [
-        "John Major",
+        "John Paul Jones",
         "John Deacon",
-        "John Barrowman",
-        "John Mayer"
+        "John Entwistle",
+        "John McVie"
       ],
       "correct": 1
     },

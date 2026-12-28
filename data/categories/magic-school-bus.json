@@ -4,117 +4,117 @@
   "questions": [
     {
       "id": "msb-001",
-      "q": "Who is the famous teacher with wild field trips?",
+      "q": "Who is the teacher who leads the wild field trips?",
       "choices": [
-        "Ms. Frizzle",
         "Miss Honey",
         "Mrs. Puff",
+        "Ms. Frizzle",
         "Ms. Finster"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "msb-002",
-      "q": "What do the kids ride on magical trips?",
-      "choices": [
-        "A rocket",
-        "The Magic School Bus",
-        "A boat",
-        "A train"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "msb-003",
-      "q": "What subject does Ms. Frizzle teach in adventures?",
-      "choices": [
-        "Cooking",
-        "Driving",
-        "Science",
-        "Farming"
       ],
       "correct": 2
     },
     {
-      "id": "msb-004",
-      "q": "Who is one of the students often?",
+      "id": "msb-002",
+      "q": "Who voiced Ms. Frizzle in the original 1990s animated series?",
       "choices": [
-        "A plant",
-        "Arnold / Keesha / Wanda / Carlos and classmates",
-        "A shark",
-        "A horse"
+        "Lily Tomlin",
+        "Carol Burnett",
+        "Betty White",
+        "Whoopi Goldberg"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "msb-003",
+      "q": "What subject does Ms. Frizzle teach?",
+      "choices": [
+        "Art",
+        "History",
+        "Music",
+        "Science"
       ],
       "correct": 3
     },
     {
-      "id": "msb-005",
-      "q": "What is Arnold known for?",
+      "id": "msb-004",
+      "q": "Which of these students is in Ms. Frizzle's class?",
       "choices": [
-        "Being cautious / hoping no danger",
-        "Being mean",
-        "Being a pilot",
-        "Being a chef"
+        "Bart Simpson",
+        "Arnold Perlstein",
+        "Nelson Muntz",
+        "Milhouse Van Houten"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "msb-005",
+      "q": "What is Arnold famous for saying on field trips?",
+      "choices": [
+        "I knew I should have stayed home today",
+        "Seatbelts, everyone!",
+        "Take chances, make mistakes!",
+        "Let's get the facts!"
       ],
       "correct": 0
     },
     {
       "id": "msb-006",
-      "q": "What is one trip topic?",
+      "q": "Which of these is a classic Magic School Bus field trip?",
       "choices": [
-        "Cakes",
-        "Space, body, ocean, weather, and more",
-        "Socks",
-        "Shoes"
+        "A visit to a shopping mall",
+        "A day at a beach resort",
+        "A trip inside the human body",
+        "A ride on a city subway"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "msb-007",
-      "q": "What is Ms. Frizzle's style?",
+      "q": "What is Ms. Frizzle known for wearing?",
       "choices": [
-        "Silent",
-        "Sleepy",
-        "Exciting dress-up and big questions",
-        "Angry"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "msb-008",
-      "q": "What do the kids learn to do?",
-      "choices": [
-        "Cheat",
-        "Ask questions and explore",
-        "Quit",
-        "Hide"
+        "A plain white lab coat",
+        "Dresses patterned after the day's lesson",
+        "A school uniform",
+        "A raincoat and galoshes"
       ],
       "correct": 1
     },
     {
-      "id": "msb-009",
-      "q": "What is the name of the Magic School Bus student who is bold and brave?",
+      "id": "msb-008",
+      "q": "What does Ms. Frizzle encourage her students to do?",
       "choices": [
-        "Wanda",
+        "Stay quiet in class",
+        "Memorize the textbook",
+        "Avoid all field trips",
+        "Ask questions and explore"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "msb-009",
+      "q": "Which Magic School Bus student is bold and always first to volunteer?",
+      "choices": [
         "Keesha",
         "Carlos",
-        "Ralphie"
+        "Ralphie",
+        "Wanda"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "msb-010",
-      "q": "What does Ms. Frizzle say about mistakes?",
+      "q": "Which phrase is Ms. Frizzle's famous motto?",
       "choices": [
-        "Hide",
-        "Sleep",
-        "Take chances / get messy",
-        "Quit"
+        "Better safe than sorry",
+        "Take chances, make mistakes, get messy",
+        "Look before you leap",
+        "Practice makes perfect"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "msb-011",
-      "q": "What is the name of the Magic School Bus student who plays guitar?",
+      "q": "Which student is the class clown known for puns?",
       "choices": [
         "Carlos",
         "Tim",
@@ -127,104 +127,104 @@
       "id": "msb-012",
       "q": "What is the name of Ms. Frizzle's pet lizard?",
       "choices": [
-        "Liz",
         "Leo",
         "Lizzy",
+        "Liz",
         "Lucy"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "msb-013",
-      "q": "What does Ms. Frizzle say before a trip?",
+      "q": "What does Ms. Frizzle call out as the bus sets off?",
       "choices": [
-        "To the moon!",
-        "All aboard the train!",
-        "Class dismissed!",
-        "To the bus! / Seatbelts, everyone!"
+        "All aboard!",
+        "Buckle up, astronauts!",
+        "Seatbelts, everyone!",
+        "Let's roll, class!"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "msb-014",
-      "q": "What subject is the show famous for exploring?",
+      "q": "What is the name of Ms. Frizzle's school?",
       "choices": [
-        "Art",
-        "Science",
-        "History",
-        "Math"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "msb-015",
-      "q": "What is Arnold known for being nervous about?",
-      "choices": [
-        "The homework",
-        "The field trips",
-        "The lunch",
-        "The bus"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "msb-016",
-      "q": "What is the name of the student who is bookish and loves research?",
-      "choices": [
-        "Dorothy Ann (D.A.)",
-        "Keesha",
-        "Carlos",
-        "Ralphie"
+        "Walkerville Elementary",
+        "Springfield Elementary",
+        "Acme Elementary",
+        "P.S. 118"
       ],
       "correct": 0
     },
     {
-      "id": "msb-017",
-      "q": "What is Ralphie known for?",
+      "id": "msb-015",
+      "q": "Which company publishes the Magic School Bus book series?",
       "choices": [
-        "Being quiet",
-        "Being a teacher",
-        "Being the bus",
-        "Jokes and imagination"
+        "Random House",
+        "Penguin Books",
+        "HarperCollins",
+        "Scholastic"
       ],
       "correct": 3
     },
     {
-      "id": "msb-018",
-      "q": "What is the magic bus able to do?",
+      "id": "msb-016",
+      "q": "Which student is bookish and always checks her research?",
       "choices": [
-        "Cook dinner",
-        "Shrink and travel anywhere for science",
-        "Turn into a boat",
-        "Fly to space"
+        "Keesha",
+        "Dorothy Ann (D.A.)",
+        "Carlos",
+        "Ralphie"
       ],
       "correct": 1
     },
     {
-      "id": "msb-019",
-      "q": "What is the name of the book series by Joanna Cole?",
+      "id": "msb-017",
+      "q": "What is Ralphie's catchphrase?",
       "choices": [
-        "The Magic Bus",
-        "The Magic School Bus",
-        "School Trips",
-        "Ms. Frizzle"
+        "Is it just me, or...?",
+        "Let's get the facts!",
+        "I knew I should have stayed home today",
+        "At my old school..."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "msb-018",
+      "q": "What can the Magic School Bus do?",
+      "choices": [
+        "Drive only on roads",
+        "Fly only at night",
+        "Transform into many vehicles",
+        "Travel only underground"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "msb-019",
+      "q": "Who wrote the original Magic School Bus book series?",
+      "choices": [
+        "Bruce Degen",
+        "Joanna Cole",
+        "Lily Tomlin",
+        "Marc Brown"
       ],
       "correct": 1
     },
     {
       "id": "msb-020",
-      "q": "What does the bus look like on the outside?",
+      "q": "What does the Magic School Bus look like on the outside?",
       "choices": [
         "A blue van",
         "A train",
-        "A yellow school bus",
-        "A red car"
+        "A red car",
+        "A yellow school bus"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "msb-021",
-      "q": "Who illustrates / co-created the original books with Joanna Cole?",
+      "q": "Who illustrated the original Magic School Bus books with Joanna Cole?",
       "choices": [
         "Dr. Seuss",
         "Mo Willems",
@@ -235,47 +235,47 @@
     },
     {
       "id": "msb-022",
-      "q": "What is Keesha's role in the class?",
+      "q": "What is Keesha's catchphrase when the class investigates?",
       "choices": [
-        "The bus",
-        "The coach",
-        "A student on the field trips",
-        "The principal"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "msb-023",
-      "q": "What does the class do on every adventure?",
-      "choices": [
-        "Paint",
-        "Learn science in the field",
-        "Cook",
-        "Play sports"
+        "Is it just me, or...?",
+        "Let's get the facts!",
+        "Seatbelts, everyone!",
+        "Take chances, make mistakes!"
       ],
       "correct": 1
     },
     {
-      "id": "msb-024",
-      "q": "What is the name of the Magic School Bus student who is always cautious?",
+      "id": "msb-023",
+      "q": "In The Magic School Bus Rides Again, who is the new teacher?",
       "choices": [
-        "Arnold",
-        "Ralphie",
-        "Carlos",
-        "Tim"
+        "Fiona Frizzle, Ms. Frizzle's sister",
+        "Janet, Arnold's cousin",
+        "Mr. Ruhle, the principal",
+        "A visiting scientist"
       ],
       "correct": 0
     },
     {
-      "id": "msb-025",
-      "q": "What is the name of the Magic School Bus student named Tim?",
+      "id": "msb-024",
+      "q": "Which Magic School Bus student is always cautious and nervous?",
       "choices": [
-        "Tim",
-        "Arnold",
+        "Ralphie",
         "Carlos",
-        "Ralphie"
+        "Arnold",
+        "Tim"
       ],
-      "correct": 0
+      "correct": 2
+    },
+    {
+      "id": "msb-025",
+      "q": "What is Tim known for in Ms. Frizzle's class?",
+      "choices": [
+        "Being the class clown",
+        "Being the fastest runner",
+        "Being the class artist",
+        "Being the principal's son"
+      ],
+      "correct": 2
     }
   ]
 }

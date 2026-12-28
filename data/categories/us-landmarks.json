@@ -4,69 +4,69 @@
   "questions": [
     {
       "id": "ulm-044",
-      "q": "The Statue of Liberty is a famous U.S. landmark in or near which place?",
+      "q": "The Statue of Liberty stands on Liberty Island in which body of water?",
       "choices": [
+        "Boston Harbor",
         "New York Harbor",
-        "Philadelphia",
-        "Nevada",
-        "South Dakota"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "ulm-045",
-      "q": "The Golden Gate Bridge is a famous U.S. landmark in or near which place?",
-      "choices": [
-        "South Dakota",
-        "St. Louis",
-        "Philadelphia",
-        "San Francisco"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "ulm-046",
-      "q": "The Mount Rushmore is a famous U.S. landmark in or near which place?",
-      "choices": [
-        "Philadelphia",
-        "South Dakota",
-        "San Francisco",
-        "Nevada"
+        "Chesapeake Bay",
+        "Puget Sound"
       ],
       "correct": 1
     },
     {
-      "id": "ulm-047",
-      "q": "The Hoover Dam is a famous U.S. landmark in or near which place?",
+      "id": "ulm-045",
+      "q": "Which obelisk on the National Mall honors George Washington?",
       "choices": [
-        "Nevada",
-        "St. Louis",
-        "Philadelphia",
-        "South Dakota"
+        "Washington Monument",
+        "Lincoln Memorial",
+        "Jefferson Memorial",
+        "Grant's Tomb"
       ],
       "correct": 0
     },
     {
-      "id": "ulm-048",
-      "q": "The Gateway Arch is a famous U.S. landmark in or near which place?",
+      "id": "ulm-046",
+      "q": "Which of these presidents is not carved on Mount Rushmore?",
       "choices": [
-        "Philadelphia",
-        "San Francisco",
-        "New Orleans",
-        "St. Louis"
+        "Thomas Jefferson",
+        "Abraham Lincoln",
+        "Theodore Roosevelt",
+        "Franklin D. Roosevelt"
       ],
       "correct": 3
     },
     {
-      "id": "ulm-050",
-      "q": "In which city is the Golden Gate Bridge?",
+      "id": "ulm-047",
+      "q": "Which dam on the Colorado River created Lake Mead?",
       "choices": [
-        "San Francisco",
-        "Los Angeles",
-        "Seattle",
-        "San Diego"
+        "Glen Canyon Dam",
+        "Hoover Dam",
+        "Grand Coulee Dam",
+        "Bonneville Dam"
       ],
-      "correct": 0
+      "correct": 1
+    },
+    {
+      "id": "ulm-048",
+      "q": "In which city does the Gateway Arch stand?",
+      "choices": [
+        "Kansas City",
+        "Indianapolis",
+        "St. Louis",
+        "Memphis"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ulm-050",
+      "q": "What color is the Golden Gate Bridge painted?",
+      "choices": [
+        "Steel gray",
+        "Golden yellow",
+        "International orange",
+        "Signal red"
+      ],
+      "correct": 2
     },
     {
       "id": "ulm-051",
@@ -74,8 +74,8 @@
       "choices": [
         "North Dakota",
         "South Dakota",
-        "Montana",
-        "Wyoming"
+        "Wyoming",
+        "Montana"
       ],
       "correct": 1
     },
@@ -103,14 +103,14 @@
     },
     {
       "id": "ulm-054",
-      "q": "Which bridge connects San Francisco to Marin County?",
+      "q": "Which bridge links San Francisco to Marin County?",
       "choices": [
+        "Bay Bridge",
         "Golden Gate Bridge",
-        "Brooklyn Bridge",
-        "Bay Bridge only",
-        "Mackinac Bridge"
+        "San Mateo Bridge",
+        "Richmond Bridge"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "ulm-055",
@@ -125,14 +125,14 @@
     },
     {
       "id": "ulm-056",
-      "q": "Which statue stands on Liberty Island in New York Harbor?",
+      "q": "The Statue of Liberty was dedicated in 1886 as a gift from which country?",
       "choices": [
-        "Christ the Redeemer",
-        "Lincoln Memorial",
-        "Statue of Liberty",
-        "Winged Victory"
+        "France",
+        "Italy",
+        "Spain",
+        "Greece"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "ulm-057",
@@ -169,12 +169,12 @@
     },
     {
       "id": "ulm-060",
-      "q": "Which national park is known for its giant sequoia trees?",
+      "q": "General Sherman, the largest living tree in the world by volume, grows in which national park?",
       "choices": [
-        "Acadia",
-        "Everglades",
+        "Redwood National Park",
+        "Yosemite National Park",
         "Sequoia National Park",
-        "Badlands"
+        "Mount Rainier National Park"
       ],
       "correct": 2
     },
@@ -191,88 +191,88 @@
     },
     {
       "id": "ulm-062",
-      "q": "Which monument in South Dakota features four U.S. presidents carved in stone?",
+      "q": "Which Georgia mountain has a huge carving of Confederate leaders on its face?",
       "choices": [
-        "Mount Rushmore",
         "Stone Mountain",
-        "Crazy Horse Memorial",
-        "Bear Butte"
+        "Lookout Mountain",
+        "Kennesaw Mountain",
+        "Blood Mountain"
       ],
       "correct": 0
     },
     {
       "id": "ulm-063",
-      "q": "In which state is the Hoover Dam?",
+      "q": "Hoover Dam sits on the border between Nevada and which state?",
       "choices": [
-        "Arizona only",
-        "Nevada",
         "Utah",
-        "California"
+        "Arizona",
+        "California",
+        "New Mexico"
       ],
       "correct": 1
     },
     {
       "id": "ulm-064",
-      "q": "Which famous boardwalk and pier are in Ocean City, Maryland?",
+      "q": "Which bridge links Detroit, Michigan, with Windsor, Ontario?",
       "choices": [
-        "Santa Monica Pier",
-        "Coney Island",
-        "Ocean City Boardwalk",
-        "Navy Pier"
+        "Mackinac Bridge",
+        "Blue Water Bridge",
+        "Ambassador Bridge",
+        "Peace Bridge"
       ],
       "correct": 2
     },
     {
       "id": "ulm-065",
-      "q": "Where is the Smithsonian National Air and Space Museum?",
+      "q": "The National Air and Space Museum in Washington stands on which park?",
       "choices": [
-        "San Diego",
-        "Huntsville",
-        "Dayton",
-        "Washington, D.C."
+        "Rock Creek Park",
+        "Dupont Circle",
+        "The National Mall",
+        "Georgetown Waterfront"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "ulm-066",
-      "q": "Which New York bridge is famous for its stone arches and connects Manhattan and Brooklyn?",
+      "q": "Which bridge between Manhattan and Brooklyn opened in 1883?",
       "choices": [
         "Brooklyn Bridge",
-        "George Washington Bridge",
-        "Verrazzano-Narrows Bridge",
-        "Golden Gate Bridge"
+        "Manhattan Bridge",
+        "Williamsburg Bridge",
+        "Queensboro Bridge"
       ],
       "correct": 0
     },
     {
       "id": "ulm-067",
-      "q": "In which city is Independence Hall, where the Declaration of Independence was signed?",
+      "q": "The Declaration of Independence and the U.S. Constitution were both signed in which Philadelphia building?",
       "choices": [
-        "Boston",
-        "Philadelphia",
-        "Williamsburg",
-        "Annapolis"
+        "Independence Hall",
+        "Faneuil Hall",
+        "Carpenters' Hall",
+        "Christ Church"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "ulm-068",
-      "q": "Which waterfall sits on the border of New York and Canada?",
+      "q": "Which waterfall straddles the border between New York and Ontario?",
       "choices": [
+        "Niagara Falls",
         "Yosemite Falls",
         "Multnomah Falls",
-        "Niagara Falls",
         "Havasu Falls"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "ulm-069",
-      "q": "Where is the French Quarter?",
+      "q": "In which city is the French Quarter?",
       "choices": [
         "Baton Rouge",
-        "Montreal",
         "Mobile",
+        "Savannah",
         "New Orleans"
       ],
       "correct": 3

@@ -6,21 +6,21 @@
       "id": "tcm-001",
       "q": "What is a heist?",
       "choices": [
-        "A theft, often of valuables, carefully planned",
-        "A court appeal",
-        "A type of witness",
-        "A prison meal"
+        "A planned theft of valuables",
+        "A formal appeal of a court verdict",
+        "A witness protection program",
+        "A prison work detail"
       ],
       "correct": 0
     },
     {
       "id": "tcm-002",
-      "q": "What is forensic science used for?",
+      "q": "What is forensic science primarily used for?",
       "choices": [
-        "Cooking",
-        "Applying science to investigate crimes",
-        "Architecture",
-        "Astrology"
+        "Interpreting statutes and legal codes",
+        "Investigating crimes with scientific methods",
+        "Negotiating plea agreements in court",
+        "Managing prison inmate populations"
       ],
       "correct": 1
     },
@@ -28,93 +28,93 @@
       "id": "tcm-003",
       "q": "What is a cold case?",
       "choices": [
-        "A cold coffee",
-        "A closed appeal",
-        "An unsolved criminal investigation that remains open",
-        "A type of plea"
+        "An unsolved investigation that remains open",
+        "A case dismissed with prejudice",
+        "A trial held without a jury",
+        "A conviction overturned on appeal"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "tcm-004",
-      "q": "Who is famous for creating the character Hercule Poirot?",
+      "q": "What 1971 unsolved case involved a man parachuting from a plane with ransom money?",
       "choices": [
-        "Arthur Conan Doyle",
-        "Raymond Chandler",
-        "Dorothy L. Sayers",
-        "Agatha Christie"
+        "The Great Train Robbery",
+        "The Lufthansa heist",
+        "The Brinks robbery",
+        "The D.B. Cooper hijacking"
       ],
       "correct": 3
     },
     {
       "id": "tcm-005",
-      "q": "What does DNA evidence help establish?",
+      "q": "What can DNA evidence from a crime scene help establish?",
       "choices": [
-        "Biological identity links at a crime scene",
-        "Weather reports",
-        "Stock prices",
-        "Poetry themes"
+        "Links between suspects, victims, and the scene",
+        "The exact time a crime was reported",
+        "The market value of stolen property",
+        "The jurisdiction of the investigating agency"
       ],
       "correct": 0
     },
     {
       "id": "tcm-006",
-      "q": "What is a witness?",
+      "q": "In a criminal trial, what is a witness?",
       "choices": [
-        "A judge",
-        "A person who saw or knows something about a case",
-        "A lawyer",
-        "A jury foreperson"
+        "The person accused of the crime",
+        "The official who presides over the trial",
+        "The lawyer who argues for the state",
+        "Someone who testifies about what they saw or know"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "tcm-007",
-      "q": "What is the purpose of a trial?",
+      "q": "What is the purpose of a criminal trial?",
       "choices": [
-        "To sell tickets",
-        "To cook food",
-        "To determine facts and legal guilt or liability",
-        "To paint art"
+        "To set the amount of bail for the accused",
+        "To select the jury pool for future cases",
+        "To determine the facts and decide guilt or innocence",
+        "To negotiate a plea bargain between the parties"
       ],
       "correct": 2
     },
     {
       "id": "tcm-008",
-      "q": "Which famous art theft targeted the Mona Lisa in 1911?",
+      "q": "From which museum was the Mona Lisa stolen in 1911?",
       "choices": [
-        "The Great Train Robbery only",
-        "The Isabella Stewart Gardner theft",
-        "The Antwerp diamond heist",
-        "The Mona Lisa theft from the Louvre"
+        "The Uffizi Gallery",
+        "The Prado Museum",
+        "The Vatican Museums",
+        "The Louvre"
       ],
       "correct": 3
     },
     {
       "id": "tcm-009",
-      "q": "What is a fingerprint used for?",
+      "q": "Why are fingerprints valuable in investigations?",
       "choices": [
-        "Identifying people through unique ridge patterns",
-        "Measuring height",
-        "Counting money",
-        "Timing races"
+        "They change dramatically with age",
+        "They can be altered by simple surgery",
+        "No two people share the same ridge patterns",
+        "They reveal a person's blood type"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "tcm-010",
       "q": "What is an alibi?",
       "choices": [
-        "A type of verdict",
+        "A formal declaration of guilt in court",
         "A claim of being elsewhere when a crime occurred",
-        "A police rank",
-        "A sentencing guideline"
+        "A police rank in a detective bureau",
+        "A guideline for sentencing federal crimes"
       ],
       "correct": 1
     },
     {
       "id": "tcm-011",
-      "q": "Which city is associated with Scotland Yard (Metropolitan Police)?",
+      "q": "Which city is home to Scotland Yard, headquarters of the Metropolitan Police?",
       "choices": [
         "Paris",
         "New York",
@@ -125,56 +125,56 @@
     },
     {
       "id": "tcm-012",
-      "q": "What is burglary?",
+      "q": "What legally defines burglary?",
       "choices": [
-        "A type of fraud only",
-        "A traffic offense",
-        "A civil contract",
-        "Unlawfully entering a place to commit a crime"
+        "Unlawfully entering a building to commit a crime",
+        "Taking property by force from a person",
+        "Damaging another person's home or vehicle",
+        "Defrauding a business with false invoices"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "tcm-013",
       "q": "What is a courtroom?",
       "choices": [
-        "A place where legal cases are heard",
-        "A laboratory only",
-        "A prison cell",
-        "A detective office"
+        "A room where legal cases are tried",
+        "A laboratory for analyzing evidence",
+        "An office where detectives are based",
+        "A cell where defendants are held"
       ],
       "correct": 0
     },
     {
       "id": "tcm-014",
-      "q": "What does \"not guilty\" mean?",
+      "q": "What does a verdict of \"not guilty\" mean?",
       "choices": [
-        "The crime never existed",
-        "The prosecution did not prove guilt beyond a reasonable doubt",
-        "A pardon",
-        "A commutation"
+        "The defendant received a presidential pardon",
+        "The prosecution failed to prove guilt beyond a reasonable doubt",
+        "The case was dismissed on a technicality",
+        "The defendant was found guilty of a lesser charge"
       ],
       "correct": 1
     },
     {
       "id": "tcm-015",
-      "q": "Which famous robbery stole from a bank train in England in 1963?",
+      "q": "Which 1963 robbery in England targeted a Royal Mail train?",
       "choices": [
         "The Lufthansa heist",
         "The Brinks job",
-        "The Great Train Robbery",
-        "The Hatton Garden job"
+        "The Hatton Garden burglary",
+        "The Great Train Robbery"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "tcm-016",
       "q": "What is forgery?",
       "choices": [
-        "A type of theft of goods",
-        "A traffic ticket",
-        "A patent",
-        "Falsely making or altering documents or signatures"
+        "Stealing goods from a shop counter",
+        "Hiding assets from a court judgment",
+        "Eavesdropping on private conversations",
+        "Falsely making or altering a document"
       ],
       "correct": 3
     },
@@ -182,10 +182,10 @@
       "id": "tcm-017",
       "q": "What is the role of a defense attorney?",
       "choices": [
-        "Represent the accused and protect legal rights",
-        "Prosecute the case",
-        "Judge the trial",
-        "Investigate only"
+        "To represent the accused and protect their rights",
+        "To present the state's case against the accused",
+        "To rule on the admissibility of evidence",
+        "To recommend a sentence after conviction"
       ],
       "correct": 0
     },
@@ -193,32 +193,32 @@
       "id": "tcm-018",
       "q": "What is perjury?",
       "choices": [
-        "A property crime",
-        "Lying under oath",
-        "A type of plea",
-        "A sentencing phase"
+        "Lying under oath in legal proceedings",
+        "Refusing to answer a lawful question",
+        "Fleeing before a trial begins",
+        "Bribing a jury member for a verdict"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "tcm-019",
-      "q": "Which detective fiction author created Miss Marple?",
+      "q": "What con artist famously \"sold\" the Eiffel Tower in 1925?",
       "choices": [
-        "Graham Greene",
-        "Ian Fleming",
-        "Agatha Christie",
-        "John le Carré"
+        "Charles Ponzi",
+        "Soapy Smith",
+        "Victor Lustig",
+        "Gregor MacGregor"
       ],
       "correct": 2
     },
     {
       "id": "tcm-020",
-      "q": "What is surveillance in investigations?",
+      "q": "What is surveillance in a criminal investigation?",
       "choices": [
-        "Cooking classes",
-        "Art restoration",
-        "Weather forecasting",
-        "Observing people or places to gather information"
+        "Interviewing witnesses under oath",
+        "Cataloging evidence in a police store room",
+        "Testifying before a grand jury",
+        "Secretly observing people or places of interest"
       ],
       "correct": 3
     },
@@ -226,21 +226,21 @@
       "id": "tcm-021",
       "q": "What is a statute of limitations?",
       "choices": [
-        "A time limit for bringing certain legal actions",
-        "A type of statue",
-        "A police badge",
-        "A prison rule"
+        "A limit on the number of appeals allowed",
+        "A cap on fines a court may impose",
+        "A deadline for filing certain criminal charges",
+        "A rule limiting lawyers' fees"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "tcm-022",
-      "q": "What is restitution?",
+      "q": "What is restitution in criminal law?",
       "choices": [
-        "A new trial",
-        "Making a victim whole, often by paying for losses",
-        "A jury selection",
-        "A parole board"
+        "A retrial granted after new evidence emerges",
+        "Payment a convicted offender makes to cover a victim's losses",
+        "The formal selection of jurors for a trial",
+        "An early release granted by a parole board"
       ],
       "correct": 1
     },
@@ -257,23 +257,23 @@
     },
     {
       "id": "tcm-024",
-      "q": "What is a grand jury?",
+      "q": "What does a grand jury primarily decide?",
       "choices": [
-        "A petit jury only",
-        "A parole panel",
-        "A clemency board",
-        "A body that may decide whether to bring charges"
+        "Whether a defendant is guilty beyond a reasonable doubt",
+        "Whether there is enough evidence to bring charges",
+        "How much compensation a victim should receive",
+        "Whether a convicted inmate should be paroled"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "tcm-025",
-      "q": "What is a warrant?",
+      "q": "What is a warrant in law enforcement?",
       "choices": [
-        "Legal authorization for a search or arrest",
-        "A type of fine",
-        "A parole card",
-        "A jury duty slip"
+        "A court's authorization for a search or arrest",
+        "A fine issued for a minor offense",
+        "A permit required to operate a business",
+        "A record kept of an officer's arrests"
       ],
       "correct": 0
     }

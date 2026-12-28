@@ -17,8 +17,8 @@
       "id": "usp-002",
       "q": "Which U.S. president is said to have had the longest beard?",
       "choices": [
-        "Zachary Taylor",
-        "John Quincy Adams",
+        "Abraham Lincoln",
+        "Ulysses S. Grant",
         "Rutherford B. Hayes",
         "James A. Garfield"
       ],
@@ -28,32 +28,32 @@
       "id": "usp-003",
       "q": "Who was the 2nd president of the United States?",
       "choices": [
-        "George H. W. Bush",
-        "James Monroe",
-        "Ulysses S. Grant",
-        "John Adams"
+        "Thomas Jefferson",
+        "James Madison",
+        "John Adams",
+        "James Monroe"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "usp-004",
       "q": "Who was the 3rd president of the United States?",
       "choices": [
+        "James Madison",
         "Thomas Jefferson",
-        "Jimmy Carter",
-        "Gerald Ford",
-        "Lyndon B. Johnson"
+        "John Adams",
+        "James Monroe"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "usp-005",
       "q": "What is former United States President Bill Clinton's full name?",
       "choices": [
-        "William Roosevelt Clinton",
+        "William Howard Clinton",
         "William Jefferson Clinton",
-        "William Truman Clinton",
-        "William Lincoln Clinton"
+        "William Henry Clinton",
+        "William McKinley Clinton"
       ],
       "correct": 1
     },
@@ -61,21 +61,21 @@
       "id": "usp-006",
       "q": "Who was the 4th president of the United States?",
       "choices": [
-        "James K. Polk",
+        "James Monroe",
         "James Madison",
-        "Zachary Taylor",
-        "Lyndon B. Johnson"
+        "John Quincy Adams",
+        "James K. Polk"
       ],
       "correct": 1
     },
     {
       "id": "usp-007",
-      "q": "In United States history, how many vice presidents did Franklin D. Roosevelt have during his time in office as president?",
+      "q": "How many vice presidents did Franklin D. Roosevelt have during his time as president?",
       "choices": [
         "1",
         "2",
         "3",
-        "0"
+        "4"
       ],
       "correct": 2
     },
@@ -83,10 +83,10 @@
       "id": "usp-008",
       "q": "Who was the 5th president of the United States?",
       "choices": [
-        "Calvin Coolidge",
+        "John Quincy Adams",
         "James Monroe",
-        "Bill Clinton",
-        "Thomas Jefferson"
+        "Andrew Jackson",
+        "Martin Van Buren"
       ],
       "correct": 1
     },
@@ -95,9 +95,9 @@
       "q": "Which former US president was nicknamed \"Teddy\" after he refused to shoot a defenseless black bear?",
       "choices": [
         "Theodore Roosevelt",
-        "Woodrow Wilson",
-        "James F. Fielder",
-        "Andrew Jackson"
+        "William Howard Taft",
+        "Andrew Jackson",
+        "Woodrow Wilson"
       ],
       "correct": 0
     },
@@ -105,38 +105,38 @@
       "id": "usp-010",
       "q": "Who was the 6th president of the United States?",
       "choices": [
-        "Rutherford B. Hayes",
+        "Andrew Jackson",
         "John Quincy Adams",
-        "Warren G. Harding",
-        "Andrew Jackson"
+        "James Monroe",
+        "Martin Van Buren"
       ],
       "correct": 1
     },
     {
       "id": "usp-011",
-      "q": "Which president erased the national debt of the United States?",
+      "q": "Which president paid off the national debt of the United States?",
       "choices": [
-        "Ronald Reagan",
-        "John F. Kennedy",
+        "John Quincy Adams",
         "Andrew Jackson",
-        "Franklin Roosevelt"
+        "Martin Van Buren",
+        "James K. Polk"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "usp-012",
       "q": "Who was the 7th president of the United States?",
       "choices": [
-        "Thomas Jefferson",
-        "George H. W. Bush",
+        "Martin Van Buren",
+        "James K. Polk",
         "Andrew Jackson",
-        "Richard Nixon"
+        "John Quincy Adams"
       ],
       "correct": 2
     },
     {
       "id": "usp-013",
-      "q": "Which of the following United States Presidents served the shortest term in office?",
+      "q": "Which U.S. president served the shortest term in office?",
       "choices": [
         "William Henry Harrison",
         "Zachary Taylor",
@@ -149,65 +149,65 @@
       "id": "usp-014",
       "q": "Who was the 8th president of the United States?",
       "choices": [
+        "William Henry Harrison",
         "Martin Van Buren",
-        "Abraham Lincoln",
-        "James K. Polk",
-        "Zachary Taylor"
+        "Andrew Jackson",
+        "John Tyler"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "usp-015",
       "q": "Who was the 9th president of the United States?",
       "choices": [
-        "Abraham Lincoln",
-        "Martin Van Buren",
         "William Henry Harrison",
-        "Barack Obama"
+        "James K. Polk",
+        "John Tyler",
+        "Martin Van Buren"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "usp-016",
       "q": "Who was the 45th President of the United States?",
       "choices": [
         "Barack Obama",
-        "Bill Clinton",
-        "George Bush",
-        "Donald Trump"
+        "Donald Trump",
+        "Joe Biden",
+        "George W. Bush"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "usp-017",
       "q": "Who was the 10th president of the United States?",
       "choices": [
-        "Gerald Ford",
-        "George W. Bush",
-        "Joe Biden",
-        "John Tyler"
+        "William Henry Harrison",
+        "John Tyler",
+        "James K. Polk",
+        "Martin Van Buren"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "usp-018",
-      "q": "Who was the 40th President of the USA?",
+      "q": "Who was the 24th president of the United States?",
       "choices": [
-        "Jimmy Carter",
-        "Bill Clinton",
-        "Richard Nixon",
-        "Ronald Reagan"
+        "Benjamin Harrison",
+        "Grover Cleveland",
+        "William McKinley",
+        "Chester A. Arthur"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "usp-019",
       "q": "Who was the 11th president of the United States?",
       "choices": [
         "James K. Polk",
-        "George H. W. Bush",
-        "Martin Van Buren",
-        "Woodrow Wilson"
+        "John Tyler",
+        "Zachary Taylor",
+        "Martin Van Buren"
       ],
       "correct": 0
     },
@@ -216,7 +216,7 @@
       "q": "Former United States President Bill Clinton famously played which instrument?",
       "choices": [
         "Saxophone",
-        "Baritone horn",
+        "Trumpet",
         "Piano",
         "Violin"
       ],
@@ -228,8 +228,8 @@
       "choices": [
         "Franklin Pierce",
         "Zachary Taylor",
-        "William Henry Harrison",
-        "Martin Van Buren"
+        "James K. Polk",
+        "Millard Fillmore"
       ],
       "correct": 1
     },
@@ -237,12 +237,12 @@
       "id": "usp-022",
       "q": "Who was the 13th president of the United States?",
       "choices": [
-        "John F. Kennedy",
+        "Zachary Taylor",
+        "Franklin Pierce",
         "Millard Fillmore",
-        "Thomas Jefferson",
-        "Zachary Taylor"
+        "James Buchanan"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "usp-023",
@@ -259,20 +259,20 @@
       "id": "usp-024",
       "q": "Who was the 14th president of the United States?",
       "choices": [
-        "Gerald Ford",
-        "Woodrow Wilson",
+        "James Buchanan",
         "Franklin Pierce",
-        "Franklin Delano Roosevelt"
+        "Millard Fillmore",
+        "Abraham Lincoln"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "usp-025",
-      "q": "Who was the only president to not be in office in Washington D.C?",
+      "q": "Which U.S. president never served in Washington, D.C.?",
       "choices": [
-        "Abraham Lincoln",
-        "Richard Nixon",
+        "John Adams",
         "Thomas Jefferson",
+        "James Madison",
         "George Washington"
       ],
       "correct": 3
@@ -281,21 +281,21 @@
       "id": "usp-026",
       "q": "Who was the 15th president of the United States?",
       "choices": [
-        "George H. W. Bush",
-        "William Henry Harrison",
+        "Abraham Lincoln",
         "James Buchanan",
-        "Abraham Lincoln"
+        "Franklin Pierce",
+        "Andrew Johnson"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "usp-027",
       "q": "Who was the first U.S. president to serve two non-consecutive terms in office?",
       "choices": [
         "Grover Cleveland",
-        "James K. Polk",
-        "Franklin D. Roosevelt",
-        "Thomas Jefferson"
+        "Benjamin Harrison",
+        "James A. Garfield",
+        "Chester A. Arthur"
       ],
       "correct": 0
     },
@@ -303,21 +303,21 @@
       "id": "usp-028",
       "q": "Who was the 16th president of the United States?",
       "choices": [
+        "Andrew Johnson",
         "Abraham Lincoln",
-        "Chester A. Arthur",
-        "George Washington",
-        "Ronald Reagan"
+        "James Buchanan",
+        "Ulysses S. Grant"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "usp-029",
-      "q": "What year did Gerald Ford Become President?",
+      "q": "What year did Gerald Ford become president?",
       "choices": [
-        "1977",
+        "1969",
         "1974",
-        "1973",
-        "1969"
+        "1976",
+        "1977"
       ],
       "correct": 1
     },
@@ -325,34 +325,34 @@
       "id": "usp-030",
       "q": "Who was the 17th president of the United States?",
       "choices": [
-        "George W. Bush",
         "Andrew Johnson",
         "Abraham Lincoln",
-        "Franklin Delano Roosevelt"
+        "Ulysses S. Grant",
+        "Rutherford B. Hayes"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "usp-031",
-      "q": "What candidate won the 2012 US Presidential Election?",
+      "q": "Who won the 2012 U.S. presidential election?",
       "choices": [
         "Mitt Romney",
-        "Bob Hope",
-        "Ross Perot",
-        "Barack Obama"
+        "Barack Obama",
+        "John McCain",
+        "Hillary Clinton"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "usp-032",
       "q": "Who was the 18th president of the United States?",
       "choices": [
-        "Abraham Lincoln",
-        "James Monroe",
         "Ulysses S. Grant",
-        "Barack Obama"
+        "Rutherford B. Hayes",
+        "Abraham Lincoln",
+        "Andrew Johnson"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "usp-033",
@@ -369,16 +369,16 @@
       "id": "usp-034",
       "q": "Who was the 19th president of the United States?",
       "choices": [
-        "Warren G. Harding",
         "Rutherford B. Hayes",
-        "Andrew Johnson",
+        "Ulysses S. Grant",
+        "James A. Garfield",
         "Chester A. Arthur"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "usp-035",
-      "q": "According to the United States Constitution, how old must a person be to be elected President of the United States?",
+      "q": "According to the U.S. Constitution, how old must a person be to be elected president?",
       "choices": [
         "30",
         "35",
@@ -391,12 +391,12 @@
       "id": "usp-036",
       "q": "Who was the 20th president of the United States?",
       "choices": [
-        "Bill Clinton",
         "James A. Garfield",
-        "Gerald Ford",
-        "John Adams"
+        "Chester A. Arthur",
+        "Rutherford B. Hayes",
+        "Benjamin Harrison"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "usp-037",
@@ -413,16 +413,16 @@
       "id": "usp-038",
       "q": "Who was the 21st president of the United States?",
       "choices": [
-        "George Washington",
-        "Bill Clinton",
         "Chester A. Arthur",
-        "Thomas Jefferson"
+        "James A. Garfield",
+        "Grover Cleveland",
+        "Benjamin Harrison"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "usp-039",
-      "q": "Which of these founding fathers of the United States of America later became president?",
+      "q": "Which of these founding fathers of the United States later became president?",
       "choices": [
         "Alexander Hamilton",
         "Samuel Adams",
@@ -436,15 +436,15 @@
       "q": "Who was the 22nd president of the United States?",
       "choices": [
         "Grover Cleveland",
-        "Dwight D. Eisenhower",
-        "James A. Garfield",
-        "Richard Nixon"
+        "Benjamin Harrison",
+        "Chester A. Arthur",
+        "James A. Garfield"
       ],
       "correct": 0
     },
     {
       "id": "usp-041",
-      "q": "To what political party did Abraham Lincoln belong when elected POTUS?",
+      "q": "Which political party did Abraham Lincoln belong to when elected president?",
       "choices": [
         "Democrat",
         "Independent",
@@ -457,16 +457,16 @@
       "id": "usp-042",
       "q": "Who was the 23rd president of the United States?",
       "choices": [
+        "Grover Cleveland",
         "Benjamin Harrison",
-        "Bill Clinton",
-        "Gerald Ford",
-        "Zachary Taylor"
+        "William McKinley",
+        "James A. Garfield"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "usp-043",
-      "q": "How old was Lyndon B. Johnson when he assumed the role of President of the United States?",
+      "q": "How old was Lyndon B. Johnson when he assumed the presidency?",
       "choices": [
         "50",
         "60",
@@ -479,12 +479,12 @@
       "id": "usp-044",
       "q": "Who was the 25th president of the United States?",
       "choices": [
-        "Thomas Jefferson",
-        "Harry S. Truman",
         "William McKinley",
-        "James Madison"
+        "Grover Cleveland",
+        "Theodore Roosevelt",
+        "Benjamin Harrison"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "usp-045",
@@ -502,15 +502,15 @@
       "q": "Who was the 26th president of the United States?",
       "choices": [
         "Theodore Roosevelt",
-        "Abraham Lincoln",
-        "James A. Garfield",
-        "John F. Kennedy"
+        "William McKinley",
+        "William Howard Taft",
+        "Grover Cleveland"
       ],
       "correct": 0
     },
     {
       "id": "usp-047",
-      "q": "Which U.S. president was said to have been too honest to lie to his father about chopping down a cherry tree?",
+      "q": "Which U.S. president was said to have been too honest to lie about chopping down a cherry tree?",
       "choices": [
         "Abraham Lincoln",
         "George Washington",
@@ -523,21 +523,21 @@
       "id": "usp-048",
       "q": "Who was the 27th president of the United States?",
       "choices": [
-        "Joe Biden",
-        "George H. W. Bush",
-        "John F. Kennedy",
-        "William Howard Taft"
+        "William Howard Taft",
+        "Theodore Roosevelt",
+        "Woodrow Wilson",
+        "William McKinley"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "usp-049",
       "q": "Who was the 28th president of the United States?",
       "choices": [
-        "Chester A. Arthur",
+        "William Howard Taft",
         "Woodrow Wilson",
-        "Benjamin Harrison",
-        "Gerald Ford"
+        "Theodore Roosevelt",
+        "Warren G. Harding"
       ],
       "correct": 1
     },
@@ -545,10 +545,10 @@
       "id": "usp-050",
       "q": "Who was the President of the United States during the signing of the Gadsden Purchase?",
       "choices": [
-        "Andrew Johnson",
+        "James K. Polk",
         "Franklin Pierce",
-        "Abraham Lincoln",
-        "James Polk"
+        "Millard Fillmore",
+        "James Buchanan"
       ],
       "correct": 1
     },
@@ -556,43 +556,43 @@
       "id": "usp-051",
       "q": "Who was the 29th president of the United States?",
       "choices": [
-        "John F. Kennedy",
-        "Herbert Hoover",
         "Warren G. Harding",
-        "Andrew Johnson"
+        "Woodrow Wilson",
+        "Calvin Coolidge",
+        "Herbert Hoover"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "usp-052",
       "q": "Who was the 30th president of the United States?",
       "choices": [
-        "Franklin Delano Roosevelt",
-        "Andrew Johnson",
-        "Zachary Taylor",
-        "Calvin Coolidge"
+        "Warren G. Harding",
+        "Calvin Coolidge",
+        "Herbert Hoover",
+        "Franklin Delano Roosevelt"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "usp-053",
       "q": "Who was the 31st president of the United States?",
       "choices": [
-        "Ulysses S. Grant",
         "Herbert Hoover",
-        "Harry S. Truman",
-        "Martin Van Buren"
+        "Calvin Coolidge",
+        "Warren G. Harding",
+        "Harry S. Truman"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "usp-054",
       "q": "Who was the 32nd president of the United States?",
       "choices": [
-        "John Tyler",
+        "Theodore Roosevelt",
         "Franklin Delano Roosevelt",
-        "Joe Biden",
-        "Theodore Roosevelt"
+        "Herbert Hoover",
+        "Harry S. Truman"
       ],
       "correct": 1
     },
@@ -600,166 +600,166 @@
       "id": "usp-055",
       "q": "Who was the 33rd president of the United States?",
       "choices": [
-        "John Quincy Adams",
         "Harry S. Truman",
-        "Lyndon B. Johnson",
-        "Bill Clinton"
+        "Dwight D. Eisenhower",
+        "Franklin Delano Roosevelt",
+        "Herbert Hoover"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "usp-056",
       "q": "Who was the 34th president of the United States?",
       "choices": [
-        "Warren G. Harding",
         "Dwight D. Eisenhower",
-        "Ulysses S. Grant",
-        "Martin Van Buren"
+        "Harry S. Truman",
+        "John F. Kennedy",
+        "Lyndon B. Johnson"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "usp-057",
       "q": "Who was the 35th president of the United States?",
       "choices": [
-        "James A. Garfield",
-        "Andrew Jackson",
-        "Herbert Hoover",
-        "John F. Kennedy"
+        "Dwight D. Eisenhower",
+        "Lyndon B. Johnson",
+        "John F. Kennedy",
+        "Richard Nixon"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "usp-058",
       "q": "Who was the 36th president of the United States?",
       "choices": [
-        "Millard Fillmore",
-        "Joe Biden",
-        "Zachary Taylor",
-        "Lyndon B. Johnson"
+        "John F. Kennedy",
+        "Lyndon B. Johnson",
+        "Richard Nixon",
+        "Gerald Ford"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "usp-059",
       "q": "Who was the 37th president of the United States?",
       "choices": [
-        "Joe Biden",
-        "Ronald Reagan",
-        "Dwight D. Eisenhower",
-        "Richard Nixon"
+        "Richard Nixon",
+        "Lyndon B. Johnson",
+        "Gerald Ford",
+        "Dwight D. Eisenhower"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "usp-060",
       "q": "Who was the 38th president of the United States?",
       "choices": [
-        "Zachary Taylor",
-        "James Buchanan",
         "Gerald Ford",
-        "John Adams"
+        "Richard Nixon",
+        "Jimmy Carter",
+        "Lyndon B. Johnson"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "usp-061",
       "q": "Who was the 39th president of the United States?",
       "choices": [
-        "John Adams",
         "Gerald Ford",
         "Jimmy Carter",
-        "Thomas Jefferson"
+        "Ronald Reagan",
+        "Richard Nixon"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "usp-062",
       "q": "Who was the 40th president of the United States?",
       "choices": [
-        "James A. Garfield",
-        "Chester A. Arthur",
+        "Gerald Ford",
         "Ronald Reagan",
-        "Ulysses S. Grant"
+        "Jimmy Carter",
+        "George H. W. Bush"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "usp-063",
       "q": "Who was the 41st president of the United States?",
       "choices": [
-        "Ronald Reagan",
         "George H. W. Bush",
-        "Warren G. Harding",
-        "Herbert Hoover"
+        "Ronald Reagan",
+        "Bill Clinton",
+        "George W. Bush"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "usp-064",
       "q": "Who was the 42nd president of the United States?",
       "choices": [
+        "George H. W. Bush",
+        "George W. Bush",
         "Bill Clinton",
-        "John Adams",
-        "Harry S. Truman",
-        "George H. W. Bush"
+        "Ronald Reagan"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "usp-065",
       "q": "Who was the 43rd president of the United States?",
       "choices": [
-        "Grover Cleveland",
-        "Ulysses S. Grant",
+        "George H. W. Bush",
         "George W. Bush",
-        "Zachary Taylor"
+        "Bill Clinton",
+        "Ronald Reagan"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "usp-066",
       "q": "Who was the 44th president of the United States?",
       "choices": [
-        "Benjamin Harrison",
-        "George H. W. Bush",
-        "Grover Cleveland",
-        "Barack Obama"
+        "George W. Bush",
+        "Barack Obama",
+        "Bill Clinton",
+        "Joe Biden"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "usp-067",
       "q": "Who was the 46th president of the United States?",
       "choices": [
-        "Theodore Roosevelt",
-        "Jimmy Carter",
         "Joe Biden",
-        "Thomas Jefferson"
+        "Donald Trump",
+        "Barack Obama",
+        "Bill Clinton"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "usp-068",
-      "q": "George Washington was the only U.S. president elected without what?",
+      "q": "What was George Washington the only U.S. president never to be affiliated with?",
       "choices": [
-        "The Republican Party",
-        "The Federalist Party",
-        "The Whig Party",
-        "He was elected without a political party"
+        "A political party",
+        "A church",
+        "A secret society",
+        "A state militia"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "usp-069",
       "q": "Which political party did John Adams belong to while president?",
       "choices": [
-        "Whig Party",
-        "Republican Party",
+        "Democratic-Republican Party",
         "Federalist Party",
+        "Whig Party",
         "Democratic Party"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "usp-070",
@@ -776,12 +776,12 @@
       "id": "usp-071",
       "q": "Which political party did James Madison belong to while president?",
       "choices": [
-        "Democratic-Republican Party",
         "Federalist Party",
+        "Democratic-Republican Party",
         "Whig Party",
         "Democratic Party"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "usp-072",
@@ -798,7 +798,7 @@
       "id": "usp-073",
       "q": "Which political party did John Quincy Adams join later in his career?",
       "choices": [
-        "Republican Party",
+        "Democratic-Republican Party",
         "Federalist Party",
         "Democratic Party",
         "Whig Party"

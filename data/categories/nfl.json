@@ -4,278 +4,278 @@
   "questions": [
     {
       "id": "nfl-001",
-      "q": "How many players are on the field for one NFL team?",
+      "q": "Which quarterback threw the pass known as \"The Catch\" to Dwight Clark in the 1981 NFC Championship Game?",
       "choices": [
-        "11",
-        "10",
-        "12",
-        "9"
+        "Joe Montana",
+        "Steve Young",
+        "John Elway",
+        "Dan Fouts"
       ],
       "correct": 0
     },
     {
       "id": "nfl-002",
-      "q": "How long is an NFL field from end zone to end zone?",
+      "q": "Which NFL franchise began play as the Dallas Texans before relocating in 1963?",
       "choices": [
-        "120 yards",
-        "100 yards",
-        "80 yards",
-        "50 yards"
+        "Houston Oilers",
+        "Kansas City Chiefs",
+        "Dallas Cowboys",
+        "Denver Broncos"
       ],
       "correct": 1
     },
     {
       "id": "nfl-003",
-      "q": "How many points is a touchdown worth?",
+      "q": "Which team won Super Bowl III in January 1969, upsetting the heavily favored Baltimore Colts?",
       "choices": [
-        "7",
-        "3",
-        "6",
-        "2"
+        "Kansas City Chiefs",
+        "Oakland Raiders",
+        "New York Jets",
+        "Minnesota Vikings"
       ],
       "correct": 2
     },
     {
       "id": "nfl-004",
-      "q": "What is the Super Bowl trophy called?",
+      "q": "Which New York Giants linebacker was named the NFL's Most Valuable Player for the 1986 season?",
       "choices": [
-        "Stanley Cup",
-        "Larry O'Brien Trophy",
-        "World Series Trophy",
-        "Vince Lombardi Trophy"
+        "Mike Singletary",
+        "Reggie White",
+        "Lawrence Taylor",
+        "Derrick Thomas"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "nfl-005",
-      "q": "How many quarters are in an NFL game?",
+      "q": "Which quarterback won six Super Bowls with the New England Patriots?",
       "choices": [
-        "4",
-        "2",
-        "3",
-        "5"
+        "Tom Brady",
+        "Peyton Manning",
+        "Ben Roethlisberger",
+        "Drew Brees"
       ],
       "correct": 0
     },
     {
       "id": "nfl-006",
-      "q": "What is a safety worth?",
+      "q": "Which team did wide receiver Jerry Rice play for during the bulk of his NFL career?",
       "choices": [
-        "1",
-        "2",
-        "3",
-        "6"
+        "Oakland Raiders",
+        "Dallas Cowboys",
+        "Denver Broncos",
+        "San Francisco 49ers"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "nfl-007",
-      "q": "How long is a typical short field goal attempt?",
+      "q": "Which team won the first two Super Bowls, in the 1966 and 1967 seasons?",
       "choices": [
-        "Always 100 yards",
-        "Always 50 yards",
-        "Often 20 to 40 yards",
-        "Always 5 yards"
+        "Dallas Cowboys",
+        "Green Bay Packers",
+        "Oakland Raiders",
+        "Kansas City Chiefs"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "nfl-008",
-      "q": "What does QB stand for?",
+      "q": "Which franchise moved from St. Louis back to Los Angeles in 2016?",
       "choices": [
-        "Quick back",
-        "Quality back",
-        "Quiet back",
-        "Quarterback"
+        "Los Angeles Chargers",
+        "Las Vegas Raiders",
+        "Los Angeles Rams",
+        "Arizona Cardinals"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "nfl-009",
-      "q": "What is the scoring area at each end of a football field called?",
+      "q": "Which NFL team's home stadium features the bleacher section known as the \"Dawg Pound\"?",
       "choices": [
-        "End zone",
-        "Red zone",
-        "Huddle",
-        "Pocket"
+        "Pittsburgh Steelers",
+        "Cleveland Browns",
+        "Cincinnati Bengals",
+        "Buffalo Bills"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "nfl-010",
-      "q": "What is the red zone?",
+      "q": "Which team's high-powered offense of 1999 to 2001 was nicknamed \"The Greatest Show on Turf\"?",
       "choices": [
-        "The end zone only",
-        "The area inside the opponent's 20-yard line",
-        "The bench",
-        "The tunnel"
+        "St. Louis Rams",
+        "Indianapolis Colts",
+        "Minnesota Vikings",
+        "San Francisco 49ers"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "nfl-011",
-      "q": "How many points is a field goal?",
+      "q": "Which Los Angeles Rams running back set an NFL single-season record of 2,105 rushing yards in 1984?",
       "choices": [
-        "1",
-        "2",
-        "3",
-        "6"
+        "Walter Payton",
+        "Eric Dickerson",
+        "Tony Dorsett",
+        "O.J. Simpson"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "nfl-012",
-      "q": "What is a fumble?",
+      "q": "Which team appeared in, and lost, four consecutive Super Bowls from 1991 to 1994?",
       "choices": [
-        "A pass",
-        "A kick",
-        "A tackle",
-        "Dropping a live ball after having possession"
+        "Minnesota Vikings",
+        "Denver Broncos",
+        "Buffalo Bills",
+        "Cincinnati Bengals"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "nfl-013",
-      "q": "What is an interception?",
+      "q": "Which NFL team's fans are famous for being called the \"12th Man\"?",
       "choices": [
-        "The defense catches a pass meant for the offense",
-        "A touchdown",
-        "A punt",
-        "A kickoff"
+        "Green Bay Packers",
+        "Kansas City Chiefs",
+        "Buffalo Bills",
+        "Seattle Seahawks"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "nfl-014",
-      "q": "How many coach's challenges does a team typically get in an NFL game?",
+      "q": "Which running back retired as the NFL's all-time leader in career rushing yards, with 18,355?",
       "choices": [
-        "Unlimited",
-        "A limited number of coach's challenges",
-        "Zero",
-        "One per quarter, unlimited"
+        "Walter Payton",
+        "Barry Sanders",
+        "Emmitt Smith",
+        "Frank Gore"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "nfl-015",
-      "q": "What is a punt?",
+      "q": "Which franchise, led by quarterback Drew Brees, won Super Bowl XLIV after the 2009 season?",
       "choices": [
-        "A pass",
-        "A run",
-        "A kick on fourth down to give the ball to the other team",
-        "A timeout"
+        "New Orleans Saints",
+        "Indianapolis Colts",
+        "Minnesota Vikings",
+        "Chicago Bears"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "nfl-016",
-      "q": "What is the name of the biggest end-of-season NFL game?",
+      "q": "Which team drafted quarterback Patrick Mahomes in the first round of the 2017 NFL Draft?",
       "choices": [
-        "Pro Bowl",
-        "Hall of Fame Game",
-        "Kickoff Classic",
-        "Super Bowl"
+        "Chicago Bears",
+        "Kansas City Chiefs",
+        "Houston Texans",
+        "New England Patriots"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "nfl-017",
-      "q": "What is a sack?",
+      "q": "Which coach led the Chicago Bears to victory in Super Bowl XX after the 1985 season?",
       "choices": [
-        "Tackling the quarterback behind the line of scrimmage",
-        "A touchdown",
-        "A field goal",
-        "A fumble returned for a score"
+        "Bill Walsh",
+        "Joe Gibbs",
+        "Mike Ditka",
+        "Bill Parcells"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "nfl-018",
-      "q": "What is a blitz?",
+      "q": "Which team used a sixth-round pick, 199th overall, on Tom Brady in the 2000 NFL Draft?",
       "choices": [
-        "A punt",
-        "Extra defenders rushing the quarterback",
-        "A pass",
-        "Always a penalty"
+        "San Francisco 49ers",
+        "New York Jets",
+        "Dallas Cowboys",
+        "New England Patriots"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "nfl-019",
-      "q": "How many downs does the offense get to gain 10 yards?",
+      "q": "Which team's 1970s defensive line was nicknamed the \"Purple People Eaters\"?",
       "choices": [
-        "3",
-        "5",
-        "4",
-        "2"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "nfl-020",
-      "q": "What is a first down?",
-      "choices": [
-        "A touchdown",
-        "A field goal",
-        "A safety",
-        "Gaining 10 yards for a new set of downs"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "nfl-021",
-      "q": "What is a Hail Mary?",
-      "choices": [
-        "A long desperate pass",
-        "A short run",
-        "A punt",
-        "A kneel"
+        "Minnesota Vikings",
+        "Baltimore Ravens",
+        "Arizona Cardinals",
+        "Seattle Seahawks"
       ],
       "correct": 0
     },
     {
-      "id": "nfl-022",
-      "q": "What is a kneel-down?",
+      "id": "nfl-020",
+      "q": "Brett Favre won Super Bowl XXXI after the 1996 season with which team?",
       "choices": [
-        "A pass",
-        "The quarterback takes a knee to run out the clock",
-        "A kickoff",
-        "A sack"
+        "Minnesota Vikings",
+        "Atlanta Falcons",
+        "Green Bay Packers",
+        "New York Jets"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nfl-021",
+      "q": "Which stadium hosted the first Super Bowl in January 1967?",
+      "choices": [
+        "Rose Bowl in Pasadena",
+        "Los Angeles Memorial Coliseum",
+        "Orange Bowl in Miami",
+        "Tulane Stadium in New Orleans"
       ],
       "correct": 1
     },
     {
-      "id": "nfl-023",
-      "q": "What is a timeout used for?",
+      "id": "nfl-022",
+      "q": "Which team went 16-0 in the 2007 NFL regular season?",
       "choices": [
-        "To score 3 points",
-        "To gain 10 yards",
-        "To stop the clock and talk strategy",
-        "To change quarters"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "nfl-024",
-      "q": "What are the NFC and AFC in the NFL?",
-      "choices": [
-        "Two teams",
-        "Two cities",
-        "Two footballs",
-        "Two conferences whose champions meet in the Super Bowl"
+        "Indianapolis Colts",
+        "Green Bay Packers",
+        "New Orleans Saints",
+        "New England Patriots"
       ],
       "correct": 3
     },
     {
-      "id": "nfl-025",
-      "q": "What is a pick-six?",
+      "id": "nfl-023",
+      "q": "Which team completes the NFC North alongside the Packers, Bears, and Lions?",
       "choices": [
-        "An interception returned for a touchdown",
-        "A field goal",
-        "A punt return",
-        "A kickoff return"
+        "Minnesota Vikings",
+        "Tampa Bay Buccaneers",
+        "Arizona Cardinals",
+        "Dallas Cowboys"
       ],
       "correct": 0
+    },
+    {
+      "id": "nfl-024",
+      "q": "Which Chicago Bears running back was nicknamed \"Sweetness\"?",
+      "choices": [
+        "Barry Sanders",
+        "Emmitt Smith",
+        "Walter Payton",
+        "Gale Sayers"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nfl-025",
+      "q": "Which Pittsburgh Steelers running back, nicknamed \"The Bus\", won Super Bowl XL in his hometown of Detroit?",
+      "choices": [
+        "Franco Harris",
+        "Jerome Bettis",
+        "Willie Parker",
+        "Rashard Mendenhall"
+      ],
+      "correct": 1
     }
   ]
 }

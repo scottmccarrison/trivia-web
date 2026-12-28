@@ -4,40 +4,40 @@
   "questions": [
     {
       "id": "tbbt-001",
-      "q": "Who is the theoretical physicist / main genius?",
+      "q": "Which character is the theoretical physicist and self-proclaimed genius of the group?",
       "choices": [
-        "Sheldon Cooper",
         "Leonard Hofstadter",
         "Howard Wolowitz",
-        "Raj Koothrappali"
+        "Sheldon Cooper",
+        "Rajesh Koothrappali"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tbbt-002",
+      "q": "Who is Sheldon's longtime roommate in apartment 4A?",
+      "choices": [
+        "Howard Wolowitz",
+        "Leonard Hofstadter",
+        "Rajesh Koothrappali",
+        "Stuart Bloom"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tbbt-003",
+      "q": "Which neighbor across the hall is an aspiring actress?",
+      "choices": [
+        "Penny",
+        "Bernadette",
+        "Amy",
+        "Leslie"
       ],
       "correct": 0
     },
     {
-      "id": "tbbt-002",
-      "q": "Who is Sheldon's roommate and neighbor friend?",
-      "choices": [
-        "Raj",
-        "Leonard Hofstadter",
-        "Howard Wolowitz",
-        "Barry Kripke"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "tbbt-003",
-      "q": "Who is the waitress / actress neighbor?",
-      "choices": [
-        "Beverly",
-        "Bernadette",
-        "Penny",
-        "Amy"
-      ],
-      "correct": 2
-    },
-    {
       "id": "tbbt-004",
-      "q": "What university do the scientists work at?",
+      "q": "Which university employs the guys as scientists?",
       "choices": [
         "MIT",
         "Harvard",
@@ -48,234 +48,234 @@
     },
     {
       "id": "tbbt-005",
-      "q": "Who is the engineer / friend who goes to space?",
+      "q": "Which character flies to the International Space Station aboard a Russian Soyuz rocket?",
       "choices": [
+        "Leonard Hofstadter",
         "Howard Wolowitz",
-        "Sheldon",
-        "Leonard",
-        "Raj"
+        "Rajesh Koothrappali",
+        "Sheldon Cooper"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "tbbt-006",
-      "q": "Who is the astrophysicist friend from India?",
+      "q": "Which of the four friends is an astrophysicist from India?",
       "choices": [
-        "Barry",
-        "Rajesh Koothrappali",
+        "Sheldon Cooper",
         "Howard Wolowitz",
-        "Sheldon Cooper"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "tbbt-007",
-      "q": "Who becomes Sheldon's girlfriend / neurobiologist?",
-      "choices": [
-        "Leslie",
-        "Penny",
-        "Amy Farrah Fowler",
-        "Bernadette"
+        "Rajesh Koothrappali",
+        "Leonard Hofstadter"
       ],
       "correct": 2
     },
     {
-      "id": "tbbt-008",
-      "q": "Who is Howard's wife / microbiologist?",
+      "id": "tbbt-007",
+      "q": "Which neurobiologist becomes Sheldon's girlfriend and later his wife?",
       "choices": [
-        "Penny",
-        "Amy",
-        "Beverly",
+        "Amy Farrah Fowler",
+        "Leslie Winkle",
+        "Bernadette Rostenkowski",
+        "Penny Hofstadter"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tbbt-008",
+      "q": "Who does Howard marry in the fifth-season finale, just before leaving for space?",
+      "choices": [
+        "Penny Hofstadter",
+        "Amy Farrah Fowler",
+        "Leslie Winkle",
         "Bernadette Rostenkowski"
       ],
       "correct": 3
     },
     {
       "id": "tbbt-009",
-      "q": "What do the guys love besides science?",
+      "q": "Which band performs the show's opening theme song?",
       "choices": [
-        "Comic books and geek culture",
-        "Hunting",
-        "Farming",
-        "Sailing"
+        "They Might Be Giants",
+        "The B-52's",
+        "Sugar Ray",
+        "Barenaked Ladies"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "tbbt-010",
-      "q": "What is Sheldon's famous seat in the apartment?",
+      "q": "Which seat in apartment 4A does Sheldon claim as his own?",
       "choices": [
-        "The stairs",
-        "His desk",
-        "A specific spot on the couch",
-        "His special spot on the couch"
+        "The armchair by the window",
+        "The desk by the kitchen",
+        "The stool at the counter",
+        "The left end of the couch"
       ],
       "correct": 3
     },
     {
       "id": "tbbt-011",
-      "q": "What is Sheldon's famous catchphrase about knocking?",
+      "q": "How does Sheldon knock on Penny's door?",
       "choices": [
-        "Pivot!",
-        "Bazinga only",
-        "Knock knock knock [name] three times",
-        "Hello, Newman"
+        "Knock knock knock, 'Penny' — three times over",
+        "Knock knock, 'Penny' — three times over",
+        "Four knocks in a fixed rhythm, no words",
+        "Knock knock knock, 'Bazinga' — three times over"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "tbbt-012",
-      "q": "What word does Sheldon often yell?",
+      "q": "What is Sheldon's signature catchphrase?",
       "choices": [
-        "Cowabunga",
-        "How you doin'",
-        "Ew, David",
-        "Bazinga!"
+        "Cowabunga!",
+        "Bazinga!",
+        "How you doin'!",
+        "D'oh!"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "tbbt-013",
-      "q": "What games do the guys often play?",
+      "q": "What five-hand game does Sheldon propose to replace rock-paper-scissors?",
       "choices": [
-        "Halo and video games",
-        "Board games only",
-        "Chess only",
-        "Card games only"
+        "Rock, paper, scissors, lizard, Spock",
+        "Rock, paper, scissors, fire, water",
+        "Rock, paper, scissors, lizard, Kirk",
+        "Rock, paper, scissors, Spock, Kirk"
       ],
       "correct": 0
     },
     {
       "id": "tbbt-014",
-      "q": "What is Penny's job early in the series?",
+      "q": "At which restaurant does Penny wait tables in the early seasons?",
       "choices": [
-        "Pilot",
-        "Lawyer",
-        "Doctor",
-        "Waitress at the Cheesecake Factory"
+        "The Cheesecake Factory",
+        "California Pizza Kitchen",
+        "The Olive Garden",
+        "The Coffee Bean & Tea Leaf"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "tbbt-015",
-      "q": "Who is Sheldon's mom?",
+      "q": "What is the name of Sheldon's devoutly religious mother?",
       "choices": [
-        "Mrs. Wolowitz",
-        "Aunt May",
         "Mary Cooper",
-        "Beverly"
+        "Beverly Hofstadter",
+        "Debbie Wolowitz",
+        "Mrs. Koothrappali"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "tbbt-016",
-      "q": "What does Sheldon struggle with socially?",
+      "q": "What is the formal name of the document Sheldon and Leonard sign as roommates?",
       "choices": [
-        "Running",
-        "Cooking",
-        "Driving",
-        "Understanding social cues and sarcasm"
+        "The Friendship Contract",
+        "The Roommate Agreement",
+        "The Apartment Protocol",
+        "The Flatmates' Covenant"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "tbbt-017",
-      "q": "What is Bernadette's voice known for?",
+      "q": "What is Bernadette's most distinctive trait when she speaks?",
       "choices": [
-        "A surprisingly fierce / high voice",
-        "Silent",
-        "Yelling only",
-        "Whispering only"
+        "A thick Southern accent",
+        "A pronounced stammer",
+        "A very high-pitched voice",
+        "A habit of whispering"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "tbbt-018",
-      "q": "What does Raj sometimes do early on?",
+      "q": "What affliction does Raj have in the early seasons of the show?",
       "choices": [
-        "Stop eating",
-        "Struggle to talk to women without alcohol (later grows)",
-        "Quit science",
-        "Leave the show"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "tbbt-019",
-      "q": "What is the apartment number often?",
-      "choices": [
-        "99",
-        "12",
-        "Apartment 4A / 4B hallway",
-        "1A"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "tbbt-020",
-      "q": "What is Penny's job at the Cheesecake Factory?",
-      "choices": [
-        "Host",
-        "Waitress",
-        "Manager",
-        "Chef"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "tbbt-021",
-      "q": "Who is the aerospace engineer in the friend group?",
-      "choices": [
-        "Howard Wolowitz",
-        "Leonard Hofstadter",
-        "Raj Koothrappali",
-        "Sheldon Cooper"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "tbbt-022",
-      "q": "What is Raj's field?",
-      "choices": [
-        "Geology",
-        "Astrophysics",
-        "Engineering",
-        "Experimental physics"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "tbbt-023",
-      "q": "What is Sheldon's field?",
-      "choices": [
-        "Geology",
-        "Biology",
-        "Theoretical physics",
-        "Engineering"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "tbbt-024",
-      "q": "What is Howard Wolowitz's job?",
-      "choices": [
-        "Experimental physicist",
-        "Aerospace engineer",
-        "Theoretical physicist",
-        "Astrophysicist"
+        "He can't speak English in front of his parents",
+        "He can't sleep unless a light is left on",
+        "He can't travel by plane without sedation",
+        "He can't talk to women unless he has been drinking"
       ],
       "correct": 3
     },
     {
-      "id": "tbbt-025",
-      "q": "What is Bernadette's field?",
+      "id": "tbbt-019",
+      "q": "Which two apartments are directly across the hall from each other?",
       "choices": [
-        "Microbiology",
-        "Physics",
-        "Engineering",
-        "Law"
+        "4A and 4B",
+        "3A and 3B",
+        "2A and 2B",
+        "5A and 5B"
       ],
       "correct": 0
+    },
+    {
+      "id": "tbbt-020",
+      "q": "What job does Penny move into later in the series?",
+      "choices": [
+        "High school science teacher",
+        "Restaurant general manager",
+        "Television news anchor",
+        "Pharmaceutical sales representative"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tbbt-021",
+      "q": "Which comedy legend played Sheldon's childhood hero, Professor Proton?",
+      "choices": [
+        "Bill Nye",
+        "Bob Newhart",
+        "LeVar Burton",
+        "Carl Reiner"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tbbt-022",
+      "q": "What is the name of Raj's pampered Yorkshire terrier?",
+      "choices": [
+        "Nutmeg",
+        "Paprika",
+        "Saffron",
+        "Cinnamon"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tbbt-023",
+      "q": "Which number does Sheldon declare to be 'the best number'?",
+      "choices": [
+        "42",
+        "73",
+        "37",
+        "101"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tbbt-024",
+      "q": "What is Leonard Hofstadter's area of physics?",
+      "choices": [
+        "Experimental physics",
+        "Theoretical physics",
+        "Astrophysics",
+        "Geophysics"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tbbt-025",
+      "q": "What is the name of the theory that wins Sheldon and Amy the Nobel Prize?",
+      "choices": [
+        "Supersymmetry",
+        "String field theory",
+        "Super asymmetry",
+        "Quantum loop gravity"
+      ],
+      "correct": 2
     }
   ]
 }

@@ -6,27 +6,27 @@
       "id": "cel-001",
       "q": "Who played Jack in the 1997 film \"Titanic\"?",
       "choices": [
+        "Leonardo DiCaprio",
         "Brad Pitt",
         "Tom Hanks",
-        "Johnny Depp",
-        "Leonardo DiCaprio"
+        "Johnny Depp"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "cel-002",
-      "q": "Who wrote and starred in the \"Hamilton\" musical?",
+      "q": "Who wrote and also starred in the musical \"Hamilton\"?",
       "choices": [
         "Andrew Lloyd Webber",
         "Lin-Manuel Miranda",
         "Stephen Sondheim",
-        "Lin-Manuel Marquez"
+        "Jonathan Larson"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "cel-003",
-      "q": "Which comedian hosted \"The Tonight Show\" for decades?",
+      "q": "Which comedian hosted \"The Tonight Show\" from 1962 to 1992?",
       "choices": [
         "Jay Leno",
         "David Letterman",
@@ -37,7 +37,7 @@
     },
     {
       "id": "cel-004",
-      "q": "Who is the British naturalist famous for \"Planet Earth\"?",
+      "q": "Who is the British naturalist famous for presenting \"Planet Earth\"?",
       "choices": [
         "Jacques Cousteau",
         "Jane Goodall",
@@ -48,25 +48,25 @@
     },
     {
       "id": "cel-005",
-      "q": "Virgin Trains, Virgin Atlantic and Virgin Racing, are all companies owned by which famous entrepreneur?",
+      "q": "Which entrepreneur owns the companies Virgin Atlantic and Virgin Trains?",
       "choices": [
-        "Richard Branson",
         "Alan Sugar",
+        "Richard Branson",
         "Donald Trump",
         "Bill Gates"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "cel-006",
       "q": "Which actress starred as Katniss in \"The Hunger Games\"?",
       "choices": [
+        "Jennifer Lawrence",
         "Emma Stone",
         "Emma Watson",
-        "Jennifer Lawrence",
         "Scarlett Johansson"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "cel-007",
@@ -81,29 +81,29 @@
     },
     {
       "id": "cel-008",
-      "q": "What is the name of the first \"Star Wars\" film by release order?",
+      "q": "Which actress played Princess Leia in the original \"Star Wars\" trilogy?",
       "choices": [
-        "The Phantom Menace",
-        "A New Hope",
-        "The Force Awakens",
-        "Revenge of the Sith"
+        "Natalie Portman",
+        "Daisy Ridley",
+        "Sigourney Weaver",
+        "Carrie Fisher"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "cel-009",
       "q": "Which director made \"Jurassic Park\" and \"Schindler's List\"?",
       "choices": [
+        "Steven Spielberg",
         "Christopher Nolan",
         "James Cameron",
-        "Martin Scorsese",
-        "Steven Spielberg"
+        "Martin Scorsese"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "cel-010",
-      "q": "Actress Susan Sarandon caught pneumonia during filming of which movie?",
+      "q": "Actress Susan Sarandon caught pneumonia during the filming of which movie?",
       "choices": [
         "Thelma and Louise",
         "The Rocky Horror Picture Show",
@@ -114,45 +114,45 @@
     },
     {
       "id": "cel-011",
-      "q": "Which movie did NOT feature the late actor John Candy?",
+      "q": "Which comedian and actor starred in \"Planes, Trains and Automobiles\" and \"Uncle Buck\"?",
       "choices": [
-        "Ghostbusters",
-        "Little Shop Of Horrors",
-        "Home Alone",
-        "Planes Trains and Automobiles"
+        "John Belushi",
+        "Dan Aykroyd",
+        "Chevy Chase",
+        "John Candy"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "cel-012",
-      "q": "What is the name of the fictional retro-mod band starring Austin Powers as the lead vocalist?",
+      "q": "Which comedian created and starred as Austin Powers in the film series?",
       "choices": [
-        "Ming Tea",
-        "Cough Fi",
-        "Spear Mint",
-        "Mister E"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "cel-013",
-      "q": "Which movie sequel had improved box office results compared to its original film?",
-      "choices": [
-        "Sin City: A Dame to Kill For",
-        "Speed 2: Cruise Control",
-        "Toy Story 2",
-        "Son of the Mask"
+        "Dana Carvey",
+        "Will Ferrell",
+        "Mike Myers",
+        "Jim Carrey"
       ],
       "correct": 2
     },
     {
+      "id": "cel-013",
+      "q": "Which singer released the best-selling album \"Thriller\" in 1982?",
+      "choices": [
+        "Prince",
+        "Michael Jackson",
+        "Lionel Richie",
+        "Stevie Wonder"
+      ],
+      "correct": 1
+    },
+    {
       "id": "cel-014",
-      "q": "Who Voices the Devil on Devil's Flight in Final Destination 3?",
+      "q": "Which actor played the title role in the 1992 horror film \"Candyman\"?",
       "choices": [
         "Tony Todd",
-        "Wendy Christensen",
-        "Ian McKinley",
-        "Kevin Fischer"
+        "Robert Englund",
+        "Kane Hodder",
+        "Doug Bradley"
       ],
       "correct": 0
     },
@@ -161,33 +161,33 @@
       "q": "What Queen song plays during the final fight scene of the film \"Hardcore Henry\"?",
       "choices": [
         "Brighton Rock",
-        "Another Bites the Dust",
-        "We Will Rock You",
-        "Don't Stop Me Now"
+        "Another One Bites the Dust",
+        "Don't Stop Me Now",
+        "We Will Rock You"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "cel-016",
       "q": "What was Humphrey Bogart's middle name?",
       "choices": [
         "DeWinter",
-        "DeForest",
-        "Steven",
-        "Bryce"
+        "Belmont",
+        "Bryce",
+        "DeForest"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "cel-017",
       "q": "Who directed the movie \"Alien\"?",
       "choices": [
+        "Ridley Scott",
         "Christopher Nolan",
         "Michael Bay",
-        "Ridley Scott",
         "James Cameron"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "cel-018",
@@ -202,25 +202,25 @@
     },
     {
       "id": "cel-019",
-      "q": "Who plays \"Bruce Wayne\" in the 2008 movie \"The Dark Knight\"?",
+      "q": "Who played \"Bruce Wayne\" in the 2008 movie \"The Dark Knight\"?",
       "choices": [
-        "Christian Bale",
         "Michael Caine",
         "Ron Dean",
-        "Heath Ledger"
+        "Heath Ledger",
+        "Christian Bale"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "cel-020",
       "q": "Which Batman villain is Mark Hamill known for having voiced?",
       "choices": [
-        "The Joker",
         "Two-Face",
         "Bane",
+        "The Joker",
         "Hush"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "cel-021",
@@ -246,80 +246,80 @@
     },
     {
       "id": "cel-023",
-      "q": "For the film \"Raiders of The Lost Ark\", what was Harrison Ford sick with during the filming of the Cairo chase?",
+      "q": "For the film \"Raiders of the Lost Ark\", what was Harrison Ford sick with during filming in Tunisia?",
       "choices": [
         "Anemia",
-        "Dysentery",
         "Constipation",
+        "Dysentery",
         "Acid Reflux"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "cel-024",
-      "q": "Which iconic character is featured in movies such as \"The Enforcer\", \"Sudden Impact\", and \"The Dead Pool\"?",
+      "q": "Which actor played Inspector Harry Callahan in \"Dirty Harry\" and its sequels?",
       "choices": [
-        "Indiana Jones",
-        "Dirty Harry",
-        "James Bond",
-        "Harry Potter"
+        "Charles Bronson",
+        "Steve McQueen",
+        "Lee Marvin",
+        "Clint Eastwood"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "cel-025",
       "q": "Which boxer was famous for striking the gong in the introduction to J. Arthur Rank films?",
       "choices": [
-        "Freddie Mills",
         "Bombardier Billy Wells",
+        "Freddie Mills",
         "Terry Spinks",
         "Don Cockell"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "cel-026",
-      "q": "In the 2014 film \"Birdman\", what is the primary instrument in the score?",
-      "choices": [
-        "Saxophone",
-        "Violin",
-        "Drums",
-        "Actual Live Birds Singing"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "cel-027",
-      "q": "What was Dorothy's surname in 'The Wizard Of Oz'?",
-      "choices": [
-        "Perkins",
-        "Gale",
-        "Day",
-        "Parker"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "cel-028",
-      "q": "Which director directed the movie \"Pan's Labyrinth\"?",
-      "choices": [
-        "Guillermo Del Toro",
-        "Alfonso Cuarn",
-        "Alejandro Gonzlez Irritu",
-        "Alejandro Jodorowsky"
       ],
       "correct": 0
     },
     {
-      "id": "cel-029",
-      "q": "What is the name of the character Nicolas Cage plays in the movie \"National Treasure?\"",
+      "id": "cel-026",
+      "q": "Which actor played the former superhero star in the 2014 film \"Birdman\"?",
       "choices": [
-        "Thomas Jefferson Walker",
-        "George Washington Swanson",
-        "Benjamin Franklin Gates",
-        "John Quincy Beckett"
+        "Kevin Spacey",
+        "Michael Keaton",
+        "Edward Norton",
+        "Tim Robbins"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cel-027",
+      "q": "Which actress played Dorothy in the 1939 film \"The Wizard of Oz\"?",
+      "choices": [
+        "Shirley Temple",
+        "Debbie Reynolds",
+        "Margaret Hamilton",
+        "Judy Garland"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cel-028",
+      "q": "Who directed the film \"Pan's Labyrinth\"?",
+      "choices": [
+        "Alfonso Cuarón",
+        "Alejandro González Iñárritu",
+        "Guillermo del Toro",
+        "Alejandro Jodorowsky"
       ],
       "correct": 2
+    },
+    {
+      "id": "cel-029",
+      "q": "What is the name of Nicolas Cage's character in the film \"National Treasure\"?",
+      "choices": [
+        "Thomas Jefferson Walker",
+        "Benjamin Franklin Gates",
+        "George Washington Swanson",
+        "John Quincy Beckett"
+      ],
+      "correct": 1
     }
   ]
 }

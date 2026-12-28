@@ -11,7 +11,7 @@
         "Tom and Jerry",
         "LazyTown"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "tvs-002",
@@ -22,7 +22,7 @@
         "Milwaukee Brewers",
         "Boston Red Sox"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "tvs-003",
@@ -33,7 +33,7 @@
         "The Notebook",
         "A Song of Ice and Fire"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "tvs-004",
@@ -48,7 +48,7 @@
     },
     {
       "id": "tvs-005",
-      "q": "What's Dr. Doofenshmirtz first name?",
+      "q": "What is Dr. Doofenshmirtz's first name?",
       "choices": [
         "Hans",
         "Hank",
@@ -66,7 +66,7 @@
         "Eugene D. Krabs",
         "Eugene H. Krabs"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "tvs-007",
@@ -81,7 +81,7 @@
     },
     {
       "id": "tvs-008",
-      "q": "In Supernatural, what's is Sam's brothers name?",
+      "q": "In 'Supernatural', what is Sam's brother's name?",
       "choices": [
         "Dean",
         "Dave",
@@ -139,15 +139,15 @@
       "q": "What country is Cory in the House set in?",
       "choices": [
         "Canada",
-        "Venezuala",
-        "The United States of America",
+        "Venezuela",
+        "United States",
         "England"
       ],
       "correct": 2
     },
     {
       "id": "tvs-014",
-      "q": "Which of these Disney shows is classified as an anime?",
+      "q": "Which of these Disney TV shows is a Japanese anime series?",
       "choices": [
         "Cory in the House",
         "The Emperor's New School",
@@ -158,12 +158,12 @@
     },
     {
       "id": "tvs-015",
-      "q": "In season one of the US Kitchen Nightmares, Gordan Ramsay tried to save 10 different restaurants. How many ended up closing afterwards?",
+      "q": "In what year did the US version of Gordon Ramsay's 'Kitchen Nightmares' first air?",
       "choices": [
-        "6",
-        "3",
-        "9",
-        "0"
+        "2005",
+        "2006",
+        "2007",
+        "2009"
       ],
       "correct": 2
     },
@@ -193,9 +193,9 @@
       "id": "tvs-018",
       "q": "In \"Star Trek\", what sauce is commonly used by Klingons on bregit lung?",
       "choices": [
-        "Gazorpazorp pudding",
-        "Sweet chili sauce",
         "Grapork sauce",
+        "Racht sauce",
+        "Bregit gravy",
         "Grapok sauce"
       ],
       "correct": 3
@@ -246,7 +246,7 @@
     },
     {
       "id": "tvs-023",
-      "q": "Which of these voices wasn't a choice for the House AI in \"The Simpsons Treehouse of Horror\" short, House of Whacks?",
+      "q": "Which of these celebrities was NOT one of the Ultrahouse's voice options in 'The Simpsons' 'House of Whacks' segment?",
       "choices": [
         "Matthew Perry",
         "George Clooney",
@@ -268,7 +268,7 @@
     },
     {
       "id": "tvs-025",
-      "q": "Which of the following was not an actor/actress on the American television show \"Saturday Night Live\" in Season 42?",
+      "q": "Which of these performers was NOT a cast member on 'Saturday Night Live' during season 42?",
       "choices": [
         "Mikey Day",
         "Kate McKinnon",
@@ -279,12 +279,12 @@
     },
     {
       "id": "tvs-026",
-      "q": "In Naruto: Shippuden, which of the following elements is a \"Kekkei Tta?\"",
+      "q": "In 'Naruto: Shippuden', which of these is a kekkei tōta, a bloodline selection?",
       "choices": [
         "Particle Style",
-        "Any Doujutsu",
-        "Shadow Style",
-        "Ice Style"
+        "Ice Style",
+        "Wood Style",
+        "Lava Style"
       ],
       "correct": 0
     },
@@ -292,7 +292,7 @@
       "id": "tvs-027",
       "q": "In \"Star Trek\", what is the Ferengi's First Rule of Acquisition?",
       "choices": [
-        "Once you have their money, you never give it back.",
+        "Once you have their money, you never give it back",
         "Never place friendship above profit",
         "Greed is Eternal",
         "Never allow family to stand in the way of opportunity"
@@ -345,7 +345,7 @@
     },
     {
       "id": "tvs-032",
-      "q": "What episode of \"Mr. Bean\" saw him trying to prevent people from seeing him naked?",
+      "q": "Which 'Mr. Bean' episode sees him locked out of his hotel room naked?",
       "choices": [
         "Mr. Bean Goes to Town",
         "The Trouble with Mr. Bean",
@@ -356,14 +356,14 @@
     },
     {
       "id": "tvs-033",
-      "q": "On the show \"Rick and Morty\", in episode \"Total Rickall\", who was a parasite?",
+      "q": "In 'Rick and Morty', what is the name of Morty's math teacher?",
       "choices": [
-        "Beth Smith",
-        "Summer Smith",
-        "Mr. Poopy Butthole",
-        "Pencilvester"
+        "Mr. Goldenfold",
+        "Mr. Poopybutthole",
+        "Mr. Meeseeks",
+        "Mr. Jellybean"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "tvs-034",
@@ -424,10 +424,10 @@
       "id": "tvs-039",
       "q": "In \"Star Trek\", what is the Klingon death ritual?",
       "choices": [
-        "Kiss the jagged forehead before burial.",
-        "Shoot into space in a torpedo casing.",
-        "Look into sky and yell loudly in mourning.",
-        "Split the deceased's earnings between bloodkin."
+        "Kiss the jagged forehead before burial",
+        "Shoot into space in a torpedo casing",
+        "Look up at the sky and howl in mourning",
+        "Split the deceased's earnings between bloodkin"
       ],
       "correct": 2
     },
@@ -444,7 +444,7 @@
     },
     {
       "id": "tvs-041",
-      "q": "In the cartoon 'SpongeBob SquarePants', what did the acronym E.V.I.L stand for?",
+      "q": "In 'SpongeBob SquarePants', what does the acronym E.V.I.L. stand for?",
       "choices": [
         "Every Villain Is Lemonade",
         "Every Villain Is Limes",
@@ -455,29 +455,29 @@
     },
     {
       "id": "tvs-042",
-      "q": "What was the UK \"Who Wants to be a Millionaire?\" cheating scandal known as?",
+      "q": "What nickname did the press give 'Who Wants to Be a Millionaire?' contestant Charles Ingram after the coughing scandal?",
       "choices": [
-        "Ingram Cheater",
-        "Major Fraud",
-        "Coughing Major",
-        "Millionaire Crime"
+        "The Coughing Major",
+        "The Coughing Colonel",
+        "The Whispering Major",
+        "The Cheating Captain"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "tvs-043",
-      "q": "In the show, Doctor Who, what does T.A.R.D.I.S stand for?",
+      "q": "In 'Doctor Who', what does T.A.R.D.I.S. stand for?",
       "choices": [
-        "Time And Resting Dimensions In Space",
-        "Time And Relative Dimensions In Style",
-        "Time And Relative Dimensions In Space",
-        "Toilet Aid Rope Dog Is Soup"
+        "Time And Relative Dimension In Space",
+        "Time And Resting Dimension In Space",
+        "Time And Relative Dimension In Style",
+        "Travel And Relative Dimension In Space"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "tvs-044",
-      "q": "Which former Coronation Street actress was once a hostess on the British Game Show \"Double Your Money\"?",
+      "q": "Which former 'Coronation Street' actress was a hostess on the British game show 'Double Your Money'?",
       "choices": [
         "Amanda Barrie",
         "Sue Nicholls",
@@ -546,8 +546,8 @@
       "q": "What is the Klingon's afterlife called?",
       "choices": [
         "Valhalla",
-        "Karon'gahk",
-        "New Jersey",
+        "Gre'thor",
+        "Kronos' Realm",
         "Sto-vo-kor"
       ],
       "correct": 3
@@ -565,7 +565,7 @@
     },
     {
       "id": "tvs-052",
-      "q": "Which of these in the Star Trek series is NOT Klingon food?",
+      "q": "Which of these is NOT part of Klingon cuisine in 'Star Trek'?",
       "choices": [
         "Hors d'oeuvre",
         "Racht",
@@ -576,7 +576,7 @@
     },
     {
       "id": "tvs-053",
-      "q": "What was the date of original airing of the pilot episode of My Little Pony: Friendship is Magic?",
+      "q": "On what date did the pilot episode of 'My Little Pony: Friendship Is Magic' first air?",
       "choices": [
         "November 6th, 2010",
         "April 14th, 1984",
@@ -587,12 +587,12 @@
     },
     {
       "id": "tvs-054",
-      "q": "Which character does voice actress Tara Strong NOT voice?",
+      "q": "Which voice actress voices Twilight Sparkle in 'My Little Pony: Friendship Is Magic'?",
       "choices": [
-        "Bubbles (2016)",
-        "Twilight Sparkle",
-        "Timmy Turner",
-        "Harley Quinn"
+        "Tara Strong",
+        "Grey DeLisle",
+        "Cree Summer",
+        "Kari Wahlgren"
       ],
       "correct": 0
     },
@@ -609,7 +609,7 @@
     },
     {
       "id": "tvs-056",
-      "q": "In the episode of SpongeBob SquarePants, \"Survival of the Idiots\", Spongebob called Patrick which nickname?",
+      "q": "In the 'SpongeBob SquarePants' episode 'Survival of the Idiots', what nickname did SpongeBob call Patrick?",
       "choices": [
         "Starfish",
         "Larry",
@@ -620,7 +620,7 @@
     },
     {
       "id": "tvs-057",
-      "q": "How long was Ken Jennings' win streak on Jeopardy?",
+      "q": "How many games long was Ken Jennings' winning streak on 'Jeopardy!'?",
       "choices": [
         "88",
         "74",
@@ -631,7 +631,7 @@
     },
     {
       "id": "tvs-058",
-      "q": "On the NBC show Community what was Star Burns' real name?",
+      "q": "In the NBC show 'Community', what was Star-Burns' real name?",
       "choices": [
         "Alex",
         "Todd",
@@ -686,7 +686,7 @@
     },
     {
       "id": "tvs-063",
-      "q": "What was the name of the inflatable duck sacrified to the crowd at the end of Episode 34 of the 18th season of Big Brother?",
+      "q": "In 'Big Brother 18', what was the name of Paul Abrahamian's inflatable bird that Michelle Meyer threw into the studio audience?",
       "choices": [
         "Esteban",
         "Pablo",
@@ -697,7 +697,7 @@
     },
     {
       "id": "tvs-064",
-      "q": "This composer worked on the 2003 TV series Battlestar Galatica.",
+      "q": "Who composed the score for the 'Battlestar Galactica' TV series that ran from 2004 to 2009?",
       "choices": [
         "Bear McCreary",
         "Ramin Djawadi",
@@ -708,7 +708,7 @@
     },
     {
       "id": "tvs-065",
-      "q": "Which actor was not a major character in TV Show Freaks and Geeks?",
+      "q": "Which actor was NOT a major character in the TV show 'Freaks and Geeks'?",
       "choices": [
         "Jason Segel",
         "Seth Rogen",
@@ -730,11 +730,11 @@
     },
     {
       "id": "tvs-067",
-      "q": "Pat Cashman, the announcer for Super Smash Brothers: Brawl, also featured prominently in what famous TV show?",
+      "q": "Pat Cashman, the announcer for Super Smash Bros. Brawl, was a regular on which TV series?",
       "choices": [
+        "Mister Rogers' Neighborhood",
         "The Muppet Show",
         "Scooby-Doo",
-        "Seinfeld",
         "Bill Nye the Science Guy"
       ],
       "correct": 3
@@ -752,18 +752,18 @@
     },
     {
       "id": "tvs-069",
-      "q": "In the television show \"Lazy Town\", who is the actor of Robbie Rotten?",
+      "q": "Who played Robbie Rotten in the children's TV show 'LazyTown'?",
       "choices": [
+        "Magnús Scheving",
         "Adam Sandler",
-        "Magns Scheving",
-        "Stefn Stefnsson",
-        "Stephen Carl"
+        "Stefán Karl Stefánsson",
+        "Stephen Carlsson"
       ],
       "correct": 2
     },
     {
       "id": "tvs-070",
-      "q": "\"The A Team\" first aired in the USA and in the UK in what year?",
+      "q": "In what year did 'The A-Team' first premiere on US television?",
       "choices": [
         "1981",
         "1983",

@@ -70,7 +70,7 @@
     },
     {
       "id": "spo-007",
-      "q": "In golf, what is the name for completing a hole in one stroke under par?",
+      "q": "In golf, what is the term for finishing a hole one stroke under par?",
       "choices": [
         "Birdie",
         "Bogey",
@@ -103,11 +103,11 @@
     },
     {
       "id": "spo-010",
-      "q": "Which German Formula 1 driver won a record seven World Championships?",
+      "q": "Which German Formula 1 driver has won the most World Championships?",
       "choices": [
-        "Ayrton Senna",
-        "Fernando Alonso",
-        "Jim Clark",
+        "Sebastian Vettel",
+        "Nico Rosberg",
+        "Ralf Schumacher",
         "Michael Schumacher"
       ],
       "correct": 3
@@ -257,7 +257,7 @@
     },
     {
       "id": "spo-024",
-      "q": "Who did Drew Brees pass in all time NFL passing yards in 2018?",
+      "q": "Whose all-time NFL passing yards record did Drew Brees break in 2018?",
       "choices": [
         "Tom Brady",
         "Dan Marino",
@@ -312,14 +312,14 @@
     },
     {
       "id": "spo-029",
-      "q": "Which MLB franchise is the oldest, dating back to 1871?",
+      "q": "Which two cities did the Braves franchise call home before moving to Atlanta?",
       "choices": [
-        "Chicago Cubs",
-        "Atlanta Braves",
-        "Cincinnati Reds",
-        "St. Louis Cardinals"
+        "Boston and Milwaukee",
+        "Philadelphia and St. Louis",
+        "Brooklyn and Boston",
+        "Milwaukee and Montreal"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "spo-030",
@@ -334,7 +334,7 @@
     },
     {
       "id": "spo-031",
-      "q": "Which of the following pitchers was named National League Rookie of the Year for the 2013 season?",
+      "q": "Which pitcher won the National League Rookie of the Year award for the 2013 season?",
       "choices": [
         "Jacob deGrom",
         "Jose Fernandez",
@@ -411,14 +411,14 @@
     },
     {
       "id": "spo-038",
-      "q": "Which country hosted the 2016 Summer Olympic Games?",
+      "q": "Which country hosted the 2014 FIFA World Cup?",
       "choices": [
+        "Germany",
         "Brazil",
-        "China",
-        "Greece",
-        "Japan"
+        "South Africa",
+        "Russia"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "spo-039",
@@ -469,15 +469,15 @@
       "q": "Which Brazilian footballer is nicknamed O Rei, meaning The King?",
       "choices": [
         "Ronaldo",
-        "Maradona",
-        "Zidane",
+        "Romario",
+        "Zico",
         "Pele"
       ],
       "correct": 3
     },
     {
       "id": "spo-044",
-      "q": "In 2016, who won the Formula 1 World Constructor's Championship for the third time in a row?",
+      "q": "In 2016, who won the Formula 1 World Constructors' Championship for the third time in a row?",
       "choices": [
         "Scuderia Ferrari",
         "McLaren Honda",
@@ -534,7 +534,7 @@
       "id": "spo-049",
       "q": "Who won the 1998 Daytona 500?",
       "choices": [
-        "John Anderson",
+        "Dale Jarrett",
         "Jeff Gordon",
         "Michael Waltrip",
         "Dale Earnhardt"
@@ -554,7 +554,7 @@
     },
     {
       "id": "spo-051",
-      "q": "Which soccer team won the 2015 Copa America championship?",
+      "q": "Which country won the 2015 Copa America?",
       "choices": [
         "Argentina",
         "Chile",
@@ -598,14 +598,14 @@
     },
     {
       "id": "spo-055",
-      "q": "What is the exact length of the straight part of lane 1 on an Olympic running track?",
+      "q": "What is the length of the straight section of lane 1 on a standard Olympic running track?",
       "choices": [
-        "100 m",
         "84.39 m",
-        "100 yards",
-        "109.36 yards"
+        "92.29 m",
+        "100 m",
+        "115.61 m"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "spo-056",
@@ -634,9 +634,9 @@
       "q": "Why was the high left-field wall at Fenway Park originally built?",
       "choices": [
         "To make home runs harder to hit",
-        "To display advertisements",
-        "To provide extra seating",
-        "To keep people outside the park from watching for free"
+        "To display more advertisements",
+        "To add rows of extra seating",
+        "To block free views from the street"
       ],
       "correct": 3
     },
@@ -686,7 +686,7 @@
     },
     {
       "id": "spo-063",
-      "q": "Which of the following sports is not part of the triathlon?",
+      "q": "Which sport is not part of a triathlon?",
       "choices": [
         "Cycling",
         "Horse riding",
@@ -708,7 +708,7 @@
     },
     {
       "id": "spo-065",
-      "q": "What team did England beat in the semi-final stage to win in the 1966 World Cup final?",
+      "q": "Which team did England defeat in the semi-final of the 1966 World Cup?",
       "choices": [
         "Portugal",
         "West Germany",
@@ -734,7 +734,7 @@
       "choices": [
         "Barcelona FC",
         "Sunderland FC",
-        "Paris Saints-Germain",
+        "Paris Saint-Germain",
         "Manchester United"
       ],
       "correct": 1
@@ -763,7 +763,7 @@
     },
     {
       "id": "spo-070",
-      "q": "Which of these NHL teams have never moved since their inception?",
+      "q": "Which of these NHL teams has never relocated since its inception?",
       "choices": [
         "St. Louis Blues",
         "New Jersey Devils",
@@ -818,14 +818,14 @@
     },
     {
       "id": "spo-075",
-      "q": "In tennis, how many games are usually needed to win a set?",
+      "q": "In standard tennis scoring, what is the minimum number of games a player must win to take a set?",
       "choices": [
         "4",
-        "8",
-        "10",
-        "6 (win by two)"
+        "5",
+        "6",
+        "7"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "spo-076",

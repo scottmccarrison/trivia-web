@@ -37,25 +37,25 @@
     },
     {
       "id": "ucw-004",
-      "q": "What is the bloodiest event in United States history, in terms of casualties?",
+      "q": "Which Confederate general was mortally wounded by friendly fire after the Battle of Chancellorsville in 1863?",
       "choices": [
-        "Pearl Harbor",
-        "September 11th",
-        "Battle of Antietam",
-        "D-Day"
+        "Jeb Stuart",
+        "Stonewall Jackson",
+        "James Longstreet",
+        "A.P. Hill"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "ucw-005",
       "q": "What was the Confederate capital for most of the Civil War?",
       "choices": [
-        "Charleston",
         "Richmond",
+        "Charleston",
         "Atlanta",
         "Montgomery"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "ucw-006",
@@ -149,12 +149,12 @@
       "id": "ucw-014",
       "q": "What nickname was given to Abraham Lincoln?",
       "choices": [
-        "The Liberator",
-        "Honest Abe",
-        "The Rail Splitter only",
-        "Old Hickory"
+        "Old Hickory",
+        "The Little Giant",
+        "The Plumed Knight",
+        "Honest Abe"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "ucw-015",
@@ -180,47 +180,47 @@
     },
     {
       "id": "ucw-017",
-      "q": "What address did Lincoln deliver at Gettysburg in 1863?",
+      "q": "What address did Lincoln deliver at the dedication of the Soldiers' National Cemetery in Gettysburg in 1863?",
       "choices": [
         "House Divided speech",
-        "Second Inaugural",
-        "Emancipation Address",
-        "Gettysburg Address"
+        "First Inaugural Address",
+        "Gettysburg Address",
+        "Second Inaugural"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "ucw-018",
-      "q": "What were Northern supporters of the Union called?",
+      "q": "What were Northern Democrats who opposed the Civil War known as?",
       "choices": [
-        "Rebels",
-        "Yankees",
-        "Copperheads only",
-        "Doughboys"
+        "Copperheads",
+        "War Democrats",
+        "Unionists",
+        "Radical Republicans"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "ucw-019",
-      "q": "What was the Confederate national flag nickname after the 'Stars and Bars' was replaced?",
+      "q": "What nickname was given to the Confederacy's second national flag, adopted in 1863?",
       "choices": [
+        "Blood-Stained Banner",
         "Stainless Banner",
-        "Old Glory",
-        "Copperhead Flag",
-        "Green Mountain Flag"
+        "Bonnie Blue Flag",
+        "Lone Star Flag"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "ucw-020",
       "q": "Which battle, fought in July 1863 at the same time as Gettysburg, gave the Union control of the Mississippi?",
       "choices": [
-        "Antietam",
-        "Vicksburg",
         "Shiloh",
-        "Fredericksburg"
+        "Fredericksburg",
+        "Antietam",
+        "Vicksburg"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "ucw-021",
@@ -237,12 +237,12 @@
       "id": "ucw-022",
       "q": "What was the name of the Union military strategy to blockade Southern ports?",
       "choices": [
+        "Anaconda Plan",
         "Scott's Circle",
         "Peninsula Plan",
-        "Sherman's March",
-        "Anaconda Plan"
+        "Sherman's March"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "ucw-023",
@@ -250,7 +250,7 @@
       "choices": [
         "Johnny Rebs",
         "Billy Yanks",
-        "Blue Bellies only",
+        "Graybacks",
         "Copperheads"
       ],
       "correct": 1

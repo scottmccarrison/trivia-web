@@ -30,10 +30,10 @@
       "choices": [
         "Peter Quill",
         "Steve Rogers",
-        "Peter Parker",
-        "Matt Murdock"
+        "Matt Murdock",
+        "Peter Parker"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "sh-004",
@@ -41,54 +41,54 @@
       "choices": [
         "Vibranium",
         "Carbonadium",
-        "Uru",
-        "Adamantium"
+        "Adamantium",
+        "Uru"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "sh-005",
       "q": "What is the name of Batman's trusted butler?",
       "choices": [
-        "Alfred",
-        "Jarvis",
-        "Edwin",
-        "Pennyworth the Younger"
+        "Edwin Jarvis",
+        "Alfred Pennyworth",
+        "Jarvis Pennyworth",
+        "Lucius Fox"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "sh-006",
       "q": "Which superhero is often called the Fastest Man Alive?",
       "choices": [
-        "Quicksilver",
         "The Flash",
+        "Quicksilver",
         "Shazam",
         "Superman"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "sh-007",
       "q": "What is Wonder Woman's home island called in many comic and film versions?",
       "choices": [
         "Atlantis",
-        "Themyscira",
         "Kamar-Taj",
+        "Themyscira",
         "Genosha"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "sh-008",
       "q": "Which newspaper employs Peter Parker as a photographer?",
       "choices": [
         "Daily Planet",
-        "Daily Bugle",
         "Daily Star",
-        "Gotham Gazette"
+        "Gotham Gazette",
+        "Daily Bugle"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "sh-009",
@@ -118,69 +118,69 @@
       "choices": [
         "Metropolis",
         "Star City",
-        "Gotham City",
-        "Central City"
+        "Central City",
+        "Gotham City"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "sh-012",
-      "q": "What job does Clark Kent hold at a major city newspaper?",
+      "q": "What job does Clark Kent do at the Daily Planet?",
       "choices": [
         "Editor",
         "Columnist",
-        "Publisher",
-        "Reporter"
+        "Reporter",
+        "Publisher"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "sh-013",
       "q": "What source of power fuels a Green Lantern ring?",
       "choices": [
-        "Willpower",
         "Sunlight",
+        "Willpower",
         "Speed Force",
         "Magic"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "sh-014",
       "q": "Which two creators are most closely linked to the creation of Spider-Man?",
       "choices": [
-        "Jack Kirby and Joe Simon",
         "Stan Lee and Steve Ditko",
+        "Jack Kirby and Joe Simon",
         "Bob Kane and Bill Finger",
         "Jerry Siegel and Joe Shuster"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "sh-015",
       "q": "What is the name of Wonder Woman's famous golden lasso?",
       "choices": [
         "Lasso of Light",
+        "Lasso of Persuasion",
         "Lasso of Truth",
-        "Lasso of Power",
-        "Lasso of Hestia"
+        "Lasso of Athena"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "sh-016",
       "q": "Who is Superman's most famous love interest at the Daily Planet?",
       "choices": [
         "Diana Prince",
-        "Lois Lane",
         "Vicki Vale",
-        "Iris West"
+        "Iris West",
+        "Lois Lane"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "sh-017",
-      "q": "What is the name of Captain America's iconic shield metal in the Marvel Cinematic Universe?",
+      "q": "What metal is Captain America's iconic shield made of?",
       "choices": [
         "Vibranium",
         "Adamantium",
@@ -204,12 +204,12 @@
       "id": "sh-019",
       "q": "What is the name of the school that trains young mutants in Marvel Comics?",
       "choices": [
-        "Hogwarts",
-        "Xavier Institute",
-        "Avengers Compound",
-        "Baxter Building"
+        "Avengers Academy",
+        "Kamar-Taj",
+        "Baxter Building",
+        "Xavier Institute"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "sh-020",
@@ -217,43 +217,43 @@
       "choices": [
         "Scott Summers",
         "Logan",
-        "Erik Lehnsherr",
-        "Charles Xavier"
+        "Charles Xavier",
+        "Erik Lehnsherr"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "sh-021",
       "q": "What is the real name of the Incredible Hulk?",
       "choices": [
-        "Bruce Banner",
         "Tony Stark",
+        "Bruce Banner",
         "Henry Pym",
         "Reed Richards"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "sh-022",
       "q": "Which color of kryptonite is most famous for weakening Superman?",
       "choices": [
-        "Red",
         "Green",
+        "Red",
         "Blue",
         "Gold"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "sh-023",
       "q": "What undersea kingdom is Aquaman associated with?",
       "choices": [
         "Latveria",
-        "Atlantis",
         "Attilan",
+        "Atlantis",
         "Asgard"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "sh-024",
@@ -279,12 +279,12 @@
     },
     {
       "id": "sh-026",
-      "q": "Which Marvel character is a wall-crawling hero from New York with spider powers?",
+      "q": "Which of these Marvel heroes is known for swinging between New York skyscrapers?",
       "choices": [
         "Daredevil",
         "Spider-Man",
-        "Ant-Man",
-        "Falcon"
+        "Moon Knight",
+        "Luke Cage"
       ],
       "correct": 1
     },
@@ -294,10 +294,10 @@
       "choices": [
         "Avengers",
         "X-Men",
-        "Justice League",
-        "Teen Titans"
+        "Teen Titans",
+        "Justice League"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "sh-028",
@@ -305,32 +305,32 @@
       "choices": [
         "Lex Luthor",
         "General Zod",
-        "Brainiac",
-        "The Joker"
+        "The Joker",
+        "Brainiac"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "sh-029",
-      "q": "What alias does Barry Allen use as a speedster hero?",
+      "q": "What is the real name of the Reverse-Flash, archenemy of Barry Allen?",
       "choices": [
-        "The Flash",
-        "Green Lantern",
-        "Shazam",
-        "Nightwing"
+        "Leonard Snart",
+        "Eobard Thawne",
+        "Mick Rory",
+        "Gorilla Grodd"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "sh-030",
-      "q": "Which DC hero is an Amazon warrior princess with super strength and a lasso?",
+      "q": "Which DC superhero first appeared in 1941 in \"All Star Comics\" issue 8?",
       "choices": [
-        "Supergirl",
         "Wonder Woman",
+        "Supergirl",
         "Hawkgirl",
         "Black Canary"
       ],
-      "correct": 1
+      "correct": 0
     }
   ]
 }

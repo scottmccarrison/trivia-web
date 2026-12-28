@@ -4,278 +4,278 @@
   "questions": [
     {
       "id": "los-001",
-      "q": "Who wrote The Land of Stories?",
+      "q": "Who wrote The Land of Stories series?",
       "choices": [
         "Chris Colfer",
         "Jeff Kinney",
-        "Dr. Seuss",
-        "Mo Willems"
+        "Rick Riordan",
+        "Lemony Snicket"
       ],
       "correct": 0
     },
     {
       "id": "los-002",
-      "q": "Who are the twin siblings in the series?",
+      "q": "What are the first names of the twin heroes of the series?",
       "choices": [
-        "Katniss and Prim",
+        "Jack and Annie",
         "Dora and Diego",
         "Alex and Conner",
-        "Phineas and Ferb"
+        "Katniss and Prim"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "los-003",
-      "q": "What is special about the book they find?",
+      "q": "What is the surname of the twins Alex and Conner?",
       "choices": [
-        "It grows plants",
-        "It cooks food",
-        "It pulls them into fairy-tale world",
-        "It drives cars"
+        "Charming",
+        "Grimm",
+        "Spriggins",
+        "Bailey"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "los-004",
-      "q": "What kind of world do they enter?",
+      "q": "What gift do the twins receive from their grandmother at the start of the first book?",
       "choices": [
-        "Space",
-        "The ocean floor",
-        "A desert only",
-        "A fairy-tale story world"
+        "A magic mirror",
+        "A book of fairy tales",
+        "A pair of glass slippers",
+        "A map of the kingdoms"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "los-005",
-      "q": "What classic characters do they meet?",
+      "q": "What happens when the twins open the fairy-tale book?",
       "choices": [
-        "Fairy-tale kings/queens and heroes",
-        "Only robots",
-        "Only sharks",
-        "Only trains"
+        "It grants them three wishes",
+        "It teaches them magic spells",
+        "It carries them into the Land of Stories",
+        "It writes new stories by itself"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "los-006",
-      "q": "What do Alex and Conner learn?",
+      "q": "What is the title of the first Land of Stories book, published in 2012?",
       "choices": [
-        "To quit",
-        "To hide",
-        "To use their wits and heart",
-        "To cheat"
+        "The Enchantress Returns",
+        "A Grimm Warning",
+        "Beyond the Kingdoms",
+        "The Wishing Spell"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "los-007",
-      "q": "What genre is The Land of Stories?",
+      "q": "How many items must be gathered to work the Wishing Spell?",
       "choices": [
-        "Cooking",
-        "Sports",
-        "Fantasy adventure",
-        "Memoir"
+        "Eight",
+        "Three",
+        "Six",
+        "Twelve"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "los-008",
-      "q": "What do they find in fairy-tale land?",
+      "q": "Which fairy-tale character is a wanted fugitive in the Land of Stories?",
       "choices": [
-        "Aliens",
-        "Cars",
-        "Only fish",
-        "Characters from known tales"
+        "Goldilocks",
+        "Rapunzel",
+        "Sleeping Beauty",
+        "Cinderella"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "los-009",
-      "q": "What does Conner often do?",
+      "q": "What is the name of the talking frog who first helps the twins?",
       "choices": [
-        "Jokes and heart while learning",
-        "Quit",
-        "Sleep only",
-        "Cry only"
+        "Trollbella",
+        "Porridge",
+        "Froggy",
+        "Lester"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "los-010",
-      "q": "What does Alex often do?",
+      "q": "What is Froggy's real identity?",
       "choices": [
-        "Cheat",
-        "Run away",
-        "Smarts and bravery",
-        "Ignore"
+        "The king of the trolls",
+        "A cursed huntsman",
+        "The twins' grandfather",
+        "Prince Charlie Charming"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "los-011",
-      "q": "What is the enchanted world like?",
+      "q": "What job does the twins' mother, Charlotte Bailey, do?",
       "choices": [
-        "Only sand",
-        "Empty gray",
-        "Full of kingdoms and magic",
-        "Only snow"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "los-012",
-      "q": "Who would love these books?",
-      "choices": [
-        "Only adults",
-        "Only babies",
-        "Only robots",
-        "Kids who love fairy tales and adventure"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "los-013",
-      "q": "What is one quest type?",
-      "choices": [
-        "Helping fairy-tale folks and finding a way home",
-        "Filing taxes",
-        "Fixing a sink",
-        "Driving a truck"
+        "Children's hospital nurse",
+        "Elementary school teacher",
+        "Professional baker",
+        "Newspaper reporter"
       ],
       "correct": 0
     },
     {
-      "id": "los-014",
-      "q": "What is one thing that is fun for readers?",
+      "id": "los-012",
+      "q": "Who is the twins' grandmother revealed to be?",
       "choices": [
-        "Dates",
-        "Laundry",
-        "Twists on famous tales",
-        "Golf rules"
+        "The Evil Queen",
+        "The Fairy Godmother",
+        "Mother Goose",
+        "The Sea Witch"
       ],
       "correct": 1
     },
     {
-      "id": "los-015",
-      "q": "What role do kings and queens play?",
+      "id": "los-013",
+      "q": "Which fairy-tale queen was chosen by her own people as their ruler?",
       "choices": [
-        "Only pilots",
-        "None",
-        "Important fairy-tale rulers",
-        "Only cooks"
+        "Queen Cinderella",
+        "Queen Snow White",
+        "Queen Red Riding Hood",
+        "Queen Sleeping Beauty"
       ],
       "correct": 2
     },
     {
-      "id": "los-016",
-      "q": "What do the twins rely on?",
+      "id": "los-014",
+      "q": "Which twin chooses to stay in the Land of Stories to learn magic from their grandmother?",
       "choices": [
-        "Only magic",
-        "Only gadgets",
-        "Only luck",
-        "Each other"
+        "Conner Bailey",
+        "Charlotte Bailey",
+        "John Bailey",
+        "Alex Bailey"
       ],
       "correct": 3
     },
     {
-      "id": "los-017",
-      "q": "What is the series format?",
+      "id": "los-015",
+      "q": "Which fairy-tale villain is the main antagonist of the first book?",
       "choices": [
-        "Novels with chapter adventures",
-        "Only comics",
-        "Only pictures",
-        "Only songs"
+        "Maleficent",
+        "The Evil Queen",
+        "The Sea Witch",
+        "The Snow Queen"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "los-016",
+      "q": "What does Conner love to do, and later takes up professionally?",
+      "choices": [
+        "Writing and telling stories",
+        "Painting portraits",
+        "Building inventions",
+        "Singing and performing"
       ],
       "correct": 0
     },
     {
-      "id": "los-018",
-      "q": "What do the kids learn about their own world?",
+      "id": "los-017",
+      "q": "What is the title of the second Land of Stories book?",
       "choices": [
-        "To quit school",
-        "To ignore friends",
-        "To appreciate home and courage",
-        "To move away"
+        "A Grimm Warning",
+        "Beyond the Kingdoms",
+        "The Enchantress Returns",
+        "Worlds Collide"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "los-018",
+      "q": "In the third book, A Grimm Warning, who sends a warning to the Land of Stories?",
+      "choices": [
+        "Mother Goose",
+        "The Brothers Grimm",
+        "The Fairy Council",
+        "The Travelling Tradesman"
       ],
       "correct": 1
     },
     {
       "id": "los-019",
-      "q": "Who are the twins who fall into the book?",
+      "q": "What is the regular gathering of the fairy-tale kings and queens called?",
       "choices": [
-        "Katniss and Peeta",
-        "Jack and Annie",
-        "Alex and Conner",
-        "Sophie and Fitz"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "los-020",
-      "q": "What is the name of the fairy tale land they enter?",
-      "choices": [
-        "Narnia",
-        "Neverland",
-        "Wonderland",
-        "The Land of Stories"
+        "The Fairy Council",
+        "The Charming Court",
+        "The Storytellers' Guild",
+        "The Happily Ever After Assembly"
       ],
       "correct": 3
     },
     {
-      "id": "los-021",
-      "q": "What is Conner known for?",
+      "id": "los-020",
+      "q": "Which villain is on the loose in the fourth book, Beyond the Kingdoms?",
       "choices": [
-        "Humor and being reluctant",
-        "Being a wizard",
-        "Being a dragon",
-        "Being a pirate"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "los-022",
-      "q": "What is Alex known for?",
-      "choices": [
-        "Being a chef",
-        "Being a sailor",
-        "Being bookish and brave",
-        "Being a singer"
+        "The Enchantress",
+        "The Masked Man",
+        "The Evil Queen",
+        "Captain Hook"
       ],
       "correct": 1
     },
     {
-      "id": "los-023",
-      "q": "What kind of stories are mixed together in the book?",
+      "id": "los-021",
+      "q": "What is Goldilocks's horse called in the series?",
       "choices": [
-        "Sports stories",
-        "Space operas",
-        "Fairy tales",
-        "War stories"
+        "Goldie",
+        "Bearskin",
+        "Porridge",
+        "Biscuit"
       ],
       "correct": 2
     },
     {
-      "id": "los-024",
-      "q": "What is the name of the twins' mother?",
+      "id": "los-022",
+      "q": "What does Alex Bailey become by the end of the series?",
       "choices": [
-        "Cinderella",
-        "Charlotte",
-        "Goldilocks",
-        "Red"
+        "The Fairy Godmother",
+        "Queen of the Center Kingdom",
+        "Captain of the royal guard",
+        "Royal storyteller"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "los-023",
+      "q": "Which friend of the twins is the boy who once climbed a beanstalk?",
+      "choices": [
+        "Froggy",
+        "Sir Lampton",
+        "Chance Charming",
+        "Jack"
       ],
       "correct": 3
     },
     {
-      "id": "los-025",
-      "q": "What book do the twins fall into?",
+      "id": "los-024",
+      "q": "Which kingdom in the Land of Stories is ruled by Cinderella?",
       "choices": [
-        "Their grandmother's book of fairy tales",
-        "A school textbook",
-        "A map",
-        "A cookbook"
+        "The Sleeping Kingdom",
+        "The Charming Kingdom",
+        "The Northern Kingdom",
+        "The Fairy Kingdom"
       ],
-      "correct": 0
+      "correct": 1
+    },
+    {
+      "id": "los-025",
+      "q": "Which city is the setting for much of the final book, Worlds Collide?",
+      "choices": [
+        "Chicago",
+        "London",
+        "New York City",
+        "San Francisco"
+      ],
+      "correct": 2
     }
   ]
 }

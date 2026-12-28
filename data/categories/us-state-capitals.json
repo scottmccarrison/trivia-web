@@ -6,10 +6,10 @@
       "id": "usc-001",
       "q": "What is the capital of Alabama?",
       "choices": [
-        "Springfield",
+        "Birmingham",
+        "Mobile",
         "Montgomery",
-        "Salem",
-        "Raleigh"
+        "Huntsville"
       ],
       "correct": 2
     },
@@ -17,32 +17,32 @@
       "id": "usc-002",
       "q": "What is the capital of Arizona?",
       "choices": [
-        "Atlanta",
-        "Phoenix",
-        "Albany",
-        "Tallahassee"
+        "Tucson",
+        "Scottsdale",
+        "Flagstaff",
+        "Phoenix"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "usc-003",
       "q": "What is the capital of Arkansas?",
       "choices": [
-        "Montgomery",
-        "Little Rock",
-        "Topeka",
-        "Indianapolis"
+        "Fayetteville",
+        "Fort Smith",
+        "Hot Springs",
+        "Little Rock"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "usc-004",
-      "q": "What is the capital of the State of Washington, United States?",
+      "q": "Which US state capital has the largest population?",
       "choices": [
-        "Washington D.C.",
-        "Seattle",
-        "Olympia",
-        "Yukon"
+        "Austin, Texas",
+        "Columbus, Ohio",
+        "Phoenix, Arizona",
+        "Indianapolis, Indiana"
       ],
       "correct": 2
     },
@@ -50,32 +50,32 @@
       "id": "usc-005",
       "q": "What is the capital of California?",
       "choices": [
-        "Columbus",
+        "Los Angeles",
+        "San Diego",
         "Sacramento",
-        "Frankfort",
-        "Phoenix"
+        "San Francisco"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "usc-006",
       "q": "What is the capital of Colorado?",
       "choices": [
-        "Denver",
-        "Dover",
-        "Concord",
-        "Carson City"
+        "Colorado Springs",
+        "Boulder",
+        "Pueblo",
+        "Denver"
       ],
       "correct": 3
     },
     {
       "id": "usc-007",
-      "q": "What city is known as the Rose Capital of the World?",
+      "q": "Which US state capital lies farthest north?",
       "choices": [
-        "San Diego, California",
-        "Miami, Florida",
-        "Anaheim, California",
-        "Tyler, Texas"
+        "Bismarck, North Dakota",
+        "Helena, Montana",
+        "Augusta, Maine",
+        "Juneau, Alaska"
       ],
       "correct": 3
     },
@@ -83,42 +83,42 @@
       "id": "usc-008",
       "q": "What is the capital of Connecticut?",
       "choices": [
-        "Trenton",
-        "Providence",
-        "Hartford",
-        "Albany"
+        "New Haven",
+        "Bridgeport",
+        "Stamford",
+        "Hartford"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "usc-009",
       "q": "What is the capital of Delaware?",
       "choices": [
-        "Sacramento",
+        "Wilmington",
+        "Newark",
         "Dover",
-        "Austin",
-        "Tallahassee"
+        "Middletown"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "usc-010",
       "q": "What is the capital of Florida?",
       "choices": [
+        "Miami",
+        "Orlando",
         "Tallahassee",
-        "Lansing",
-        "Helena",
-        "Providence"
+        "Jacksonville"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "usc-011",
       "q": "What is the capital of Georgia?",
       "choices": [
-        "Lansing",
-        "Salt Lake City",
-        "Carson City",
+        "Savannah",
+        "Athens",
+        "Macon",
         "Atlanta"
       ],
       "correct": 3
@@ -127,65 +127,65 @@
       "id": "usc-012",
       "q": "What is the capital of Hawaii?",
       "choices": [
-        "Boise",
-        "Frankfort",
-        "Honolulu",
-        "Trenton"
+        "Hilo",
+        "Kailua",
+        "Lahaina",
+        "Honolulu"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "usc-013",
       "q": "What is the capital of Idaho?",
       "choices": [
-        "Des Moines",
-        "Little Rock",
-        "Boise",
-        "Dover"
+        "Idaho Falls",
+        "Coeur d'Alene",
+        "Twin Falls",
+        "Boise"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "usc-014",
       "q": "What is the capital of Illinois?",
       "choices": [
+        "Chicago",
+        "Peoria",
         "Springfield",
-        "Montpelier",
-        "Hartford",
-        "Columbia"
+        "Rockford"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "usc-015",
       "q": "What is the capital of Indiana?",
       "choices": [
-        "Albany",
-        "Olympia",
-        "Raleigh",
+        "Fort Wayne",
+        "Evansville",
+        "Gary",
         "Indianapolis"
       ],
       "correct": 3
     },
     {
       "id": "usc-016",
-      "q": "What is the Capital of the United States?",
+      "q": "Which US state capital has the smallest population?",
       "choices": [
-        "Los Angelas, CA",
-        "Washington, D.C.",
-        "New York City, NY",
-        "Houston, TX"
+        "Montpelier, Vermont",
+        "Pierre, South Dakota",
+        "Juneau, Alaska",
+        "Cheyenne, Wyoming"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "usc-017",
       "q": "What is the capital of Iowa?",
       "choices": [
         "Des Moines",
-        "Helena",
-        "Albany",
-        "Salem"
+        "Cedar Rapids",
+        "Davenport",
+        "Sioux City"
       ],
       "correct": 0
     },
@@ -193,53 +193,53 @@
       "id": "usc-018",
       "q": "What is the capital of Kansas?",
       "choices": [
-        "Providence",
-        "Denver",
-        "Hartford",
-        "Topeka"
+        "Wichita",
+        "Overland Park",
+        "Topeka",
+        "Kansas City"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "usc-019",
       "q": "What is the capital of Kentucky?",
       "choices": [
-        "Salem",
+        "Louisville",
+        "Lexington",
         "Frankfort",
-        "Springfield",
-        "Oklahoma City"
+        "Bowling Green"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "usc-020",
       "q": "What is the capital of Louisiana?",
       "choices": [
-        "Baton Rouge",
-        "Denver",
-        "Cheyenne",
-        "Jefferson City"
+        "New Orleans",
+        "Shreveport",
+        "Lafayette",
+        "Baton Rouge"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "usc-021",
       "q": "What is the capital of Maine?",
       "choices": [
-        "Charleston",
-        "Augusta",
-        "Dover",
-        "Lansing"
+        "Portland",
+        "Bangor",
+        "Lewiston",
+        "Augusta"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "usc-022",
       "q": "What is the capital of Maryland?",
       "choices": [
-        "Pierre",
-        "Saint Paul",
-        "Trenton",
+        "Baltimore",
+        "Frederick",
+        "Rockville",
         "Annapolis"
       ],
       "correct": 3
@@ -248,76 +248,76 @@
       "id": "usc-023",
       "q": "What is the capital of Massachusetts?",
       "choices": [
-        "Dover",
-        "Des Moines",
         "Boston",
-        "Columbia"
+        "Worcester",
+        "Springfield",
+        "Cambridge"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "usc-024",
       "q": "What is the capital of Michigan?",
       "choices": [
-        "Lansing",
-        "Madison",
-        "Oklahoma City",
-        "Boise"
+        "Detroit",
+        "Grand Rapids",
+        "Ann Arbor",
+        "Lansing"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "usc-025",
       "q": "What is the capital of Minnesota?",
       "choices": [
-        "Nashville",
-        "Dover",
+        "Minneapolis",
         "Saint Paul",
-        "Denver"
+        "Duluth",
+        "Rochester"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "usc-026",
       "q": "What is the capital of Mississippi?",
       "choices": [
-        "Austin",
-        "Oklahoma City",
-        "Des Moines",
-        "Jackson"
+        "Jackson",
+        "Gulfport",
+        "Hattiesburg",
+        "Biloxi"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "usc-027",
       "q": "What is the capital of Missouri?",
       "choices": [
-        "Lansing",
-        "Harrisburg",
         "Jefferson City",
-        "Atlanta"
+        "Kansas City",
+        "St. Louis",
+        "Springfield"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "usc-028",
       "q": "What is the capital of Montana?",
       "choices": [
-        "Trenton",
+        "Billings",
+        "Missoula",
         "Helena",
-        "Raleigh",
-        "Boise"
+        "Great Falls"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "usc-029",
       "q": "What is the capital of Nebraska?",
       "choices": [
-        "Atlanta",
+        "Omaha",
         "Lincoln",
-        "Montpelier",
-        "Des Moines"
+        "Bellevue",
+        "Grand Island"
       ],
       "correct": 1
     },
@@ -325,32 +325,32 @@
       "id": "usc-030",
       "q": "What is the capital of Nevada?",
       "choices": [
-        "Springfield",
+        "Las Vegas",
+        "Reno",
         "Carson City",
-        "Annapolis",
-        "Dover"
+        "Henderson"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "usc-031",
       "q": "What is the capital of New Hampshire?",
       "choices": [
+        "Manchester",
         "Concord",
-        "Jackson",
-        "Des Moines",
-        "Boston"
+        "Nashua",
+        "Portsmouth"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "usc-032",
       "q": "What is the capital of New Jersey?",
       "choices": [
-        "Jackson",
+        "Newark",
         "Trenton",
-        "Lansing",
-        "Baton Rouge"
+        "Jersey City",
+        "Paterson"
       ],
       "correct": 1
     },
@@ -358,21 +358,21 @@
       "id": "usc-033",
       "q": "What is the capital of New Mexico?",
       "choices": [
+        "Albuquerque",
         "Santa Fe",
-        "Phoenix",
-        "Concord",
-        "Montpelier"
+        "Las Cruces",
+        "Roswell"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "usc-034",
       "q": "What is the capital of New York?",
       "choices": [
-        "Montgomery",
+        "New York City",
         "Albany",
-        "Carson City",
-        "Richmond"
+        "Buffalo",
+        "Rochester"
       ],
       "correct": 1
     },
@@ -380,98 +380,98 @@
       "id": "usc-035",
       "q": "What is the capital of North Carolina?",
       "choices": [
-        "Pierre",
-        "Lansing",
-        "Madison",
-        "Raleigh"
+        "Charlotte",
+        "Raleigh",
+        "Greensboro",
+        "Durham"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "usc-036",
       "q": "What is the capital of North Dakota?",
       "choices": [
-        "Albany",
-        "Augusta",
-        "Indianapolis",
-        "Bismarck"
+        "Fargo",
+        "Bismarck",
+        "Grand Forks",
+        "Minot"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "usc-037",
       "q": "What is the capital of Ohio?",
       "choices": [
-        "Denver",
-        "Concord",
         "Columbus",
-        "Hartford"
+        "Cleveland",
+        "Cincinnati",
+        "Toledo"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "usc-038",
       "q": "What is the capital of Oklahoma?",
       "choices": [
-        "Topeka",
-        "Montgomery",
         "Oklahoma City",
-        "Nashville"
+        "Tulsa",
+        "Norman",
+        "Broken Arrow"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "usc-039",
       "q": "What is the capital of Oregon?",
       "choices": [
-        "Trenton",
-        "Richmond",
+        "Portland",
         "Salem",
-        "Little Rock"
+        "Eugene",
+        "Bend"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "usc-040",
       "q": "What is the capital of Pennsylvania?",
       "choices": [
+        "Philadelphia",
+        "Pittsburgh",
         "Harrisburg",
-        "Bismarck",
-        "Indianapolis",
-        "Concord"
+        "Allentown"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "usc-041",
       "q": "What is the capital of Rhode Island?",
       "choices": [
-        "Albany",
-        "Honolulu",
         "Providence",
-        "Jackson"
+        "Warwick",
+        "Newport",
+        "Pawtucket"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "usc-042",
       "q": "What is the capital of South Carolina?",
       "choices": [
+        "Charleston",
         "Columbia",
-        "Atlanta",
-        "Concord",
-        "Indianapolis"
+        "Greenville",
+        "Myrtle Beach"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "usc-043",
       "q": "What is the capital of South Dakota?",
       "choices": [
-        "Columbia",
-        "Augusta",
+        "Sioux Falls",
+        "Rapid City",
         "Pierre",
-        "Baton Rouge"
+        "Aberdeen"
       ],
       "correct": 2
     },
@@ -479,21 +479,21 @@
       "id": "usc-044",
       "q": "What is the capital of Tennessee?",
       "choices": [
-        "Montgomery",
         "Nashville",
-        "Carson City",
-        "Columbia"
+        "Memphis",
+        "Knoxville",
+        "Chattanooga"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "usc-045",
       "q": "What is the capital of Texas?",
       "choices": [
-        "Atlanta",
-        "Jackson",
+        "Houston",
+        "Dallas",
         "Austin",
-        "Trenton"
+        "San Antonio"
       ],
       "correct": 2
     },
@@ -502,9 +502,9 @@
       "q": "What is the capital of Utah?",
       "choices": [
         "Salt Lake City",
-        "Atlanta",
-        "Dover",
-        "Lincoln"
+        "Provo",
+        "Ogden",
+        "St. George"
       ],
       "correct": 0
     },
@@ -512,67 +512,67 @@
       "id": "usc-047",
       "q": "What is the capital of Vermont?",
       "choices": [
+        "Burlington",
         "Montpelier",
-        "Lincoln",
-        "Harrisburg",
-        "Des Moines"
+        "Rutland",
+        "Brattleboro"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "usc-048",
       "q": "What is the capital of Virginia?",
       "choices": [
-        "Oklahoma City",
-        "Olympia",
-        "Lincoln",
-        "Richmond"
+        "Richmond",
+        "Virginia Beach",
+        "Norfolk",
+        "Arlington"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "usc-049",
       "q": "What is the capital of Washington?",
       "choices": [
-        "Salt Lake City",
-        "Springfield",
+        "Seattle",
         "Olympia",
-        "Bismarck"
+        "Spokane",
+        "Tacoma"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "usc-050",
       "q": "What is the capital of West Virginia?",
       "choices": [
-        "Phoenix",
-        "Honolulu",
-        "Atlanta",
-        "Charleston"
+        "Charleston",
+        "Huntington",
+        "Morgantown",
+        "Wheeling"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "usc-051",
       "q": "What is the capital of Wisconsin?",
       "choices": [
+        "Milwaukee",
         "Madison",
-        "Honolulu",
-        "Salem",
-        "Concord"
+        "Green Bay",
+        "Kenosha"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "usc-052",
       "q": "What is the capital of Wyoming?",
       "choices": [
-        "Sacramento",
         "Cheyenne",
-        "Saint Paul",
-        "Augusta"
+        "Casper",
+        "Laramie",
+        "Gillette"
       ],
-      "correct": 1
+      "correct": 0
     }
   ]
 }

@@ -37,10 +37,10 @@
     },
     {
       "id": "ghb-004",
-      "q": "What is Chihiro's job in the spirit world?",
+      "q": "What is Chihiro's job in the spirit world of Spirited Away?",
       "choices": [
-        "Flying a plane",
-        "Selling hats",
+        "Making hats",
+        "Delivering bread",
         "Teaching school",
         "Working in a bathhouse"
       ],
@@ -48,21 +48,21 @@
     },
     {
       "id": "ghb-005",
-      "q": "What is Haku?",
+      "q": "What is Haku, who helps Chihiro in Spirited Away, revealed to be?",
       "choices": [
-        "A river spirit / dragon boy",
-        "A cat",
+        "A cat spirit",
         "A wizard",
+        "A river spirit",
         "A soldier"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "ghb-006",
-      "q": "What is Kiki's talent?",
+      "q": "What is Kiki's special talent in Kiki's Delivery Service?",
       "choices": [
         "Singing",
-        "Witch flying / delivery",
+        "Flying on a broom",
         "Cooking",
         "Painting"
       ],
@@ -74,8 +74,8 @@
       "choices": [
         "A cat",
         "A bird",
-        "A goldfish / sea spirit",
-        "A dog"
+        "A goldfish",
+        "A puppy"
       ],
       "correct": 2
     },
@@ -92,29 +92,29 @@
     },
     {
       "id": "ghb-009",
-      "q": "What is the bus creature in Totoro called?",
+      "q": "What is the giant feline that comes to a bus stop in My Neighbor Totoro called?",
       "choices": [
         "Catbus",
         "Dogbus",
-        "Totoro bus",
+        "Totoro Train",
         "Moonbus"
       ],
       "correct": 0
     },
     {
       "id": "ghb-010",
-      "q": "Where does Kiki live and deliver?",
+      "q": "Where does Kiki live and deliver in Kiki's Delivery Service?",
       "choices": [
-        "A desert",
+        "A desert town",
         "A seaside town",
-        "A mountain",
-        "A city"
+        "A mountain camp",
+        "A factory town"
       ],
       "correct": 1
     },
     {
       "id": "ghb-011",
-      "q": "Who is the bathhouse spirit boss?",
+      "q": "Who runs the spirit bathhouse where Chihiro works in Spirited Away?",
       "choices": [
         "Haku",
         "Lin",
@@ -125,18 +125,18 @@
     },
     {
       "id": "ghb-012",
-      "q": "What is the name of the girl who works in a bathhouse?",
+      "q": "What is the name of the girl who works in a bathhouse in Spirited Away?",
       "choices": [
         "Kiki",
         "San",
-        "Lina",
+        "Satsuki",
         "Chihiro"
       ],
       "correct": 3
     },
     {
       "id": "ghb-013",
-      "q": "What is the name of the witch delivery girl?",
+      "q": "What is the name of the young witch who runs a delivery service in Kiki's Delivery Service?",
       "choices": [
         "San",
         "Kiki",
@@ -147,7 +147,7 @@
     },
     {
       "id": "ghb-014",
-      "q": "What is Kiki's cat's name?",
+      "q": "What is the name of Kiki's black cat in Kiki's Delivery Service?",
       "choices": [
         "Luna",
         "Muta",
@@ -158,18 +158,18 @@
     },
     {
       "id": "ghb-015",
-      "q": "What is the giant forest spirit in Princess Mononoke?",
+      "q": "What is the name of the giant forest spirit in Princess Mononoke?",
       "choices": [
         "Totoro",
         "No-Face",
         "Haku",
-        "The Forest Spirit / Deer God"
+        "The Forest Spirit"
       ],
       "correct": 3
     },
     {
       "id": "ghb-016",
-      "q": "What is the older sister in Totoro?",
+      "q": "What is the name of the older sister in My Neighbor Totoro?",
       "choices": [
         "Satsuki",
         "Mei",
@@ -180,7 +180,7 @@
     },
     {
       "id": "ghb-017",
-      "q": "What is the younger sister in Totoro?",
+      "q": "What is the name of the younger sister in My Neighbor Totoro?",
       "choices": [
         "Satsuki",
         "Mei",
@@ -191,7 +191,7 @@
     },
     {
       "id": "ghb-018",
-      "q": "What is the boy in Ponyo?",
+      "q": "What is the name of the boy in Ponyo?",
       "choices": [
         "Sasuke",
         "Sota",
@@ -202,7 +202,7 @@
     },
     {
       "id": "ghb-019",
-      "q": "What is the warrior princess in Princess Mononoke?",
+      "q": "What is the name of the warrior princess raised by wolves in Princess Mononoke?",
       "choices": [
         "San",
         "Chihiro",
@@ -213,7 +213,7 @@
     },
     {
       "id": "ghb-020",
-      "q": "What is the ironworks leader in Mononoke?",
+      "q": "Who is the woman who runs the ironworks, Irontown, in Princess Mononoke?",
       "choices": [
         "San",
         "Lady Eboshi",
@@ -224,7 +224,7 @@
     },
     {
       "id": "ghb-021",
-      "q": "What is the cursed prince in Mononoke?",
+      "q": "What is the name of the cursed prince in Princess Mononoke?",
       "choices": [
         "San",
         "Haku",
@@ -235,7 +235,7 @@
     },
     {
       "id": "ghb-022",
-      "q": "What is the moving castle wizard's name?",
+      "q": "What is the name of the wizard who owns the moving castle?",
       "choices": [
         "Calcifer",
         "Markl",
@@ -246,7 +246,7 @@
     },
     {
       "id": "ghb-023",
-      "q": "What is the fire demon in Howl's Moving Castle?",
+      "q": "What is the name of the fire demon who powers Howl's castle?",
       "choices": [
         "Calcifer",
         "Howl",
@@ -257,7 +257,7 @@
     },
     {
       "id": "ghb-024",
-      "q": "What is the hat maker in Howl's Moving Castle?",
+      "q": "What is the name of the young hat maker who is cursed to become old in Howl's Moving Castle?",
       "choices": [
         "Lettie",
         "Sophie",
@@ -268,51 +268,51 @@
     },
     {
       "id": "ghb-025",
-      "q": "What is the flying castle called?",
+      "q": "What is the title of the 2004 Miyazaki film about a young hat maker who is cursed to live as an old woman inside a wizard's home?",
       "choices": [
-        "The Bathhouse",
-        "The Forest Spirit",
+        "Spirited Away",
         "Howl's Moving Castle",
-        "The Catbus"
+        "Castle in the Sky",
+        "Ponyo"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "ghb-026",
-      "q": "What is the WWII pig pilot film?",
+      "q": "What is the title of the 1992 Studio Ghibli film about an Italian World War I pilot who has been turned into a pig?",
       "choices": [
         "The Wind Rises",
         "Grave of the Fireflies",
-        "Totoro",
+        "My Neighbor Totoro",
         "Porco Rosso"
       ],
       "correct": 3
     },
     {
       "id": "ghb-027",
-      "q": "What is the plane designer film?",
+      "q": "What is the title of the 2013 Studio Ghibli film about Jiro Horikoshi, who designed Japanese fighter planes before World War II?",
       "choices": [
         "The Wind Rises",
         "Porco Rosso",
-        "Kiki",
+        "Kiki's Delivery Service",
         "Ponyo"
       ],
       "correct": 0
     },
     {
       "id": "ghb-028",
-      "q": "What is the sad war story with siblings?",
+      "q": "Which Studio Ghibli film follows a young brother and sister struggling to survive in Japan in the final months of World War II?",
       "choices": [
         "The Wind Rises",
         "Grave of the Fireflies",
-        "Mononoke",
-        "Totoro"
+        "Princess Mononoke",
+        "My Neighbor Totoro"
       ],
       "correct": 1
     },
     {
       "id": "ghb-029",
-      "q": "What is the valley of the wind girl?",
+      "q": "What is the name of the princess in Nausicaä of the Valley of the Wind?",
       "choices": [
         "San",
         "Chihiro",
@@ -323,7 +323,7 @@
     },
     {
       "id": "ghb-030",
-      "q": "What is the bathhouse train scene spirit?",
+      "q": "Which spirit, who rides the train with Chihiro, silently follows her into the bathhouse in Spirited Away?",
       "choices": [
         "Haku",
         "Yubaba",
@@ -334,7 +334,7 @@
     },
     {
       "id": "ghb-031",
-      "q": "What is the girl who loses her name in Spirited Away?",
+      "q": "What is the real name of the girl whom the witch Yubaba renames Sen in Spirited Away?",
       "choices": [
         "Chihiro",
         "Yubaba",
@@ -345,29 +345,29 @@
     },
     {
       "id": "ghb-032",
-      "q": "What is the dragon form of Haku?",
+      "q": "What creature does Haku transform into in Spirited Away?",
       "choices": [
         "A sea serpent",
-        "A river dragon",
-        "A bird",
+        "A dragon",
+        "A giant bird",
         "A wolf"
       ],
       "correct": 1
     },
     {
       "id": "ghb-033",
-      "q": "What are the soot sprites?",
+      "q": "What are the soot sprites in My Neighbor Totoro?",
       "choices": [
         "Catbus cubs",
         "Totoro babies",
-        "Soot sprites / dust sprites",
+        "Tiny dust sprites",
         "Forest seeds"
       ],
       "correct": 2
     },
     {
       "id": "ghb-034",
-      "q": "Who is the Ghibli composer known for piano scores?",
+      "q": "Who composed the music for Spirited Away, My Neighbor Totoro and many other Ghibli films?",
       "choices": [
         "Hans Zimmer",
         "John Williams",
@@ -378,29 +378,29 @@
     },
     {
       "id": "ghb-035",
-      "q": "What is the bathhouse worker who befriends Chihiro?",
+      "q": "Which bathhouse worker befriends Chihiro and shows her the ropes in Spirited Away?",
       "choices": [
         "Lin",
         "Yubaba",
         "Zeniba",
-        "No-Face"
+        "Kamaji"
       ],
       "correct": 0
     },
     {
       "id": "ghb-036",
-      "q": "What is the bakery Kiki works at?",
+      "q": "Where does Kiki live and work in Kiki's Delivery Service?",
       "choices": [
-        "The bathhouse",
-        "The moving castle",
-        "The bakery (Guchokipanya)",
-        "The ironworks"
+        "In a bathhouse",
+        "In a castle",
+        "In a bakery",
+        "In a lighthouse"
       ],
       "correct": 2
     },
     {
       "id": "ghb-037",
-      "q": "What is the sea girl who wants to be human?",
+      "q": "What is the name of the goldfish princess who longs to become human in Ponyo?",
       "choices": [
         "Kiki",
         "Chihiro",
@@ -413,7 +413,7 @@
       "id": "ghb-038",
       "q": "What is the name of the witch who curses Sophie in Howl's Moving Castle?",
       "choices": [
-        "The Witch of the Waste",
+        "Witch of the Waste",
         "Madame Suliman",
         "Yubaba",
         "Lady Eboshi"
@@ -422,10 +422,10 @@
     },
     {
       "id": "ghb-039",
-      "q": "What is the film about a girl in a bathhouse?",
+      "q": "What is the Studio Ghibli film about a girl who takes a job in a bathhouse for spirits?",
       "choices": [
         "Kiki's Delivery Service",
-        "Howl",
+        "Howl's Moving Castle",
         "Ponyo",
         "Spirited Away"
       ],
@@ -433,56 +433,56 @@
     },
     {
       "id": "ghb-040",
-      "q": "What is the film about a moving castle?",
+      "q": "What is the Studio Ghibli film based on a novel by Diana Wynne Jones?",
       "choices": [
         "Howl's Moving Castle",
         "Spirited Away",
-        "Totoro",
+        "My Neighbor Totoro",
         "Ponyo"
       ],
       "correct": 0
     },
     {
       "id": "ghb-041",
-      "q": "What is the film about a sea girl?",
+      "q": "What is the Studio Ghibli film about a boy and a goldfish princess who wants to be human?",
       "choices": [
         "Spirited Away",
         "Ponyo",
-        "Kiki",
-        "Mononoke"
+        "Kiki's Delivery Service",
+        "Princess Mononoke"
       ],
       "correct": 1
     },
     {
       "id": "ghb-042",
-      "q": "What is the film about a forest princess?",
+      "q": "What is the Studio Ghibli film about a warrior princess raised by wolves?",
       "choices": [
-        "Totoro",
+        "My Neighbor Totoro",
         "Spirited Away",
         "Princess Mononoke",
-        "Kiki"
+        "Kiki's Delivery Service"
       ],
       "correct": 2
     },
     {
       "id": "ghb-043",
-      "q": "What is the film about a delivery witch?",
+      "q": "What is the Studio Ghibli film about a young witch who starts a delivery service?",
       "choices": [
         "Spirited Away",
         "Ponyo",
-        "Howl",
+        "Howl's Moving Castle",
         "Kiki's Delivery Service"
       ],
       "correct": 3
     },
     {
       "id": "ghb-044",
-      "q": "What is the film about sisters and a forest spirit?",
+      "q": "What is the Studio Ghibli film about two sisters who move to an old house in the countryside?",
       "choices": [
         "My Neighbor Totoro",
         "Spirited Away",
-        "Mononoke",
-        "Kiki"
+        "Princess Mononoke",
+        "Kiki's Delivery Service"
       ],
       "correct": 0
     },
@@ -491,9 +491,9 @@
       "q": "Who co-founded Studio Ghibli with Hayao Miyazaki?",
       "choices": [
         "Isao Takahata",
-        "Toshio Suzuki",
         "Akira Kurosawa",
-        "Mamoru Hosoda"
+        "Mamoru Hosoda",
+        "Makoto Shinkai"
       ],
       "correct": 0
     },
@@ -502,9 +502,9 @@
       "q": "What happens to Chihiro's parents in Spirited Away?",
       "choices": [
         "They are turned into pigs",
-        "They disappear",
-        "They become spirits",
-        "They move away"
+        "They vanish into thin air",
+        "They turn into spirits",
+        "They move back home"
       ],
       "correct": 0
     },
@@ -514,14 +514,14 @@
       "choices": [
         "Zeniba",
         "Lin",
-        "Sophie",
-        "San"
+        "Boh",
+        "Kamaji"
       ],
       "correct": 0
     },
     {
       "id": "ghb-048",
-      "q": "Which Studio Ghibli film won the Oscar for Best Animated Feature?",
+      "q": "Which 2001 Hayao Miyazaki film won the Academy Award for Best Animated Feature?",
       "choices": [
         "Spirited Away",
         "Howl's Moving Castle",

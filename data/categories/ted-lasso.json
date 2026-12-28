@@ -4,10 +4,10 @@
   "questions": [
     {
       "id": "tlz-001",
-      "q": "What sport does Ted Lasso coach?",
+      "q": "What sport does Ted Lasso coach in the series?",
       "choices": [
         "Baseball",
-        "Soccer / football",
+        "Soccer",
         "Basketball",
         "Hockey"
       ],
@@ -15,7 +15,7 @@
     },
     {
       "id": "tlz-002",
-      "q": "Where does Ted move to coach?",
+      "q": "Which country does Ted move to in order to take the coaching job?",
       "choices": [
         "Brazil",
         "England",
@@ -26,20 +26,20 @@
     },
     {
       "id": "tlz-003",
-      "q": "What is the team name often?",
+      "q": "What is the name of the pub where the AFC Richmond fans gather?",
       "choices": [
-        "Madrid FC",
-        "AFC Richmond",
-        "Bayern",
-        "Wrexham"
+        "The Red Lion",
+        "The Prince of Wales",
+        "The Crown & Anchor",
+        "The King's Arms"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "tlz-004",
-      "q": "Who is the tough club owner?",
+      "q": "Who owns AFC Richmond and hires Ted as manager?",
       "choices": [
-        "Jamie",
+        "Jamie Tartt",
         "Roy Kent",
         "Sam Obisanya",
         "Rebecca Welton"
@@ -48,20 +48,20 @@
     },
     {
       "id": "tlz-005",
-      "q": "Who is the famous grumpy retired player / coach figure?",
+      "q": "Which former AFC Richmond captain later joins the club's coaching staff?",
       "choices": [
-        "Roy Kent",
         "Jamie Tartt",
-        "Nate",
-        "Higgins"
+        "Nate Shelley",
+        "Roy Kent",
+        "Leslie Higgins"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "tlz-006",
-      "q": "Who is the flashy young star player?",
+      "q": "Which flashy young striker joins AFC Richmond on loan from Manchester City?",
       "choices": [
-        "Sam",
+        "Sam Obisanya",
         "Roy Kent",
         "Coach Beard",
         "Jamie Tartt"
@@ -70,212 +70,212 @@
     },
     {
       "id": "tlz-007",
-      "q": "Who is the PR/marketing friend?",
+      "q": "Which character becomes AFC Richmond's head of marketing and PR?",
       "choices": [
-        "Sharon only",
-        "Flo only",
+        "Rebecca Welton",
         "Keeley Jones",
-        "Rebecca only"
+        "Leslie Higgins",
+        "Dr. Sharon Fieldstone"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "tlz-008",
-      "q": "What is Nate Shelley's arc?",
+      "q": "What job does Nate Shelley hold at AFC Richmond when Ted arrives?",
       "choices": [
-        "From baby to adult",
-        "He never changes",
-        "He quits football",
-        "He goes from kit man to coach, then a rival arc"
+        "Goalkeeper",
+        "Club doctor",
+        "Stadium announcer",
+        "Kit man"
       ],
       "correct": 3
     },
     {
       "id": "tlz-009",
-      "q": "What is Roy's personality?",
+      "q": "Which actor plays Roy Kent?",
       "choices": [
-        "Gruff exterior, soft heart",
-        "Mean only",
-        "Sleepy",
-        "Empty"
+        "Phil Dunster",
+        "Brendan Hunt",
+        "Brett Goldstein",
+        "Nick Mohammed"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "tlz-010",
-      "q": "What is Rebecca's goal early on?",
+      "q": "Why does Rebecca Welton originally take over AFC Richmond?",
       "choices": [
-        "Hide",
-        "Quit",
-        "Move away",
-        "Sabotage the team at first after her divorce"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "tlz-011",
-      "q": "What country is Ted from?",
-      "choices": [
-        "Australia",
-        "Egypt",
-        "The United States",
-        "France"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "tlz-012",
-      "q": "What does the team learn?",
-      "choices": [
-        "Cheat",
-        "Quit",
-        "Hide",
-        "To believe in themselves and play as a team"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "tlz-013",
-      "q": "What does Keeley do?",
-      "choices": [
-        "Marketing and friendship",
-        "Judge",
-        "Doctor",
-        "Pilot"
+        "To get back at her ex-husband Rupert",
+        "To fulfill a childhood dream",
+        "To launch a political career",
+        "To sell the club for a profit"
       ],
       "correct": 0
     },
     {
-      "id": "tlz-014",
-      "q": "What sport skill is central to the show?",
+      "id": "tlz-011",
+      "q": "Which country is Ted Lasso from?",
       "choices": [
-        "Golf only",
-        "Basketball",
-        "Baseball",
-        "Football / soccer"
+        "The United States",
+        "Australia",
+        "Ireland",
+        "France"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
-      "id": "tlz-015",
-      "q": "What is Ted's coaching style?",
+      "id": "tlz-012",
+      "q": "What one-word sign does Ted tape up on the wall at AFC Richmond?",
       "choices": [
-        "Absent",
-        "Silent",
-        "Positive and encouraging",
-        "Cruel"
+        "TOGETHER",
+        "COURAGE",
+        "BELIEVE",
+        "FAMILY"
       ],
       "correct": 2
     },
     {
-      "id": "tlz-016",
-      "q": "What country does Ted move to for coaching?",
+      "id": "tlz-013",
+      "q": "Which actor plays Ted Lasso?",
       "choices": [
-        "Germany",
-        "Brazil",
-        "Canada",
-        "England"
+        "Jason Bateman",
+        "Will Ferrell",
+        "Jason Sudeikis",
+        "Paul Rudd"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tlz-014",
+      "q": "What is the name of Rebecca's ex-husband and the club's former owner?",
+      "choices": [
+        "George Cartrick",
+        "Rupert Mannion",
+        "Leslie Higgins",
+        "Edwin Akufo"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tlz-015",
+      "q": "Which US college team did Ted Lasso coach before moving to England?",
+      "choices": [
+        "Kansas State",
+        "Wichita State",
+        "Oklahoma State",
+        "Iowa State"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tlz-016",
+      "q": "What is the name of the sports psychologist hired by AFC Richmond?",
+      "choices": [
+        "Dr. Elise McElroy",
+        "Dr. Priya Sharma",
+        "Dr. Natalie Wright",
+        "Dr. Sharon Fieldstone"
       ],
       "correct": 3
     },
     {
       "id": "tlz-017",
-      "q": "What is the name of the English football club Ted coaches?",
+      "q": "What is the name of the London football club Ted is hired to manage?",
       "choices": [
-        "AFC Richmond",
         "Manchester United",
         "West Ham",
+        "AFC Richmond",
         "Chelsea"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "tlz-018",
-      "q": "What is Ted's home state?",
-      "choices": [
-        "California",
-        "Texas",
-        "New York",
-        "Kansas"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "tlz-019",
-      "q": "Who is the club owner?",
-      "choices": [
-        "Hannah Waddingham",
-        "Rupert",
-        "Rebecca Welton",
-        "Keeley Jones"
       ],
       "correct": 2
     },
     {
-      "id": "tlz-020",
-      "q": "What is the name of the grumpy veteran player?",
+      "id": "tlz-018",
+      "q": "Which US state does Ted Lasso move to London from?",
       "choices": [
-        "Sam Obisanya",
-        "Jamie Tartt",
-        "Coach Beard",
-        "Roy Kent"
+        "California",
+        "Kansas",
+        "Texas",
+        "New York"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tlz-019",
+      "q": "Which actress plays AFC Richmond owner Rebecca Welton?",
+      "choices": [
+        "Hannah Waddingham",
+        "Olivia Colman",
+        "Sarah Lancashire",
+        "Jodie Whittaker"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tlz-020",
+      "q": "What is the name of AFC Richmond's home stadium?",
+      "choices": [
+        "Craven Cottage",
+        "Elland Road",
+        "Selhurst Park",
+        "Nelson Road"
       ],
       "correct": 3
     },
     {
       "id": "tlz-021",
-      "q": "Who is Ted's assistant coach and best friend?",
+      "q": "Who is Ted's assistant coach and closest confidant?",
       "choices": [
         "Coach Beard",
         "Roy Kent",
-        "Nate",
-        "Higgins"
+        "Nate Shelley",
+        "Leslie Higgins"
       ],
       "correct": 0
     },
     {
       "id": "tlz-022",
-      "q": "What is Jamie Tartt known for?",
+      "q": "What is the name of AFC Richmond's greyhound mascot?",
       "choices": [
-        "Being a coach",
-        "Being the owner",
-        "Being a goalie",
-        "Being a flashy young football star"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "tlz-023",
-      "q": "What is the name of the team's kit sponsor in early seasons?",
-      "choices": [
-        "Only a logo",
-        "A bank",
-        "The dog food / later brands",
-        "None"
+        "Biscuit",
+        "Buster",
+        "Earl",
+        "Nelson"
       ],
       "correct": 2
     },
     {
-      "id": "tlz-024",
-      "q": "What pastry does Ted love to give Rebecca?",
+      "id": "tlz-023",
+      "q": "What is the name of Ted Lasso's son?",
       "choices": [
-        "Donut",
-        "Cookie",
-        "Muffin",
-        "Biscuits"
+        "Henry",
+        "Charlie",
+        "Max",
+        "Oliver"
       ],
-      "correct": 3
+      "correct": 0
+    },
+    {
+      "id": "tlz-024",
+      "q": "What homemade treat does Ted bring Rebecca every morning?",
+      "choices": [
+        "Scones",
+        "Muffins",
+        "Shortbread biscuits",
+        "Croissants"
+      ],
+      "correct": 2
     },
     {
       "id": "tlz-025",
-      "q": "What is the name of the show's streaming home?",
+      "q": "Which streaming service debuted Ted Lasso in 2020?",
       "choices": [
-        "Apple TV+",
         "Netflix",
         "Hulu",
+        "Apple TV+",
         "Disney+"
       ],
-      "correct": 0
+      "correct": 2
     }
   ]
 }

@@ -4,278 +4,278 @@
   "questions": [
     {
       "id": "fhs-001",
-      "q": "Who is the widowed dad / Danny Tanner?",
+      "q": "Who is the widowed father of the three Tanner girls?",
       "choices": [
+        "Uncle Phil Banks",
         "Danny Tanner",
         "Jesse Katsopolis",
-        "Joey Gladstone",
-        "Uncle Phil"
+        "Joey Gladstone"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "fhs-002",
-      "q": "Who are the three Tanner daughters?",
+      "q": "What are the Tanner daughters' names, from oldest to youngest?",
       "choices": [
-        "Alex and Haley",
-        "D.J., Stephanie, and Michelle",
-        "D.J. and Michelle",
-        "Stephanie and Michelle"
+        "Stephanie, D.J., Michelle",
+        "Michelle, Stephanie, D.J.",
+        "D.J., Stephanie, Michelle",
+        "D.J., Michelle, Stephanie"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "fhs-003",
-      "q": "Who is the cool musician uncle?",
+      "q": "What is Uncle Jesse's full name?",
       "choices": [
-        "Danny",
-        "Joey Tribbiani",
-        "Jesse Katsopolis",
-        "Joey"
+        "Jesse Cochran",
+        "Jesse Gladstone",
+        "Jesse Tanner",
+        "Jesse Katsopolis"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "fhs-004",
-      "q": "Who is the funny best friend and comedian uncle figure?",
+      "q": "Who is Danny's best friend who moves in to help raise the girls?",
       "choices": [
-        "Danny",
-        "Jesse Katsopolis",
         "Joey Gladstone",
-        "Uncle Jesse"
+        "Jesse Katsopolis",
+        "Kirk Gleason",
+        "Steve Hale"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "fhs-005",
-      "q": "Who is D.J.'s best friend / neighbor?",
+      "q": "Who is D.J.'s best friend and neighbour?",
       "choices": [
+        "Michelle Tanner",
         "Kimmy Gibbler",
-        "Stephanie",
-        "Michelle",
-        "Rebecca"
+        "Rebecca Donaldson",
+        "Stephanie Tanner"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "fhs-006",
-      "q": "Who is Jesse's wife and co-star love interest later?",
+      "q": "Who does Uncle Jesse marry?",
       "choices": [
-        "D.J.",
-        "Rebecca Donaldson (Becky)",
-        "Michelle",
-        "Stephanie"
+        "Pamela Tanner",
+        "Vicky Larson",
+        "Rebecca Donaldson",
+        "Kimmy Gibbler"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "fhs-007",
-      "q": "What city is the show set in?",
-      "choices": [
-        "Chicago",
-        "Miami",
-        "San Francisco",
-        "New York"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "fhs-008",
-      "q": "What is Michelle known for?",
-      "choices": [
-        "Farming",
-        "Cooking",
-        "Sports",
-        "Being the adorable youngest daughter"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "fhs-009",
-      "q": "What is Stephanie's catchphrase energy?",
-      "choices": [
-        "How rude!",
-        "Ew, David",
-        "Bazinga",
-        "Pivot!"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "fhs-010",
-      "q": "What does Danny do for work?",
-      "choices": [
-        "Pilot",
-        "TV host / sportscaster",
-        "Chef",
-        "Musician"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "fhs-011",
-      "q": "What does Jesse do for work?",
-      "choices": [
-        "Chef",
-        "Pilot",
-        "Musician / radio / entertainment",
-        "Judge"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "fhs-012",
-      "q": "What does Joey do?",
-      "choices": [
-        "Farming",
-        "Law",
-        "Medicine",
-        "Comedy / being a comedian and entertainer"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "fhs-013",
-      "q": "Where do they all live?",
-      "choices": [
-        "A shared family house",
-        "A tent",
-        "A boat",
-        "A space station"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "fhs-014",
-      "q": "What is one classic family show idea?",
-      "choices": [
-        "A war",
-        "Family love, growing up, and life lessons",
-        "A cooking show",
-        "A space adventure"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "fhs-015",
-      "q": "Who is Nicky and Alex?",
-      "choices": [
-        "Coaches",
-        "Teachers",
-        "Jesse and Rebecca's twin boys",
-        "D.J.'s pets"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "fhs-016",
-      "q": "What is D.J.'s role in the family?",
-      "choices": [
-        "Coach",
-        "Teacher",
-        "Judge",
-        "Eldest daughter helping raise her sisters"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "fhs-017",
-      "q": "What is Joey's comedy style?",
-      "choices": [
-        "Silly voices and impressions",
-        "Only poetry",
-        "Only silence",
-        "Only sports"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "fhs-018",
-      "q": "What kind of show is Full House?",
-      "choices": [
-        "War drama",
-        "Family sitcom",
-        "Horror",
-        "Sports show"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "fhs-019",
-      "q": "Who is the dad of the Tanner girls?",
-      "choices": [
-        "Joey Gladstone",
-        "Uncle Jesse",
-        "Danny Tanner",
-        "Jesse Katsopolis"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "fhs-020",
-      "q": "What is Danny's job?",
-      "choices": [
-        "Chef",
-        "Doctor",
-        "Lawyer",
-        "TV host / sportscaster"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "fhs-021",
-      "q": "Who is the cool uncle who plays music?",
-      "choices": [
-        "Jesse Katsopolis (Uncle Jesse)",
-        "Joey Gladstone",
-        "Danny Tanner",
-        "Joey"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "fhs-022",
-      "q": "Who is the comedian uncle?",
-      "choices": [
-        "Danny Tanner",
-        "Jesse Katsopolis",
-        "Joey Gladstone",
-        "Uncle Jesse"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "fhs-023",
-      "q": "What is the family's last name?",
-      "choices": [
-        "Gladstone",
-        "Fuller",
-        "Tanner",
-        "Katsopolis"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "fhs-024",
       "q": "What city is Full House set in?",
       "choices": [
         "New York",
-        "Los Angeles",
         "Chicago",
+        "Miami",
         "San Francisco"
       ],
       "correct": 3
     },
     {
-      "id": "fhs-025",
-      "q": "What is the name of the youngest Tanner?",
+      "id": "fhs-008",
+      "q": "Which pair of twins played Michelle Tanner?",
       "choices": [
-        "Michelle",
-        "Stephanie",
-        "D.J.",
-        "Pammy"
+        "Mary-Kate and Ashley Olsen",
+        "Tia and Tamera Mowry",
+        "James and Oliver Phelps",
+        "Blake and Dylan Tuomy-Wilhoit"
       ],
       "correct": 0
+    },
+    {
+      "id": "fhs-009",
+      "q": "What is Stephanie Tanner's catchphrase?",
+      "choices": [
+        "Have mercy!",
+        "How rude!",
+        "You got it, dude!",
+        "Cut it out!"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fhs-010",
+      "q": "What does Danny Tanner do for a living?",
+      "choices": [
+        "Rock musician",
+        "Stand-up comedian",
+        "Sportscaster and TV host",
+        "High school principal"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fhs-011",
+      "q": "What is Uncle Jesse known for doing?",
+      "choices": [
+        "Teaching primary school",
+        "Practising family law",
+        "Coaching high school baseball",
+        "Fronting a rock band"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fhs-012",
+      "q": "What is Joey Gladstone's profession?",
+      "choices": [
+        "Stand-up comedian",
+        "Sportscaster",
+        "Rock musician",
+        "Building contractor"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fhs-013",
+      "q": "What kind of home do the Tanners live in?",
+      "choices": [
+        "A Texas ranch",
+        "A San Francisco row house",
+        "A Wisconsin farmhouse",
+        "A Malibu beach house"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fhs-014",
+      "q": "What instrument does Uncle Jesse famously play?",
+      "choices": [
+        "Drums",
+        "Trumpet",
+        "Electric guitar",
+        "Saxophone"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fhs-015",
+      "q": "Who are Nicky and Alex?",
+      "choices": [
+        "D.J. and Kimmy's classmates",
+        "Michelle's imaginary friends",
+        "Danny's young nephews",
+        "Jesse and Becky's twin sons"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fhs-016",
+      "q": "What is D.J. Tanner's place in the family?",
+      "choices": [
+        "The eldest daughter",
+        "The youngest daughter",
+        "The middle daughter",
+        "The cousin who visits"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fhs-017",
+      "q": "How does Joey Gladstone entertain the kids?",
+      "choices": [
+        "Card magic tricks",
+        "Cartoon voices and impressions",
+        "Juggling flaming torches",
+        "Playing accordion solos"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fhs-018",
+      "q": "What kind of show is Full House?",
+      "choices": [
+        "Game show",
+        "Late-night talk show",
+        "Family sitcom",
+        "Prime-time soap opera"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fhs-019",
+      "q": "What was the name of Danny's late wife?",
+      "choices": [
+        "Rebecca",
+        "Vicky",
+        "Joanna",
+        "Pamela"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fhs-020",
+      "q": "Who is D.J.'s boyfriend, whom she later marries in Fuller House?",
+      "choices": [
+        "Steve Hale",
+        "Nelson Burkhart",
+        "Vinnie",
+        "Kirk Gleason"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fhs-021",
+      "q": "What is the name of Jesse's band?",
+      "choices": [
+        "The Bay City Rollers",
+        "Jesse and the Rippers",
+        "Jesse and the Jets",
+        "The Tanner Boys"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fhs-022",
+      "q": "What is the name of the Tanners' golden retriever?",
+      "choices": [
+        "Buster",
+        "Max",
+        "Comet",
+        "Buddy"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fhs-023",
+      "q": "What is the family's last name?",
+      "choices": [
+        "Katsopolis",
+        "Gladstone",
+        "Fuller",
+        "Tanner"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fhs-024",
+      "q": "What morning show does Danny Tanner host?",
+      "choices": [
+        "Wake Up, San Francisco",
+        "Good Morning, Bay Area",
+        "Sunrise California",
+        "Morning in America"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fhs-025",
+      "q": "Who is the youngest of the three Tanner daughters?",
+      "choices": [
+        "Kimmy",
+        "Michelle",
+        "Stephanie",
+        "D.J."
+      ],
+      "correct": 1
     }
   ]
 }

@@ -6,276 +6,276 @@
       "id": "glf-001",
       "q": "How many holes are in a standard round of golf?",
       "choices": [
-        "18",
         "9",
         "12",
-        "24"
+        "24",
+        "18"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "glf-002",
       "q": "What is a birdie?",
       "choices": [
+        "One under par",
         "Two under par",
         "Even par",
-        "One over par",
-        "One stroke under par on a hole"
+        "One over par"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "glf-003",
       "q": "What is an eagle?",
       "choices": [
-        "Even par",
-        "One over par",
-        "Two strokes under par on a hole",
-        "One stroke under par on a hole"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "glf-004",
-      "q": "What is a bogey?",
-      "choices": [
+        "Three under par",
+        "Two under par",
         "One under par",
-        "One stroke over par on a hole",
-        "Two over par",
         "Even par"
       ],
       "correct": 1
     },
     {
+      "id": "glf-004",
+      "q": "What is a bogey?",
+      "choices": [
+        "Two over par",
+        "Even par",
+        "One over par",
+        "One under par"
+      ],
+      "correct": 2
+    },
+    {
       "id": "glf-005",
       "q": "What is par?",
       "choices": [
-        "The expected number of strokes for a hole",
-        "The hole number",
-        "The score needed to win",
-        "The tee"
+        "The number of holes being played",
+        "The number of clubs allowed in a bag",
+        "The width of the fairway",
+        "The expected number of strokes for a hole"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "glf-006",
       "q": "What is a hole-in-one?",
       "choices": [
-        "A birdie",
-        "An eagle",
-        "A bogey",
-        "Getting the ball in the hole from the tee shot"
+        "Holing the ball with a single stroke from the tee",
+        "Finishing a par three in two strokes",
+        "A score of three under par on one hole",
+        "A ball holed from inside a bunker"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "glf-007",
-      "q": "What is the tee?",
+      "q": "Where does a golfer play the first stroke of each hole?",
       "choices": [
-        "The cup",
-        "The bunker",
-        "Where you start each hole",
-        "The hole"
+        "The rough",
+        "The teeing ground",
+        "The green",
+        "The fairway"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "glf-008",
       "q": "What is a bunker?",
       "choices": [
-        "A fence",
-        "A sand trap",
-        "A water hazard",
-        "A tree"
+        "A grassy hollow",
+        "A marked drop zone",
+        "A sand-filled hazard",
+        "A water hazard"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "glf-009",
       "q": "What is a putt?",
       "choices": [
-        "A gentle stroke on the green",
-        "A drive",
-        "A chip",
-        "A pitch"
+        "A shot played from the tee",
+        "A low running chip shot",
+        "A high lofted pitch shot",
+        "A stroke played on the green"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "glf-010",
       "q": "What is the green?",
       "choices": [
-        "The tee box",
-        "The rough",
-        "The bunker",
-        "The smooth area around the hole"
+        "The putting surface around the hole",
+        "The mown strip from tee to green",
+        "The long grass bordering the fairway",
+        "The sandy hazard beside the green"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "glf-011",
       "q": "What is the rough?",
       "choices": [
-        "The tee",
-        "The cup",
+        "The sand beside the green",
         "Long grass beside the fairway",
-        "The green"
+        "The short grass of the fairway",
+        "The smooth putting surface"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "glf-012",
-      "q": "What is a fairway?",
+      "q": "What is the fairway?",
       "choices": [
-        "The gallery",
-        "The short grass path from the tee to the green",
-        "The bunker",
-        "The water hazard"
+        "The putting surface around the hole",
+        "The area where the round begins",
+        "The mown grass between tee and green",
+        "The long grass bordering the hole"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "glf-013",
       "q": "What is a driver?",
       "choices": [
-        "A club for long tee shots",
-        "A putter",
-        "A wedge",
-        "An iron"
+        "The club used on the putting green",
+        "The club used to escape bunkers",
+        "The club used for short chip shots",
+        "The club used for long tee shots"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "glf-014",
       "q": "What is a putter used for?",
       "choices": [
-        "Driving off the tee",
-        "Escaping bunkers only",
-        "Hitting from the rough only",
-        "Rolling the ball on the green"
+        "Rolling the ball on the green",
+        "Hitting long drives off the tee",
+        "Playing high shots over bunkers",
+        "Chipping out of the rough"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "glf-015",
-      "q": "What is a birdie putt / what does \"under par\" mean?",
+      "q": "What does it mean to finish a hole under par?",
       "choices": [
-        "Exactly par",
-        "A penalty",
+        "A stroke penalty was added",
         "Fewer strokes than par",
-        "More strokes than par"
+        "More strokes than par",
+        "Exactly the par score"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "glf-016",
-      "q": "What tournament is often called the \"Masters\"?",
+      "q": "Which major championship is played each year at Augusta National?",
       "choices": [
-        "The PGA Championship",
-        "The Masters at Augusta",
         "The Open Championship",
+        "The PGA Championship",
+        "The Masters",
         "The U.S. Open"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "glf-017",
       "q": "What color jacket is awarded at the Masters?",
       "choices": [
-        "Green",
         "Yellow",
         "Blue",
-        "Red"
+        "Red",
+        "Green"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "glf-018",
       "q": "How many majors are in men's professional golf?",
       "choices": [
+        "Four",
         "Two",
         "Six",
-        "Three",
-        "Four"
+        "Three"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "glf-019",
-      "q": "What is a scramble in casual golf?",
+      "q": "What is a scramble format in golf?",
       "choices": [
-        "A playoff",
-        "A bunker shot",
-        "A team format where everyone plays the best shot",
-        "A penalty"
+        "The worst score on each hole is dropped",
+        "Each shot is played from the team's best lie",
+        "Each player plays their own ball all the way",
+        "Two partners alternate shots with one ball"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "glf-020",
       "q": "What is a mulligan?",
       "choices": [
-        "A golf club",
-        "An informal do-over shot that is not official",
-        "A penalty stroke",
-        "A trophy"
+        "A shot played out of a bunker",
+        "A playoff hole after a tie",
+        "An informal replay of a bad shot",
+        "A one-stroke penalty in match play"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "glf-021",
       "q": "What is a slice?",
       "choices": [
-        "A shot that curves strongly to the right (for a right-handed player)",
-        "A perfect drive",
-        "A putt",
-        "A chip-in"
+        "A shot that curves sharply left for a right-handed golfer",
+        "A shot that flies straight with no curve at all",
+        "A shot that rolls out farther than expected",
+        "A shot that curves sharply right for a right-handed golfer"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "glf-022",
       "q": "What is a hook?",
       "choices": [
-        "A slice",
-        "A putt",
-        "An eagle",
-        "A shot that curves strongly to the left (for a right-handed player)"
+        "A shot that curves sharply left for a right-handed golfer",
+        "A shot that curves sharply right for a right-handed golfer",
+        "A shot that flies straight with no curve at all",
+        "A shot that rolls out farther than expected"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "glf-023",
       "q": "What is the cup?",
       "choices": [
-        "The trophy only",
-        "The bunker",
-        "The hole on the green",
-        "The tee"
+        "The flagstick standing in the hole",
+        "The hole itself on the green",
+        "The trophy given to the winner",
+        "The sand trap beside the green"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "glf-024",
       "q": "What is a playoff?",
       "choices": [
-        "A mulligan",
-        "Extra holes to break a tie",
-        "A penalty",
-        "A practice round"
+        "A one-stroke penalty on the card",
+        "A practice round before the event",
+        "Extra holes played to break a tie",
+        "A replay of the entire round"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "glf-025",
       "q": "What is a caddie?",
       "choices": [
-        "Someone who carries clubs and advises the player",
-        "A referee",
-        "A coach",
-        "A spectator"
+        "Referees rulings out on the course",
+        "Prepares and repairs the putting greens",
+        "Records scores for the tournament",
+        "Carries the clubs and advises the player"
       ],
-      "correct": 0
+      "correct": 3
     }
   ]
 }

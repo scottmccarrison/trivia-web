@@ -18,15 +18,15 @@
       "q": "What is the name of the alternate dimension?",
       "choices": [
         "The Nether",
+        "The Upside Down",
         "The Shadow Realm",
-        "The Dark World",
-        "The Upside Down"
+        "The Dark World"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "stg-003",
-      "q": "What is the name of the girl with special powers?",
+      "q": "What is the name of the girl with psychokinetic powers?",
       "choices": [
         "Max",
         "Robin",
@@ -37,23 +37,23 @@
     },
     {
       "id": "stg-004",
-      "q": "What is Eleven's favorite food?",
+      "q": "What is Eleven's favourite food?",
       "choices": [
         "Peanut butter sandwiches",
-        "Eggo waffles",
         "Pizza",
-        "Chocolate pudding"
+        "Chocolate pudding",
+        "Eggo waffles"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "stg-005",
       "q": "Who are the four original friends in the party?",
       "choices": [
-        "Mike, Dustin, Lucas, and Will",
-        "Steve, Robin, Nancy, and Jonathan",
-        "Hopper, Joyce, Bob, and Murray",
-        "Erica, Suzie, Max, and Billy"
+        "Mike, Dustin, Lucas and Will",
+        "Steve, Robin, Nancy and Jonathan",
+        "Hopper, Joyce, Bob and Murray",
+        "Erica, Suzie, Max and Billy"
       ],
       "correct": 0
     },
@@ -61,19 +61,19 @@
       "id": "stg-006",
       "q": "Who is the police chief who helps the kids?",
       "choices": [
-        "Owen Owens",
-        "Powell",
-        "Callahan",
-        "Jim Hopper"
+        "Murray Bauman",
+        "Jim Hopper",
+        "Officer Powell",
+        "Officer Callahan"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "stg-007",
-      "q": "Who is Will's mom?",
+      "q": "Who is Will Byers's mother?",
       "choices": [
-        "Tina",
-        "Nancy",
+        "Nancy Wheeler",
+        "Claudia Henderson",
         "Joyce Byers",
         "Karen Wheeler"
       ],
@@ -81,14 +81,14 @@
     },
     {
       "id": "stg-008",
-      "q": "What game do the boys love to play?",
+      "q": "What game do the boys love to play in the Wheeler basement?",
       "choices": [
-        "Risk",
+        "Settlers of Catan",
         "Dungeons & Dragons",
-        "Clue",
-        "Monopoly"
+        "Magic: The Gathering",
+        "Call of Cthulhu"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "stg-009",
@@ -97,46 +97,46 @@
         "The Demogorgon",
         "Vecna",
         "The Mind Flayer",
-        "The Blob"
+        "The Demodog"
       ],
       "correct": 0
     },
     {
       "id": "stg-010",
-      "q": "What does Dustin often wear?",
+      "q": "What does Dustin name the baby Demogorgon he finds in season two?",
       "choices": [
-        "A baseball cap",
-        "A bandana",
-        "A helmet",
-        "A trucker hat"
+        "Yoda",
+        "D'Artagnan",
+        "Chester",
+        "Nugget"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "stg-011",
-      "q": "What is the name of the mall in season three?",
+      "q": "What is the name of the shopping mall in season three?",
       "choices": [
+        "Hawkins Plaza",
         "The Commons",
-        "Starcourt Center",
         "Starcourt Mall",
-        "Hawkins Plaza"
+        "Hawkins Center"
       ],
       "correct": 2
     },
     {
       "id": "stg-012",
-      "q": "What is Steve's job at the mall?",
+      "q": "What job does Steve have at Starcourt Mall?",
       "choices": [
         "Movie usher",
-        "Ice cream scooper at Scoops Ahoy",
         "Lifeguard",
-        "Arcade manager"
+        "Security guard",
+        "Ice cream scooper"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "stg-013",
-      "q": "What is the name of Robin's ice cream shop?",
+      "q": "What is the name of the ice cream shop where Robin and Steve work?",
       "choices": [
         "Scoops Ahoy",
         "Starcourt Sweets",
@@ -147,58 +147,58 @@
     },
     {
       "id": "stg-014",
-      "q": "What song becomes a huge hit after season four?",
+      "q": "Which Kate Bush song surged back into the charts after season four?",
       "choices": [
-        "Master of Puppets by Metallica",
-        "Heroes by David Bowie",
-        "Every Breath You Take by The Police",
-        "Running Up That Hill by Kate Bush"
+        "Cloudbusting",
+        "Running Up That Hill",
+        "Hounds of Love",
+        "Wuthering Heights"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "stg-015",
-      "q": "What is the name of the game store club in season four?",
+      "q": "What is the name of Eddie Munson's D&D club?",
       "choices": [
+        "The Party",
         "The Rift",
-        "The D&D Club",
         "The Hellfire Club",
-        "The Party"
+        "The Dragon's Lair"
       ],
       "correct": 2
     },
     {
       "id": "stg-016",
-      "q": "Who is the girl who joins the party in season two?",
+      "q": "Which girl joins the group in season two and becomes close friends with Eleven?",
       "choices": [
         "Kali",
-        "Max",
         "Robin",
-        "Erica"
+        "Erica",
+        "Max Mayfield"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "stg-017",
-      "q": "What is Eleven's real first name in the lab?",
+      "q": "What is Eleven's birth name?",
       "choices": [
         "Jane",
-        "El",
         "Alice",
-        "Sara"
+        "Sara",
+        "Lily"
       ],
       "correct": 0
     },
     {
       "id": "stg-018",
-      "q": "What is the name of the scientist / papa figure?",
+      "q": "Who is the scientist in charge of Hawkins National Laboratory?",
       "choices": [
         "Dr. Owens",
-        "Dr. Clarke",
-        "Dr. Lin",
-        "Dr. Brenner"
+        "Dr. Brenner",
+        "Mr. Clarke",
+        "Dr. Lin"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "stg-019",
@@ -213,23 +213,23 @@
     },
     {
       "id": "stg-020",
-      "q": "What is the name of the shadow monster in later seasons?",
+      "q": "What is the name of the shadow monster in seasons two and three?",
       "choices": [
         "The Dark One",
-        "The Mind Flayer",
         "The Shadow King",
-        "The Upside Beast"
+        "The Upside Beast",
+        "The Mind Flayer"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "stg-021",
-      "q": "What is the name of the season four villain?",
+      "q": "Who is the villain of season four, also known as One?",
       "choices": [
         "Vecna",
         "The Demogorgon",
         "The Mind Flayer",
-        "The Blob"
+        "The Demodog"
       ],
       "correct": 0
     },
@@ -237,104 +237,104 @@
       "id": "stg-022",
       "q": "What is the name of Dustin's girlfriend who lives in Utah?",
       "choices": [
-        "Suzie",
         "Samantha",
+        "Suzie",
         "Sarah",
         "Stacy"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "stg-023",
-      "q": "What is the name of the older bully who gets a redemption arc?",
+      "q": "Which former bully sacrifices himself in the Starcourt Mall finale?",
       "choices": [
-        "James",
-        "Neil",
-        "Billy",
-        "Troy"
+        "Steve Harrington",
+        "Jason Carver",
+        "Billy Hargrove",
+        "Troy Walsh"
       ],
       "correct": 2
     },
     {
       "id": "stg-024",
-      "q": "What is Nancy's job interest?",
+      "q": "What career is Nancy Wheeler interested in?",
       "choices": [
         "Engineering",
-        "Journalism",
         "Nursing",
-        "Teaching"
+        "Teaching",
+        "Journalism"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "stg-025",
-      "q": "What is Jonathan's hobby?",
+      "q": "What is Jonathan Byers's main hobby?",
       "choices": [
         "Photography",
         "Painting",
         "Music",
-        "Gaming"
+        "Skateboarding"
       ],
       "correct": 0
     },
     {
       "id": "stg-026",
-      "q": "What kind of store does Robin and Steve work at?",
+      "q": "Who is the Hawkins Middle School science teacher who advises the kids?",
       "choices": [
-        "A bookstore",
-        "A pet store",
-        "A diner",
-        "An ice cream shop"
+        "Mr. Hargrove",
+        "Mr. Clarke",
+        "Mr. Harrington",
+        "Mr. Bauman"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "stg-027",
-      "q": "What is the name of the school the kids attend?",
+      "q": "What is the name of the high school the older kids attend?",
       "choices": [
         "Hawkins Prep",
         "Starcourt High",
-        "Hawkins Middle / Hawkins High",
+        "Hawkins High",
         "Hawkins Academy"
       ],
       "correct": 2
     },
     {
       "id": "stg-028",
-      "q": "What is the name of the organization running the lab?",
+      "q": "Which government department runs Hawkins National Laboratory?",
       "choices": [
-        "The Order",
-        "The Hawkins Lab / DOE project",
-        "The FBI",
-        "The SCP Foundation"
+        "Department of Defense",
+        "NASA",
+        "Department of Health",
+        "Department of Energy"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "stg-029",
-      "q": "What is the name of the game Will is especially good at?",
+      "q": "What is Joyce Byers's job in season one?",
       "choices": [
-        "Dungeons & Dragons",
-        "Chess",
-        "Checkers",
-        "Magic: The Gathering"
+        "Works at a general store",
+        "Teaches middle school",
+        "Works at the police station",
+        "Reports for the local paper"
       ],
       "correct": 0
     },
     {
       "id": "stg-030",
-      "q": "What song does Eddie play on his guitar in the season four finale?",
+      "q": "What song does Eddie Munson play on guitar in the Upside Down in the season four finale?",
       "choices": [
+        "Heroes by David Bowie",
         "Master of Puppets by Metallica",
         "Running Up That Hill by Kate Bush",
-        "Heroes by David Bowie",
-        "Under Pressure"
+        "Under Pressure by Queen and Bowie"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "stg-031",
-      "q": "What is the name of the arcade hangout?",
+      "q": "What is the name of the arcade where the kids hang out?",
       "choices": [
         "Hawkins Arcade",
         "The Rift",
@@ -348,37 +348,37 @@
       "q": "What is the name of the Hawkins newspaper?",
       "choices": [
         "The Hawkins Sun",
-        "The Hawkins Post",
         "The Hawkins Herald",
-        "The Hawkins Times"
+        "The Hawkins Times",
+        "The Hawkins Post"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "stg-033",
-      "q": "What is the name of Eleven's powers style?",
+      "q": "Which of these is one of Eleven's powers?",
       "choices": [
-        "Telekinesis / mental powers",
+        "Telekinesis",
         "Super speed",
         "Invisibility",
-        "Fire magic"
+        "Shapeshifting"
       ],
       "correct": 0
     },
     {
       "id": "stg-034",
-      "q": "What is the name of the Christmas lights scene message?",
+      "q": "What one-word message does Will spell out using Christmas lights?",
       "choices": [
-        "H-E-L-P",
-        "S-A-V-E",
-        "G-O",
-        "R-U-N"
+        "HELP",
+        "RUN",
+        "SAVE",
+        "HIDE"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "stg-035",
-      "q": "What is the name of the friend group's name for themselves?",
+      "q": "What do the four friends call their group?",
       "choices": [
         "The Squad",
         "The Crew",
@@ -389,18 +389,18 @@
     },
     {
       "id": "stg-036",
-      "q": "What is the name of the sandwich shop Jonathan and Argyle work at?",
+      "q": "What is the name of the pizza shop where Argyle works in California?",
       "choices": [
-        "Boy Pizza",
-        "Surfer Boy Pizza",
         "Hawkins Pizza",
-        "Starcourt Slices"
+        "Starcourt Slices",
+        "Palace Pizza",
+        "Surfer Boy Pizza"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "stg-037",
-      "q": "What is the name of the band Eddie loves?",
+      "q": "Which band does Eddie Munson idolise?",
       "choices": [
         "Metallica",
         "Nirvana",
@@ -411,25 +411,25 @@
     },
     {
       "id": "stg-038",
-      "q": "What is the name of the girl with powers from season two named after a number?",
+      "q": "In season two, Eleven meets another test subject known by what number?",
       "choices": [
-        "Nine",
         "Six",
-        "Eight (Kali)",
+        "Eight",
+        "Nine",
         "Seven"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "stg-039",
-      "q": "What is the name of the boy who goes missing in season one?",
+      "q": "Which boy goes missing in the first episode?",
       "choices": [
-        "Lucas Sinclair",
-        "Will Byers",
         "Mike Wheeler",
-        "Dustin Henderson"
+        "Dustin Henderson",
+        "Will Byers",
+        "Lucas Sinclair"
       ],
-      "correct": 1
+      "correct": 2
     }
   ]
 }

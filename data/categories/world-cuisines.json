@@ -4,198 +4,198 @@
   "questions": [
     {
       "id": "wcu-001",
-      "q": "What country is known for sushi?",
+      "q": "Which country is sushi originally from?",
       "choices": [
+        "South Korea",
         "Japan",
-        "Italy",
-        "Mexico",
-        "France"
+        "Vietnam",
+        "China"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wcu-002",
+      "q": "Pizza in its modern form developed in which Italian city?",
+      "choices": [
+        "Naples",
+        "Rome",
+        "Florence",
+        "Palermo"
       ],
       "correct": 0
     },
     {
-      "id": "wcu-002",
-      "q": "What country is known for pizza?",
-      "choices": [
-        "Japan",
-        "India",
-        "Brazil",
-        "Italy"
-      ],
-      "correct": 3
-    },
-    {
       "id": "wcu-003",
-      "q": "What country is known for tacos?",
+      "q": "Tacos are a signature dish of which country's cuisine?",
       "choices": [
-        "Greece",
-        "Thailand",
+        "Spain",
         "Mexico",
-        "China"
+        "Colombia",
+        "Puerto Rico"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "wcu-004",
       "q": "What is the main ingredient in traditional guacamole?",
       "choices": [
-        "Lime",
         "Avocado",
-        "Tomato",
-        "Onion"
+        "Tomatillo",
+        "Lime",
+        "Serrano chili"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "wcu-005",
-      "q": "What country is known for croissants?",
+      "q": "Which country is most closely associated with the croissant?",
       "choices": [
+        "Belgium",
+        "Austria",
         "France",
-        "Germany",
-        "Spain",
-        "Belgium"
+        "Denmark"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "wcu-006",
       "q": "What is the main ingredient in traditional hummus?",
       "choices": [
         "Lentils",
-        "Rice",
-        "Wheat",
+        "Eggplant",
+        "Sesame seeds",
         "Chickpeas"
       ],
       "correct": 3
     },
     {
       "id": "wcu-007",
-      "q": "What country is known for curry dishes?",
+      "q": "In everyday English, the word \"curry\" is most associated with the cuisine of which country?",
       "choices": [
-        "Peru",
-        "Canada",
+        "Thailand",
         "India",
-        "Italy"
+        "Indonesia",
+        "Jamaica"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "wcu-008",
       "q": "What is tofu made from?",
       "choices": [
-        "Corn",
+        "Mung beans",
+        "Chickpeas",
         "Soybeans",
-        "Rice",
-        "Wheat"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "wcu-009",
-      "q": "What country is known for paella?",
-      "choices": [
-        "Spain",
-        "Portugal",
-        "Greece",
-        "Turkey"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "wcu-010",
-      "q": "What is the primary grain in most Japanese meals?",
-      "choices": [
-        "Wheat",
-        "Corn",
-        "Barley",
         "Rice"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "wcu-011",
-      "q": "What country is known for kimchi?",
-      "choices": [
-        "Vietnam",
-        "India",
-        "South Korea",
-        "Japan"
       ],
       "correct": 2
     },
     {
-      "id": "wcu-012",
-      "q": "What type of pasta is long and thin like sticks?",
+      "id": "wcu-009",
+      "q": "Paella, the saffron rice dish, comes from which country?",
       "choices": [
-        "Penne",
-        "Spaghetti",
-        "Ravioli",
-        "Lasagna"
+        "Portugal",
+        "Spain",
+        "Morocco",
+        "Italy"
       ],
       "correct": 1
+    },
+    {
+      "id": "wcu-010",
+      "q": "Which grain is the staple of most traditional Japanese meals?",
+      "choices": [
+        "Rice",
+        "Buckwheat",
+        "Barley",
+        "Millet"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wcu-011",
+      "q": "Kimchi, the fermented vegetable side dish, comes from which country?",
+      "choices": [
+        "Japan",
+        "China",
+        "Vietnam",
+        "South Korea"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wcu-012",
+      "q": "Which pasta is long and thin like sticks?",
+      "choices": [
+        "Penne",
+        "Ravioli",
+        "Lasagna",
+        "Spaghetti"
+      ],
+      "correct": 3
     },
     {
       "id": "wcu-013",
       "q": "What is the main cheese on a classic Margherita pizza?",
       "choices": [
         "Mozzarella",
-        "Cheddar",
-        "Parmesan",
-        "Swiss"
+        "Provolone",
+        "Ricotta",
+        "Parmesan"
       ],
       "correct": 0
     },
     {
       "id": "wcu-014",
-      "q": "What country is known for fish and chips?",
+      "q": "Fish and chips is a classic takeaway dish from which country?",
       "choices": [
-        "Australia",
-        "Canada",
         "Ireland",
-        "United Kingdom"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "wcu-015",
-      "q": "What is the main ingredient in traditional falafel?",
-      "choices": [
-        "Rice",
-        "Lentils",
-        "Chickpeas or fava beans",
-        "Potatoes"
+        "Australia",
+        "United Kingdom",
+        "United States"
       ],
       "correct": 2
     },
     {
-      "id": "wcu-016",
-      "q": "What country is known for dim sum?",
+      "id": "wcu-015",
+      "q": "Egyptian ta'amiya, a regional version of falafel, is made from which legume?",
       "choices": [
-        "Malaysia",
-        "China",
-        "Thailand",
-        "Korea"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "wcu-017",
-      "q": "What spicy chili-and-garlic paste is often used in Thai cooking?",
-      "choices": [
-        "Nam prik, a chili paste",
-        "Ketchup",
-        "Mayonnaise",
-        "Mustard"
+        "Fava beans",
+        "Chickpeas",
+        "Red lentils",
+        "Black-eyed peas"
       ],
       "correct": 0
     },
     {
+      "id": "wcu-016",
+      "q": "Dim sum, a meal of small shared dishes and dumplings, originated in which country?",
+      "choices": [
+        "Vietnam",
+        "Japan",
+        "China",
+        "Thailand"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wcu-017",
+      "q": "Which chili-based condiment is a staple of Thai cooking?",
+      "choices": [
+        "Gochujang",
+        "Harissa",
+        "Sambal oelek",
+        "Nam prik"
+      ],
+      "correct": 3
+    },
+    {
       "id": "wcu-018",
-      "q": "What country is known for gelato?",
+      "q": "Gelato, the dense frozen dessert, comes from which country?",
       "choices": [
         "France",
-        "Japan",
-        "USA",
+        "Greece",
+        "Spain",
         "Italy"
       ],
       "correct": 3
@@ -204,78 +204,78 @@
       "id": "wcu-019",
       "q": "What is ceviche?",
       "choices": [
-        "A stew",
-        "A noodle soup",
-        "Raw fish cured in citrus juice",
-        "A baked bread"
+        "A citrus-cured raw fish dish",
+        "A slow-cooked lamb stew",
+        "A fried pastry filled with meat",
+        "A sweet corn pudding"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "wcu-020",
-      "q": "What country is known for pho?",
+      "q": "Pho, the aromatic noodle soup, comes from which country?",
       "choices": [
-        "India",
+        "Thailand",
         "Vietnam",
-        "China",
-        "Japan"
+        "Cambodia",
+        "China"
       ],
       "correct": 1
     },
     {
       "id": "wcu-021",
-      "q": "What is the flatbread common in Indian meals?",
+      "q": "Which flatbread is traditionally baked on the wall of a tandoor oven in Indian cooking?",
       "choices": [
-        "Naan or roti",
-        "Baguette",
-        "Pita only",
-        "Tortilla"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "wcu-022",
-      "q": "What is the main ingredient in traditional miso soup?",
-      "choices": [
-        "Tomato",
-        "Cheese",
-        "Cream",
-        "Soybean paste (miso)"
+        "Pita",
+        "Focaccia",
+        "Lavash",
+        "Naan"
       ],
       "correct": 3
     },
     {
-      "id": "wcu-023",
-      "q": "What country is known for chocolate (high-quality bars)?",
+      "id": "wcu-022",
+      "q": "What gives miso soup its characteristic base?",
       "choices": [
-        "Kenya",
-        "Nepal",
-        "Belgium and Switzerland",
-        "Iceland"
+        "Fermented soybean paste",
+        "Simmered pork bones",
+        "Fermented cabbage brine",
+        "Ground toasted sesame"
       ],
-      "correct": 2
+      "correct": 0
+    },
+    {
+      "id": "wcu-023",
+      "q": "Which country is renowned for praline chocolates and the brands Godiva and Neuhaus?",
+      "choices": [
+        "Switzerland",
+        "Belgium",
+        "Austria",
+        "Netherlands"
+      ],
+      "correct": 1
     },
     {
       "id": "wcu-024",
       "q": "What is ramen?",
       "choices": [
-        "A sandwich",
-        "Japanese noodle soup",
-        "A type of sushi",
-        "A dessert"
+        "A Japanese noodle soup",
+        "A Korean grilled meat dish",
+        "A Chinese steamed dumpling",
+        "A Japanese grilled skewer"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "wcu-025",
-      "q": "What is the traditional Mexican corn dough used for tortillas?",
+      "q": "What is the traditional corn dough used to make Mexican tortillas called?",
       "choices": [
+        "Arepa",
+        "Pupusa",
         "Masa",
-        "Wheat flour only",
-        "Rice flour",
-        "Potato starch"
+        "Gnocchi"
       ],
-      "correct": 0
+      "correct": 2
     }
   ]
 }

@@ -22,18 +22,18 @@
         "J.P. Morgan",
         "John D. Rockefeller"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "gld-003",
-      "q": "What transcontinental railroad was completed at Promontory Summit in 1869?",
+      "q": "Which two railroad companies met at Promontory Summit, Utah, in 1869?",
       "choices": [
-        "Santa Fe Railroad",
-        "Baltimore and Ohio",
-        "Pennsylvania Railroad",
-        "First Transcontinental Railroad"
+        "Central Pacific and Union Pacific",
+        "Southern Pacific and Northern Pacific",
+        "Santa Fe and Baltimore & Ohio",
+        "Pennsylvania and New York Central"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "gld-004",
@@ -44,7 +44,7 @@
         "Plymouth Rock",
         "Liberty Island"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "gld-005",
@@ -66,16 +66,16 @@
         "Pan-American Exposition",
         "Louisiana Purchase Exposition"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "gld-007",
       "q": "What labor holiday grew out of the U.S. labor movement in the 1880s?",
       "choices": [
         "Memorial Day",
-        "Labor Day",
         "Independence Day",
-        "Thanksgiving"
+        "Thanksgiving",
+        "Labor Day"
       ],
       "correct": 3
     },
@@ -83,34 +83,34 @@
       "id": "gld-008",
       "q": "Who was the steel magnate who wrote 'The Gospel of Wealth'?",
       "choices": [
+        "Andrew Carnegie",
         "Henry Clay Frick",
         "John D. Rockefeller",
-        "J.P. Morgan",
-        "Andrew Carnegie"
+        "J.P. Morgan"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "gld-009",
-      "q": "What 1869 event linked the Central Pacific and Union Pacific railroads?",
+      "q": "Which banker financed the 1901 deal that created U.S. Steel?",
       "choices": [
-        "Homestead Strike",
-        "Completion of the transcontinental railroad",
-        "Panic of 1893",
-        "Haymarket affair"
+        "Andrew Carnegie",
+        "J.P. Morgan",
+        "John D. Rockefeller",
+        "Cornelius Vanderbilt"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "gld-010",
       "q": "Which inventor is associated with the phonograph and Menlo Park?",
       "choices": [
+        "Thomas Edison",
         "Samuel Morse",
         "Alexander Graham Bell",
-        "Nikola Tesla",
-        "Thomas Edison"
+        "Nikola Tesla"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "gld-011",
@@ -125,36 +125,36 @@
     },
     {
       "id": "gld-012",
-      "q": "What financial panic in 1893 led to a severe economic depression?",
+      "q": "Which economic panic ushered in a severe depression in the mid-1890s?",
       "choices": [
-        "Panic of 1907",
         "Panic of 1873",
         "Panic of 1893",
-        "Great Depression"
+        "Panic of 1907",
+        "Panic of 1884"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "gld-013",
       "q": "Who was the telephone inventor associated with the Gilded Age?",
       "choices": [
-        "Alexander Graham Bell",
         "Elisha Gray",
         "Thomas Edison",
-        "Guglielmo Marconi"
+        "Guglielmo Marconi",
+        "Alexander Graham Bell"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "gld-014",
       "q": "What 1886 labor rally in Chicago is commemorated by May Day?",
       "choices": [
         "Homestead Strike",
-        "Haymarket affair",
         "Pullman Strike",
+        "Haymarket affair",
         "Triangle Shirtwaist fire"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "gld-015",
@@ -169,113 +169,113 @@
     },
     {
       "id": "gld-016",
-      "q": "What era is called the Gilded Age in US history?",
+      "q": "Approximately which decades are known as the Gilded Age?",
       "choices": [
-        "The Civil War",
-        "World War I",
-        "The Great Depression",
-        "A late-1800s boom of industry and wealth"
+        "The 1820s and 1830s",
+        "The 1840s and 1850s",
+        "The 1870s to about 1900",
+        "The 1930s and 1940s"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "gld-017",
-      "q": "What industry boomed with railroads and steel in the Gilded Age?",
+      "q": "Which industry's explosive growth defined the Gilded Age economy?",
       "choices": [
-        "Industrial manufacturing",
-        "Space travel",
-        "The internet",
-        "Farming only"
+        "Manufacturing and heavy industry",
+        "Cotton and tobacco planting",
+        "Fur trading with Native trappers",
+        "Shipbuilding and whaling"
       ],
       "correct": 0
     },
     {
       "id": "gld-018",
-      "q": "What city became a major railroad hub in the Gilded Age?",
+      "q": "Which city became the nation's leading railroad hub by the late 1800s?",
       "choices": [
+        "Chicago",
         "Miami",
         "New Orleans",
-        "Chicago",
         "Philadelphia"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "gld-019",
-      "q": "What is a monopoly?",
+      "q": "What is a monopoly in business?",
       "choices": [
-        "A school",
-        "A church",
+        "A merger of two competing firms",
+        "A tax levied on imported goods",
         "Control of a market by one company",
-        "A type of farm"
+        "A partnership between two railroads"
       ],
       "correct": 2
     },
     {
       "id": "gld-020",
-      "q": "What labor movement grew in the Gilded Age?",
+      "q": "Who led the American Federation of Labor for decades around 1900?",
       "choices": [
-        "The civil rights march",
-        "The women's suffrage parade only",
-        "The labor movement",
-        "The temperance crusade only"
+        "Eugene V. Debs",
+        "Terence V. Powderly",
+        "John L. Lewis",
+        "Samuel Gompers"
       ],
       "correct": 3
     },
     {
       "id": "gld-021",
-      "q": "Who were some famous industrialists of the Gilded Age?",
+      "q": "Who co-wrote the 1873 novel 'The Gilded Age: A Tale of Today', which named the era?",
       "choices": [
-        "Carnegie, Rockefeller, and Morgan",
-        "Washington and Jefferson",
-        "King and Parks",
-        "Armstrong and Aldrin"
+        "Henry James",
+        "Mark Twain",
+        "Edith Wharton",
+        "William Dean Howells"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "gld-022",
-      "q": "What does 'robber baron' refer to?",
+      "q": "What did critics mean by 'robber baron' in the Gilded Age?",
       "choices": [
-        "Train robbers only",
-        "Wealthy industrialists who used ruthless tactics",
-        "Cowboys",
-        "Pirates"
+        "Bankers who embezzled depositors' funds",
+        "Outlaws who robbed trains in the West",
+        "Politicians who sold votes in city machines",
+        "Industrialists who amassed wealth through ruthless tactics"
       ],
       "correct": 3
     },
     {
       "id": "gld-023",
-      "q": "What was a sweatshop?",
+      "q": "What was a sweatshop in the Gilded Age?",
       "choices": [
-        "A bakery",
-        "A school",
-        "A factory with harsh working conditions",
-        "A gym"
+        "A union hall where strikes were organized",
+        "A shop selling imported luxury goods",
+        "A factory with harsh conditions and long hours",
+        "A mill powered by steam engines"
       ],
       "correct": 2
     },
     {
       "id": "gld-024",
-      "q": "What immigration wave filled US cities in the Gilded Age?",
+      "q": "In the Gilded Age, 'new immigrants' increasingly came from which region?",
       "choices": [
-        "No immigration",
-        "Large European immigration",
-        "Space aliens",
-        "Only local migration"
+        "Northern and Western Europe",
+        "East Asia",
+        "Central and South America",
+        "Southern and Eastern Europe"
       ],
       "correct": 3
     },
     {
       "id": "gld-025",
-      "q": "What invention lit cities in the Gilded Age?",
+      "q": "What electrical standard did George Westinghouse champion against Thomas Edison in the 1880s?",
       "choices": [
-        "The electric light",
-        "The car",
-        "The airplane",
-        "The computer"
+        "Direct current",
+        "Wireless transmission",
+        "Alternating current",
+        "Battery storage"
       ],
-      "correct": 0
+      "correct": 2
     }
   ]
 }

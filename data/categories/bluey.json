@@ -6,7 +6,7 @@
       "id": "blu-001",
       "q": "What kind of dog is Bluey?",
       "choices": [
-        "A Blue Heeler (Australian Cattle Dog)",
+        "A Blue Heeler",
         "A Golden Retriever",
         "A Dalmatian",
         "A Beagle"
@@ -180,7 +180,7 @@
     },
     {
       "id": "blu-017",
-      "q": "Who is Bluey's teacher at kindy?",
+      "q": "Who is Bluey's teacher at school?",
       "choices": [
         "Calypso",
         "Chilli",
@@ -246,7 +246,7 @@
     },
     {
       "id": "blu-023",
-      "q": "What is Bluey's catchphrase?",
+      "q": "What is Chilli's catchphrase?",
       "choices": [
         "Ta-da!",
         "Crikey!",
@@ -323,7 +323,7 @@
     },
     {
       "id": "blu-030",
-      "q": "What is the name of the shy friend who is a Beagle?",
+      "q": "What is the name of Bluey's Beagle friend?",
       "choices": [
         "Coco",
         "Honey",
@@ -411,7 +411,7 @@
     },
     {
       "id": "blu-038",
-      "q": "What network makes Bluey in Australia?",
+      "q": "What network airs Bluey in Australia?",
       "choices": [
         "Cartoon Network",
         "ABC Kids",
@@ -422,12 +422,12 @@
     },
     {
       "id": "blu-039",
-      "q": "What is the name of the episode where they play \"Hotel\"?",
+      "q": "How old is Bluey when the series begins?",
       "choices": [
-        "Hospital",
-        "Shops",
-        "Hotel",
-        "Airport"
+        "4",
+        "5",
+        "6",
+        "7"
       ],
       "correct": 2
     },
@@ -444,18 +444,18 @@
     },
     {
       "id": "blu-041",
-      "q": "What is the outdoor adventure episode called?",
+      "q": "Which Australian state is Bluey set in?",
       "choices": [
-        "The Creek",
-        "The Beach",
-        "The Mountain",
-        "The Desert"
+        "Queensland",
+        "New South Wales",
+        "Victoria",
+        "Western Australia"
       ],
       "correct": 0
     },
     {
       "id": "blu-042",
-      "q": "What pretend game is about running a shop?",
+      "q": "Which game does Bluey almost ruin by endlessly changing everyone's roles?",
       "choices": [
         "Hotel",
         "Shops",
@@ -477,11 +477,11 @@
     },
     {
       "id": "blu-044",
-      "q": "What is the pretend horse game called?",
+      "q": "What game do the kids invent where Sparkles marries Gallahop?",
       "choices": [
         "Hotel",
         "Shops",
-        "Camping",
+        "Bus Drivers",
         "Horsey Wedding"
       ],
       "correct": 3
@@ -510,23 +510,23 @@
     },
     {
       "id": "blu-047",
-      "q": "What is the name of the episode where Bluey and Mum spend the day at the beach?",
+      "q": "Who voices Chilli Heeler?",
       "choices": [
-        "The Beach",
-        "The Creek",
-        "The Pool",
-        "Camping"
+        "Melanie Zanetti",
+        "Rose Byrne",
+        "Miranda Tapsell",
+        "Kate Miller-Heidke"
       ],
       "correct": 0
     },
     {
       "id": "blu-048",
-      "q": "What is the name of the episode where the kids learn to ride bikes?",
+      "q": "What is the name of Chilli's older sister?",
       "choices": [
-        "Bike",
-        "Handstand",
-        "Baby Race",
-        "Keepy Uppy"
+        "Brandy",
+        "Trixie",
+        "Frisky",
+        "Wendy"
       ],
       "correct": 0
     },
@@ -543,7 +543,7 @@
     },
     {
       "id": "blu-050",
-      "q": "What is the name of the game where Bluey and Bingo pretend to be grannies?",
+      "q": "Which pretend game features the characters Janet and Rita?",
       "choices": [
         "Grannies",
         "Horsey Wedding",

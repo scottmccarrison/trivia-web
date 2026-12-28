@@ -8,10 +8,10 @@
       "choices": [
         "Pascal",
         "Watt",
-        "Joule",
-        "Newton"
+        "Newton",
+        "Joule"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "phy-002",
@@ -19,50 +19,50 @@
       "choices": [
         "Watt",
         "Newton",
-        "Joule",
-        "Pascal"
+        "Pascal",
+        "Joule"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "phy-003",
       "q": "Who formulated the three laws of motion?",
       "choices": [
-        "Albert Einstein",
+        "Isaac Newton",
         "Galileo Galilei",
         "Nikola Tesla",
-        "Isaac Newton"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "phy-004",
-      "q": "What is the speed of light in vacuum approximately?",
-      "choices": [
-        "3,000 km/s",
-        "3,000,000 km/s",
-        "30,000 km/s",
-        "300,000 km/s"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "phy-005",
-      "q": "What theory did Einstein publish in 1905 about space and time?",
-      "choices": [
-        "Special relativity",
-        "General relativity",
-        "Quantum mechanics",
-        "String theory"
+        "Albert Einstein"
       ],
       "correct": 0
     },
     {
-      "id": "phy-006",
-      "q": "What force pulls objects toward Earth?",
+      "id": "phy-004",
+      "q": "What is the speed of light in a vacuum, approximately?",
       "choices": [
-        "Friction",
+        "3,000 km/s",
+        "300,000 km/s",
+        "30,000 km/s",
+        "3,000,000 km/s"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "phy-005",
+      "q": "Which theory did Einstein publish in 1905, redefining space and time?",
+      "choices": [
+        "General relativity",
+        "Quantum mechanics",
+        "Special relativity",
+        "String theory"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "phy-006",
+      "q": "Which force keeps the Moon in orbit around Earth?",
+      "choices": [
         "Magnetism",
+        "Friction",
         "Tension",
         "Gravity"
       ],
@@ -70,7 +70,7 @@
     },
     {
       "id": "phy-007",
-      "q": "What is the unit of electrical resistance?",
+      "q": "What is the SI unit of electrical resistance?",
       "choices": [
         "Volt",
         "Ampere",
@@ -81,89 +81,89 @@
     },
     {
       "id": "phy-008",
-      "q": "What particle carries a negative electric charge?",
+      "q": "Which of these particles carries a negative electric charge?",
       "choices": [
+        "Electron",
         "Neutron",
         "Proton",
-        "Photon",
-        "Electron"
+        "Photon"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "phy-009",
-      "q": "What is the tendency of an object to resist changes in motion?",
+      "q": "What is an object's tendency to resist a change in its motion called?",
       "choices": [
-        "Inertia",
         "Momentum",
-        "Inclination",
-        "Impulse"
+        "Inertia",
+        "Impulse",
+        "Acceleration"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "phy-010",
       "q": "What is the SI unit of power?",
       "choices": [
         "Newton",
-        "Watt",
         "Joule",
-        "Pascal"
+        "Pascal",
+        "Watt"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "phy-011",
+      "q": "What does Newton's second law of motion state?",
+      "choices": [
+        "Every action has an equal and opposite reaction",
+        "An object at rest stays at rest unless acted on",
+        "Force equals mass times acceleration",
+        "Energy cannot be created or destroyed"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "phy-012",
+      "q": "What is the approximate acceleration due to gravity at Earth's surface?",
+      "choices": [
+        "9.8 m/s²",
+        "1.6 m/s²",
+        "3.7 m/s²",
+        "24.8 m/s²"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "phy-013",
+      "q": "What is it called when a prism splits white light into colours because refraction depends on wavelength?",
+      "choices": [
+        "Diffraction",
+        "Polarization",
+        "Dispersion",
+        "Interference"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "phy-014",
+      "q": "What is the SI unit of frequency?",
+      "choices": [
+        "Decibel",
+        "Hertz",
+        "Watt",
+        "Second"
       ],
       "correct": 1
     },
     {
-      "id": "phy-011",
-      "q": "What is Newton's second law of motion?",
-      "choices": [
-        "Force equals mass times acceleration",
-        "Every action has an equal and opposite reaction",
-        "Objects at rest stay at rest",
-        "Energy cannot be created or destroyed"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "phy-012",
-      "q": "What is the acceleration due to gravity on Earth approximately?",
-      "choices": [
-        "9.8 m/s",
-        "1.6 m/s^2",
-        "32 m/s^2 only as ft",
-        "9.8 m/s^2"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "phy-013",
-      "q": "What phenomenon splits white light into a spectrum?",
-      "choices": [
-        "Dispersion",
-        "Reflection",
-        "Refraction",
-        "Diffraction"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "phy-014",
-      "q": "What is the unit of frequency?",
-      "choices": [
-        "Second",
-        "Meter",
-        "Watt",
-        "Hertz"
-      ],
-      "correct": 3
-    },
-    {
       "id": "phy-015",
-      "q": "What unit is used to measure electric current?",
+      "q": "What is the product of an object's mass and its velocity called?",
       "choices": [
-        "Volt",
-        "Ohm",
-        "Watt",
-        "Ampere"
+        "Impulse",
+        "Inertia",
+        "Acceleration",
+        "Momentum"
       ],
       "correct": 3
     },
@@ -171,111 +171,111 @@
       "id": "phy-016",
       "q": "What is the approximate speed of sound in air at room temperature?",
       "choices": [
-        "About 300 km/s",
-        "About 30 km/s",
-        "About 0.34 km/s",
-        "About 3 km/s"
+        "About 34 metres per second",
+        "About 340 metres per second",
+        "About 3,400 metres per second",
+        "About 30,000 metres per second"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "phy-017",
-      "q": "What is the unit of electric potential difference?",
+      "q": "What is the SI unit of electric potential difference?",
       "choices": [
         "Ampere",
         "Ohm",
         "Volt",
-        "Watt"
+        "Coulomb"
       ],
       "correct": 2
     },
     {
       "id": "phy-018",
-      "q": "What is energy?",
+      "q": "What kind of energy does a moving object have because of its motion?",
       "choices": [
-        "A force only",
-        "A type of matter",
-        "The ability to do work",
-        "A type of wave"
+        "Kinetic energy",
+        "Potential energy",
+        "Chemical energy",
+        "Nuclear energy"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "phy-019",
-      "q": "What is the law that for every action there is an equal and opposite reaction?",
+      "q": "Which law states that every action has an equal and opposite reaction?",
       "choices": [
         "Newton's first law",
-        "Newton's third law",
         "Newton's second law",
-        "Law of gravity"
+        "Newton's law of gravitation",
+        "Newton's third law"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "phy-020",
-      "q": "What is the law of conservation of energy?",
+      "q": "What does the law of conservation of energy state?",
       "choices": [
-        "Energy can be created but not destroyed",
-        "Energy cannot be created or destroyed, only transformed",
-        "Energy always increases",
-        "Energy is a type of force"
+        "Energy is never created or destroyed, only transformed",
+        "Energy is always created whenever work is done",
+        "Energy is destroyed whenever friction acts",
+        "Energy constantly increases in a closed system"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "phy-021",
-      "q": "What is a wavelength?",
+      "q": "What is the wavelength of a wave?",
       "choices": [
-        "The distance between wave peaks",
-        "The height of a wave",
-        "The speed of a wave",
-        "A type of particle"
+        "The height of a crest above the rest position",
+        "The distance between successive crests",
+        "The number of crests passing a point each second",
+        "The time taken for one complete vibration"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "phy-022",
       "q": "What is absolute zero?",
       "choices": [
-        "The speed of light",
-        "The coldest weather on Earth",
-        "A type of magnet",
-        "The lowest possible temperature"
+        "The freezing point of pure water",
+        "The coldest temperature ever recorded on Earth",
+        "The boiling point of liquid nitrogen",
+        "The lowest theoretically possible temperature"
       ],
       "correct": 3
     },
     {
       "id": "phy-023",
-      "q": "What is the study of motion called?",
+      "q": "Which branch of physics deals with motion and the forces that cause it?",
       "choices": [
+        "Mechanics",
         "Thermodynamics",
         "Optics",
-        "Mechanics",
         "Electromagnetism"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "phy-024",
+      "q": "Which of these is one of the four fundamental interactions in nature?",
+      "choices": [
+        "Friction",
+        "Air resistance",
+        "Gravity",
+        "Tension"
       ],
       "correct": 2
     },
     {
-      "id": "phy-024",
-      "q": "What is a force?",
-      "choices": [
-        "A push or a pull",
-        "A type of energy",
-        "A type of wave",
-        "A unit of mass"
-      ],
-      "correct": 0
-    },
-    {
       "id": "phy-025",
-      "q": "What is friction?",
+      "q": "In which direction does friction act between two surfaces?",
       "choices": [
-        "A force that resists motion",
-        "A type of energy",
-        "A unit of power",
-        "A kind of wave"
+        "In the same direction as the motion",
+        "Perpendicular to the surface",
+        "Straight down toward the ground",
+        "Opposing the relative motion"
       ],
-      "correct": 0
+      "correct": 3
     }
   ]
 }

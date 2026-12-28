@@ -4,23 +4,23 @@
   "questions": [
     {
       "id": "hck-001",
-      "q": "How many players per team are on the ice (including the goalie)?",
+      "q": "How many players per team are on the ice, including the goalie?",
       "choices": [
-        "Six",
-        "Five",
         "Seven",
-        "Four"
+        "Four",
+        "Six",
+        "Five"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "hck-002",
-      "q": "What is a goal worth?",
+      "q": "How many points is a single goal worth on the scoreboard?",
       "choices": [
-        "Two points",
-        "Three points",
-        "Six points",
-        "One point"
+        "Two",
+        "Three",
+        "Four",
+        "One"
       ],
       "correct": 3
     },
@@ -28,12 +28,12 @@
       "id": "hck-003",
       "q": "How many periods are in a hockey game?",
       "choices": [
-        "Four",
-        "One",
         "Three",
-        "Two"
+        "Two",
+        "Four",
+        "One"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "hck-004",
@@ -50,43 +50,43 @@
       "id": "hck-005",
       "q": "What is it called when a player scores three goals in one game?",
       "choices": [
-        "A hat trick",
-        "A brace",
         "A power play",
-        "A shutout"
+        "A shutout",
+        "A hat trick",
+        "A brace"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "hck-006",
-      "q": "What is a power play?",
+      "q": "When does a team have a power play?",
       "choices": [
-        "A faceoff",
-        "A shootout",
-        "An icing call",
-        "When one team has more players on the ice due to a penalty"
+        "When both teams are at full strength",
+        "When the goalie is pulled for an extra skater",
+        "When play resumes with a faceoff at centre ice",
+        "When the other team has a player in the penalty box"
       ],
       "correct": 3
     },
     {
       "id": "hck-007",
-      "q": "What is a penalty box?",
+      "q": "Where does a penalized player serve their time?",
       "choices": [
-        "The bench",
+        "The penalty box",
+        "The team bench",
         "The locker room",
-        "Where a player sits after taking a penalty",
-        "The goal"
+        "The press box"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "hck-008",
       "q": "What is a slap shot?",
       "choices": [
-        "A faceoff",
+        "A shot taken while sliding",
         "A hard shot with a big wind-up",
-        "A soft pass",
-        "A save"
+        "A quick snap off the wrists",
+        "A soft pass to a teammate"
       ],
       "correct": 1
     },
@@ -94,43 +94,43 @@
       "id": "hck-009",
       "q": "What is a wrist shot?",
       "choices": [
-        "A quick shot using a wrist snap",
-        "A slap shot",
-        "A body check",
-        "An icing call"
+        "A shot taken from behind the net",
+        "A shot taken while kneeling",
+        "A quick shot snapped off the wrists",
+        "A big wind-up slap shot"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "hck-010",
-      "q": "What is a hat trick celebrated with?",
+      "q": "How do fans celebrate a hat trick?",
       "choices": [
-        "A cake",
-        "A parade",
-        "A medal",
-        "Fans throwing hats on the ice"
+        "The team skates a lap of honour",
+        "The referee awards a medal",
+        "A cannon is fired at centre ice",
+        "They throw hats onto the ice"
       ],
       "correct": 3
     },
     {
       "id": "hck-011",
-      "q": "What is the Stanley Cup?",
+      "q": "Which trophy is awarded to the NHL playoff champion?",
       "choices": [
-        "The NBA championship trophy",
-        "The FIFA World Cup",
-        "The NHL championship trophy",
-        "The Super Bowl trophy"
+        "The Stanley Cup",
+        "The Presidents' Trophy",
+        "The Hart Trophy",
+        "The Conn Smythe Trophy"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "hck-012",
       "q": "What is a faceoff?",
       "choices": [
-        "A line change",
-        "Dropping the puck to start or restart play",
-        "A penalty",
-        "A goal"
+        "Both teams change their lines at once",
+        "The puck is dropped between two opposing players",
+        "The puck is shot the length of the ice",
+        "The goalie freezes the puck for a whistle"
       ],
       "correct": 1
     },
@@ -138,21 +138,21 @@
       "id": "hck-013",
       "q": "What is icing?",
       "choices": [
-        "Shooting the puck across both red lines without it being touched",
-        "A goal",
-        "A penalty shot",
-        "A hat trick"
+        "Shooting the puck the length of the ice untouched",
+        "Passing the puck out from behind the net",
+        "A shot saved and held by the goalie",
+        "A skater entering the zone ahead of the puck"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "hck-014",
       "q": "What is a shutout?",
       "choices": [
-        "A hat trick",
-        "A power play",
-        "A fight",
-        "A goalie allowing zero goals"
+        "The goalie makes thirty saves in a game",
+        "A team wins by five or more goals",
+        "A game is decided by a shootout",
+        "The opposing team scores no goals at all"
       ],
       "correct": 3
     },
@@ -160,34 +160,34 @@
       "id": "hck-015",
       "q": "What is a breakaway?",
       "choices": [
-        "A faceoff",
-        "A line change",
-        "A player skating alone toward the goalie",
-        "A fight"
+        "A skater goes in alone on the goalie",
+        "A defenceman joins the rush up the ice",
+        "The goalie leaves the net to play the puck",
+        "Two players drop the gloves at centre ice"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "hck-016",
       "q": "What is a body check?",
       "choices": [
-        "A save",
-        "Legal contact to separate a player from the puck",
-        "Always a penalty",
-        "A goal"
+        "A trip made with the leg or knee",
+        "Legal contact used to separate a player from the puck",
+        "Any contact made away from the puck",
+        "A swing of the stick at an opponent"
       ],
       "correct": 1
     },
     {
       "id": "hck-017",
-      "q": "What is the blue line used for?",
+      "q": "What are the two blue lines on the ice used for?",
       "choices": [
-        "Offside and zone markings",
-        "A goal line",
-        "A bench line",
-        "A fan line"
+        "Marking where the team benches sit",
+        "Marking the faceoff dots in each zone",
+        "Marking the zones and judging offside",
+        "Marking the goal line and the creases"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "hck-018",
@@ -202,14 +202,14 @@
     },
     {
       "id": "hck-019",
-      "q": "What is a major penalty?",
+      "q": "How long is a major penalty?",
       "choices": [
-        "One minute",
+        "Five minutes",
+        "Two minutes",
         "Ten minutes",
-        "Five minutes in the penalty box",
-        "Two minutes"
+        "One minute"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "hck-020",
@@ -224,23 +224,23 @@
     },
     {
       "id": "hck-021",
-      "q": "What is overtime called in the NHL playoffs?",
+      "q": "How is overtime decided in the NHL playoffs?",
       "choices": [
-        "Sudden death",
-        "A shootout every time",
-        "Penalty kicks",
-        "Extra innings"
+        "A single shootout round only",
+        "Ten minutes, then the game is tied",
+        "Full 20-minute sudden-death periods",
+        "Five minutes, then a shootout"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "hck-022",
-      "q": "What do players wear on their hands?",
+      "q": "What do skaters wear on their hands?",
       "choices": [
-        "Mittens",
-        "Nothing",
-        "Braces",
-        "Gloves"
+        "Wool mittens",
+        "Leather gauntlets",
+        "Wrist sweatbands",
+        "Hockey gloves"
       ],
       "correct": 3
     },
@@ -248,34 +248,34 @@
       "id": "hck-023",
       "q": "What is a goalie's stick used for?",
       "choices": [
-        "Taking faceoffs only",
-        "Checking opponents from behind",
         "Stopping and playing the puck",
-        "Scoring goals"
+        "Taking faceoffs at centre ice",
+        "Checking opponents in the corner",
+        "Serving penalties for teammates"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "hck-024",
-      "q": "What is a delayed penalty?",
+      "q": "What happens on a delayed penalty call?",
       "choices": [
-        "A hat trick",
+        "A penalty shot is awarded straight away",
         "Play continues until the offending team touches the puck",
-        "The game stops instantly",
-        "A goal"
+        "Play stops immediately at the whistle",
+        "The penalized player leaves the ice at once"
       ],
       "correct": 1
     },
     {
       "id": "hck-025",
-      "q": "What surface is hockey played on?",
+      "q": "How long is the ice surface in a standard NHL rink?",
       "choices": [
-        "Ice",
-        "Grass",
-        "Turf",
-        "Hardwood"
+        "300 feet",
+        "185 feet",
+        "200 feet",
+        "150 feet"
       ],
-      "correct": 0
+      "correct": 2
     }
   ]
 }

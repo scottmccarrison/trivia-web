@@ -4,278 +4,278 @@
   "questions": [
     {
       "id": "inv-001",
-      "q": "Who is credited with inventing the practical incandescent light bulb?",
+      "q": "Who is credited with developing the first commercially practical incandescent light bulb?",
       "choices": [
-        "Thomas Edison",
-        "Humphry Davy",
         "Nikola Tesla",
-        "Alexander Graham Bell"
+        "Thomas Edison",
+        "Alexander Graham Bell",
+        "Guglielmo Marconi"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "inv-002",
-      "q": "Who invented the telephone?",
+      "q": "Who received the first US patent for a practical telephone, in 1876?",
       "choices": [
-        "Alexander Graham Bell",
+        "Samuel Morse",
         "Thomas Edison",
-        "Guglielmo Marconi",
-        "Elisha Gray"
+        "Alexander Graham Bell",
+        "Elisha Otis"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "inv-003",
-      "q": "Which brothers are credited with the first powered airplane flight?",
+      "q": "Which brothers made the first powered and controlled airplane flight, in 1903?",
       "choices": [
-        "Lumiere brothers",
-        "Bell brothers",
-        "Wright brothers",
-        "Wright cousins"
+        "The Lumière brothers",
+        "The Montgolfier brothers",
+        "The Duryea brothers",
+        "The Wright brothers"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "inv-004",
-      "q": "Who is associated with the development of the World Wide Web?",
+      "q": "Who invented the World Wide Web, proposing it at CERN in 1989?",
       "choices": [
-        "Steve Jobs",
         "Tim Berners-Lee",
-        "Bill Gates",
-        "Vint Cerf"
+        "Vint Cerf",
+        "Marc Andreessen",
+        "Steve Wozniak"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "inv-005",
-      "q": "What printing technology did Johannes Gutenberg develop?",
+      "q": "What printing technology did Johannes Gutenberg develop in Europe around 1440?",
       "choices": [
-        "Movable-type printing press",
-        "Typewriter",
-        "Lithography",
-        "Offset printing"
+        "The rotary printing press",
+        "The movable-type printing press",
+        "Lithographic printing",
+        "The typewriter"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "inv-006",
-      "q": "Who discovered penicillin?",
+      "q": "What did the English chemist John Walker invent in 1826, making fire-lighting much easier?",
       "choices": [
-        "Joseph Lister",
-        "Louis Pasteur",
-        "Robert Koch",
-        "Alexander Fleming"
+        "The friction match",
+        "The flintlock",
+        "The cigarette lighter",
+        "The tinderbox"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "inv-007",
-      "q": "What device did Samuel Morse help develop for long-distance communication?",
+      "q": "Samuel Morse helped develop which long-distance communication device?",
       "choices": [
-        "Radio",
-        "Telephone",
-        "Fax machine",
-        "Telegraph"
+        "The telephone",
+        "The radio",
+        "The phonograph",
+        "The electric telegraph"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "inv-008",
-      "q": "Who is credited with inventing the first successful polio vaccine?",
+      "q": "Who created the first widely used inactivated polio vaccine, declared safe in 1955?",
       "choices": [
-        "Louis Pasteur",
         "Jonas Salk",
-        "Albert Sabin only",
-        "Edward Jenner"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "inv-009",
-      "q": "What everyday fastener did Whitney help popularize in manufacturing?",
-      "choices": [
-        "Interchangeable parts system",
-        "Zipper",
-        "Velcro",
-        "Safety pin"
+        "Albert Sabin",
+        "Edward Jenner",
+        "Louis Pasteur"
       ],
       "correct": 0
     },
     {
-      "id": "inv-010",
-      "q": "Who invented the first practical camera photograph process with Nipce heritage?",
+      "id": "inv-009",
+      "q": "Which machine did Eli Whitney patent in 1794, mechanising the separation of seeds from fibre?",
       "choices": [
-        "Polaroid",
-        "Kodak Brownie",
-        "George Eastman",
-        "Louis Daguerre"
+        "The spinning jenny",
+        "The cotton gin",
+        "The mechanical reaper",
+        "The power loom"
       ],
       "correct": 1
     },
     {
-      "id": "inv-011",
-      "q": "What engine type is associated with James Watt's improvements?",
+      "id": "inv-010",
+      "q": "Which 1839 photographic process, named after Louis Daguerre, used silvered metal plates?",
       "choices": [
-        "Jet engine",
-        "Electric motor",
-        "Steam engine",
-        "Internal combustion"
+        "The calotype",
+        "The cyanotype",
+        "The daguerreotype",
+        "The tintype"
       ],
       "correct": 2
     },
     {
-      "id": "inv-012",
-      "q": "Who is credited with inventing the first mechanical computer design concepts?",
+      "id": "inv-011",
+      "q": "Which engine did James Watt greatly improve in the 18th century?",
       "choices": [
-        "Ada Lovelace",
-        "Charles Babbage",
-        "John von Neumann",
-        "Alan Turing"
+        "The internal combustion engine",
+        "The electric motor",
+        "The gas turbine",
+        "The steam engine"
       ],
       "correct": 3
     },
     {
-      "id": "inv-013",
-      "q": "What material did John Wesley Hyatt help develop as an early plastic?",
+      "id": "inv-012",
+      "q": "Which English mathematician designed the Analytical Engine, a planned mechanical computer?",
       "choices": [
-        "Celluloid",
-        "Bakelite",
-        "Nylon",
-        "Polyethylene"
+        "Charles Babbage",
+        "Ada Lovelace",
+        "Alan Turing",
+        "George Boole"
       ],
       "correct": 0
     },
     {
-      "id": "inv-014",
-      "q": "Which inventor is associated with the phonograph?",
+      "id": "inv-013",
+      "q": "Which early plastic did John Wesley Hyatt make from nitrocellulose in 1869?",
       "choices": [
-        "Guglielmo Marconi",
-        "Nikola Tesla",
-        "Emile Berliner",
-        "Thomas Edison"
+        "Bakelite",
+        "Celluloid",
+        "Nylon",
+        "Polyethylene"
       ],
       "correct": 1
     },
     {
-      "id": "inv-015",
-      "q": "Who invented the first commercially successful typewriter with Remington?",
+      "id": "inv-014",
+      "q": "Who patented the gramophone, which played flat disc records, in 1887?",
       "choices": [
-        "John Deere",
-        "Samuel Morse",
+        "Thomas Edison",
+        "Alexander Graham Bell",
+        "Emile Berliner",
+        "Guglielmo Marconi"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "inv-015",
+      "q": "Who patented the typewriter that Remington began manufacturing in 1874?",
+      "choices": [
+        "Isaac Merritt Singer",
+        "Samuel Finley Morse",
         "Christopher Latham Sholes",
-        "Eli Whitney"
+        "Thomas Alva Edison"
       ],
       "correct": 2
     },
     {
       "id": "inv-016",
-      "q": "Who is credited with inventing the practical light bulb?",
+      "q": "Who gave the first public demonstration of a working television system, in London in 1926?",
       "choices": [
-        "Alexander Graham Bell",
-        "Thomas Edison",
-        "Albert Einstein",
-        "Nikola Tesla"
+        "John Logie Baird",
+        "Philo Farnsworth",
+        "Lee de Forest",
+        "Guglielmo Marconi"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "inv-017",
-      "q": "Who is credited with inventing the telephone?",
+      "q": "Who demonstrated his safety elevator in New York in 1854?",
       "choices": [
-        "Alexander Graham Bell",
-        "Thomas Edison",
-        "Guglielmo Marconi",
-        "The Wright Brothers"
+        "Richard Trevithick",
+        "Elisha Otis",
+        "George Westinghouse",
+        "John McAdam"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "inv-018",
-      "q": "Who are credited with the first powered airplane?",
+      "q": "What did George Eastman launch in 1888 with the slogan 'You press the button, we do the rest'?",
       "choices": [
-        "Edison and Bell",
-        "Tesla and Edison",
-        "Newton and Hooke",
-        "The Wright Brothers"
+        "The Kodak Brownie camera",
+        "The Polaroid Land camera",
+        "The Kodak roll-film camera",
+        "The Leica 35 mm camera"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "inv-019",
-      "q": "What did Johannes Gutenberg invent that changed printing?",
+      "q": "Which appliance was invented after Percy Spencer noticed a melted chocolate bar near a magnetron in 1945?",
       "choices": [
-        "The telephone",
-        "The compass",
-        "The printing press",
-        "The light bulb"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "inv-020",
-      "q": "What did Alexander Fleming discover?",
-      "choices": [
-        "X-rays",
-        "Penicillin",
-        "The telephone",
-        "The light bulb"
+        "The induction cooker",
+        "The electric toaster",
+        "The vacuum flask",
+        "The microwave oven"
       ],
       "correct": 3
     },
     {
-      "id": "inv-021",
-      "q": "What did the Wright Brothers invent / fly?",
+      "id": "inv-020",
+      "q": "Who developed vulcanised rubber in 1839, making it stable in hot and cold weather?",
       "choices": [
-        "The airplane",
-        "The car",
-        "The steam engine",
-        "The rocket"
+        "Charles Goodyear",
+        "John Boyd Dunlop",
+        "Charles Macintosh",
+        "Samuel Colt"
       ],
       "correct": 0
     },
     {
-      "id": "inv-022",
-      "q": "What did Eli Whitney invent that changed cotton farming?",
+      "id": "inv-021",
+      "q": "Which engineer patented the modern separable fastener in 1913?",
       "choices": [
-        "The light bulb",
-        "The telegraph",
-        "The sewing machine",
-        "The cotton gin"
+        "Whitcomb Judson",
+        "Gideon Sundback",
+        "Elias Howe",
+        "Walter Hunt"
       ],
       "correct": 1
     },
     {
-      "id": "inv-023",
-      "q": "What is the printing press used for?",
+      "id": "inv-022",
+      "q": "What did Alessandro Volta build in 1800, giving the first steady electric current?",
       "choices": [
-        "Making cloth",
-        "Farming",
-        "Mass-producing books and documents",
-        "Cooking food"
+        "The Leyden jar",
+        "The dynamo",
+        "The voltaic pile",
+        "The transformer"
       ],
       "correct": 2
     },
     {
-      "id": "inv-024",
-      "q": "What did Benjamin Franklin experiment with in electricity?",
+      "id": "inv-023",
+      "q": "Which invention, using a magnetised needle, transformed navigation at sea?",
       "choices": [
-        "The radio",
-        "Lightning / electricity with a kite experiment",
-        "The light bulb only",
-        "The telephone"
+        "The astrolabe",
+        "The sextant",
+        "The hourglass",
+        "The magnetic compass"
       ],
       "correct": 3
     },
     {
-      "id": "inv-025",
-      "q": "What invention lets people talk over long distances with wires?",
+      "id": "inv-024",
+      "q": "Who invented the raised-dot reading system used by blind readers?",
       "choices": [
-        "The telephone",
-        "The telescope",
-        "The compass",
-        "The clock"
+        "Louis Braille",
+        "Valentin Haüy",
+        "Samuel Gridley Howe",
+        "Helen Keller"
       ],
       "correct": 0
+    },
+    {
+      "id": "inv-025",
+      "q": "Which device, invented at Bell Labs in 1947, largely replaced vacuum tubes?",
+      "choices": [
+        "The cathode ray tube",
+        "The transistor",
+        "The silicon solar cell",
+        "The tape recorder"
+      ],
+      "correct": 1
     }
   ]
 }

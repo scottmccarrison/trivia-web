@@ -15,14 +15,14 @@
     },
     {
       "id": "tec-002",
-      "q": "What does LTS stand for in the software market?",
+      "q": "What does LTS stand for in software releases?",
       "choices": [
-        "Long Taco Service",
+        "Long Term Storage",
         "Long Term Support",
-        "Ludicrous Transfer Speed",
-        "Ludicrous Turbo Speed"
+        "Licensed Technology Standard",
+        "Large Transfer Speed"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "tec-003",
@@ -44,7 +44,7 @@
         "Central Processing Unit",
         "Graphics Processing Unit"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "tec-005",
@@ -73,22 +73,22 @@
       "q": "What does Wi-Fi allow devices to do?",
       "choices": [
         "Connect to a network wirelessly",
-        "Print documents",
-        "Charge batteries",
-        "Compress files"
+        "Charge batteries without cables",
+        "Compress files for transfer",
+        "Print documents remotely"
       ],
       "correct": 0
     },
     {
       "id": "tec-008",
-      "q": "Which kind of algorithm is Ron Rivest not famous for creating?",
+      "q": "What does AES stand for in cryptography?",
       "choices": [
-        "Hashing algorithm",
-        "Secret sharing scheme",
-        "Asymmetric encryption",
-        "Stream cipher"
+        "Advanced Encryption Standard",
+        "Automated Encoding System",
+        "Applied Encryption Scheme",
+        "Advanced Electronic Signature"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "tec-009",
@@ -99,7 +99,7 @@
         "Base 8",
         "Base 10"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "tec-010",
@@ -125,7 +125,7 @@
     },
     {
       "id": "tec-012",
-      "q": "Whistler was the codename of this Microsoft Operating System.",
+      "q": "Which Microsoft operating system had the codename Whistler?",
       "choices": [
         "Windows 2000",
         "Windows 7",
@@ -169,14 +169,14 @@
     },
     {
       "id": "tec-016",
-      "q": "CMOS is tech used for constructing integrated circuits. What does CMOS stand for?",
+      "q": "What does CMOS stand for?",
       "choices": [
-        "Complementary magnetic-ohms-semiconductor",
-        "Computer-made operating system",
-        "Computer-made oscillating static",
-        "Complementary metal-oxide-semiconductor"
+        "Complementary metal-oxide-semiconductor",
+        "Complementary modern-oxide-semiconductor",
+        "Computer-managed operating system",
+        "Circuit memory operating standard"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "tec-017",
@@ -213,11 +213,11 @@
     },
     {
       "id": "tec-020",
-      "q": "What device converts digital data into electrical signals for transmission?",
+      "q": "Which device converts digital data to analog signals and back for transmission?",
       "choices": [
         "Repeater",
         "Switch",
-        "Router only",
+        "Router",
         "Modem"
       ],
       "correct": 3
@@ -235,12 +235,12 @@
     },
     {
       "id": "tec-022",
-      "q": "Which of these was the name of a bug found in April 2014 in the publicly available OpenSSL cryptography library?",
+      "q": "What was the name of the security bug discovered in the OpenSSL library in April 2014?",
       "choices": [
         "Shellshock",
         "Heartbleed",
-        "Corrupted Blood",
-        "Shellscript"
+        "POODLE",
+        "Corrupted Blood"
       ],
       "correct": 1
     },
@@ -257,23 +257,23 @@
     },
     {
       "id": "tec-024",
-      "q": "The Harvard architecture for micro-controllers added which additional bus?",
+      "q": "The Harvard computer architecture is distinguished by using separate buses for which two kinds of information?",
       "choices": [
-        "Instruction",
-        "Address",
-        "Data",
-        "Control"
+        "Instructions and data",
+        "Addresses and control",
+        "Input and output",
+        "Read and write"
       ],
       "correct": 0
     },
     {
       "id": "tec-025",
-      "q": "What does the term USB stand for?",
+      "q": "What does USB stand for?",
       "choices": [
-        "Universal Simtex Blot",
         "Unified Signal Bus",
+        "Universal System Bridge",
         "Universal Serial Bus",
-        "Unityped Semtex Backer"
+        "United Serial Board"
       ],
       "correct": 2
     },
@@ -312,10 +312,10 @@
     },
     {
       "id": "tec-029",
-      "q": "Linus Torvalds created which of these?",
+      "q": "Linus Torvalds created which software project?",
       "choices": [
         "Linux",
-        "Microsoft Windows",
+        "Windows",
         "Python",
         "Wikipedia"
       ],
@@ -334,11 +334,11 @@
     },
     {
       "id": "tec-031",
-      "q": "The C programming language was created by this American computer scientist.",
+      "q": "Who created the C programming language?",
       "choices": [
-        "Tim Berners Lee",
-        "al-Khwrizm",
-        "Willis Ware",
+        "Bjarne Stroustrup",
+        "James Gosling",
+        "Ken Thompson",
         "Dennis Ritchie"
       ],
       "correct": 3
@@ -369,16 +369,16 @@
       "id": "tec-034",
       "q": "In web design, what does CSS stand for?",
       "choices": [
-        "Counter Strike: Source",
-        "Cascading Style Sheet",
-        "Corrective Style Sheet",
-        "Computer Style Sheet"
+        "Computer Style Sheet",
+        "Cascading Style Sheets",
+        "Creative Style Sheet",
+        "Coded Style Sheet"
       ],
       "correct": 1
     },
     {
       "id": "tec-035",
-      "q": "In HTML, which non-standard tag used to be be used to make elements scroll across the viewport?",
+      "q": "In HTML, which non-standard tag was once used to make text scroll across the page?",
       "choices": [
         "<scroll></scroll>",
         "<move></move>",
@@ -400,7 +400,7 @@
     },
     {
       "id": "tec-037",
-      "q": "What is the main CPU is the Sega Mega Drive / Sega Genesis?",
+      "q": "What was the main CPU of the Sega Mega Drive, known as the Genesis in North America?",
       "choices": [
         "Zilog Z80",
         "Yamaha YM2612",
@@ -411,14 +411,14 @@
     },
     {
       "id": "tec-038",
-      "q": "The Windows OS was delevoped by which company?",
+      "q": "What does LED stand for?",
       "choices": [
-        "Apple",
-        "Nokia",
-        "IBM",
-        "Microsoft"
+        "Light Emitting Diode",
+        "Low Energy Display",
+        "Light Energy Device",
+        "Laser Emission Diode"
       ],
-      "correct": 3
+      "correct": 0
     }
   ]
 }

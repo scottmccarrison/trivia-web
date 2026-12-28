@@ -4,7 +4,7 @@
   "questions": [
     {
       "id": "wof-001",
-      "q": "Who wrote the Wings of Fire series?",
+      "q": "Who writes the Wings of Fire series?",
       "choices": [
         "Tui T. Sutherland",
         "Erin Hunter",
@@ -15,421 +15,421 @@
     },
     {
       "id": "wof-002",
-      "q": "What kind of creatures star in the books?",
+      "q": "What kind of creatures are the heroes of the series?",
       "choices": [
         "Cats",
-        "Horses",
+        "Dragons",
         "Owls",
-        "Dragons"
+        "Horses"
       ],
       "correct": 1
     },
     {
       "id": "wof-003",
-      "q": "What is the dragon homeland often called?",
+      "q": "What is the name of the continent where the first story arcs are set?",
       "choices": [
-        "Hogwarts",
-        "Mordor",
-        "Pyrrhia (and later Pantala)",
-        "Narnia"
+        "Pantala",
+        "Drakonia",
+        "Pyrrhia",
+        "Arcadia"
       ],
       "correct": 2
     },
     {
       "id": "wof-004",
-      "q": "What do the dragon groups live as?",
+      "q": "What are the dragon groups of Pyrrhia called?",
       "choices": [
         "Flocks",
-        "Tribes (like MudWings, SeaWings)",
         "Packs",
-        "Clans"
+        "Clans",
+        "Tribes"
       ],
       "correct": 3
     },
     {
       "id": "wof-005",
-      "q": "What is the prophecy focus in the first arc?",
+      "q": "How many dragonets does the first-arc prophecy name?",
       "choices": [
-        "The Dragonet Prophecy",
-        "The Cat Prophecy",
-        "The Human Treaty",
-        "The Fish Map"
+        "Five",
+        "Three",
+        "Seven",
+        "Ten"
       ],
       "correct": 0
     },
     {
       "id": "wof-006",
-      "q": "What element is a SeaWing tied to?",
+      "q": "Which dragon tribe lives underwater and has glowing stripes?",
       "choices": [
-        "Fire only",
-        "Ice only",
-        "Sand only",
-        "Water/ocean"
+        "IceWings",
+        "SeaWings",
+        "MudWings",
+        "RainWings"
       ],
       "correct": 1
     },
     {
       "id": "wof-007",
-      "q": "What is a RainWing known for?",
+      "q": "What are RainWings best known for?",
       "choices": [
-        "Desert caves",
-        "City streets",
-        "Color-changing scales / rainforest life",
-        "Snow"
+        "Underwater breathing",
+        "Animus magic",
+        "Colour-changing scales",
+        "Venomous tail barbs"
       ],
       "correct": 2
     },
     {
       "id": "wof-008",
-      "q": "What is a NightWing associated with?",
+      "q": "Which powers are the NightWings famous for?",
       "choices": [
-        "Baking",
-        "Night / mind-reading or future hints in lore",
-        "Daytime beaches",
-        "Farming"
+        "Venomous fangs",
+        "Scales that change colour",
+        "Breathing underwater",
+        "Mind-reading and prophecy"
       ],
       "correct": 3
     },
     {
       "id": "wof-009",
-      "q": "What is a SandWing home like?",
+      "q": "What is the SandWing kingdom like?",
       "choices": [
         "Desert",
         "Swamp",
         "Tundra",
-        "Reef"
+        "Rainforest"
       ],
       "correct": 0
     },
     {
       "id": "wof-010",
-      "q": "What is a MudWing home like?",
+      "q": "Where do MudWings live?",
       "choices": [
         "Cloud city",
+        "Swamps and mud",
         "Ice palace",
-        "Volcano glass",
-        "Swamp/mud"
+        "Desert dunes"
       ],
       "correct": 1
     },
     {
       "id": "wof-011",
-      "q": "What is an IceWing home like?",
+      "q": "Where do IceWings live?",
       "choices": [
-        "Canyon",
-        "Prairie",
-        "Ice kingdoms",
-        "Jungle"
+        "Scorching desert dunes",
+        "Tropical rainforest",
+        "Frozen tundra and ice cliffs",
+        "Ocean coral reefs"
       ],
       "correct": 2
     },
     {
       "id": "wof-012",
-      "q": "What is a SkyWing home like?",
+      "q": "Where do SkyWings make their homes?",
       "choices": [
-        "Farm barn",
-        "Mountains / sky",
-        "Deep sea",
-        "Cave mud"
+        "River deltas",
+        "Coral reefs",
+        "Sand dunes",
+        "Mountain peaks"
       ],
       "correct": 3
     },
     {
       "id": "wof-013",
-      "q": "What is a SilkWing / Pantalan tribe tied to?",
+      "q": "Which Pantalan tribe spins silk and later undergoes metamorphosis?",
       "choices": [
-        "Silk and metamorphosis (later arc)",
-        "Metal",
-        "Stone",
-        "Smoke"
+        "SilkWings",
+        "HiveWings",
+        "LeafWings",
+        "RainWings"
       ],
       "correct": 0
     },
     {
       "id": "wof-014",
-      "q": "What is the first book title?",
+      "q": "What is the title of the first Wings of Fire novel?",
       "choices": [
-        "The Hidden Kingdom",
-        "The Dark Secret",
+        "The Lost Heir",
         "The Dragonet Prophecy",
-        "The Lost Heir"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "wof-015",
-      "q": "How many dragonets are in the prophecy?",
-      "choices": [
-        "One",
-        "Five",
-        "Two",
-        "Ten"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "wof-016",
-      "q": "What is a RainWing's special look?",
-      "choices": [
-        "Scales change color",
-        "Feathers",
-        "Fur",
-        "Shells"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "wof-017",
-      "q": "What is scavenger in dragon slang often?",
-      "choices": [
-        "A fish",
-        "A rock",
-        "A tree",
-        "A human"
+        "The Hidden Kingdom",
+        "Moon Rising"
       ],
       "correct": 1
     },
     {
-      "id": "wof-018",
-      "q": "What do dragons treasure sometimes?",
+      "id": "wof-015",
+      "q": "What are the five chosen dragonets commonly called?",
       "choices": [
-        "Milk",
-        "Socks",
-        "Gold / shiny things / territory",
-        "Homework"
+        "The Jade Winglet",
+        "The Talons of Peace",
+        "The Dragonets of Destiny",
+        "The Brightest Night crew"
       ],
       "correct": 2
+    },
+    {
+      "id": "wof-016",
+      "q": "What natural weapon do RainWings have?",
+      "choices": [
+        "Fire breath",
+        "Ice breath",
+        "Tail barbs",
+        "Venomous fangs"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wof-017",
+      "q": "What do dragons in the series call humans?",
+      "choices": [
+        "Scavengers",
+        "Two-legs",
+        "Prey",
+        "Pets"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wof-018",
+      "q": "What special power does an animus dragon have?",
+      "choices": [
+        "Venomous tail barbs",
+        "Enchanting objects with magic",
+        "Colour-changing scales",
+        "Breathing underwater"
+      ],
+      "correct": 1
     },
     {
       "id": "wof-019",
       "q": "What is Pantala?",
       "choices": [
-        "A boat",
-        "A second continent in later books",
-        "A city school",
-        "A dessert"
+        "A mountain range in Pyrrhia",
+        "An ancient dragon kingdom",
+        "A second continent across the sea",
+        "A hidden human settlement"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "wof-020",
-      "q": "What theme runs through the books?",
+      "q": "Who are the Talons of Peace?",
       "choices": [
-        "Chosen family and peace",
-        "Cheating",
-        "Never trying",
-        "Only war"
+        "Queen Scarlet's personal army",
+        "A tribe of mountain dragons",
+        "A school for young dragonets",
+        "A secret peace movement of dragons"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "wof-021",
-      "q": "What is an animus dragon in lore?",
+      "q": "Who is the SkyWing queen who is the main villain of the first arc?",
       "choices": [
-        "A baker dragon",
-        "A racing dragon",
-        "A sleepy dragon",
-        "A dragon with powerful magic"
+        "Queen Scarlet",
+        "Queen Coral",
+        "Queen Glacier",
+        "Queen Thorn"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "wof-022",
-      "q": "Who would love Wings of Fire?",
+      "q": "What is the name of the ancient animus NightWing villain freed in the second arc?",
       "choices": [
-        "Only babies",
-        "Only robots",
-        "Kids who love dragons and adventure",
-        "Only adults"
+        "Morrowseer",
+        "Darkstalker",
+        "Chameleon",
+        "Foeslayer"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "wof-023",
-      "q": "Who wrote Wings of Fire?",
+      "q": "Who is the SandWing dragonet among the five of the prophecy?",
       "choices": [
-        "Suzanne Collins",
-        "Tui T. Sutherland",
-        "Erin Hunter",
-        "Rick Riordan"
+        "Starflight",
+        "Clay",
+        "Sunny",
+        "Tsunami"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "wof-024",
-      "q": "What are the main characters of Wings of Fire?",
+      "q": "Who is the dragonets' fierce SkyWing guardian?",
       "choices": [
-        "Dragons",
-        "Cats",
-        "Wizards",
-        "Pirates"
+        "Dune",
+        "Webs",
+        "Cormorant",
+        "Kestrel"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "wof-025",
-      "q": "What is the dragon homeland continent often called?",
+      "q": "Who is Tsunami's mother, queen of the SeaWings?",
       "choices": [
-        "Pantala",
-        "Narnia",
-        "Westeros",
-        "Pyrrhia"
+        "Queen Coral",
+        "Queen Scarlet",
+        "Queen Glacier",
+        "Queen Moorhen"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "wof-026",
-      "q": "What is the second continent in later arcs?",
+      "q": "Which three tribes live on Pantala?",
       "choices": [
-        "Arcadia",
-        "Drakoria",
-        "Pantala",
-        "Pyrrhia"
+        "MudWings, SandWings and SkyWings",
+        "SilkWings, HiveWings and LeafWings",
+        "IceWings, NightWings and SeaWings",
+        "RainWings, SeaWings and SkyWings"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "wof-027",
-      "q": "What is a SeaWing's element?",
+      "q": "The second-arc dragonet Moonwatcher belongs to which tribe?",
       "choices": [
-        "Sand",
-        "Water",
-        "Fire",
-        "Ice"
+        "RainWings",
+        "IceWings",
+        "NightWings",
+        "SandWings"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "wof-028",
-      "q": "What is a SandWing's home like?",
+      "q": "How do MudWings protect their eggs?",
       "choices": [
-        "Desert",
-        "Ocean",
-        "Tundra",
-        "Swamp"
+        "Freeze them in ice",
+        "Hide them in trees",
+        "Bury them in sand",
+        "Cover them in warm mud"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "wof-029",
-      "q": "What is an IceWing's home like?",
+      "q": "Which IceWing dragon joins the Jade Winglet?",
       "choices": [
-        "Desert",
-        "Volcano",
-        "Rainforest",
-        "Frozen tundra / ice kingdom"
+        "Winter",
+        "Qibli",
+        "Turtle",
+        "Kinkajou"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "wof-030",
-      "q": "What is a SkyWing's home like?",
+      "q": "Who is the HiveWing queen who rules Pantala in the third arc?",
       "choices": [
-        "Caves under a city",
-        "Rainforest only",
-        "Mountains / volcanoes",
-        "Ocean floor"
+        "Queen Thorn",
+        "Queen Wasp",
+        "Queen Coral",
+        "Queen Scarlet"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "wof-031",
-      "q": "What is a MudWing's home like?",
+      "q": "What is the name of the young SilkWing hero of the third arc?",
       "choices": [
-        "Sky islands",
-        "Swamps and mud",
-        "Ice caves",
-        "Desert"
+        "Cricket",
+        "Sundew",
+        "Blue",
+        "Snowfall"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "wof-032",
-      "q": "What is a LeafWing / Pantalan tribe tied to?",
+      "q": "Which Pantalan tribe is tied to plants and can speak to them?",
       "choices": [
-        "Leaves / trees and plants",
-        "Fire",
-        "Ice",
-        "Sand"
+        "SilkWings",
+        "HiveWings",
+        "RainWings",
+        "LeafWings"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "wof-033",
-      "q": "What is a HiveWing / SilkWing era?",
+      "q": "Where do the NightWings secretly live during the first arc?",
       "choices": [
-        "Pyrrhia tribes only",
-        "The dragonets only",
-        "The humans",
-        "Pantala tribes"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "wof-034",
-      "q": "What is the name of the first arc prophecy?",
-      "choices": [
-        "The Lost Heir Prophecy",
-        "The War of Sand",
-        "The Dragonet Prophecy",
-        "The Jade Winglet"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "wof-035",
-      "q": "What are the five dragonets of the prophecy sometimes called?",
-      "choices": [
-        "The Brightest Night crew",
-        "The Dragonets of Destiny",
-        "The Jade Winglet",
-        "The Talents"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "wof-036",
-      "q": "Who is the RainWing dragonet in the main five?",
-      "choices": [
-        "Glory",
-        "Tsunami",
-        "Starflight",
-        "Clay"
+        "On a hidden volcanic island",
+        "In a buried desert city",
+        "Under the deep ocean",
+        "On top of Jade Mountain"
       ],
       "correct": 0
     },
     {
-      "id": "wof-037",
-      "q": "Who is the SeaWing dragonet?",
+      "id": "wof-034",
+      "q": "What is the name of the school where young dragons study together in the second arc?",
       "choices": [
+        "Claw Mountain School",
+        "Jade Mountain Academy",
+        "Pantala Institute",
+        "The Rainforest Wing"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wof-035",
+      "q": "Which book is the second Wings of Fire novel?",
+      "choices": [
+        "The Hidden Kingdom",
+        "The Dark Secret",
+        "The Lost Heir",
+        "The Brightest Night"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wof-036",
+      "q": "Who is the RainWing dragonet of destiny?",
+      "choices": [
+        "Tsunami",
+        "Starflight",
+        "Clay",
+        "Glory"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wof-037",
+      "q": "Who is the SeaWing dragonet of destiny?",
+      "choices": [
+        "Tsunami",
         "Glory",
         "Sunny",
+        "Starflight"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wof-038",
+      "q": "Who is the MudWing dragonet of destiny?",
+      "choices": [
+        "Sunny",
+        "Clay",
         "Starflight",
         "Tsunami"
       ],
       "correct": 1
     },
     {
-      "id": "wof-038",
-      "q": "Who is the MudWing dragonet?",
-      "choices": [
-        "Starflight",
-        "Sunny",
-        "Clay",
-        "Tsunami"
-      ],
-      "correct": 2
-    },
-    {
       "id": "wof-039",
-      "q": "Who is the NightWing dragonet?",
+      "q": "Who is the NightWing dragonet of destiny?",
       "choices": [
         "Glory",
-        "Starflight",
         "Clay",
-        "Tsunami"
+        "Starflight",
+        "Sunny"
       ],
-      "correct": 3
+      "correct": 2
     }
   ]
 }

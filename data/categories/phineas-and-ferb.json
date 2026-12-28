@@ -4,276 +4,276 @@
   "questions": [
     {
       "id": "pnf-001",
-      "q": "Who are the inventive stepbrothers?",
+      "q": "What are the first names of the stepbrothers at the heart of the show?",
       "choices": [
         "Phineas and Ferb",
-        "Tom and Jerry",
         "Dipper and Mabel",
-        "Timmy and Cosmo"
+        "Finn and Jake",
+        "Tom and Jerry"
       ],
       "correct": 0
     },
     {
       "id": "pnf-002",
-      "q": "What is the sister who tries to bust them?",
+      "q": "Who is the boys' older sister, who keeps trying to get them in trouble?",
       "choices": [
         "Isabella",
-        "Stacy",
         "Vanessa",
-        "Candace"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "pnf-003",
-      "q": "What is the pet platypus's secret?",
-      "choices": [
-        "He is a robot",
-        "He is a prince",
-        "He is a secret agent (Perry)",
-        "He can fly"
+        "Candace",
+        "Stacy"
       ],
       "correct": 2
     },
     {
-      "id": "pnf-004",
-      "q": "What do the boys do on summer days?",
+      "id": "pnf-003",
+      "q": "What is the name of the boys' pet platypus?",
       "choices": [
-        "Homework",
-        "Build huge inventions and big ideas",
-        "Sleep all day",
-        "Farm chores"
+        "Peter",
+        "Perry",
+        "Patrick",
+        "Pablo"
       ],
       "correct": 1
     },
     {
+      "id": "pnf-004",
+      "q": "In which fictional city do Phineas and Ferb live?",
+      "choices": [
+        "Springfield",
+        "Duckburg",
+        "Quahog",
+        "Danville"
+      ],
+      "correct": 3
+    },
+    {
       "id": "pnf-005",
-      "q": "What is Isabella's catchphrase energy?",
+      "q": "What does Isabella usually ask Phineas when she stops by?",
       "choices": [
         "Whatcha doin'?",
-        "How you doin'",
-        "Ew, David",
-        "Bazinga"
+        "How you doin'?",
+        "What's up, doc?",
+        "Where's Perry?"
       ],
       "correct": 0
     },
     {
       "id": "pnf-006",
-      "q": "What is Dr. Doofenshmirtz's role?",
+      "q": "What ending does Dr. Doofenshmirtz use for the names of his inventions?",
       "choices": [
-        "Teacher",
-        "Coach",
-        "Judge",
-        "Silly villain with -inator inventions"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "pnf-007",
-      "q": "What is Perry's agent name?",
-      "choices": [
-        "Agent X",
-        "Agent C",
-        "Agent P",
-        "Agent F"
+        "-tron",
+        "-omatic",
+        "-inator",
+        "-meister"
       ],
       "correct": 2
     },
     {
-      "id": "pnf-008",
-      "q": "What is Candace's goal often?",
+      "id": "pnf-007",
+      "q": "What is Perry's code name as a secret agent?",
       "choices": [
-        "To farm",
-        "To bust her brothers to Mom",
-        "To join them",
-        "To sleep"
+        "Agent X",
+        "Agent P",
+        "Agent C",
+        "Agent D"
       ],
       "correct": 1
     },
     {
-      "id": "pnf-009",
-      "q": "Where do they live?",
+      "id": "pnf-008",
+      "q": "What is Candace's main goal during summer vacation?",
       "choices": [
-        "A suburban town",
-        "A castle",
-        "A boat",
-        "A space station"
+        "To get a job at the mall",
+        "To join the Fireside Girls",
+        "To defeat Dr. Doofenshmirtz",
+        "To bust her brothers to their mom"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pnf-009",
+      "q": "What area do the characters call home?",
+      "choices": [
+        "The Tri-State Area",
+        "The Midwest",
+        "The Bay Area",
+        "The Great Plains"
       ],
       "correct": 0
     },
     {
       "id": "pnf-010",
-      "q": "What is Ferb like?",
+      "q": "Which country is Ferb originally from?",
       "choices": [
-        "Loud and mean",
-        "Scary",
-        "Sleepy",
-        "Quiet and brilliant"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "pnf-011",
-      "q": "Who is Baljeet?",
-      "choices": [
-        "A pilot",
-        "A chef",
-        "A smart friend of the boys",
-        "A coach"
+        "Australia",
+        "Canada",
+        "England",
+        "Scotland"
       ],
       "correct": 2
     },
     {
-      "id": "pnf-012",
-      "q": "What does Doofenshmirtz often yell?",
+      "id": "pnf-011",
+      "q": "Which friend of the boys is a nervous boy who worries about his grades?",
       "choices": [
-        "Ew David",
-        "Behold! / curse you Perry the Platypus",
-        "Bazinga",
-        "Pivot"
+        "Buford",
+        "Baljeet",
+        "Jeremy",
+        "Irving"
       ],
       "correct": 1
     },
     {
-      "id": "pnf-013",
-      "q": "What is Candace's friend's name?",
+      "id": "pnf-012",
+      "q": "What does Dr. Doofenshmirtz shout when he spots Perry?",
       "choices": [
-        "Isabella",
-        "Vanessa",
-        "Suzy",
-        "Stacy"
+        "I'll get you next time, Gadget!",
+        "You meddling kids!",
+        "Bazinga!",
+        "Curse you, Perry the Platypus!"
       ],
       "correct": 3
     },
     {
-      "id": "pnf-014",
-      "q": "What is the name of Doofenshmirtz's daughter?",
+      "id": "pnf-013",
+      "q": "Who is Candace's best friend?",
       "choices": [
-        "Vanessa",
-        "Stacy",
-        "Isabella",
-        "Candace"
+        "Stacy Hirano",
+        "Vanessa Doofenshmirtz",
+        "Isabella Garcia-Shapiro",
+        "Ginger Hirano"
       ],
       "correct": 0
     },
     {
-      "id": "pnf-015",
-      "q": "What is Ferb's most famous trait?",
+      "id": "pnf-014",
+      "q": "What is the name of Dr. Doofenshmirtz's teenage daughter?",
       "choices": [
-        "Farming",
-        "Few words, big genius",
-        "Talking nonstop",
-        "Sleeping"
+        "Candace",
+        "Stacy",
+        "Vanessa",
+        "Suzy"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pnf-015",
+      "q": "How is Ferb known for speaking?",
+      "choices": [
+        "He speaks only in rhyme and song",
+        "He says very little but is a brilliant inventor",
+        "He never says a single word in the series",
+        "He narrates every episode of the show"
       ],
       "correct": 1
     },
     {
       "id": "pnf-016",
-      "q": "What is Phineas and Ferb's last name?",
+      "q": "What surname does the blended family of Phineas and Ferb use?",
       "choices": [
-        "Flynn-Fletcher",
         "Flynn",
         "Fletcher",
-        "Phineas-Ferb"
+        "Flynn-McGillicuddy",
+        "Flynn-Fletcher"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "pnf-017",
-      "q": "What is Perry's species?",
+      "q": "What does Phineas say to Ferb when he gets a big idea?",
       "choices": [
-        "A beaver",
-        "An otter",
-        "A duck",
-        "A platypus"
+        "Ferb, I know what we're gonna do today!",
+        "Whatcha doin', guys?",
+        "Mom! Phineas and Ferb are building again!",
+        "Hey, where's Perry, anyway?"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "pnf-018",
       "q": "What is the name of Doofenshmirtz's company?",
       "choices": [
-        "Inator Co.",
-        "Bad Guy LLC",
+        "Inators 'R' Us",
+        "Evil Schemes LLC",
         "Doofenshmirtz Evil Incorporated",
-        "Evil Inc."
+        "Doofenshmirtz Good Stuff Co."
       ],
       "correct": 2
     },
     {
       "id": "pnf-019",
-      "q": "What is the name of the boys' mom?",
+      "q": "What is the name of the boys' mother?",
       "choices": [
-        "Linda Flynn-Fletcher",
         "Linda Fletcher",
-        "Mom Doofenshmirtz",
-        "Isabella"
+        "Linda Flynn-Fletcher",
+        "Betty Jo Flynn",
+        "Charlene Flynn"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "pnf-020",
-      "q": "What is the name of the boys' dad?",
+      "q": "What is the name of the boys' father?",
       "choices": [
-        "Frank Flynn",
-        "Carl Fletcher",
-        "Ferb Dad",
+        "Lawrence Flynn",
+        "Francis Fletcher",
+        "Clyde Fletcher",
         "Lawrence Fletcher"
       ],
       "correct": 3
     },
     {
       "id": "pnf-021",
-      "q": "What is the name of the fireside girls troop?",
+      "q": "What number is Isabella's Fireside Girls troop?",
       "choices": [
-        "The Summer Club",
-        "Troop 46231",
-        "Troop 1",
-        "The Isabellas"
+        "46231",
+        "46321",
+        "23164",
+        "13264"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pnf-022",
+      "q": "Who is the neighbourhood bully who secretly looks after Baljeet?",
+      "choices": [
+        "Django Brown",
+        "Jeremy Johnson",
+        "Buford Van Stomm",
+        "Irving Du Bois"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pnf-023",
+      "q": "What does O.W.C.A., the spy agency Perry works for, stand for?",
+      "choices": [
+        "Organization of World Class Agents",
+        "Organization Without a Cool Acronym",
+        "Operative Wildlife Control Agency",
+        "Organization With Cool Acronyms"
       ],
       "correct": 1
     },
     {
-      "id": "pnf-022",
-      "q": "What does Buford often do?",
-      "choices": [
-        "Tough kid with a soft side",
-        "Dance",
-        "Paint",
-        "Study"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pnf-023",
-      "q": "What is the name of the secret animal agency Perry works for?",
-      "choices": [
-        "The O.W.C.A.",
-        "The Secret Service",
-        "The Agency",
-        "The Animal Patrol"
-      ],
-      "correct": 0
-    },
-    {
       "id": "pnf-024",
-      "q": "What is the name of the Phineas and Ferb movie where they travel to another dimension?",
+      "q": "In which 2011 film do the boys travel to a parallel dimension?",
       "choices": [
-        "Across the 2nd Dimension",
-        "Candace Against the Universe",
-        "The Movie",
-        "Summer Belongs to Me"
+        "Phineas and Ferb the Movie: Candace Against the Universe",
+        "Phineas and Ferb: Summer Belongs to You!",
+        "Phineas and Ferb: Night of the Living Pharmacists",
+        "Phineas and Ferb the Movie: Across the 2nd Dimension"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "pnf-025",
-      "q": "What is the name of the boys' pet who is a secret agent?",
+      "q": "Who is the boy Candace has a crush on for most of the series?",
       "choices": [
-        "Perry the Platypus",
-        "Perry the Otter",
-        "Perry the Beaver",
-        "Perry the Duck"
+        "Jeremy Johnson",
+        "Irving Du Bois",
+        "Django Brown",
+        "Carl Karl"
       ],
       "correct": 0
     }

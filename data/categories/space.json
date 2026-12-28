@@ -37,14 +37,14 @@
     },
     {
       "id": "spa-004",
-      "q": "How many moons does Pluto have?",
+      "q": "What is the name of Pluto's largest moon?",
       "choices": [
-        "Two",
-        "Three",
-        "One",
-        "Five"
+        "Charon",
+        "Nix",
+        "Hydra",
+        "Styx"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "spa-005",
@@ -59,7 +59,7 @@
     },
     {
       "id": "spa-006",
-      "q": "The moons, Miranda, Ariel, Umbriel, Titania and Oberon orbit which planet?",
+      "q": "The moons Miranda, Ariel, Umbriel, Titania and Oberon orbit which planet?",
       "choices": [
         "Venus",
         "Uranus",
@@ -92,12 +92,12 @@
     },
     {
       "id": "spa-009",
-      "q": "When the Falcon Heavy was launched on it's test flight, what was the only part of the operation that failed?",
+      "q": "On the Falcon Heavy's debut test flight, which part of the mission failed?",
       "choices": [
-        "Center Core Landing",
-        "Side Booster Landing",
-        "Deployment of Starman",
-        "Ignition and Liftoff"
+        "The center core landing",
+        "The side booster landings",
+        "The deployment of Starman",
+        "The ignition and liftoff"
       ],
       "correct": 0
     },
@@ -114,7 +114,7 @@
     },
     {
       "id": "spa-011",
-      "q": "Which of the following spacecraft never touched the moon?",
+      "q": "Which of these spacecraft never visited the Moon?",
       "choices": [
         "SMART-1",
         "Apollo 11",
@@ -125,23 +125,23 @@
     },
     {
       "id": "spa-012",
-      "q": "What planet do we live on?",
+      "q": "What is the third planet from the Sun?",
       "choices": [
-        "Mars",
+        "Earth",
         "Venus",
-        "Jupiter",
-        "Earth"
+        "Mars",
+        "Mercury"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "spa-013",
-      "q": "What is the closest star to Earth?",
+      "q": "Apart from the Sun, what is the closest star to Earth?",
       "choices": [
-        "The Sun",
         "Proxima Centauri",
         "Sirius",
-        "The Moon"
+        "Alpha Centauri A",
+        "Barnard's Star"
       ],
       "correct": 0
     },
@@ -171,87 +171,87 @@
       "id": "spa-016",
       "q": "What is a galaxy?",
       "choices": [
-        "A single star",
-        "A moon",
-        "A comet",
-        "A huge collection of stars, gas, and dust"
+        "A single star with its family of orbiting planets",
+        "A cloud of gas surrounding a newly formed star",
+        "A vast system of stars, gas and dust bound by gravity",
+        "A group of planets all orbiting the same star"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "spa-017",
       "q": "What is the name of our galaxy?",
       "choices": [
-        "The Milky Way",
         "Andromeda",
+        "The Milky Way",
         "The Whirlpool",
         "The Sombrero"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "spa-018",
       "q": "What is a comet?",
       "choices": [
-        "A moon",
-        "A planet",
-        "An icy body that orbits the Sun and grows a tail near it",
-        "A type of star"
+        "A rocky body orbiting between Mars and Jupiter",
+        "A moon that has drifted away from its planet",
+        "A star that has burned out and slowly cooled",
+        "An icy body that develops a tail near the Sun"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "spa-019",
       "q": "What is an asteroid?",
       "choices": [
-        "A black hole",
-        "A gas giant",
-        "A rocky body orbiting the Sun",
-        "A star"
+        "A small icy body with a glowing tail",
+        "A small rocky body orbiting the Sun",
+        "A dense cloud of interstellar gas",
+        "A fragment of a comet's ice and dust"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "spa-020",
       "q": "What is a black hole?",
       "choices": [
-        "A dark star",
-        "A moon",
-        "A comet",
-        "A region where gravity is so strong light cannot escape"
+        "A star that has cooled and stopped shining",
+        "A cloud of dark dust between the stars",
+        "A region where gravity prevents light from escaping",
+        "A planet that reflects almost no light"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "spa-021",
       "q": "Who was the first person in space?",
       "choices": [
-        "Yuri Gagarin",
         "Neil Armstrong",
         "Buzz Aldrin",
-        "John Glenn"
+        "John Glenn",
+        "Yuri Gagarin"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "spa-022",
-      "q": "What is the Moon?",
+      "q": "What causes the Moon's phases?",
       "choices": [
-        "Earth's natural satellite",
-        "A planet",
-        "A star",
-        "An asteroid"
+        "Earth's shadow falling across it each night",
+        "The changing angle of sunlight as it orbits Earth",
+        "Clouds covering different parts of its surface",
+        "The Moon physically changing shape as it spins"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "spa-023",
-      "q": "What is the Sun?",
+      "q": "What type of star is the Sun?",
       "choices": [
-        "A moon",
-        "An asteroid",
-        "A star at the center of our solar system",
-        "A planet"
+        "A red giant star",
+        "A white dwarf star",
+        "A yellow dwarf star",
+        "A blue supergiant star"
       ],
       "correct": 2
     },
@@ -259,23 +259,23 @@
       "id": "spa-024",
       "q": "What is a constellation?",
       "choices": [
-        "A black hole",
-        "A pattern of stars seen from Earth",
-        "A type of planet",
-        "A galaxy cluster"
+        "A single bright star used for navigation",
+        "A group of stars born at the same time",
+        "A nebula in which new stars are forming",
+        "A recognized pattern of stars in the night sky"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "spa-025",
       "q": "What is a light-year?",
       "choices": [
+        "The time sunlight takes to reach Earth",
         "The distance light travels in one year",
-        "A unit of time only",
-        "A type of star",
-        "A rocket fuel"
+        "A measure of a star's true brightness",
+        "The speed at which light travels in space"
       ],
-      "correct": 0
+      "correct": 1
     }
   ]
 }

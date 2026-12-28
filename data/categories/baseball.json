@@ -15,14 +15,14 @@
     },
     {
       "id": "bsb-002",
-      "q": "How many strikes make an out?",
+      "q": "How many strikes make an out, according to the baseball rulebook?",
       "choices": [
         "Two",
+        "Three",
         "Four",
-        "One",
-        "Three"
+        "Five"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "bsb-003",
@@ -48,25 +48,25 @@
     },
     {
       "id": "bsb-005",
-      "q": "What is a grand slam?",
+      "q": "What is the award for the best pitcher in each MLB league each season?",
       "choices": [
-        "A home run with the bases loaded",
-        "A perfect game",
-        "A no-hitter",
-        "A home run with two runners on"
+        "The Cy Young Award",
+        "The MVP Award",
+        "The Golden Glove",
+        "The Silver Slugger"
       ],
       "correct": 0
     },
     {
       "id": "bsb-006",
-      "q": "What is the name of the championship series in Major League Baseball?",
+      "q": "In what year was the first modern World Series played, between Boston and Pittsburgh?",
       "choices": [
-        "The Super Bowl",
-        "The Stanley Cup",
-        "The NBA Finals",
-        "The World Series"
+        "1903",
+        "1912",
+        "1920",
+        "1933"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "bsb-007",
@@ -81,25 +81,25 @@
     },
     {
       "id": "bsb-008",
-      "q": "What is the pitcher's mound made of?",
+      "q": "What surface is a Major League pitcher's mound built from?",
       "choices": [
-        "Sand",
-        "Dirt or clay",
+        "Clay",
         "Grass",
-        "Concrete"
+        "Crushed brick",
+        "Artificial turf"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "bsb-009",
-      "q": "What glove does the catcher wear?",
+      "q": "Which type of mitt does a catcher wear?",
       "choices": [
-        "A catcher's mitt",
         "A first baseman's mitt",
-        "A batting glove",
-        "No glove"
+        "A catcher's mitt",
+        "A pitcher's glove",
+        "An infielder's glove"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "bsb-010",
@@ -114,14 +114,14 @@
     },
     {
       "id": "bsb-011",
-      "q": "What is a balk?",
+      "q": "What is a balk in baseball?",
       "choices": [
-        "A double play",
-        "A stolen base",
-        "An illegal pitcher move that advances runners",
-        "A home run"
+        "A runner advancing without a pitch",
+        "An illegal act by the pitcher",
+        "A pitch outside the strike zone",
+        "A fielder dropping a fly ball"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "bsb-012",
@@ -158,36 +158,36 @@
     },
     {
       "id": "bsb-015",
-      "q": "What is it called when a batter reaches base because of a batted ball?",
+      "q": "What is it called when a batter reaches base safely because of a batted ball, without a fielding error?",
       "choices": [
-        "A strike",
-        "A foul",
+        "An error",
+        "A walk",
         "A hit",
-        "An out"
+        "A force out"
       ],
       "correct": 2
     },
     {
       "id": "bsb-016",
-      "q": "Who must catch a foul tip for it to count as strike three?",
+      "q": "A foul tip caught on the fly by the catcher counts as what?",
       "choices": [
-        "The catcher",
-        "Any outfielder",
-        "The first baseman",
-        "The umpire"
+        "A foul ball",
+        "A strike",
+        "A dead ball",
+        "A dropped third strike"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "bsb-017",
       "q": "What is the designated hitter (DH)?",
       "choices": [
-        "A batter who hits instead of the pitcher",
-        "A relief pitcher",
-        "A base coach",
-        "The umpire"
+        "A coach who signals pitches",
+        "A pitcher who only bats",
+        "A batter who never plays the field",
+        "A fielder who bats last"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "bsb-018",
@@ -213,14 +213,14 @@
     },
     {
       "id": "bsb-020",
-      "q": "What is a no-hitter?",
+      "q": "How many runs score on a grand slam?",
       "choices": [
-        "A home run derby",
-        "The opposing team records no hits",
-        "A perfect game with no walks",
-        "Allowing no runs (a shutout)"
+        "One",
+        "Two",
+        "Three",
+        "Four"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "bsb-021",
@@ -268,14 +268,14 @@
     },
     {
       "id": "bsb-025",
-      "q": "What is a stolen base?",
+      "q": "What is it called when a batter hits a single, a double, a triple and a home run in the same game?",
       "choices": [
-        "A runner advances while the pitcher throws",
-        "A home run",
-        "A double play",
-        "A walk"
+        "A grand slam cycle",
+        "A natural hat trick",
+        "Hitting for the cycle",
+        "A perfect game"
       ],
-      "correct": 0
+      "correct": 2
     }
   ]
 }

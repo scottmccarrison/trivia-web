@@ -4,276 +4,276 @@
   "questions": [
     {
       "id": "elr-001",
-      "q": "Who is the main character / sportswriter?",
+      "q": "Which actor plays Ray Barone?",
       "choices": [
-        "Robert Barone",
-        "Raymond Barone",
-        "Frank Barone",
-        "Debra Barone"
+        "Ray Romano",
+        "Brad Garrett",
+        "Peter Boyle",
+        "Phil Rosenthal"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "elr-002",
-      "q": "Who is Ray's wife?",
+      "q": "Which actress plays Ray's wife, Debra?",
       "choices": [
-        "Amy",
-        "Linda",
-        "Debra Barone",
-        "Marie"
+        "Doris Roberts",
+        "Patricia Heaton",
+        "Monica Horan",
+        "Madylin Sweeten"
       ],
       "correct": 1
     },
     {
       "id": "elr-003",
-      "q": "Who is Ray's overbearing mother?",
+      "q": "Which actress plays Ray's mother, Marie Barone?",
       "choices": [
-        "Amy",
-        "Marie Barone",
-        "Linda",
-        "Debra"
+        "Patricia Heaton",
+        "Georgia Engel",
+        "Doris Roberts",
+        "Katherine Helmond"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "elr-004",
-      "q": "Who is Ray's dad who says wise-cracking things?",
+      "q": "Which actor plays Ray's father, Frank Barone?",
       "choices": [
-        "Robert",
-        "Ray",
-        "Nemo",
-        "Frank Barone"
+        "Robert Culp",
+        "Fred Willard",
+        "Brad Garrett",
+        "Peter Boyle"
       ],
       "correct": 3
     },
     {
       "id": "elr-005",
-      "q": "Who is Ray's tall brother / cop?",
+      "q": "Which actor plays Ray's older brother, Robert Barone?",
       "choices": [
-        "Robert Barone",
-        "Frank",
-        "Ray",
-        "Marco"
+        "Brad Garrett",
+        "Ray Romano",
+        "Peter Boyle",
+        "Fred Willard"
       ],
       "correct": 0
     },
     {
       "id": "elr-006",
-      "q": "What town is the show set in?",
+      "q": "In which Long Island town is the series set?",
       "choices": [
-        "Chicago",
-        "Los Angeles",
-        "New York City",
-        "Lynbrook, Long Island (near New York)"
+        "Amityville",
+        "Lynbrook",
+        "Huntington",
+        "Oyster Bay"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "elr-007",
-      "q": "What is Ray's job?",
+      "q": "What is Ray Barone's job?",
       "choices": [
-        "Pilot",
-        "Baker",
-        "Sports writer",
-        "Doctor"
+        "Police officer",
+        "High-school teacher",
+        "Sportswriter",
+        "Restaurant owner"
       ],
       "correct": 2
     },
     {
       "id": "elr-008",
-      "q": "What is Robert's job?",
+      "q": "What is Robert Barone's job?",
       "choices": [
-        "Chef",
-        "Teacher",
-        "Farmer",
+        "Sportswriter",
+        "Firefighter",
+        "Train conductor",
         "Police officer"
       ],
       "correct": 3
     },
     {
       "id": "elr-009",
-      "q": "What does Debra often deal with?",
+      "q": "Which newspaper does Ray Barone write for?",
       "choices": [
-        "Busy family life and Marie's opinions",
-        "Alien invasions",
-        "Car races",
-        "Farming"
+        "Newsday",
+        "The New York Post",
+        "The Village Voice",
+        "The Long Island Press"
       ],
       "correct": 0
     },
     {
       "id": "elr-010",
-      "q": "Where do the parents live?",
+      "q": "Where do Frank and Marie Barone live?",
       "choices": [
-        "In a boat",
-        "Across the country",
-        "In a hotel",
-        "Across the street from Ray and Debra"
+        "In a retirement condominium in Florida",
+        "Across the street from Ray and Debra",
+        "In the basement of Ray's house",
+        "An hour away in upstate New York"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "elr-011",
-      "q": "What is Ray's sport focus often?",
+      "q": "What is the name of Robert's wife?",
       "choices": [
-        "Tennis only",
-        "Chess",
-        "Sports writing about baseball / teams",
-        "Hockey only"
+        "Lois",
+        "Pat",
+        "Amy",
+        "Linda"
       ],
       "correct": 2
     },
     {
       "id": "elr-012",
-      "q": "What is Robert's insecurity often about?",
+      "q": "Which actress plays Robert's wife, Amy?",
       "choices": [
-        "Cooking",
-        "Flying",
-        "Farming",
-        "Living in Ray's shadow"
+        "Patricia Heaton",
+        "Doris Roberts",
+        "Georgia Engel",
+        "Monica Horan"
       ],
       "correct": 3
     },
     {
       "id": "elr-013",
-      "q": "What is a classic episode idea?",
+      "q": "What are Ray and Debra's twin sons called?",
       "choices": [
-        "In-law dinner / family argument / ball game",
-        "Space walk",
-        "Farm crop",
-        "Car wash"
+        "Michael and Geoffrey",
+        "Ethan and Kyle",
+        "Marcus and Jordan",
+        "Sam and Ben"
       ],
       "correct": 0
     },
     {
       "id": "elr-014",
-      "q": "What is Marie's cooking reputation?",
+      "q": "What is Ray and Debra's daughter called?",
       "choices": [
-        "She only eats out",
-        "She cannot cook",
-        "She is a chef",
-        "She is a famously good cook"
+        "Amy",
+        "Ally",
+        "Lois",
+        "Audrey"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "elr-015",
-      "q": "What is Frank's chair?",
+      "q": "Who created the sitcom Everybody Loves Raymond?",
       "choices": [
-        "A boat",
-        "A tractor",
-        "His favorite easy chair",
-        "A horse"
+        "Ray Romano",
+        "Chuck Lorre",
+        "Phil Rosenthal",
+        "Norman Lear"
       ],
       "correct": 2
     },
     {
       "id": "elr-016",
-      "q": "What does Ray learn often?",
+      "q": "On which network did the show originally air?",
       "choices": [
-        "To quit",
-        "To hide",
-        "To cheat",
-        "To grow up a little in family life"
+        "NBC",
+        "ABC",
+        "FOX",
+        "CBS"
       ],
       "correct": 3
     },
     {
       "id": "elr-017",
-      "q": "Who plays Ray Barone?",
+      "q": "Which baseball team is Ray a devoted fan of?",
       "choices": [
-        "Peter Boyle",
-        "Brad Garrett",
-        "Ray Romano",
-        "Phil Rosenthal"
+        "The New York Mets",
+        "The New York Yankees",
+        "The Boston Red Sox",
+        "The Atlanta Braves"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "elr-018",
-      "q": "Who is Ray's lazy brother?",
+      "q": "Which actress plays Debra's mother, Lois Whelan?",
       "choices": [
-        "Peter",
-        "Ray",
-        "Frank",
-        "Robert Barone"
+        "Doris Roberts",
+        "Katherine Helmond",
+        "Georgia Engel",
+        "Monica Horan"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "elr-019",
-      "q": "Who is Ray's grumpy father?",
+      "q": "Which actor plays Amy's father, Hank MacDougall?",
       "choices": [
-        "Hank",
-        "Robert Barone",
-        "Frank Barone",
-        "Ray Romano"
+        "Robert Culp",
+        "Peter Boyle",
+        "Fred Willard",
+        "Brad Garrett"
       ],
       "correct": 2
     },
     {
       "id": "elr-020",
-      "q": "What is the family's last name?",
+      "q": "What is Frank Barone's trademark exclamation?",
       "choices": [
-        "Romano",
-        "Heaton",
-        "Garrett",
-        "Barone"
+        "Son of a gun!",
+        "What a world!",
+        "Forget about it!",
+        "Holy crap!"
       ],
       "correct": 3
     },
     {
       "id": "elr-021",
-      "q": "Where do Ray and Debra live?",
+      "q": "Where do Frank and Marie move at the start of the show's final season?",
       "choices": [
-        "In a city high-rise",
-        "On a farm",
-        "In a hotel",
-        "In a house across the street from Ray's parents"
+        "A retirement condo in New Jersey",
+        "A beach house in southern Florida",
+        "An apartment in Manhattan, New York",
+        "A summer cottage in Maine"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "elr-022",
-      "q": "What sport does Ray cover as a writer?",
+      "q": "How many Primetime Emmy Awards did the series win?",
       "choices": [
-        "Football only",
-        "Basketball only",
-        "Hockey only",
-        "Sports writing (often about baseball)"
+        "Six",
+        "Fifteen",
+        "Nine",
+        "Twenty-four"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "elr-023",
-      "q": "Who plays Robert?",
+      "q": "How many seasons did the show run?",
       "choices": [
-        "Phil Rosenthal",
-        "Ray Romano",
-        "Brad Garrett",
-        "Peter Boyle"
+        "Six",
+        "Seven",
+        "Nine",
+        "Eleven"
       ],
       "correct": 2
     },
     {
       "id": "elr-024",
-      "q": "What is Ray's brother's first name?",
+      "q": "The Barone family is proudly of which heritage?",
       "choices": [
-        "Frank",
-        "Peter",
-        "Michael",
-        "Robert"
+        "Irish-American",
+        "Greek-American",
+        "Polish-American",
+        "Italian-American"
       ],
       "correct": 3
     },
     {
       "id": "elr-025",
-      "q": "What is Frank Barone's personality?",
+      "q": "What is the name of Robert Barone's dog, named after a New York Mets player?",
       "choices": [
-        "Grumpy but loving dad",
-        "Cheerful",
-        "Shy",
-        "Strict teacher"
+        "Shamsky",
+        "Seaver",
+        "Koosman",
+        "Piazza"
       ],
       "correct": 0
     }
