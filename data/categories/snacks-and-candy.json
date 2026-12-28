@@ -1,0 +1,281 @@
+{
+  "id": "snacks-and-candy",
+  "name": "Snacks & Candy",
+  "questions": [
+    {
+      "id": "snk-001",
+      "q": "What is chocolate made from?",
+      "choices": [
+        "Cocoa beans",
+        "Vanilla beans",
+        "Coffee beans",
+        "Soybeans"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "snk-002",
+      "q": "What is the name of the classic American candy bar with nougat and peanuts?",
+      "choices": [
+        "Twix",
+        "Snickers",
+        "Milky Way",
+        "3 Musketeers"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "snk-003",
+      "q": "What is the name of the candy that is a chocolate bar with caramel and biscuit?",
+      "choices": [
+        "Snickers",
+        "Kit Kat",
+        "Twix",
+        "Reese's"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "snk-004",
+      "q": "What is the name of the peanut butter cup candy?",
+      "choices": [
+        "Snickers",
+        "Twix",
+        "Skittles",
+        "Reese's"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "snk-005",
+      "q": "What is the name of the fruit-flavored candy with a rainbow?",
+      "choices": [
+        "Skittles",
+        "M&M's",
+        "Starburst",
+        "Jolly Rancher"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "snk-006",
+      "q": "What is the name of the chocolate candy with a hard shell?",
+      "choices": [
+        "Skittles",
+        "M&M's",
+        "Reese's",
+        "Twix"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "snk-007",
+      "q": "What is the name of the chocolate bar with wafers?",
+      "choices": [
+        "Snickers",
+        "Twix",
+        "Kit Kat",
+        "Milky Way"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "snk-008",
+      "q": "What is the name of the gummy candy shaped like bears?",
+      "choices": [
+        "Jelly beans",
+        "Licorice",
+        "Toffee",
+        "Gummy bears"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "snk-009",
+      "q": "What is the name of the salty snack made from potatoes?",
+      "choices": [
+        "Potato chips",
+        "Pretzels",
+        "Popcorn",
+        "Tortilla chips"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "snk-010",
+      "q": "What is the name of the popped corn snack?",
+      "choices": [
+        "Chips",
+        "Popcorn",
+        "Pretzels",
+        "Crackers"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "snk-011",
+      "q": "What is the name of the twisted salty snack?",
+      "choices": [
+        "Chips",
+        "Crackers",
+        "Pretzels",
+        "Popcorn"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "snk-012",
+      "q": "What is the name of the sandwich cookie with a filling?",
+      "choices": [
+        "Chipwich",
+        "Nutter Butter",
+        "Fig Newton",
+        "Oreo"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "snk-013",
+      "q": "What is the name of the candy that comes in pastel colors and is chewy?",
+      "choices": [
+        "Starburst",
+        "Skittles",
+        "M&M's",
+        "Jolly Rancher"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "snk-014",
+      "q": "What is the name of the chocolate-hazelnut spread?",
+      "choices": [
+        "Hershey's",
+        "Nutella",
+        "Fudge",
+        "Caramel"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "snk-015",
+      "q": "What is the name of the classic kids' lunch snack with cheese crackers?",
+      "choices": [
+        "Cheez-Its only",
+        "Ritz",
+        "Goldfish crackers",
+        "Wheat Thins"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "snk-016",
+      "q": "What is the name of the candy cane flavor?",
+      "choices": [
+        "Cinnamon",
+        "Mint chocolate",
+        "Wintergreen",
+        "Peppermint"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "snk-017",
+      "q": "What is the name of the chocolate eggs with toys inside?",
+      "choices": [
+        "Kinder Surprise",
+        "Cadbury Creme Egg",
+        "M&M's eggs",
+        "Toffee eggs"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "snk-018",
+      "q": "What chewy sweet is made by heating sugar?",
+      "choices": [
+        "Caramel",
+        "Nougat",
+        "Toffee",
+        "Fudge"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "snk-019",
+      "q": "What is the name of the hard candy on a stick?",
+      "choices": [
+        "Gummy",
+        "Truffle",
+        "Lollipop",
+        "Nougat"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "snk-020",
+      "q": "What is the name of the chocolate bar with crisped rice?",
+      "choices": [
+        "Snickers",
+        "Twix",
+        "Kit Kat",
+        "Nestlé Crunch / Crunch bar"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "snk-021",
+      "q": "What is the name of the peanut butter and chocolate combo candy?",
+      "choices": [
+        "Reese's cups",
+        "Skittles",
+        "Starburst",
+        "Jolly Rancher"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "snk-022",
+      "q": "What is the name of the snack that is puffed corn?",
+      "choices": [
+        "Pretzels",
+        "Popcorn",
+        "Chips",
+        "Crackers"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "snk-023",
+      "q": "What is the name of the salty roasted snack?",
+      "choices": [
+        "Candy",
+        "Chocolate",
+        "Nuts",
+        "Gummies"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "snk-024",
+      "q": "What is the name of the classic s'mores ingredients?",
+      "choices": [
+        "Cookie, fudge, cream",
+        "Cake, icing, sprinkles",
+        "Bread, butter, jam",
+        "Graham cracker, chocolate, marshmallow"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "snk-025",
+      "q": "What is the name of the sweet treat with sprinkles?",
+      "choices": [
+        "Cookies with sprinkles",
+        "Salad",
+        "Soup",
+        "Sandwich"
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "id": "board-games-deep",
+  "name": "Board Games Deep",
+  "questions": [
+    {
+      "id": "bgd-001",
+      "q": "What is the game with a red and black 8x8 board and jumping kings?",
+      "choices": [
+        "Checkers",
+        "Chess",
+        "Backgammon",
+        "Go"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bgd-002",
+      "q": "What is the name of the game with a 64-square board?",
+      "choices": [
+        "Checkers",
+        "Chess",
+        "Go",
+        "Mancala"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bgd-003",
+      "q": "What is the name of the game with black and white stones on a grid?",
+      "choices": [
+        "Chess",
+        "Checkers",
+        "Go",
+        "Othello"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bgd-004",
+      "q": "What is the name of the dice-and-board game with properties?",
+      "choices": [
+        "Risk",
+        "Clue",
+        "Sorry!",
+        "Monopoly"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bgd-005",
+      "q": "What is the name of the mystery game with suspects and rooms?",
+      "choices": [
+        "Clue",
+        "Monopoly",
+        "Risk",
+        "Life"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bgd-006",
+      "q": "What is the name of the conquest game with armies?",
+      "choices": [
+        "Clue",
+        "Risk",
+        "Monopoly",
+        "Battleship"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bgd-007",
+      "q": "What is the name of the game with pegs and a triangular board?",
+      "choices": [
+        "Checkers",
+        "Chess",
+        "Chinese Checkers",
+        "Go"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bgd-008",
+      "q": "What is the name of the word game with letter tiles?",
+      "choices": [
+        "Boggle",
+        "Upwords",
+        "Wordle",
+        "Scrabble"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bgd-009",
+      "q": "What is the name of the tile-laying train game?",
+      "choices": [
+        "Ticket to Ride",
+        "Catan",
+        "Risk",
+        "Clue"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bgd-010",
+      "q": "What is the name of the resource-trading island game?",
+      "choices": [
+        "Ticket to Ride",
+        "Catan",
+        "Risk",
+        "Monopoly"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bgd-011",
+      "q": "What is the name of the sinking-ships guessing game?",
+      "choices": [
+        "Sorry!",
+        "Life",
+        "Battleship",
+        "Clue"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bgd-012",
+      "q": "What is the name of the spin-and-move family game of life?",
+      "choices": [
+        "Monopoly",
+        "Risk",
+        "Clue",
+        "The Game of Life"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bgd-013",
+      "q": "What is the name of the game with colored pawns and slides?",
+      "choices": [
+        "Sorry!",
+        "Chutes and Ladders",
+        "Candy Land",
+        "Life"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bgd-014",
+      "q": "What is the name of the dice game with a cup?",
+      "choices": [
+        "Farkle",
+        "Yahtzee",
+        "Bunco",
+        "Craps"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bgd-015",
+      "q": "What is the name of the two-player abstract strategy game?",
+      "choices": [
+        "Checkers",
+        "Go",
+        "Chess",
+        "Mancala"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bgd-016",
+      "q": "What is the name of the game with drawing pictures for teams?",
+      "choices": [
+        "Taboo",
+        "Charades",
+        "Cranium",
+        "Pictionary"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bgd-017",
+      "q": "What is the name of the game with secret roles and voting?",
+      "choices": [
+        "Werewolf / Mafia",
+        "Clue",
+        "Chess",
+        "Checkers"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bgd-018",
+      "q": "What is the name of the game with numbers in a grid?",
+      "choices": [
+        "Scrabble",
+        "Sudoku",
+        "Chess",
+        "Go"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bgd-019",
+      "q": "What is the name of the word-guessing party game with forbidden words?",
+      "choices": [
+        "Pictionary",
+        "Charades",
+        "Taboo",
+        "Scrabble"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bgd-020",
+      "q": "What is the name of the game with a spinner and candy path?",
+      "choices": [
+        "Chutes and Ladders",
+        "Sorry!",
+        "Life",
+        "Candy Land"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bgd-021",
+      "q": "What is the tile game with dots used for matching?",
+      "choices": [
+        "Dominoes",
+        "Chess",
+        "Checkers",
+        "Backgammon"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bgd-022",
+      "q": "What is the name of the stone strategy game from East Asia?",
+      "choices": [
+        "Chess",
+        "Go",
+        "Checkers",
+        "Othello"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bgd-023",
+      "q": "What is the name of the game with a knight and bishop?",
+      "choices": [
+        "Checkers",
+        "Go",
+        "Chess",
+        "Backgammon"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bgd-024",
+      "q": "What tokens are used in the game of Monopoly?",
+      "choices": [
+        "Tokens and paper money",
+        "Chess pieces",
+        "Dice only",
+        "Cards only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bgd-025",
+      "q": "What kind of event uses board games as the main activity?",
+      "choices": [
+        "Game night",
+        "Track meet",
+        "Cooking class",
+        "Band practice"
+      ],
+      "correct": 0
+    }
+  ]
+}

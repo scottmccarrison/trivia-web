@@ -1,0 +1,281 @@
+{
+  "id": "lego",
+  "name": "Lego",
+  "questions": [
+    {
+      "id": "lgo-001",
+      "q": "What country is Lego from?",
+      "choices": [
+        "Denmark",
+        "Sweden",
+        "Norway",
+        "Finland"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lgo-002",
+      "q": "What year was the Lego company founded?",
+      "choices": [
+        "1950",
+        "1932",
+        "1920",
+        "1984"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "lgo-003",
+      "q": "What does the name Lego come from?",
+      "choices": [
+        "Latin for build",
+        "Greek for brick",
+        "Danish for play well",
+        "French for fun"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "lgo-004",
+      "q": "What is the name of the tiny plastic building piece?",
+      "choices": [
+        "Block",
+        "Peice",
+        "Stone",
+        "Brick"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "lgo-005",
+      "q": "What is the name of the Lego figure?",
+      "choices": [
+        "Minifigure",
+        "Minidoll",
+        "Minibrick",
+        "Miniman"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lgo-006",
+      "q": "What is the name of the Lego theme with tiny city?",
+      "choices": [
+        "Lego Space",
+        "Lego City",
+        "Lego Castle",
+        "Lego Friends"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "lgo-007",
+      "q": "What is the name of the Lego theme with space explorers?",
+      "choices": [
+        "Lego City",
+        "Lego Castle",
+        "Lego Space",
+        "Lego Pirates"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "lgo-008",
+      "q": "What is the name of the Lego theme with knights?",
+      "choices": [
+        "Lego Space",
+        "Lego City",
+        "Lego Technic",
+        "Lego Castle"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "lgo-009",
+      "q": "What is the name of the Lego theme with gears and motors?",
+      "choices": [
+        "Lego Technic",
+        "Lego City",
+        "Lego Friends",
+        "Lego Duplo"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lgo-010",
+      "q": "What is the name of the Lego theme for toddlers?",
+      "choices": [
+        "Lego Technic",
+        "Lego Duplo",
+        "Lego City",
+        "Lego Ideas"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "lgo-011",
+      "q": "What is the name of the Lego sets that are big brick boxes?",
+      "choices": [
+        "Technic",
+        "Duplo",
+        "Classic",
+        "Mindstorms"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "lgo-012",
+      "q": "What is the name of the Lego robot line?",
+      "choices": [
+        "Lego Duplo",
+        "Lego Castle",
+        "Lego City",
+        "Lego Mindstorms / robotics"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "lgo-013",
+      "q": "What is the name of the Lego theme with animals and houses?",
+      "choices": [
+        "Lego Friends",
+        "Lego Space",
+        "Lego Technic",
+        "Lego Castle"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lgo-014",
+      "q": "What is the name of the Lego store's pick-a-brick?",
+      "choices": [
+        "Lucky Dip",
+        "Pick a Brick",
+        "Brick Bin",
+        "Minifig Mixer"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "lgo-015",
+      "q": "What is the name of the Lego theme with famous buildings?",
+      "choices": [
+        "City",
+        "Space",
+        "Architecture",
+        "Pirates"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "lgo-016",
+      "q": "What is the name of the Lego theme with underwater?",
+      "choices": [
+        "Space",
+        "Castle",
+        "City",
+        "Lego Aqua / underwater themes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "lgo-017",
+      "q": "What is the name of the Lego theme with trains?",
+      "choices": [
+        "Lego City trains",
+        "Space",
+        "Castle",
+        "Friends"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lgo-018",
+      "q": "What is the name of the Lego bricks' clutch power?",
+      "choices": [
+        "Magnets",
+        "Studs connect",
+        "Glue",
+        "Velcro"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "lgo-019",
+      "q": "What is the name of the Lego movie character with a coffee mug?",
+      "choices": [
+        "Benny",
+        "Wyldstyle",
+        "Emmet",
+        "Batman"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "lgo-020",
+      "q": "What is the name of the Lego store employee?",
+      "choices": [
+        "Pilot",
+        "Chef",
+        "Doctor",
+        "Brick specialist / model builder"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "lgo-021",
+      "q": "What is the name of the Lego instruction book?",
+      "choices": [
+        "Instructions",
+        "Cookbook",
+        "Atlas",
+        "Diary"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lgo-022",
+      "q": "What is the name of the Lego base plate?",
+      "choices": [
+        "Roofplate",
+        "Baseplate",
+        "Sideplate",
+        "Topplate"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "lgo-023",
+      "q": "What is the name of the Lego minifigure accessory set?",
+      "choices": [
+        "Only bricks",
+        "Only tiles",
+        "Tools and props",
+        "Only plates"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "lgo-024",
+      "q": "What is the name of the Lego theme with racing?",
+      "choices": [
+        "Space",
+        "Castle",
+        "Duplo",
+        "Lego Speed Champions / racers"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "lgo-025",
+      "q": "What is the name of the Lego company's hometown?",
+      "choices": [
+        "Billund",
+        "Copenhagen",
+        "Aarhus",
+        "Odense"
+      ],
+      "correct": 0
+    }
+  ]
+}
