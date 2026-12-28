@@ -1,0 +1,281 @@
+{
+  "id": "ancient-greece",
+  "name": "Ancient Greece",
+  "questions": [
+    {
+      "id": "agr-001",
+      "q": "What is the name of the first Olympic Games' original home?",
+      "choices": [
+        "Olympia",
+        "Athens",
+        "Sparta",
+        "Delphi"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "agr-002",
+      "q": "Who is the king of the Greek gods?",
+      "choices": [
+        "Hades",
+        "Zeus",
+        "Poseidon",
+        "Apollo"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "agr-003",
+      "q": "What is the name of the Greek home of the gods?",
+      "choices": [
+        "Mount Everest",
+        "Mount Fuji",
+        "Mount Olympus",
+        "Mount Sinai"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "agr-004",
+      "q": "What is the name of the Greek alphabet's first two letters?",
+      "choices": [
+        "A and B",
+        "Aleph and Bet",
+        "Alef and Bet",
+        "Alpha and Beta"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "agr-005",
+      "q": "Who is the Greek hero who fought the Minotaur?",
+      "choices": [
+        "Theseus",
+        "Heracles",
+        "Perseus",
+        "Odysseus"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "agr-006",
+      "q": "What is the name of the Greek city-state known for warriors?",
+      "choices": [
+        "Athens",
+        "Sparta",
+        "Corinth",
+        "Thebes"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "agr-007",
+      "q": "What is the name of the Greek city-state known for democracy?",
+      "choices": [
+        "Sparta",
+        "Delphi",
+        "Athens",
+        "Olympia"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "agr-008",
+      "q": "What is the name of the large stone amphitheater?",
+      "choices": [
+        "Colosseum",
+        "Pyramid",
+        "Ziggurat",
+        "Theatre / amphitheater"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "agr-009",
+      "q": "Who is the god of the sea?",
+      "choices": [
+        "Poseidon",
+        "Apollo",
+        "Hermes",
+        "Ares"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "agr-010",
+      "q": "What is the name of the Greek temple to Athena?",
+      "choices": [
+        "The Pantheon",
+        "The Parthenon",
+        "The Colosseum",
+        "The Forum"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "agr-011",
+      "q": "What is the name of the Greek athletic contest every four years?",
+      "choices": [
+        "The Isthmian Games only",
+        "The Marathon",
+        "The Olympic Games",
+        "The Decathlon"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "agr-012",
+      "q": "Who is the messenger god?",
+      "choices": [
+        "Apollo",
+        "Ares",
+        "Hephaestus",
+        "Hermes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "agr-013",
+      "q": "What is the name of the Greek philosopher who taught Aristotle's teacher?",
+      "choices": [
+        "Socrates",
+        "Plato",
+        "Herodotus",
+        "Sophocles"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "agr-014",
+      "q": "What is the name of the Greek play style with a chorus?",
+      "choices": [
+        "Opera",
+        "Tragedy and comedy",
+        "Ballet",
+        "Vaudeville"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "agr-015",
+      "q": "What is the name of the Greek hero of the Trojan War?",
+      "choices": [
+        "Hector",
+        "Paris",
+        "Achilles",
+        "Agamemnon"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "agr-016",
+      "q": "What is the name of the Greek alphabet's letters used in math?",
+      "choices": [
+        "Latin letters",
+        "Runes",
+        "Hieroglyphics",
+        "Greek letters"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "agr-017",
+      "q": "What is the name of the Greek goddess of wisdom?",
+      "choices": [
+        "Athena",
+        "Hera",
+        "Artemis",
+        "Aphrodite"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "agr-018",
+      "q": "What is the name of the Greek war epic by Homer about Troy?",
+      "choices": [
+        "The Odyssey",
+        "The Iliad",
+        "The Aeneid",
+        "The Argonautica"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "agr-019",
+      "q": "What is the name of the Greek war epic about Odysseus' journey?",
+      "choices": [
+        "The Iliad",
+        "The Theogony",
+        "The Odyssey",
+        "The Persians"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "agr-020",
+      "q": "What is the name of the Greek word for city-state?",
+      "choices": [
+        "Forum",
+        "Agora",
+        "Acropolis",
+        "Polis"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "agr-021",
+      "q": "What is the name of the Greek marketplace?",
+      "choices": [
+        "Agora",
+        "Acropolis",
+        "Polis",
+        "Olympia"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "agr-022",
+      "q": "What is the name of the Greek leader who won the Persian Wars at Marathon?",
+      "choices": [
+        "Xerxes",
+        "Miltiades / Athenian leaders",
+        "Darius",
+        "Croesus"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "agr-023",
+      "q": "What is the name of the Greek hero who killed Medusa?",
+      "choices": [
+        "Theseus",
+        "Heracles",
+        "Perseus",
+        "Achilles"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "agr-024",
+      "q": "What is the name of the Greek god of war?",
+      "choices": [
+        "Hephaestus",
+        "Apollo",
+        "Hermes",
+        "Ares"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "agr-025",
+      "q": "What is the name of the Greek temple on the high rock in Athens?",
+      "choices": [
+        "The Acropolis",
+        "The Agora",
+        "The Forum",
+        "The Colosseum"
+      ],
+      "correct": 0
+    }
+  ]
+}
