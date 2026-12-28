@@ -1,0 +1,281 @@
+{
+  "id": "sonic-movies",
+  "name": "Sonic the Hedgehog (Movies)",
+  "questions": [
+    {
+      "id": "son-001",
+      "q": "What is the name of the blue hedgehog at the center of the movies?",
+      "choices": [
+        "Sonic",
+        "Shadow",
+        "Tails",
+        "Knuckles"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "son-002",
+      "q": "What is Sonic's best human friend's name?",
+      "choices": [
+        "Wade Whipple",
+        "Tom Wachowski",
+        "Agent Stone",
+        "Rachel"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "son-003",
+      "q": "What is the name of the small Montana town where Sonic hides?",
+      "choices": [
+        "Hill Valley",
+        "Maple Creek",
+        "Green Hills",
+        "Smallville"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "son-004",
+      "q": "What is the name of Sonic's egg-shaped villain?",
+      "choices": [
+        "Dr. Wily",
+        "Dr. Cortex",
+        "Dr. Nefario",
+        "Dr. Robotnik"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "son-005",
+      "q": "What is Robotnik's first name in the movies?",
+      "choices": [
+        "Ivo",
+        "Egg",
+        "Robert",
+        "John"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "son-006",
+      "q": "What is Sonic's main power?",
+      "choices": [
+        "Fire breath",
+        "Super speed",
+        "Invisibility",
+        "Shapeshifting"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "son-007",
+      "q": "Who is the two-tailed fox friend?",
+      "choices": [
+        "Knuckles",
+        "Shadow",
+        "Tails",
+        "Silver"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "son-008",
+      "q": "Who is the tough red echidna warrior?",
+      "choices": [
+        "Tails",
+        "Shadow",
+        "Big",
+        "Knuckles"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "son-009",
+      "q": "What is Tom's job in Green Hills?",
+      "choices": [
+        "Sheriff",
+        "Firefighter",
+        "Mayor",
+        "Baker"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "son-010",
+      "q": "What does Sonic want most at the start of the first film?",
+      "choices": [
+        "To win a race",
+        "To find belonging and family",
+        "To bake",
+        "To sleep"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "son-011",
+      "q": "What golden items does Sonic use for travel and safety?",
+      "choices": [
+        "Coins",
+        "Gems",
+        "Rings",
+        "Seeds"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "son-012",
+      "q": "What does Robotnik fly around in?",
+      "choices": [
+        "A bus",
+        "A boat",
+        "A sled",
+        "Egg-shaped drones and tech"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "son-013",
+      "q": "What is the name of Tom's wife?",
+      "choices": [
+        "Maddie",
+        "Rachel",
+        "Maria",
+        "Jojo"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "son-014",
+      "q": "Who is Maddie's sister in the first movie?",
+      "choices": [
+        "Maria",
+        "Rachel",
+        "Jojo",
+        "Pachacamac"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "son-015",
+      "q": "What kind of snacks does Sonic love?",
+      "choices": [
+        "Sushi",
+        "Salad",
+        "Chili dogs",
+        "Broccoli"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "son-016",
+      "q": "Who is the black-and-red hedgehog that appears in later films?",
+      "choices": [
+        "Silver",
+        "Blaze",
+        "Metal Sonic",
+        "Shadow"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "son-017",
+      "q": "How does Knuckles first feel about Sonic?",
+      "choices": [
+        "As a rival or enemy",
+        "As a teacher",
+        "As a dad",
+        "As a chef"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "son-018",
+      "q": "What is Tails' special skill?",
+      "choices": [
+        "Cooking",
+        "Genius inventions and twin-tail flight",
+        "Singing",
+        "Sleeping"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "son-019",
+      "q": "What kind of energy does Sonic accidentally give off?",
+      "choices": [
+        "A song",
+        "A poem",
+        "A power surge that attracts attention",
+        "A garden"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "son-020",
+      "q": "What does Sonic learn to value most?",
+      "choices": [
+        "A found family",
+        "A gold medal",
+        "A new car",
+        "A video game"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "son-021",
+      "q": "What planet is Sonic from?",
+      "choices": [
+        "An alien world of his own",
+        "Earth",
+        "Mars",
+        "The Moon"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "son-022",
+      "q": "What does Green Hills' sheriff help Sonic learn?",
+      "choices": [
+        "How to cook",
+        "What family and home feel like",
+        "How to fly",
+        "How to paint"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "son-023",
+      "q": "What is Dr. Robotnik's look in the movies?",
+      "choices": [
+        "A pirate hat",
+        "A crown",
+        "Round glasses and a big mustache",
+        "A space helmet"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "son-024",
+      "q": "What do Sonic and the team fight against together?",
+      "choices": [
+        "A cooking contest",
+        "A dance-off",
+        "A bake-off",
+        "Robotnik's plans"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "son-025",
+      "q": "What is Sonic's catchphrase-y love of going fast about?",
+      "choices": [
+        "Freedom and adventure",
+        "Boredom",
+        "Sleep",
+        "Homework"
+      ],
+      "correct": 0
+    }
+  ]
+}

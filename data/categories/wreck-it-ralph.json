@@ -1,0 +1,281 @@
+{
+  "id": "wreck-it-ralph",
+  "name": "Wreck-It Ralph",
+  "questions": [
+    {
+      "id": "wir-001",
+      "q": "What game is Ralph the bad guy in?",
+      "choices": [
+        "Fix-It Felix Jr.",
+        "Sugar Rush",
+        "Hero's Duty",
+        "Pac-Man"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wir-002",
+      "q": "What is Ralph's job in his game?",
+      "choices": [
+        "Fixing the building",
+        "Wrecking the building / being the bad guy",
+        "Driving a kart",
+        "Shooting bugs"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wir-003",
+      "q": "Who is the handyman hero of the arcade game Ralph wrecks?",
+      "choices": [
+        "Felix",
+        "Ralph",
+        "Sonic",
+        "Zangief"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wir-004",
+      "q": "What is Felix's famous tool?",
+      "choices": [
+        "A wrench",
+        "A paintbrush",
+        "A sword",
+        "A magic golden hammer"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wir-005",
+      "q": "Who is the young racer in Sugar Rush that Ralph befriends?",
+      "choices": [
+        "Vanellope von Schweetz",
+        "Taffyta",
+        "Rancis",
+        "Minty"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wir-006",
+      "q": "What is Vanellope's racing glitch?",
+      "choices": [
+        "She flies",
+        "She glitches / teleports in bursts",
+        "She turns invisible",
+        "She grows giant"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wir-007",
+      "q": "What is the name of the candy-themed racing game?",
+      "choices": [
+        "Sweet Race",
+        "Candy Kart",
+        "Sugar Rush",
+        "Sugar Speed"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wir-008",
+      "q": "What game is full of alien bugs that Ralph visits?",
+      "choices": [
+        "Bug Hunt",
+        "Cy-Bug Patrol",
+        "Alien Blitz",
+        "Hero's Duty"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wir-009",
+      "q": "Who is the tough space marine in Hero's Duty?",
+      "choices": [
+        "Sergeant Calhoun",
+        "Sergeant Candy",
+        "Major Mary",
+        "Captain Claire"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wir-010",
+      "q": "What kind of creature are the villains in Hero's Duty?",
+      "choices": [
+        "Cy-Bots",
+        "Cy-Bugs",
+        "Cy-Rats",
+        "Cy-Slugs"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wir-011",
+      "q": "What is the name of the arcade where all the games live?",
+      "choices": [
+        "The Game Palace",
+        "Joy Arcade",
+        "Litwak's Arcade",
+        "Pixel Place"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wir-012",
+      "q": "What does Ralph hope to earn in Fix-It Felix Jr.?",
+      "choices": [
+        "A hero medal",
+        "A new hammer",
+        "A race trophy",
+        "A cake"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wir-013",
+      "q": "What is the name of the big bad guy king in Sugar Rush?",
+      "choices": [
+        "King Candy",
+        "King Coco",
+        "King Sweet",
+        "King Cake"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wir-014",
+      "q": "What does Ralph call his bad-guy support group meetings?",
+      "choices": [
+        "Villains Inc",
+        "Bad-Anon / the bad guy meeting",
+        "The Wreck Club",
+        "Bad Guys Anonymous only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wir-015",
+      "q": "What is the name of the internet sequel's hub world?",
+      "choices": [
+        "The Cloud Castle",
+        "The Dark Web",
+        "The Internet / Buzzztube world (in Ralph Breaks the Internet)",
+        "The Game Grid"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wir-016",
+      "q": "Who plays Fix-It Felix in voice acting style of the film?",
+      "choices": [
+        "John C. Reilly",
+        "Sarah Silverman",
+        "Jane Lynch",
+        "Jack McBrayer (voice)"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wir-017",
+      "q": "Who voices Ralph?",
+      "choices": [
+        "John C. Reilly",
+        "Jack McBrayer",
+        "Alan Tudyk",
+        "Ed O'Neill"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wir-018",
+      "q": "Who voices Vanellope?",
+      "choices": [
+        "Mindy Kaling",
+        "Sarah Silverman",
+        "Kristen Bell",
+        "Amy Poehler"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wir-019",
+      "q": "What does the magic hammer do for Felix?",
+      "choices": [
+        "Breaks anything",
+        "Makes cake",
+        "Fixes anything it hits",
+        "Opens doors"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wir-020",
+      "q": "What does Ralph leave in the surge protector travel way between games?",
+      "choices": [
+        "A bus",
+        "A train",
+        "A boat",
+        "Game jumping / using the power strip"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wir-021",
+      "q": "What happens if a character leaves their game and does not come back?",
+      "choices": [
+        "Their game might be unplugged / lost",
+        "They get a prize",
+        "They become a king",
+        "Nothing"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wir-022",
+      "q": "What is Vanellope's dream in Sugar Rush?",
+      "choices": [
+        "To bake a cake",
+        "To race in the race / be a real racer",
+        "To fix buildings",
+        "To fight bugs"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wir-023",
+      "q": "What is Sugar Rush's race that decides the roster?",
+      "choices": [
+        "A dance-off",
+        "A spelling bee",
+        "The big race / the Sugar Rush race",
+        "A pie contest"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wir-024",
+      "q": "What does Ralph find out about being the bad guy?",
+      "choices": [
+        "He must quit games",
+        "He must be a chef",
+        "He must move away",
+        "He can still be a hero in his own way"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wir-025",
+      "q": "What treat is Sugar Rush basically made of?",
+      "choices": [
+        "Candy and sweets",
+        "Vegetables",
+        "Sand",
+        "Snow"
+      ],
+      "correct": 0
+    }
+  ]
+}

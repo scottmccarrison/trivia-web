@@ -1,0 +1,281 @@
+{
+  "id": "the-lego-movie",
+  "name": "The Lego Movie",
+  "questions": [
+    {
+      "id": "lgo-001",
+      "q": "What is the name of the ordinary construction worker hero?",
+      "choices": [
+        "Emmet",
+        "Benny",
+        "Vitruvius",
+        "Batman"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lgo-002",
+      "q": "Who is the wise old master builder?",
+      "choices": [
+        "Viktor",
+        "Vitruvius",
+        "Vince",
+        "Voldemort"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "lgo-003",
+      "q": "What special object is at the center of the story?",
+      "choices": [
+        "The Kragle",
+        "The Relic",
+        "The Piece of Resistance",
+        "The Brick"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "lgo-004",
+      "q": "What is the villain's title?",
+      "choices": [
+        "Lord Brick",
+        "Lord Microman",
+        "Lord Glue",
+        "Lord Business"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "lgo-005",
+      "q": "What does the Kragle turn out to be?",
+      "choices": [
+        "A tube of Krazy Glue",
+        "A Lego brick",
+        "A sword",
+        "A hat"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lgo-006",
+      "q": "Who is the tough female master builder ally?",
+      "choices": [
+        "Unikitty",
+        "Wyldstyle",
+        "Wonder Woman",
+        "Batgirl"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "lgo-007",
+      "q": "Who is the spaceship-obsessed spaceman?",
+      "choices": [
+        "Bobby",
+        "Ben",
+        "Benny",
+        "Buck"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "lgo-008",
+      "q": "Who is the cat unicorn hybrid friend?",
+      "choices": [
+        "Caticorn",
+        "Princess Kitty",
+        "Lady Uni",
+        "Unikitty"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "lgo-009",
+      "q": "Which superhero is on the team?",
+      "choices": [
+        "Batman",
+        "Aquaman",
+        "Flash",
+        "Green Lantern"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lgo-010",
+      "q": "What is Emmet's main trait at the start?",
+      "choices": [
+        "He is famous",
+        "He is ordinary and follows instructions",
+        "He is rich",
+        "He is a wizard"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "lgo-011",
+      "q": "What do master builders do differently?",
+      "choices": [
+        "Only follow manuals",
+        "Only destroy",
+        "Build creatively without instructions",
+        "Only sleep"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "lgo-012",
+      "q": "What is the city Emmet is from called?",
+      "choices": [
+        "Buildtown",
+        "Blockburg",
+        "Legoland City",
+        "Bricksburg"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "lgo-013",
+      "q": "What does Lord Business want to do?",
+      "choices": [
+        "Glue everything in place forever",
+        "Melt everything",
+        "Sell everything",
+        "Eat everything"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lgo-014",
+      "q": "What is the movie's idea about being special?",
+      "choices": [
+        "Only kings matter",
+        "Anyone can be special through creativity",
+        "Only robots matter",
+        "Only birds matter"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "lgo-015",
+      "q": "Who helps Emmet besides Wyldstyle?",
+      "choices": [
+        "Only a dog",
+        "Only a car",
+        "Vitruvius, Unikitty, Benny, and Batman",
+        "Only a hat"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "lgo-016",
+      "q": "What is the human-world twist?",
+      "choices": [
+        "A space war",
+        "A cooking show",
+        "A race",
+        "A kid and his dad with Lego sets"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "lgo-017",
+      "q": "What does the movie say about instruction booklets?",
+      "choices": [
+        "Imagination can beat only following instructions",
+        "Always follow every step",
+        "Never build anything",
+        "Only color in lines"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lgo-018",
+      "q": "What is the double-decker couch joke?",
+      "choices": [
+        "A spaceship",
+        "A silly build idea Emmet pitches",
+        "A cake",
+        "A hat"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "lgo-019",
+      "q": "What color is Emmet's construction vest?",
+      "choices": [
+        "Blue",
+        "Green",
+        "Orange",
+        "Purple"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "lgo-020",
+      "q": "What does Batman bring with his ego?",
+      "choices": [
+        "Cooking",
+        "Farming",
+        "Sleeping",
+        "Funny heroic confidence"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "lgo-021",
+      "q": "What is the main message about creators?",
+      "choices": [
+        "Creativity and being yourself",
+        "Always copy",
+        "Always glue",
+        "Always sleep"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lgo-022",
+      "q": "What is President Business also called?",
+      "choices": [
+        "Mr. Brick",
+        "Lord Business",
+        "The Kragle King",
+        "The Brick Father"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "lgo-023",
+      "q": "What kind of story is The Lego Movie?",
+      "choices": [
+        "A war drama",
+        "A silent film",
+        "A creative animated adventure",
+        "A cooking doc"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "lgo-024",
+      "q": "What do the heroes use to save the day?",
+      "choices": [
+        "Only weapons",
+        "Only luck",
+        "Only magic",
+        "Creative building and teamwork"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "lgo-025",
+      "q": "What is the name of the wise old man's staff role?",
+      "choices": [
+        "Prophet / guide of the master builders",
+        "Chef",
+        "Driver",
+        "Pilot"
+      ],
+      "correct": 0
+    }
+  ]
+}
