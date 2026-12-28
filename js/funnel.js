@@ -449,9 +449,19 @@ export function initFunnel(app) {
       /** @type {Map<string, string[]>} */
       const groups = new Map();
       for (const id of restIds) {
-        const tid = packTopic.get(id) || 'other';
+        let tid = packTopic.get(id) || 'other';
+        if (typeof id === 'string' && id.startsWith('mixed:')) {
+          tid = id.slice('mixed:'.length) || 'other';
+        }
         if (!groups.has(tid)) groups.set(tid, []);
         groups.get(tid).push(id);
+      }
+      // Every section gets a Mixed pick first (samples that section's packs).
+      for (const tid of topicOrder) {
+        if (!groups.has(tid) || !groups.get(tid).length) continue;
+        const mid = `mixed:${tid}`;
+        const list = groups.get(tid);
+        if (!list.includes(mid) && ids.includes(mid)) list.unshift(mid);
       }
 
       const orderedTopics = [

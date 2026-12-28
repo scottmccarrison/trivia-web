@@ -16,6 +16,7 @@ import {
   MAX_CLIENTS,
   MAX_SPECTATORS,
   MIXED_ID,
+  MIXED_TOPIC_PREFIX,
   PHASE,
   QUESTION_COUNT,
   QUESTION_COUNT_OPTIONS,
@@ -23,6 +24,8 @@ import {
   TIMING,
   WAGER_MIN_FLOOR,
   loadCategoryIds,
+  isMixedTopicId,
+  topicIdFromMixed,
 } from '../../shared/protocol.js';
 import { sanitizeNickname, sanitizeChoiceIndex } from './sanitize.js';
 import { log, logCaught } from '../../shared/log.js';
@@ -120,6 +123,8 @@ export class Room {
     this._categoryIds = null;
     /** @type {Promise<string[]>|null} */
     this._categoryIdsPromise = null;
+    /** @type {Promise<any>|null} */
+    this._taxonomyPromise = null;
   }
 
   // -------------------------------------------------------------------------
@@ -159,7 +164,29 @@ export class Room {
    * @returns {boolean}
    */
   isKnownCategory(id) {
-    return id === MIXED_ID || this.categoryIdsSync().includes(id);
+    if (id === MIXED_ID) return true;
+    if (isMixedTopicId(id)) return this.categoryIdsSync().includes(id);
+    return this.categoryIdsSync().includes(id);
+  }
+
+  /**
+   * Pack ids inside a topic (for mixed:topic picks). Cached from taxonomy.
+   * @param {string} topicId
+   * @returns {Promise<string[]>}
+   */
+  async packsForTopic(topicId) {
+    if (!this._taxonomyPromise) {
+      this._taxonomyPromise = this.env.ASSETS.fetch(
+        new Request('https://assets.trivia/data/taxonomy.json')
+      )
+        .then((res) => (res.ok ? res.json() : null))
+        .catch(() => null);
+    }
+    const body = await this._taxonomyPromise;
+    const topics = Array.isArray(body?.topics) ? body.topics : [];
+    const hit = topics.find((x) => x && x.id === topicId);
+    const packs = hit && Array.isArray(hit.packs) ? hit.packs.filter((x) => typeof x === 'string') : [];
+    return packs.length ? packs : this.realCategoryIds();
   }
 
   /** @returns {string[]} all real pack ids (no `mixed`) */
@@ -1621,14 +1648,19 @@ export class Room {
    */
   async loadQuestions(categoryId, seed) {
     const rng = mulberry32(seed || 1);
-    let packIds =
-      categoryId === 'mixed'
-        ? this.realCategoryIds()
-        : [categoryId];
+    let packIds;
     if (categoryId === 'mixed') {
       // Sample a handful of packs instead of fetching all 80+ sequentially
       // (that stalls startGame / host_skip_funnel).
-      packIds = shuffle(packIds, rng).slice(0, 10);
+      packIds = shuffle(this.realCategoryIds(), rng).slice(0, 10);
+    } else if (isMixedTopicId(categoryId)) {
+      // Mixed within one section: sample packs from that topic only.
+      const topicId = topicIdFromMixed(categoryId);
+      const topicPacks = topicId ? await this.packsForTopic(topicId) : [];
+      const base = topicPacks.length ? topicPacks : this.realCategoryIds();
+      packIds = shuffle(base, rng).slice(0, Math.min(8, base.length));
+    } else {
+      packIds = [categoryId];
     }
     let pool = [];
     const fetches = packIds.map(async (id) => {
