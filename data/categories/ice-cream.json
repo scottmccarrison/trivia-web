@@ -1,0 +1,281 @@
+{
+  "id": "ice-cream",
+  "name": "Ice Cream",
+  "questions": [
+    {
+      "id": "icr-001",
+      "q": "What is the classic frozen dessert made with cream and sugar?",
+      "choices": [
+        "Ice cream",
+        "Sorbet",
+        "Gelato",
+        "Frozen yogurt"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "icr-002",
+      "q": "What is the Italian frozen dessert often made with milk?",
+      "choices": [
+        "Sorbet",
+        "Gelato",
+        "Ice cream",
+        "Granita"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "icr-003",
+      "q": "What is the fruit frozen dessert without dairy?",
+      "choices": [
+        "Gelato",
+        "Ice cream",
+        "Sorbet",
+        "Milkshake"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "icr-004",
+      "q": "What is the name of the ice cream served in a cone?",
+      "choices": [
+        "Sundae",
+        "Split",
+        "Float",
+        "Ice cream cone"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "icr-005",
+      "q": "What is the name of the ice cream with hot fudge and whipped cream?",
+      "choices": [
+        "Sundae",
+        "Cone",
+        "Milkshake",
+        "Float"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "icr-006",
+      "q": "What is the name of the banana dessert with ice cream?",
+      "choices": [
+        "Sundae",
+        "Banana split",
+        "Parfait",
+        "Float"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "icr-007",
+      "q": "What is the name of the ice cream and soda drink?",
+      "choices": [
+        "Milkshake",
+        "Smoothie",
+        "Float",
+        "Frappé"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "icr-008",
+      "q": "What is the name of the classic ice cream flavor made with cocoa?",
+      "choices": [
+        "Vanilla",
+        "Strawberry",
+        "Mint",
+        "Chocolate"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "icr-009",
+      "q": "What is the name of the classic ice cream flavor with bean pods?",
+      "choices": [
+        "Vanilla",
+        "Chocolate",
+        "Cookie dough",
+        "Mint chip"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "icr-010",
+      "q": "What is the name of the ice cream with fruit pieces?",
+      "choices": [
+        "Vanilla",
+        "Strawberry",
+        "Chocolate",
+        "Mint chip"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "icr-011",
+      "q": "What is the name of the ice cream with cookie chunks?",
+      "choices": [
+        "Mint chip",
+        "Pistachio",
+        "Cookies and cream",
+        "Coffee"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "icr-012",
+      "q": "What is the name of the ice cream with green color and chips?",
+      "choices": [
+        "Pistachio",
+        "Matcha",
+        "Lime",
+        "Mint chocolate chip"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "icr-013",
+      "q": "What is the name of the ice cream with caramel swirl?",
+      "choices": [
+        "Salted caramel",
+        "Plain vanilla",
+        "Lemon",
+        "Orange"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "icr-014",
+      "q": "What is the name of the frozen treat on a stick?",
+      "choices": [
+        "Ice cream sandwich",
+        "Popsicle",
+        "Sundae",
+        "Milkshake"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "icr-015",
+      "q": "What is the name of the ice cream between two cookies?",
+      "choices": [
+        "Sundae",
+        "Cone",
+        "Ice cream sandwich",
+        "Parfait"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "icr-016",
+      "q": "What is the name of the layered ice cream dessert in a glass?",
+      "choices": [
+        "Sundae",
+        "Split",
+        "Float",
+        "Parfait"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "icr-017",
+      "q": "What is the name of the Italian ice dessert?",
+      "choices": [
+        "Granita / gelato family",
+        "Mousse",
+        "Tiramisu",
+        "Panna cotta"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "icr-018",
+      "q": "What is the name of the soft-serve ice cream?",
+      "choices": [
+        "Gelato",
+        "Soft serve",
+        "Sorbet",
+        "Sherbet"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "icr-019",
+      "q": "What is the name of the ice cream with nuts?",
+      "choices": [
+        "Lemon sorbet",
+        "Orange sherbet",
+        "Rocky road / nut flavors",
+        "Vanilla soft serve"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "icr-020",
+      "q": "What kind of truck often plays music and sells frozen treats?",
+      "choices": [
+        "Ice cream truck",
+        "Mail truck",
+        "Fire truck",
+        "Tow truck"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "icr-021",
+      "q": "What flavor of ice cream is made from the roasted bean drink?",
+      "choices": [
+        "Coffee",
+        "Chocolate",
+        "Vanilla",
+        "Strawberry"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "icr-022",
+      "q": "What is the name of the ice cream with candy bits?",
+      "choices": [
+        "Plain",
+        "Candy blast / mix-ins",
+        "Sorbet",
+        "Sherbet"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "icr-023",
+      "q": "What is the name of the ice cream party treat with candles?",
+      "choices": [
+        "Salad",
+        "Soup",
+        "Birthday ice cream cake",
+        "Sandwich"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "icr-024",
+      "q": "What is the name of the ice cream in a dish?",
+      "choices": [
+        "Cone",
+        "Sandwich",
+        "Popsicle",
+        "Cup of ice cream"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "icr-025",
+      "q": "What is the name of the cold treat with milk and flavor?",
+      "choices": [
+        "Milkshake",
+        "Smoothie",
+        "Frappé",
+        "Latte"
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -936,6 +936,54 @@
     "audience": "family"
   },
   {
+    "id": "pizza",
+    "name": "Pizza",
+    "questionCount": 25,
+    "topic": "food-drink",
+    "difficulty": "easy",
+    "audience": "family"
+  },
+  {
+    "id": "snacks-and-candy",
+    "name": "Snacks & Candy",
+    "questionCount": 25,
+    "topic": "food-drink",
+    "difficulty": "easy",
+    "audience": "family"
+  },
+  {
+    "id": "ice-cream",
+    "name": "Ice Cream",
+    "questionCount": 25,
+    "topic": "food-drink",
+    "difficulty": "easy",
+    "audience": "family"
+  },
+  {
+    "id": "pets",
+    "name": "Pets",
+    "questionCount": 25,
+    "topic": "lifestyle-misc",
+    "difficulty": "easy",
+    "audience": "family"
+  },
+  {
+    "id": "lego",
+    "name": "Lego",
+    "questionCount": 25,
+    "topic": "lifestyle-misc",
+    "difficulty": "easy",
+    "audience": "family"
+  },
+  {
+    "id": "board-games-deep",
+    "name": "Board Games Deep",
+    "questionCount": 25,
+    "topic": "lifestyle-misc",
+    "difficulty": "easy",
+    "audience": "family"
+  },
+  {
     "id": "encanto",
     "name": "Encanto",
     "questionCount": 25,

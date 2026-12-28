@@ -1,0 +1,281 @@
+{
+  "id": "pets",
+  "name": "Pets",
+  "questions": [
+    {
+      "id": "pet-001",
+      "q": "What do most pet dogs eat at meals?",
+      "choices": [
+        "Dog food",
+        "Cat food",
+        "Bird seed",
+        "Fish flakes"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pet-002",
+      "q": "What is the name of a baby cat?",
+      "choices": [
+        "Puppy",
+        "Kitten",
+        "Cub",
+        "Foal"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pet-003",
+      "q": "What is the name of a baby dog?",
+      "choices": [
+        "Kitten",
+        "Cub",
+        "Puppy",
+        "Foal"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pet-004",
+      "q": "What is the name of a group of fish?",
+      "choices": [
+        "A flock",
+        "A pack",
+        "A pride",
+        "A school"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pet-005",
+      "q": "What do rabbits eat mostly?",
+      "choices": [
+        "Hay and vegetables",
+        "Meat",
+        "Candy",
+        "Bread only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pet-006",
+      "q": "What is the name of the home for a pet fish?",
+      "choices": [
+        "Cage",
+        "Aquarium",
+        "Kennel",
+        "Hutch"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pet-007",
+      "q": "What is the name of the home for a pet bird?",
+      "choices": [
+        "Aquarium",
+        "Kennel",
+        "Cage",
+        "Burrow"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pet-008",
+      "q": "What is the name of the home for a pet rabbit?",
+      "choices": [
+        "Aquarium",
+        "Cage only",
+        "Nest",
+        "Hutch"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pet-009",
+      "q": "What do cats use to scratch?",
+      "choices": [
+        "Scratching posts",
+        "Piano keys",
+        "Socks",
+        "Books"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pet-010",
+      "q": "What is the name of a popular small pet that can run on a wheel?",
+      "choices": [
+        "Goldfish",
+        "Hamster",
+        "Parrot",
+        "Turtle"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pet-011",
+      "q": "What is the name of a popular pet reptile?",
+      "choices": [
+        "Parakeet",
+        "Hamster",
+        "Bearded dragon / turtle",
+        "Guinea pig"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pet-012",
+      "q": "What is the name of a pet that can mimic speech?",
+      "choices": [
+        "Hamster",
+        "Goldfish",
+        "Rabbit",
+        "Parrot"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pet-013",
+      "q": "What do dogs need daily?",
+      "choices": [
+        "Walks and food and water",
+        "Only toys",
+        "Only baths",
+        "Only music"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pet-014",
+      "q": "What is the name of the sound a cat makes?",
+      "choices": [
+        "Moo",
+        "Meow",
+        "Baa",
+        "Quack"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pet-015",
+      "q": "What is the name of the sound a dog makes?",
+      "choices": [
+        "Meow",
+        "Hiss",
+        "Bark",
+        "Squeak"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pet-016",
+      "q": "What is the name of a popular pet with a shell?",
+      "choices": [
+        "Parrot",
+        "Rabbit",
+        "Hamster",
+        "Turtle"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pet-017",
+      "q": "What is the name of the food for pet birds?",
+      "choices": [
+        "Bird seed",
+        "Dog food",
+        "Cat food",
+        "Fish flakes"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pet-018",
+      "q": "What is the name of a small pet with pouches?",
+      "choices": [
+        "Parrot",
+        "Guinea pig",
+        "Turtle",
+        "Goldfish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pet-019",
+      "q": "What is the name of the collar that helps find a lost pet?",
+      "choices": [
+        "Costume collar",
+        "Bow tie",
+        "ID tag collar",
+        "Bell only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pet-020",
+      "q": "What is the name of the act of cleaning a pet?",
+      "choices": [
+        "Feeding",
+        "Training",
+        "Walking",
+        "Grooming"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pet-021",
+      "q": "What is the name of the pet doctor?",
+      "choices": [
+        "Veterinarian",
+        "Barista",
+        "Pilot",
+        "Teacher"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pet-022",
+      "q": "What is the name of a pet that loves to fetch?",
+      "choices": [
+        "Goldfish",
+        "Dog",
+        "Turtle",
+        "Parakeet"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pet-023",
+      "q": "What is the name of a pet that purrs?",
+      "choices": [
+        "Dog",
+        "Rabbit",
+        "Cat",
+        "Parrot"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pet-024",
+      "q": "What is the name of the safe plant-free idea for some pets?",
+      "choices": [
+        "All plants are fine",
+        "Only cactus",
+        "Only grass",
+        "Some houseplants can be unsafe for pets"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pet-025",
+      "q": "What is the name of the pet supply store?",
+      "choices": [
+        "Pet store",
+        "Bookstore",
+        "Bakery",
+        "Airport"
+      ],
+      "correct": 0
+    }
+  ]
+}
