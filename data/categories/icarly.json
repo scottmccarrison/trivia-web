@@ -1,0 +1,281 @@
+{
+  "id": "icarly",
+  "name": "iCarly",
+  "questions": [
+    {
+      "id": "icl-001",
+      "q": "Who is the host of the web show iCarly?",
+      "choices": [
+        "Carly Shay",
+        "Sam Puckett",
+        "Freddie Benson",
+        "Spencer Shay"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "icl-002",
+      "q": "Who is Carly's best friend and co-host?",
+      "choices": [
+        "Melanie Puckett",
+        "Sam Puckett",
+        "Freddie Benson",
+        "Gibby"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "icl-003",
+      "q": "Who films and produces the show?",
+      "choices": [
+        "Spencer Shay",
+        "Gibby",
+        "Freddie Benson",
+        "Nora"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "icl-004",
+      "q": "Who is Carly's older brother and legal guardian?",
+      "choices": [
+        "Randy Shay",
+        "Adam Shay",
+        "Uncle Terry",
+        "Spencer Shay"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "icl-005",
+      "q": "What city is iCarly set in?",
+      "choices": [
+        "Seattle",
+        "Portland",
+        "Los Angeles",
+        "Chicago"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "icl-006",
+      "q": "Where is the web show filmed?",
+      "choices": [
+        "A TV studio",
+        "Carly's apartment loft",
+        "The school gym",
+        "A basement restaurant"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "icl-007",
+      "q": "What is the name of the web show?",
+      "choices": [
+        "iSam",
+        "iWeb",
+        "iCarly",
+        "iShow"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "icl-008",
+      "q": "Who is the goofy neighbor kid who often shows up shirtless?",
+      "choices": [
+        "Freddie",
+        "Neville",
+        "Chuck",
+        "Gibby"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "icl-009",
+      "q": "Who is Sam's twin sister?",
+      "choices": [
+        "Melanie",
+        "Melody",
+        "Mary",
+        "Megan"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "icl-010",
+      "q": "What is Spencer's main job/obsession?",
+      "choices": [
+        "Cooking",
+        "Making wild art sculptures",
+        "Law",
+        "Pro wrestling"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "icl-011",
+      "q": "Who is Freddie's overprotective mother?",
+      "choices": [
+        "Mrs. Puckett",
+        "Mrs. Shay",
+        "Mrs. Benson",
+        "Miss Briggs"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "icl-012",
+      "q": "What is Sam's famous food love?",
+      "choices": [
+        "Salad",
+        "Sushi",
+        "Cake",
+        "Fried chicken / meat"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "icl-013",
+      "q": "Who is the mean web show rival in later seasons?",
+      "choices": [
+        "Nora Dershlit / other rivals",
+        "Gibby",
+        "Lewbert",
+        "Spencer"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "icl-014",
+      "q": "What does Freddie do with the camera gear?",
+      "choices": [
+        "Cooking",
+        "Tech and camerawork",
+        "Painting",
+        "Dancing"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "icl-015",
+      "q": "Who plays Carly in the original series?",
+      "choices": [
+        "Jennette McCurdy",
+        "Nathan Kress",
+        "Miranda Cosgrove",
+        "Jerry Trainor"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "icl-016",
+      "q": "Who plays Sam?",
+      "choices": [
+        "Miranda Cosgrove",
+        "Ariana Grande",
+        "Victoria Justice",
+        "Jennette McCurdy"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "icl-017",
+      "q": "Who plays Freddie?",
+      "choices": [
+        "Nathan Kress",
+        "Jerry Trainor",
+        "Noah Munck",
+        "Devon Werkheiser"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "icl-018",
+      "q": "Who plays Spencer?",
+      "choices": [
+        "Nathan Kress",
+        "Jerry Trainor",
+        "Noah Munck",
+        "Ryan Potter"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "icl-019",
+      "q": "What is the building's doorman's name?",
+      "choices": [
+        "Leonard",
+        "Lester",
+        "Lewbert",
+        "Lou"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "icl-020",
+      "q": "What kind of apartment building do they live in?",
+      "choices": [
+        "A farm",
+        "A boat",
+        "A castle",
+        "A Seattle apartment building / Bushwell Plaza"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "icl-021",
+      "q": "What is the iCarly studio segment style?",
+      "choices": [
+        "Silly homemade web segments",
+        "Newscasts",
+        "Nature docs",
+        "Cooking only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "icl-022",
+      "q": "What is Sam's signature weapon-ish joke item?",
+      "choices": [
+        "A guitar",
+        "A butter sock / her tough attitude",
+        "A surfboard",
+        "A hockey stick"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "icl-023",
+      "q": "What happens when the friends get in trouble with their show?",
+      "choices": [
+        "They move to space",
+        "They quit forever",
+        "They get into wild internet fame messes",
+        "They become spies"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "icl-024",
+      "q": "Who is the tech company nerd who loves the show in early plots?",
+      "choices": [
+        "A banker",
+        "A pilot",
+        "A chef",
+        "Freddie's tech skills / fan culture"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "icl-025",
+      "q": "What later series brought the iCarly trio back as adults?",
+      "choices": [
+        "iCarly (2021 revival)",
+        "iCarly Kids",
+        "iShow",
+        "iFriends"
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "id": "wizards-of-waverly-place",
+  "name": "Wizards of Waverly Place",
+  "questions": [
+    {
+      "id": "wiz-001",
+      "q": "Who is the middle Russo sibling training to be a wizard?",
+      "choices": [
+        "Alex Russo",
+        "Justin Russo",
+        "Max Russo",
+        "Harper Finkle"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wiz-002",
+      "q": "Who is the oldest Russo sibling wizard?",
+      "choices": [
+        "Alex Russo",
+        "Justin Russo",
+        "Max Russo",
+        "Zeke"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wiz-003",
+      "q": "Who is the youngest Russo sibling?",
+      "choices": [
+        "Justin Russo",
+        "Alex Russo",
+        "Max Russo",
+        "T.J."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wiz-004",
+      "q": "What family business do the Russos run?",
+      "choices": [
+        "A bakery",
+        "A bookshop",
+        "A gym",
+        "A sub shop / Waverly Sub Station"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wiz-005",
+      "q": "Who is Alex's best friend, a fashion-loving non-wizard?",
+      "choices": [
+        "Harper Finkle",
+        "Stevie",
+        "Juliette",
+        "Theresa"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wiz-006",
+      "q": "Who is the kids' wizard father who also trained them?",
+      "choices": [
+        "Teresa Russo",
+        "Jerry Russo",
+        "Uncle Kelbo",
+        "Mason"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wiz-007",
+      "q": "Who is the kids' non-wizard mother?",
+      "choices": [
+        "Jerry Russo",
+        "Harper",
+        "Teresa Russo",
+        "Juliette"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wiz-008",
+      "q": "What kind of magic do the Russo kids train for?",
+      "choices": [
+        "Vampire powers",
+        "Alien powers",
+        "Hero tech",
+        "Wizard powers / spells"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wiz-009",
+      "q": "What is the big family contest the siblings compete in?",
+      "choices": [
+        "The wizard competition",
+        "A spelling bee",
+        "A cooking contest",
+        "A dance-off"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wiz-010",
+      "q": "Who is Alex's werewolf boyfriend?",
+      "choices": [
+        "Justin",
+        "Mason",
+        "Zeke",
+        "Max"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wiz-011",
+      "q": "Who is Justin's vampire love interest?",
+      "choices": [
+        "Harper",
+        "Stevie",
+        "Juliette Van Heusen",
+        "Theresa"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wiz-012",
+      "q": "Where do the Russo kids practice wizard powers?",
+      "choices": [
+        "With spells and training at home",
+        "In a cooking class",
+        "At football practice",
+        "In a choir"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wiz-013",
+      "q": "What is the Russo family's magical secret from their non-wizard neighbors?",
+      "choices": [
+        "They hide their wizard powers",
+        "They hide their money",
+        "They hide a dragon",
+        "They hide a rock band"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wiz-014",
+      "q": "What is Max often like compared to his siblings?",
+      "choices": [
+        "Strict and serious",
+        "Goofy and food-loving",
+        "Silent",
+        "A teacher"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wiz-015",
+      "q": "What job does Jerry Russo have in the human world?",
+      "choices": [
+        "He runs the sub shop",
+        "He teaches wizard school",
+        "He flies planes",
+        "He plays pro basketball"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wiz-016",
+      "q": "What does Alex want more than anything early on?",
+      "choices": [
+        "To quit magic",
+        "To move away",
+        "To become a chef",
+        "To have fun and bend the rules"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wiz-017",
+      "q": "What does Alex use to hide her magic at school?",
+      "choices": [
+        "Cover stories and spells",
+        "A jetpack",
+        "A surfboard",
+        "A time machine"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wiz-018",
+      "q": "Who is the sibling who often follows wizard rules more closely?",
+      "choices": [
+        "Max",
+        "Justin",
+        "Harper",
+        "Mason"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wiz-019",
+      "q": "What is Harper's other identity in later plots?",
+      "choices": [
+        "A vampire",
+        "A wizard",
+        "Time-traveling / fashion world weirdness",
+        "An alien"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wiz-020",
+      "q": "What is the wizard word for their power training goal?",
+      "choices": [
+        "Family chef title",
+        "Family pilot title",
+        "Family doctor title",
+        "Family wizard title"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wiz-021",
+      "q": "What is the show's setting city?",
+      "choices": [
+        "New York City",
+        "Los Angeles",
+        "Chicago",
+        "Boston"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wiz-022",
+      "q": "What do the kids use for wizard business around town?",
+      "choices": [
+        "Cars only",
+        "Spells and cover stories",
+        "Boats only",
+        "Planes only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wiz-023",
+      "q": "Who is the weird neighbor/friend energy with supernatural messes?",
+      "choices": [
+        "Farm animals",
+        "Space aliens only",
+        "Supernatural creatures around Manhattan",
+        "Pirates"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wiz-024",
+      "q": "What is Jerry's wizard history?",
+      "choices": [
+        "He never had powers",
+        "He is an alien",
+        "He is a robot",
+        "He gave up being the family wizard for love"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wiz-025",
+      "q": "What is the series' big idea about being special?",
+      "choices": [
+        "Magic and ordinary life collide",
+        "Only sports matter",
+        "Only cooking matters",
+        "Only money matters"
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "id": "hannah-montana",
+  "name": "Hannah Montana",
+  "questions": [
+    {
+      "id": "han-001",
+      "q": "What is Miley Stewart's secret pop-star name?",
+      "choices": [
+        "Hannah Montana",
+        "Miley Ray",
+        "Hannah Stewart",
+        "Montana M"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "han-002",
+      "q": "Who is Miley's best friend?",
+      "choices": [
+        "Oliver Oken",
+        "Lilly Truscott",
+        "Rico",
+        "Jackson"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "han-003",
+      "q": "Who is Miley's dad and manager?",
+      "choices": [
+        "Uncle Bobby",
+        "Mr. Truscott",
+        "Robby Ray Stewart",
+        "Rico's dad"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "han-004",
+      "q": "What city does Miley live in?",
+      "choices": [
+        "Nashville",
+        "New York",
+        "Chicago",
+        "Malibu / Los Angeles"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "han-005",
+      "q": "Who is Miley's older brother?",
+      "choices": [
+        "Jackson Stewart",
+        "Oliver",
+        "Rico",
+        "Robbie"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "han-006",
+      "q": "What is the name of Miley's school life vs stage life?",
+      "choices": [
+        "Only school",
+        "Double life as a normal teen and a star",
+        "Only stage",
+        "Only spy work"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "han-007",
+      "q": "Who is Miley's childhood horse?",
+      "choices": [
+        "Spirit",
+        "Lightning",
+        "Blue Jeans / her horse Blue Jeans",
+        "Thunder"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "han-008",
+      "q": "Who is Oliver Oken's crush/girlfriend arc?",
+      "choices": [
+        "Rico",
+        "Jackson",
+        "Robby",
+        "Lilly / their friend group drama"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "han-009",
+      "q": "What is Rico's food business?",
+      "choices": [
+        "A beach kiosk / Rico's Surf Shop food stand",
+        "A palace",
+        "A bakery chain",
+        "A space diner"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "han-010",
+      "q": "What is the wig/color trick that helps hide her identity?",
+      "choices": [
+        "A red hat",
+        "A blonde wig as Hannah",
+        "A mask",
+        "Glasses only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "han-011",
+      "q": "What kind of music does Hannah Montana sing?",
+      "choices": [
+        "Classical",
+        "Jazz",
+        "Pop",
+        "Opera"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "han-012",
+      "q": "Who plays Miley/Hannah?",
+      "choices": [
+        "Demi Lovato",
+        "Selena Gomez",
+        "Ariana Grande",
+        "Miley Cyrus"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "han-013",
+      "q": "Who plays Lilly?",
+      "choices": [
+        "Emily Osment",
+        "Miley Cyrus",
+        "Moises Arias",
+        "Jason Earles"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "han-014",
+      "q": "Who plays Jackson?",
+      "choices": [
+        "Billy Ray Cyrus",
+        "Jason Earles",
+        "Moises Arias",
+        "Mitchel Musso"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "han-015",
+      "q": "Who plays Robby Ray?",
+      "choices": [
+        "Jason Earles",
+        "Mitchel Musso",
+        "Billy Ray Cyrus",
+        "Moises Arias"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "han-016",
+      "q": "What is Miley Stewart's hometown setting in the show?",
+      "choices": [
+        "A Malibu beach town",
+        "A Montana ranch",
+        "A New York apartment",
+        "A Chicago high-rise"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "han-017",
+      "q": "What does Miley struggle with besides concerts?",
+      "choices": [
+        "Friendship and school",
+        "Space travel",
+        "Banking",
+        "Farming"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "han-018",
+      "q": "Who is the friend who is a boy next door energy?",
+      "choices": [
+        "Rico",
+        "Oliver",
+        "Jackson",
+        "Robby"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "han-019",
+      "q": "What does Miley wear to become Hannah Montana?",
+      "choices": [
+        "A blonde wig",
+        "A space helmet",
+        "A hockey jersey",
+        "A chef hat"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "han-020",
+      "q": "What is Lilly's sporty hobby energy?",
+      "choices": [
+        "Ballet only",
+        "Chess only",
+        "Farming only",
+        "Skateboarding / beach life"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "han-021",
+      "q": "What happens when the two worlds collide?",
+      "choices": [
+        "Comedy disasters and heart",
+        "A war",
+        "A courtroom drama",
+        "A cooking contest"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "han-022",
+      "q": "What is the name of the pop star's fandom world?",
+      "choices": [
+        "A wizard school",
+        "Hannah Montana concerts and fans",
+        "A spy agency",
+        "A farm co-op"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "han-023",
+      "q": "What does Robby do as a parent figure?",
+      "choices": [
+        "Ignores her",
+        "Fights her",
+        "Protects Miley and helps manage her career",
+        "Hides from her"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "han-024",
+      "q": "What is the show's main identity theme?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Only hiding forever",
+        "Being yourself in two worlds"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "han-025",
+      "q": "What is Jackson's comedic role?",
+      "choices": [
+        "The goofy older brother",
+        "The villain",
+        "The teacher",
+        "The pilot"
+      ],
+      "correct": 0
+    }
+  ]
+}
