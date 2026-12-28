@@ -1,0 +1,281 @@
+{
+  "id": "christmas-music",
+  "name": "Christmas Music",
+  "questions": [
+    {
+      "id": "xmu-001",
+      "q": "Which carol begins with the line about jingling bells?",
+      "choices": [
+        "Jingle Bells",
+        "Silent Night",
+        "White Christmas",
+        "Frosty"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "xmu-002",
+      "q": "Who is 'Rudolph the Red-Nosed Reindeer' about?",
+      "choices": [
+        "A snowman",
+        "A reindeer with a bright nose",
+        "An elf",
+        "A drummer"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "xmu-003",
+      "q": "What song is about a snowman who comes to life?",
+      "choices": [
+        "Rudolph",
+        "Jingle Bells",
+        "Frosty the Snowman",
+        "Silent Night"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "xmu-004",
+      "q": "What song mentions chestnuts roasting on an open fire?",
+      "choices": [
+        "White Christmas",
+        "Silent Night",
+        "Joy to the World",
+        "The Christmas Song"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "xmu-005",
+      "q": "What song is 'Silent Night'?",
+      "choices": [
+        "A quiet holy night carol",
+        "A dance song",
+        "A rock song",
+        "A country song"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "xmu-006",
+      "q": "Who sang 'White Christmas' in the classic movie?",
+      "choices": [
+        "Frank Sinatra",
+        "Bing Crosby",
+        "Nat King Cole",
+        "Elvis Presley"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "xmu-007",
+      "q": "What song is about walking in a winter wonderland?",
+      "choices": [
+        "Jingle Bells",
+        "Silent Night",
+        "Winter Wonderland",
+        "Rudolph"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "xmu-008",
+      "q": "What song says 'Joy to the World'?",
+      "choices": [
+        "Silent Night",
+        "White Christmas",
+        "Frosty",
+        "Joy to the World"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "xmu-009",
+      "q": "What instrument is famous in 'Carol of the Bells'?",
+      "choices": [
+        "Bells / handbells",
+        "Guitar",
+        "Drums",
+        "Flute"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "xmu-010",
+      "q": "What song is about Santa coming down the chimney?",
+      "choices": [
+        "Rudolph",
+        "Santa Claus Is Comin' to Town",
+        "Frosty",
+        "Jingle Bells"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "xmu-011",
+      "q": "What song is 'Deck the Halls' about?",
+      "choices": [
+        "A snowman",
+        "A reindeer",
+        "Decorating for the season",
+        "A drummer"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "xmu-012",
+      "q": "What song is about a drummer boy?",
+      "choices": [
+        "Rudolph",
+        "Frosty",
+        "Silent Night",
+        "The Little Drummer Boy"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "xmu-013",
+      "q": "What song is 'We Wish You a Merry Christmas'?",
+      "choices": [
+        "A greeting carol",
+        "A dance song",
+        "A rock song",
+        "A country song"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "xmu-014",
+      "q": "What song mentions a red-nosed reindeer again?",
+      "choices": [
+        "Frosty",
+        "Rudolph the Red-Nosed Reindeer",
+        "Jingle Bells",
+        "Silent Night"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "xmu-015",
+      "q": "What song is 'O Holy Night'?",
+      "choices": [
+        "A dance song",
+        "A rock song",
+        "A reverent carol",
+        "A country song"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "xmu-016",
+      "q": "What song is about sleigh bells ringing?",
+      "choices": [
+        "Jingle Bells",
+        "Frosty",
+        "Rudolph",
+        "Sleigh Ride"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "xmu-017",
+      "q": "What song is 'Hark! The Herald Angels Sing'?",
+      "choices": [
+        "A herald carol",
+        "A dance song",
+        "A rock song",
+        "A country song"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "xmu-018",
+      "q": "What song is about a wonderful Christmas time?",
+      "choices": [
+        "White Christmas",
+        "Wonderful Christmastime",
+        "Silent Night",
+        "Rudolph"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "xmu-019",
+      "q": "What song is 'Last Christmas'?",
+      "choices": [
+        "A carol",
+        "A country song",
+        "A pop Christmas song",
+        "A jazz song"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "xmu-020",
+      "q": "What song is 'Feliz Navidad'?",
+      "choices": [
+        "A carol",
+        "A country song",
+        "A jazz song",
+        "A bilingual Christmas song"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "xmu-021",
+      "q": "What song is 'All I Want for Christmas Is You'?",
+      "choices": [
+        "A modern Christmas pop song",
+        "A carol",
+        "A country song",
+        "A jazz song"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "xmu-022",
+      "q": "What song is 'Do They Know It's Christmas?'?",
+      "choices": [
+        "A carol",
+        "A charity Christmas song",
+        "A country song",
+        "A jazz song"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "xmu-023",
+      "q": "What song is 'Rudolph' famous for?",
+      "choices": [
+        "His antlers",
+        "His boots",
+        "His bright red nose",
+        "His hat"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "xmu-024",
+      "q": "What song is 'The First Noel'?",
+      "choices": [
+        "A dance song",
+        "A rock song",
+        "A country song",
+        "A traditional carol"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "xmu-025",
+      "q": "What song is 'Angels We Have Heard on High'?",
+      "choices": [
+        "An angel carol",
+        "A dance song",
+        "A rock song",
+        "A country song"
+      ],
+      "correct": 0
+    }
+  ]
+}

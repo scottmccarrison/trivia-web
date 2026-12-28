@@ -1,0 +1,281 @@
+{
+  "id": "motown",
+  "name": "Motown",
+  "questions": [
+    {
+      "id": "mot-001",
+      "q": "What city is Motown music from?",
+      "choices": [
+        "Detroit",
+        "Memphis",
+        "Nashville",
+        "New Orleans"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mot-002",
+      "q": "What is the nickname of Motown's founder?",
+      "choices": [
+        "Sam Cooke",
+        "Berry Gordy",
+        "Smokey Robinson",
+        "Stevie Wonder"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mot-003",
+      "q": "What is the name of the Motown label house?",
+      "choices": [
+        "Sun Studio",
+        "Abbey Road",
+        "Hitsville U.S.A.",
+        "Muscle Shoals"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mot-004",
+      "q": "Which group sang 'My Girl'?",
+      "choices": [
+        "The Four Tops",
+        "The Supremes",
+        "The Jackson 5",
+        "The Temptations"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mot-005",
+      "q": "Which group sang 'Baby Love'?",
+      "choices": [
+        "The Supremes",
+        "The Temptations",
+        "The Marvelettes",
+        "The Velvelettes"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mot-006",
+      "q": "Which singer sang 'Superstition'?",
+      "choices": [
+        "Marvin Gaye",
+        "Stevie Wonder",
+        "Smokey Robinson",
+        "Michael Jackson"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mot-007",
+      "q": "Which singer sang 'What's Going On'?",
+      "choices": [
+        "Stevie Wonder",
+        "Smokey Robinson",
+        "Marvin Gaye",
+        "Michael Jackson"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mot-008",
+      "q": "Which singer sang 'My Girl' as a solo star later?",
+      "choices": [
+        "Marvin Gaye",
+        "Stevie Wonder",
+        "Michael Jackson",
+        "Smokey Robinson (with The Miracles)"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mot-009",
+      "q": "Which group sang 'I Want You Back'?",
+      "choices": [
+        "The Jackson 5",
+        "The Temptations",
+        "The Four Tops",
+        "The Supremes"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mot-010",
+      "q": "Which singer was a child star at Motown?",
+      "choices": [
+        "Stevie Wonder",
+        "Michael Jackson",
+        "Marvin Gaye",
+        "Smokey Robinson"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mot-011",
+      "q": "Which group sang 'Reach Out I'll Be There'?",
+      "choices": [
+        "The Temptations",
+        "The Supremes",
+        "The Four Tops",
+        "The Jackson 5"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mot-012",
+      "q": "Which singer sang 'Signed, Sealed, Delivered I'm Yours'?",
+      "choices": [
+        "Marvin Gaye",
+        "Michael Jackson",
+        "Smokey Robinson",
+        "Stevie Wonder"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mot-013",
+      "q": "Which group sang 'Stop! In the Name of Love'?",
+      "choices": [
+        "The Supremes",
+        "The Temptations",
+        "The Marvelettes",
+        "The Velvelettes"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mot-014",
+      "q": "Which singer sang 'Let's Get It On'?",
+      "choices": [
+        "Stevie Wonder",
+        "Marvin Gaye",
+        "Michael Jackson",
+        "Smokey Robinson"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mot-015",
+      "q": "Which group sang 'Dancing in the Street'?",
+      "choices": [
+        "The Supremes",
+        "The Temptations",
+        "Martha and the Vandellas",
+        "The Marvelettes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mot-016",
+      "q": "What is the classic Motown sound called?",
+      "choices": [
+        "The Memphis sound",
+        "The Nashville sound",
+        "The Philly sound",
+        "The Motown sound"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mot-017",
+      "q": "Which singer sang 'For Once in My Life'?",
+      "choices": [
+        "Stevie Wonder",
+        "Marvin Gaye",
+        "Michael Jackson",
+        "Smokey Robinson"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mot-018",
+      "q": "Which group sang 'Ain't No Mountain High Enough' (Diana Ross & Marvin Gaye)?",
+      "choices": [
+        "The Temptations",
+        "Diana Ross and Marvin Gaye",
+        "The Four Tops",
+        "The Jackson 5"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mot-019",
+      "q": "Which singer sang 'I Heard It Through the Grapevine'?",
+      "choices": [
+        "Stevie Wonder",
+        "Smokey Robinson",
+        "Marvin Gaye",
+        "Michael Jackson"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mot-020",
+      "q": "Which group sang 'ABC'?",
+      "choices": [
+        "The Temptations",
+        "The Supremes",
+        "The Four Tops",
+        "The Jackson 5"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mot-021",
+      "q": "What is the name of Motown's famous studio street?",
+      "choices": [
+        "West Grand Boulevard",
+        "Beale Street",
+        "Abbey Road",
+        "Sunset Strip"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mot-022",
+      "q": "Which singer sang 'You Are the Sunshine of My Life'?",
+      "choices": [
+        "Marvin Gaye",
+        "Stevie Wonder",
+        "Michael Jackson",
+        "Smokey Robinson"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mot-023",
+      "q": "Which group sang 'Papa Was a Rollin' Stone'?",
+      "choices": [
+        "The Four Tops",
+        "The Supremes",
+        "The Temptations",
+        "The Jackson 5"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mot-024",
+      "q": "Which singer sang 'Ain't No Mountain High Enough' solo later?",
+      "choices": [
+        "Mary Wells",
+        "Gladys Knight",
+        "Aretha Franklin",
+        "Diana Ross"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mot-025",
+      "q": "What is Motown's nickname?",
+      "choices": [
+        "Hitsville U.S.A.",
+        "Music City",
+        "The Big Easy",
+        "The Motor City Music"
+      ],
+      "correct": 0
+    }
+  ]
+}

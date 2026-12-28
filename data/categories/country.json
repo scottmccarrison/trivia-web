@@ -1,0 +1,281 @@
+{
+  "id": "country",
+  "name": "Country",
+  "questions": [
+    {
+      "id": "cnt-001",
+      "q": "What city is known as the home of country music?",
+      "choices": [
+        "Nashville",
+        "Memphis",
+        "Austin",
+        "Atlanta"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cnt-002",
+      "q": "What is the name of the famous country music venue?",
+      "choices": [
+        "Madison Square Garden",
+        "The Grand Ole Opry",
+        "The Apollo",
+        "Red Rocks"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cnt-003",
+      "q": "What is the name of the country music hall?",
+      "choices": [
+        "The Rock Hall",
+        "The Jazz Hall",
+        "The Country Music Hall of Fame",
+        "The Pop Hall"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cnt-004",
+      "q": "Which singer is known as the Queen of Country?",
+      "choices": [
+        "Patsy Cline",
+        "Loretta Lynn",
+        "Shania Twain",
+        "Dolly Parton"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cnt-005",
+      "q": "Which singer sang 'Ring of Fire'?",
+      "choices": [
+        "Johnny Cash",
+        "Willie Nelson",
+        "Waylon Jennings",
+        "Kris Kristofferson"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cnt-006",
+      "q": "Which singer sang 'Crazy'?",
+      "choices": [
+        "Dolly Parton",
+        "Patsy Cline",
+        "Loretta Lynn",
+        "Tammy Wynette"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cnt-007",
+      "q": "Which singer sang 'On the Road Again'?",
+      "choices": [
+        "Johnny Cash",
+        "Waylon Jennings",
+        "Willie Nelson",
+        "Kris Kristofferson"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cnt-008",
+      "q": "Which singer sang '9 to 5'?",
+      "choices": [
+        "Patsy Cline",
+        "Loretta Lynn",
+        "Shania Twain",
+        "Dolly Parton"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cnt-009",
+      "q": "Which singer sang 'Coal Miner's Daughter'?",
+      "choices": [
+        "Loretta Lynn",
+        "Dolly Parton",
+        "Patsy Cline",
+        "Tammy Wynette"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cnt-010",
+      "q": "Which singer sang 'Stand by Your Man'?",
+      "choices": [
+        "Dolly Parton",
+        "Tammy Wynette",
+        "Patsy Cline",
+        "Loretta Lynn"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cnt-011",
+      "q": "What instrument is classic in country music?",
+      "choices": [
+        "Violin only",
+        "Cello only",
+        "Acoustic guitar",
+        "Harp only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cnt-012",
+      "q": "What is the name of the country music awards show?",
+      "choices": [
+        "The Grammys only",
+        "The Oscars",
+        "The Tonys",
+        "The CMA Awards"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cnt-013",
+      "q": "What is the name of the country music radio format?",
+      "choices": [
+        "Country radio",
+        "Jazz radio only",
+        "Opera radio",
+        "Classical radio"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cnt-014",
+      "q": "Which singer sang 'Friends in Low Places'?",
+      "choices": [
+        "George Strait",
+        "Garth Brooks",
+        "Alan Jackson",
+        "Tim McGraw"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cnt-015",
+      "q": "Which singer sang 'Achy Breaky Heart'?",
+      "choices": [
+        "Garth Brooks",
+        "George Strait",
+        "Billy Ray Cyrus",
+        "Alan Jackson"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cnt-016",
+      "q": "Where do country musicians often play in Texas and Tennessee?",
+      "choices": [
+        "Honky-tonks",
+        "Discos",
+        "Opera houses",
+        "Lounges"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cnt-017",
+      "q": "What is the name of the classic country storytelling?",
+      "choices": [
+        "Story songs",
+        "Raps",
+        "Arias",
+        "Fugues"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cnt-018",
+      "q": "What is the name of the country music fiddle?",
+      "choices": [
+        "Cello",
+        "Fiddle",
+        "Viola",
+        "Harp"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cnt-019",
+      "q": "What is the name of the country music banjo?",
+      "choices": [
+        "Cello",
+        "Viola",
+        "Banjo",
+        "Harp"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cnt-020",
+      "q": "What is the name of the country music pedal steel?",
+      "choices": [
+        "Cello",
+        "Viola",
+        "Harp",
+        "Pedal steel guitar"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cnt-021",
+      "q": "What is the name of the country music cowboy hat?",
+      "choices": [
+        "Cowboy hat",
+        "Beret",
+        "Beanie",
+        "Crown"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cnt-022",
+      "q": "What is the name of the country music boots?",
+      "choices": [
+        "Sneakers",
+        "Cowboy boots",
+        "Sandals",
+        "Loafers"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "cnt-023",
+      "q": "What is the name of the country music yodel?",
+      "choices": [
+        "Rapping",
+        "Opera",
+        "Yodeling",
+        "Beatboxing"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "cnt-024",
+      "q": "What is the name of the country music duo classic?",
+      "choices": [
+        "Only solos",
+        "Only choirs",
+        "Only orchestras",
+        "Brooks & Dunn / country duos"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cnt-025",
+      "q": "What is the name of the country music heart?",
+      "choices": [
+        "Storytelling and heart",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    }
+  ]
+}
