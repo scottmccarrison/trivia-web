@@ -15,14 +15,14 @@
     },
     {
       "id": "tbbt-002",
-      "q": "Who is Sheldon's roommate / neighbor friend?",
+      "q": "Who is Sheldon's roommate and neighbor friend?",
       "choices": [
-        "Penny",
         "Raj",
         "Leonard Hofstadter",
-        "Howard"
+        "Howard Wolowitz",
+        "Barry Kripke"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "tbbt-003",
@@ -61,12 +61,12 @@
       "id": "tbbt-006",
       "q": "Who is the astrophysicist friend from India?",
       "choices": [
-        "Howard",
         "Barry",
-        "Raj Koothrappali",
-        "Sheldon"
+        "Rajesh Koothrappali",
+        "Howard Wolowitz",
+        "Sheldon Cooper"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "tbbt-007",
@@ -103,14 +103,14 @@
     },
     {
       "id": "tbbt-010",
-      "q": "What is Sheldon's famous seat?",
+      "q": "What is Sheldon's famous seat in the apartment?",
       "choices": [
-        "The window",
         "The stairs",
-        "His spot on the couch",
-        "The floor"
+        "His desk",
+        "A specific spot on the couch",
+        "His special spot on the couch"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "tbbt-011",
@@ -136,25 +136,25 @@
     },
     {
       "id": "tbbt-013",
-      "q": "What board game / hobby do they often play?",
+      "q": "What games do the guys often play?",
       "choices": [
-        "Games / video games / Halo-ish fun",
-        "Golf",
-        "Tennis",
-        "Soccer"
+        "Halo and video games",
+        "Board games only",
+        "Chess only",
+        "Card games only"
       ],
       "correct": 0
     },
     {
       "id": "tbbt-014",
-      "q": "What is Penny's job early on?",
+      "q": "What is Penny's job early in the series?",
       "choices": [
-        "Judge",
         "Pilot",
+        "Lawyer",
         "Doctor",
-        "Waitress / aspiring actress"
+        "Waitress at the Cheesecake Factory"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "tbbt-015",
@@ -171,10 +171,10 @@
       "id": "tbbt-016",
       "q": "What does Sheldon struggle with socially?",
       "choices": [
-        "Social rules / sarcasm / flexibility",
+        "Running",
         "Cooking",
-        "Math",
-        "Running"
+        "Driving",
+        "Understanding social cues and sarcasm"
       ],
       "correct": 3
     },
@@ -215,12 +215,12 @@
       "id": "tbbt-020",
       "q": "What is Penny's job at the Cheesecake Factory?",
       "choices": [
+        "Host",
         "Waitress",
-        "Chef",
         "Manager",
-        "Host"
+        "Chef"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "tbbt-021",
@@ -257,12 +257,12 @@
     },
     {
       "id": "tbbt-024",
-      "q": "What is Howard's job?",
+      "q": "What is Howard Wolowitz's job?",
       "choices": [
-        "Geologist",
+        "Experimental physicist",
         "Aerospace engineer",
         "Theoretical physicist",
-        "Experimental physicist"
+        "Astrophysicist"
       ],
       "correct": 3
     },

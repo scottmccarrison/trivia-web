@@ -17,12 +17,12 @@
       "id": "cmu-002",
       "q": "Who is the former lawyer going back to school?",
       "choices": [
-        "Abed Nadir",
         "Troy Barnes",
-        "Annie Edison",
-        "Jeff Winger"
+        "Abed Nadir",
+        "Jeff Winger",
+        "Ben Chang"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "cmu-003",
@@ -37,12 +37,12 @@
     },
     {
       "id": "cmu-004",
-      "q": "Who is the football player / gentle friend?",
+      "q": "Who is the former football player and gentle friend?",
       "choices": [
-        "Mike",
+        "Ben",
         "Troy Barnes",
-        "Jeff",
-        "Ben"
+        "Pierce Hawthorne",
+        "Ian Duncan"
       ],
       "correct": 3
     },
@@ -61,12 +61,12 @@
       "id": "cmu-006",
       "q": "Who is the idealistic activist student?",
       "choices": [
-        "Annie",
         "Shirley",
-        "Pierce",
-        "Britta Perry"
+        "Britta Perry",
+        "Annie Edison",
+        "Ben Chang"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "cmu-007",
@@ -81,14 +81,14 @@
     },
     {
       "id": "cmu-008",
-      "q": "Who is the kind mom-student?",
+      "q": "Who is the kind mom-student of the group?",
       "choices": [
-        "Elroy",
+        "Britta",
         "Shirley Bennett",
-        "Annie",
-        "Britta"
+        "Annie Edison",
+        "Elroy"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "cmu-009",
@@ -103,14 +103,14 @@
     },
     {
       "id": "cmu-010",
-      "q": "What is Abed known for?",
+      "q": "What is Abed Nadir known for?",
       "choices": [
-        "Cooking",
         "Boxing",
-        "Farming",
-        "TV and film references"
+        "Pop culture knowledge and filmmaking",
+        "Cooking",
+        "Sports"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "cmu-011",
@@ -127,10 +127,10 @@
       "id": "cmu-012",
       "q": "Who is Dean Pelton?",
       "choices": [
-        "A pilot",
-        "The enthusiastic dean of Greendale",
+        "A chef",
         "A student",
-        "A chef"
+        "The dean of Greendale",
+        "A teacher"
       ],
       "correct": 3
     },
@@ -149,12 +149,12 @@
       "id": "cmu-014",
       "q": "What is Annie's ambition often?",
       "choices": [
-        "To quit",
         "To hide",
-        "To cheat",
-        "To succeed in school and life"
+        "To drop out",
+        "To move away",
+        "To succeed in medicine / pre-med"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "cmu-015",
@@ -171,10 +171,10 @@
       "id": "cmu-016",
       "q": "Who is Troy's close best friend?",
       "choices": [
-        "Annie only",
-        "Abed",
-        "Jeff only",
-        "Pierce only"
+        "Pierce only",
+        "Britta",
+        "Annie",
+        "Abed Nadir"
       ],
       "correct": 3
     },
@@ -193,12 +193,12 @@
       "id": "cmu-018",
       "q": "What does Britta try to do often?",
       "choices": [
-        "Quit always",
         "Sleep",
-        "Hide",
-        "Help / protest / be idealistic"
+        "Quit",
+        "Cook",
+        "Protest and stand up for causes"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "cmu-019",
@@ -215,12 +215,12 @@
       "id": "cmu-020",
       "q": "Who is the former lawyer who goes back to school?",
       "choices": [
-        "Annie Edison",
-        "Jeff Winger",
+        "Troy Barnes",
         "Abed Nadir",
-        "Troy Barnes"
+        "Jeff Winger",
+        "Ben Chang"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "cmu-021",
@@ -235,12 +235,12 @@
     },
     {
       "id": "cmu-022",
-      "q": "Who is the former football player?",
+      "q": "Who is the former football player in the group?",
       "choices": [
-        "Jeff Winger",
         "Ben Chang",
-        "Pierce",
-        "Troy Barnes"
+        "Troy Barnes",
+        "Pierce Hawthorne",
+        "Star-Burns"
       ],
       "correct": 1
     },
@@ -257,14 +257,14 @@
     },
     {
       "id": "cmu-024",
-      "q": "Who is the young overachiever?",
+      "q": "Who is the young overachiever of the group?",
       "choices": [
-        "Alexis",
+        "Shirley",
         "Annie Edison",
-        "Britta Perry",
-        "Shirley"
+        "Britta",
+        "Elroy"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "cmu-025",

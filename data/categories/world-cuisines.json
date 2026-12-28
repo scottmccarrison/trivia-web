@@ -22,7 +22,7 @@
         "Brazil",
         "Italy"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "wcu-003",
@@ -44,7 +44,7 @@
         "Tomato",
         "Onion"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "wcu-005",
@@ -66,7 +66,7 @@
         "Wheat",
         "Chickpeas"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "wcu-007",
@@ -88,7 +88,7 @@
         "Rice",
         "Wheat"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "wcu-009",
@@ -110,7 +110,7 @@
         "Barley",
         "Rice"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "wcu-011",
@@ -132,7 +132,7 @@
         "Ravioli",
         "Lasagna"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "wcu-013",
@@ -154,7 +154,7 @@
         "Ireland",
         "United Kingdom"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "wcu-015",
@@ -176,15 +176,15 @@
         "Thailand",
         "Korea"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "wcu-017",
-      "q": "What is the spicy paste often used in Thai cooking with chili and garlic?",
+      "q": "What spicy chili-and-garlic paste is often used in Thai cooking?",
       "choices": [
-        "Nam prik / chili paste",
+        "Nam prik, a chili paste",
         "Ketchup",
-        "Mayo",
+        "Mayonnaise",
         "Mustard"
       ],
       "correct": 0
@@ -198,7 +198,7 @@
         "USA",
         "Italy"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "wcu-019",
@@ -220,13 +220,13 @@
         "China",
         "Japan"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "wcu-021",
       "q": "What is the flatbread common in Indian meals?",
       "choices": [
-        "Naan / roti",
+        "Naan or roti",
         "Baguette",
         "Pita only",
         "Tortilla"
@@ -242,7 +242,7 @@
         "Cream",
         "Soybean paste (miso)"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "wcu-023",
@@ -250,7 +250,7 @@
       "choices": [
         "Kenya",
         "Nepal",
-        "Belgium / Switzerland",
+        "Belgium and Switzerland",
         "Iceland"
       ],
       "correct": 2
@@ -264,7 +264,7 @@
         "A type of sushi",
         "A dessert"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "wcu-025",

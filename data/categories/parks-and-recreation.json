@@ -17,12 +17,12 @@
       "id": "pnr-002",
       "q": "What town is the show set in?",
       "choices": [
-        "Scranton",
         "Stars Hollow",
-        "Pawnee, Indiana",
-        "Springfield"
+        "Springfield",
+        "Chicago",
+        "Pawnee, Indiana"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "pnr-003",
@@ -61,12 +61,12 @@
       "id": "pnr-006",
       "q": "Who is the fun entrepreneur with catchphrases?",
       "choices": [
-        "Ron",
         "Andy",
         "Tom Haverford",
-        "Jerry"
+        "Jean-Ralphio",
+        "Ben Wyatt"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "pnr-007",
@@ -105,12 +105,12 @@
       "id": "pnr-010",
       "q": "What is Chris Traeger known for?",
       "choices": [
-        "Sleeping",
         "Farming",
-        "Extreme positivity and fitness",
-        "Cooking"
+        "Cooking",
+        "Fishing",
+        "Fitness and optimism"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "pnr-011",
@@ -147,14 +147,14 @@
     },
     {
       "id": "pnr-014",
-      "q": "What business does Tom often dream up?",
+      "q": "What business does Tom Haverford often dream up?",
       "choices": [
-        "A farm",
         "A ferry",
-        "Entrepreneur ideas / brands",
-        "A bank"
+        "Restaurants and flashy business ideas",
+        "A farm",
+        "A school"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "pnr-015",
@@ -193,10 +193,10 @@
       "id": "pnr-018",
       "q": "What kind of show is Parks and Rec?",
       "choices": [
-        "Horror",
         "Cooking",
-        "Workplace comedy / mockumentary",
-        "Space opera"
+        "A mockumentary-style sitcom",
+        "A police drama",
+        "A cooking show"
       ],
       "correct": 1
     },
@@ -227,20 +227,20 @@
       "q": "What city government department do the characters work in?",
       "choices": [
         "Police",
-        "Public Works",
-        "Fire",
-        "Parks and Recreation"
+        "Parks and Recreation",
+        "Fire department",
+        "School board"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "pnr-022",
-      "q": "Who is the boss who loves waffles and optimism?",
+      "q": "Which character is famous for loving waffles?",
       "choices": [
-        "Tom Haverford",
         "April Ludgate",
+        "Leslie Knope",
         "Ron Swanson",
-        "Leslie Knope"
+        "Ann Perkins"
       ],
       "correct": 1
     },
@@ -248,34 +248,34 @@
       "id": "pnr-023",
       "q": "What is Ron Swanson's favorite food?",
       "choices": [
-        "Breakfast food and steak",
-        "Salad",
         "Sushi",
-        "Cupcakes"
+        "Salad",
+        "Breakfast food, especially bacon and eggs",
+        "Pizza"
       ],
       "correct": 2
     },
     {
       "id": "pnr-024",
-      "q": "What city is the show set in?",
+      "q": "What is Parks and Recreation about?",
       "choices": [
-        "Raccoon City",
-        "Pawnee, Indiana",
-        "Scranton, Pennsylvania",
-        "Springfield, Oregon"
+        "A government comedy about a parks department",
+        "A cooking show",
+        "A war drama",
+        "A detective series"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "pnr-025",
-      "q": "What is the name of the park in Pawnee?",
+      "q": "What park project is Leslie passionate about in Pawnee?",
       "choices": [
-        "The lot / parks they fix",
-        "Central Park",
-        "The Commons",
-        "Pawnee Green"
+        "The lot",
+        "The plaza",
+        "The Pawnee Commons / parks they work on",
+        "The lake"
       ],
-      "correct": 0
+      "correct": 2
     }
   ]
 }

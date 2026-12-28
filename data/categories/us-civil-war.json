@@ -3,7 +3,7 @@
   "name": "US Civil War",
   "questions": [
     {
-      "id": "ucw-002",
+      "id": "ucw-001",
       "q": "In what year did the American Civil War begin?",
       "choices": [
         "1859",
@@ -11,21 +11,21 @@
         "1865",
         "1861"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
-      "id": "ucw-003",
+      "id": "ucw-002",
       "q": "During which American Civil War campaign did Union troops dig a tunnel beneath Confederate troops to detonate explosives underneath them?",
       "choices": [
         "Siege of Vicksburg",
         "Siege of Petersburg",
         "Antietam Campaign",
-        "Gettysburg Campagin"
+        "Gettysburg Campaign"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
-      "id": "ucw-004",
+      "id": "ucw-003",
       "q": "Who was the President of the United States during the Civil War?",
       "choices": [
         "Abraham Lincoln",
@@ -36,7 +36,7 @@
       "correct": 0
     },
     {
-      "id": "ucw-005",
+      "id": "ucw-004",
       "q": "What is the bloodiest event in United States history, in terms of casualties?",
       "choices": [
         "Pearl Harbor",
@@ -47,7 +47,7 @@
       "correct": 2
     },
     {
-      "id": "ucw-006",
+      "id": "ucw-005",
       "q": "What was the Confederate capital for most of the Civil War?",
       "choices": [
         "Charleston",
@@ -55,21 +55,21 @@
         "Atlanta",
         "Montgomery"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
-      "id": "ucw-007",
+      "id": "ucw-006",
       "q": "What day did the Battle of Gettysburg begin?",
       "choices": [
         "September 17, 1862",
         "July 1, 1863",
         "July 21, 1861",
-        "Apr 30, 1863"
+        "April 30, 1863"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
-      "id": "ucw-008",
+      "id": "ucw-007",
       "q": "Which 1863 battle is often called the turning point of the Civil War?",
       "choices": [
         "Shiloh",
@@ -77,10 +77,10 @@
         "Bull Run",
         "Gettysburg"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
-      "id": "ucw-009",
+      "id": "ucw-008",
       "q": "What 1863 proclamation declared enslaved people in Confederate states free?",
       "choices": [
         "Emancipation Proclamation",
@@ -91,7 +91,7 @@
       "correct": 0
     },
     {
-      "id": "ucw-010",
+      "id": "ucw-009",
       "q": "Who was the commanding general of the Union Army by the end of the Civil War?",
       "choices": [
         "Robert E. Lee",
@@ -102,7 +102,7 @@
       "correct": 2
     },
     {
-      "id": "ucw-011",
+      "id": "ucw-010",
       "q": "Who commanded the Army of Northern Virginia for the Confederacy?",
       "choices": [
         "Stonewall Jackson",
@@ -113,7 +113,7 @@
       "correct": 1
     },
     {
-      "id": "ucw-012",
+      "id": "ucw-011",
       "q": "Where did Lee surrender to Grant in April 1865?",
       "choices": [
         "Fort Sumter",
@@ -121,10 +121,10 @@
         "Gettysburg",
         "Appomattox Court House"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
-      "id": "ucw-013",
+      "id": "ucw-012",
       "q": "Where did the first shots of the Civil War fire in 1861?",
       "choices": [
         "Fort Donelson",
@@ -132,10 +132,10 @@
         "Fort Henry",
         "Fort Sumter"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
-      "id": "ucw-014",
+      "id": "ucw-013",
       "q": "Which amendment abolished slavery in the United States?",
       "choices": [
         "15th Amendment",
@@ -146,7 +146,7 @@
       "correct": 1
     },
     {
-      "id": "ucw-015",
+      "id": "ucw-014",
       "q": "What nickname was given to Abraham Lincoln?",
       "choices": [
         "The Liberator",
@@ -157,7 +157,7 @@
       "correct": 1
     },
     {
-      "id": "ucw-016",
+      "id": "ucw-015",
       "q": "Which Union general led the \"March to the Sea\" through Georgia?",
       "choices": [
         "Philip Sheridan",
@@ -168,7 +168,7 @@
       "correct": 2
     },
     {
-      "id": "ucw-017",
+      "id": "ucw-016",
       "q": "What was the bloodiest single-day battle of the Civil War?",
       "choices": [
         "Battle of Chickamauga",
@@ -179,7 +179,7 @@
       "correct": 2
     },
     {
-      "id": "ucw-018",
+      "id": "ucw-017",
       "q": "What address did Lincoln deliver at Gettysburg in 1863?",
       "choices": [
         "House Divided speech",
@@ -190,7 +190,7 @@
       "correct": 3
     },
     {
-      "id": "ucw-019",
+      "id": "ucw-018",
       "q": "What were Northern supporters of the Union called?",
       "choices": [
         "Rebels",
@@ -201,7 +201,7 @@
       "correct": 1
     },
     {
-      "id": "ucw-020",
+      "id": "ucw-019",
       "q": "What was the Confederate national flag nickname after the 'Stars and Bars' was replaced?",
       "choices": [
         "Stainless Banner",
@@ -212,7 +212,7 @@
       "correct": 0
     },
     {
-      "id": "ucw-021",
+      "id": "ucw-020",
       "q": "Which battle, fought in July 1863 at the same time as Gettysburg, gave the Union control of the Mississippi?",
       "choices": [
         "Antietam",
@@ -223,7 +223,7 @@
       "correct": 1
     },
     {
-      "id": "ucw-022",
+      "id": "ucw-021",
       "q": "Who was the Vice President of the Confederate States?",
       "choices": [
         "John Breckinridge",
@@ -234,7 +234,7 @@
       "correct": 2
     },
     {
-      "id": "ucw-023",
+      "id": "ucw-022",
       "q": "What was the name of the Union military strategy to blockade Southern ports?",
       "choices": [
         "Scott's Circle",
@@ -245,18 +245,7 @@
       "correct": 3
     },
     {
-      "id": "ucw-024",
-      "q": "Which amendment formally abolished slavery throughout the United States in 1865?",
-      "choices": [
-        "13th Amendment",
-        "14th Amendment",
-        "15th Amendment",
-        "12th Amendment"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "ucw-025",
+      "id": "ucw-023",
       "q": "What nickname was given to soldiers who fought for the Union?",
       "choices": [
         "Johnny Rebs",
@@ -267,7 +256,7 @@
       "correct": 1
     },
     {
-      "id": "ucw-026",
+      "id": "ucw-024",
       "q": "Who succeeded Abraham Lincoln as president after his assassination?",
       "choices": [
         "William Seward",
@@ -278,7 +267,7 @@
       "correct": 2
     },
     {
-      "id": "ucw-027",
+      "id": "ucw-025",
       "q": "In which state did the Battle of Chickamauga take place?",
       "choices": [
         "Pennsylvania",

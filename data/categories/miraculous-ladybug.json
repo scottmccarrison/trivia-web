@@ -22,7 +22,7 @@
         "Chloe",
         "Cat Noir / Adrien"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "mlb-003",
@@ -44,7 +44,7 @@
         "To bake",
         "To farm"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "mlb-005",
@@ -66,16 +66,16 @@
         "Gabe",
         "Cat Noir"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "mlb-007",
       "q": "What are the heroes' special items called?",
       "choices": [
-        "Rings only",
+        "Rings",
         "Hats",
-        "Miraculouses / magical jewels",
-        "Amulets only"
+        "Miraculouses and magical jewels",
+        "Amulets"
       ],
       "correct": 2
     },
@@ -84,11 +84,11 @@
       "q": "Who is Marinette's best friend / blogger?",
       "choices": [
         "Rose",
-        "Alya C\u00e9saire",
+        "Alya Césaire",
         "Chloe",
         "Sabrina"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "mlb-009",
@@ -110,7 +110,7 @@
         "Ew David",
         "Miraculous Ladybug! / time to de-evilize"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "mlb-011",
@@ -132,7 +132,7 @@
         "Tikki",
         "Trixx"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "mlb-013",
@@ -147,14 +147,14 @@
     },
     {
       "id": "mlb-014",
-      "q": "What is the show's genre?",
+      "q": "What is the name of the main villain's civilian identity?",
       "choices": [
-        "Horror",
-        "War",
-        "Cooking",
-        "Superhero magical girl/boy action comedy"
+        "Gabriel Agreste",
+        "Tomoe Tsurugi",
+        "Andre Bourgeois",
+        "Nino Lahiffe"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "mlb-015",
@@ -176,7 +176,7 @@
         "To quit",
         "To hide"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "mlb-017",
@@ -187,21 +187,10 @@
         "A judge",
         "Cat Noir's kwami helper"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "mlb-018",
-      "q": "What city is Miraculous Ladybug set in?",
-      "choices": [
-        "New York",
-        "Rome",
-        "Paris",
-        "London"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "mlb-019",
       "q": "What is Marinette's superhero name?",
       "choices": [
         "Queen Bee",
@@ -209,10 +198,10 @@
         "Cat Noir",
         "Rena Rouge"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "mlb-020",
+      "id": "mlb-019",
       "q": "What is Adrien's superhero name?",
       "choices": [
         "Cat Noir",
@@ -223,18 +212,18 @@
       "correct": 0
     },
     {
-      "id": "mlb-021",
-      "q": "What is the name of the main villain who is a fashion designer?",
+      "id": "mlb-020",
+      "q": "What is the name of the main villain in the early seasons?",
       "choices": [
-        "Shadow Moth",
+        "Hawk Moth",
         "Monarch",
-        "Volpina",
-        "Hawk Moth"
+        "Shadow Moth",
+        "Volpina"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
-      "id": "mlb-022",
+      "id": "mlb-021",
       "q": "What are the magical jewels the heroes use called?",
       "choices": [
         "Kwamis",
@@ -245,7 +234,7 @@
       "correct": 2
     },
     {
-      "id": "mlb-023",
+      "id": "mlb-022",
       "q": "What are the magical creatures who help the heroes called?",
       "choices": [
         "Pixies",
@@ -253,32 +242,10 @@
         "Akumas",
         "Spirits"
       ],
-      "correct": 3
-    },
-    {
-      "id": "mlb-024",
-      "q": "Who is Ladybug's kwami?",
-      "choices": [
-        "Tikki",
-        "Plagg",
-        "Trixx",
-        "Wayzz"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "mlb-025",
-      "q": "What does Ladybug say when she purifies an akuma?",
-      "choices": [
-        "Miraculous Ladybug!",
-        "Bug out!",
-        "Lucky charm, go!",
-        "Time to de-evilize!"
-      ],
       "correct": 1
     },
     {
-      "id": "mlb-026",
+      "id": "mlb-023",
       "q": "What is the name of the butterfly villain's targets called?",
       "choices": [
         "Shadow bats",
@@ -289,18 +256,7 @@
       "correct": 2
     },
     {
-      "id": "mlb-027",
-      "q": "Who is Marinette's best friend who runs a blog?",
-      "choices": [
-        "Juleka",
-        "Alya",
-        "Chloe",
-        "Rose"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "mlb-028",
+      "id": "mlb-024",
       "q": "What is the name of the classmate who is often mean and rich?",
       "choices": [
         "Chloe Bourgeois",
@@ -311,7 +267,7 @@
       "correct": 0
     },
     {
-      "id": "mlb-029",
+      "id": "mlb-025",
       "q": "What is Adrien's father's job?",
       "choices": [
         "A baker",
@@ -319,10 +275,10 @@
         "A teacher",
         "A famous fashion designer"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "mlb-030",
+      "id": "mlb-026",
       "q": "What is the name of the Guardian of the Miraculouses?",
       "choices": [
         "Tomoe",
@@ -333,7 +289,7 @@
       "correct": 2
     },
     {
-      "id": "mlb-031",
+      "id": "mlb-027",
       "q": "What animal does the Cat Miraculous represent?",
       "choices": [
         "A turtle",
@@ -341,10 +297,10 @@
         "A fox",
         "A bee"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "mlb-032",
+      "id": "mlb-028",
       "q": "What animal does the Ladybug Miraculous represent?",
       "choices": [
         "A ladybug",
@@ -355,7 +311,7 @@
       "correct": 0
     },
     {
-      "id": "mlb-033",
+      "id": "mlb-029",
       "q": "What is the name of the fox hero who is Alya's alter ego?",
       "choices": [
         "Queen Bee",
@@ -363,10 +319,10 @@
         "Polymouse",
         "Rena Rouge"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "mlb-034",
+      "id": "mlb-030",
       "q": "What is the name of Chloe's hero form when she gets a Miraculous?",
       "choices": [
         "Rena Rouge",
@@ -377,7 +333,7 @@
       "correct": 2
     },
     {
-      "id": "mlb-035",
+      "id": "mlb-031",
       "q": "What is the name of the turtle hero who is Nino?",
       "choices": [
         "Pegasus",
@@ -385,10 +341,10 @@
         "Viperion",
         "King Monkey"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "mlb-036",
+      "id": "mlb-032",
       "q": "What is the name of the snake hero with a second chance power?",
       "choices": [
         "Viperion",
@@ -399,7 +355,7 @@
       "correct": 0
     },
     {
-      "id": "mlb-037",
+      "id": "mlb-033",
       "q": "What power does Cat Noir use to destroy things?",
       "choices": [
         "Lucky Charm",
@@ -407,10 +363,10 @@
         "Shell-ter",
         "Cataclysm"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "mlb-038",
+      "id": "mlb-034",
       "q": "What power does Ladybug use to summon an object?",
       "choices": [
         "Akumatize",
@@ -419,6 +375,50 @@
         "Cataclysm"
       ],
       "correct": 2
+    },
+    {
+      "id": "mlb-035",
+      "q": "What is the name of the kwami who helps the Butterfly Miraculous?",
+      "choices": [
+        "Nooroo",
+        "Duusu",
+        "Wayzz",
+        "Trixx"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mlb-036",
+      "q": "What is the name of the monkey-themed hero?",
+      "choices": [
+        "King Monkey",
+        "Carapace",
+        "Viperion",
+        "Pegasus"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mlb-037",
+      "q": "What is the name of the rabbit-themed hero?",
+      "choices": [
+        "Bunnyx",
+        "Polymouse",
+        "Vesperia",
+        "Rena Rouge"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mlb-038",
+      "q": "What is the name of the horse-themed hero?",
+      "choices": [
+        "Pegasus",
+        "King Monkey",
+        "Carapace",
+        "Viperion"
+      ],
+      "correct": 0
     }
   ]
 }

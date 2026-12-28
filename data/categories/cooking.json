@@ -17,10 +17,10 @@
       "id": "cok-002",
       "q": "Which cooking method uses hot fat to cook food quickly over high heat?",
       "choices": [
-        "Poaching",
         "Braising",
-        "Saut\u00e9ing",
-        "Steaming"
+        "Sautéing or frying",
+        "Steaming",
+        "Poaching"
       ],
       "correct": 1
     },
@@ -61,10 +61,10 @@
       "id": "cok-006",
       "q": "Which fat is used in a traditional roux?",
       "choices": [
-        "Water",
         "Milk only",
         "Butter or oil",
-        "Vinegar"
+        "Olive oil only",
+        "Water"
       ],
       "correct": 1
     },
@@ -95,8 +95,8 @@
       "q": "What is the term for cooking food in a sealed pouch in a water bath?",
       "choices": [
         "Sous vide",
-        "Saut\u00e9",
-        "Flamb\u00e9",
+        "Sauté",
+        "Flambé",
         "Gratin"
       ],
       "correct": 0
@@ -105,9 +105,9 @@
       "id": "cok-010",
       "q": "Which moist-heat method cooks food by submerging it in liquid just below a boil?",
       "choices": [
-        "Grilling",
         "Deep-frying",
-        "Poaching",
+        "Simmering or poaching",
+        "Grilling",
         "Roasting"
       ],
       "correct": 1
@@ -136,7 +136,7 @@
     },
     {
       "id": "cok-013",
-      "q": "What is the primary thickener in a classic b\u00e9chamel sauce?",
+      "q": "What is the primary thickener in a classic béchamel sauce?",
       "choices": [
         "Flour (roux)",
         "Gelatin",
@@ -147,18 +147,18 @@
     },
     {
       "id": "cok-014",
-      "q": "What is the cooking method of cooking food in an oven called?",
+      "q": "What is cooking food in an oven called?",
       "choices": [
-        "Frying",
         "Grilling",
-        "Baking",
-        "Boiling"
+        "Baking or roasting",
+        "Boiling",
+        "Sautéing"
       ],
       "correct": 1
     },
     {
       "id": "cok-015",
-      "q": "What is saut\u00e9ing?",
+      "q": "What is sautéing?",
       "choices": [
         "Grilling over flames",
         "Boiling in water",
@@ -180,23 +180,23 @@
     },
     {
       "id": "cok-017",
-      "q": "What is al dente?",
+      "q": "What does it mean to fold ingredients together?",
       "choices": [
         "Pasta cooked so it is still slightly firm",
-        "Overcooked pasta",
-        "Raw dough",
-        "A sauce"
+        "Gently combining without deflating",
+        "Boiling hard",
+        "Chopping finely"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "cok-018",
       "q": "What is a roux?",
       "choices": [
-        "A type of knife",
         "A spice",
-        "A cooked flour-and-fat thickener",
-        "A dessert"
+        "A paste of flour cooked in fat",
+        "A type of cheese",
+        "A kind of pasta"
       ],
       "correct": 1
     },
@@ -204,10 +204,10 @@
       "id": "cok-019",
       "q": "What temperature is water at a rolling boil (sea level)?",
       "choices": [
-        "200\u00b0C / 392\u00b0F",
-        "50\u00b0C / 122\u00b0F",
-        "100\u00b0C / 212\u00b0F",
-        "0\u00b0C / 32\u00b0F"
+        "200°C / 392°F",
+        "50°C / 122°F",
+        "100°C / 212°F",
+        "0°C / 32°F"
       ],
       "correct": 2
     },
@@ -224,23 +224,23 @@
     },
     {
       "id": "cok-021",
-      "q": "What is the main ingredient in a classic omelet?",
+      "q": "What does it mean to whip cream?",
       "choices": [
-        "Eggs",
-        "Flour",
-        "Rice",
-        "Potatoes"
+        "Boil it",
+        "Beat it until fluffy",
+        "Freeze it",
+        "Bake it"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "cok-022",
       "q": "What is blanching?",
       "choices": [
-        "Freezing food",
         "Frying food",
-        "Briefly boiling then cooling food",
-        "Grilling food"
+        "Briefly boiling food then cooling it in ice water",
+        "Baking slowly",
+        "Grilling over charcoal"
       ],
       "correct": 1
     },

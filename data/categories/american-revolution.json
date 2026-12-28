@@ -22,21 +22,10 @@
         "Articles of Confederation",
         "Declaration of Independence"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "are-003",
-      "q": "Which document declared the American colonies independent from Great Britain?",
-      "choices": [
-        "Bill of Rights",
-        "Federalist Papers",
-        "Declaration of Independence",
-        "Articles of Confederation"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "are-004",
       "q": "Who was the commander-in-chief of the Continental Army during the American Revolution?",
       "choices": [
         "John Adams",
@@ -44,10 +33,10 @@
         "Benjamin Franklin",
         "Thomas Jefferson"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "are-005",
+      "id": "are-004",
       "q": "Which midnight ride warned that British troops were marching to Concord in 1775?",
       "choices": [
         "Paul Revere",
@@ -58,7 +47,7 @@
       "correct": 0
     },
     {
-      "id": "are-006",
+      "id": "are-005",
       "q": "What event in 1773 involved colonists dumping tea into Boston Harbor?",
       "choices": [
         "Boston Tea Party",
@@ -66,10 +55,10 @@
         "Stamp Act riots",
         "Boston Massacre"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
-      "id": "are-007",
+      "id": "are-006",
       "q": "Which 1781 battle effectively ended major fighting in the American Revolution?",
       "choices": [
         "Battle of Saratoga",
@@ -80,7 +69,7 @@
       "correct": 2
     },
     {
-      "id": "are-008",
+      "id": "are-007",
       "q": "Who wrote the pamphlet \"Common Sense\" advocating American independence?",
       "choices": [
         "James Madison",
@@ -88,10 +77,10 @@
         "Alexander Hamilton",
         "Thomas Jefferson"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "are-009",
+      "id": "are-008",
       "q": "Which French alliance in 1778 aided the American revolutionaries?",
       "choices": [
         "Franco-American alliance",
@@ -102,7 +91,7 @@
       "correct": 0
     },
     {
-      "id": "are-010",
+      "id": "are-009",
       "q": "What was the 1783 treaty that ended the American Revolutionary War?",
       "choices": [
         "Treaty of Paris",
@@ -110,10 +99,10 @@
         "Treaty of Versailles",
         "Treaty of Ghent"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
-      "id": "are-011",
+      "id": "are-010",
       "q": "Which patriot group protested British taxes and was known for dumping tea?",
       "choices": [
         "Minutemen",
@@ -124,7 +113,7 @@
       "correct": 2
     },
     {
-      "id": "are-012",
+      "id": "are-011",
       "q": "Who famously said \"Give me liberty, or give me death!\" before the revolution?",
       "choices": [
         "Samuel Adams",
@@ -132,10 +121,10 @@
         "John Hancock",
         "Benjamin Franklin"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "are-013",
+      "id": "are-012",
       "q": "Which 1775 battle was a costly British victory near Boston?",
       "choices": [
         "Battle of Bunker Hill",
@@ -146,7 +135,7 @@
       "correct": 0
     },
     {
-      "id": "are-014",
+      "id": "are-013",
       "q": "Who was the primary author of the Declaration of Independence?",
       "choices": [
         "Benjamin Franklin",
@@ -154,10 +143,10 @@
         "John Adams",
         "Thomas Jefferson"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "are-015",
+      "id": "are-014",
       "q": "What was the first capital of the United States under the Constitution?",
       "choices": [
         "Philadelphia",
@@ -168,7 +157,7 @@
       "correct": 2
     },
     {
-      "id": "are-016",
+      "id": "are-015",
       "q": "Which battle in 1777 was a turning point that brought France into the war?",
       "choices": [
         "Battle of Yorktown",
@@ -176,54 +165,10 @@
         "Battle of Kings Mountain",
         "Battle of Monmouth"
       ],
-      "correct": 3
-    },
-    {
-      "id": "are-017",
-      "q": "In what year did the American Revolution begin?",
-      "choices": [
-        "1775",
-        "1492",
-        "1776",
-        "1812"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "are-018",
-      "q": "What document declared the colonies independent in 1776?",
-      "choices": [
-        "The Constitution",
-        "The Bill of Rights",
-        "The Magna Carta",
-        "The Declaration of Independence"
-      ],
       "correct": 1
     },
     {
-      "id": "are-019",
-      "q": "Who was the main author of the Declaration of Independence?",
-      "choices": [
-        "John Adams",
-        "George Washington",
-        "Thomas Jefferson",
-        "Benjamin Franklin"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "are-020",
-      "q": "Who was the commander of the Continental Army?",
-      "choices": [
-        "Paul Revere",
-        "George Washington",
-        "Thomas Jefferson",
-        "Benjamin Franklin"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "are-021",
+      "id": "are-016",
       "q": "What war ended in 1783 and recognized US independence?",
       "choices": [
         "The American Revolutionary War",
@@ -234,7 +179,7 @@
       "correct": 0
     },
     {
-      "id": "are-022",
+      "id": "are-017",
       "q": "What city was the main meeting place of the Continental Congress?",
       "choices": [
         "New York",
@@ -242,10 +187,10 @@
         "Williamsburg",
         "Philadelphia"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "are-023",
+      "id": "are-018",
       "q": "What famous ride warned of British troops?",
       "choices": [
         "Franklin's kite",
@@ -256,7 +201,7 @@
       "correct": 2
     },
     {
-      "id": "are-024",
+      "id": "are-019",
       "q": "What country allied with the American colonies against Britain?",
       "choices": [
         "Russia",
@@ -264,10 +209,10 @@
         "Spain",
         "Holland"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "are-025",
+      "id": "are-020",
       "q": "What is the name of the founding document of US government after the Revolution?",
       "choices": [
         "The US Constitution",
@@ -276,6 +221,61 @@
         "The Federalist Papers"
       ],
       "correct": 0
+    },
+    {
+      "id": "are-021",
+      "q": "What was the Boston Massacre?",
+      "choices": [
+        "A 1770 clash where British soldiers killed colonists",
+        "A tea tax protest",
+        "A battle of the Revolutionary War",
+        "A speech by Patrick Henry"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "are-022",
+      "q": "Which battle in 1775 was fought near Boston and known as a costly British victory?",
+      "choices": [
+        "Battle of Bunker Hill",
+        "Battle of Trenton",
+        "Battle of Saratoga",
+        "Battle of Yorktown"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "are-023",
+      "q": "What was the name of the first governing document of the United States after independence?",
+      "choices": [
+        "The Constitution",
+        "The Declaration of Independence",
+        "The Articles of Confederation",
+        "The Bill of Rights"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "are-024",
+      "q": "Who was the British king during the American Revolution?",
+      "choices": [
+        "King George III",
+        "King Henry VIII",
+        "King James I",
+        "King William IV"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "are-025",
+      "q": "What holiday in the United States celebrates independence declared in 1776?",
+      "choices": [
+        "Thanksgiving",
+        "Independence Day (July 4)",
+        "Veterans Day",
+        "Memorial Day"
+      ],
+      "correct": 1
     }
   ]
 }

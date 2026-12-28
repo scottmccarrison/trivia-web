@@ -6,12 +6,12 @@
       "id": "sct-001",
       "q": "What happens to the Rose family at the start?",
       "choices": [
-        "They lose their fortune",
         "They win the lottery",
+        "They lose their fortune",
         "They move to space",
         "They open a school"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "sct-002",
@@ -39,10 +39,10 @@
       "id": "sct-004",
       "q": "Who is the mom of the Rose family?",
       "choices": [
+        "Jocelyn",
+        "Alexis",
         "Twyla",
-        "Moira Rose",
-        "Alexis Rose",
-        "Jocelyn"
+        "Moira Rose"
       ],
       "correct": 3
     },
@@ -83,10 +83,10 @@
       "id": "sct-008",
       "q": "What does David open?",
       "choices": [
-        "A ferry",
-        "A store called Rose Apothecary",
-        "A pizza shop",
-        "A bank"
+        "A bank",
+        "A restaurant",
+        "A hotel",
+        "A store called Rose Apothecary"
       ],
       "correct": 3
     },
@@ -105,21 +105,21 @@
       "id": "sct-010",
       "q": "What kind of town is it?",
       "choices": [
-        "Desert island",
         "Huge city",
-        "Small and quirky",
-        "Space station"
+        "Beach town",
+        "Capital city",
+        "Small town they bought as a joke"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "sct-011",
       "q": "Who is the mayor / town figure?",
       "choices": [
-        "Johnny",
-        "Alexis",
         "David",
-        "Roland Schitt"
+        "Johnny Rose",
+        "Roland Schitt",
+        "Alexis"
       ],
       "correct": 2
     },
@@ -139,33 +139,33 @@
       "q": "What do the Roses learn?",
       "choices": [
         "To cheat",
-        "To ignore everyone",
-        "To hide",
-        "To care about people over money"
+        "To run away",
+        "To give up",
+        "Humility, family, and real relationships"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "sct-014",
       "q": "What is David and Patrick's relationship arc?",
       "choices": [
-        "They are rivals",
         "They never meet",
-        "They fall in love and get married",
-        "They are twins"
+        "They hate each other forever",
+        "They are siblings",
+        "They fall in love and get married"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "sct-015",
       "q": "What is Alexis' love life often like?",
       "choices": [
-        "Silent",
-        "Violent",
         "Boring",
-        "Funny misadventures"
+        "Nonexistent",
+        "Only about fashion",
+        "Full of dramatic romances and growth"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "sct-016",
@@ -184,32 +184,32 @@
       "choices": [
         "Dust",
         "Schitt",
-        "Bloom",
-        "Rose"
+        "Rose",
+        "Rose family"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "sct-018",
       "q": "What is the name of the town they are forced to live in?",
       "choices": [
-        "Elmwood",
         "Rose Creek",
-        "Schitt's Creek",
-        "Maplewood"
+        "Schittsville",
+        "Elm Valley",
+        "Schitt's Creek"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "sct-019",
-      "q": "Who is the family patriarch?",
+      "q": "Who is the actor who plays the family patriarch?",
       "choices": [
-        "David Rose",
-        "Alexis's dad is Johnny",
         "Eugene Levy",
-        "Johnny Rose"
+        "Chris Elliott",
+        "Dan Levy",
+        "Noah Reid"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "sct-020",
@@ -227,22 +227,22 @@
       "q": "Who is the fashion-obsessed son?",
       "choices": [
         "Stevie",
-        "Johnny Rose",
         "Alexis",
-        "David Rose"
+        "Patrick",
+        "David"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "sct-022",
       "q": "Who is the socialite daughter?",
       "choices": [
-        "Twyla",
         "Moira Rose",
-        "Alexis Rose",
-        "Stevie"
+        "David",
+        "Stevie",
+        "Alexis"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "sct-023",

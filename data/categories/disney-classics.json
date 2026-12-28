@@ -185,7 +185,7 @@
         "Mice (Jaq and Gus)",
         "Horses",
         "Fish",
-        "Birds only"
+        "Birds"
       ],
       "correct": 0
     },
@@ -213,7 +213,7 @@
     },
     {
       "id": "dsn-020",
-      "q": "What is Maleficent's famous story with?",
+      "q": "Which Disney movie features Maleficent as the villain?",
       "choices": [
         "Moana",
         "Cinderella",
@@ -283,8 +283,8 @@
       "choices": [
         "Aliens",
         "Living objects",
-        "Dinosaurs",
-        "Ghosts"
+        "Enchanted animals",
+        "Royal guards"
       ],
       "correct": 1
     },
@@ -295,7 +295,7 @@
         "To be a princess",
         "To sing on Broadway",
         "To open her own restaurant",
-        "To be a chef in Paris only"
+        "To be a chef in Paris"
       ],
       "correct": 2
     },
@@ -369,7 +369,7 @@
       "id": "dsn-034",
       "q": "In Aladdin, what does Aladdin find in the Cave of Wonders?",
       "choices": [
-        "A magic carpet only",
+        "A magic carpet",
         "A magic lamp",
         "A golden scarab",
         "A sword"
@@ -427,7 +427,7 @@
         "Tamatoa",
         "Tui",
         "Maui",
-        "Tomatoa"
+        "Te Fiti"
       ],
       "correct": 2
     },
@@ -521,14 +521,14 @@
     },
     {
       "id": "dsn-048",
-      "q": "In The Little Mermaid, what is Ursula's garden of lost souls called?",
+      "q": "What is the name of the prince Ariel falls in love with?",
       "choices": [
-        "The shell garden",
-        "The coral reef",
-        "The kelp forest",
-        "The garden of lost souls / polyps"
+        "Prince Eric",
+        "Prince Adam",
+        "Prince Charming",
+        "Prince Phillip"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "dsn-049",

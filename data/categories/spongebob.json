@@ -22,7 +22,7 @@
         "Sandy",
         "Patrick Star"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "spg-003",
@@ -44,7 +44,7 @@
         "The Chum Bucket",
         "The Bikini Mall"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "spg-005",
@@ -66,7 +66,7 @@
         "Karen",
         "Sandy Cheeks"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "spg-007",
@@ -88,7 +88,7 @@
         "A sponge",
         "A crab"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "spg-009",
@@ -110,7 +110,7 @@
         "Surgery",
         "Jellyfishing / blowing bubbles"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "spg-011",
@@ -132,15 +132,15 @@
         "Cooking",
         "Farming"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "spg-013",
       "q": "What is one of Sandy's skills?",
       "choices": [
         "Karate and science",
-        "Cooking only",
-        "Farming only",
+        "Cooking",
+        "Farming",
         "Sleeping"
       ],
       "correct": 0
@@ -154,7 +154,7 @@
         "Farming",
         "Goofy plans that backfire"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "spg-015",
@@ -169,17 +169,6 @@
     },
     {
       "id": "spg-016",
-      "q": "What is the name of SpongeBob's pet snail?",
-      "choices": [
-        "Meowth",
-        "Gary",
-        "Larry",
-        "Spot"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "spg-017",
       "q": "What is Squidward's instrument?",
       "choices": [
         "Clarinet",
@@ -190,7 +179,7 @@
       "correct": 0
     },
     {
-      "id": "spg-018",
+      "id": "spg-017",
       "q": "What is one of Patrick's fun traits?",
       "choices": [
         "Mean",
@@ -198,21 +187,21 @@
         "Sleepy boss",
         "Lovable goofball"
       ],
-      "correct": 1
+      "correct": 3
+    },
+    {
+      "id": "spg-018",
+      "q": "What is one of Sandy's hobbies?",
+      "choices": [
+        "Mean",
+        "Scary",
+        "Sleepy",
+        "Lovable goofball"
+      ],
+      "correct": 3
     },
     {
       "id": "spg-019",
-      "q": "What is one of Sandy's hobbies?",
-      "choices": [
-        "Only farming",
-        "Only traffic",
-        "Karate and inventions",
-        "Only sleeping"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "spg-020",
       "q": "What city does SpongeBob live in?",
       "choices": [
         "Goo Lagoon City",
@@ -220,10 +209,10 @@
         "Bikini Top",
         "Shell City"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "spg-021",
+      "id": "spg-020",
       "q": "What is SpongeBob's job?",
       "choices": [
         "Fry cook at the Krusty Krab",
@@ -234,7 +223,7 @@
       "correct": 0
     },
     {
-      "id": "spg-022",
+      "id": "spg-021",
       "q": "What is the name of the restaurant where SpongeBob works?",
       "choices": [
         "The Chum Bucket",
@@ -242,10 +231,10 @@
         "The Salty Spitoon",
         "The Krusty Krab"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "spg-023",
+      "id": "spg-022",
       "q": "Who owns the Krusty Krab?",
       "choices": [
         "Squidward",
@@ -256,40 +245,7 @@
       "correct": 2
     },
     {
-      "id": "spg-024",
-      "q": "What is the name of SpongeBob's best friend?",
-      "choices": [
-        "Gary",
-        "Patrick Star",
-        "Squidward",
-        "Sandy"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "spg-025",
-      "q": "What kind of animal is Patrick?",
-      "choices": [
-        "A starfish",
-        "A fish",
-        "A crab",
-        "A squid"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "spg-026",
-      "q": "What is the name of SpongeBob's pet?",
-      "choices": [
-        "Snellie",
-        "Puffy",
-        "Larry",
-        "Gary"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "spg-027",
+      "id": "spg-023",
       "q": "What kind of animal is Gary?",
       "choices": [
         "A cat",
@@ -300,18 +256,7 @@
       "correct": 2
     },
     {
-      "id": "spg-028",
-      "q": "Who is SpongeBob's grumpy neighbor who plays clarinet?",
-      "choices": [
-        "Larry",
-        "Squidward Tentacles",
-        "Mr. Krabs",
-        "Plankton"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "spg-029",
+      "id": "spg-024",
       "q": "What kind of animal is Squidward?",
       "choices": [
         "An octopus (often drawn like one)",
@@ -322,18 +267,7 @@
       "correct": 0
     },
     {
-      "id": "spg-030",
-      "q": "Who is the squirrel scientist who wears a suit?",
-      "choices": [
-        "Pearl",
-        "Mrs. Puff",
-        "Karen",
-        "Sandy Cheeks"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "spg-031",
+      "id": "spg-025",
       "q": "Where does Sandy live?",
       "choices": [
         "Under a rock",
@@ -344,18 +278,7 @@
       "correct": 2
     },
     {
-      "id": "spg-032",
-      "q": "What is the name of the tiny villain who wants the Krabby Patty formula?",
-      "choices": [
-        "The Flying Dutchman",
-        "Plankton",
-        "Mr. Krabs",
-        "Dennis"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "spg-033",
+      "id": "spg-026",
       "q": "What is the name of Plankton's computer wife?",
       "choices": [
         "Karen",
@@ -366,7 +289,7 @@
       "correct": 0
     },
     {
-      "id": "spg-034",
+      "id": "spg-027",
       "q": "What is the name of the secret formula food?",
       "choices": [
         "The Jelly Patty",
@@ -374,10 +297,10 @@
         "The Coral Sandwich",
         "The Krabby Patty"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "spg-035",
+      "id": "spg-028",
       "q": "What is Mr. Krabs obsessed with?",
       "choices": [
         "Karate",
@@ -388,7 +311,7 @@
       "correct": 2
     },
     {
-      "id": "spg-036",
+      "id": "spg-029",
       "q": "What is the name of Mr. Krabs's daughter?",
       "choices": [
         "Paula",
@@ -396,10 +319,10 @@
         "Patricia",
         "Penny"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "spg-037",
+      "id": "spg-030",
       "q": "What kind of animal is Pearl?",
       "choices": [
         "A whale",
@@ -410,7 +333,7 @@
       "correct": 0
     },
     {
-      "id": "spg-038",
+      "id": "spg-031",
       "q": "What does SpongeBob live in?",
       "choices": [
         "A rock",
@@ -418,10 +341,10 @@
         "A bottle",
         "A pineapple"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "spg-039",
+      "id": "spg-032",
       "q": "Where does Patrick live?",
       "choices": [
         "In a shell",
@@ -430,6 +353,83 @@
         "In a pineapple"
       ],
       "correct": 2
+    },
+    {
+      "id": "spg-033",
+      "q": "What does SpongeBob shout when he is excited?",
+      "choices": [
+        "I'm ready!",
+        "Let's go!",
+        "Aye aye!",
+        "Sweet!"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "spg-034",
+      "q": "What is the name of the Krusty Krab's rival restaurant?",
+      "choices": [
+        "The Chum Bucket",
+        "The Salty Spitoon",
+        "The Krusty Dog",
+        "Goo Lagoon"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "spg-035",
+      "q": "What is Mr. Krabs's first name?",
+      "choices": [
+        "Eugene",
+        "Edward",
+        "Ernest",
+        "Eric"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "spg-036",
+      "q": "What is the name of the beach in Bikini Bottom?",
+      "choices": [
+        "Goo Lagoon",
+        "Jellyfish Fields",
+        "Kelp Forest",
+        "Rock Bottom"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "spg-037",
+      "q": "What is the name of the fields where SpongeBob catches jellyfish?",
+      "choices": [
+        "Jellyfish Fields",
+        "Goo Lagoon",
+        "Kelp Forest",
+        "Rock Bottom"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "spg-038",
+      "q": "What is the name of the muscular lobster at the beach?",
+      "choices": [
+        "Larry the Lobster",
+        "Dennis",
+        "Flats the Flounder",
+        "Tom"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "spg-039",
+      "q": "What home state is Sandy Cheeks proud of?",
+      "choices": [
+        "Texas",
+        "California",
+        "Florida",
+        "Hawaii"
+      ],
+      "correct": 0
     }
   ]
 }

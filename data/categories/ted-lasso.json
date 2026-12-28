@@ -6,21 +6,21 @@
       "id": "tlz-001",
       "q": "What sport does Ted Lasso coach?",
       "choices": [
-        "Soccer / football",
         "Baseball",
+        "Soccer / football",
         "Basketball",
         "Hockey"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "tlz-002",
       "q": "Where does Ted move to coach?",
       "choices": [
-        "Japan",
         "Brazil",
+        "England",
         "Canada",
-        "England / a Premier League team"
+        "Australia"
       ],
       "correct": 1
     },
@@ -29,20 +29,20 @@
       "q": "What is the team name often?",
       "choices": [
         "Madrid FC",
-        "Bayern",
         "AFC Richmond",
+        "Bayern",
         "Wrexham"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "tlz-004",
       "q": "Who is the tough club owner?",
       "choices": [
-        "Roy",
-        "Rebecca Welton",
-        "Keeley",
-        "Jamie"
+        "Jamie",
+        "Roy Kent",
+        "Sam Obisanya",
+        "Rebecca Welton"
       ],
       "correct": 3
     },
@@ -61,12 +61,12 @@
       "id": "tlz-006",
       "q": "Who is the flashy young star player?",
       "choices": [
-        "Roy Kent",
         "Sam",
-        "Isaac",
+        "Roy Kent",
+        "Coach Beard",
         "Jamie Tartt"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "tlz-007",
@@ -81,12 +81,12 @@
     },
     {
       "id": "tlz-008",
-      "q": "What is Nate's arc?",
+      "q": "What is Nate Shelley's arc?",
       "choices": [
-        "From plant to tree",
-        "From kit man to coach / complicated path",
-        "From pirate to king",
-        "From baby to adult"
+        "From baby to adult",
+        "He never changes",
+        "He quits football",
+        "He goes from kit man to coach, then a rival arc"
       ],
       "correct": 3
     },
@@ -105,12 +105,12 @@
       "id": "tlz-010",
       "q": "What is Rebecca's goal early on?",
       "choices": [
-        "Quit",
         "Hide",
-        "Sleep",
-        "Success and personal growth at the club"
+        "Quit",
+        "Move away",
+        "Sabotage the team at first after her divorce"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "tlz-011",
@@ -127,10 +127,10 @@
       "id": "tlz-012",
       "q": "What does the team learn?",
       "choices": [
-        "Hide",
-        "Believe in themselves and each other",
+        "Cheat",
         "Quit",
-        "Cheat"
+        "Hide",
+        "To believe in themselves and play as a team"
       ],
       "correct": 3
     },
@@ -147,14 +147,14 @@
     },
     {
       "id": "tlz-014",
-      "q": "What sport skill is central?",
+      "q": "What sport skill is central to the show?",
       "choices": [
-        "Tennis only",
         "Golf only",
-        "Chess",
-        "Team soccer coaching"
+        "Basketball",
+        "Baseball",
+        "Football / soccer"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "tlz-015",
@@ -171,10 +171,10 @@
       "id": "tlz-016",
       "q": "What country does Ted move to for coaching?",
       "choices": [
-        "France",
-        "England",
-        "Spain",
-        "Germany"
+        "Germany",
+        "Brazil",
+        "Canada",
+        "England"
       ],
       "correct": 3
     },
@@ -193,12 +193,12 @@
       "id": "tlz-018",
       "q": "What is Ted's home state?",
       "choices": [
-        "Texas",
         "California",
+        "Texas",
         "New York",
         "Kansas"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "tlz-019",
@@ -215,10 +215,10 @@
       "id": "tlz-020",
       "q": "What is the name of the grumpy veteran player?",
       "choices": [
-        "Coach Beard",
-        "Roy Kent",
+        "Sam Obisanya",
         "Jamie Tartt",
-        "Sam Obisanya"
+        "Coach Beard",
+        "Roy Kent"
       ],
       "correct": 3
     },
@@ -237,12 +237,12 @@
       "id": "tlz-022",
       "q": "What is Jamie Tartt known for?",
       "choices": [
-        "Being a goalkeeper",
         "Being a coach",
         "Being the owner",
-        "Being a flashy striker"
+        "Being a goalie",
+        "Being a flashy young football star"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "tlz-023",
@@ -257,12 +257,12 @@
     },
     {
       "id": "tlz-024",
-      "q": "What pastry does Ted love?",
+      "q": "What pastry does Ted love to give Rebecca?",
       "choices": [
-        "Scone",
-        "Biscuits with the boss",
-        "Croissant",
-        "Donut"
+        "Donut",
+        "Cookie",
+        "Muffin",
+        "Biscuits"
       ],
       "correct": 3
     },

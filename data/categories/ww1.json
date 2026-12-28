@@ -48,14 +48,14 @@
     },
     {
       "id": "ww1-005",
-      "q": "In what year did Massacre of Tamines take place?",
+      "q": "In what year did the Massacre of Tamines take place?",
       "choices": [
-        "1914",
         "1918",
-        "1920",
-        "1917"
+        "1915",
+        "1916",
+        "1914"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "ww1-006",
@@ -92,14 +92,14 @@
     },
     {
       "id": "ww1-009",
-      "q": "In what year did Battle of Moreuil Wood take place?",
+      "q": "In what year did the Battle of Moreuil Wood take place?",
       "choices": [
-        "1918",
-        "1914",
         "1916",
-        "1915"
+        "1914",
+        "1915",
+        "1918"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "ww1-010",

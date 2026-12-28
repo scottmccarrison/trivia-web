@@ -22,7 +22,7 @@
         "Super strength",
         "Telekinesis / moving things with her mind"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "mat-003",
@@ -44,7 +44,7 @@
         "Miss Honey",
         "Miss Frizzle"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "mat-005",
@@ -66,43 +66,10 @@
         "Royalty",
         "Not very kind / neglectful of her gifts"
       ],
-      "correct": 1
-    },
-    {
-      "id": "mat-007",
-      "q": "What is Matilda's special power?",
-      "choices": [
-        "Super strength",
-        "Telekinesis / moving things with her mind",
-        "Flying",
-        "Invisibility"
-      ],
       "correct": 3
     },
     {
-      "id": "mat-008",
-      "q": "What is the name of the kind teacher who loves Matilda?",
-      "choices": [
-        "Miss Honey",
-        "Miss Trunchbull",
-        "Miss Wormwood",
-        "Mrs. Phelps"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "mat-009",
-      "q": "What is the name of the scary headmistress?",
-      "choices": [
-        "Miss Honey",
-        "Miss Wormwood",
-        "Mrs. Trunch",
-        "Miss Trunchbull"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "mat-010",
+      "id": "mat-007",
       "q": "What is Miss Trunchbull's favorite punishment?",
       "choices": [
         "No recess",
@@ -113,7 +80,7 @@
       "correct": 2
     },
     {
-      "id": "mat-011",
+      "id": "mat-008",
       "q": "What is the name of Matilda's parents' attitude toward books?",
       "choices": [
         "They write books",
@@ -121,10 +88,10 @@
         "They run a library",
         "They are teachers"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "mat-012",
+      "id": "mat-009",
       "q": "What is the name of the school Matilda attends?",
       "choices": [
         "Primary House",
@@ -132,10 +99,10 @@
         "Sunnybrook",
         "Crunchem Hall"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "mat-013",
+      "id": "mat-010",
       "q": "What is Miss Honey's relationship to Trunchbull?",
       "choices": [
         "Her mother",
@@ -146,7 +113,7 @@
       "correct": 2
     },
     {
-      "id": "mat-014",
+      "id": "mat-011",
       "q": "What does Matilda do to get back at her father?",
       "choices": [
         "Moves to school",
@@ -154,10 +121,10 @@
         "Runs away",
         "Calls the police"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "mat-015",
+      "id": "mat-012",
       "q": "What is the name of the library where Matilda reads?",
       "choices": [
         "The public library / Mrs. Phelps's library",
@@ -168,18 +135,18 @@
       "correct": 0
     },
     {
-      "id": "mat-016",
-      "q": "What is the name of the headmistress's house?",
+      "id": "mat-013",
+      "q": "Whose family home does Miss Trunchbull live in?",
       "choices": [
-        "Honey Cottage",
+        "Miss Honey's family home",
         "The school",
         "The library",
-        "Trunchbull's house"
+        "Matilda's house"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
-      "id": "mat-017",
+      "id": "mat-014",
       "q": "What does Miss Honey live in at first?",
       "choices": [
         "The school",
@@ -190,7 +157,7 @@
       "correct": 2
     },
     {
-      "id": "mat-018",
+      "id": "mat-015",
       "q": "What is the name of the cake-eating punishment scene?",
       "choices": [
         "The lines",
@@ -198,10 +165,10 @@
         "The Chokey",
         "The hammer throw"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "mat-019",
+      "id": "mat-016",
       "q": "What is the name of the boy forced to eat a giant cake?",
       "choices": [
         "Bruce Bogtrotter",
@@ -212,7 +179,7 @@
       "correct": 0
     },
     {
-      "id": "mat-020",
+      "id": "mat-017",
       "q": "What is Matilda's best friend's name?",
       "choices": [
         "Honey",
@@ -220,10 +187,10 @@
         "Hortensia",
         "Lavender"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "mat-021",
+      "id": "mat-018",
       "q": "What kind of school does Matilda go to?",
       "choices": [
         "A boarding beach school",
@@ -234,7 +201,7 @@
       "correct": 2
     },
     {
-      "id": "mat-022",
+      "id": "mat-019",
       "q": "What is the name of the author who also wrote Charlie and the Chocolate Factory?",
       "choices": [
         "Jeff Kinney",
@@ -242,10 +209,10 @@
         "Judy Blume",
         "Dav Pilkey"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "mat-023",
+      "id": "mat-020",
       "q": "What does Matilda use to write on the blackboard with her mind?",
       "choices": [
         "Chalk",
@@ -256,7 +223,7 @@
       "correct": 0
     },
     {
-      "id": "mat-024",
+      "id": "mat-021",
       "q": "What is the name of the movie with the cake scene and Trunchbull?",
       "choices": [
         "Matilda the Musical",
@@ -264,10 +231,10 @@
         "Honey",
         "Matilda"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "mat-025",
+      "id": "mat-022",
       "q": "What is Miss Honey's first name in the book?",
       "choices": [
         "Jessica",
@@ -278,7 +245,7 @@
       "correct": 2
     },
     {
-      "id": "mat-026",
+      "id": "mat-023",
       "q": "What does Matilda do at the end for Miss Honey?",
       "choices": [
         "Moves away",
@@ -286,10 +253,10 @@
         "Leaves school",
         "Becomes headmistress"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "mat-027",
+      "id": "mat-024",
       "q": "What is the name of the wormwood family business?",
       "choices": [
         "Used cars",
@@ -300,18 +267,18 @@
       "correct": 0
     },
     {
-      "id": "mat-028",
-      "q": "What is the name of Matilda's brother?",
+      "id": "mat-025",
+      "q": "Who puts a newt in Miss Trunchbull's water jug?",
       "choices": [
-        "Mark",
-        "Matthew",
-        "Miles",
-        "Michael"
+        "Lavender",
+        "Amanda Thripp",
+        "Hortensia",
+        "Matilda"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
-      "id": "mat-029",
+      "id": "mat-026",
       "q": "What is the name of the cruel headmistress's first name?",
       "choices": [
         "Alice",
@@ -322,29 +289,18 @@
       "correct": 2
     },
     {
-      "id": "mat-030",
-      "q": "What is the name of the school nurse / doctor energy?",
+      "id": "mat-027",
+      "q": "What is the name of Matilda's classroom teacher who is not Miss Honey?",
       "choices": [
-        "A cook",
-        "Miss Honey cares for kids",
-        "A dentist",
-        "A coach"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "mat-031",
-      "q": "What is the name of the magic / power Matilda develops?",
-      "choices": [
-        "Telekinesis",
-        "Time travel",
-        "Flying",
-        "Shapeshifting"
+        "Miss Wormwood",
+        "Miss Trunchbull",
+        "Mrs. Phelps",
+        "Miss Honey"
       ],
       "correct": 0
     },
     {
-      "id": "mat-032",
+      "id": "mat-028",
       "q": "What is the name of the book-loving girl genius?",
       "choices": [
         "Miss Honey",
@@ -352,10 +308,10 @@
         "Hortensia",
         "Matilda Wormwood"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "mat-033",
+      "id": "mat-029",
       "q": "What is the name of the scene where Trunchbull throws a girl?",
       "choices": [
         "The Chokey",
@@ -366,7 +322,7 @@
       "correct": 2
     },
     {
-      "id": "mat-034",
+      "id": "mat-030",
       "q": "What is the name of the girl with pigtails who is thrown?",
       "choices": [
         "Matilda",
@@ -374,10 +330,10 @@
         "Lavender",
         "Hortensia"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "mat-035",
+      "id": "mat-031",
       "q": "What is the name of the movie musical with songs?",
       "choices": [
         "Matilda the Musical",
@@ -388,7 +344,7 @@
       "correct": 0
     },
     {
-      "id": "mat-036",
+      "id": "mat-032",
       "q": "What is the name of the author's other famous chocolate book?",
       "choices": [
         "James and the Giant Peach",
@@ -396,10 +352,10 @@
         "Fantastic Mr. Fox",
         "Charlie and the Chocolate Factory"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "mat-037",
+      "id": "mat-033",
       "q": "What is the name of the kind librarian / library patron?",
       "choices": [
         "Mrs. Wormwood",
@@ -410,7 +366,7 @@
       "correct": 2
     },
     {
-      "id": "mat-038",
+      "id": "mat-034",
       "q": "What is the name of the parent who sells bad cars?",
       "choices": [
         "Mr. Phelps",
@@ -418,7 +374,51 @@
         "Mr. Honey",
         "Mr. Trunchbull"
       ],
-      "correct": 3
+      "correct": 1
+    },
+    {
+      "id": "mat-035",
+      "q": "Who directed and starred in the 1996 Matilda film?",
+      "choices": [
+        "Danny DeVito",
+        "Robin Williams",
+        "Jim Carrey",
+        "Ben Stiller"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mat-036",
+      "q": "What is the name of Roald Dahl's book about a giant peach?",
+      "choices": [
+        "James and the Giant Peach",
+        "The BFG",
+        "Fantastic Mr. Fox",
+        "The Twits"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mat-037",
+      "q": "Who plays Matilda in the 1996 film?",
+      "choices": [
+        "Mara Wilson",
+        "Emma Watson",
+        "Kirsten Dunst",
+        "Natalie Portman"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mat-038",
+      "q": "What is the name of Matilda's big song in Matilda the Musical?",
+      "choices": [
+        "Naughty",
+        "When I Grow Up",
+        "Revolting Children",
+        "Quiet"
+      ],
+      "correct": 0
     }
   ]
 }

@@ -6,20 +6,20 @@
       "id": "vnm-001",
       "q": "What 1964 incident led to increased U.S. involvement in Vietnam?",
       "choices": [
-        "Gulf of Tonkin incident",
         "Fall of Saigon",
+        "Gulf of Tonkin incident",
         "Tet Offensive",
         "My Lai incident"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "vnm-002",
-      "q": "What 1968 coordinated North Vietnamese attacks shocked U.S. public opinion?",
+      "q": "What 1968 coordinated North Vietnamese attacks shocked U.S. forces?",
       "choices": [
-        "Easter Offensive",
         "Gulf of Tonkin",
-        "Operation Rolling Thunder",
+        "Paris Peace Accords",
+        "My Lai",
         "Tet Offensive"
       ],
       "correct": 1
@@ -28,21 +28,21 @@
       "id": "vnm-003",
       "q": "What was the capital of South Vietnam during the Vietnam War?",
       "choices": [
-        "Saigon",
-        "Hue",
         "Da Nang",
-        "Hanoi"
+        "Hanoi",
+        "Hue",
+        "Saigon"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "vnm-004",
       "q": "Who was the North Vietnamese leader whose name is on the former Saigon?",
       "choices": [
-        "Pol Pot",
-        "Vo Nguyen Giap",
+        "Ngo Dinh Diem",
         "Ho Chi Minh",
-        "Ngo Dinh Diem"
+        "Vo Nguyen Giap",
+        "Le Duan"
       ],
       "correct": 3
     },
@@ -51,42 +51,42 @@
       "q": "In what year did Saigon fall, ending the Vietnam War?",
       "choices": [
         "1973",
-        "1975",
-        "1965",
-        "1968"
+        "1968",
+        "1970",
+        "1975"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "vnm-006",
-      "q": "What 1973 agreement intended to end direct U.S. military involvement?",
+      "q": "What 1973 agreement intended to end direct U.S. military involvement in Vietnam?",
       "choices": [
-        "Paris Peace Accords",
         "Camp David Accords",
-        "Treaty of Versailles",
-        "Geneva Accords of 1954"
+        "Paris Peace Accords",
+        "Geneva Accords",
+        "Dayton Accords"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "vnm-007",
       "q": "What was the communist-led guerrilla force in South Vietnam called?",
       "choices": [
-        "Viet Cong",
-        "NVA only",
         "Khmer Rouge",
-        "Pathet Lao"
+        "People's Army of Vietnam",
+        "Viet Minh",
+        "Viet Cong"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "vnm-008",
       "q": "What U.S. military operation bombed North Vietnam starting in 1965?",
       "choices": [
-        "Operation Freedom Deal",
+        "Operation Niagara",
         "Operation Rolling Thunder",
-        "Operation Linebacker only",
-        "Operation Niagara"
+        "Operation Linebacker",
+        "Operation Menu"
       ],
       "correct": 3
     },
@@ -105,12 +105,12 @@
       "id": "vnm-010",
       "q": "What 1968 massacre by U.S. soldiers became a major scandal?",
       "choices": [
-        "Kent State shootings",
         "Hue massacre",
+        "My Lai massacre",
         "Tet Offensive",
-        "My Lai massacre"
+        "Kent State"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "vnm-011",
@@ -171,10 +171,10 @@
       "id": "vnm-016",
       "q": "In which country was the Vietnam War fought?",
       "choices": [
+        "Iraq",
         "Afghanistan",
-        "Vietnam",
         "Korea",
-        "Iraq"
+        "Vietnam"
       ],
       "correct": 3
     },
@@ -191,14 +191,14 @@
     },
     {
       "id": "vnm-018",
-      "q": "What city was the capital of South Vietnam?",
+      "q": "What is Ho Chi Minh City's former name?",
       "choices": [
-        "Hanoi",
         "Da Nang",
-        "Hue",
+        "Hanoi",
+        "Ho Chi Minh City",
         "Saigon"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "vnm-019",
@@ -215,10 +215,10 @@
       "id": "vnm-020",
       "q": "What famous waterway ran through Vietnam?",
       "choices": [
-        "The Rhine",
-        "The Mekong River",
+        "The Amazon",
         "The Nile",
-        "The Amazon"
+        "The Mississippi",
+        "The Mekong River"
       ],
       "correct": 3
     },
@@ -235,14 +235,14 @@
     },
     {
       "id": "vnm-022",
-      "q": "What US holiday honors veterans?",
+      "q": "What U.S. holiday honors military veterans?",
       "choices": [
-        "April Fools' Day",
         "Groundhog Day",
-        "Cinco de Mayo",
-        "Veterans Day"
+        "Veterans Day",
+        "Memorial Day",
+        "Independence Day"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "vnm-023",
@@ -259,10 +259,10 @@
       "id": "vnm-024",
       "q": "What was the draft?",
       "choices": [
-        "A school test",
-        "Conscription into the military",
-        "A type of drawing",
-        "A sports pick"
+        "A sports pick",
+        "A military conscription system",
+        "A kind of treaty",
+        "A battle plan"
       ],
       "correct": 3
     },

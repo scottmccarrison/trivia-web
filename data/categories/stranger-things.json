@@ -22,7 +22,7 @@
         "The Dark World",
         "The Upside Down"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "stg-003",
@@ -44,7 +44,7 @@
         "Pizza",
         "Chocolate pudding"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "stg-005",
@@ -66,7 +66,7 @@
         "Callahan",
         "Jim Hopper"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "stg-007",
@@ -88,7 +88,7 @@
         "Clue",
         "Monopoly"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "stg-009",
@@ -110,7 +110,7 @@
         "A helmet",
         "A trucker hat"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "stg-011",
@@ -132,7 +132,7 @@
         "Lifeguard",
         "Arcade manager"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "stg-013",
@@ -154,7 +154,7 @@
         "Every Breath You Take by The Police",
         "Running Up That Hill by Kate Bush"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "stg-015",
@@ -176,7 +176,7 @@
         "Robin",
         "Erica"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "stg-017",
@@ -198,7 +198,7 @@
         "Dr. Lin",
         "Dr. Brenner"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "stg-019",
@@ -220,7 +220,7 @@
         "The Shadow King",
         "The Upside Beast"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "stg-021",
@@ -235,14 +235,14 @@
     },
     {
       "id": "stg-022",
-      "q": "What is the name of Dustin's girlfriend in Utah?",
+      "q": "What is the name of Dustin's girlfriend who lives in Utah?",
       "choices": [
-        "Susie",
+        "Suzie",
         "Samantha",
         "Sarah",
-        "Suzie"
+        "Stacy"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "stg-023",
@@ -264,7 +264,7 @@
         "Nursing",
         "Teaching"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "stg-025",
@@ -286,7 +286,7 @@
         "A diner",
         "An ice cream shop"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "stg-027",
@@ -308,7 +308,7 @@
         "The FBI",
         "The SCP Foundation"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "stg-029",
@@ -323,14 +323,14 @@
     },
     {
       "id": "stg-030",
-      "q": "What is the name of the rock song from the Running Up That Hill scene?",
+      "q": "What song does Eddie play on his guitar in the season four finale?",
       "choices": [
-        "Under Pressure",
-        "Heroes",
-        "Master of Puppets",
-        "Running Up That Hill"
+        "Master of Puppets by Metallica",
+        "Running Up That Hill by Kate Bush",
+        "Heroes by David Bowie",
+        "Under Pressure"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "stg-031",
@@ -352,7 +352,7 @@
         "The Hawkins Herald",
         "The Hawkins Times"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "stg-033",
@@ -374,7 +374,7 @@
         "G-O",
         "R-U-N"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "stg-035",
@@ -396,7 +396,7 @@
         "Hawkins Pizza",
         "Starcourt Slices"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "stg-037",
@@ -429,7 +429,7 @@
         "Mike Wheeler",
         "Dustin Henderson"
       ],
-      "correct": 3
+      "correct": 1
     }
   ]
 }

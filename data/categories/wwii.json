@@ -37,12 +37,12 @@
     },
     {
       "id": "ww2-006",
-      "q": "During WWII, in 1945, the United States dropped atomic bombs on the two Japanese cities of Hiroshima and what other city?",
+      "q": "Which city was the second Japanese city hit by an atomic bomb in 1945?",
       "choices": [
-        "Kawasaki",
+        "Nagasaki",
+        "Hiroshima",
         "Tokyo",
-        "Kagoshima",
-        "Nagasaki"
+        "Osaka"
       ],
       "correct": 3
     },
@@ -59,14 +59,14 @@
     },
     {
       "id": "ww2-008",
-      "q": "In what year did 20 July plot take place?",
+      "q": "In what year did the 20 July plot against Hitler take place?",
       "choices": [
         "1945",
-        "1939",
-        "1944",
-        "1942"
+        "1943",
+        "1941",
+        "1944"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "ww2-009",

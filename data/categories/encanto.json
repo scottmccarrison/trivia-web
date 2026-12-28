@@ -6,20 +6,20 @@
       "id": "enc-001",
       "q": "What is the name of the magical family's home?",
       "choices": [
+        "The Pearl",
         "Casita",
-        "Narnia",
-        "Hogwarts",
-        "The Pearl"
+        "The Hacienda",
+        "The Villa"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "enc-002",
       "q": "What family is Encanto about?",
       "choices": [
         "The Parrs",
-        "The Flynns",
         "The Madrigal family",
+        "The Flynns",
         "The Rivieras"
       ],
       "correct": 1
@@ -29,22 +29,22 @@
       "q": "What gift does Mirabel seem to have?",
       "choices": [
         "Fire",
-        "Super speed",
         "None at first / she is special another way",
+        "Super speed",
         "Flying"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "enc-004",
       "q": "What powers does Luisa have?",
       "choices": [
         "Invisibility",
-        "Flying",
+        "Super strength",
         "Fire",
-        "Super strength"
+        "Flying"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "enc-005",
@@ -66,7 +66,7 @@
         "The family matriarch",
         "A pilot"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "enc-007",
@@ -92,25 +92,25 @@
     },
     {
       "id": "enc-009",
-      "q": "What gift does Isabela usually show off first?",
+      "q": "What is the name of the song the family sings about their magical gifts?",
       "choices": [
-        "Making perfect flowers and plants",
-        "Super strength",
-        "Weather control",
-        "Shapeshifting"
+        "The Family Madrigal",
+        "We Don't Talk About Bruno",
+        "Surface Pressure",
+        "What Else Can I Do?"
       ],
       "correct": 0
     },
     {
       "id": "enc-010",
-      "q": "What song is about surface beauty pressure?",
+      "q": "What song does Luisa sing about the pressure of being the strong one?",
       "choices": [
-        "Let It Go",
-        "You're Welcome",
+        "Surface Pressure",
+        "We Don't Talk About Bruno",
         "What Else Can I Do?",
-        "We Don't Talk About Bruno is different"
+        "The Family Madrigal"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "enc-011",
@@ -130,7 +130,7 @@
         "A chef",
         "A dog",
         "A coach",
-        "A uncle with visions"
+        "An uncle with visions"
       ],
       "correct": 3
     },
@@ -154,7 +154,7 @@
         "Shapeshifting",
         "Strength"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "enc-015",
@@ -198,7 +198,7 @@
         "It is alive and helps the family (Casita)",
         "It is a school bus"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "enc-019",
@@ -242,7 +242,7 @@
         "Madrigal",
         "Rivera"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "enc-023",

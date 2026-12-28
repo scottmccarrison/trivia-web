@@ -6,21 +6,21 @@
       "id": "fpb-001",
       "q": "Who is the main character who moves to Bel-Air?",
       "choices": [
-        "Will",
         "Carlton",
+        "Will",
         "Uncle Phil",
         "Geoffrey"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "fpb-002",
       "q": "Who is Will's posh cousin?",
       "choices": [
-        "Ashley",
         "Geoffrey",
-        "Carlton Banks",
-        "Hilary"
+        "Nicky Banks",
+        "Uncle Phil",
+        "Carlton Banks"
       ],
       "correct": 1
     },
@@ -61,12 +61,12 @@
       "id": "fpb-006",
       "q": "What is Carlton known for loving?",
       "choices": [
-        "Skateboarding",
         "Hockey",
-        "Dancing and preppy style",
-        "Farming"
+        "Cooking",
+        "Dancing to Tom Jones",
+        "Preppy style and the Carlton dance"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "fpb-007",
@@ -105,21 +105,21 @@
       "id": "fpb-010",
       "q": "What does Will often use in tough times?",
       "choices": [
-        "Quit",
         "Cheating",
-        "Humor and heart",
-        "Hide"
+        "Lying",
+        "Giving up",
+        "Humor and confidence"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "fpb-011",
-      "q": "What kind of show is it?",
+      "q": "What kind of show is The Fresh Prince of Bel-Air?",
       "choices": [
-        "Family sitcom",
-        "Documentary",
         "Horror",
-        "Cooking"
+        "War drama",
+        "Family sitcom",
+        "Cooking show"
       ],
       "correct": 2
     },
@@ -127,10 +127,10 @@
       "id": "fpb-012",
       "q": "What does Will learn living with the Banks?",
       "choices": [
-        "To cheat",
-        "Responsibility and family love",
-        "To quit",
-        "To hide"
+        "To hide",
+        "To quit school",
+        "To move away",
+        "About family, responsibility, and growing up"
       ],
       "correct": 3
     },
@@ -139,86 +139,86 @@
       "q": "Where does the family live?",
       "choices": [
         "A boat",
-        "A farm",
-        "A tent",
+        "An apartment",
+        "A hotel",
         "A mansion in Bel-Air"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "fpb-014",
       "q": "What is Geoffrey's dry skill?",
       "choices": [
-        "Farming",
         "Flying",
-        "Boxing",
-        "Witty remarks and butlering"
+        "Cooking",
+        "Farming",
+        "Dry humor and sarcasm as the butler"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "fpb-015",
       "q": "What is one of Will's big journeys?",
       "choices": [
-        "From Philly kid to family life in Bel-Air",
-        "Space only",
         "Cooking only",
-        "Taxes only"
+        "Hockey only",
+        "Growing up and finding where he belongs",
+        "Space travel"
       ],
       "correct": 2
     },
     {
       "id": "fpb-016",
-      "q": "Who is the friend-rival cousin who loves Tom Jones style vibes?",
+      "q": "Who is the friend-rival cousin who loves a preppy style?",
       "choices": [
+        "Nicky",
         "Ashley",
-        "Carlton",
-        "Geoffrey",
-        "Nicky"
+        "Hilary",
+        "Carlton Banks"
       ],
       "correct": 3
     },
     {
       "id": "fpb-017",
-      "q": "What is Will's full name on the show?",
+      "q": "What is the main character's name on The Fresh Prince of Bel-Air?",
       "choices": [
         "Will West",
-        "William Banks",
-        "Will Fresh",
-        "Will Smith (character Will)"
+        "Will Jones",
+        "Will Smith",
+        "Will Williams"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "fpb-018",
-      "q": "Where does Will move from?",
+      "q": "Where does Will move from at the start of the show?",
       "choices": [
-        "Brooklyn",
         "Baltimore",
-        "Chicago",
+        "Atlanta",
+        "Los Angeles",
         "West Philadelphia"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "fpb-019",
       "q": "Where does Will move to?",
       "choices": [
-        "Bel Air, California",
-        "Manhattan",
         "Atlanta",
-        "Miami"
+        "New York",
+        "Chicago",
+        "Bel-Air, Los Angeles"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "fpb-020",
       "q": "Who is Will's rich uncle?",
       "choices": [
-        "Uncle James",
-        "Philip Banks",
-        "Carlton Banks",
-        "Uncle Phil only"
+        "Uncle Phil only",
+        "Uncle Phil (Philip Banks)",
+        "Uncle Geoff",
+        "Uncle Carlton"
       ],
       "correct": 3
     },
@@ -227,42 +227,42 @@
       "q": "What is Carlton's famous dance?",
       "choices": [
         "The Bel Air Bounce",
-        "The Fresh Dance",
-        "The Carlton is the dance",
-        "The Carlton"
+        "The Carlton",
+        "The Fresh Step",
+        "The Philly Slide"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "fpb-022",
       "q": "Who is Will's cousin who loves preppy style?",
       "choices": [
-        "Ashley Banks",
-        "Nicki",
-        "Hilary Banks",
-        "Carlton Banks"
+        "Nikki",
+        "Ashley",
+        "Hilary",
+        "Carlton"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "fpb-023",
       "q": "Who is the family's butler?",
       "choices": [
-        "Geoffrey",
-        "Jeeves",
         "Alfred",
-        "Parker"
+        "Geoffrey",
+        "Uncle Phil",
+        "Nicky"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "fpb-024",
-      "q": "What is the name of the family's last name?",
+      "q": "What is the Banks family's last name?",
       "choices": [
-        "Watson",
-        "Banks",
+        "Hill",
         "Smith",
-        "Hill"
+        "Banks",
+        "West"
       ],
       "correct": 3
     },

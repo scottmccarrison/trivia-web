@@ -20,17 +20,17 @@
         "Two balls",
         "A spare",
         "A gutter ball",
-        "Knocking down all pins on the first ball"
+        "Knocking down all the pins on the first ball"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "osp-003",
       "q": "What is a spare in bowling?",
       "choices": [
-        "A gutter",
+        "A gutter ball",
         "An open frame",
-        "Knocking down all pins in two balls",
+        "Knocking down all the pins in two balls",
         "A strike"
       ],
       "correct": 2
@@ -44,13 +44,13 @@
         "12",
         "8"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "osp-005",
       "q": "How many balls are on a pool table at the start of 8-ball?",
       "choices": [
-        "16 (including cue ball)",
+        "16 (including the cue ball)",
         "8",
         "15",
         "10"
@@ -63,10 +63,10 @@
       "choices": [
         "The cue ball",
         "The 1-ball",
-        "The stripe",
+        "A stripe",
         "The 8-ball"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "osp-007",
@@ -84,19 +84,19 @@
       "q": "What is a hole-in-one in golf?",
       "choices": [
         "A par",
-        "One shot from tee to hole",
+        "Getting the ball in the hole in one shot from the tee",
         "A birdie",
         "An eagle"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "osp-009",
       "q": "What is a marathon distance?",
       "choices": [
-        "About 26.2 miles / 42.195 km",
+        "About 26.2 miles (42.195 km)",
         "10 miles",
-        "5k",
+        "5 kilometers",
         "100 miles"
       ],
       "correct": 0
@@ -107,19 +107,19 @@
       "choices": [
         "A marathon",
         "A relay",
-        "A walk",
+        "A race walk",
         "A short-distance race at high speed"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "osp-011",
       "q": "What is a triathlon?",
       "choices": [
-        "Bike only",
+        "Biking only",
         "Four sports",
-        "Swim, bike, and run",
-        "Run and swim only"
+        "Swimming, biking, and running",
+        "Running and swimming only"
       ],
       "correct": 2
     },
@@ -132,7 +132,7 @@
         "Four",
         "Six"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "osp-013",
@@ -147,14 +147,14 @@
     },
     {
       "id": "osp-014",
-      "q": "What sport is played on a court with a smaller paddle than tennis?",
+      "q": "Which sport uses a paddle smaller than a tennis racket and a plastic ball with holes?",
       "choices": [
         "Golf",
         "Cricket",
         "Rugby",
-        "Pickleball / table tennis variants"
+        "Pickleball"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "osp-015",
@@ -171,12 +171,12 @@
       "id": "osp-016",
       "q": "What is the goal in volleyball?",
       "choices": [
-        "Sink a putt",
-        "Ground the ball on the opponent's side",
-        "Score a touchdown",
-        "Hit a home run"
+        "Sinking a putt",
+        "Grounding the ball on the opponent's side",
+        "Scoring a touchdown",
+        "Hitting a home run"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "osp-017",
@@ -198,7 +198,7 @@
         "A timeout",
         "Starting play by hitting the ball to the other side"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "osp-019",
@@ -220,7 +220,7 @@
         "Two",
         "Four"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "osp-021",
@@ -242,7 +242,7 @@
         "Soccer",
         "American football"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "osp-023",
@@ -264,16 +264,16 @@
         "15 minutes per mile",
         "1 minute per mile"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "osp-025",
       "q": "What is pickleball played with?",
       "choices": [
         "A paddle and a plastic ball with holes",
-        "A racket and felt ball",
+        "A racket and a felt ball",
         "A bat",
-        "A club"
+        "A golf club"
       ],
       "correct": 0
     }

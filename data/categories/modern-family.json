@@ -17,12 +17,12 @@
       "id": "mfy-002",
       "q": "Who is the big family patriarch?",
       "choices": [
-        "Phil Dunphy",
         "Mitchell",
-        "Jay Pritchett",
-        "Cameron"
+        "Phil Dunphy",
+        "Cameron Tucker",
+        "Jay Pritchett"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "mfy-003",
@@ -59,14 +59,14 @@
     },
     {
       "id": "mfy-006",
-      "q": "Who is the fun theater dad in a couple with Mitchell?",
+      "q": "Who is the fun theater-loving dad partnered with Mitchell?",
       "choices": [
-        "Jay",
         "Manny",
         "Cameron Tucker",
-        "Phil"
+        "Mitchell",
+        "Phil Dunphy"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "mfy-007",
@@ -103,89 +103,89 @@
     },
     {
       "id": "mfy-010",
-      "q": "What is one of Phil's silly skills?",
+      "q": "What is one of Phil Dunphy's silly skills?",
       "choices": [
-        "Farming",
         "Boxing",
-        "Being a fun dad / magic and puns",
-        "Flying"
+        "Magic tricks and being a cool dad",
+        "Cooking",
+        "Painting"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mfy-011",
+      "q": "What is Haley Dunphy known for?",
+      "choices": [
+        "Surgery",
+        "Fashion and social media",
+        "Being a chef",
+        "Being a teacher"
       ],
       "correct": 1
     },
     {
-      "id": "mfy-011",
-      "q": "What is Haley known for?",
-      "choices": [
-        "Fashion / social life / growing up",
-        "Farming",
-        "Surgery",
-        "Trucking"
-      ],
-      "correct": 2
-    },
-    {
       "id": "mfy-012",
-      "q": "What is Alex known for?",
+      "q": "What is Alex Dunphy known for?",
       "choices": [
-        "Being a plant",
-        "Being the smart sibling",
-        "Being a pirate",
-        "Being a horse"
+        "Being a horse",
+        "Being the smart middle daughter",
+        "Being a chef",
+        "Being a coach"
       ],
       "correct": 3
     },
     {
       "id": "mfy-013",
-      "q": "What is Luke known for?",
+      "q": "What is Luke Dunphy known for?",
       "choices": [
         "Being the coach",
-        "Being the judge",
-        "Being the chef",
-        "Being the goofy kid"
+        "Being the goofy son",
+        "Being the dad",
+        "Being the teacher"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "mfy-014",
-      "q": "Who is Lily?",
+      "q": "Who is Lily on Modern Family?",
       "choices": [
-        "A neighbor",
         "A teacher",
-        "Jay's dog",
-        "Mitch and Cam's daughter"
+        "Cameron's sister",
+        "Mitchell and Cameron's adopted daughter",
+        "Jay's mother"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "mfy-015",
       "q": "What does Phil often try to be?",
       "choices": [
-        "The cool dad",
-        "The boss",
         "The silent one",
-        "The villain"
+        "A serious lawyer",
+        "A cool, fun dad",
+        "A chef"
       ],
       "correct": 2
     },
     {
       "id": "mfy-016",
-      "q": "What is the show's city often?",
+      "q": "What city is Modern Family set in?",
       "choices": [
-        "Dallas",
-        "Los Angeles area",
+        "Miami",
         "Chicago",
-        "Miami"
+        "New York",
+        "Los Angeles"
       ],
       "correct": 3
     },
     {
       "id": "mfy-017",
-      "q": "What city is Modern Family set in?",
+      "q": "Which three families make up Modern Family?",
       "choices": [
-        "Chicago",
-        "New York",
-        "Miami",
-        "Los Angeles"
+        "The Pritchetts, the Dunphys, and the Tucker-Pritchetts",
+        "The Gellers",
+        "The Banks",
+        "The Tanners"
       ],
       "correct": 0
     },
@@ -193,78 +193,78 @@
       "id": "mfy-018",
       "q": "Who are the three families?",
       "choices": [
-        "The Banks only",
+        "The Pritchetts, Dunphys, and Tucker-Pritchetts",
         "The Gellers",
-        "The Smiths only",
-        "The Dunphys, Pritchett-Delgados, and Tucker-Pritchetts"
+        "The Banks family",
+        "The Tanner family"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "mfy-019",
       "q": "Who is the patriarch of the family?",
       "choices": [
-        "Jay Pritchett",
-        "Phil Dunphy",
         "Cameron Tucker",
-        "Mitchell Pritchett"
+        "Phil Dunphy",
+        "Mitchell Pritchett",
+        "Jay Pritchett"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "mfy-020",
-      "q": "Who is Jay's young wife?",
+      "q": "What is the name of Jay and Gloria's young son?",
       "choices": [
-        "Manny's mom is Gloria",
-        "Gloria Delgado-Pritchett",
-        "Claire Dunphy",
-        "Haley Dunphy"
+        "Haley Dunphy",
+        "Luke Dunphy",
+        "Manny Delgado",
+        "Mitchell Pritchett"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "mfy-021",
       "q": "What is Phil Dunphy's job?",
       "choices": [
         "Lawyer",
+        "Real estate agent",
         "Doctor",
-        "Teacher",
-        "Real estate agent"
+        "Chef"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "mfy-022",
       "q": "Who is Claire and Phil's eldest daughter?",
       "choices": [
-        "Luke",
         "Manny",
         "Alex",
+        "Gloria",
         "Haley"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "mfy-023",
       "q": "Who is the smart middle daughter?",
       "choices": [
+        "Claire",
         "Alex",
         "Haley",
-        "Claire",
         "Gloria"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "mfy-024",
-      "q": "Who is the lovable clumsy son?",
+      "q": "Who is the lovable clumsy son of Claire and Phil?",
       "choices": [
-        "Jay",
+        "Manny",
         "Luke",
         "Phil",
-        "Manny"
+        "Jay"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "mfy-025",

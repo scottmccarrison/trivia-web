@@ -22,7 +22,7 @@
         "Six points",
         "One point"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "hck-003",
@@ -44,7 +44,7 @@
         "15 minutes",
         "25 minutes"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "hck-005",
@@ -63,10 +63,10 @@
       "choices": [
         "A faceoff",
         "A shootout",
-        "An icing",
-        "When one team has more players due to a penalty"
+        "An icing call",
+        "When one team has more players on the ice due to a penalty"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "hck-007",
@@ -74,7 +74,7 @@
       "choices": [
         "The bench",
         "The locker room",
-        "Where a player sits after a penalty",
+        "Where a player sits after taking a penalty",
         "The goal"
       ],
       "correct": 2
@@ -88,16 +88,16 @@
         "A soft pass",
         "A save"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "hck-009",
       "q": "What is a wrist shot?",
       "choices": [
-        "A quick shot using wrist snap",
+        "A quick shot using a wrist snap",
         "A slap shot",
         "A body check",
-        "An icing"
+        "An icing call"
       ],
       "correct": 0
     },
@@ -110,14 +110,14 @@
         "A medal",
         "Fans throwing hats on the ice"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "hck-011",
       "q": "What is the Stanley Cup?",
       "choices": [
-        "The NBA trophy",
-        "The World Cup",
+        "The NBA championship trophy",
+        "The FIFA World Cup",
         "The NHL championship trophy",
         "The Super Bowl trophy"
       ],
@@ -132,7 +132,7 @@
         "A penalty",
         "A goal"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "hck-013",
@@ -154,7 +154,7 @@
         "A fight",
         "A goalie allowing zero goals"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "hck-015",
@@ -173,16 +173,16 @@
       "choices": [
         "A save",
         "Legal contact to separate a player from the puck",
-        "A penalty always",
+        "Always a penalty",
         "A goal"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "hck-017",
       "q": "What is the blue line used for?",
       "choices": [
-        "Offsides / zone markings",
+        "Offside and zone markings",
         "A goal line",
         "A bench line",
         "A fan line"
@@ -193,12 +193,12 @@
       "id": "hck-018",
       "q": "How many minutes is a minor penalty?",
       "choices": [
-        "Five",
-        "Ten",
-        "One",
-        "Two"
+        "Five minutes",
+        "Ten minutes",
+        "One minute",
+        "Two minutes"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "hck-019",
@@ -206,7 +206,7 @@
       "choices": [
         "One minute",
         "Ten minutes",
-        "Five minutes in the box",
+        "Five minutes in the penalty box",
         "Two minutes"
       ],
       "correct": 2
@@ -220,14 +220,14 @@
         "The Canadiens",
         "The Bruins"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "hck-021",
       "q": "What is overtime called in the NHL playoffs?",
       "choices": [
         "Sudden death",
-        "A shootout always",
+        "A shootout every time",
         "Penalty kicks",
         "Extra innings"
       ],
@@ -242,14 +242,14 @@
         "Braces",
         "Gloves"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "hck-023",
       "q": "What is a goalie's stick used for?",
       "choices": [
-        "Faceoffs only",
-        "Checking from behind illegally",
+        "Taking faceoffs only",
+        "Checking opponents from behind",
         "Stopping and playing the puck",
         "Scoring goals"
       ],
@@ -261,10 +261,10 @@
       "choices": [
         "A hat trick",
         "Play continues until the offending team touches the puck",
-        "The game stops instantly always",
+        "The game stops instantly",
         "A goal"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "hck-025",
@@ -273,7 +273,7 @@
         "Ice",
         "Grass",
         "Turf",
-        "Wood"
+        "Hardwood"
       ],
       "correct": 0
     }

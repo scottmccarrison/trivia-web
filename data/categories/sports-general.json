@@ -11,11 +11,11 @@
         "6",
         "5"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "spo-002",
-      "q": "Which basketball team has attended the most NBA grand finals?",
+      "q": "Which NBA team has made the most NBA Finals appearances?",
       "choices": [
         "Boston Celtics",
         "Philadelphia 76ers",
@@ -103,14 +103,14 @@
     },
     {
       "id": "spo-010",
-      "q": "Which driver has been the Formula 1 world champion for a record 7 times?",
+      "q": "Which German Formula 1 driver won a record seven World Championships?",
       "choices": [
         "Ayrton Senna",
         "Fernando Alonso",
         "Jim Clark",
         "Michael Schumacher"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "spo-011",
@@ -154,7 +154,7 @@
         "Ferrari",
         "Porsche"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "spo-015",
@@ -169,14 +169,14 @@
     },
     {
       "id": "spo-016",
-      "q": "What was the final score of the Germany vs. Brazil 2014 FIFA World Cup match?",
+      "q": "What was the final score of the Brazil vs Germany 2014 FIFA World Cup match?",
       "choices": [
-        "0 - 1",
-        "3 - 4",
-        "16 - 0",
-        "7 - 1"
+        "1-7",
+        "1-5",
+        "1-6",
+        "2-6"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "spo-017",
@@ -191,7 +191,7 @@
     },
     {
       "id": "spo-018",
-      "q": "Which boxer was banned for taking a bite out of Evander Holyfield's ear in 1997?",
+      "q": "Which boxer was disqualified after biting Evander Holyfield's ear in 1997?",
       "choices": [
         "Roy Jones Jr.",
         "Evander Holyfield",
@@ -279,17 +279,6 @@
     },
     {
       "id": "spo-026",
-      "q": "Which professional wrestler fell from the rafters to his death during a live Pay-Per-View event in 1999?",
-      "choices": [
-        "Chris Benoit",
-        "Lex Luger",
-        "Al Snow",
-        "Owen Hart"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "spo-027",
       "q": "Which sport is played at the Wimbledon Championships?",
       "choices": [
         "Cricket",
@@ -300,7 +289,7 @@
       "correct": 3
     },
     {
-      "id": "spo-028",
+      "id": "spo-027",
       "q": "Which year was the third Super Bowl held?",
       "choices": [
         "1968",
@@ -311,7 +300,7 @@
       "correct": 1
     },
     {
-      "id": "spo-029",
+      "id": "spo-028",
       "q": "What is the name of the trophy awarded to the winners of the NBA Finals?",
       "choices": [
         "Larry O'Brien Trophy",
@@ -322,8 +311,8 @@
       "correct": 0
     },
     {
-      "id": "spo-030",
-      "q": "What is the oldest team in Major League Baseball?",
+      "id": "spo-029",
+      "q": "Which MLB franchise is the oldest, dating back to 1871?",
       "choices": [
         "Chicago Cubs",
         "Atlanta Braves",
@@ -333,7 +322,7 @@
       "correct": 1
     },
     {
-      "id": "spo-031",
+      "id": "spo-030",
       "q": "How many players from one team are on the field at once in baseball?",
       "choices": [
         "8",
@@ -344,7 +333,7 @@
       "correct": 1
     },
     {
-      "id": "spo-032",
+      "id": "spo-031",
       "q": "Which of the following pitchers was named National League Rookie of the Year for the 2013 season?",
       "choices": [
         "Jacob deGrom",
@@ -355,7 +344,7 @@
       "correct": 1
     },
     {
-      "id": "spo-033",
+      "id": "spo-032",
       "q": "The Stanley Cup is awarded to the champions of which sport?",
       "choices": [
         "Basketball",
@@ -366,8 +355,8 @@
       "correct": 3
     },
     {
-      "id": "spo-034",
-      "q": "Who was the British professional wrestler Shirley Crabtree better known as?",
+      "id": "spo-033",
+      "q": "What ring name was British wrestler Shirley Crabtree famous for?",
       "choices": [
         "Big Daddy",
         "Giant Haystacks",
@@ -377,7 +366,7 @@
       "correct": 0
     },
     {
-      "id": "spo-035",
+      "id": "spo-034",
       "q": "How many quarters are there in a standard NFL game?",
       "choices": [
         "2",
@@ -388,18 +377,18 @@
       "correct": 2
     },
     {
-      "id": "spo-036",
+      "id": "spo-035",
       "q": "Which team was the 2015-2016 NBA Champions?",
       "choices": [
         "Golden State Warriors",
         "Toronto Raptors",
         "Cleveland Cavaliers",
-        "Oklahoma City Thunders"
+        "Oklahoma City Thunder"
       ],
       "correct": 2
     },
     {
-      "id": "spo-037",
+      "id": "spo-036",
       "q": "The 1980 Winter Olympics Miracle on Ice was a famous upset in which sport?",
       "choices": [
         "Figure skating",
@@ -410,7 +399,7 @@
       "correct": 1
     },
     {
-      "id": "spo-038",
+      "id": "spo-037",
       "q": "Which country hosted the 2018 FIFA World Cup?",
       "choices": [
         "Germany",
@@ -421,7 +410,7 @@
       "correct": 1
     },
     {
-      "id": "spo-039",
+      "id": "spo-038",
       "q": "Which country hosted the 2016 Summer Olympic Games?",
       "choices": [
         "Brazil",
@@ -432,7 +421,7 @@
       "correct": 0
     },
     {
-      "id": "spo-040",
+      "id": "spo-039",
       "q": "What city did the Lakers represent before relocating to Los Angeles?",
       "choices": [
         "Minneapolis",
@@ -443,7 +432,7 @@
       "correct": 0
     },
     {
-      "id": "spo-041",
+      "id": "spo-040",
       "q": "How many players per side are on the field in a rugby union match?",
       "choices": [
         "15",
@@ -454,18 +443,18 @@
       "correct": 0
     },
     {
-      "id": "spo-042",
+      "id": "spo-041",
       "q": "Which two teams played in Super Bowl XLII?",
       "choices": [
-        "The Green Bay Packers & The Pittsburgh Steelers",
-        "The Philadelphia Eagles & The New England Patriots",
-        "The Seattle Seahawks & The Denver Broncos",
-        "The New York Giants & The New England Patriots"
+        "The Green Bay Packers and the Pittsburgh Steelers",
+        "The Philadelphia Eagles and the New England Patriots",
+        "The Seattle Seahawks and the Denver Broncos",
+        "The New York Giants and the New England Patriots"
       ],
       "correct": 3
     },
     {
-      "id": "spo-043",
+      "id": "spo-042",
       "q": "What is the term for a score of two strokes under par on a single hole?",
       "choices": [
         "Birdie",
@@ -476,18 +465,7 @@
       "correct": 1
     },
     {
-      "id": "spo-044",
-      "q": "Which Italian footballer told Neuer where he's putting his shot and dragging it wide, during the match Italy-Germany, UEFA EURO 2016?",
-      "choices": [
-        "Pelle",
-        "Insigne",
-        "Barzagli",
-        "Giaccherini"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "spo-045",
+      "id": "spo-043",
       "q": "Which Brazilian footballer is nicknamed O Rei, meaning The King?",
       "choices": [
         "Ronaldo",
@@ -498,18 +476,18 @@
       "correct": 3
     },
     {
-      "id": "spo-046",
+      "id": "spo-044",
       "q": "In 2016, who won the Formula 1 World Constructor's Championship for the third time in a row?",
       "choices": [
         "Scuderia Ferrari",
         "McLaren Honda",
         "Mercedes-AMG Petronas",
-        "Red Bull Racing Renault"
+        "Red Bull Racing"
       ],
       "correct": 2
     },
     {
-      "id": "spo-047",
+      "id": "spo-045",
       "q": "Which Formula One race is run on the streets of Monte Carlo?",
       "choices": [
         "Spanish Grand Prix",
@@ -520,7 +498,7 @@
       "correct": 2
     },
     {
-      "id": "spo-048",
+      "id": "spo-046",
       "q": "What is \"The Sport of Kings\"?",
       "choices": [
         "Horse Racing",
@@ -531,7 +509,7 @@
       "correct": 0
     },
     {
-      "id": "spo-049",
+      "id": "spo-047",
       "q": "The Ryder Cup is a biennial team competition in which sport?",
       "choices": [
         "Tennis",
@@ -542,7 +520,7 @@
       "correct": 3
     },
     {
-      "id": "spo-050",
+      "id": "spo-048",
       "q": "Which of these NHL teams originally played in Atlanta?",
       "choices": [
         "St. Louis Blues",
@@ -553,18 +531,18 @@
       "correct": 1
     },
     {
-      "id": "spo-051",
+      "id": "spo-049",
       "q": "Who won the 1998 Daytona 500?",
       "choices": [
         "John Anderson",
         "Jeff Gordon",
-        "Michael Walltrip",
+        "Michael Waltrip",
         "Dale Earnhardt"
       ],
       "correct": 3
     },
     {
-      "id": "spo-052",
+      "id": "spo-050",
       "q": "What team won the 2016 MLS Cup?",
       "choices": [
         "Colorado Rapids",
@@ -575,8 +553,8 @@
       "correct": 2
     },
     {
-      "id": "spo-053",
-      "q": "Which soccer team won the Copa Amrica 2015 Championship ?",
+      "id": "spo-051",
+      "q": "Which soccer team won the 2015 Copa America championship?",
       "choices": [
         "Argentina",
         "Chile",
@@ -586,7 +564,7 @@
       "correct": 1
     },
     {
-      "id": "spo-054",
+      "id": "spo-052",
       "q": "The Mazda 787B won the 24 Hours of Le Mans in what year?",
       "choices": [
         "1990",
@@ -597,18 +575,18 @@
       "correct": 3
     },
     {
-      "id": "spo-055",
+      "id": "spo-053",
       "q": "What is the name of Manchester United's home stadium?",
       "choices": [
         "Anfield",
         "City of Manchester Stadium",
         "Old Trafford",
-        "St James Park"
+        "St James' Park"
       ],
       "correct": 2
     },
     {
-      "id": "spo-056",
+      "id": "spo-054",
       "q": "In what sport does Fanny Chmelar compete for Germany?",
       "choices": [
         "Swimming",
@@ -619,29 +597,18 @@
       "correct": 1
     },
     {
-      "id": "spo-057",
-      "q": "Josh Mansour is part of what NRL team?",
+      "id": "spo-055",
+      "q": "What is the exact length of the straight part of lane 1 on an Olympic running track?",
       "choices": [
-        "Penrith Panthers",
-        "Melbourne Storm",
-        "Sydney Roosters",
-        "North Queensland Cowboys"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "spo-058",
-      "q": "What is the exact length of one non-curved part in Lane 1 of an Olympic Track?",
-      "choices": [
-        "100m",
-        "84.39m",
-        "100yd",
-        "109.36yd"
+        "100 m",
+        "84.39 m",
+        "100 yards",
+        "109.36 yards"
       ],
       "correct": 1
     },
     {
-      "id": "spo-059",
+      "id": "spo-056",
       "q": "What country hosted the 2014 Winter Olympics?",
       "choices": [
         "Canada",
@@ -652,8 +619,8 @@
       "correct": 3
     },
     {
-      "id": "spo-060",
-      "q": "Who won the premier league title in the 2015-2016 season following a fairy tale run?",
+      "id": "spo-057",
+      "q": "Which team won the 2015-2016 English Premier League title after a fairy-tale run?",
       "choices": [
         "Tottenham Hotspur",
         "Watford",
@@ -663,18 +630,18 @@
       "correct": 2
     },
     {
-      "id": "spo-061",
-      "q": "Why was The Green Monster at Fenway Park was originally built?",
+      "id": "spo-058",
+      "q": "Why was the high left-field wall at Fenway Park originally built?",
       "choices": [
-        "To make getting home runs harder.",
-        "To display advertisements.",
-        "To provide extra seating.",
-        "To prevent viewing games from outside the park."
+        "To make home runs harder to hit",
+        "To display advertisements",
+        "To provide extra seating",
+        "To keep people outside the park from watching for free"
       ],
       "correct": 3
     },
     {
-      "id": "spo-062",
+      "id": "spo-059",
       "q": "What team did England beat to win in the 1966 World Cup final?",
       "choices": [
         "Soviet Union",
@@ -685,7 +652,7 @@
       "correct": 3
     },
     {
-      "id": "spo-063",
+      "id": "spo-060",
       "q": "Which of these track-and-field events is NOT included in the Olympic men's decathlon?",
       "choices": [
         "Pole vault",
@@ -696,8 +663,8 @@
       "correct": 2
     },
     {
-      "id": "spo-064",
-      "q": "How many French Open's did Bjrn Borg win?",
+      "id": "spo-061",
+      "q": "How many French Open titles did Bjorn Borg win?",
       "choices": [
         "4",
         "9",
@@ -707,18 +674,7 @@
       "correct": 3
     },
     {
-      "id": "spo-065",
-      "q": "Which team won the 2015-16 English Premier League?",
-      "choices": [
-        "Liverpool",
-        "Cheslea",
-        "Leicester City",
-        "Manchester United"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "spo-066",
+      "id": "spo-062",
       "q": "Which of these Russian cities did NOT contain a stadium that was used in the 2018 FIFA World Cup?",
       "choices": [
         "Rostov-on-Don",
@@ -729,30 +685,19 @@
       "correct": 1
     },
     {
-      "id": "spo-067",
-      "q": "In the 2014 FIFA World Cup, what was the final score in the match Brazil - Germany?",
-      "choices": [
-        "1-7",
-        "1-5",
-        "1-6",
-        "2-6"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "spo-068",
+      "id": "spo-063",
       "q": "Which of the following sports is not part of the triathlon?",
       "choices": [
         "Cycling",
-        "Horse-Riding",
+        "Horse riding",
         "Swimming",
         "Running"
       ],
       "correct": 1
     },
     {
-      "id": "spo-069",
-      "q": "Which German sportswear company's logo is the 'Formstripe'?",
+      "id": "spo-064",
+      "q": "Which German sportswear company uses a logo called the Formstrip?",
       "choices": [
         "Nike",
         "Adidas",
@@ -762,30 +707,19 @@
       "correct": 3
     },
     {
-      "id": "spo-070",
+      "id": "spo-065",
       "q": "What team did England beat in the semi-final stage to win in the 1966 World Cup final?",
       "choices": [
         "Portugal",
         "West Germany",
-        "Soviet Union",
+        "The Soviet Union",
         "Brazil"
       ],
       "correct": 0
     },
     {
-      "id": "spo-071",
-      "q": "In what country were the 2014 Winter Olympics held in the town of Sochi?",
-      "choices": [
-        "South Korea",
-        "Russia",
-        "Norway",
-        "Canada"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "spo-072",
-      "q": "Which year did Jenson Button won his first ever Formula One World Drivers' Championship?",
+      "id": "spo-066",
+      "q": "Which year did Jenson Button win his first Formula One World Drivers' Championship?",
       "choices": [
         "2010",
         "2007",
@@ -795,7 +729,7 @@
       "correct": 3
     },
     {
-      "id": "spo-073",
+      "id": "spo-067",
       "q": "\"Stadium of Light\" is the home stadium for which soccer team?",
       "choices": [
         "Barcelona FC",
@@ -806,7 +740,7 @@
       "correct": 1
     },
     {
-      "id": "spo-074",
+      "id": "spo-068",
       "q": "Which country hosted the 2022 FIFA World Cup?",
       "choices": [
         "USA",
@@ -817,7 +751,7 @@
       "correct": 3
     },
     {
-      "id": "spo-075",
+      "id": "spo-069",
       "q": "Which NBA player won Most Valuable Player for the 1999-2000 season?",
       "choices": [
         "Shaquille O'Neal",
@@ -828,7 +762,7 @@
       "correct": 0
     },
     {
-      "id": "spo-076",
+      "id": "spo-070",
       "q": "Which of these NHL teams have never moved since their inception?",
       "choices": [
         "St. Louis Blues",
@@ -839,18 +773,7 @@
       "correct": 0
     },
     {
-      "id": "spo-077",
-      "q": "In what sport is a \"shuttlecock\" used?",
-      "choices": [
-        "Table Tennis",
-        "Rugby",
-        "Badminton",
-        "Cricket"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "spo-078",
+      "id": "spo-071",
       "q": "What is the oldest team in the NFL?",
       "choices": [
         "Arizona Cardinals",
@@ -861,18 +784,18 @@
       "correct": 0
     },
     {
-      "id": "spo-079",
+      "id": "spo-072",
       "q": "How many times did Martina Navratilova win the Wimbledon Singles Championship?",
       "choices": [
-        "Ten",
-        "Seven",
-        "Eight",
-        "Nine"
+        "Ten times",
+        "Seven times",
+        "Eight times",
+        "Nine times"
       ],
       "correct": 3
     },
     {
-      "id": "spo-080",
+      "id": "spo-073",
       "q": "Which of these teams isn't a member of the NHL's \"Original Six\" era?",
       "choices": [
         "New York Rangers",
@@ -881,6 +804,83 @@
         "Philadelphia Flyers"
       ],
       "correct": 3
+    },
+    {
+      "id": "spo-074",
+      "q": "How many points is a field goal worth in American football?",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "6"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "spo-075",
+      "q": "In tennis, how many games are usually needed to win a set?",
+      "choices": [
+        "4",
+        "8",
+        "10",
+        "6 (win by two)"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "spo-076",
+      "q": "What color is the jacket awarded to the winner of the Masters golf tournament?",
+      "choices": [
+        "Green",
+        "Yellow",
+        "Blue",
+        "Red"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "spo-077",
+      "q": "How many players from one team are on the ice at once in ice hockey?",
+      "choices": [
+        "5",
+        "6",
+        "7",
+        "4"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "spo-078",
+      "q": "What is it called when a soccer player scores three goals in one match?",
+      "choices": [
+        "A brace",
+        "A hat trick",
+        "A clean sheet",
+        "A volley"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "spo-079",
+      "q": "How many strikes does a batter get before striking out in baseball?",
+      "choices": [
+        "2",
+        "4",
+        "1",
+        "3"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "spo-080",
+      "q": "How many minutes is an NHL hockey period?",
+      "choices": [
+        "10 minutes",
+        "20 minutes",
+        "15 minutes",
+        "25 minutes"
+      ],
+      "correct": 1
     }
   ]
 }

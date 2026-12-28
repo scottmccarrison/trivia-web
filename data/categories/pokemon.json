@@ -22,7 +22,7 @@
         "Mewtwo",
         "Pikachu"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "pkm-003",
@@ -44,7 +44,7 @@
         "A phone",
         "A backpack"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "pkm-005",
@@ -66,54 +66,10 @@
         "Grass",
         "Electric"
       ],
-      "correct": 1
-    },
-    {
-      "id": "pkm-007",
-      "q": "What type is Charmander's line?",
-      "choices": [
-        "Grass",
-        "Ice",
-        "Fire",
-        "Water"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "pkm-008",
-      "q": "What type is Squirtle's line?",
-      "choices": [
-        "Rock",
-        "Water",
-        "Fire",
-        "Grass"
-      ],
       "correct": 3
     },
     {
-      "id": "pkm-009",
-      "q": "What type is Bulbasaur's line?",
-      "choices": [
-        "Grass",
-        "Fire",
-        "Water",
-        "Ghost"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pkm-010",
-      "q": "What is the professor name in Kanto often?",
-      "choices": [
-        "Professor Elm",
-        "Professor Birch",
-        "Professor Ivy",
-        "Professor Oak"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "pkm-011",
+      "id": "pkm-007",
       "q": "What is a Gym?",
       "choices": [
         "A farm",
@@ -124,18 +80,18 @@
       "correct": 2
     },
     {
-      "id": "pkm-012",
+      "id": "pkm-008",
       "q": "Who is Jessie and James style team?",
       "choices": [
         "Team Galaxy",
         "Team Rocket",
         "Team Ninja",
-        "Team Apple"
+        "Team Skull"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "pkm-013",
+      "id": "pkm-009",
       "q": "What is one of Pikachu's sounds?",
       "choices": [
         "Pika pika!",
@@ -146,7 +102,7 @@
       "correct": 0
     },
     {
-      "id": "pkm-014",
+      "id": "pkm-010",
       "q": "What is one of Ash's dreams?",
       "choices": [
         "To be a chef",
@@ -154,21 +110,21 @@
         "To be a farmer",
         "To be a Pokemon Master"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "pkm-015",
+      "id": "pkm-011",
       "q": "What is the starter type trio often?",
       "choices": [
-        "Only water",
-        "Only fire",
-        "Grass, Fire, Water",
-        "Ice, Rock, Ghost"
+        "Water",
+        "Fire",
+        "Grass, Fire, and Water",
+        "Ice, Rock, and Ghost"
       ],
       "correct": 2
     },
     {
-      "id": "pkm-016",
+      "id": "pkm-012",
       "q": "What is the name of the professor in Kanto who gives trainers their first Pokemon?",
       "choices": [
         "Professor Rowan",
@@ -176,10 +132,10 @@
         "Professor Elm",
         "Professor Birch"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "pkm-017",
+      "id": "pkm-013",
       "q": "What type is Charmander?",
       "choices": [
         "Fire",
@@ -190,7 +146,7 @@
       "correct": 0
     },
     {
-      "id": "pkm-018",
+      "id": "pkm-014",
       "q": "What type is Squirtle?",
       "choices": [
         "Fire",
@@ -198,21 +154,21 @@
         "Rock",
         "Water"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "pkm-019",
+      "id": "pkm-015",
       "q": "What type is Bulbasaur?",
       "choices": [
         "Bug",
         "Fairy",
         "Grass",
-        "Poison only"
+        "Poison"
       ],
       "correct": 2
     },
     {
-      "id": "pkm-020",
+      "id": "pkm-016",
       "q": "What is the name of Ash's home region in the original anime?",
       "choices": [
         "Sinnoh",
@@ -220,10 +176,10 @@
         "Johto",
         "Hoenn"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "pkm-021",
+      "id": "pkm-017",
       "q": "What is the name of the yellow electric mouse Pokemon?",
       "choices": [
         "Pikachu",
@@ -234,18 +190,7 @@
       "correct": 0
     },
     {
-      "id": "pkm-022",
-      "q": "What device is used to store Pokemon?",
-      "choices": [
-        "A Pokedex only",
-        "A trainer belt",
-        "A PC box only",
-        "A Poke Ball"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "pkm-023",
+      "id": "pkm-018",
       "q": "What is the name of the evil team that steals Pokemon in the original series?",
       "choices": [
         "Team Aqua",
@@ -256,7 +201,7 @@
       "correct": 2
     },
     {
-      "id": "pkm-024",
+      "id": "pkm-019",
       "q": "Who are the two Team Rocket members who follow Ash?",
       "choices": [
         "Cassidy and Biff",
@@ -264,10 +209,10 @@
         "Butch and Cassidy",
         "Maxie and Archie"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "pkm-025",
+      "id": "pkm-020",
       "q": "What does Team Rocket's Meowth often say after their motto?",
       "choices": [
         "Meowth, that's right!",
@@ -278,29 +223,18 @@
       "correct": 0
     },
     {
-      "id": "pkm-026",
-      "q": "What is the goal of many Pokemon trainers?",
-      "choices": [
-        "To open a gym",
-        "To cook rare Pokemon",
-        "To paint Pokemon",
-        "To become a Pokemon Master / win badges"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "pkm-027",
+      "id": "pkm-021",
       "q": "What do trainers win from gym leaders?",
       "choices": [
-        "Rare candy only",
+        "Rare candy",
         "Poke Dollars",
         "Gym badges",
-        "Trophies only"
+        "Trophies"
       ],
       "correct": 2
     },
     {
-      "id": "pkm-028",
+      "id": "pkm-022",
       "q": "What is the name of the Pokemon that evolves from Pikachu?",
       "choices": [
         "Electabuzz",
@@ -308,21 +242,21 @@
         "Pichu",
         "Plusle"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "pkm-029",
+      "id": "pkm-023",
       "q": "What type move is very effective against a Water-type Pokemon?",
       "choices": [
         "Grass or Electric",
-        "Fire only",
+        "Fire",
         "Normal",
         "Psychic"
       ],
       "correct": 0
     },
     {
-      "id": "pkm-030",
+      "id": "pkm-024",
       "q": "What is the name of the book / device that records Pokemon data?",
       "choices": [
         "The Pokegear",
@@ -330,10 +264,10 @@
         "The Almanac",
         "The Pokedex"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "pkm-031",
+      "id": "pkm-025",
       "q": "What is the name of the world-famous Pokemon with a flame tail?",
       "choices": [
         "Bulbasaur",
@@ -344,18 +278,18 @@
       "correct": 2
     },
     {
-      "id": "pkm-032",
+      "id": "pkm-026",
       "q": "What type is Eevee famous for?",
       "choices": [
         "Dragon",
         "Normal, and it evolves many ways",
-        "Fire only",
-        "Water only"
+        "Fire",
+        "Water"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "pkm-033",
+      "id": "pkm-027",
       "q": "What is the name of the ghost-type Pokemon often found in Lavender Town?",
       "choices": [
         "Gastly",
@@ -366,7 +300,7 @@
       "correct": 0
     },
     {
-      "id": "pkm-034",
+      "id": "pkm-028",
       "q": "What is the name of the sleeping Pokemon that blocks the road often?",
       "choices": [
         "Jigglypuff",
@@ -374,10 +308,10 @@
         "Psyduck",
         "Snorlax"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "pkm-035",
+      "id": "pkm-029",
       "q": "What does Ash say when he throws a Poke Ball?",
       "choices": [
         "Pikachu power!",
@@ -388,7 +322,7 @@
       "correct": 2
     },
     {
-      "id": "pkm-036",
+      "id": "pkm-030",
       "q": "What is the name of the small pink Pokemon that sings people to sleep?",
       "choices": [
         "Togepi",
@@ -396,10 +330,10 @@
         "Clefairy",
         "Chansey"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "pkm-037",
+      "id": "pkm-031",
       "q": "What type is Mewtwo?",
       "choices": [
         "Psychic",
@@ -410,15 +344,81 @@
       "correct": 0
     },
     {
-      "id": "pkm-038",
-      "q": "What is the name of the rare Pokemon that can change form into many Pokemon?",
+      "id": "pkm-032",
+      "q": "What is the name of the Pokemon that can transform into other Pokemon?",
       "choices": [
+        "Ditto",
         "Mew",
         "Eevee",
-        "Unown",
-        "Ditto"
+        "Unown"
       ],
-      "correct": 1
+      "correct": 0
+    },
+    {
+      "id": "pkm-033",
+      "q": "What is the name of Ash's hometown?",
+      "choices": [
+        "Pallet Town",
+        "Viridian City",
+        "Pewter City",
+        "Cerulean City"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pkm-034",
+      "q": "Which Pokemon is number 001 in the Pokedex?",
+      "choices": [
+        "Bulbasaur",
+        "Charmander",
+        "Squirtle",
+        "Pikachu"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pkm-035",
+      "q": "Which Pokemon is number 150 in the Pokedex?",
+      "choices": [
+        "Mewtwo",
+        "Mew",
+        "Ditto",
+        "Eevee"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pkm-036",
+      "q": "What is Pikachu's most famous electric attack?",
+      "choices": [
+        "Thunderbolt",
+        "Quick Attack",
+        "Iron Tail",
+        "Tackle"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pkm-037",
+      "q": "What does Team Rocket say when they are blasted away?",
+      "choices": [
+        "Looks like Team Rocket's blasting off again!",
+        "Meowth, that's right!",
+        "Gotta catch 'em all!",
+        "I choose you!"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pkm-038",
+      "q": "Which Pokemon is number 025 in the Pokedex?",
+      "choices": [
+        "Pikachu",
+        "Raichu",
+        "Pichu",
+        "Eevee"
+      ],
+      "correct": 0
     }
   ]
 }

@@ -72,10 +72,10 @@
       "id": "pjo-007",
       "q": "What is the name of Percy's sword that turns into a pen?",
       "choices": [
-        "Backbitter",
+        "Backbiter",
         "Stygian Iron",
         "Riptide (Anaklusmos)",
-        "Celestial bronze only"
+        "The Sword of Hades"
       ],
       "correct": 2
     },
@@ -92,12 +92,12 @@
     },
     {
       "id": "pjo-009",
-      "q": "What is the Greek underworld ruled by Hades?",
+      "q": "What is the name of the realm of the dead in Greek myth?",
       "choices": [
         "The Underworld",
         "Elysium",
-        "Tartarus only",
-        "Asphodel only"
+        "Tartarus",
+        "Asphodel"
       ],
       "correct": 0
     },
@@ -136,11 +136,11 @@
     },
     {
       "id": "pjo-013",
-      "q": "What do campers call mortal humans who do not know about the gods?",
+      "q": "What is the word for humans who are not gods or demigods?",
       "choices": [
         "Mortals",
-        "Olympians",
         "Legacies",
+        "Olympians",
         "Godlings"
       ],
       "correct": 0
@@ -237,10 +237,10 @@
       "id": "pjo-022",
       "q": "What book series follows with Roman heroes?",
       "choices": [
-        "Warrior Cats",
+        "The Kane Chronicles",
         "The Heroes of Olympus series",
-        "Keeper of the Lost Cities",
-        "The Hunger Games"
+        "Magnus Chase and the Gods of Asgard",
+        "The Trials of Apollo"
       ],
       "correct": 1
     },
@@ -356,17 +356,6 @@
     },
     {
       "id": "pjo-033",
-      "q": "Who is the centaur trainer at camp?",
-      "choices": [
-        "Chiron",
-        "Grover",
-        "Dionysus",
-        "Hermes"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pjo-034",
       "q": "Who is the camp director who is a god in disguise?",
       "choices": [
         "Zeus",
@@ -377,29 +366,29 @@
       "correct": 1
     },
     {
-      "id": "pjo-035",
+      "id": "pjo-034",
       "q": "What is Percy's fatal flaw often discussed?",
       "choices": [
         "Personal loyalty to friends",
-        "Being a poor swimmer",
-        "Hating the gods",
-        "Never studying"
+        "Wanting too much power",
+        "Fear of the gods",
+        "Desire for gold"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pjo-035",
+      "q": "What is the final book in the original Percy Jackson & The Olympians series?",
+      "choices": [
+        "The Last Olympian",
+        "The Battle of the Labyrinth",
+        "The Titan's Curse",
+        "The Sea of Monsters"
       ],
       "correct": 0
     },
     {
       "id": "pjo-036",
-      "q": "What is the name of the book where Annabeth is missing?",
-      "choices": [
-        "The Lost Hero",
-        "The Son of Neptune",
-        "The House of Hades",
-        "The Mark of Athena"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "pjo-037",
       "q": "What metal are Greek demigod weapons often made from?",
       "choices": [
         "Celestial bronze",
@@ -410,147 +399,158 @@
       "correct": 0
     },
     {
-      "id": "pjo-038",
+      "id": "pjo-037",
       "q": "What is a drakon?",
       "choices": [
-        "A carrot",
         "A huge serpent-like monster",
-        "A puppy",
-        "A sock"
+        "A winged horse",
+        "A three-headed dog",
+        "A fire-breathing bull"
       ],
-      "correct": 1
+      "correct": 0
+    },
+    {
+      "id": "pjo-038",
+      "q": "Who is Luke Castellan's father?",
+      "choices": [
+        "Hermes",
+        "Ares",
+        "Apollo",
+        "Hephaestus"
+      ],
+      "correct": 0
     },
     {
       "id": "pjo-039",
-      "q": "What is the name of the first series subtitle / camp name?",
+      "q": "Which Greek god is the god of war?",
       "choices": [
-        "Camp Jupiter",
-        "Camp Olympus",
-        "Camp Half-Blood",
-        "Camp Demigod"
+        "Ares",
+        "Apollo",
+        "Hermes",
+        "Hephaestus"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "pjo-040",
-      "q": "What is the name of Percy's mother's last name situation - what is her first name?",
+      "q": "What Rick Riordan series is about Egyptian gods?",
       "choices": [
-        "Annabeth",
-        "Hera",
-        "Athena",
-        "Sally"
+        "The Kane Chronicles",
+        "Magnus Chase and the Gods of Asgard",
+        "The Heroes of Olympus",
+        "The Trials of Apollo"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "pjo-041",
-      "q": "What is the name of the friend who is a satyr again?",
+      "q": "What magical item does Annabeth get from her mother?",
       "choices": [
-        "Grover Underwood",
-        "Chiron",
-        "Tyson",
-        "Luke Castellan"
+        "An invisibility baseball cap",
+        "A flying horse",
+        "A golden apple",
+        "A lightning bolt"
       ],
       "correct": 0
     },
     {
       "id": "pjo-042",
-      "q": "What is the name of the sword again?",
+      "q": "What missing god is Grover searching for?",
+      "choices": [
+        "Pan",
+        "Zeus",
+        "Apollo",
+        "Dionysus"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pjo-043",
+      "q": "Who becomes the Oracle at Camp Half-Blood?",
+      "choices": [
+        "Rachel Elizabeth Dare",
+        "Annabeth Chase",
+        "Thalia Grace",
+        "Bianca di Angelo"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pjo-044",
+      "q": "What is the name of Luke's sword that can harm gods and mortals?",
       "choices": [
         "Backbiter",
         "Riptide",
         "Stygian Iron",
-        "Celestial bronze"
+        "The Master Bolt"
       ],
-      "correct": 1
-    },
-    {
-      "id": "pjo-043",
-      "q": "What is the name of the Roman camp again?",
-      "choices": [
-        "Camp Roma",
-        "Camp Mars",
-        "Camp Jupiter",
-        "Camp Half-Blood"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "pjo-044",
-      "q": "What is the name of the Greek camp again?",
-      "choices": [
-        "Camp Jupiter",
-        "Camp Olympus",
-        "Camp Demigod",
-        "Camp Half-Blood"
-      ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "pjo-045",
-      "q": "What is the name of the first book again?",
+      "q": "Which goddess is the goddess of the hearth?",
       "choices": [
-        "The Lightning Thief",
-        "The Titan's Curse",
-        "The Last Olympian",
-        "The Sea of Monsters"
+        "Hestia",
+        "Hera",
+        "Athena",
+        "Aphrodite"
       ],
       "correct": 0
     },
     {
       "id": "pjo-046",
-      "q": "What is the name of the titan villain again?",
+      "q": "Who is the daughter of Hades who joins a quest?",
       "choices": [
-        "Atlas",
-        "Kronos",
-        "Hyperion",
-        "Oceanus"
+        "Bianca di Angelo",
+        "Thalia Grace",
+        "Rachel Dare",
+        "Calypso"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "pjo-047",
-      "q": "What is the name of the hotel again?",
+      "q": "What protects Camp Half-Blood's borders in the form of a tree?",
       "choices": [
-        "The Fates Hotel",
-        "The Oracle Inn",
-        "The Lotus Hotel and Casino",
-        "The Styx Motel"
+        "Thalia's pine tree",
+        "Zeus's oak",
+        "Athena's olive tree",
+        "The Golden Fleece tree"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "pjo-048",
-      "q": "What is the name of the River Styx's companion river of forgetting?",
+      "q": "Which god is the god of the forge?",
       "choices": [
-        "The River Styx",
-        "The River Phlegethon",
-        "The River Cocytus",
-        "The River Lethe"
+        "Hephaestus",
+        "Ares",
+        "Hermes",
+        "Apollo"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "pjo-049",
-      "q": "What is the name of the centaur trainer again?",
+      "q": "What is the Roman name for Percy's father?",
       "choices": [
-        "Chiron",
-        "Grover",
-        "Dionysus",
-        "Hermes"
+        "Neptune",
+        "Oceanus",
+        "Triton",
+        "Poseidon"
       ],
       "correct": 0
     },
     {
       "id": "pjo-050",
-      "q": "What is the name of the half-brother cyclops again?",
+      "q": "What three-headed monster guards the Underworld?",
       "choices": [
-        "Grover",
-        "Tyson",
-        "Chiron",
-        "Luke"
+        "Cerberus",
+        "Chimera",
+        "Minotaur",
+        "Medusa"
       ],
-      "correct": 1
+      "correct": 0
     }
   ]
 }

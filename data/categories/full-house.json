@@ -17,10 +17,10 @@
       "id": "fhs-002",
       "q": "Who are the three Tanner daughters?",
       "choices": [
-        "Only D.J.",
         "Alex and Haley",
-        "Lucy and Ricky",
-        "D.J., Stephanie, and Michelle"
+        "D.J., Stephanie, and Michelle",
+        "D.J. and Michelle",
+        "Stephanie and Michelle"
       ],
       "correct": 1
     },
@@ -37,14 +37,14 @@
     },
     {
       "id": "fhs-004",
-      "q": "Who is the funny best friend / comedian uncle figure?",
+      "q": "Who is the funny best friend and comedian uncle figure?",
       "choices": [
-        "Kimmy",
+        "Danny",
+        "Jesse Katsopolis",
         "Joey Gladstone",
-        "Jesse",
-        "Danny"
+        "Uncle Jesse"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "fhs-005",
@@ -59,12 +59,12 @@
     },
     {
       "id": "fhs-006",
-      "q": "Who is Jesse's wife / co-star love interest later?",
+      "q": "Who is Jesse's wife and co-star love interest later?",
       "choices": [
-        "Kimmy",
         "D.J.",
-        "Stephanie",
-        "Rebecca Donaldson"
+        "Rebecca Donaldson (Becky)",
+        "Michelle",
+        "Stephanie"
       ],
       "correct": 1
     },
@@ -83,10 +83,10 @@
       "id": "fhs-008",
       "q": "What is Michelle known for?",
       "choices": [
-        "Flying",
-        "Cute toddler catchphrases",
-        "Boxing",
-        "Farming"
+        "Farming",
+        "Cooking",
+        "Sports",
+        "Being the adorable youngest daughter"
       ],
       "correct": 3
     },
@@ -105,10 +105,10 @@
       "id": "fhs-010",
       "q": "What does Danny do for work?",
       "choices": [
-        "Doctor",
         "Pilot",
-        "Farmer",
-        "TV host / morning show work"
+        "TV host / sportscaster",
+        "Chef",
+        "Musician"
       ],
       "correct": 1
     },
@@ -127,10 +127,10 @@
       "id": "fhs-012",
       "q": "What does Joey do?",
       "choices": [
-        "Trucking",
-        "Comedy / entertainment",
-        "Surgery",
-        "Farming"
+        "Farming",
+        "Law",
+        "Medicine",
+        "Comedy / being a comedian and entertainer"
       ],
       "correct": 3
     },
@@ -149,10 +149,10 @@
       "id": "fhs-014",
       "q": "What is one classic family show idea?",
       "choices": [
-        "A heist",
         "A war",
-        "A crime",
-        "A lesson learned together"
+        "Family love, growing up, and life lessons",
+        "A cooking show",
+        "A space adventure"
       ],
       "correct": 1
     },
@@ -171,10 +171,10 @@
       "id": "fhs-016",
       "q": "What is D.J.'s role in the family?",
       "choices": [
+        "Coach",
+        "Teacher",
         "Judge",
-        "Oldest sister looking out for others",
-        "Baby only",
-        "Coach"
+        "Eldest daughter helping raise her sisters"
       ],
       "correct": 3
     },
@@ -191,12 +191,12 @@
     },
     {
       "id": "fhs-018",
-      "q": "What kind of show is it?",
+      "q": "What kind of show is Full House?",
       "choices": [
-        "Horror",
         "War drama",
-        "Cooking",
-        "Family sitcom"
+        "Family sitcom",
+        "Horror",
+        "Sports show"
       ],
       "correct": 1
     },
@@ -215,10 +215,10 @@
       "id": "fhs-020",
       "q": "What is Danny's job?",
       "choices": [
-        "Police",
-        "TV talk show host / sportscaster",
+        "Chef",
         "Doctor",
-        "Chef"
+        "Lawyer",
+        "TV host / sportscaster"
       ],
       "correct": 3
     },
@@ -237,12 +237,12 @@
       "id": "fhs-022",
       "q": "Who is the comedian uncle?",
       "choices": [
-        "Jesse Katsopolis",
         "Danny Tanner",
-        "Kimmy",
-        "Joey Gladstone"
+        "Jesse Katsopolis",
+        "Joey Gladstone",
+        "Uncle Jesse"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "fhs-023",
@@ -259,10 +259,10 @@
       "id": "fhs-024",
       "q": "What city is Full House set in?",
       "choices": [
-        "Seattle",
-        "San Francisco",
+        "New York",
         "Los Angeles",
-        "New York"
+        "Chicago",
+        "San Francisco"
       ],
       "correct": 3
     },

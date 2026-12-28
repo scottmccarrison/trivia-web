@@ -125,14 +125,14 @@
     },
     {
       "id": "frz-012",
-      "q": "What is the main sister theme?",
+      "q": "What is the name of the friendly shopkeeper who runs a trading post?",
       "choices": [
-        "Car racing",
-        "Family love and fear vs trust",
-        "Space war",
-        "Sports"
+        "Oaken",
+        "Kai",
+        "Gerda",
+        "Hans"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "frz-013",
@@ -213,23 +213,23 @@
     },
     {
       "id": "frz-020",
-      "q": "Where do the sisters grow up?",
+      "q": "What is the name of the song young Anna sings to ask Elsa to build a snowman?",
       "choices": [
-        "Narnia",
-        "Oz",
-        "Camelot",
-        "Arendelle"
+        "Do You Want to Build a Snowman?",
+        "Let It Go",
+        "For the First Time in Forever",
+        "Love Is an Open Door"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "frz-021",
-      "q": "What kind of adventure is Frozen?",
+      "q": "Who provides the voice of Elsa in Frozen?",
       "choices": [
-        "Fantasy family adventure",
-        "Space documentary",
-        "Cooking show",
-        "Sports recap"
+        "Idina Menzel",
+        "Kristen Bell",
+        "Josh Gad",
+        "Jonathan Groff"
       ],
       "correct": 0
     },
@@ -239,8 +239,8 @@
       "choices": [
         "The Dark Woods",
         "The Enchanted Forest",
-        "Narnia",
-        "The Whispering Woods"
+        "The Whispering Woods",
+        "The Northwood"
       ],
       "correct": 1
     },
@@ -251,7 +251,7 @@
         "A unicorn",
         "A dragon",
         "The Nokk (water spirit)",
-        "A pegasus only"
+        "A pegasus"
       ],
       "correct": 2
     },
@@ -279,14 +279,14 @@
     },
     {
       "id": "frz-026",
-      "q": "What does Olaf wonder about in Frozen II?",
+      "q": "What is the name of the song where Elsa hears a mysterious voice calling her?",
       "choices": [
-        "How to race",
-        "How things change / growing up",
-        "How to cook",
-        "How to farm"
+        "Into the Unknown",
+        "Let It Go",
+        "All Is Found",
+        "Show Yourself"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "frz-027",

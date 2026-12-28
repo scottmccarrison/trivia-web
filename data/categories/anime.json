@@ -6,9 +6,9 @@
       "id": "anm-001",
       "q": "What is anime?",
       "choices": [
-        "Japanese animation / a style of animated shows and films",
-        "American comics",
-        "Live-action TV",
+        "Japanese animation, or animated shows and films in that style",
+        "American comic books",
+        "Live-action television",
         "Video games only"
       ],
       "correct": 0
@@ -22,7 +22,7 @@
         "Chinese",
         "Japanese"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "anm-003",
@@ -30,21 +30,21 @@
       "choices": [
         "A live-action film",
         "A music genre",
-        "Japanese comics / graphic novels",
+        "Japanese comics or graphic novels",
         "A type of anime only"
       ],
       "correct": 2
     },
     {
       "id": "anm-004",
-      "q": "What is the name of the ball Ash Ketchum tries to catch in Pokemon?",
+      "q": "What does Ash Ketchum try to catch in the Pokemon series?",
       "choices": [
         "Beyblades",
-        "Pokemon in Poke Balls",
+        "Pokemon",
         "Digimon",
         "Yu-Gi-Oh cards"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "anm-005",
@@ -66,7 +66,7 @@
         "My Hero Academia",
         "One Piece"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "anm-007",
@@ -88,13 +88,13 @@
         "Kiki",
         "Ponyo"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "anm-009",
       "q": "What is shonen?",
       "choices": [
-        "A manga/anime genre aimed at young teen boys (action/adventure)",
+        "A manga/anime genre aimed at young teen boys, often action and adventure",
         "A cooking show",
         "A music style",
         "A sport"
@@ -108,9 +108,9 @@
         "Action only",
         "Horror only",
         "Sports only",
-        "A manga/anime genre aimed at young teen girls (often romance/drama)"
+        "A manga/anime genre aimed at young teen girls, often romance or drama"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "anm-011",
@@ -132,7 +132,7 @@
         "A cooking genre",
         "A sports genre"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "anm-013",
@@ -154,29 +154,29 @@
         "Luffy",
         "Goku"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "anm-015",
-      "q": "What is a waifu / husbando in fandom slang?",
+      "q": "In fandom slang, what is a waifu or husbando?",
       "choices": [
         "A studio",
         "A genre",
-        "A favorite fictional character crush",
+        "A favorite fictional character someone has a crush on",
         "A type of anime"
       ],
       "correct": 2
     },
     {
       "id": "anm-016",
-      "q": "What is the name of the fullmetal brothers anime?",
+      "q": "What anime series follows the Elric brothers, who use alchemy?",
       "choices": [
         "Black Clover",
         "Fullmetal Alchemist",
         "Bleach",
         "Fairy Tail"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "anm-017",
@@ -198,15 +198,15 @@
         "Inuyasha",
         "Demon Slayer (Kimetsu no Yaiba)"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "anm-019",
-      "q": "What is the name of the hero who can defeat anyone in one punch?",
+      "q": "What is the name of the hero in One Punch Man who can defeat anyone with one punch?",
       "choices": [
         "Light",
         "Luffy",
-        "Saitama (One Punch Man)",
+        "Saitama",
         "Goku"
       ],
       "correct": 2
@@ -216,17 +216,17 @@
       "q": "What is an opening (OP) in anime?",
       "choices": [
         "A movie",
-        "The theme song/sequence at the start of an episode",
+        "The theme song and animation at the start of an episode",
         "The ending credits",
         "A filler arc"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "anm-021",
       "q": "What is filler in anime?",
       "choices": [
-        "Episodes not from the original manga source",
+        "Episodes not based on the original manga source",
         "The main plot",
         "The opening theme",
         "A movie"
@@ -242,7 +242,7 @@
         "The Philosopher's Stone",
         "The One Piece"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "anm-023",
@@ -264,7 +264,7 @@
         "Slam Dunk",
         "Kuroko no Basket"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "anm-025",

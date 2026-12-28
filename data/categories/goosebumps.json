@@ -81,14 +81,14 @@
     },
     {
       "id": "gsb-008",
-      "q": "What is the first Goosebumps book again?",
+      "q": "What is the name of R.L. Stine's other popular horror series?",
       "choices": [
-        "Monster Blood",
-        "The Haunted Mask",
-        "Ghost Beach",
-        "Welcome to Dead House"
+        "Fear Street",
+        "The Nightmare Room",
+        "Mostly Ghostly",
+        "Spine Chillers"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "gsb-009",
@@ -378,179 +378,179 @@
     },
     {
       "id": "gsb-035",
-      "q": "What is Goosebumps known for?",
+      "q": "Who illustrated the original Goosebumps book covers?",
       "choices": [
-        "Romance novels",
-        "Sports stories",
-        "Kid-friendly scares with twist endings",
-        "Space operas"
+        "Tim Jacobus",
+        "R.L. Stine",
+        "Stephen Gammell",
+        "Edward Gorey"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "gsb-036",
-      "q": "What is the mask book's item / villain?",
+      "q": "What is the name of the Goosebumps book with a haunted car?",
       "choices": [
-        "A camera",
-        "A dummy",
-        "A blob",
-        "A haunted mask"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "gsb-037",
-      "q": "What is the camera that shows disasters?",
-      "choices": [
-        "Say Cheese and Die!",
-        "Photo Finish",
-        "Picture Perfect",
-        "Click"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "gsb-038",
-      "q": "What is the book with a living dummy again?",
-      "choices": [
-        "The Haunted Mask",
-        "Night of the Living Dummy",
-        "Monster Blood",
-        "Ghost Beach"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "gsb-039",
-      "q": "What is the green goo that grows again?",
-      "choices": [
-        "Slime",
-        "Goo",
-        "Monster Blood",
-        "Jelly"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "gsb-040",
-      "q": "What is the choice-based series again?",
-      "choices": [
-        "Choose Your Goosebumps",
-        "Goosebumps Interactive",
-        "Pick Your Fright",
-        "Give Yourself Goosebumps"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "gsb-041",
-      "q": "What is the scary park spinoff again?",
-      "choices": [
-        "Goosebumps HorrorLand",
-        "Goosebumps World",
-        "Goosebumps Land",
-        "Stine World"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "gsb-042",
-      "q": "What is the swamp werewolf book again?",
-      "choices": [
-        "The Werewolf of Fever Creek",
-        "The Werewolf of Fever Swamp",
-        "How I Met My Werewolf",
-        "Werewolf Skin"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "gsb-043",
-      "q": "What is the basement lab book again?",
-      "choices": [
+        "The Haunted Car",
         "Monster Blood",
         "Ghost Beach",
-        "Stay Out of the Basement",
-        "Camp Nightmare"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "gsb-044",
-      "q": "What is the mummy book again?",
-      "choices": [
-        "Mummy Dearest",
-        "The Mummy's Tomb",
-        "Curse of the Mummy",
-        "Return of the Mummy"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "gsb-045",
-      "q": "What is the first book again?",
-      "choices": [
-        "Welcome to Dead House",
-        "Say Cheese and Die!",
-        "Monster Blood",
         "The Haunted Mask"
       ],
       "correct": 0
     },
     {
-      "id": "gsb-046",
-      "q": "What is the author again?",
+      "id": "gsb-037",
+      "q": "What is the name of the Goosebumps book with lawn gnomes that come to life?",
       "choices": [
-        "Stephen King",
-        "R.L. Stine",
-        "Alvin Schwartz",
-        "Gary Paulsen"
+        "Revenge of the Lawn Gnomes",
+        "Attack of the Jack-O'-Lanterns",
+        "Ghost Camp",
+        "Deep Trouble"
       ],
-      "correct": 1
+      "correct": 0
+    },
+    {
+      "id": "gsb-038",
+      "q": "What is the name of the Goosebumps book with Vampire Breath?",
+      "choices": [
+        "Vampire Breath",
+        "The Haunted Mask",
+        "Ghost Beach",
+        "Monster Blood"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gsb-039",
+      "q": "What is the name of the Goosebumps book set on a creepy movie street?",
+      "choices": [
+        "A Shocker on Shock Street",
+        "Phantom of the Auditorium",
+        "Ghost Camp",
+        "Deep Trouble"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gsb-040",
+      "q": "What is the name of the Goosebumps book with a headless ghost?",
+      "choices": [
+        "The Headless Ghost",
+        "Ghost Beach",
+        "Ghost Camp",
+        "The Haunted Mask"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gsb-041",
+      "q": "What is the name of the Goosebumps book called Werewolf Skin?",
+      "choices": [
+        "Werewolf Skin",
+        "The Werewolf of Fever Swamp",
+        "My Hairiest Adventure",
+        "Monster Blood"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gsb-042",
+      "q": "What is the name of the Goosebumps book set at a camp full of ghosts?",
+      "choices": [
+        "Ghost Camp",
+        "Camp Nightmare",
+        "Monster Camp",
+        "Fright Camp"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gsb-043",
+      "q": "What is the name of the Goosebumps book with a phantom in an auditorium?",
+      "choices": [
+        "Phantom of the Auditorium",
+        "A Shocker on Shock Street",
+        "Ghost Camp",
+        "Deep Trouble"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gsb-044",
+      "q": "What is the name of the Goosebumps book with trouble under the sea?",
+      "choices": [
+        "Deep Trouble",
+        "The Blob That Ate Everyone",
+        "Monster Blood",
+        "Ghost Beach"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gsb-045",
+      "q": "What is the name of the Goosebumps book with attacking jack-o'-lanterns?",
+      "choices": [
+        "Attack of the Jack-O'-Lanterns",
+        "Revenge of the Lawn Gnomes",
+        "Ghost Camp",
+        "Monster Blood"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gsb-046",
+      "q": "What is the name of the Goosebumps book where a boy learns to fly?",
+      "choices": [
+        "How I Learned to Fly",
+        "My Hairiest Adventure",
+        "Let's Get Invisible",
+        "The Haunted Mask"
+      ],
+      "correct": 0
     },
     {
       "id": "gsb-047",
-      "q": "What is the dummy's name again?",
+      "q": "What is the name of the Goosebumps book called The Beast from the East?",
       "choices": [
-        "Mr. Wood",
-        "Captain Cutler",
-        "Slappy",
-        "Eddie"
+        "The Beast from the East",
+        "Deep Trouble",
+        "Monster Blood",
+        "Ghost Camp"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "gsb-048",
-      "q": "What is the haunted mask book's character again?",
+      "q": "What is the name of the Goosebumps book with the Abominable Snowman of Pasadena?",
       "choices": [
-        "Sarah",
-        "Amanda",
-        "Lizzy",
-        "Carly Beth"
+        "The Abominable Snowman of Pasadena",
+        "The Beast from the East",
+        "Deep Trouble",
+        "Ghost Camp"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "gsb-049",
-      "q": "What is the camera book again?",
+      "q": "What is the name of the Goosebumps book called Legend of the Lost Legend?",
       "choices": [
-        "Say Cheese and Die!",
-        "Click",
-        "Photo Finish",
-        "Picture Perfect"
+        "Legend of the Lost Legend",
+        "Be Careful What You Wish For",
+        "The Scarecrow Walks at Midnight",
+        "Ghost Camp"
       ],
       "correct": 0
     },
     {
       "id": "gsb-050",
-      "q": "What is the series known for again?",
+      "q": "What year was the first Goosebumps movie with Jack Black released?",
       "choices": [
-        "Romance novels",
-        "Kid-friendly scares with twist endings",
-        "Sports stories",
-        "Space operas"
+        "2015",
+        "2010",
+        "2018",
+        "2008"
       ],
-      "correct": 1
+      "correct": 0
     }
   ]
 }

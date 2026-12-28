@@ -11,29 +11,29 @@
         "Joule",
         "Newton"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "phy-002",
       "q": "What is the SI unit of energy?",
       "choices": [
-        "Volt",
         "Watt",
+        "Newton",
         "Joule",
-        "Newton"
+        "Pascal"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "phy-003",
       "q": "Who formulated the three laws of motion?",
       "choices": [
-        "Nikola Tesla",
-        "Isaac Newton",
         "Albert Einstein",
-        "Galileo Galilei"
+        "Galileo Galilei",
+        "Nikola Tesla",
+        "Isaac Newton"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "phy-004",
@@ -61,12 +61,12 @@
       "id": "phy-006",
       "q": "What force pulls objects toward Earth?",
       "choices": [
-        "Tension",
         "Friction",
-        "Gravity",
-        "Magnetism"
+        "Magnetism",
+        "Tension",
+        "Gravity"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "phy-007",
@@ -103,25 +103,25 @@
     },
     {
       "id": "phy-010",
-      "q": "What is the unit of power?",
+      "q": "What is the SI unit of power?",
       "choices": [
-        "Pascal",
         "Newton",
         "Watt",
-        "Joule"
+        "Joule",
+        "Pascal"
       ],
       "correct": 1
     },
     {
       "id": "phy-011",
-      "q": "What law states that every action has an equal and opposite reaction?",
+      "q": "What is Newton's second law of motion?",
       "choices": [
-        "Law of gravitation",
-        "Law of inertia",
-        "Newton's third law",
-        "Ohm's law"
+        "Force equals mass times acceleration",
+        "Every action has an equal and opposite reaction",
+        "Objects at rest stay at rest",
+        "Energy cannot be created or destroyed"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "phy-012",
@@ -139,9 +139,9 @@
       "q": "What phenomenon splits white light into a spectrum?",
       "choices": [
         "Dispersion",
-        "Diffraction",
+        "Reflection",
         "Refraction",
-        "Reflection"
+        "Diffraction"
       ],
       "correct": 0
     },
@@ -149,87 +149,87 @@
       "id": "phy-014",
       "q": "What is the unit of frequency?",
       "choices": [
-        "Joule",
         "Second",
-        "Hertz",
-        "Meter"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "phy-015",
-      "q": "What force pulls objects toward the Earth?",
-      "choices": [
-        "Electricity",
-        "Magnetism",
-        "Gravity",
-        "Friction"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "phy-016",
-      "q": "What is the speed of light in a vacuum (approx)?",
-      "choices": [
-        "About 1,000 km/s",
-        "About 30 km/s",
-        "About 3 km/s",
-        "About 300,000 km/s"
+        "Meter",
+        "Watt",
+        "Hertz"
       ],
       "correct": 3
     },
     {
-      "id": "phy-017",
-      "q": "What is the unit of force?",
+      "id": "phy-015",
+      "q": "What unit is used to measure electric current?",
       "choices": [
-        "The newton",
-        "The watt",
-        "The volt",
-        "The joule"
+        "Volt",
+        "Ohm",
+        "Watt",
+        "Ampere"
       ],
-      "correct": 0
+      "correct": 3
+    },
+    {
+      "id": "phy-016",
+      "q": "What is the approximate speed of sound in air at room temperature?",
+      "choices": [
+        "About 300 km/s",
+        "About 30 km/s",
+        "About 0.34 km/s",
+        "About 3 km/s"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "phy-017",
+      "q": "What is the unit of electric potential difference?",
+      "choices": [
+        "Ampere",
+        "Ohm",
+        "Volt",
+        "Watt"
+      ],
+      "correct": 2
     },
     {
       "id": "phy-018",
       "q": "What is energy?",
       "choices": [
-        "A type of matter",
         "A force only",
+        "A type of matter",
         "The ability to do work",
-        "A color"
+        "A type of wave"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "phy-019",
       "q": "What is the law that for every action there is an equal and opposite reaction?",
       "choices": [
-        "Hooke's law",
-        "Ohm's law",
+        "Newton's first law",
         "Newton's third law",
-        "Kepler's law"
+        "Newton's second law",
+        "Law of gravity"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "phy-020",
-      "q": "What is the unit of electrical current?",
+      "q": "What is the law of conservation of energy?",
       "choices": [
-        "The volt",
-        "The watt",
-        "The ohm",
-        "The ampere"
+        "Energy can be created but not destroyed",
+        "Energy cannot be created or destroyed, only transformed",
+        "Energy always increases",
+        "Energy is a type of force"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "phy-021",
       "q": "What is a wavelength?",
       "choices": [
         "The distance between wave peaks",
-        "A type of particle",
-        "A force",
-        "A temperature"
+        "The height of a wave",
+        "The speed of a wave",
+        "A type of particle"
       ],
       "correct": 0
     },
@@ -237,43 +237,43 @@
       "id": "phy-022",
       "q": "What is absolute zero?",
       "choices": [
-        "The temperature of the Sun",
         "The speed of light",
-        "The lowest possible temperature",
-        "Water freezing"
+        "The coldest weather on Earth",
+        "A type of magnet",
+        "The lowest possible temperature"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "phy-023",
       "q": "What is the study of motion called?",
       "choices": [
-        "Geology",
-        "Astrology",
-        "Mechanics / kinematics",
-        "Alchemy"
+        "Thermodynamics",
+        "Optics",
+        "Mechanics",
+        "Electromagnetism"
       ],
       "correct": 2
     },
     {
       "id": "phy-024",
-      "q": "What is the unit of energy?",
+      "q": "What is a force?",
       "choices": [
-        "The ampere",
-        "The joule",
-        "The watt",
-        "The newton"
+        "A push or a pull",
+        "A type of energy",
+        "A type of wave",
+        "A unit of mass"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "phy-025",
       "q": "What is friction?",
       "choices": [
         "A force that resists motion",
-        "A type of light",
-        "A chemical",
-        "A planet"
+        "A type of energy",
+        "A unit of power",
+        "A kind of wave"
       ],
       "correct": 0
     }
