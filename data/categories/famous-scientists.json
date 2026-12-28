@@ -1,0 +1,281 @@
+{
+  "id": "famous-scientists",
+  "name": "Famous Scientists",
+  "questions": [
+    {
+      "id": "fsc-001",
+      "q": "Who developed the theory of relativity?",
+      "choices": [
+        "Albert Einstein",
+        "Isaac Newton",
+        "Galileo Galilei",
+        "Nikola Tesla"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fsc-002",
+      "q": "Who is famous for the laws of motion and gravity?",
+      "choices": [
+        "Albert Einstein",
+        "Isaac Newton",
+        "Marie Curie",
+        "Charles Darwin"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fsc-003",
+      "q": "Who is known for the theory of evolution by natural selection?",
+      "choices": [
+        "Gregor Mendel",
+        "Louis Pasteur",
+        "Charles Darwin",
+        "Isaac Newton"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fsc-004",
+      "q": "Who discovered radioactivity research with Marie and Pierre?",
+      "choices": [
+        "Rosalind Franklin",
+        "Ada Lovelace",
+        "Jane Goodall",
+        "Marie Curie"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fsc-005",
+      "q": "Who is famous for the first electric light and phonograph?",
+      "choices": [
+        "Thomas Edison",
+        "Nikola Tesla",
+        "Alexander Graham Bell",
+        "Isaac Newton"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fsc-006",
+      "q": "Who is known for alternating current and the Tesla coil?",
+      "choices": [
+        "Thomas Edison",
+        "Nikola Tesla",
+        "Benjamin Franklin",
+        "James Watt"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fsc-007",
+      "q": "Who is known for the double helix structure of DNA?",
+      "choices": [
+        "Darwin and Wallace",
+        "Curie and Rutherford",
+        "Watson, Crick, and Franklin",
+        "Newton and Hooke"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fsc-008",
+      "q": "Who is famous for the first controlled airplane flights?",
+      "choices": [
+        "Amelia Earhart",
+        "Charles Lindbergh",
+        "Neil Armstrong",
+        "The Wright brothers"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fsc-009",
+      "q": "Who is famous for the first moonwalk?",
+      "choices": [
+        "Neil Armstrong",
+        "Buzz Aldrin",
+        "Yuri Gagarin",
+        "John Glenn"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fsc-010",
+      "q": "Who is famous for the polio vaccine?",
+      "choices": [
+        "Louis Pasteur",
+        "Jonas Salk",
+        "Alexander Fleming",
+        "Marie Curie"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fsc-011",
+      "q": "Who is famous for discovering penicillin?",
+      "choices": [
+        "Jonas Salk",
+        "Louis Pasteur",
+        "Alexander Fleming",
+        "Marie Curie"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fsc-012",
+      "q": "Who is famous for the telescope observations of Jupiter's moons?",
+      "choices": [
+        "Copernicus",
+        "Kepler",
+        "Newton",
+        "Galileo Galilei"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fsc-013",
+      "q": "Who is famous for the laws of planetary motion?",
+      "choices": [
+        "Johannes Kepler",
+        "Galileo",
+        "Copernicus",
+        "Newton"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fsc-014",
+      "q": "Who is famous for the sun-centered solar system model?",
+      "choices": [
+        "Ptolemy",
+        "Nicolaus Copernicus",
+        "Aristotle",
+        "Galileo"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fsc-015",
+      "q": "Who is famous for the first computer algorithm?",
+      "choices": [
+        "Alan Turing",
+        "Grace Hopper",
+        "Ada Lovelace",
+        "Bill Gates"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fsc-016",
+      "q": "Who is famous for breaking the Enigma code?",
+      "choices": [
+        "Ada Lovelace",
+        "Grace Hopper",
+        "Bill Gates",
+        "Alan Turing"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fsc-017",
+      "q": "Who is famous for the first female astronaut in space?",
+      "choices": [
+        "Valentina Tereshkova",
+        "Sally Ride",
+        "Mae Jemison",
+        "Amelia Earhart"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fsc-018",
+      "q": "Who is famous for the first American woman in space?",
+      "choices": [
+        "Valentina Tereshkova",
+        "Sally Ride",
+        "Mae Jemison",
+        "Amelia Earhart"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fsc-019",
+      "q": "Who is famous for studying chimpanzees in the wild?",
+      "choices": [
+        "Dian Fossey",
+        "Rachel Carson",
+        "Jane Goodall",
+        "Marie Curie"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fsc-020",
+      "q": "Who is famous for Silent Spring and environmental science?",
+      "choices": [
+        "Jane Goodall",
+        "Marie Curie",
+        "Rosalind Franklin",
+        "Rachel Carson"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fsc-021",
+      "q": "Who is famous for the first artificial satellite, Sputnik?",
+      "choices": [
+        "Soviet space program / Korolev",
+        "NASA",
+        "ESA",
+        "SpaceX"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fsc-022",
+      "q": "Who is famous for the first human in space?",
+      "choices": [
+        "Neil Armstrong",
+        "Yuri Gagarin",
+        "John Glenn",
+        "Buzz Aldrin"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fsc-023",
+      "q": "Who is famous for the periodic table organization?",
+      "choices": [
+        "Marie Curie",
+        "Isaac Newton",
+        "Dmitri Mendeleev",
+        "Albert Einstein"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fsc-024",
+      "q": "Who is famous for the first practical telephone?",
+      "choices": [
+        "Thomas Edison",
+        "Nikola Tesla",
+        "Guglielmo Marconi",
+        "Alexander Graham Bell"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fsc-025",
+      "q": "Who is famous for the first wireless radio transmissions?",
+      "choices": [
+        "Guglielmo Marconi",
+        "Alexander Graham Bell",
+        "Thomas Edison",
+        "Nikola Tesla"
+      ],
+      "correct": 0
+    }
+  ]
+}
