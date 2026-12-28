@@ -1,0 +1,281 @@
+{
+  "id": "good-luck-charlie",
+  "name": "Good Luck Charlie",
+  "questions": [
+    {
+      "id": "glc-001",
+      "q": "What is the name of the baby sister the family videos?",
+      "choices": [
+        "Charlie Duncan",
+        "Teddy Duncan",
+        "PJ Duncan",
+        "Gabe Duncan"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "glc-002",
+      "q": "Who is the older sister making video diaries for Charlie?",
+      "choices": [
+        "Charlie Duncan",
+        "Teddy Duncan",
+        "Amy Duncan",
+        "Bob Duncan"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "glc-003",
+      "q": "Who are the Duncan parents?",
+      "choices": [
+        "Amy and Pete Duncan",
+        "Liz and Bob Duncan",
+        "Amy and Bob Duncan",
+        "Amy and Bob Douglas"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "glc-004",
+      "q": "Who is the oldest brother?",
+      "choices": [
+        "Gabe Duncan",
+        "Teddy Duncan",
+        "Charlie Duncan",
+        "PJ Duncan"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "glc-005",
+      "q": "Who is the middle/younger brother?",
+      "choices": [
+        "Gabe Duncan",
+        "PJ Duncan",
+        "Bob Duncan",
+        "Spencer"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "glc-006",
+      "q": "What city does the Duncan family live in?",
+      "choices": [
+        "Chicago",
+        "Denver, Colorado",
+        "Portland",
+        "Dallas"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "glc-007",
+      "q": "What is Teddy's video diary purpose?",
+      "choices": [
+        "A school project only",
+        "A cooking show",
+        "Advice for Charlie when she is older",
+        "A spy log"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "glc-008",
+      "q": "What job do the parents have vibes?",
+      "choices": [
+        "Both teachers",
+        "Both pilots",
+        "Both bankers",
+        "Mom is a nurse, Dad is an exterminator"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "glc-009",
+      "q": "Who is Teddy's boyfriend?",
+      "choices": [
+        "Spencer",
+        "Bob",
+        "PJ",
+        "Gabe"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "glc-010",
+      "q": "Who is PJ's best friend/partner in comedy?",
+      "choices": [
+        "Bob",
+        "Gabe / friend Emmett energy",
+        "Charlie",
+        "Amy"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "glc-011",
+      "q": "What is the catchphrase in the video diary sign-off?",
+      "choices": [
+        "See ya, Charlie",
+        "Bye, baby",
+        "Good luck, Charlie",
+        "Love, Teddy"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "glc-012",
+      "q": "What is the house family chaos style?",
+      "choices": [
+        "Space station",
+        "Farm life",
+        "Castle drama",
+        "Big family sitcom chaos"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "glc-013",
+      "q": "Who is the Duncan neighbor they often clash with?",
+      "choices": [
+        "Mrs. Dabney",
+        "Mrs. Dooly",
+        "Ms. Krupp",
+        "Miss Piggy"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "glc-014",
+      "q": "What does Charlie do that is funny for the videos?",
+      "choices": [
+        "Space travel",
+        "Baby milestones and toddler chaos",
+        "Banking",
+        "Farming"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "glc-015",
+      "q": "Who is Gabe's arch-nemesis neighbor kid?",
+      "choices": [
+        "A wizard",
+        "A dragon",
+        "Mrs. Dabney / neighbor kid Nick energy",
+        "A coach"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "glc-016",
+      "q": "What is the show's heart?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Only sports",
+        "Family love and growing up"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "glc-017",
+      "q": "Who plays Teddy?",
+      "choices": [
+        "Bridgit Mendler",
+        "Dove Cameron",
+        "Debby Ryan",
+        "Zendaya"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "glc-018",
+      "q": "Who plays PJ?",
+      "choices": [
+        "Bradley Steven Perry",
+        "Jason Dolley",
+        "Leigh-Allyn Baker",
+        "Eric Allan Kramer"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "glc-019",
+      "q": "Who plays Amy?",
+      "choices": [
+        "Bridgit Mendler",
+        "Dove Cameron",
+        "Leigh-Allyn Baker",
+        "Debby Ryan"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "glc-020",
+      "q": "Who plays Bob?",
+      "choices": [
+        "Jason Dolley",
+        "Bradley Steven Perry",
+        "Bradley Cooper",
+        "Eric Allan Kramer"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "glc-021",
+      "q": "What is the youngest Duncan's role in the title?",
+      "choices": [
+        "The baby the diaries are for",
+        "The villain",
+        "The teacher",
+        "The pilot"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "glc-022",
+      "q": "What kind of episodes are most plots?",
+      "choices": [
+        "Space battles",
+        "Home, school, and sibling messes",
+        "Court cases",
+        "Hospital nights"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "glc-023",
+      "q": "What is Teddy's other dream besides videos?",
+      "choices": [
+        "Becoming a spy",
+        "Becoming a pirate",
+        "Writing and growing up well",
+        "Becoming a banker"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "glc-024",
+      "q": "What does the family learn over the series?",
+      "choices": [
+        "They should move away",
+        "They should quit jobs",
+        "They should stop talking",
+        "They show up for each other"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "glc-025",
+      "q": "What is the name of the family's last name?",
+      "choices": [
+        "Duncan",
+        "Douglas",
+        "Dabney",
+        "Dawson"
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "id": "thats-so-raven",
+  "name": "That's So Raven",
+  "questions": [
+    {
+      "id": "tsr-001",
+      "q": "Who is the teenage psychic at the center of the show?",
+      "choices": [
+        "Raven Baxter",
+        "Chelsea Daniels",
+        "Eddie Thomas",
+        "Tanya Baxter"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tsr-002",
+      "q": "What city is the show set in?",
+      "choices": [
+        "New York",
+        "San Francisco",
+        "Los Angeles",
+        "Chicago"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tsr-003",
+      "q": "What is Raven's special ability?",
+      "choices": [
+        "Invisibility",
+        "Flying",
+        "Visions of the future",
+        "Super strength"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tsr-004",
+      "q": "Who are Raven's two best friends?",
+      "choices": [
+        "Chelsea and Alana",
+        "Eddie and Devon",
+        "Chelsea and Muffy",
+        "Chelsea and Eddie"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tsr-005",
+      "q": "Who is Raven's younger brother?",
+      "choices": [
+        "Cory Baxter",
+        "Eddie",
+        "Devon",
+        "Zeke"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tsr-006",
+      "q": "What do Raven's visions usually cause?",
+      "choices": [
+        "A clean win",
+        "Wild schemes that go wrong",
+        "A boring day",
+        "A nap"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tsr-007",
+      "q": "Who is Raven's mom?",
+      "choices": [
+        "Vivian Baxter",
+        "Donna Baxter",
+        "Tanya Baxter",
+        "Tanya Gray"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tsr-008",
+      "q": "Who is Raven's dad?",
+      "choices": [
+        "Vince Baxter",
+        "Victor Gray",
+        "Vincent Baxter",
+        "Victor Baxter"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tsr-009",
+      "q": "What do Raven's parents run?",
+      "choices": [
+        "A restaurant / Chill Grill",
+        "A school",
+        "A spaceship",
+        "A bank"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tsr-010",
+      "q": "Who is Raven's fashion dream job?",
+      "choices": [
+        "Chef",
+        "Fashion designer",
+        "Lawyer",
+        "Pilot"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tsr-011",
+      "q": "Who is the mean girl rival at school?",
+      "choices": [
+        "Muffy",
+        "Bianca",
+        "Alana",
+        "Chelsea"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tsr-012",
+      "q": "Who is Raven's on-and-off crush?",
+      "choices": [
+        "Eddie",
+        "Zeke",
+        "Cory",
+        "Devon Carter"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tsr-013",
+      "q": "Who is Eddie's other main trait?",
+      "choices": [
+        "He is a rapper/hip-hop kid",
+        "A chef",
+        "A pilot",
+        "A banker"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tsr-014",
+      "q": "Who is Chelsea's sweet quirky personality?",
+      "choices": [
+        "Mean",
+        "Loyal and a little ditzy",
+        "Silent",
+        "Angry"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tsr-015",
+      "q": "What is the name of Raven's little brother's money-making schemes?",
+      "choices": [
+        "Raven's designs",
+        "Eddie's rhymes",
+        "Cory's schemes",
+        "Chelsea's crafts"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tsr-016",
+      "q": "Who plays Raven?",
+      "choices": [
+        "Zendaya",
+        "Keke Palmer",
+        "Tia Mowry",
+        "Raven-Symoné"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tsr-017",
+      "q": "What network originally aired That's So Raven?",
+      "choices": [
+        "Disney Channel",
+        "Nickelodeon",
+        "Cartoon Network",
+        "PBS"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tsr-018",
+      "q": "What kind of show style is it?",
+      "choices": [
+        "Space opera",
+        "Disney Channel sitcom with psychic twists",
+        "Hospital drama",
+        "Nature doc"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tsr-019",
+      "q": "What does Raven use fashion for?",
+      "choices": [
+        "Spy work",
+        "Cooking",
+        "Self-expression and confidence",
+        "Farming"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tsr-020",
+      "q": "What happens after a vision?",
+      "choices": [
+        "She falls asleep",
+        "She wins automatically",
+        "She leaves town",
+        "She tries to fix the future and messes up"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tsr-021",
+      "q": "Who is the principal/teacher energy at school?",
+      "choices": [
+        "Mr. Lawler / school staff",
+        "A pirate",
+        "A wizard",
+        "A pilot"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tsr-022",
+      "q": "What is the family restaurant's name?",
+      "choices": [
+        "The Raven",
+        "The Chill Grill",
+        "The Baxter Bistro",
+        "The Vision Cafe"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tsr-023",
+      "q": "What is the show's message about the future?",
+      "choices": [
+        "The future is locked",
+        "Only money matters",
+        "You still choose your own path",
+        "Only fame matters"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tsr-024",
+      "q": "What is Raven's style brand energy?",
+      "choices": [
+        "Uniforms",
+        "Pajamas only",
+        "Armor",
+        "Bold outfits and trends"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tsr-025",
+      "q": "What spinoff/revival did Raven later star in?",
+      "choices": [
+        "Raven's Home",
+        "Raven's Castle",
+        "That's So Home",
+        "Raven's School"
+      ],
+      "correct": 0
+    }
+  ]
+}
