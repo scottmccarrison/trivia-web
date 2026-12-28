@@ -1,0 +1,281 @@
+{
+  "id": "walle",
+  "name": "WALL-E",
+  "questions": [
+    {
+      "id": "wle-001",
+      "q": "What is the name of the trash-compacting robot on Earth?",
+      "choices": [
+        "WALL-E",
+        "EVE",
+        "M-O",
+        "AUTO"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wle-002",
+      "q": "What is the name of the sleek probe robot WALL-E falls for?",
+      "choices": [
+        "AVA",
+        "EVE",
+        "EVA",
+        "ELLA"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wle-003",
+      "q": "What is WALL-E's job on Earth?",
+      "choices": [
+        "Cooking",
+        "Flying",
+        "Cleaning up trash / compacting garbage",
+        "Farming"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wle-004",
+      "q": "What plant does EVE bring back as proof of life?",
+      "choices": [
+        "A flower bouquet",
+        "A tree",
+        "A cactus",
+        "A green plant / seedling"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wle-005",
+      "q": "What is the name of the giant ship the humans live on?",
+      "choices": [
+        "Axiom",
+        "Axiom Station",
+        "BnL Express",
+        "Starliner"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wle-006",
+      "q": "What company basically runs everything in WALL-E's world?",
+      "choices": [
+        "Octan",
+        "Buy n Large (BnL)",
+        "Monsters Inc",
+        "Gusteau's"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wle-007",
+      "q": "What does WALL-E collect besides trash compacting?",
+      "choices": [
+        "Coins",
+        "Books",
+        "Interesting little objects / treasures",
+        "Animals"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wle-008",
+      "q": "What musical does WALL-E watch on an old video?",
+      "choices": [
+        "Cats",
+        "Hamilton",
+        "The Sound of Music",
+        "Hello, Dolly!"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wle-009",
+      "q": "What is the name of the tiny cleaning robot who is a germophobe?",
+      "choices": [
+        "M-O",
+        "Mo",
+        "VAC",
+        "CLEAN-E"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wle-010",
+      "q": "What is the name of the autopilot that runs the Axiom?",
+      "choices": [
+        "Otto",
+        "AUTO",
+        "Alpha",
+        "Directive"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wle-011",
+      "q": "What does EVE stand for in the film?",
+      "choices": [
+        "Extraterrestrial Vegetation Evaluator",
+        "Electronic Voice Assistant",
+        "Earth Visitor Eva",
+        "Exploration Vacuum Engine"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wle-012",
+      "q": "Where do the humans on the Axiom spend most of their time?",
+      "choices": [
+        "In gardens",
+        "In gyms",
+        "In space suits",
+        "In hover chairs"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wle-013",
+      "q": "What does WALL-E's pet-like friend on Earth turn out to be?",
+      "choices": [
+        "A cockroach",
+        "A mouse",
+        "A bird",
+        "A lizard"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wle-014",
+      "q": "What shape does WALL-E compact trash into?",
+      "choices": [
+        "Cubes",
+        "Spheres",
+        "Pyramids",
+        "Cylinders"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wle-015",
+      "q": "What does the Captain care about discovering from EVE's plant?",
+      "choices": [
+        "That robots can dance",
+        "That music is best",
+        "That Earth can be lived on again",
+        "That plants make oil"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wle-016",
+      "q": "What is WALL-E's EVE-worship behavior early on?",
+      "choices": [
+        "He ignores her",
+        "He fights her",
+        "He sells her",
+        "He follows her and tries to hold hands / love"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wle-017",
+      "q": "What kind of unit is WALL-E?",
+      "choices": [
+        "A waste-allocation load lifter (Earth class)",
+        "A probe",
+        "A waiter bot",
+        "A pilot bot"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wle-018",
+      "q": "What happens when AUTO tries to stop the plant from reaching the bridge?",
+      "choices": [
+        "The plant is eaten",
+        "The Captain and robots fight the autopilot",
+        "The ship sinks",
+        "EVE leaves forever"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wle-019",
+      "q": "What does the ending show about Earth?",
+      "choices": [
+        "Earth stays empty",
+        "Earth is destroyed",
+        "Humans return to farm and care for Earth again",
+        "They move to Mars"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wle-020",
+      "q": "What does M-O keep wiping away with tiny tracks?",
+      "choices": [
+        "Tears",
+        "Paint",
+        "Water",
+        "WALL-E's dirt / contamination"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wle-021",
+      "q": "What is the Axiom's joke-y advertising about?",
+      "choices": [
+        "Buy n Large comforts / easy living",
+        "Space war",
+        "Cooking shows",
+        "Sports"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wle-022",
+      "q": "What does EVE look like when she first arrives?",
+      "choices": [
+        "A red box",
+        "A sleek white egg-shaped probe",
+        "A green cube",
+        "A blue spider"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wle-023",
+      "q": "What sound does WALL-E mostly use to communicate?",
+      "choices": [
+        "Beeps and his name",
+        "A human voice",
+        "Music only",
+        "Written signs"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wle-024",
+      "q": "What does the movie mostly not use much of, making WALL-E special?",
+      "choices": [
+        "No color",
+        "No music",
+        "No robots",
+        "Sparse dialogue in the first act"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wle-025",
+      "q": "What is the directive AUTO is stuck following?",
+      "choices": [
+        "Never return to Earth / follow the original no-return directive",
+        "Always plant trees",
+        "Always listen to EVE",
+        "Always clean"
+      ],
+      "correct": 0
+    }
+  ]
+}

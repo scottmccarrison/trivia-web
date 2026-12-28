@@ -1,0 +1,281 @@
+{
+  "id": "the-incredibles",
+  "name": "The Incredibles",
+  "questions": [
+    {
+      "id": "inc-001",
+      "q": "What is Mr. Incredible's real name?",
+      "choices": [
+        "Bob Parr",
+        "Robert Incredible",
+        "Bob Pine",
+        "Bobby Strong"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "inc-002",
+      "q": "What is Elastigirl's real name?",
+      "choices": [
+        "Helena",
+        "Helen Parr",
+        "Helen Truax",
+        "Helen Best"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "inc-003",
+      "q": "What are the names of the Incredible kids?",
+      "choices": [
+        "Violet, Dash, and Dot",
+        "Violet, Flash, and Jack",
+        "Violet, Dash, and Jack-Jack",
+        "Violet, Dash, and Jill"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "inc-004",
+      "q": "Who is the family's ice-powered superhero friend?",
+      "choices": [
+        "Ice Man",
+        "Captain Cold",
+        "Snowball",
+        "Frozone"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "inc-005",
+      "q": "What is Frozone's real name?",
+      "choices": [
+        "Lucius Best",
+        "Lucy Best",
+        "Luke Foster",
+        "Louis Best"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "inc-006",
+      "q": "Who is the villain who was once a fan named Buddy?",
+      "choices": [
+        "Screenslaver",
+        "Syndrome",
+        "Bomb Voyage",
+        "The Underminer"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "inc-007",
+      "q": "What was Buddy's wannabe superhero name?",
+      "choices": [
+        "Sidekick",
+        "Incredikid",
+        "Incrediboy",
+        "Super Buddy"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "inc-008",
+      "q": "What is the name of the fashion designer who makes the family's suits?",
+      "choices": [
+        "Edna Styles",
+        "Eva Mode",
+        "Edith Mode",
+        "Edna Mode"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "inc-009",
+      "q": "What is Edna's famous rule about capes?",
+      "choices": [
+        "No capes!",
+        "Only red capes",
+        "Capes are required",
+        "Short capes only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "inc-010",
+      "q": "What is the robot that Syndrome uses in the finale?",
+      "choices": [
+        "The Omnibot",
+        "The Omnidroid",
+        "The Megadroid",
+        "The Deathbot"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "inc-011",
+      "q": "Where does the family fight the giant robot in the finale?",
+      "choices": [
+        "A volcano island only",
+        "A space station",
+        "A city downtown / Metroville",
+        "Under the sea"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "inc-012",
+      "q": "What is Dash's super speed power nickname in the family?",
+      "choices": [
+        "The strong one",
+        "The flyer",
+        "The inventor",
+        "The middle child who runs super fast"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "inc-013",
+      "q": "What is Violet's main power?",
+      "choices": [
+        "Invisibility and force fields",
+        "Fire breath",
+        "Super strength",
+        "Shapeshifting"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "inc-014",
+      "q": "What can baby Jack-Jack do that surprises everyone?",
+      "choices": [
+        "Nothing",
+        "Many powers including transformation / fire / etc.",
+        "Only fly",
+        "Only super strength"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "inc-015",
+      "q": "What is the island base used by Syndrome?",
+      "choices": [
+        "Monster Island",
+        "Volcano Base",
+        "Nomanisan Island",
+        "Mirage Island"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "inc-016",
+      "q": "Who is the mysterious woman who helps Mr. Incredible get back into hero work?",
+      "choices": [
+        "Edna",
+        "Helen",
+        "Violet",
+        "Mirage"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "inc-017",
+      "q": "Where does Dash get in trouble for using his super speed?",
+      "choices": [
+        "His school track meet",
+        "A pizza shop",
+        "A bank",
+        "A baseball game"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "inc-018",
+      "q": "What is the insurance company boss named who yells at Bob?",
+      "choices": [
+        "Mr. Best",
+        "Gilbert Huph",
+        "Mr. Sansweet",
+        "Mr. Kropp"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "inc-019",
+      "q": "What does Bob do for work after heroes are illegal?",
+      "choices": [
+        "Pizza delivery",
+        "Firefighter",
+        "Insurance company clerk",
+        "Banker"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "inc-020",
+      "q": "What is the babysitter-like situation with Jack-Jack in the first film?",
+      "choices": [
+        "He stays home alone",
+        "He goes to space",
+        "He becomes a dog",
+        "The family fights together at the end with his powers revealed"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "inc-021",
+      "q": "What is the Parr family's home city?",
+      "choices": [
+        "Metroville",
+        "Municiburg",
+        "Incredible City",
+        "Uptown"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "inc-022",
+      "q": "What is the name of Violet's crush at school?",
+      "choices": [
+        "Tony Rydinger",
+        "Dash Parr",
+        "Rick Dicker",
+        "Gilbert Huph"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "inc-023",
+      "q": "What is Violet's other big emotional story beat?",
+      "choices": [
+        "Moving to a new school only",
+        "Learning to cook",
+        "Learning confidence / being seen",
+        "Getting a pet"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "inc-024",
+      "q": "What famous actress voiced Elastigirl?",
+      "choices": [
+        "Nicole Kidman",
+        "Cate Blanchett",
+        "Reese Witherspoon",
+        "Holly Hunter"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "inc-025",
+      "q": "What is the Underminer line that ends the first movie?",
+      "choices": [
+        "I am always beneath you / the Underminer's arrival",
+        "A school play",
+        "A volcano",
+        "A wedding"
+      ],
+      "correct": 0
+    }
+  ]
+}
