@@ -103,14 +103,14 @@
     },
     {
       "id": "cel-010",
-      "q": "Actress Susan Sarandon caught pneumonia during the filming of which movie?",
+      "q": "Which actor voiced Woody in the \"Toy Story\" films?",
       "choices": [
-        "Thelma and Louise",
-        "The Rocky Horror Picture Show",
-        "Dead Man Walking",
-        "Enchanted"
+        "Tom Hanks",
+        "Tim Allen",
+        "Robin Williams",
+        "Billy Crystal"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "cel-011",
@@ -147,23 +147,23 @@
     },
     {
       "id": "cel-014",
-      "q": "Which actor played the title role in the 1992 horror film \"Candyman\"?",
+      "q": "Which actor plays Captain Jack Sparrow in the \"Pirates of the Caribbean\" films?",
       "choices": [
-        "Tony Todd",
-        "Robert Englund",
-        "Kane Hodder",
-        "Doug Bradley"
+        "Orlando Bloom",
+        "Johnny Depp",
+        "Geoffrey Rush",
+        "Javier Bardem"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "cel-015",
-      "q": "What Queen song plays during the final fight scene of the film \"Hardcore Henry\"?",
+      "q": "Which singer released the best-selling album \"1989\" in 2014?",
       "choices": [
-        "Brighton Rock",
-        "Another One Bites the Dust",
-        "Don't Stop Me Now",
-        "We Will Rock You"
+        "Adele",
+        "Beyoncé",
+        "Taylor Swift",
+        "Ariana Grande"
       ],
       "correct": 2
     },

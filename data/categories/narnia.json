@@ -169,14 +169,14 @@
     },
     {
       "id": "narn-016",
-      "q": "Who is the young king who takes the throne of Narnia in Prince Caspian?",
+      "q": "Which character becomes king of Narnia in the book where the Telmarines rule?",
       "choices": [
-        "Rilian",
         "Caspian",
-        "Tirian",
-        "Edmund"
+        "Edmund",
+        "Peter",
+        "Rilian"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "narn-017",

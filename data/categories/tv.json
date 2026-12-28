@@ -26,25 +26,25 @@
     },
     {
       "id": "tvs-003",
-      "q": "The HBO series \"Game of Thrones\" is based on which series of books?",
+      "q": "The TV show SpongeBob SquarePants is set in what underwater city?",
       "choices": [
-        "The Wheel of Time",
-        "Harry Potter",
-        "The Notebook",
-        "A Song of Ice and Fire"
+        "Bikini Bottom",
+        "Coral Bay",
+        "Goo Lagoon",
+        "Shell City"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "tvs-004",
-      "q": "In \"Rick And Morty\", who shot \"Mr. Poopybutthole\" in the episode \"Total Rickall\"?",
+      "q": "In Phineas and Ferb, what is the name of the boys' pet platypus?",
       "choices": [
-        "Rick",
-        "Jerry",
-        "Beth",
-        "Morty"
+        "Perry",
+        "Peter",
+        "Pete",
+        "Pat"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "tvs-005",
@@ -81,12 +81,12 @@
     },
     {
       "id": "tvs-008",
-      "q": "In 'Supernatural', what is Sam's brother's name?",
+      "q": "In Bluey, what kind of dog is Bluey?",
       "choices": [
-        "Dean",
-        "Dave",
-        "Steve",
-        "Mike"
+        "Blue Heeler",
+        "Golden Retriever",
+        "Beagle",
+        "Poodle"
       ],
       "correct": 0
     },
@@ -125,14 +125,14 @@
     },
     {
       "id": "tvs-012",
-      "q": "Who played Agent Fox Mulder in the TV sci-fi drama \"The X-Files\"?",
+      "q": "In Stranger Things, what is the name of the girl with powers?",
       "choices": [
-        "Gillian Anderson",
-        "Robert Patrick",
-        "Mitch Pileggi",
-        "David Duchovny"
+        "Eleven",
+        "Nancy",
+        "Max",
+        "Barb"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "tvs-013",
@@ -180,12 +180,12 @@
     },
     {
       "id": "tvs-017",
-      "q": "In Game of Thrones what is the name of Jon Snow's sword?",
+      "q": "In The Magic School Bus, what is the name of the teacher?",
       "choices": [
-        "Longclaw",
-        "Oathkeeper",
-        "Widow's Wail",
-        "Needle"
+        "Ms. Frizzle",
+        "Ms. Findley",
+        "Ms. Fizzle",
+        "Ms. Franklin"
       ],
       "correct": 0
     },
@@ -257,14 +257,14 @@
     },
     {
       "id": "tvs-024",
-      "q": "In \"Breaking Bad,\" which main character was planned to be killed in Season 1 but wasn't because the show creator liked the actor?",
+      "q": "In iCarly, what is the name of Carly's best friend who co-hosts the web show?",
       "choices": [
-        "Saul Goodman",
-        "Gus Fring",
-        "Hank Schrader",
-        "Jesse Pinkman"
+        "Sam",
+        "Freddie",
+        "Spencer",
+        "Gibby"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "tvs-025",
@@ -301,14 +301,14 @@
     },
     {
       "id": "tvs-028",
-      "q": "What was the callsign of Commander William Adama in Battlestar Galactica (2004)?",
+      "q": "In Scooby-Doo, what is the name of the gang's van?",
       "choices": [
-        "Starbuck",
-        "Apollo",
-        "Husker",
-        "Crashdown"
+        "The Mystery Machine",
+        "The Ghost Mobile",
+        "The Van of Doom",
+        "The Snack Wagon"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "tvs-029",
@@ -334,34 +334,34 @@
     },
     {
       "id": "tvs-031",
-      "q": "Who is the main character in the show \"Burn Notice\"?",
+      "q": "In Phineas and Ferb, what is the name of the boys' older sister?",
       "choices": [
-        "Sam Axe",
-        "Michael Westen",
-        "Fiona Glenanne",
-        "Madeline Westen"
+        "Candace",
+        "Isabella",
+        "Stacy",
+        "Vanessa"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "tvs-032",
-      "q": "Which 'Mr. Bean' episode sees him locked out of his hotel room naked?",
+      "q": "In which Mr. Bean episode is he locked out of his hotel room?",
       "choices": [
+        "Mr. Bean in Room 426",
         "Mr. Bean Goes to Town",
         "The Trouble with Mr. Bean",
-        "Mr. Bean in Room 426",
         "Back to School Mr. Bean"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "tvs-033",
-      "q": "In 'Rick and Morty', what is the name of Morty's math teacher?",
+      "q": "In The Amazing World of Gumball, what is Gumball's last name?",
       "choices": [
-        "Mr. Goldenfold",
-        "Mr. Poopybutthole",
-        "Mr. Meeseeks",
-        "Mr. Jellybean"
+        "Watterson",
+        "Darwin",
+        "Robinson",
+        "Fitzgerald"
       ],
       "correct": 0
     },
@@ -389,34 +389,34 @@
     },
     {
       "id": "tvs-036",
-      "q": "In the television show Breaking Bad, what is the street name of Walter and Jesse's notorious product?",
+      "q": "In Hannah Montana, what is Miley Stewart's big secret?",
       "choices": [
-        "Baby Blue",
-        "Blue Sky",
-        "Rock Candy",
-        "Pure Glass"
+        "She is a pop star",
+        "She is a mermaid",
+        "She is a spy",
+        "She is a princess"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "tvs-037",
-      "q": "In AMC's TV Series \"The Walking Dead\" what are \"Zombies\" referred to as?",
+      "q": "In Avatar: The Last Airbender, what is the name of Aang's flying lemur?",
       "choices": [
-        "Creepers",
-        "Walkers",
-        "Maggots",
-        "Hell Pigs"
+        "Momo",
+        "Appa",
+        "Boomi",
+        "Naga"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "tvs-038",
-      "q": "Which track by \"Massive Attack\" is used for the theme of \"House\"?",
+      "q": "In the TV show Friends, what is the name of the coffee shop where the group hangs out?",
       "choices": [
-        "Teardrop",
-        "Protection",
-        "Angel",
-        "Black Milk"
+        "Central Perk",
+        "The Daily Grind",
+        "Monk's Cafe",
+        "Luke's Diner"
       ],
       "correct": 0
     },
@@ -477,12 +477,12 @@
     },
     {
       "id": "tvs-044",
-      "q": "Which former 'Coronation Street' actress was a hostess on the British game show 'Double Your Money'?",
+      "q": "In Bluey, what are the names of Bluey's parents?",
       "choices": [
-        "Amanda Barrie",
-        "Sue Nicholls",
-        "Violet Carson",
-        "Jean Alexander"
+        "Bandit and Chilli",
+        "Bob and Sue",
+        "Max and Lucy",
+        "Dan and Kate"
       ],
       "correct": 0
     },
@@ -510,12 +510,12 @@
     },
     {
       "id": "tvs-047",
-      "q": "Which actor from The Young Ones also played Lord Flashheart in one episode of Blackadder II?",
+      "q": "In Avatar: The Last Airbender, what is the name of Zuko's uncle?",
       "choices": [
-        "Rik Mayall",
-        "Adrian Edmondson",
-        "Nigel Planer",
-        "Christopher Ryan"
+        "Iroh",
+        "Ozai",
+        "Aroh",
+        "Jeong Jeong"
       ],
       "correct": 0
     },
@@ -598,14 +598,14 @@
     },
     {
       "id": "tvs-055",
-      "q": "In Two and a Half Men, what is Alan Harper's son's name?",
+      "q": "In The Loud House, what is Lincoln Loud's best friend's name?",
       "choices": [
-        "John",
-        "Jeremy",
-        "Jake",
-        "James"
+        "Clyde",
+        "Rusty",
+        "Liam",
+        "Zach"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "tvs-056",
@@ -642,25 +642,25 @@
     },
     {
       "id": "tvs-059",
-      "q": "What is the name of the main antagonists in Battlestar Galactica?",
+      "q": "In Avatar: The Last Airbender, what are the four nations Air, Water, Earth, and ___?",
       "choices": [
-        "The Cylons",
-        "The Collective",
-        "The Federation",
-        "The Rebels"
+        "Fire",
+        "Lightning",
+        "Metal",
+        "Spirit"
       ],
       "correct": 0
     },
     {
       "id": "tvs-060",
-      "q": "In season one of the Netflix political drama \"House of Cards\", what government position does Frank Underwood hold?",
+      "q": "In The Loud House, how many sisters does Lincoln Loud have?",
       "choices": [
-        "Attorney General",
-        "President",
-        "House Majority Whip",
-        "Chief of Staff"
+        "10",
+        "5",
+        "8",
+        "12"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "tvs-061",
@@ -675,14 +675,14 @@
     },
     {
       "id": "tvs-062",
-      "q": "In the TV series \"Person of Interest\", who plays the character \"Harold Finch\"?",
+      "q": "In Gravity Falls, what are the names of the twin siblings?",
       "choices": [
-        "Jim Caviezel",
-        "Taraji P. Henson",
-        "Kevin Chapman",
-        "Michael Emerson"
+        "Dipper and Mabel",
+        "Phineas and Ferb",
+        "Wirt and Greg",
+        "Luz and Amity"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "tvs-063",
@@ -697,12 +697,12 @@
     },
     {
       "id": "tvs-064",
-      "q": "Who composed the score for the 'Battlestar Galactica' TV series that ran from 2004 to 2009?",
+      "q": "In DuckTales, who is Scrooge McDuck's richest rival?",
       "choices": [
-        "Bear McCreary",
-        "Ramin Djawadi",
-        "Jeremy Soule",
-        "Harry Gregson-Williams"
+        "Flintheart Glomgold",
+        "Magica De Spell",
+        "The Beagle Boys",
+        "Pete"
       ],
       "correct": 0
     },
@@ -719,14 +719,14 @@
     },
     {
       "id": "tvs-066",
-      "q": "Which actor portrays \"Walter White\" in the series \"Breaking Bad\"?",
+      "q": "Which actor is the voice of SpongeBob SquarePants?",
       "choices": [
-        "Andrew Lincoln",
-        "Aaron Paul",
-        "Bryan Cranston",
-        "RJ Mitte"
+        "Tom Kenny",
+        "Bill Fagerbakke",
+        "Rodger Bumpass",
+        "Clancy Brown"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "tvs-067",
@@ -741,14 +741,14 @@
     },
     {
       "id": "tvs-068",
-      "q": "Which PBS station was the first station to air \"Monty Python's Flying Circus\" (1969-1974) in the United States?",
+      "q": "In Arthur, what is the name of Arthur's best friend?",
       "choices": [
-        "KLCS (Los Angeles)",
-        "KERA (Dallas-Fort Worth)",
-        "WETA (Washington D.C.)",
-        "WNET (New York City)"
+        "Buster",
+        "Binky",
+        "George",
+        "The Brain"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "tvs-069",

@@ -48,23 +48,23 @@
     },
     {
       "id": "cmc-005",
-      "q": "Which video game did DC Comics adapt into a six-issue comic series in 2011, written by William Harms?",
+      "q": "Which superhero was bitten by a radioactive spider?",
       "choices": [
-        "Left 4 Dead: The Sacrifice",
-        "Infamous",
-        "Prototype",
-        "Kane & Lynch"
+        "Superman",
+        "Spider-Man",
+        "Batman",
+        "The Hulk"
       ],
       "correct": 1
     },
     {
       "id": "cmc-006",
-      "q": "In the Homestuck Series, what is the alternate name for the Kingdom of Lights?",
+      "q": "Which comic strip features a beagle named Snoopy?",
       "choices": [
-        "No Name",
-        "Prospit",
-        "Golden City",
-        "Yellow Moon"
+        "Garfield",
+        "Peanuts",
+        "Dilbert",
+        "Blondie"
       ],
       "correct": 1
     },
@@ -114,12 +114,12 @@
     },
     {
       "id": "cmc-011",
-      "q": "What is Homestuck character Gamzee's last name?",
+      "q": "What is the name of Archie Andrews’ best friend who loves hamburgers?",
       "choices": [
-        "Makera",
-        "Makare",
-        "Makara",
-        "Makrea"
+        "Reggie Mantle",
+        "Dilton Doiley",
+        "Jughead Jones",
+        "Moose Mason"
       ],
       "correct": 2
     },
@@ -136,12 +136,12 @@
     },
     {
       "id": "cmc-013",
-      "q": "Which character is the first American vampire in Scott Snyder's comic series 'American Vampire'?",
+      "q": "Who is Clark Kent’s childhood sweetheart in Smallville?",
       "choices": [
-        "Hattie Hargrove",
-        "Pearl Jones",
-        "Skinner Sweet",
-        "James \"Jim\" Book"
+        "Lois Lane",
+        "Diana Prince",
+        "Lana Lang",
+        "Mary Jane Watson"
       ],
       "correct": 2
     },
@@ -180,23 +180,23 @@
     },
     {
       "id": "cmc-017",
-      "q": "What's the race of Invincible's father?",
+      "q": "Who is the king of Asgard in the comics?",
       "choices": [
-        "Kryptonian",
-        "Viltrumite",
-        "Kree",
-        "Irken"
+        "Thor",
+        "Odin",
+        "Loki",
+        "Balder"
       ],
       "correct": 1
     },
     {
       "id": "cmc-018",
-      "q": "Which pulp hero made appearances in Hellboy and BPRD comics before getting his own spin-off?",
+      "q": "Which DC superhero wears a red cape and an “S” on his chest?",
       "choices": [
-        "Lobster Johnson",
-        "Roger the Homunculus",
-        "The Spider",
-        "The Wendigo"
+        "Superman",
+        "Batman",
+        "The Flash",
+        "Green Lantern"
       ],
       "correct": 0
     },
@@ -279,56 +279,56 @@
     },
     {
       "id": "cmc-026",
-      "q": "What is the weakness of the American vampires in Scott Snyder's 'American Vampire'?",
+      "q": "What metal is Captain America’s shield made of in the comics?",
       "choices": [
-        "Sunlight",
-        "Wood",
-        "Silver",
-        "Gold"
+        "Adamantium",
+        "Titanium",
+        "Iron",
+        "Vibranium"
       ],
       "correct": 3
     },
     {
       "id": "cmc-027",
-      "q": "In \"Homestuck\" what is Dave Strider's guardian?",
+      "q": "Which superhero is known as the “Man of Steel”?",
       "choices": [
-        "Bro",
-        "Becquerel",
-        "Doc Scratch",
-        "Halley"
+        "Superman",
+        "Batman",
+        "Iron Man",
+        "Thor"
       ],
       "correct": 0
     },
     {
       "id": "cmc-028",
-      "q": "What is the designation given to the Marvel Cinematic Universe?",
+      "q": "What is the name of Batman’s loyal butler?",
       "choices": [
-        "Earth-616",
-        "Earth-199999",
-        "Earth-10005",
-        "Earth-2008"
+        "Jeeves",
+        "Alfred",
+        "Jarvis",
+        "Nestor"
       ],
       "correct": 1
     },
     {
       "id": "cmc-029",
-      "q": "What are the names of the two \"Canon fan trolls\" in \"Homestuck\"?",
+      "q": "Which of these is a Marvel superhero team?",
       "choices": [
-        "The Wrycrown and Voksea Olkido",
-        "Mierfa Durgas and Nektan Whelan",
-        "Aikter Frekik and Xagrai Ollomu",
-        "Grekei Ceknux and Riya Camacho"
+        "Justice League",
+        "Avengers",
+        "Teen Titans",
+        "Justice Society"
       ],
       "correct": 1
     },
     {
       "id": "cmc-030",
-      "q": "What is Hellboy's true name?",
+      "q": "What color is the Hulk when he gets angry?",
       "choices": [
-        "Anung Un Rama",
-        "Right Hand of Doom",
-        "Ogdru Jahad",
-        "Azzael"
+        "Green",
+        "Blue",
+        "Red",
+        "Purple"
       ],
       "correct": 0
     },
@@ -338,7 +338,7 @@
       "choices": [
         "Jacques Piccard",
         "Will Morris",
-        "Auguste Picard",
+        "Auguste Piccard",
         "J. Cecil Maby"
       ],
       "correct": 2
@@ -378,12 +378,12 @@
     },
     {
       "id": "cmc-035",
-      "q": "Which Doom Patrol member was a later addition, first appearing in 1989?",
+      "q": "Which of these is a villain who fights Spider-Man?",
       "choices": [
-        "Elast-Girl",
-        "Robotman",
-        "Negative Man",
-        "Crazy Jane"
+        "Lex Luthor",
+        "The Joker",
+        "Magneto",
+        "Green Goblin"
       ],
       "correct": 3
     },
@@ -400,12 +400,12 @@
     },
     {
       "id": "cmc-037",
-      "q": "In the Hellboy universe, what was Abe Sapien's birth name?",
+      "q": "What is the name of the newspaper where Clark Kent works?",
       "choices": [
-        "Lord Baltimore",
-        "Sir Edward Grey",
-        "Langdon Everett Caul",
-        "Landis Pope"
+        "The Daily Bugle",
+        "The Gotham Gazette",
+        "The Daily Planet",
+        "The Metropolis Sun"
       ],
       "correct": 2
     },
@@ -422,12 +422,12 @@
     },
     {
       "id": "cmc-039",
-      "q": "When Batman trolls the online chat rooms, what alias does he use?",
+      "q": "In the comics, who is Thor’s adopted brother and the trickster god?",
       "choices": [
-        "iAmBatman",
-        "JonDoe297",
-        "BWayne13",
-        "BW1129"
+        "Heimdall",
+        "Loki",
+        "Odin",
+        "Balder"
       ],
       "correct": 1
     },
@@ -444,12 +444,12 @@
     },
     {
       "id": "cmc-041",
-      "q": "In the Hellboy universe, who founded the BPRD?",
+      "q": "What weapon does Raphael use in the Teenage Mutant Ninja Turtles?",
       "choices": [
-        "Kate Corrigan",
-        "Johann Kraus",
-        "Trevor Bruttenholm",
-        "Benjamin Daimio"
+        "Katana",
+        "Bo staff",
+        "Twin sai",
+        "Nunchucks"
       ],
       "correct": 2
     },
@@ -466,23 +466,23 @@
     },
     {
       "id": "cmc-043",
-      "q": "Which one of these superhero teams appears in the Invincible comics?",
+      "q": "Which superhero team does Iron Man belong to?",
       "choices": [
-        "Guardians of the Globe",
         "Avengers",
         "Justice League",
-        "Teenage Mutant Ninja Turtles"
+        "X-Men",
+        "Fantastic Four"
       ],
       "correct": 0
     },
     {
       "id": "cmc-044",
-      "q": "When was the '[S] Game Over' animation released on the Homestuck website?",
+      "q": "Who is Mickey Mouse’s girlfriend?",
       "choices": [
-        "October 25th, 2014",
-        "April 13th, 2009",
-        "April 8th, 2012",
-        "August 28th, 2003"
+        "Minnie Mouse",
+        "Daisy Duck",
+        "Clarabelle Cow",
+        "Clara Cluck"
       ],
       "correct": 0
     },
@@ -598,45 +598,45 @@
     },
     {
       "id": "cmc-055",
-      "q": "Who is the second person to take up the mantle of Night Owl in the Watchmen graphic novel?",
+      "q": "What is the name of the newspaper in the Spider-Man comics?",
       "choices": [
-        "Nelson Gardner",
-        "Hollis Mason",
-        "Daniel Dreiberg",
-        "Adrian Veidt"
+        "The Daily Planet",
+        "The Gotham Gazette",
+        "The Daily Bugle",
+        "The Metropolis Sun"
       ],
       "correct": 2
     },
     {
       "id": "cmc-056",
-      "q": "Who is the creator of the comic series \"The Walking Dead\"?",
+      "q": "What is the name of Batman’s secret hideout under Wayne Manor?",
       "choices": [
-        "Stan Lee",
-        "Robert Kirkman",
-        "Malcolm Wheeler-Nicholson",
-        "Robert Crumb"
+        "The Fortress of Solitude",
+        "The Batcave",
+        "The Watchtower",
+        "Stark Tower"
       ],
       "correct": 1
     },
     {
       "id": "cmc-057",
-      "q": "Which issue of the Archie 'Sonic the Hedgehog' comic featured the first appearance of the character who later became Scourge the Hedgehog?",
+      "q": "What are the classic colors of Iron Man’s armor?",
       "choices": [
-        "Sonic Universe #32",
-        "Sonic the Hedgehog #161",
-        "Sonic the Hedgehog #47",
-        "Sonic the Hedgehog #11"
+        "Blue and silver",
+        "Green and black",
+        "Yellow and white",
+        "Red and gold"
       ],
       "correct": 3
     },
     {
       "id": "cmc-058",
-      "q": "In Black Hammer, what dimension does Colonel Weird travel through?",
+      "q": "In the comics, what underwater kingdom is Aquaman’s home?",
       "choices": [
-        "Hyperspace",
-        "Para-Zone",
-        "Mirror Universe",
-        "Phantom Zone"
+        "Themyscira",
+        "Atlantis",
+        "Wakanda",
+        "Asgard"
       ],
       "correct": 1
     },
@@ -664,23 +664,23 @@
     },
     {
       "id": "cmc-061",
-      "q": "Who wrote the Batman graphic novel 'The Killing Joke'?",
+      "q": "Which superhero is the king of Atlantis?",
       "choices": [
-        "Bill Finger",
-        "Frank Miller",
-        "Alan Moore",
-        "Jerry Siegel"
+        "The Flash",
+        "Green Lantern",
+        "Aquaman",
+        "Cyborg"
       ],
       "correct": 2
     },
     {
       "id": "cmc-062",
-      "q": "In the webcomic 'Ava's Demon', which of the seven deadly sins is the demon Nevy based on?",
+      "q": "Which of these heroes is a founding member of the Avengers?",
       "choices": [
-        "Sloth",
-        "Wrath",
-        "Envy",
-        "Lust"
+        "Batman",
+        "Superman",
+        "Iron Man",
+        "Aquaman"
       ],
       "correct": 2
     },

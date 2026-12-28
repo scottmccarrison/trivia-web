@@ -213,12 +213,12 @@
     },
     {
       "id": "dgn-020",
-      "q": "Which of these Dog Man books was published first?",
+      "q": "What is the name of the first book in the Dog Man series?",
       "choices": [
         "Dog Man",
-        "Unleashed",
-        "A Tale of Two Kitties",
-        "Lord of the Fleas"
+        "Dog Man: Unleashed",
+        "Dog Man: A Tale of Two Kitties",
+        "Dog Man: Lord of the Fleas"
       ],
       "correct": 0
     },

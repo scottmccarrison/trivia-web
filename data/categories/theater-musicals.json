@@ -15,7 +15,7 @@
     },
     {
       "id": "thm-002",
-      "q": "What musical features the songs \"Memory\" and \"Jellicle Songs for Jellicle Cats\"?",
+      "q": "What Andrew Lloyd Webber musical features the song \"Memory\" and is about a tribe of felines?",
       "choices": [
         "Phantom of the Opera",
         "Cats",
@@ -48,7 +48,7 @@
     },
     {
       "id": "thm-005",
-      "q": "What musical by Lin-Manuel Miranda features Alexander Hamilton?",
+      "q": "What Lin-Manuel Miranda musical stars the Founding Father pictured on the U.S. $10 bill?",
       "choices": [
         "Avenue Q",
         "Rent",
@@ -59,7 +59,7 @@
     },
     {
       "id": "thm-006",
-      "q": "What musical is set in 1920s Chicago and features Roxie Hart?",
+      "q": "What musical features Roxie Hart and Velma Kelly as rival showgirls?",
       "choices": [
         "Guys and Dolls",
         "Kiss Me, Kate",
@@ -169,7 +169,7 @@
     },
     {
       "id": "thm-016",
-      "q": "What 1971 musical by Stephen Sondheim features the song \"Send in the Clowns\"?",
+      "q": "What 1973 musical by Stephen Sondheim features the song \"Send in the Clowns\"?",
       "choices": [
         "Company",
         "A Little Night Music",
@@ -224,7 +224,7 @@
     },
     {
       "id": "thm-021",
-      "q": "Which musical features the orphan Annie and the song \"Tomorrow\"?",
+      "q": "Which musical features a plucky orphan who sings the song \"Tomorrow\"?",
       "choices": [
         "Oliver!",
         "Matilda the Musical",
@@ -246,7 +246,7 @@
     },
     {
       "id": "thm-023",
-      "q": "What 1972 musical is set in the Kit Kat Klub in 1930s Berlin?",
+      "q": "What musical is set in the Kit Kat Klub in 1930s Berlin?",
       "choices": [
         "Company",
         "Cabaret",
@@ -275,7 +275,7 @@
         "Stephen Sondheim",
         "Richard Rodgers"
       ],
-      "correct": 2
+      "correct": 1
     }
   ]
 }

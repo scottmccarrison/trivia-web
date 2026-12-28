@@ -59,12 +59,12 @@
     },
     {
       "id": "pb-006",
-      "q": "What physical feature gives Count Rugen his name in the story?",
+      "q": "What physical feature gives Count Rugen his nickname in the story?",
       "choices": [
-        "He has a scarred face",
-        "He walks with a limp",
-        "He has six fingers on one hand",
-        "He wears an iron mask"
+        "A scarred face",
+        "A wooden leg",
+        "Six fingers on one hand",
+        "An iron mask"
       ],
       "correct": 2
     },
@@ -72,12 +72,12 @@
       "id": "pb-007",
       "q": "What name does Westley take when he is masked as a pirate?",
       "choices": [
-        "The Red Baron",
-        "The Grey Fox",
+        "The Crimson Corsair",
         "The Dread Pirate Roberts",
-        "The Blue Knight"
+        "The Scarlet Buccaneer",
+        "The Crimson Raider"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "pb-008",
@@ -139,11 +139,11 @@
       "q": "Who is Miracle Max in The Princess Bride?",
       "choices": [
         "A village priest",
-        "A stagecoach driver",
         "A healer who revives Westley",
-        "A castle guard"
+        "A castle guard captain",
+        "A stagecoach driver"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "pb-014",
@@ -182,10 +182,10 @@
       "id": "pb-017",
       "q": "What is the Fire Swamp?",
       "choices": [
-        "A barren desert with scorching sandstorms",
-        "A frozen bog patrolled by castle guards",
-        "A dense jungle full of poisonous vines",
-        "A treacherous marsh with fire spouts and giant rodents"
+        "A desert of scorching sandstorms",
+        "A frozen bog with castle guards",
+        "A jungle of poisonous vines",
+        "A marsh of fire spouts and giant rodents"
       ],
       "correct": 3
     },
@@ -290,7 +290,7 @@
     },
     {
       "id": "pb-027",
-      "q": "What is Count Rugen's torture device called?",
+      "q": "What is Count Rugen's special machine called?",
       "choices": [
         "The Rack",
         "The Machine",
@@ -323,14 +323,14 @@
     },
     {
       "id": "pb-030",
-      "q": "Who says \"Mawage\"?",
+      "q": "What is the job of the character who says \"Mawage\"?",
       "choices": [
-        "Humperdinck",
-        "Westley",
-        "Vizzini",
-        "The Impressive Clergyman"
+        "A clergyman",
+        "A prince",
+        "A pirate",
+        "A blacksmith"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "pb-031",

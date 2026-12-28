@@ -51,7 +51,7 @@
       "q": "How is Brandon Roberts described in the series?",
       "choices": [
         "The strict assistant principal",
-        "Nikki's crush, who photographs for the school paper",
+        "Nikki's crush and school photographer",
         "MacKenzie's older cousin",
         "The school's new football coach"
       ],
@@ -75,7 +75,7 @@
         "A glossy fashion magazine",
         "A science textbook",
         "A superhero comic annual",
-        "A handwritten diary full of doodles"
+        "A doodle-filled diary"
       ],
       "correct": 3
     },
@@ -94,10 +94,10 @@
       "id": "dd-009",
       "q": "Why can Nikki afford the private Westchester Country Day school?",
       "choices": [
-        "Her mother is the principal there",
-        "Her family won a lottery jackpot",
+        "Her mother is the principal",
+        "Her family won a lottery",
         "She won a national art prize",
-        "She attends on a scholarship tied to her dad's job"
+        "She has a scholarship from her dad's job"
       ],
       "correct": 3
     },
@@ -195,7 +195,7 @@
       "choices": [
         "A shy, bookish new student",
         "The kindly school librarian",
-        "The school's rich, popular queen bee",
+        "The school's rich queen bee",
         "Nikki's loyal best friend"
       ],
       "correct": 2
@@ -402,10 +402,10 @@
       "id": "dd-037",
       "q": "How does Nikki label her diary entries?",
       "choices": [
-        "With Roman numerals for each month",
-        "With countdown numbers to summer",
-        "With no dates or labels at all",
-        "With days and dates, like 'Tuesday, September 3'"
+        "With Roman numerals for months",
+        "With countdowns to summer",
+        "With no dates or labels",
+        "With days and dates"
       ],
       "correct": 3
     },

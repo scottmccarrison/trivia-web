@@ -37,12 +37,12 @@
     },
     {
       "id": "ust-004",
-      "q": "Colchester Overpass, otherwise known as \"Bunny Man Bridge\", is located where?",
+      "q": "Which U.S. state is nicknamed the \"Old Dominion State\"?",
       "choices": [
-        "Medford, Oregon",
-        "Fairfax County, Virginia",
-        "Braxton County, West Virginia",
-        "Lemon Grove, California"
+        "Maryland",
+        "Virginia",
+        "North Carolina",
+        "Pennsylvania"
       ],
       "correct": 1
     },
@@ -840,14 +840,14 @@
     },
     {
       "id": "ust-077",
-      "q": "Indianapolis is the capital of which U.S. state?",
+      "q": "Which U.S. state is nicknamed the \"Hoosier State\"?",
       "choices": [
-        "New York",
-        "Wisconsin",
-        "South Carolina",
-        "Indiana"
+        "Illinois",
+        "Ohio",
+        "Indiana",
+        "Kentucky"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "ust-078",

@@ -125,14 +125,14 @@
     },
     {
       "id": "bkl-012",
-      "q": "Who wrote the 1967 horror novel \"Rosemary's Baby\"?",
+      "q": "Who wrote the children's classic \"Charlotte's Web\"?",
       "choices": [
-        "Stephen King",
-        "Robert Bloch",
-        "Mary Shelley",
-        "Ira Levin"
+        "Beverly Cleary",
+        "E. B. White",
+        "Judy Blume",
+        "Roald Dahl"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "bkl-013",
@@ -334,14 +334,14 @@
     },
     {
       "id": "bkl-031",
-      "q": "Which poet wrote 'The Ballad of Reading Gaol' while serving a prison sentence for gross indecency?",
+      "q": "Which American author wrote the poem \"The Raven\"?",
       "choices": [
-        "Lord Byron",
-        "William Blake",
-        "Oscar Wilde",
-        "Wilfred Owen"
+        "Edgar Allan Poe",
+        "Walt Whitman",
+        "Emily Dickinson",
+        "Henry Wadsworth Longfellow"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "bkl-032",
@@ -521,12 +521,12 @@
     },
     {
       "id": "bkl-048",
-      "q": "What does the title of Adolf Hitler's autobiography 'Mein Kampf' mean in English?",
+      "q": "Who wrote \"The Lion, the Witch and the Wardrobe\"?",
       "choices": [
-        "My Hatred",
-        "My Sadness",
-        "My Struggle",
-        "My Desire"
+        "J. R. R. Tolkien",
+        "Madeleine L'Engle",
+        "C. S. Lewis",
+        "Ursula K. Le Guin"
       ],
       "correct": 2
     },
@@ -598,14 +598,14 @@
     },
     {
       "id": "bkl-055",
-      "q": "Who wrote the novel 'Fear And Loathing In Las Vegas'?",
+      "q": "Who wrote \"Charlie and the Chocolate Factory\"?",
       "choices": [
-        "F. Scott Fitzgerald",
-        "Henry Miller",
-        "Hunter S. Thompson",
-        "William S. Burroughs"
+        "Roald Dahl",
+        "Beverly Cleary",
+        "Judy Blume",
+        "Shel Silverstein"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "bkl-056",
@@ -620,12 +620,12 @@
     },
     {
       "id": "bkl-057",
-      "q": "In the novel 'The Silence of the Lambs', what gives the story its title?",
+      "q": "In \"Charlotte's Web\", what kind of animal is Wilbur?",
       "choices": [
-        "A recurring childhood memory of the protagonist",
-        "The serial killer's favourite meal",
-        "A code name used by the FBI",
-        "A line from the book's epigraph"
+        "A pig",
+        "A sheep",
+        "A horse",
+        "A cow"
       ],
       "correct": 0
     },
@@ -785,14 +785,14 @@
     },
     {
       "id": "bkl-072",
-      "q": "What is Offred's real name implied to be in Margaret Atwood's 'The Handmaid's Tale'?",
+      "q": "In \"The Wonderful Wizard of Oz\", what is the name of Dorothy's dog?",
       "choices": [
-        "August",
-        "April",
-        "May",
-        "June"
+        "Toto",
+        "Rex",
+        "Fido",
+        "Buddy"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "bkl-073",

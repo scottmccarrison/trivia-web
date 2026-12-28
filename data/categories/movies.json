@@ -15,12 +15,12 @@
     },
     {
       "id": "mov-002",
-      "q": "In the 2004 film \"Hellboy,\" what is the name of Rasputin's masked, clockwork assassin?",
+      "q": "Who voiced Buzz Lightyear in the original Toy Story films?",
       "choices": [
-        "Karl Ruprecht Kroenen",
-        "Grigori Efimovich Rasputin",
-        "Ilsa Haupstein",
-        "Johann Kraus"
+        "Tim Allen",
+        "Tom Hanks",
+        "Billy Crystal",
+        "Owen Wilson"
       ],
       "correct": 0
     },
@@ -59,12 +59,12 @@
     },
     {
       "id": "mov-006",
-      "q": "In the film \"John Wick,\" what drives the retired hitman back into action?",
+      "q": "What is the name of the friendly snowman in Disney's Frozen?",
       "choices": [
-        "His puppy is killed and his car is stolen",
-        "His house is burned down by a rival",
-        "He is framed for a murder",
-        "He is blackmailed by an old boss"
+        "Olaf",
+        "Sven",
+        "Kristoff",
+        "Hans"
       ],
       "correct": 0
     },
@@ -81,14 +81,14 @@
     },
     {
       "id": "mov-008",
-      "q": "Which city does the monster attack in the film \"Cloverfield\"?",
+      "q": "In Finding Nemo, what kind of fish is Nemo?",
       "choices": [
-        "Las Vegas, Nevada",
-        "Chicago, Illinois",
-        "Orlando, Florida",
-        "New York, New York"
+        "Clownfish",
+        "Goldfish",
+        "Angelfish",
+        "Blue tang"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "mov-009",
@@ -103,14 +103,14 @@
     },
     {
       "id": "mov-010",
-      "q": "When was the movie 'Con Air' released?",
+      "q": "When was the Disney animated film The Lion King released?",
       "choices": [
-        "1985",
-        "1999",
-        "1997",
-        "1990"
+        "1994",
+        "1988",
+        "2000",
+        "1985"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "mov-011",
@@ -202,25 +202,25 @@
     },
     {
       "id": "mov-019",
-      "q": "Which film franchise features the character Ellen Ripley?",
+      "q": "In Toy Story, what is the name of Andy's toy-breaking neighbor?",
       "choices": [
-        "Predator",
-        "Alien",
-        "The Thing",
-        "Event Horizon"
+        "Sid",
+        "Al",
+        "Buster",
+        "Andy"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "mov-020",
-      "q": "In the cult film \"Army of Darkness,\" what name does Ash give to his double-barreled shotgun?",
+      "q": "In the movie Shrek, what kind of creature is the main character?",
       "choices": [
-        "Bloomstick",
-        "Blastbranch",
-        "Doomstick",
-        "Boomstick"
+        "An ogre",
+        "A troll",
+        "A giant",
+        "A goblin"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "mov-021",
@@ -279,25 +279,25 @@
     },
     {
       "id": "mov-026",
-      "q": "Who directed the 1972 crime film The Godfather?",
+      "q": "Who directed the 1993 film Jurassic Park?",
       "choices": [
-        "Francis Ford Coppola",
-        "Martin Scorsese",
-        "Stanley Kubrick",
-        "Sergio Leone"
+        "Steven Spielberg",
+        "James Cameron",
+        "Tim Burton",
+        "Ridley Scott"
       ],
       "correct": 0
     },
     {
       "id": "mov-027",
-      "q": "Across the nine feature films Quentin Tarantino directed through 2019, which of these actors appeared in exactly one?",
+      "q": "In Monsters, Inc., what city do the monsters live in?",
       "choices": [
-        "Christoph Waltz",
-        "Harvey Keitel",
-        "John Travolta",
-        "Samuel L. Jackson"
+        "Monstropolis",
+        "Monsterland",
+        "Frightville",
+        "Scare City"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "mov-028",
@@ -345,25 +345,25 @@
     },
     {
       "id": "mov-032",
-      "q": "Johnny Depp made his big-screen acting debut in which film?",
+      "q": "Which actor voices Woody in the Toy Story films?",
       "choices": [
-        "My Bloody Valentine",
-        "Halloween",
-        "Friday the 13th",
-        "A Nightmare on Elm Street"
+        "Tom Hanks",
+        "Tim Allen",
+        "Billy Crystal",
+        "Owen Wilson"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "mov-033",
-      "q": "Which actress won Best Actress for playing Clarice Starling in The Silence of the Lambs?",
+      "q": "Which actress voiced Dory in Finding Nemo?",
       "choices": [
-        "Meryl Streep",
-        "Julia Roberts",
-        "Glenn Close",
-        "Jodie Foster"
+        "Ellen DeGeneres",
+        "Reese Witherspoon",
+        "Sandra Bullock",
+        "Julia Roberts"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "mov-034",
@@ -389,14 +389,14 @@
     },
     {
       "id": "mov-036",
-      "q": "Who played Sgt. Elias in 'Platoon' (1986)?",
+      "q": "In Willy Wonka & the Chocolate Factory, which child falls into the chocolate river?",
       "choices": [
-        "Charlie Sheen",
-        "Matt Damon",
-        "Willem Dafoe",
-        "Johnny Depp"
+        "Augustus Gloop",
+        "Veruca Salt",
+        "Violet Beauregarde",
+        "Mike Teavee"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "mov-037",
@@ -422,14 +422,14 @@
     },
     {
       "id": "mov-039",
-      "q": "Which Stephen King novel was adapted into a 1976 film about a telekinetic high school prom queen?",
+      "q": "In Disney's Cinderella, what glass item does the princess lose at the ball?",
       "choices": [
-        "Misery",
-        "It",
-        "Carrie",
-        "The Shining"
+        "Glass slipper",
+        "Glass ring",
+        "Glass necklace",
+        "Glass tiara"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "mov-040",
@@ -477,12 +477,12 @@
     },
     {
       "id": "mov-044",
-      "q": "Which of these movies was not based on a novel by Stephen King?",
+      "q": "Which author wrote the book behind the film Willy Wonka & the Chocolate Factory?",
       "choices": [
-        "The Thing",
-        "Carrie",
-        "Misery",
-        "The Green Mile"
+        "Roald Dahl",
+        "Dr. Seuss",
+        "C. S. Lewis",
+        "J. K. Rowling"
       ],
       "correct": 0
     },
@@ -510,14 +510,14 @@
     },
     {
       "id": "mov-047",
-      "q": "Which of these actors does not appear in the movie \"The Usual Suspects\"?",
+      "q": "Which of these actors does NOT voice a character in the Toy Story films?",
       "choices": [
-        "Kevin Spacey",
-        "Benicio Del Toro",
-        "Gabriel Byrne",
-        "Steve Buscemi"
+        "Brad Pitt",
+        "Tom Hanks",
+        "Tim Allen",
+        "Joan Cusack"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "mov-048",
@@ -543,14 +543,14 @@
     },
     {
       "id": "mov-050",
-      "q": "In the Mad Max franchise, what type of car is the Pursuit Special driven by Max?",
+      "q": "In Back to the Future, what type of car is the time machine?",
       "choices": [
-        "Holden Monaro",
-        "Chrysler Valiant Charger",
-        "Pontiac Firebird",
-        "Ford Falcon"
+        "DeLorean",
+        "Ford Mustang",
+        "Chevrolet Corvette",
+        "Volkswagen Beetle"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "mov-051",
@@ -598,12 +598,12 @@
     },
     {
       "id": "mov-055",
-      "q": "According to \"Star Wars\" lore, which planet does Obi-Wan Kenobi come from?",
+      "q": "In Star Wars, what is the name of Luke Skywalker's home planet?",
       "choices": [
-        "Stewjon",
-        "Alderaan",
         "Tatooine",
-        "Naboo"
+        "Alderaan",
+        "Naboo",
+        "Coruscant"
       ],
       "correct": 0
     },
@@ -653,14 +653,14 @@
     },
     {
       "id": "mov-060",
-      "q": "In the 1999 movie Fight Club, which of these is not a rule of the \"fight club\"?",
+      "q": "In Ratatouille, what is the name of the rat who dreams of becoming a chef?",
       "choices": [
-        "You do not talk about FIGHT CLUB",
-        "Only two guys to a fight",
-        "Always wear a shirt",
-        "Fights will go on as long as they have to"
+        "Remy",
+        "Emile",
+        "Gusteau",
+        "Linguini"
       ],
-      "correct": 2
+      "correct": 0
     }
   ]
 }

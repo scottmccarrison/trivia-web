@@ -37,14 +37,14 @@
     },
     {
       "id": "mus-004",
-      "q": "What is the name of the second studio album released by American rapper Post Malone in 2018?",
+      "q": "What is the name of Taylor Swift's 2014 album that includes \"Shake It Off\"?",
       "choices": [
-        "Takin' Shots",
-        "Beerbongs & Bentleys",
-        "Rockstar",
-        "Better Now"
+        "1989",
+        "Red",
+        "Fearless",
+        "Midnights"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "mus-005",
@@ -59,14 +59,14 @@
     },
     {
       "id": "mus-006",
-      "q": "In what year was BTS member Min Yoongi (Suga) born?",
+      "q": "What does the \"K\" in K-pop stand for?",
       "choices": [
-        "1992",
-        "1995",
-        "1993",
-        "1994"
+        "Korean",
+        "Kids",
+        "Keyboard",
+        "Karaoke"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "mus-007",
@@ -169,12 +169,12 @@
     },
     {
       "id": "mus-016",
-      "q": "Who had hits in the 70s with the songs \"Lonely Boy\" and \"Never Let Her Slip Away\"?",
+      "q": "Who sings \"Let It Go\" in Disney's Frozen?",
       "choices": [
-        "Elton John",
-        "Andrew Gold",
-        "Barry White",
-        "Leo Sayer"
+        "Ariana Grande",
+        "Idina Menzel",
+        "Demi Lovato",
+        "Kelly Clarkson"
       ],
       "correct": 1
     },
@@ -191,14 +191,14 @@
     },
     {
       "id": "mus-018",
-      "q": "Who sings the rap song \"Secret Wars Part 1\"?",
+      "q": "Which singer is known as the \"Queen of Pop\"?",
       "choices": [
-        "MC Frontalot",
-        "Busdriver",
-        "Masta Killa",
-        "The Last Emperor"
+        "Beyoncé",
+        "Lady Gaga",
+        "Madonna",
+        "Ariana Grande"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "mus-019",
@@ -213,12 +213,12 @@
     },
     {
       "id": "mus-020",
-      "q": "Which of these is NOT a song by Pegboard Nerds?",
+      "q": "What is the name of the brass instrument that coils into a large circle?",
       "choices": [
-        "Swamp Thing",
-        "Emoji",
-        "WiFi Tears",
-        "BAMF"
+        "Trumpet",
+        "Tuba",
+        "French horn",
+        "Trombone"
       ],
       "correct": 2
     },
@@ -235,14 +235,14 @@
     },
     {
       "id": "mus-022",
-      "q": "Which of these Johns was murdered by gunshots outside the Dakota in New York in 1980?",
+      "q": "Which Beatle later recorded the solo song \"Imagine\"?",
       "choices": [
-        "Johnny Thunders",
-        "John Denver",
+        "Paul McCartney",
         "John Lennon",
-        "John Cascella"
+        "George Harrison",
+        "Ringo Starr"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "mus-023",
@@ -257,14 +257,14 @@
     },
     {
       "id": "mus-024",
-      "q": "What is the English title of the best-known track from Macintosh Plus (Vektroid)'s vaporwave album \"Floral Shoppe\"?",
+      "q": "What is the highest common female singing voice called?",
       "choices": [
-        "Smoke Weed 420 / Everyday",
-        "Make Your Move 420 / My Mind",
-        "Lisa Frank 420 / Modern Computing",
-        "It's All In Your Head 420 / Understand"
+        "Alto",
+        "Soprano",
+        "Tenor",
+        "Bass"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "mus-025",
@@ -301,14 +301,14 @@
     },
     {
       "id": "mus-028",
-      "q": "Which rapper is featured on \"Febreze,\" a 2015 collaboration between Skrillex and Diplo?",
+      "q": "Which pop star's fans are called \"Swifties\"?",
       "choices": [
-        "Kendrick Lamar",
-        "Future",
-        "Fatman Scoop",
-        "2 Chainz"
+        "Dua Lipa",
+        "Billie Eilish",
+        "Taylor Swift",
+        "Olivia Rodrigo"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "mus-029",
@@ -389,12 +389,12 @@
     },
     {
       "id": "mus-036",
-      "q": "According to their 1970s hit, what were Brownsville Station doing \"In The Boys' Room\"?",
+      "q": "What Italian musical term means to gradually get louder?",
       "choices": [
-        "Hangin'",
-        "Lovin'",
-        "Smokin'",
-        "Peein'"
+        "Diminuendo",
+        "Staccato",
+        "Crescendo",
+        "Allegro"
       ],
       "correct": 2
     },
@@ -411,14 +411,14 @@
     },
     {
       "id": "mus-038",
-      "q": "What is the real name of Death Grips frontman MC Ride?",
+      "q": "Which British singer recorded \"Rolling in the Deep\"?",
       "choices": [
-        "Stefan Burnett",
-        "Zach Hill",
-        "Andy Morin",
-        "Stanley Burrell"
+        "Ed Sheeran",
+        "Sam Smith",
+        "Adele",
+        "Dua Lipa"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "mus-039",
@@ -499,12 +499,12 @@
     },
     {
       "id": "mus-046",
-      "q": "Which Wu-Tang Clan member originally performed under the name \"The Genius\"?",
+      "q": "Which instrument family does the flute belong to?",
       "choices": [
-        "Ghostface Killah",
-        "GZA",
-        "Ol' Dirty Bastard",
-        "Raekwon the Chef"
+        "Brass",
+        "Woodwind",
+        "String",
+        "Percussion"
       ],
       "correct": 1
     },
@@ -653,23 +653,23 @@
     },
     {
       "id": "mus-060",
-      "q": "Who was a pioneer of minimal music in the 1960s?",
+      "q": "What Italian musical term means a very fast tempo?",
       "choices": [
-        "Steve Reich",
-        "Brian Eno",
-        "John Cage",
-        "Karlheinz Stockhausen"
+        "Presto",
+        "Largo",
+        "Andante",
+        "Adagio"
       ],
       "correct": 0
     },
     {
       "id": "mus-061",
-      "q": "Which of these albums is a Wu-Tang Clan album?",
+      "q": "Which of these is a string instrument?",
       "choices": [
-        "Perfect Hair",
-        "Iron Flag",
-        "The Low End Theory",
-        "Licensed to Ill"
+        "Trumpet",
+        "Cello",
+        "Flute",
+        "Timpani"
       ],
       "correct": 1
     },
@@ -686,14 +686,14 @@
     },
     {
       "id": "mus-063",
-      "q": "Which artist recorded the 2010 song \"F**kin' Perfect\"?",
+      "q": "Who sang the 2013 hit \"Happy\"?",
       "choices": [
-        "P!nk",
-        "Kelly Clarkson",
-        "Adam Lambert",
-        "Avril Lavigne"
+        "Bruno Mars",
+        "Pharrell Williams",
+        "Justin Timberlake",
+        "Usher"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "mus-064",
@@ -719,14 +719,14 @@
     },
     {
       "id": "mus-066",
-      "q": "What year was Weezer's album \"Pinkerton\" released?",
+      "q": "Which of these is NOT a woodwind instrument?",
       "choices": [
-        "1990",
-        "1996",
-        "2001",
-        "1994"
+        "Clarinet",
+        "Oboe",
+        "Cello",
+        "Flute"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "mus-067",
@@ -741,25 +741,25 @@
     },
     {
       "id": "mus-068",
-      "q": "Which Twitch streamer is the vocalist for Red Vox?",
+      "q": "What is the name of the large keyboard instrument often found in churches?",
       "choices": [
-        "Vinesauce",
-        "The8BitDrummer",
-        "LIRIK",
-        "Sodapoppin"
+        "Piano",
+        "Organ",
+        "Harpsichord",
+        "Accordion"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "mus-069",
-      "q": "Who won the 1989 Drum Corps International championships?",
+      "q": "What is the name of the small drum worn at the side and hit with sticks?",
       "choices": [
-        "Blue Devils",
-        "The Academy",
-        "The Bluecoats",
-        "Santa Clara Vanguard"
+        "Timpani",
+        "Bongo",
+        "Snare drum",
+        "Bass drum"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "mus-070",
@@ -785,14 +785,14 @@
     },
     {
       "id": "mus-072",
-      "q": "Which of these aliases has NOT been used by electronic musician Aphex Twin?",
+      "q": "Which artist is known as the \"King of Rock and Roll\"?",
       "choices": [
-        "Burial",
-        "Caustic Window",
-        "Bradley Strider",
-        "GAK"
+        "Chuck Berry",
+        "Buddy Holly",
+        "Elvis Presley",
+        "Little Richard"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "mus-073",
