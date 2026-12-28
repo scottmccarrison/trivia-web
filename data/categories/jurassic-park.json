@@ -1,0 +1,281 @@
+{
+  "id": "jurassic-park",
+  "name": "Jurassic Park",
+  "questions": [
+    {
+      "id": "jpk-001",
+      "q": "What kind of animals are brought back in Jurassic Park?",
+      "choices": [
+        "Dinosaurs",
+        "Dragons",
+        "Unicorns",
+        "Griffins"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "jpk-002",
+      "q": "What is the name of the island theme park?",
+      "choices": [
+        "Isla Sorna",
+        "Isla Nublar",
+        "Skull Island",
+        "Isla Muerta"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "jpk-003",
+      "q": "What is the name of the scientist who studies dinosaur DNA?",
+      "choices": [
+        "Dr. Ian Malcolm",
+        "Dr. Henry Wu",
+        "Dr. Alan Grant",
+        "John Hammond"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "jpk-004",
+      "q": "Who is the chaotician with a black leather jacket?",
+      "choices": [
+        "Dr. Alan Grant",
+        "Dr. Ellie Sattler",
+        "John Hammond",
+        "Dr. Ian Malcolm"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "jpk-005",
+      "q": "Who is the paleobotanist in the first film?",
+      "choices": [
+        "Dr. Ellie Sattler",
+        "Dr. Alan Grant",
+        "Dr. Ian Malcolm",
+        "Dr. Henry Wu"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "jpk-006",
+      "q": "Who is the creator of the park?",
+      "choices": [
+        "Dennis Nedry",
+        "John Hammond",
+        "Robert Muldoon",
+        "Dr. Wu"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "jpk-007",
+      "q": "What is the name of the lawyer in the first film?",
+      "choices": [
+        "Ray Arnold",
+        "Dennis Nedry",
+        "Donald Gennaro",
+        "Robert Muldoon"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "jpk-008",
+      "q": "What is the name of the computer tech who turns off the power?",
+      "choices": [
+        "Ray Arnold",
+        "Robert Muldoon",
+        "Henry Wu",
+        "Dennis Nedry"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "jpk-009",
+      "q": "What is the name of the hunter on the island?",
+      "choices": [
+        "Robert Muldoon",
+        "Ray Arnold",
+        "Dennis Nedry",
+        "John Hammond"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "jpk-010",
+      "q": "What is the name of the famous predator dinosaur?",
+      "choices": [
+        "Velociraptor",
+        "Tyrannosaurus rex",
+        "Triceratops",
+        "Brachiosaurus"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "jpk-011",
+      "q": "What is the name of the clever pack hunters?",
+      "choices": [
+        "T. rex",
+        "Dilophosaurus",
+        "Velociraptors",
+        "Spinosaurus"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "jpk-012",
+      "q": "What is the name of the first dinosaur shown grazing?",
+      "choices": [
+        "T. rex",
+        "Velociraptor",
+        "Gallimimus",
+        "Brachiosaurus"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "jpk-013",
+      "q": "What does Dr. Malcolm say about nature?",
+      "choices": [
+        "Life finds a way",
+        "Life is unfair",
+        "Hold on to your hat",
+        "Clever girl"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "jpk-014",
+      "q": "What is the name of the island with wild dinosaurs in the sequel?",
+      "choices": [
+        "Isla Nublar",
+        "Isla Sorna",
+        "Skull Island",
+        "Isla Muerta"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "jpk-015",
+      "q": "What is the name of the company behind the park?",
+      "choices": [
+        "BioSyn",
+        "Massive Dynamic",
+        "InGen",
+        "Cyberdyne"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "jpk-016",
+      "q": "What is the name of the geneticist who clones the dinosaurs?",
+      "choices": [
+        "Dr. Alan Grant",
+        "Dr. Ian Malcolm",
+        "Dr. Ellie Sattler",
+        "Dr. Henry Wu"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "jpk-017",
+      "q": "What does Muldoon say about the raptors?",
+      "choices": [
+        "Clever girl",
+        "Run away",
+        "Hold the door",
+        "Open the gate"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "jpk-018",
+      "q": "What is the name of the gamekeeper's famous moment?",
+      "choices": [
+        "The picnic",
+        "The raptor hunt",
+        "The boat ride",
+        "The speech"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "jpk-019",
+      "q": "What is the name of the kids in the first film?",
+      "choices": [
+        "Kelly and Arby",
+        "Eric and Amanda",
+        "Lex and Tim Murphy",
+        "Zach and Gray"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "jpk-020",
+      "q": "What is the name of the lawyer who hides in the bathroom?",
+      "choices": [
+        "Ray Arnold",
+        "John Hammond",
+        "Dennis Nedry",
+        "Donald Gennaro"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "jpk-021",
+      "q": "What is the name of the computer voice system?",
+      "choices": [
+        "The automated park system",
+        "Siri",
+        "Alexa",
+        "The PA only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "jpk-022",
+      "q": "What is the name of the electric car tour?",
+      "choices": [
+        "A train",
+        "The automated tour cars",
+        "A boat",
+        "A helicopter"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "jpk-023",
+      "q": "What does the T. rex do to the tour cars?",
+      "choices": [
+        "Attacks them",
+        "Flies away",
+        "Sings",
+        "Cooks"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "jpk-024",
+      "q": "What is the name of the dinosaur cloning source?",
+      "choices": [
+        "Ice",
+        "Clay",
+        "Wood",
+        "Fossil DNA in amber"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "jpk-025",
+      "q": "What is the name of the franchise's big idea?",
+      "choices": [
+        "Genetic power and responsibility",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    }
+  ]
+}
