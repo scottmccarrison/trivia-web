@@ -1,0 +1,281 @@
+{
+  "id": "zootopia",
+  "name": "Zootopia",
+  "questions": [
+    {
+      "id": "zoo-001",
+      "q": "What kind of animal is Officer Judy Hopps?",
+      "choices": [
+        "A rabbit",
+        "A fox",
+        "A cheetah",
+        "A mouse"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "zoo-002",
+      "q": "Who is the fox who becomes Judy's partner?",
+      "choices": [
+        "Jack Savage",
+        "Nick Wilde",
+        "Finnick",
+        "Duke Weaselton"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "zoo-003",
+      "q": "What city is the movie set in?",
+      "choices": [
+        "Animatown",
+        "Wildburg",
+        "Zootopia",
+        "Zootopolis"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "zoo-004",
+      "q": "What district is frozen and covered in snow?",
+      "choices": [
+        "Sahara Square",
+        "Rainforest District",
+        "Bunnyburrow",
+        "Tundratown"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "zoo-005",
+      "q": "What is Judy's hometown called?",
+      "choices": [
+        "Bunnyburrow",
+        "Carrot Springs",
+        "Hoppsville",
+        "Foxburrow"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "zoo-006",
+      "q": "Who is the cape buffalo police chief?",
+      "choices": [
+        "Chief Muggs",
+        "Chief Bogo",
+        "Chief Horns",
+        "Chief Stampede"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "zoo-007",
+      "q": "What animal is Flash, who is slow at the DMV?",
+      "choices": [
+        "A turtle",
+        "A snail",
+        "A sloth",
+        "A manatee"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "zoo-008",
+      "q": "Who is Zootopia's pop star who preaches unity?",
+      "choices": [
+        "Antelina",
+        "Sheepelle",
+        "Brook",
+        "Gazelle"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "zoo-009",
+      "q": "Who is the sheep assistant mayor later revealed as the villain?",
+      "choices": [
+        "Dawn Bellwether",
+        "Dawn Hopps",
+        "Mayor Bleat",
+        "Officer Woolridge"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "zoo-010",
+      "q": "Who is the lion mayor of Zootopia?",
+      "choices": [
+        "Mayor Roarford",
+        "Mayor Leodore Lionheart",
+        "Mayor Leo Mane",
+        "Mayor Pride"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "zoo-011",
+      "q": "What is the name of the tiny arctic shrew crime boss?",
+      "choices": [
+        "Mr. Ice",
+        "Mr. Small",
+        "Mr. Big",
+        "Mr. Snow"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "zoo-012",
+      "q": "What does Judy grow up wanting to be?",
+      "choices": [
+        "A farmer",
+        "A singer",
+        "A chef",
+        "A police officer"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "zoo-013",
+      "q": "What is Nick's early hustle with a frozen treat?",
+      "choices": [
+        "Selling pawpsicles",
+        "Baking carrot cakes",
+        "Painting portraits",
+        "Running a hotel"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "zoo-014",
+      "q": "Who is the cheerful cheetah at the police front desk?",
+      "choices": [
+        "Officer Fang",
+        "Benjamin Clawhauser",
+        "Sergeant Paws",
+        "Chief Bogo"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "zoo-015",
+      "q": "What missing case does Judy take at the ZPD?",
+      "choices": [
+        "A missing tiger",
+        "A missing bunny",
+        "A missing otter",
+        "A missing parrot"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "zoo-016",
+      "q": "What song does Gazelle sing about trying even when it is hard?",
+      "choices": [
+        "Brave",
+        "Unstoppable",
+        "Roar",
+        "Try Everything"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "zoo-017",
+      "q": "Who is Judy's father back in Bunnyburrow?",
+      "choices": [
+        "Stu Hopps",
+        "Jack Hopps",
+        "Bogo Hopps",
+        "Nick Hopps"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "zoo-018",
+      "q": "What district is wet, green, and full of tall trees?",
+      "choices": [
+        "Sahara Square",
+        "Rainforest District",
+        "Tundratown",
+        "The Meadowlands"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "zoo-019",
+      "q": "What do Judy's parents want her to do for work?",
+      "choices": [
+        "Open a bakery",
+        "Drive a train",
+        "Grow carrots on the family farm",
+        "Run a hotel"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "zoo-020",
+      "q": "Who is Fru Fru's father?",
+      "choices": [
+        "Mayor Lionheart",
+        "Duke Weaselton",
+        "Flash",
+        "Mr. Big"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "zoo-021",
+      "q": "What happens to some predators that scares the city?",
+      "choices": [
+        "They go savage",
+        "They change color",
+        "They move away",
+        "They lose their stripes"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "zoo-022",
+      "q": "What does Judy learn the city's slogan is about?",
+      "choices": [
+        "Size matters",
+        "Anyone can be anything",
+        "Predators lead",
+        "Stay in your district"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "zoo-023",
+      "q": "What is Nick's occupation before he becomes a police partner?",
+      "choices": [
+        "A baker",
+        "A teacher",
+        "A con artist",
+        "A bus driver"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "zoo-024",
+      "q": "What is the name of the elephant ice cream shop Nick tricks?",
+      "choices": [
+        "Pawpsicle Palace",
+        "Savanna Sweets",
+        "Tundratown Treats",
+        "Jumbeaux's Cafe"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "zoo-025",
+      "q": "What does Judy bring from Bunnyburrow that becomes a comfort item?",
+      "choices": [
+        "Her carrot pen recorder",
+        "A stuffed bunny",
+        "A carrot cake",
+        "A family photo"
+      ],
+      "correct": 0
+    }
+  ]
+}

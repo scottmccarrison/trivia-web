@@ -1,0 +1,281 @@
+{
+  "id": "inside-out",
+  "name": "Inside Out",
+  "questions": [
+    {
+      "id": "ino-001",
+      "q": "What is the name of the girl whose mind we visit?",
+      "choices": [
+        "Riley",
+        "Rose",
+        "Rachael",
+        "Ruby"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ino-002",
+      "q": "Which emotion is the bright yellow leader?",
+      "choices": [
+        "Bliss",
+        "Joy",
+        "Sunny",
+        "Happy"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ino-003",
+      "q": "Which emotion is blue and caring?",
+      "choices": [
+        "Sorrow",
+        "Gloom",
+        "Sadness",
+        "Blue"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ino-004",
+      "q": "Which emotion is red and quick to explode?",
+      "choices": [
+        "Rage",
+        "Mad",
+        "Fire",
+        "Anger"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ino-005",
+      "q": "Which emotion is green and extra picky?",
+      "choices": [
+        "Disgust",
+        "Gross",
+        "Envie",
+        "Yuck"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ino-006",
+      "q": "Which emotion is purple and worried?",
+      "choices": [
+        "Panic",
+        "Fear",
+        "Worry",
+        "Anxiety"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ino-007",
+      "q": "What are the glowing balls of memories called?",
+      "choices": [
+        "Brain bubbles",
+        "Thought pearls",
+        "Memory orbs",
+        "Memory balls"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ino-008",
+      "q": "What are the most important memories called?",
+      "choices": [
+        "Power orbs",
+        "Golden memories",
+        "Heart memories",
+        "Core memories"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ino-009",
+      "q": "What is one of Riley's personality islands?",
+      "choices": [
+        "Hockey Island",
+        "Soccer Island",
+        "Cooking Island",
+        "Dance Island"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ino-010",
+      "q": "Who is Riley's imaginary friend?",
+      "choices": [
+        "Bongo",
+        "Bing Bong",
+        "Boomer",
+        "Pinkie"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ino-011",
+      "q": "What city does Riley's family move to?",
+      "choices": [
+        "Chicago",
+        "Los Angeles",
+        "San Francisco",
+        "Minneapolis"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ino-012",
+      "q": "Where does Riley move from?",
+      "choices": [
+        "Wisconsin",
+        "Iowa",
+        "Oregon",
+        "Minnesota"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ino-013",
+      "q": "What do Joy and the others use to run Headquarters?",
+      "choices": [
+        "The console",
+        "The Memory Train",
+        "The Dream Machine",
+        "The Control Pad"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ino-014",
+      "q": "What sport does Riley play?",
+      "choices": [
+        "Basketball",
+        "Ice hockey",
+        "Soccer",
+        "Swimming"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ino-015",
+      "q": "What island is built from Riley's goofy family fun?",
+      "choices": [
+        "Silly Island",
+        "Joke Island",
+        "Goofball Island",
+        "Funhouse Island"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ino-016",
+      "q": "What happens when a core memory is knocked out?",
+      "choices": [
+        "Riley falls asleep",
+        "Dreams stop forever",
+        "The house moves",
+        "A personality island can go dark"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ino-017",
+      "q": "Who is Riley's dad in the film?",
+      "choices": [
+        "Mr. Andersen",
+        "Coach Dave",
+        "Uncle Pete",
+        "Grandpa Roy"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ino-018",
+      "q": "What happens when Anger takes the console at dinner?",
+      "choices": [
+        "Riley laughs",
+        "Riley snaps at her parents",
+        "Riley leaves home",
+        "Riley falls asleep"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ino-019",
+      "q": "What do Mind Workers do in Long-Term Memory?",
+      "choices": [
+        "Coach hockey",
+        "Cook food",
+        "Organize memories and mental rooms",
+        "Drive trains"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ino-020",
+      "q": "How does Sadness help at the end?",
+      "choices": [
+        "She leaves Headquarters",
+        "She hides orbs",
+        "She breaks the console",
+        "She helps Riley share her feelings and cry"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ino-021",
+      "q": "What kind of design look is Joy?",
+      "choices": [
+        "A glowing yellow person",
+        "A purple cloud",
+        "A red flame",
+        "A green blob"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ino-022",
+      "q": "What do Joy and Sadness accidentally lose together?",
+      "choices": [
+        "The family car",
+        "Core memories / important core memories",
+        "Riley's hockey stick",
+        "The house key"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ino-023",
+      "q": "What is Riley's last name?",
+      "choices": [
+        "Anderson",
+        "Anders",
+        "Andersen",
+        "Andrews"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ino-024",
+      "q": "What does Riley want to feel again after the move?",
+      "choices": [
+        "A new dog",
+        "A bigger room",
+        "To skip school",
+        "Her old happy life in Minnesota"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ino-025",
+      "q": "What is the Train of Thought used for in Riley's mind?",
+      "choices": [
+        "Traveling around in her mind",
+        "Going to hockey",
+        "Cooking",
+        "Driving to school"
+      ],
+      "correct": 0
+    }
+  ]
+}
