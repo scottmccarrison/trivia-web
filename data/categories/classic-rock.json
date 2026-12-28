@@ -1,0 +1,281 @@
+{
+  "id": "classic-rock",
+  "name": "Classic Rock",
+  "questions": [
+    {
+      "id": "crk-001",
+      "q": "Which band performed 'Bohemian Rhapsody'?",
+      "choices": [
+        "Queen",
+        "The Beatles",
+        "Led Zeppelin",
+        "The Rolling Stones"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "crk-002",
+      "q": "Who is the lead singer of Queen?",
+      "choices": [
+        "Robert Plant",
+        "Freddie Mercury",
+        "Mick Jagger",
+        "Roger Waters"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "crk-003",
+      "q": "Which band released 'Hotel California'?",
+      "choices": [
+        "Fleetwood Mac",
+        "The Who",
+        "Eagles",
+        "Aerosmith"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "crk-004",
+      "q": "Which band released 'Stairway to Heaven'?",
+      "choices": [
+        "Pink Floyd",
+        "Queen",
+        "Deep Purple",
+        "Led Zeppelin"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "crk-005",
+      "q": "Which band released 'Smells Like Teen Spirit'?",
+      "choices": [
+        "Nirvana",
+        "Pearl Jam",
+        "Soundgarden",
+        "Foo Fighters"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "crk-006",
+      "q": "Who is known as the 'King of Rock and Roll'?",
+      "choices": [
+        "Chuck Berry",
+        "Elvis Presley",
+        "Little Richard",
+        "Buddy Holly"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "crk-007",
+      "q": "Which band released 'Hey Jude'?",
+      "choices": [
+        "The Beach Boys",
+        "The Kinks",
+        "The Beatles",
+        "The Doors"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "crk-008",
+      "q": "Which band released 'Hotel California' and 'Take It Easy'?",
+      "choices": [
+        "Creedence Clearwater Revival",
+        "The Allman Brothers",
+        "Lynyrd Skynyrd",
+        "Eagles"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "crk-009",
+      "q": "Which band released 'Sweet Child O' Mine'?",
+      "choices": [
+        "Guns N' Roses",
+        "AC/DC",
+        "Metallica",
+        "Van Halen"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "crk-010",
+      "q": "Which band released 'Back in Black'?",
+      "choices": [
+        "Judas Priest",
+        "AC/DC",
+        "Iron Maiden",
+        "Black Sabbath"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "crk-011",
+      "q": "Which band released 'Wish You Were Here'?",
+      "choices": [
+        "Yes",
+        "Genesis",
+        "Pink Floyd",
+        "Rush"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "crk-012",
+      "q": "Which band released 'Livin' on a Prayer'?",
+      "choices": [
+        "Def Leppard",
+        "Journey",
+        "Poison",
+        "Bon Jovi"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "crk-013",
+      "q": "Which band released 'Sweet Home Alabama'?",
+      "choices": [
+        "Lynyrd Skynyrd",
+        "The Allman Brothers",
+        "ZZ Top",
+        "Creedence Clearwater Revival"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "crk-014",
+      "q": "Which band released 'Born to Run' (Bruce Springsteen)?",
+      "choices": [
+        "The E Street Boys",
+        "Bruce Springsteen & E Street Band",
+        "Springsteen Band",
+        "Asbury Park Band"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "crk-015",
+      "q": "Which band released 'Paint It Black'?",
+      "choices": [
+        "The Who",
+        "The Kinks",
+        "The Rolling Stones",
+        "The Doors"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "crk-016",
+      "q": "Which band released 'Won't Get Fooled Again'?",
+      "choices": [
+        "The Rolling Stones",
+        "The Clash",
+        "The Animals",
+        "The Who"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "crk-017",
+      "q": "Which band released 'Riders on the Storm'?",
+      "choices": [
+        "The Doors",
+        "The Byrds",
+        "Buffalo Springfield",
+        "Creedence Clearwater Revival"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "crk-018",
+      "q": "Which band released 'Free Bird'?",
+      "choices": [
+        "The Allman Brothers",
+        "Lynyrd Skynyrd",
+        "Marshall Tucker Band",
+        "Outlaws"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "crk-019",
+      "q": "Which band released 'More Than a Feeling'?",
+      "choices": [
+        "Kansas",
+        "Styx",
+        "Boston",
+        "Journey"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "crk-020",
+      "q": "Which band released 'Don't Stop Believin''?",
+      "choices": [
+        "Boston",
+        "Foreigner",
+        "REO Speedwagon",
+        "Journey"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "crk-021",
+      "q": "Which band released 'Dream On'?",
+      "choices": [
+        "Aerosmith",
+        "KISS",
+        "Cheap Trick",
+        "Heart"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "crk-022",
+      "q": "Which band released 'Black Dog'?",
+      "choices": [
+        "Deep Purple",
+        "Led Zeppelin",
+        "Uriah Heep",
+        "Rainbow"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "crk-023",
+      "q": "Which band released 'Comfortably Numb'?",
+      "choices": [
+        "Yes",
+        "King Crimson",
+        "Pink Floyd",
+        "Emerson, Lake & Palmer"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "crk-024",
+      "q": "Which band released the synth hit 'Jump'?",
+      "choices": [
+        "Journey",
+        "Foreigner",
+        "Heart",
+        "Van Halen"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "crk-025",
+      "q": "Which band released 'Jump'?",
+      "choices": [
+        "Van Halen",
+        "Van Halen is correct",
+        "Journey",
+        "Foreigner"
+      ],
+      "correct": 0
+    }
+  ]
+}

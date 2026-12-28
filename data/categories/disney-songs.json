@@ -1,0 +1,281 @@
+{
+  "id": "disney-songs",
+  "name": "Disney Songs",
+  "questions": [
+    {
+      "id": "dsg-001",
+      "q": "What song does Elsa sing when she leaves Arendelle?",
+      "choices": [
+        "Let It Go",
+        "Into the Unknown",
+        "Show Yourself",
+        "For the First Time in Forever"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dsg-002",
+      "q": "What song does Moana sing about the call of the ocean?",
+      "choices": [
+        "You're Welcome",
+        "How Far I'll Go",
+        "Shiny",
+        "We Know the Way"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dsg-003",
+      "q": "What song does Ariel sing about life above the sea?",
+      "choices": [
+        "Under the Sea",
+        "Kiss the Girl",
+        "Part of Your World",
+        "Les Poissons"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dsg-004",
+      "q": "What song do the objects sing to Belle in the castle?",
+      "choices": [
+        "Something There",
+        "Beauty and the Beast",
+        "Gaston",
+        "Be Our Guest"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dsg-005",
+      "q": "What song does Simba sing about growing up?",
+      "choices": [
+        "Hakuna Matata",
+        "Circle of Life",
+        "Can You Feel the Love Tonight",
+        "I Just Can't Wait to Be King"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dsg-006",
+      "q": "What song does Aladdin sing about showing Jasmine the world?",
+      "choices": [
+        "Friend Like Me",
+        "A Whole New World",
+        "Prince Ali",
+        "One Jump Ahead"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dsg-007",
+      "q": "What song does Rapunzel sing about waiting to see the lanterns?",
+      "choices": [
+        "I See the Light",
+        "Mother Knows Best",
+        "When Will My Life Begin?",
+        "Healing Incantation"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dsg-008",
+      "q": "What song do Rapunzel and Flynn sing on the lake?",
+      "choices": [
+        "When Will My Life Begin?",
+        "Mother Knows Best",
+        "I Have a Dream",
+        "I See the Light"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dsg-009",
+      "q": "Which song do Baloo and Mowgli sing about the easy life?",
+      "choices": [
+        "The Bare Necessities",
+        "I Wan'na Be Like You",
+        "Trust in Me",
+        "My Own Home"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dsg-010",
+      "q": "What song does Baloo sing about being like him?",
+      "choices": [
+        "The Bare Necessities",
+        "I Wan'na Be Like You",
+        "Trust in Me",
+        "That's What Friends Are For"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dsg-011",
+      "q": "What song does Pinocchio sing when he wants to be real?",
+      "choices": [
+        "Give a Little Whistle",
+        "I've Got No Strings",
+        "When You Wish Upon a Star",
+        "Hi-Diddle-Dee-Dee"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dsg-012",
+      "q": "What song does Cinderella sing about her dreams?",
+      "choices": [
+        "Bibbidi-Bobbidi-Boo",
+        "So This Is Love",
+        "The Work Song",
+        "A Dream Is a Wish Your Heart Makes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dsg-013",
+      "q": "What song does Tiana sing about working hard and dreams?",
+      "choices": [
+        "Almost There",
+        "Down in New Orleans",
+        "Friends on the Other Side",
+        "Dig a Little Deeper"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dsg-014",
+      "q": "What song does Tarzan sing about two worlds meeting?",
+      "choices": [
+        "Son of Man",
+        "You'll Be in My Heart",
+        "Trashin' the Camp",
+        "Strangers Like Me"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dsg-015",
+      "q": "What song does Hercules sing about going the distance?",
+      "choices": [
+        "Zero to Hero",
+        "I Won't Say I'm in Love",
+        "Go the Distance",
+        "A Star Is Born"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dsg-016",
+      "q": "What song does Mulan sing while looking at her reflection?",
+      "choices": [
+        "Reflection",
+        "I'll Make a Man Out of You",
+        "Honor to Us All",
+        "A Girl Worth Fighting For"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dsg-017",
+      "q": "What is Mulan's training camp song?",
+      "choices": [
+        "I'll Make a Man Out of You",
+        "Reflection",
+        "Honor to Us All",
+        "A Girl Worth Fighting For"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dsg-018",
+      "q": "What song does Olaf sing about summer?",
+      "choices": [
+        "Let It Go",
+        "In Summer",
+        "Do You Want to Build a Snowman?",
+        "For the First Time in Forever"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "dsg-019",
+      "q": "What song does Anna sing about building a snowman?",
+      "choices": [
+        "Let It Go",
+        "Love Is an Open Door",
+        "Do You Want to Build a Snowman?",
+        "For the First Time in Forever"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "dsg-020",
+      "q": "What song does Maui sing about his deeds?",
+      "choices": [
+        "Shiny",
+        "How Far I'll Go",
+        "We Know the Way",
+        "You're Welcome"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "dsg-021",
+      "q": "Which song do the sea creatures sing to keep Ariel under the waves?",
+      "choices": [
+        "Under the Sea",
+        "Part of Your World",
+        "Kiss the Girl",
+        "Les Poissons"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dsg-022",
+      "q": "Which song is Gaston's big boastful number?",
+      "choices": [
+        "Gaston",
+        "Be Our Guest",
+        "Beauty and the Beast",
+        "Something There"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dsg-023",
+      "q": "What song does Pocahontas sing about nature and respect?",
+      "choices": [
+        "Colors of the Wind",
+        "Just Around the Riverbend",
+        "Listen With Your Heart",
+        "Mine, Mine, Mine"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dsg-024",
+      "q": "Which Coco song is the family's special song?",
+      "choices": [
+        "Remember Me",
+        "Un Poco Loco",
+        "La Llorona",
+        "Proud Corazón"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dsg-025",
+      "q": "What song does Miguel sing in Coco that becomes the family song?",
+      "choices": [
+        "Remember Me",
+        "Un Poco Loco",
+        "La Llorona",
+        "The World Es Mi Familia"
+      ],
+      "correct": 0
+    }
+  ]
+}

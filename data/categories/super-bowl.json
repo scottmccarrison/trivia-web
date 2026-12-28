@@ -1,0 +1,281 @@
+{
+  "id": "super-bowl",
+  "name": "Super Bowl History",
+  "questions": [
+    {
+      "id": "sbh-001",
+      "q": "What league's championship game is the Super Bowl?",
+      "choices": [
+        "NFL",
+        "NBA",
+        "MLB",
+        "NHL"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "sbh-002",
+      "q": "What two conferences play in the Super Bowl?",
+      "choices": [
+        "AL and NL",
+        "AFC and NFC",
+        "East and West",
+        "North and South"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "sbh-003",
+      "q": "What is the trophy called?",
+      "choices": [
+        "The Lombardi Cup",
+        "The Super Bowl Trophy",
+        "The Vince Lombardi Trophy",
+        "The NFL Shield"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "sbh-004",
+      "q": "What city hosted the first Super Bowl?",
+      "choices": [
+        "Miami",
+        "New Orleans",
+        "Chicago",
+        "Los Angeles"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "sbh-005",
+      "q": "What two teams played in the first Super Bowl?",
+      "choices": [
+        "Green Bay Packers and Kansas City Chiefs",
+        "Packers and Cowboys",
+        "Chiefs and Raiders",
+        "Jets and Colts"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "sbh-006",
+      "q": "Who won the first Super Bowl?",
+      "choices": [
+        "Kansas City Chiefs",
+        "Green Bay Packers",
+        "New York Jets",
+        "Indianapolis Colts"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "sbh-007",
+      "q": "What is a touchdown worth?",
+      "choices": [
+        "3 points",
+        "7 points",
+        "6 points",
+        "2 points"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "sbh-008",
+      "q": "What is a field goal worth?",
+      "choices": [
+        "1 point",
+        "2 points",
+        "7 points",
+        "3 points"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "sbh-009",
+      "q": "What is the extra point after a touchdown called?",
+      "choices": [
+        "Point after touchdown / PAT",
+        "Safety kick",
+        "Field goal",
+        "Fair catch"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "sbh-010",
+      "q": "What is a safety worth?",
+      "choices": [
+        "1 point",
+        "2 points",
+        "3 points",
+        "6 points"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "sbh-011",
+      "q": "What is the big halftime show known for?",
+      "choices": [
+        "A comedy roast",
+        "A cooking demo",
+        "A major musical performance",
+        "A magic show"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "sbh-012",
+      "q": "What is the name of the conference championship games before the Super Bowl?",
+      "choices": [
+        "Semi Bowl",
+        "Pro Bowl",
+        "Combine",
+        "AFC and NFC Championship games"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "sbh-013",
+      "q": "What is a sack in football?",
+      "choices": [
+        "Tackling the quarterback behind the line",
+        "A lunch bag",
+        "A fumble",
+        "A kickoff"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "sbh-014",
+      "q": "What is a fumble?",
+      "choices": [
+        "A flag",
+        "A dropped live ball",
+        "A coin flip",
+        "A timeout"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "sbh-015",
+      "q": "What is an interception?",
+      "choices": [
+        "A kickoff return",
+        "A punt block",
+        "A pass caught by the defense",
+        "A field goal miss"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "sbh-016",
+      "q": "What is the coin toss used for?",
+      "choices": [
+        "Choosing jersey color",
+        "Choosing music",
+        "Choosing snacks",
+        "Choosing kick or receive / side"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "sbh-017",
+      "q": "What is the length of an NFL game?",
+      "choices": [
+        "Four quarters",
+        "Two halves",
+        "Three periods",
+        "Five innings"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "sbh-018",
+      "q": "What is a timeout used for?",
+      "choices": [
+        "A concert",
+        "Stopping the game clock",
+        "A snack",
+        "A photo"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "sbh-019",
+      "q": "What is a two-point conversion?",
+      "choices": [
+        "Kicking two field goals",
+        "Two safeties",
+        "Going for 2 after a touchdown",
+        "Two coin flips"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "sbh-020",
+      "q": "What is the regular season length for each NFL team?",
+      "choices": [
+        "16 games",
+        "18 games",
+        "20 games",
+        "17 games"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "sbh-021",
+      "q": "What is the playoff tournament called after the season?",
+      "choices": [
+        "NFL Playoffs",
+        "Spring League",
+        "Bowl Season",
+        "Combine"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "sbh-022",
+      "q": "What is a blitz?",
+      "choices": [
+        "A long pass",
+        "Extra rushers after the quarterback",
+        "A punt",
+        "A kneel"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "sbh-023",
+      "q": "What do players often do after scoring a Super Bowl touchdown?",
+      "choices": [
+        "Celebrate in the end zone",
+        "Sit quietly",
+        "Leave the field",
+        "Take a nap"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "sbh-024",
+      "q": "What is the Super Bowl's typical month?",
+      "choices": [
+        "January",
+        "March",
+        "August",
+        "February"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "sbh-025",
+      "q": "What is the Pro Bowl?",
+      "choices": [
+        "An all-star game for top players",
+        "A rookie camp",
+        "A college bowl",
+        "A halftime show"
+      ],
+      "correct": 0
+    }
+  ]
+}
