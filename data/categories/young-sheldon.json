@@ -1,0 +1,281 @@
+{
+  "id": "young-sheldon",
+  "name": "Young Sheldon",
+  "questions": [
+    {
+      "id": "ysh-001",
+      "q": "What city is Young Sheldon set in?",
+      "choices": [
+        "Medford, Texas",
+        "Dallas",
+        "Houston",
+        "Austin"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ysh-002",
+      "q": "Who is the young genius at the center of the show?",
+      "choices": [
+        "Georgie Cooper",
+        "Sheldon Cooper",
+        "Missy Cooper",
+        "George Cooper"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ysh-003",
+      "q": "What subject does Sheldon love most?",
+      "choices": [
+        "PE",
+        "Art",
+        "Physics",
+        "Drama"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ysh-004",
+      "q": "Who is Sheldon's twin sister?",
+      "choices": [
+        "Georgie",
+        "Mandy",
+        "Mary",
+        "Missy"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ysh-005",
+      "q": "Who is Sheldon's older brother?",
+      "choices": [
+        "Georgie",
+        "Missy",
+        "George",
+        "Sturgis"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ysh-006",
+      "q": "Who is Sheldon's mom?",
+      "choices": [
+        "Connie Tucker",
+        "Mary Cooper",
+        "Mandy McAllister",
+        "Peggy Sparks"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ysh-007",
+      "q": "Who is Sheldon's dad?",
+      "choices": [
+        "George Sr. only",
+        "John Sturgis",
+        "George Cooper",
+        "Herb Gable"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ysh-008",
+      "q": "What is the name of Sheldon's grandmother?",
+      "choices": [
+        "Nana",
+        "Granny",
+        "Grammy",
+        "Connie / Meemaw"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ysh-009",
+      "q": "What does Meemaw often do?",
+      "choices": [
+        "She is sassy and gives tough love",
+        "She is silent",
+        "She is a banker",
+        "She is a pilot"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ysh-010",
+      "q": "What is the school subject Sheldon is years ahead in?",
+      "choices": [
+        "Football",
+        "Math and science",
+        "Cooking",
+        "Singing"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ysh-011",
+      "q": "Who is Sheldon's college professor friend?",
+      "choices": [
+        "Dr. John Sturgis",
+        "Dr. Cooper",
+        "Dr. Hofstadter",
+        "Dr. Koothrappali"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ysh-012",
+      "q": "What is the name of Sheldon's love of trains about?",
+      "choices": [
+        "He loves cars",
+        "He loves boats",
+        "He loves planes",
+        "He loves trains"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ysh-013",
+      "q": "What is the show's relationship to The Big Bang Theory?",
+      "choices": [
+        "It is a prequel about young Sheldon",
+        "A sequel",
+        "A spinoff about Howard",
+        "A cooking show"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ysh-014",
+      "q": "How does Mary Cooper feel about church?",
+      "choices": [
+        "She is devout",
+        "She never goes",
+        "She is a pilot",
+        "She is a chef"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ysh-015",
+      "q": "What is Missy's personality?",
+      "choices": [
+        "Shy and silent",
+        "Angry and mean",
+        "Sassy and social",
+        "Boring and quiet"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ysh-016",
+      "q": "What does Georgie do as a teen?",
+      "choices": [
+        "He is a scientist",
+        "He is a pilot",
+        "He is a chef",
+        "He works and is street-smart"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ysh-017",
+      "q": "What high school do the Cooper kids attend?",
+      "choices": [
+        "Medford High",
+        "East Texas Tech",
+        "Caltech",
+        "MIT"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ysh-018",
+      "q": "What is Sheldon's relationship with rules?",
+      "choices": [
+        "He hates all rules",
+        "He loves rules and schedules",
+        "He never talks",
+        "He only plays sports"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ysh-019",
+      "q": "What is the name of the actress who plays young Sheldon?",
+      "choices": [
+        "Jim Parsons",
+        "Sheldon himself",
+        "Iain Armitage",
+        "Johnny Galecki"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ysh-020",
+      "q": "What is the name of the narrator voice of adult Sheldon?",
+      "choices": [
+        "Iain Armitage",
+        "Johnny Galecki",
+        "Simon Helberg",
+        "Jim Parsons"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ysh-021",
+      "q": "What is the family's money situation early on?",
+      "choices": [
+        "They are a normal middle-class family",
+        "They are billionaires",
+        "They are royal",
+        "They are astronauts"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ysh-022",
+      "q": "What is the name of Sheldon's first college class energy?",
+      "choices": [
+        "Kindergarten only",
+        "College courses while young",
+        "Cooking school",
+        "Flight school"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ysh-023",
+      "q": "What is Meemaw's relationship with George Sr.?",
+      "choices": [
+        "They never talk",
+        "They are twins",
+        "They often tease and clash",
+        "They are teachers"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ysh-024",
+      "q": "What does young Sheldon love besides science?",
+      "choices": [
+        "Trains",
+        "Cars",
+        "Boats",
+        "Planes"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ysh-025",
+      "q": "What is the show's tone?",
+      "choices": [
+        "Family comedy with heart",
+        "Horror",
+        "War",
+        "Silent film"
+      ],
+      "correct": 0
+    }
+  ]
+}

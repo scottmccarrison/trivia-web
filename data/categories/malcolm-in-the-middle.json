@@ -1,0 +1,281 @@
+{
+  "id": "malcolm-in-the-middle",
+  "name": "Malcolm in the Middle",
+  "questions": [
+    {
+      "id": "mim-001",
+      "q": "Who is the boy genius at the center of the show?",
+      "choices": [
+        "Malcolm",
+        "Reese",
+        "Dewey",
+        "Francis"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mim-002",
+      "q": "Who is Malcolm's older brother who is a troublemaker?",
+      "choices": [
+        "Reese",
+        "Francis",
+        "Dewey",
+        "Hal"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mim-003",
+      "q": "Who is Malcolm's brother known for being silly and strong?",
+      "choices": [
+        "Dewey",
+        "Francis",
+        "Reese",
+        "Hal"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mim-004",
+      "q": "Who is the youngest brother in early seasons?",
+      "choices": [
+        "Jamie",
+        "Reese",
+        "Francis",
+        "Dewey"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mim-005",
+      "q": "Who are Malcolm's parents?",
+      "choices": [
+        "Lois and Hal",
+        "Lois and Frank",
+        "Lois and Hank",
+        "Sue and Hal"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mim-006",
+      "q": "What is the mom's name?",
+      "choices": [
+        "Lucy",
+        "Lois",
+        "Linda",
+        "Laura"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mim-007",
+      "q": "What is the dad's name?",
+      "choices": [
+        "Hank",
+        "Harry",
+        "Hal",
+        "Howard"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mim-008",
+      "q": "What is the family's last name?",
+      "choices": [
+        "Walter",
+        "Wilson",
+        "Wells",
+        "Wilkerson"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mim-009",
+      "q": "What is the show's famous style?",
+      "choices": [
+        "Fourth-wall-breaking chaos",
+        "Silent film",
+        "Nature doc",
+        "Opera"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mim-010",
+      "q": "What is the boys' school energy?",
+      "choices": [
+        "Wizard school",
+        "Wild public-school chaos",
+        "Space academy",
+        "Cooking school"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mim-011",
+      "q": "Who performs the theme song for Malcolm in the Middle?",
+      "choices": [
+        "They Might Be Giants",
+        "The Beatles",
+        "Queen",
+        "Nirvana"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mim-012",
+      "q": "What is Malcolm's class placement?",
+      "choices": [
+        "PE class",
+        "Cooking class",
+        "Art class",
+        "Gifted / genius class"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mim-013",
+      "q": "What is Dewey's personality?",
+      "choices": [
+        "Clever and overlooked",
+        "Angry and mean",
+        "Silent",
+        "Sleepy"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mim-014",
+      "q": "What is Francis' boarding-school arc?",
+      "choices": [
+        "Culinary school",
+        "Military school",
+        "Flight school",
+        "Art school"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mim-015",
+      "q": "What is the family's money situation?",
+      "choices": [
+        "Billionaires",
+        "Royalty",
+        "Struggling working-class",
+        "Astronauts"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mim-016",
+      "q": "What is Lois' parenting style?",
+      "choices": [
+        "Silent",
+        "Sleepy",
+        "Absent",
+        "Tough and loud"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mim-017",
+      "q": "What job does Hal have at work?",
+      "choices": [
+        "An office job",
+        "Astronaut",
+        "Pirate",
+        "Wizard"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mim-018",
+      "q": "What is the show's famous cold-open style?",
+      "choices": [
+        "Slow nature shots",
+        "Sudden chaos and cutaways",
+        "Silent poetry",
+        "Cooking demos"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mim-019",
+      "q": "Who is Malcolm's best friend?",
+      "choices": [
+        "Stevie Kenarban",
+        "Lionel Herkabe",
+        "Craig Feldspar",
+        "Piama"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mim-020",
+      "q": "What is Stevie's friendship with Malcolm about?",
+      "choices": [
+        "They never talk",
+        "They are rivals",
+        "They are brothers",
+        "They are best friends"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mim-021",
+      "q": "What band performs the theme song?",
+      "choices": [
+        "They Might Be Giants",
+        "The Beatles",
+        "Queen",
+        "Nirvana"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mim-022",
+      "q": "What is the show's network home?",
+      "choices": [
+        "ABC",
+        "Fox",
+        "CBS",
+        "NBC"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mim-023",
+      "q": "Where does the Wilkerson family live?",
+      "choices": [
+        "A messy suburban house",
+        "A castle",
+        "A spaceship",
+        "A mansion"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mim-024",
+      "q": "What is the show's message about family?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Only sports",
+        "Love through the chaos"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mim-025",
+      "q": "What is the boy genius' last name?",
+      "choices": [
+        "Wilkerson",
+        "Walter",
+        "Wilson",
+        "Wells"
+      ],
+      "correct": 0
+    }
+  ]
+}

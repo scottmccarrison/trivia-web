@@ -1,0 +1,281 @@
+{
+  "id": "back-to-the-future",
+  "name": "Back to the Future",
+  "questions": [
+    {
+      "id": "btf-001",
+      "q": "Who is the young hero who travels through time?",
+      "choices": [
+        "Marty McFly",
+        "Doc Brown",
+        "Biff Tannen",
+        "George McFly"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "btf-002",
+      "q": "Who is the inventor of the time machine?",
+      "choices": [
+        "Marty McFly",
+        "Doc Brown",
+        "Biff Tannen",
+        "Einstein"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "btf-003",
+      "q": "What car becomes a time machine?",
+      "choices": [
+        "A Corvette",
+        "A Camaro",
+        "A DeLorean",
+        "A Mustang"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "btf-004",
+      "q": "What year does Marty travel back to?",
+      "choices": [
+        "1985",
+        "2015",
+        "1885",
+        "1955"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "btf-005",
+      "q": "What year does Marty travel forward to in the sequel?",
+      "choices": [
+        "2015",
+        "1955",
+        "1885",
+        "2025"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "btf-006",
+      "q": "What is the name of the dog?",
+      "choices": [
+        "Pluto",
+        "Einstein",
+        "Fido",
+        "Rex"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "btf-007",
+      "q": "What is the name of Marty's girlfriend?",
+      "choices": [
+        "Lorraine Baines",
+        "Clara Clayton",
+        "Jennifer Parker",
+        "Biff's mom"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "btf-008",
+      "q": "What is the name of the bully?",
+      "choices": [
+        "Needles",
+        "George McFly",
+        "Goldie Wilson",
+        "Biff Tannen"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "btf-009",
+      "q": "What is the name of Marty's dad?",
+      "choices": [
+        "George McFly",
+        "Marty McFly",
+        "Dave McFly",
+        "Lorraine McFly"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "btf-010",
+      "q": "What is the name of Marty's mom?",
+      "choices": [
+        "Jennifer Parker",
+        "Lorraine Baines-McFly",
+        "Clara Clayton",
+        "Linda McFly"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "btf-011",
+      "q": "What instrument does Marty play?",
+      "choices": [
+        "Piano",
+        "Drums",
+        "Electric guitar",
+        "Violin"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "btf-012",
+      "q": "What is the song Marty plays at the dance?",
+      "choices": [
+        "Great Balls of Fire",
+        "Earth Angel",
+        "Power of Love",
+        "Johnny B. Goode"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "btf-013",
+      "q": "What is the name of the dance in 1955?",
+      "choices": [
+        "The Enchantment Under the Sea dance",
+        "The Homecoming",
+        "The Winter Formal",
+        "The Prom"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "btf-014",
+      "q": "What is the name of the power source for the time machine?",
+      "choices": [
+        "Flux battery",
+        "Flux capacitor",
+        "Time cell",
+        "Power core"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "btf-015",
+      "q": "What fuel does the DeLorean need in 1955?",
+      "choices": [
+        "Gasoline only",
+        "Coal",
+        "Plutonium / lightning later",
+        "Solar only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "btf-016",
+      "q": "At what speed does the DeLorean travel through time?",
+      "choices": [
+        "88 miles per hour",
+        "55 miles per hour",
+        "100 miles per hour",
+        "75 miles per hour"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "btf-017",
+      "q": "What is Doc's dog name again?",
+      "choices": [
+        "Einstein",
+        "Newton",
+        "Tesla",
+        "Edison"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "btf-018",
+      "q": "What is the name of the California town in Back to the Future?",
+      "choices": [
+        "Pleasant Valley",
+        "Hill Valley",
+        "Green Hills",
+        "Maple Creek"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "btf-019",
+      "q": "What is the name of the clock tower?",
+      "choices": [
+        "The city hall",
+        "The train station",
+        "The Hill Valley clock tower",
+        "The school gym"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "btf-020",
+      "q": "What is the name of the alternate-timeline villain in 1985?",
+      "choices": [
+        "Needles",
+        "George",
+        "Doc",
+        "Biff"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "btf-021",
+      "q": "What does Marty ride in the 2015 future scenes?",
+      "choices": [
+        "A hovering board",
+        "A skateboard",
+        "A surfboard",
+        "A snowboard"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "btf-022",
+      "q": "What is the name of the third film's Western setting?",
+      "choices": [
+        "1955",
+        "1885",
+        "2015",
+        "1985"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "btf-023",
+      "q": "What is Doc's famous catchphrase?",
+      "choices": [
+        "Holy cow!",
+        "Oh my!",
+        "Great Scott!",
+        "No way!"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "btf-024",
+      "q": "What is the name of Marty's band?",
+      "choices": [
+        "The Martians",
+        "The Time Travelers",
+        "The DeLoreans",
+        "The Pinheads"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "btf-025",
+      "q": "What breed is Doc Brown's dog Einstein?",
+      "choices": [
+        "Sheepdog",
+        "Poodle",
+        "Beagle",
+        "Bulldog"
+      ],
+      "correct": 0
+    }
+  ]
+}
