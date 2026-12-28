@@ -1,0 +1,281 @@
+{
+  "id": "the-book-thief",
+  "name": "The Book Thief",
+  "questions": [
+    {
+      "id": "bkt-001",
+      "q": "Who is the young girl who steals books?",
+      "choices": [
+        "Liesel Meminger",
+        "Hans Hubermann",
+        "Rosa Hubermann",
+        "Max Vandenburg"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bkt-002",
+      "q": "Who is the narrator of the story?",
+      "choices": [
+        "Liesel",
+        "Death",
+        "Hans",
+        "Max"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bkt-003",
+      "q": "What is the name of the foster father?",
+      "choices": [
+        "Rosa Hubermann",
+        "Max Vandenburg",
+        "Hans Hubermann",
+        "Rudy Steiner"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bkt-004",
+      "q": "What is the name of the foster mother?",
+      "choices": [
+        "Hans Hubermann",
+        "Max Vandenburg",
+        "Rudy Steiner",
+        "Rosa Hubermann"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bkt-005",
+      "q": "What is the name of Liesel's best friend?",
+      "choices": [
+        "Rudy Steiner",
+        "Max Vandenburg",
+        "Hans Hubermann",
+        "Rosa Hubermann"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bkt-006",
+      "q": "What is the name of the hidden man in the basement?",
+      "choices": [
+        "Rudy Steiner",
+        "Max Vandenburg",
+        "Hans Hubermann",
+        "Rosa Hubermann"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bkt-007",
+      "q": "What is the name of the book Liesel steals first?",
+      "choices": [
+        "The Book Thief",
+        "The Dictionary",
+        "The Gravedigger's Handbook",
+        "The Bible"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bkt-008",
+      "q": "What is the country and era?",
+      "choices": [
+        "France 1700s",
+        "England 1800s",
+        "America 1900s",
+        "Nazi Germany"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bkt-009",
+      "q": "Who is the author?",
+      "choices": [
+        "Markus Zusak",
+        "Lois Lowry",
+        "Suzanne Collins",
+        "R.J. Palacio"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bkt-010",
+      "q": "What is the name of the game they play in the street?",
+      "choices": [
+        "Cooking",
+        "Soccer / street games",
+        "Painting",
+        "Singing"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bkt-011",
+      "q": "What is the name of the book's theme?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Words and humanity",
+        "Only sports"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bkt-012",
+      "q": "What is the name of the foster family's home?",
+      "choices": [
+        "A castle",
+        "A spaceship",
+        "A farm",
+        "A small house on Himmel Street"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bkt-013",
+      "q": "What is the name of the hidden man's health?",
+      "choices": [
+        "He is fragile / sickly",
+        "He is a chef",
+        "He is a pilot",
+        "He is a banker"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bkt-014",
+      "q": "What is the name of the book burning?",
+      "choices": [
+        "Cooking contests",
+        "Book burnings of the era",
+        "Painting contests",
+        "Singing contests"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bkt-015",
+      "q": "What is the name of the story's heart?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Love and survival",
+        "Only sports"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bkt-016",
+      "q": "What is the name of the girl's nickname?",
+      "choices": [
+        "The chef",
+        "The pilot",
+        "The banker",
+        "The book thief"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bkt-017",
+      "q": "What is the name of the boy's gift?",
+      "choices": [
+        "A kiss / loyalty",
+        "A cake",
+        "A plane",
+        "A farm"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bkt-018",
+      "q": "What is the name of the accordion?",
+      "choices": [
+        "Piano",
+        "Hans plays accordion",
+        "Guitar",
+        "Violin"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bkt-019",
+      "q": "What is the name of the book's genre?",
+      "choices": [
+        "Cooking",
+        "Banking",
+        "Historical fiction",
+        "Fashion"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bkt-020",
+      "q": "What is the name of the street they live on?",
+      "choices": [
+        "Main Street",
+        "Park Avenue",
+        "Sunset Blvd",
+        "Himmel Street"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bkt-021",
+      "q": "What is the name of the book's ending?",
+      "choices": [
+        "Bittersweet loss",
+        "A cooking contest",
+        "A dance-off",
+        "A sports game"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bkt-022",
+      "q": "What is the name of the power of words?",
+      "choices": [
+        "Only money",
+        "Words can save and harm",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bkt-023",
+      "q": "What is the name of the narrator's job?",
+      "choices": [
+        "Chef",
+        "Pilot",
+        "Death collects souls",
+        "Banker"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bkt-024",
+      "q": "What is the name of the girl's new life?",
+      "choices": [
+        "A royal family",
+        "A space family",
+        "A farm family",
+        "A foster family and books"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bkt-025",
+      "q": "What is the name of the book's title?",
+      "choices": [
+        "The Book Thief",
+        "The Chef",
+        "The Pilot",
+        "The Banker"
+      ],
+      "correct": 0
+    }
+  ]
+}
