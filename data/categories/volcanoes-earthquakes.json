@@ -1,0 +1,281 @@
+{
+  "id": "volcanoes-earthquakes",
+  "name": "Volcanoes & Earthquakes",
+  "questions": [
+    {
+      "id": "vqe-001",
+      "q": "What is molten rock called before it erupts?",
+      "choices": [
+        "Magma",
+        "Lava",
+        "Basalt",
+        "Granite"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vqe-002",
+      "q": "What is molten rock called after it erupts?",
+      "choices": [
+        "Magma",
+        "Lava",
+        "Obsidian",
+        "Pumice"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vqe-003",
+      "q": "What is the opening at the top of a volcano?",
+      "choices": [
+        "Ridge",
+        "Plate",
+        "Crater",
+        "Fault"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vqe-004",
+      "q": "What is the shaking of the ground called?",
+      "choices": [
+        "A hurricane",
+        "A tornado",
+        "A blizzard",
+        "An earthquake"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vqe-005",
+      "q": "What is the point underground where an earthquake starts?",
+      "choices": [
+        "The focus / hypocenter",
+        "The epicenter",
+        "The fault",
+        "The vent"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vqe-006",
+      "q": "What is the point on the surface above the focus?",
+      "choices": [
+        "The focus",
+        "The epicenter",
+        "The vent",
+        "The crater"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vqe-007",
+      "q": "What is a crack in the Earth's crust called?",
+      "choices": [
+        "A ridge",
+        "A plate",
+        "A fault",
+        "A vent"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vqe-008",
+      "q": "What is the scale used to measure earthquakes?",
+      "choices": [
+        "The Celsius scale",
+        "The Beaufort scale",
+        "The Kelvin scale",
+        "The Richter scale / moment magnitude"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vqe-009",
+      "q": "What is a hot melted rock type from volcanoes?",
+      "choices": [
+        "Igneous rock",
+        "Sedimentary rock",
+        "Metamorphic rock",
+        "Fossil rock"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vqe-010",
+      "q": "What is the Pacific volcano belt called?",
+      "choices": [
+        "The Ring of Fire",
+        "The Ring of Ice",
+        "The Belt of Lava",
+        "The Circle of Steam"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vqe-011",
+      "q": "What is a sudden flow of hot gas and rock down a volcano?",
+      "choices": [
+        "A lava lamp",
+        "A rain shower",
+        "A pyroclastic flow",
+        "A snow slide"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vqe-012",
+      "q": "What is the tall mountain form of a volcano?",
+      "choices": [
+        "A sand dune",
+        "A coral reef",
+        "An ice sheet",
+        "A volcanic mountain"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vqe-013",
+      "q": "What is the word for a volcano that erupts often?",
+      "choices": [
+        "Active",
+        "Dormant",
+        "Extinct",
+        "Quiet"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vqe-014",
+      "q": "What is the word for a volcano that has not erupted in recorded history?",
+      "choices": [
+        "Active",
+        "Extinct",
+        "Dormant",
+        "Awake"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vqe-015",
+      "q": "What is the word for a volcano that sleeps but could erupt?",
+      "choices": [
+        "Active",
+        "Extinct",
+        "Dormant",
+        "Dead"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vqe-016",
+      "q": "What is the name of the Italian volcano that buried Pompeii?",
+      "choices": [
+        "Mount Etna",
+        "Mount St. Helens",
+        "Mount Fuji",
+        "Mount Vesuvius"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vqe-017",
+      "q": "What is the name of the Washington volcano that erupted in 1980?",
+      "choices": [
+        "Mount St. Helens",
+        "Mount Rainier",
+        "Mount Vesuvius",
+        "Mount Etna"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vqe-018",
+      "q": "What is the name of the Japanese sacred volcano?",
+      "choices": [
+        "Mount St. Helens",
+        "Mount Fuji",
+        "Mount Vesuvius",
+        "Mount Etna"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vqe-019",
+      "q": "What is the name of the ocean wave caused by an earthquake?",
+      "choices": [
+        "A tidal wave only",
+        "A ripple",
+        "A tsunami",
+        "A whirlpool"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vqe-020",
+      "q": "What is the name of the instrument that records earthquakes?",
+      "choices": [
+        "A thermometer",
+        "A barometer",
+        "A compass",
+        "A seismograph"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vqe-021",
+      "q": "What is the name of the plates that make up Earth's crust?",
+      "choices": [
+        "Tectonic plates",
+        "Magma plates",
+        "Lava plates",
+        "Rock plates"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vqe-022",
+      "q": "What is the name of the process where plates move?",
+      "choices": [
+        "Rock cycling",
+        "Plate tectonics",
+        "Water cycling",
+        "Cloud forming"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vqe-023",
+      "q": "What is the name of the hole where lava comes out?",
+      "choices": [
+        "A crater",
+        "A ridge",
+        "A vent",
+        "A plate"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vqe-024",
+      "q": "What is the name of the volcanic rock full of holes?",
+      "choices": [
+        "Granite",
+        "Marble",
+        "Sandstone",
+        "Pumice"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vqe-025",
+      "q": "What is the name of the glassy volcanic rock?",
+      "choices": [
+        "Obsidian",
+        "Pumice",
+        "Limestone",
+        "Sandstone"
+      ],
+      "correct": 0
+    }
+  ]
+}
