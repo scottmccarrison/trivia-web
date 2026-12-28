@@ -1,0 +1,281 @@
+{
+  "id": "big-nate",
+  "name": "Big Nate",
+  "questions": [
+    {
+      "id": "bgn-001",
+      "q": "Who is the main character of Big Nate?",
+      "choices": [
+        "Nate Wright",
+        "Nate Smith",
+        "Nathan Wright",
+        "Nate Ford"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bgn-002",
+      "q": "Who is Nate Wright's scariest teacher?",
+      "choices": [
+        "Mrs. Godfrey",
+        "Mrs. Hickson",
+        "Mr. Staples",
+        "Mrs. Czerwicki"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bgn-003",
+      "q": "Who is Nate's best friend?",
+      "choices": [
+        "Teddy",
+        "Dee Dee",
+        "Francis",
+        "Gina"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bgn-004",
+      "q": "What is Nate's favorite band/obsession?",
+      "choices": [
+        "Farming",
+        "Cooking",
+        "Baking",
+        "The band is his art and music dreams / he loves comics and band"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bgn-005",
+      "q": "What sport does Nate often play badly?",
+      "choices": [
+        "Baseball / sports at school",
+        "Ballet",
+        "Gymnastics",
+        "Figure skating"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bgn-006",
+      "q": "Who is the smart girl rival?",
+      "choices": [
+        "Jenny Jenkins",
+        "Gina Hemphill-Toms",
+        "Dee Dee Hollowell",
+        "Mrs. Godfrey"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bgn-007",
+      "q": "What is Nate's comic strip hobby?",
+      "choices": [
+        "He writes cookbooks",
+        "He pilots planes",
+        "He draws comics / wants to be a cartoonist",
+        "He farms"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bgn-008",
+      "q": "Who is Nate's little sister?",
+      "choices": [
+        "Gina",
+        "Dee Dee",
+        "Jenny",
+        "Ellen"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bgn-009",
+      "q": "What is Nate's dad's name?",
+      "choices": [
+        "Martin Wright",
+        "Big Nate",
+        "Francis",
+        "Teddy"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bgn-010",
+      "q": "What club does Nate start or mess with often?",
+      "choices": [
+        "Space camp",
+        "Clubs and school schemes",
+        "Farm club",
+        "Chess only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bgn-011",
+      "q": "Who is the art teacher energy at school?",
+      "choices": [
+        "A coach",
+        "A banker",
+        "Mr. Rosa / art class",
+        "A pilot"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bgn-012",
+      "q": "Where does Nate Wright go to school?",
+      "choices": [
+        "P.S. 38",
+        "Jefferson Middle",
+        "Beecher Prep",
+        "Horwitz Elementary"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bgn-013",
+      "q": "What is the name of the school?",
+      "choices": [
+        "P.S. 38",
+        "Jefferson Middle",
+        "Stoneybrook Middle",
+        "SMS"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bgn-014",
+      "q": "Who is the school principal?",
+      "choices": [
+        "Principal Skinner",
+        "Principal Nichols",
+        "Principal Flat",
+        "Principal Wright"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bgn-015",
+      "q": "What job does Nate Wright dream of having?",
+      "choices": [
+        "Cartoonist",
+        "Baker",
+        "Pilot",
+        "Farmer"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bgn-016",
+      "q": "Who is Teddy?",
+      "choices": [
+        "His teacher",
+        "His dad",
+        "His dog",
+        "One of Nate's best friends"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bgn-017",
+      "q": "Who is Dee Dee?",
+      "choices": [
+        "One of Nate's friends",
+        "His sister",
+        "His coach",
+        "His principal"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bgn-018",
+      "q": "What does Nate hate doing?",
+      "choices": [
+        "Drawing",
+        "Homework and rules",
+        "Eating pizza",
+        "Talking"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bgn-019",
+      "q": "What is the name of the author of Big Nate?",
+      "choices": [
+        "Jeff Kinney",
+        "Dav Pilkey",
+        "Lincoln Peirce",
+        "Raina Telgemeier"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bgn-020",
+      "q": "What format is Big Nate often published in?",
+      "choices": [
+        "Text-only encyclopedias",
+        "Poetry",
+        "Maps",
+        "Illustrated novels and comics"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bgn-021",
+      "q": "What is Nate's dream career?",
+      "choices": [
+        "Cartoonist / comic artist",
+        "Baker",
+        "Pilot",
+        "Farmer"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bgn-022",
+      "q": "Who is Mrs. Godfrey to Nate?",
+      "choices": [
+        "His mom",
+        "His scary social studies teacher",
+        "His coach",
+        "His sister"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bgn-023",
+      "q": "What is Nate's rating of himself?",
+      "choices": [
+        "Shy librarian",
+        "Quiet farmer",
+        "Self-proclaimed genius and cartoonist",
+        "Silent robot"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bgn-024",
+      "q": "What kind of humor does Big Nate have?",
+      "choices": [
+        "War history",
+        "Space science",
+        "Banking",
+        "School comedy and comics"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bgn-025",
+      "q": "What is Nate's pen/character creation energy?",
+      "choices": [
+        "He wants to be a great comic creator",
+        "A chef",
+        "A pilot",
+        "A doctor"
+      ],
+      "correct": 0
+    }
+  ]
+}

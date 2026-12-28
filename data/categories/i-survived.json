@@ -1,0 +1,281 @@
+{
+  "id": "i-survived",
+  "name": "I Survived",
+  "questions": [
+    {
+      "id": "isv-001",
+      "q": "Who is the author of the I Survived series?",
+      "choices": [
+        "Lauren Tarshis",
+        "R.L. Stine",
+        "Rick Riordan",
+        "Suzanne Collins"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "isv-002",
+      "q": "What is the format of each I Survived book?",
+      "choices": [
+        "A cookbook",
+        "A kid survives a famous disaster or event",
+        "A travel map",
+        "A math workbook"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "isv-003",
+      "q": "What famous ship disaster has an I Survived book?",
+      "choices": [
+        "The Mayflower",
+        "The Santa Maria",
+        "The Titanic",
+        "The Black Pearl"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "isv-004",
+      "q": "What 2001 attack has an I Survived book?",
+      "choices": [
+        "Pearl Harbor only",
+        "The Boston Tea Party",
+        "The Moon landing",
+        "September 11 attacks"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "isv-005",
+      "q": "What battle of the Civil War has an I Survived book?",
+      "choices": [
+        "The Battle of Gettysburg",
+        "The Alamo",
+        "Bunker Hill only",
+        "Lexington only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "isv-006",
+      "q": "What natural disaster city story is in the series?",
+      "choices": [
+        "The Dust Bowl only",
+        "Hurricane Katrina",
+        "A solar eclipse",
+        "A snow day"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "isv-007",
+      "q": "What eruption is in the series?",
+      "choices": [
+        "Mount Fuji",
+        "Mount Everest",
+        "The eruption of Mount St. Helens",
+        "Mount Rainier only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "isv-008",
+      "q": "What animal disaster is in the series?",
+      "choices": [
+        "Dinosaur attacks",
+        "Dragon attacks",
+        "Wolf moon attacks",
+        "The shark attacks of 1916"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "isv-009",
+      "q": "What ancient disaster is in the series?",
+      "choices": [
+        "The destruction of Pompeii",
+        "The fall of Rome only",
+        "The first Olympics",
+        "The pyramids being built"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "isv-010",
+      "q": "What war front is in the series?",
+      "choices": [
+        "The future robot war",
+        "World War II battles",
+        "The space war",
+        "The wizard war"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "isv-011",
+      "q": "What American event is in the series?",
+      "choices": [
+        "A cooking contest",
+        "A dance-off",
+        "The Civil War / Pearl Harbor / 9-11 / more",
+        "A spelling bee"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "isv-012",
+      "q": "From whose point of view are I Survived books told?",
+      "choices": [
+        "A kid living through the event",
+        "A general",
+        "A chef",
+        "A pilot"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "isv-013",
+      "q": "What skill do the kid heroes often use?",
+      "choices": [
+        "Courage and quick thinking",
+        "Magic spells",
+        "Time travel",
+        "Super strength"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "isv-014",
+      "q": "What reading level is the I Survived series written for?",
+      "choices": [
+        "Middle grade readers",
+        "Picture-book toddlers",
+        "College students",
+        "Law school"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "isv-015",
+      "q": "What year is the Mount St. Helens I Survived book set in?",
+      "choices": [
+        "1980",
+        "1906",
+        "1916",
+        "2001"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "isv-016",
+      "q": "What is one earthquake city story?",
+      "choices": [
+        "I Survived the Cookie Fire",
+        "I Survived the Snow School",
+        "I Survived the Robot Mall",
+        "I Survived the San Francisco Earthquake, 1906"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "isv-017",
+      "q": "What is one shark book year?",
+      "choices": [
+        "1916",
+        "2020",
+        "1999",
+        "1776"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "isv-018",
+      "q": "What is one dinosaur-related book?",
+      "choices": [
+        "I Survived the Ice Cream Shop",
+        "I Survived the Dinosaurs / prehistoric survival story",
+        "I Survived the Phone Store",
+        "I Survived the Video Game"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "isv-019",
+      "q": "What value do the I Survived heroes share?",
+      "choices": [
+        "Bravery under pressure",
+        "Cheating",
+        "Giving up",
+        "Ignoring friends"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "isv-020",
+      "q": "What disaster involves the ocean liner?",
+      "choices": [
+        "A ferry picnic",
+        "A yacht race",
+        "A pirate party",
+        "Titanic sinking"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "isv-021",
+      "q": "What event involves New York City?",
+      "choices": [
+        "September 11",
+        "The first pizza",
+        "The first subway picnic",
+        "The first kite day"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "isv-022",
+      "q": "What battle involves Pennsylvania?",
+      "choices": [
+        "Waterloo",
+        "Gettysburg",
+        "Hastings",
+        "Thermopylae"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "isv-023",
+      "q": "What disaster involves a volcano in Washington state?",
+      "choices": [
+        "Mount Fuji",
+        "Mount Olympus",
+        "Mount St. Helens",
+        "Mount Kilimanjaro"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "isv-024",
+      "q": "What is the series' publisher style?",
+      "choices": [
+        "Poetry press",
+        "Map co",
+        "Cooking school",
+        "Scholastic historical fiction"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "isv-025",
+      "q": "What do readers learn from the I Survived series?",
+      "choices": [
+        "History through kid heroes",
+        "How to bake bread",
+        "How to fly a jet",
+        "How to code"
+      ],
+      "correct": 0
+    }
+  ]
+}
