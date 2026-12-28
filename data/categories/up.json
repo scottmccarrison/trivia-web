@@ -1,0 +1,281 @@
+{
+  "id": "up",
+  "name": "Up",
+  "questions": [
+    {
+      "id": "up-001",
+      "q": "What is the name of the elderly man who flies his house with balloons?",
+      "choices": [
+        "Carl Fredricksen",
+        "Charles Muntz",
+        "George Fredricksen",
+        "Fred Carlsson"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "up-002",
+      "q": "What is the name of Carl's late wife?",
+      "choices": [
+        "Eleanor",
+        "Ellie",
+        "Helen",
+        "Mary"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "up-003",
+      "q": "What South American place is Carl and Ellie's dream destination?",
+      "choices": [
+        "Angel Falls",
+        "Pandora",
+        "Paradise Falls",
+        "Mount Roraima"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "up-004",
+      "q": "What kind of scout is Russell?",
+      "choices": [
+        "A Boy Scout",
+        "A Trailblazer",
+        "A Ranger Cadet",
+        "A Wilderness Explorer"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "up-005",
+      "q": "What is the name of the talking dog who becomes their friend?",
+      "choices": [
+        "Dug",
+        "Duke",
+        "Rover",
+        "Buddy"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "up-006",
+      "q": "What is the name of the colorful bird Russell is trying to help?",
+      "choices": [
+        "Carl",
+        "Kevin",
+        "Squawk",
+        "Peaches"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "up-007",
+      "q": "Who is the famous explorer villain who wants to capture the bird?",
+      "choices": [
+        "Charles Lindbergh",
+        "Indiana Jones",
+        "Charles Muntz",
+        "Mr. Fredricksen"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "up-008",
+      "q": "What does Carl use to lift his house into the sky?",
+      "choices": [
+        "A helicopter",
+        "A rocket",
+        "A magic spell",
+        "Thousands of balloons"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "up-009",
+      "q": "What badge does Russell need to become a senior Wilderness Explorer?",
+      "choices": [
+        "The Ellie Badge / a badge about helping the elderly (Grape Soda pin)",
+        "The Eagle Badge",
+        "The Jungle Badge",
+        "The Flight Badge"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "up-010",
+      "q": "What does the Grape Soda pin represent in the story?",
+      "choices": [
+        "A scout rank",
+        "A precious promise between Carl and Ellie",
+        "A soda brand",
+        "A flight license"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "up-011",
+      "q": "Where does the adventure book come from?",
+      "choices": [
+        "Russell's notebook",
+        "Muntz's diary",
+        "Ellie's Adventure Book",
+        "A library"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "up-012",
+      "q": "What is special about Dug's collar?",
+      "choices": [
+        "It flies",
+        "It glows",
+        "It is invisible",
+        "It lets him talk"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "up-013",
+      "q": "On which continent is Paradise Falls located?",
+      "choices": [
+        "South America",
+        "North America",
+        "Africa",
+        "Australia"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "up-014",
+      "q": "What does Russell keep talking about needing to do for his badge?",
+      "choices": [
+        "Climb a mountain",
+        "Help the elderly / assist a senior citizen",
+        "Catch a fish",
+        "Build a house"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "up-015",
+      "q": "What is Muntz's huge airship called?",
+      "choices": [
+        "The Explorer",
+        "The Ellie",
+        "The Spirit of Adventure",
+        "The Falls Flyer"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "up-016",
+      "q": "What kind of animal is Kevin?",
+      "choices": [
+        "A dog",
+        "A cat",
+        "A lizard",
+        "A large colorful bird"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "up-017",
+      "q": "What does Carl do with his house at the end?",
+      "choices": [
+        "He chooses people over the house / lets the house go",
+        "He sells it",
+        "He paints it",
+        "He buries it"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "up-018",
+      "q": "What phrase did Ellie write in her Adventure Book motto?",
+      "choices": [
+        "Adventure is out there",
+        "Home is best",
+        "Never grow up",
+        "Keep going"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "up-019",
+      "q": "What does Russell attach to the house to try to help?",
+      "choices": [
+        "A sail",
+        "A propeller",
+        "A garden hose / supplies and a garden hose",
+        "A ski"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "up-020",
+      "q": "What is the main emotional theme of Carl's journey?",
+      "choices": [
+        "Winning a race",
+        "Becoming famous",
+        "Finding gold",
+        "Grief and a new family bond with Russell and Dug"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "up-021",
+      "q": "Who originally owns the Paradise Falls bird that everyone wants?",
+      "choices": [
+        "Nature / the bird is wild",
+        "Muntz's zoo",
+        "Russell's family",
+        "The park"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "up-022",
+      "q": "What does Russell say his dad did / how he feels about his dad?",
+      "choices": [
+        "His dad is the villain",
+        "He is sad about his family situation / missing a parent figure",
+        "His dad is the mayor",
+        "His dad is a pilot only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "up-023",
+      "q": "What kind of house does Carl live in in the city?",
+      "choices": [
+        "A skyscraper",
+        "A treehouse",
+        "A small house he and Ellie fixed up",
+        "A trailer"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "up-024",
+      "q": "What drink is tied to Ellie and Carl's Grape Soda pin?",
+      "choices": [
+        "Grape soda",
+        "Root beer",
+        "Orange soda",
+        "Lemonade"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "up-025",
+      "q": "What does Dug keep saying he loves?",
+      "choices": [
+        "Squirrels / he loves squirrels",
+        "Cats",
+        "Birds",
+        "Bones"
+      ],
+      "correct": 0
+    }
+  ]
+}

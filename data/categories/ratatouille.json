@@ -1,0 +1,281 @@
+{
+  "id": "ratatouille",
+  "name": "Ratatouille",
+  "questions": [
+    {
+      "id": "rat-001",
+      "q": "What kind of animal is Remy?",
+      "choices": [
+        "A rat",
+        "A mouse",
+        "A hamster",
+        "A raccoon"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "rat-002",
+      "q": "What city is Ratatouille set in?",
+      "choices": [
+        "New York",
+        "Paris",
+        "Rome",
+        "London"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "rat-003",
+      "q": "What is the name of the young kitchen worker Remy helps?",
+      "choices": [
+        "Linguine",
+        "Lenny",
+        "Linguini",
+        "Louie"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "rat-004",
+      "q": "What is the catchphrase of Chef Auguste Gusteau?",
+      "choices": [
+        "Anyone can bake",
+        "Anyone can eat",
+        "Anyone can serve",
+        "Anyone can cook"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "rat-005",
+      "q": "What is the name of the famous restaurant at the center of the story?",
+      "choices": [
+        "Gusteau's",
+        "Le Rat",
+        "Ego's Bistro",
+        "La Cuisine"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "rat-006",
+      "q": "Who is the feared food critic in the film?",
+      "choices": [
+        "Gusteau",
+        "Anton Ego",
+        "Skinner",
+        "Horst"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "rat-007",
+      "q": "Who is the short chef who secretly wants Gusteau's recipes and money?",
+      "choices": [
+        "Colette",
+        "Horst",
+        "Chef Skinner",
+        "Lalo"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "rat-008",
+      "q": "What is the name of the female cook who trains Linguini?",
+      "choices": [
+        "Collette",
+        "Coline",
+        "Colette Tatou",
+        "Colette"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "rat-009",
+      "q": "What is Remy's brother who likes junky food?",
+      "choices": [
+        "Emile",
+        "Emil",
+        "Django",
+        "Ratso"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "rat-010",
+      "q": "What is the name of Remy's father and rat colony leader?",
+      "choices": [
+        "Emile",
+        "Django",
+        "Skinner",
+        "Gusteau"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "rat-011",
+      "q": "How does Remy control Linguini's cooking movements?",
+      "choices": [
+        "By talking to him",
+        "By texting",
+        "By hiding under his hat and tugging his hair",
+        "By painting"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "rat-012",
+      "q": "What classic dish does Remy remake for Ego at the end?",
+      "choices": [
+        "Beef bourguignon",
+        "Onion soup",
+        "Crème brûlée",
+        "Ratatouille"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "rat-013",
+      "q": "What does Ego's childhood memory of the dish do to him?",
+      "choices": [
+        "It melts his critic heart / takes him back to childhood",
+        "It makes him angry",
+        "It makes him sleepy",
+        "It makes him rich"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "rat-014",
+      "q": "What is the name of the imaginary chef Gusteau appears as in Remy's mind?",
+      "choices": [
+        "Ego",
+        "Gusteau's spirit / Gusteau",
+        "Skinner",
+        "Colette"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "rat-015",
+      "q": "What is Remy's special talent besides cooking?",
+      "choices": [
+        "Running fast",
+        "Flying",
+        "A strong sense of smell and taste",
+        "Swimming"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "rat-016",
+      "q": "Where does Remy first discover a kitchen-style flavor mix?",
+      "choices": [
+        "In a zoo",
+        "In a spaceship",
+        "In a school",
+        "By combining ingredients by smell in the wild / at a cottage TV"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "rat-017",
+      "q": "What does Linguini's hair-tug signal to Remy?",
+      "choices": [
+        "Which way to steer the body / cooking moves",
+        "When to leave",
+        "When to sing",
+        "When to sleep"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "rat-018",
+      "q": "Who is the health inspector type problem for the restaurant with rats?",
+      "choices": [
+        "It wins a prize early",
+        "The kitchen is shut down when rats are discovered",
+        "It moves to Tokyo",
+        "It becomes a bakery"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "rat-019",
+      "q": "What is Colette's advice to Linguini about kitchens?",
+      "choices": [
+        "Never cook",
+        "Always hide",
+        "Hard work, clean station, respect the craft",
+        "Only make desserts"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "rat-020",
+      "q": "What does Remy risk to cook in the human world?",
+      "choices": [
+        "His shoe",
+        "His hat",
+        "His bicycle",
+        "The rat colony's rules / his family's expectations"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "rat-021",
+      "q": "What is Skinner's suspicious plan with Gusteau's name?",
+      "choices": [
+        "Market frozen foods using the name",
+        "Open a school",
+        "Write a poem",
+        "Start a band"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "rat-022",
+      "q": "What does Anton Ego's job require him to do?",
+      "choices": [
+        "Repair stoves",
+        "Write reviews that can make or break restaurants",
+        "Grow vegetables",
+        "Drive delivery trucks"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "rat-023",
+      "q": "What is the name of the soup Linguini messes up first with Remy's help?",
+      "choices": [
+        "A cake",
+        "A salad",
+        "The soup becomes surprisingly good / a rescued soup",
+        "A pizza"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "rat-024",
+      "q": "What is the film's big idea about talent and family?",
+      "choices": [
+        "Only humans cook",
+        "Only rich people matter",
+        "Only French food counts",
+        "Greatness can come from anyone, even a rat"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "rat-025",
+      "q": "What is Remy's home colony living under before Paris adventures?",
+      "choices": [
+        "The sewers / a rat colony outside the city",
+        "A spaceship",
+        "A farm",
+        "A school"
+      ],
+      "correct": 0
+    }
+  ]
+}

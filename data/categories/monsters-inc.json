@@ -1,0 +1,281 @@
+{
+  "id": "monsters-inc",
+  "name": "Monsters, Inc.",
+  "questions": [
+    {
+      "id": "mnc-001",
+      "q": "What city do the monsters live in?",
+      "choices": [
+        "Monstropolis",
+        "Monsteropolis",
+        "Scareville",
+        "Frightsburgh"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mnc-002",
+      "q": "What is Sulley's full name?",
+      "choices": [
+        "James T. Kirk",
+        "James P. Sullivan",
+        "James P. Watson",
+        "James P. Sullivan Jr."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mnc-003",
+      "q": "Who is Sulley's best friend and roommate?",
+      "choices": [
+        "Randall",
+        "Fungus",
+        "Mike Wazowski",
+        "Waternoose"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mnc-004",
+      "q": "What do the monsters originally collect for energy?",
+      "choices": [
+        "Laughs",
+        "Yawns",
+        "Tears",
+        "Screams"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mnc-005",
+      "q": "What powers the city after the big scare-floor change?",
+      "choices": [
+        "Laughs",
+        "Screams",
+        "Music",
+        "Hiccups"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mnc-006",
+      "q": "What is the name of the little human girl who enters the monster world?",
+      "choices": [
+        "Bo",
+        "Boo",
+        "Millie",
+        "Penny"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mnc-007",
+      "q": "Who is the villainous chameleon-like monster who cheats on the scare floor?",
+      "choices": [
+        "Waternoose",
+        "Fungus",
+        "Randall",
+        "George"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mnc-008",
+      "q": "Who is the crab-like boss of Monsters, Inc.?",
+      "choices": [
+        "Roz",
+        "Needleman",
+        "Smitty",
+        "Henry J. Waternoose"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mnc-009",
+      "q": "What name is written on Boo's door file in the movie?",
+      "choices": [
+        "Mary",
+        "Boo",
+        "Millie",
+        "Sarah"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mnc-010",
+      "q": "What does Randall use to sneak around invisibly?",
+      "choices": [
+        "A portal door",
+        "A camouflage skin / changing colors",
+        "A potion",
+        "A jetpack"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mnc-011",
+      "q": "What is Mike's job at Monsters, Inc.?",
+      "choices": [
+        "Doors engineer",
+        "Mailroom clerk",
+        "A scare assistant / Sulley's coach and assistant",
+        "CEO"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mnc-012",
+      "q": "What do the monsters call their work floor at the factory?",
+      "choices": [
+        "The Scare Floor",
+        "The Laugh Floor",
+        "The Door Room",
+        "The Closet"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mnc-013",
+      "q": "What does Boo make of the hard-shelled toy-like object Mike hates?",
+      "choices": [
+        "A sock (the 2319 incident)",
+        "A crayon",
+        "A button",
+        "A marble"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mnc-014",
+      "q": "What is the code for a human contamination incident on the floor?",
+      "choices": [
+        "2318",
+        "2319",
+        "1913",
+        "3333"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mnc-015",
+      "q": "Who is the one-eyed receptionist / later CDA boss?",
+      "choices": [
+        "Celia",
+        "Needleman",
+        "Roz",
+        "Flint"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mnc-016",
+      "q": "What is Mike's girlfriend's name at the sushi restaurant?",
+      "choices": [
+        "Roz",
+        "Boo",
+        "Lizzie",
+        "Celia Mae"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mnc-017",
+      "q": "What is the name of the restaurant where Mike takes Celia?",
+      "choices": [
+        "Harryhausen's",
+        "Gusteau's",
+        "Monstropolis Grill",
+        "Sushi Scare"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mnc-018",
+      "q": "Where does Boo return to at the end?",
+      "choices": [
+        "A monster school",
+        "Her bedroom door / her closet door",
+        "The CDA",
+        "A train station"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mnc-019",
+      "q": "What kind of monster is Sulley?",
+      "choices": [
+        "A tiny green one-eyed monster",
+        "A slug",
+        "A large furry blue-and-purple scare monster",
+        "A crab"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mnc-020",
+      "q": "Who runs the Door Vault / keeps the door system organized?",
+      "choices": [
+        "The CDA only",
+        "Boo",
+        "Randall alone",
+        "The factory team including Needleman and Smitty"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mnc-021",
+      "q": "What do the Child Detection Agency (CDA) do?",
+      "choices": [
+        "Keep humans out of the monster world",
+        "Train scarers",
+        "Build doors",
+        "Cook sushi"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mnc-022",
+      "q": "What does Sulley discover is more powerful than screams for energy?",
+      "choices": [
+        "Sneezes",
+        "Laughter",
+        "Songs",
+        "Dreams"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mnc-023",
+      "q": "What is Mike's biggest physical feature?",
+      "choices": [
+        "Huge horns",
+        "A long tail",
+        "One large eye",
+        "Three heads"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mnc-024",
+      "q": "What does Boo call Sulley?",
+      "choices": [
+        "Sulley",
+        "Big Guy",
+        "Blue",
+        "Kitty"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mnc-025",
+      "q": "Who was the factory's top scarer at the start of the film?",
+      "choices": [
+        "Sulley",
+        "Randall",
+        "Fungus",
+        "George"
+      ],
+      "correct": 0
+    }
+  ]
+}
