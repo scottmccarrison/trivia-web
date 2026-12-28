@@ -1,0 +1,281 @@
+{
+  "id": "state-nicknames",
+  "name": "State Nicknames",
+  "questions": [
+    {
+      "id": "stn-001",
+      "q": "What is the nickname of California?",
+      "choices": [
+        "The Golden State",
+        "The Sunshine State",
+        "The Lone Star State",
+        "The Empire State"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "stn-002",
+      "q": "What is the nickname of Texas?",
+      "choices": [
+        "The Golden State",
+        "The Lone Star State",
+        "The Sunshine State",
+        "The Empire State"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "stn-003",
+      "q": "What is the nickname of Florida?",
+      "choices": [
+        "The Golden State",
+        "The Lone Star State",
+        "The Sunshine State",
+        "The Empire State"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "stn-004",
+      "q": "What is the nickname of New York?",
+      "choices": [
+        "The Golden State",
+        "The Sunshine State",
+        "The Lone Star State",
+        "The Empire State"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "stn-005",
+      "q": "What is the nickname of Pennsylvania?",
+      "choices": [
+        "The Keystone State",
+        "The Golden State",
+        "The Lone Star State",
+        "The Empire State"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "stn-006",
+      "q": "What is the nickname of Illinois?",
+      "choices": [
+        "The Golden State",
+        "The Prairie State",
+        "The Lone Star State",
+        "The Empire State"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "stn-007",
+      "q": "What is the nickname of Ohio?",
+      "choices": [
+        "The Golden State",
+        "The Lone Star State",
+        "The Buckeye State",
+        "The Empire State"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "stn-008",
+      "q": "What is the nickname of Michigan?",
+      "choices": [
+        "The Golden State",
+        "The Lone Star State",
+        "The Empire State",
+        "The Great Lakes State"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "stn-009",
+      "q": "What is the nickname of Georgia?",
+      "choices": [
+        "The Peach State",
+        "The Golden State",
+        "The Lone Star State",
+        "The Empire State"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "stn-010",
+      "q": "What is the nickname of Colorado?",
+      "choices": [
+        "The Golden State",
+        "The Centennial State",
+        "The Lone Star State",
+        "The Empire State"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "stn-011",
+      "q": "What is the nickname of Washington?",
+      "choices": [
+        "The Golden State",
+        "The Lone Star State",
+        "The Evergreen State",
+        "The Empire State"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "stn-012",
+      "q": "What is the nickname of Oregon?",
+      "choices": [
+        "The Golden State",
+        "The Lone Star State",
+        "The Empire State",
+        "The Beaver State"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "stn-013",
+      "q": "What is the nickname of Tennessee?",
+      "choices": [
+        "The Volunteer State",
+        "The Golden State",
+        "The Lone Star State",
+        "The Empire State"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "stn-014",
+      "q": "What is the nickname of Kentucky?",
+      "choices": [
+        "The Golden State",
+        "The Bluegrass State",
+        "The Lone Star State",
+        "The Empire State"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "stn-015",
+      "q": "What is the nickname of Indiana?",
+      "choices": [
+        "The Golden State",
+        "The Lone Star State",
+        "The Hoosier State",
+        "The Empire State"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "stn-016",
+      "q": "What is the nickname of Wisconsin?",
+      "choices": [
+        "The Golden State",
+        "The Lone Star State",
+        "The Empire State",
+        "The Badger State"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "stn-017",
+      "q": "What is the nickname of Minnesota?",
+      "choices": [
+        "The North Star State",
+        "The Golden State",
+        "The Lone Star State",
+        "The Empire State"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "stn-018",
+      "q": "What is the nickname of Alaska?",
+      "choices": [
+        "The Golden State",
+        "The Last Frontier",
+        "The Lone Star State",
+        "The Empire State"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "stn-019",
+      "q": "What is the nickname of Hawaii?",
+      "choices": [
+        "The Golden State",
+        "The Lone Star State",
+        "The Aloha State",
+        "The Empire State"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "stn-020",
+      "q": "What is the nickname of Arizona?",
+      "choices": [
+        "The Golden State",
+        "The Lone Star State",
+        "The Empire State",
+        "The Grand Canyon State"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "stn-021",
+      "q": "What is the nickname of New Mexico?",
+      "choices": [
+        "The Land of Enchantment",
+        "The Golden State",
+        "The Lone Star State",
+        "The Empire State"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "stn-022",
+      "q": "What is the nickname of Virginia?",
+      "choices": [
+        "The Golden State",
+        "The Old Dominion",
+        "The Lone Star State",
+        "The Empire State"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "stn-023",
+      "q": "What is the nickname of North Carolina?",
+      "choices": [
+        "The Golden State",
+        "The Lone Star State",
+        "The Tar Heel State",
+        "The Empire State"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "stn-024",
+      "q": "What is the nickname of South Carolina?",
+      "choices": [
+        "The Golden State",
+        "The Lone Star State",
+        "The Empire State",
+        "The Palmetto State"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "stn-025",
+      "q": "What is the nickname of Missouri?",
+      "choices": [
+        "The Show Me State",
+        "The Golden State",
+        "The Lone Star State",
+        "The Empire State"
+      ],
+      "correct": 0
+    }
+  ]
+}

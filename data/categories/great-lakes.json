@@ -1,0 +1,281 @@
+{
+  "id": "great-lakes",
+  "name": "Great Lakes",
+  "questions": [
+    {
+      "id": "glk-001",
+      "q": "How many Great Lakes are there?",
+      "choices": [
+        "Five",
+        "Three",
+        "Four",
+        "Seven"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "glk-002",
+      "q": "What is the largest Great Lake by surface area?",
+      "choices": [
+        "Lake Michigan",
+        "Lake Superior",
+        "Lake Huron",
+        "Lake Erie"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "glk-003",
+      "q": "What is the only Great Lake entirely in the United States?",
+      "choices": [
+        "Lake Superior",
+        "Lake Erie",
+        "Lake Michigan",
+        "Lake Ontario"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "glk-004",
+      "q": "Which Great Lake has the smallest surface area?",
+      "choices": [
+        "Lake Ontario",
+        "Lake Erie",
+        "Lake Huron",
+        "Lake Michigan"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "glk-005",
+      "q": "Which Great Lake is named for a Canadian province?",
+      "choices": [
+        "Lake Ontario",
+        "Lake Superior",
+        "Lake Huron",
+        "Lake Erie"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "glk-006",
+      "q": "What is the lake that Detroit sits on?",
+      "choices": [
+        "Lake Superior",
+        "Lake Erie / Lake St. Clair",
+        "Lake Huron",
+        "Lake Ontario"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "glk-007",
+      "q": "What is the city on Lake Michigan in Illinois?",
+      "choices": [
+        "Detroit",
+        "Cleveland",
+        "Chicago",
+        "Milwaukee"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "glk-008",
+      "q": "What is the city on Lake Erie in Ohio?",
+      "choices": [
+        "Chicago",
+        "Milwaukee",
+        "Buffalo",
+        "Cleveland"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "glk-009",
+      "q": "What is the city on Lake Erie in New York?",
+      "choices": [
+        "Buffalo",
+        "Chicago",
+        "Cleveland",
+        "Milwaukee"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "glk-010",
+      "q": "What is the city on Lake Michigan in Wisconsin?",
+      "choices": [
+        "Chicago",
+        "Milwaukee",
+        "Cleveland",
+        "Buffalo"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "glk-011",
+      "q": "What is the city on Lake Huron in Michigan?",
+      "choices": [
+        "Chicago",
+        "Cleveland",
+        "Bay City / Saginaw region",
+        "Buffalo"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "glk-012",
+      "q": "What is the city on Lake Superior in Minnesota?",
+      "choices": [
+        "Chicago",
+        "Cleveland",
+        "Buffalo",
+        "Duluth"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "glk-013",
+      "q": "What is the name of the lake that looks like a mitten?",
+      "choices": [
+        "Lake Michigan (with Michigan mitten)",
+        "Lake Superior",
+        "Lake Erie",
+        "Lake Ontario"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "glk-014",
+      "q": "What is the name of the canal that connects the lakes?",
+      "choices": [
+        "The Erie Canal only",
+        "The Welland Canal / Soo Locks",
+        "The Panama Canal",
+        "The Suez Canal"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "glk-015",
+      "q": "What is the name of the fish famous in the lakes?",
+      "choices": [
+        "Goldfish",
+        "Clownfish",
+        "Lake trout / walleye",
+        "Seahorse"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "glk-016",
+      "q": "What is the name of the lake that freezes in winter?",
+      "choices": [
+        "None freeze",
+        "Only Superior",
+        "Only Erie",
+        "All five can freeze"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "glk-017",
+      "q": "What is the name of the shipping industry on the lakes?",
+      "choices": [
+        "Great Lakes shipping",
+        "Only air",
+        "Only rail",
+        "Only truck"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "glk-018",
+      "q": "What is the name of the sand dunes on Lake Michigan?",
+      "choices": [
+        "Sahara Dunes",
+        "Sleeping Bear Dunes",
+        "Gobi Dunes",
+        "Coral Dunes"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "glk-019",
+      "q": "What is the name of the island in Lake Erie?",
+      "choices": [
+        "Hawaii",
+        "Key West",
+        "Put-in-Bay / Kelleys Island",
+        "Martha's Vineyard"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "glk-020",
+      "q": "What is the name of the lake that holds one-fifth of the world's fresh surface water?",
+      "choices": [
+        "Lake Victoria",
+        "Lake Baikal",
+        "Caspian Sea",
+        "The Great Lakes together"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "glk-021",
+      "q": "What is the name of the state shaped like a mitten?",
+      "choices": [
+        "Michigan",
+        "Wisconsin",
+        "Ohio",
+        "Indiana"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "glk-022",
+      "q": "What is the name of the lake that is between Michigan and Wisconsin?",
+      "choices": [
+        "Lake Superior",
+        "Lake Michigan",
+        "Lake Erie",
+        "Lake Ontario"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "glk-023",
+      "q": "What is the name of the lake that is between the US and Canada?",
+      "choices": [
+        "Only Michigan",
+        "Only Erie",
+        "Superior, Huron, Erie, Ontario",
+        "Only Ontario"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "glk-024",
+      "q": "What is the name of the famous ferry rides?",
+      "choices": [
+        "Only planes",
+        "Only trains",
+        "Only buses",
+        "Great Lakes ferries"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "glk-025",
+      "q": "What is the name of the lake that is deepest?",
+      "choices": [
+        "Lake Superior",
+        "Lake Michigan",
+        "Lake Erie",
+        "Lake Ontario"
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "id": "route-66",
+  "name": "Route 66",
+  "questions": [
+    {
+      "id": "rt6-001",
+      "q": "What is Route 66's nickname?",
+      "choices": [
+        "The Mother Road",
+        "The Sunshine Road",
+        "The Ocean Road",
+        "The Mountain Road"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "rt6-002",
+      "q": "What two cities does Route 66 connect?",
+      "choices": [
+        "New York and Los Angeles",
+        "Chicago and Los Angeles",
+        "Chicago and Miami",
+        "Denver and Las Vegas"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "rt6-003",
+      "q": "What state is Santa Monica Pier in?",
+      "choices": [
+        "Arizona",
+        "New Mexico",
+        "California",
+        "Illinois"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "rt6-004",
+      "q": "What state is the starting city Chicago in?",
+      "choices": [
+        "Indiana",
+        "Missouri",
+        "Oklahoma",
+        "Illinois"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "rt6-005",
+      "q": "What is the name of the desert state on Route 66?",
+      "choices": [
+        "Arizona",
+        "Oregon",
+        "Washington",
+        "Maine"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "rt6-006",
+      "q": "What is the name of the famous Arizona rock formation?",
+      "choices": [
+        "The Grand Canyon only",
+        "The Painted Desert / Petrified Forest",
+        "The Rockies",
+        "The Appalachians"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "rt6-007",
+      "q": "What is the name of the New Mexico city on Route 66?",
+      "choices": [
+        "Santa Fe",
+        "Las Cruces",
+        "Albuquerque",
+        "Roswell"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "rt6-008",
+      "q": "What is the name of the Oklahoma city on Route 66?",
+      "choices": [
+        "Dallas",
+        "Houston",
+        "Austin",
+        "Tulsa / Oklahoma City"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "rt6-009",
+      "q": "What is the name of the Texas city on Route 66?",
+      "choices": [
+        "Amarillo",
+        "Houston",
+        "Dallas",
+        "Austin"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "rt6-010",
+      "q": "What is the name of the Missouri city on Route 66?",
+      "choices": [
+        "Kansas City",
+        "St. Louis",
+        "Springfield",
+        "Columbia"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "rt6-011",
+      "q": "Where do Route 66 travelers often stop for food?",
+      "choices": [
+        "Roadside diners",
+        "Fine dining only",
+        "Food trucks only",
+        "Home cooking only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "rt6-012",
+      "q": "Where do Route 66 travelers often sleep?",
+      "choices": [
+        "Roadside motels",
+        "Resorts",
+        "Hostels",
+        "Camping only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "rt6-013",
+      "q": "What is the name of the neon signs?",
+      "choices": [
+        "Neon motel signs",
+        "Paper signs",
+        "Wooden signs",
+        "Metal signs"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "rt6-014",
+      "q": "What is the name of the car culture on the road?",
+      "choices": [
+        "Train travel",
+        "Classic road trips",
+        "Plane travel",
+        "Boat travel"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "rt6-015",
+      "q": "What is the name of the song about the road?",
+      "choices": [
+        "Take Me Home",
+        "Born to Run",
+        "Get Your Kicks on Route 66",
+        "On the Road Again"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "rt6-016",
+      "q": "What is the name of the road's number?",
+      "choices": [
+        "44",
+        "88",
+        "99",
+        "66"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "rt6-017",
+      "q": "What is the name of the road's era?",
+      "choices": [
+        "Mid-20th century road trips",
+        "Space age",
+        "Digital age",
+        "Stone age"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "rt6-018",
+      "q": "What is the name of the famous motel sign style?",
+      "choices": [
+        "Gothic",
+        "Googie / neon",
+        "Baroque",
+        "Victorian"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "rt6-019",
+      "q": "What is the name of the state with Santa Fe nearby?",
+      "choices": [
+        "Arizona",
+        "California",
+        "New Mexico",
+        "Nevada"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "rt6-020",
+      "q": "What is the name of the desert that gets hot?",
+      "choices": [
+        "The Sahara",
+        "The Gobi",
+        "The Antarctic",
+        "The Mojave / Sonoran deserts"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "rt6-021",
+      "q": "What is the name of the road's end at the ocean?",
+      "choices": [
+        "Pacific Ocean",
+        "Atlantic Ocean",
+        "Indian Ocean",
+        "Arctic Ocean"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "rt6-022",
+      "q": "What is the name of the road's start at a great lake?",
+      "choices": [
+        "Lake Superior",
+        "Lake Michigan",
+        "Lake Erie",
+        "Lake Ontario"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "rt6-023",
+      "q": "What is the name of the road's car song culture?",
+      "choices": [
+        "Opera arias",
+        "Symphonies",
+        "Road trip playlists",
+        "Ballets"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "rt6-024",
+      "q": "What is the name of the road's historic feel?",
+      "choices": [
+        "Futurism",
+        "Medieval",
+        "Ancient",
+        "Americana nostalgia"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "rt6-025",
+      "q": "What is the name of the road's travel style?",
+      "choices": [
+        "Driving and sightseeing",
+        "Sailing only",
+        "Flying only",
+        "Walking only"
+      ],
+      "correct": 0
+    }
+  ]
+}
