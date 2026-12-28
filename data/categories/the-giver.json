@@ -1,0 +1,281 @@
+{
+  "id": "the-giver",
+  "name": "The Giver",
+  "questions": [
+    {
+      "id": "gvr-001",
+      "q": "Who is the boy chosen for a special role?",
+      "choices": [
+        "Jonas",
+        "Jonah",
+        "Jon",
+        "Joseph"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gvr-002",
+      "q": "What is Jonas's assigned job?",
+      "choices": [
+        "Speaker",
+        "Receiver of Memory",
+        "Laborer",
+        "Nurturer"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gvr-003",
+      "q": "Who is the old man who trains Jonas?",
+      "choices": [
+        "The Chief",
+        "The Pilot",
+        "The Giver",
+        "The Doctor"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gvr-004",
+      "q": "What is the community's main rule?",
+      "choices": [
+        "Freedom",
+        "Chaos",
+        "Noise",
+        "Sameness"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gvr-005",
+      "q": "What does Jonas start to feel first?",
+      "choices": [
+        "Color and emotion",
+        "Hunger only",
+        "Sleep only",
+        "Music only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gvr-006",
+      "q": "What is the baby Jonas's family cares for?",
+      "choices": [
+        "Gabe Jr.",
+        "Gabriel",
+        "Gavin",
+        "Gerald"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gvr-007",
+      "q": "Who is Jonas's friend who is playful?",
+      "choices": [
+        "Fiona",
+        "Lily",
+        "Asher",
+        "The Giver"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gvr-008",
+      "q": "Who is Jonas's sister?",
+      "choices": [
+        "Fiona",
+        "Rose",
+        "Lena",
+        "Lily"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gvr-009",
+      "q": "What is released in the community?",
+      "choices": [
+        "Release from life",
+        "A party",
+        "A cake",
+        "A puppy"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gvr-010",
+      "q": "What memory is painful from The Giver?",
+      "choices": [
+        "A beach picnic",
+        "War and pain memories",
+        "A snow day",
+        "A birthday"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gvr-011",
+      "q": "Who is the author?",
+      "choices": [
+        "Suzanne Collins",
+        "Rick Riordan",
+        "Lois Lowry",
+        "Jerry Spinelli"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gvr-012",
+      "q": "What do people take to control emotion?",
+      "choices": [
+        "Candy",
+        "Soup",
+        "Juice",
+        "Pills for stirrings"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gvr-013",
+      "q": "What is Fiona's role?",
+      "choices": [
+        "Caretaker of the old / friend",
+        "Pilot",
+        "Banker",
+        "Chef"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gvr-014",
+      "q": "What is the chief elder's role?",
+      "choices": [
+        "Farmer",
+        "Community leader",
+        "Singer",
+        "Pilot"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gvr-015",
+      "q": "What is missing in the community at first?",
+      "choices": [
+        "Trees",
+        "Houses",
+        "Color and true feeling",
+        "Roads"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gvr-016",
+      "q": "What does Jonas discover about release?",
+      "choices": [
+        "It is a picnic",
+        "It is a race",
+        "It is a song",
+        "It is darker than the community admits"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gvr-017",
+      "q": "What is the sled memory?",
+      "choices": [
+        "A joyful sled ride memory",
+        "A car chase",
+        "A boat race",
+        "A plane jump"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gvr-018",
+      "q": "What is the plan for the end?",
+      "choices": [
+        "He becomes chief",
+        "Jonas escapes with Gabriel",
+        "He becomes a chef",
+        "He becomes a pilot"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gvr-019",
+      "q": "What is the book's theme?",
+      "choices": [
+        "Only rules",
+        "Only money",
+        "Freedom, feeling, and choice",
+        "Only sports"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gvr-020",
+      "q": "What is the community's family structure?",
+      "choices": [
+        "Random families",
+        "Solo living",
+        "Animal packs",
+        "Assigned spouses and children"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gvr-021",
+      "q": "What does Jonas teach the community by leaving?",
+      "choices": [
+        "That memory and feeling matter",
+        "That money matters",
+        "That fame matters",
+        "That sleep matters"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gvr-022",
+      "q": "What is the job of Nurturer?",
+      "choices": [
+        "Flying",
+        "Caring for newchildren",
+        "Banking",
+        "Farming"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gvr-023",
+      "q": "What is the name of the place of memory?",
+      "choices": [
+        "The Barn",
+        "The Tower",
+        "The Annex / The Giver's room",
+        "The Cave"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gvr-024",
+      "q": "What color does Jonas see first?",
+      "choices": [
+        "Blue only",
+        "Green only",
+        "Purple only",
+        "Red / the apple"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gvr-025",
+      "q": "What does the apple moment show?",
+      "choices": [
+        "That color exists in the world",
+        "That fruit is magic",
+        "That trees can talk",
+        "That food is free"
+      ],
+      "correct": 0
+    }
+  ]
+}

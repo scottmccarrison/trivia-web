@@ -1,0 +1,281 @@
+{
+  "id": "holes",
+  "name": "Holes",
+  "questions": [
+    {
+      "id": "hol-001",
+      "q": "Who is the boy sent to Camp Green Lake?",
+      "choices": [
+        "Stanley Yelnats",
+        "Hector Zeroni",
+        "X-Ray",
+        "Mr. Sir"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hol-002",
+      "q": "What is Stanley's family curse?",
+      "choices": [
+        "A wizard spell",
+        "Bad luck from a family curse",
+        "A robot glitch",
+        "A bank fee"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hol-003",
+      "q": "What must the boys do at the camp?",
+      "choices": [
+        "Plant trees",
+        "Bake bread",
+        "Dig holes",
+        "Fly planes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hol-004",
+      "q": "Who is Stanley's friend at the camp?",
+      "choices": [
+        "X-Ray",
+        "Zigzag",
+        "Magnet",
+        "Zero / Hector Zeroni"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hol-005",
+      "q": "What is the name of the camp?",
+      "choices": [
+        "Camp Green Lake",
+        "Camp Blue Pond",
+        "Camp Red Rock",
+        "Camp Pine Ridge"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hol-006",
+      "q": "Who runs Camp Green Lake with a rattlesnake-venom polish habit?",
+      "choices": [
+        "The Warden",
+        "Mr. Sir",
+        "The Judge",
+        "The Principal"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hol-007",
+      "q": "What are they supposedly digging for?",
+      "choices": [
+        "Gold coins only",
+        "Dinosaur bones only",
+        "Something hidden in the dried lake / treasure",
+        "Spaceship parts"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hol-008",
+      "q": "What is Zero's real name?",
+      "choices": [
+        "Hector Gonzalez",
+        "Harry Zeroni",
+        "Zero Smith",
+        "Hector Zeroni"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hol-009",
+      "q": "What is Stanley's great-great-grandfather's story?",
+      "choices": [
+        "Stanley Yelnats the first / family history",
+        "A pirate story",
+        "A space story",
+        "A wizard story"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hol-010",
+      "q": "What is Kissin' Kate Barlow's story?",
+      "choices": [
+        "A teacher",
+        "A historical outlaw in the lake's past",
+        "A chef",
+        "A pilot"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hol-011",
+      "q": "What is the yellow-spotted lizard danger?",
+      "choices": [
+        "Puppies",
+        "Kittens",
+        "Lizards that can kill",
+        "Ducks"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hol-012",
+      "q": "What does Stanley find that changes things?",
+      "choices": [
+        "A puppy",
+        "A cake",
+        "A rocket",
+        "Treasure / a suitcase"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hol-013",
+      "q": "What is the author?",
+      "choices": [
+        "Louis Sachar",
+        "Jerry Spinelli",
+        "Gary Paulsen",
+        "Lois Lowry"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hol-014",
+      "q": "What is the song/curse connection?",
+      "choices": [
+        "A cooking song",
+        "The song 'If Only, If Only' / family song",
+        "A sports song",
+        "A dance song"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hol-015",
+      "q": "What is X-Ray's nickname story?",
+      "choices": [
+        "He is a robot",
+        "He is a pilot",
+        "He can see through things / wants glasses",
+        "He is a chef"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hol-016",
+      "q": "What is Mr. Sir's job?",
+      "choices": [
+        "A chef",
+        "A doctor",
+        "A teacher",
+        "Camp staff / bossy guard"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hol-017",
+      "q": "What is the dried-up lake?",
+      "choices": [
+        "Green Lake dried up long ago",
+        "A new mall",
+        "A school",
+        "A farm"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hol-018",
+      "q": "What do the boys receive for digging?",
+      "choices": [
+        "A salary",
+        "No real pay / just work",
+        "A prize",
+        "A vacation"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hol-019",
+      "q": "How do Stanley and Zero help each other?",
+      "choices": [
+        "They team up to survive",
+        "They compete for a prize",
+        "They never speak",
+        "They move away"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hol-020",
+      "q": "What is the mountain God's Thumb?",
+      "choices": [
+        "A mall",
+        "A school",
+        "A diner",
+        "A place in the lake story / landmark"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hol-021",
+      "q": "What is the suitcase's importance?",
+      "choices": [
+        "It proves the truth and breaks the curse",
+        "It holds candy",
+        "It holds books",
+        "It holds shoes"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hol-022",
+      "q": "What happens to the camp in the end?",
+      "choices": [
+        "Nothing changes",
+        "The truth comes out and things change",
+        "It becomes a mall",
+        "It becomes a zoo"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hol-023",
+      "q": "What does Zero struggle with?",
+      "choices": [
+        "Cooking",
+        "Flying",
+        "Reading / being underestimated",
+        "Farming"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hol-024",
+      "q": "What is Stanley's family name spelled funny?",
+      "choices": [
+        "Stanley",
+        "Yelsan",
+        "Ylen",
+        "Yelnats"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hol-025",
+      "q": "What is the book's big idea?",
+      "choices": [
+        "Luck, justice, and friendship",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    }
+  ]
+}

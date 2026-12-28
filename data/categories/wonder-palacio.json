@@ -1,0 +1,281 @@
+{
+  "id": "wonder-palacio",
+  "name": "Wonder",
+  "questions": [
+    {
+      "id": "wdr-001",
+      "q": "Who is the main character of Wonder?",
+      "choices": [
+        "August Pullman",
+        "Auggie Smith",
+        "Augustus Pullman",
+        "Jack Will"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wdr-002",
+      "q": "What is Auggie's visible difference?",
+      "choices": [
+        "A broken leg",
+        "A facial difference from a condition",
+        "A missing tooth",
+        "A cast"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wdr-003",
+      "q": "What do Auggie's family and friends call August Pullman?",
+      "choices": [
+        "Auggie",
+        "Gus",
+        "Aug",
+        "A.J."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wdr-004",
+      "q": "Where does Auggie start school?",
+      "choices": [
+        "Beecher High",
+        "Burnside",
+        "Bayside Prep",
+        "Beecher Prep"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wdr-005",
+      "q": "Who is Auggie's loyal friend at school?",
+      "choices": [
+        "Jack Will",
+        "Julian",
+        "Summer",
+        "Via"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wdr-006",
+      "q": "Who is Auggie's older sister?",
+      "choices": [
+        "Violet",
+        "Via",
+        "Valerie",
+        "Vera"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wdr-007",
+      "q": "Who is the mean kid at school?",
+      "choices": [
+        "Jack Will",
+        "Summer",
+        "Julian",
+        "Mr. Browne"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wdr-008",
+      "q": "Who is the kind girl friend Auggie makes?",
+      "choices": [
+        "Via",
+        "Jack's mom",
+        "Mrs. Pullman",
+        "Summer"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wdr-009",
+      "q": "What does Mr. Browne give his students?",
+      "choices": [
+        "Precepts about how to live",
+        "Sports medals",
+        "Music lessons",
+        "Cooking tips"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wdr-010",
+      "q": "What is the big school event Auggie dreads?",
+      "choices": [
+        "Space camp",
+        "Nature reserve / school trip and social life",
+        "Farm day",
+        "Cooking contest"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wdr-011",
+      "q": "What is the author's name?",
+      "choices": [
+        "Raina Telgemeier",
+        "Lauren Tarshis",
+        "R.J. Palacio",
+        "Ann M. Martin"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wdr-012",
+      "q": "What is Via's own struggle?",
+      "choices": [
+        "Moving to space",
+        "Becoming a chef",
+        "Becoming a pilot",
+        "Feeling overlooked at home"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wdr-013",
+      "q": "What is the family's dog name?",
+      "choices": [
+        "Daisy",
+        "Bella",
+        "Rex",
+        "Fido"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wdr-014",
+      "q": "What does the family teach Auggie?",
+      "choices": [
+        "Only money",
+        "Kindness and courage",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wdr-015",
+      "q": "What is the movie adaptation's name?",
+      "choices": [
+        "Auggie",
+        "Beecher",
+        "Wonder",
+        "Pullman"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wdr-016",
+      "q": "How does Julian treat Auggie?",
+      "choices": [
+        "He bullies him",
+        "He tutors him",
+        "He ignores him only",
+        "He hires him"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wdr-017",
+      "q": "What does Jack Will learn?",
+      "choices": [
+        "To stand up for Auggie",
+        "To move away",
+        "To quit school",
+        "To become a chef"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wdr-018",
+      "q": "What is the central theme?",
+      "choices": [
+        "Choose money",
+        "Choose kind",
+        "Choose fame",
+        "Choose sleep"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wdr-019",
+      "q": "What is Auggie's love of space about?",
+      "choices": [
+        "Cooking",
+        "Ballet",
+        "He loves Star Wars / space helmets",
+        "Football"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wdr-020",
+      "q": "What is the school called again?",
+      "choices": [
+        "Horwitz Elementary",
+        "P.S. 38",
+        "Stoneybrook",
+        "Beecher Prep"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wdr-021",
+      "q": "What does Auggie wear that becomes a symbol?",
+      "choices": [
+        "An astronaut helmet",
+        "A chef hat",
+        "A crown",
+        "A medal"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wdr-022",
+      "q": "What is Via's relationship with her mom's focus?",
+      "choices": [
+        "She wants a farm",
+        "She wants attention too",
+        "She wants a plane",
+        "She wants money"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wdr-023",
+      "q": "What does Mr. Browne teach?",
+      "choices": [
+        "Cooking",
+        "Flying",
+        "Precepts for life",
+        "Farming"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wdr-024",
+      "q": "What is the name of Auggie's parents?",
+      "choices": [
+        "Dan and Sue",
+        "Tom and Daisy",
+        "Bob and Amy",
+        "Nate and Isabel Pullman"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wdr-025",
+      "q": "What does the ending emphasize?",
+      "choices": [
+        "Everyone is a wonder in their own way",
+        "Only heroes count",
+        "Only rich kids count",
+        "Only athletes count"
+      ],
+      "correct": 0
+    }
+  ]
+}
