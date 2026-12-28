@@ -1,0 +1,281 @@
+{
+  "id": "taylor-swift",
+  "name": "Taylor Swift",
+  "questions": [
+    {
+      "id": "tsw-001",
+      "q": "What is Taylor Swift's middle name?",
+      "choices": [
+        "Alison",
+        "Anne",
+        "Alice",
+        "Avery"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tsw-002",
+      "q": "What is Taylor Swift's lucky number?",
+      "choices": [
+        "7",
+        "13",
+        "22",
+        "1989"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tsw-003",
+      "q": "What is Taylor Swift's debut studio album called?",
+      "choices": [
+        "Taylor Swift",
+        "Fearless",
+        "Speak Now",
+        "Red"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tsw-004",
+      "q": "What is the name of Taylor Swift's second studio album?",
+      "choices": [
+        "Taylor Swift",
+        "Red",
+        "1989",
+        "Fearless"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tsw-005",
+      "q": "What is the name of Taylor Swift's third studio album?",
+      "choices": [
+        "Speak Now",
+        "Fearless",
+        "Red",
+        "Reputation"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tsw-006",
+      "q": "What is the name of Taylor Swift's 2012 album named for a color?",
+      "choices": [
+        "Pink",
+        "Red",
+        "Gold",
+        "Blue"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tsw-007",
+      "q": "What is the name of Taylor Swift's first full pop album from 2014?",
+      "choices": [
+        "Red",
+        "Lover",
+        "1989",
+        "Folklore"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tsw-008",
+      "q": "What is Taylor Swift's 2017 album with a darker, snakeskin image?",
+      "choices": [
+        "Reputation",
+        "Lover",
+        "Evermore",
+        "Midnights"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tsw-009",
+      "q": "What is the name of Taylor Swift's 2019 album with pastel colors?",
+      "choices": [
+        "Lover",
+        "Folklore",
+        "Evermore",
+        "Red"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tsw-010",
+      "q": "What is the name of Taylor Swift's 2020 surprise folk album?",
+      "choices": [
+        "Evermore",
+        "Folklore",
+        "Midnights",
+        "Lover"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tsw-011",
+      "q": "What is the name of the sister album to Folklore?",
+      "choices": [
+        "Folklore",
+        "Midnights",
+        "Evermore",
+        "Lover"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tsw-012",
+      "q": "What is the name of Taylor Swift's 2022 album with sleepless nights theme?",
+      "choices": [
+        "1989",
+        "Red",
+        "Folklore",
+        "Midnights"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tsw-013",
+      "q": "What is the name of Taylor Swift's Eras Tour era-spanning concert tour?",
+      "choices": [
+        "The Eras Tour",
+        "The Red Tour",
+        "The 1989 Tour",
+        "The Reputation Tour"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tsw-014",
+      "q": "What city is Taylor Swift originally from?",
+      "choices": [
+        "Nashville",
+        "Reading / West Reading, Pennsylvania",
+        "Los Angeles",
+        "New York"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tsw-015",
+      "q": "What instrument is Taylor Swift best known for?",
+      "choices": [
+        "Drums",
+        "Violin",
+        "Guitar",
+        "Piano only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tsw-016",
+      "q": "What genre did Taylor Swift start in?",
+      "choices": [
+        "Hip-hop",
+        "Jazz",
+        "Classical",
+        "Country"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tsw-017",
+      "q": "What are Taylor Swift's fans called?",
+      "choices": [
+        "Swifties",
+        "Swiftnation",
+        "Swifters",
+        "Taylors"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tsw-018",
+      "q": "What 2023 re-record album includes 'All Too Well (10 Minute Version)' vibes?",
+      "choices": [
+        "1989 (Taylor's Version)",
+        "Red (Taylor's Version)",
+        "Fearless (Taylor's Version)",
+        "Speak Now (Taylor's Version)"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tsw-019",
+      "q": "What is Taylor's Version project about?",
+      "choices": [
+        "A new TV show",
+        "A movie",
+        "Re-recording her older albums",
+        "A cookbook"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tsw-020",
+      "q": "What is the name of the song with the line about a scarf at a sister's house?",
+      "choices": [
+        "Love Story",
+        "Shake It Off",
+        "Blank Space",
+        "All Too Well"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tsw-021",
+      "q": "Which Taylor Swift song retells a Romeo-and-Juliet style romance?",
+      "choices": [
+        "Love Story",
+        "You Belong with Me",
+        "Blank Space",
+        "Style"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tsw-022",
+      "q": "What is the name of the song with a music video that looks like a game show?",
+      "choices": [
+        "Style",
+        "Blank Space",
+        "Bad Blood",
+        "Delicate"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tsw-023",
+      "q": "What is the name of the song that says 'players gonna play'?",
+      "choices": [
+        "Blank Space",
+        "Style",
+        "Shake It Off",
+        "Lover"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tsw-024",
+      "q": "What is the name of Taylor Swift's 2024 album announced at the Grammys?",
+      "choices": [
+        "Midnights",
+        "Evermore",
+        "Lover",
+        "The Tortured Poets Department"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tsw-025",
+      "q": "What is the name of Taylor Swift's NFL star boyfriend widely covered in 2023-24?",
+      "choices": [
+        "Travis Kelce",
+        "Patrick Mahomes",
+        "Aaron Rodgers",
+        "Josh Allen"
+      ],
+      "correct": 0
+    }
+  ]
+}

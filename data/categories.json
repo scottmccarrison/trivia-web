@@ -840,6 +840,54 @@
     "audience": "family"
   },
   {
+    "id": "taylor-swift",
+    "name": "Taylor Swift",
+    "questionCount": 25,
+    "topic": "music",
+    "difficulty": "medium",
+    "audience": "family"
+  },
+  {
+    "id": "disney-songs",
+    "name": "Disney Songs",
+    "questionCount": 25,
+    "topic": "music",
+    "difficulty": "medium",
+    "audience": "family"
+  },
+  {
+    "id": "classic-rock",
+    "name": "Classic Rock",
+    "questionCount": 25,
+    "topic": "music",
+    "difficulty": "medium",
+    "audience": "family"
+  },
+  {
+    "id": "formula-1",
+    "name": "Formula 1",
+    "questionCount": 25,
+    "topic": "sports",
+    "difficulty": "medium",
+    "audience": "family"
+  },
+  {
+    "id": "premier-league",
+    "name": "Premier League",
+    "questionCount": 25,
+    "topic": "sports",
+    "difficulty": "medium",
+    "audience": "family"
+  },
+  {
+    "id": "super-bowl",
+    "name": "Super Bowl History",
+    "questionCount": 25,
+    "topic": "sports",
+    "difficulty": "medium",
+    "audience": "family"
+  },
+  {
     "id": "encanto",
     "name": "Encanto",
     "questionCount": 25,

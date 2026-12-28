@@ -1,0 +1,281 @@
+{
+  "id": "formula-1",
+  "name": "Formula 1",
+  "questions": [
+    {
+      "id": "f1r-001",
+      "q": "What does the '1' in Formula 1 refer to?",
+      "choices": [
+        "The set of racing rules / formula",
+        "One lap",
+        "One team",
+        "One tire"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "f1r-002",
+      "q": "What is the driver's goal in a Formula 1 race?",
+      "choices": [
+        "Finish last",
+        "Finish first on race day",
+        "Only qualify",
+        "Only practice"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "f1r-003",
+      "q": "What is the car's engine company called in F1 terms?",
+      "choices": [
+        "Pit crew",
+        "Marshal",
+        "Constructor / engine supplier",
+        "Steward"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "f1r-004",
+      "q": "What is the starting grid made of?",
+      "choices": [
+        "Lucky draws",
+        "Coach picks",
+        "Tire colors",
+        "The fastest qualifying positions"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "f1r-005",
+      "q": "What does DRS stand for?",
+      "choices": [
+        "Drag Reduction System",
+        "Direct Racing Speed",
+        "Driver Rotation System",
+        "Dry Race Setup"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "f1r-006",
+      "q": "What is a pit stop used for?",
+      "choices": [
+        "A concert",
+        "Tires and service during the race",
+        "A snack break",
+        "A photo op"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "f1r-007",
+      "q": "What is the world championship trophy for drivers called?",
+      "choices": [
+        "The Indy Cup",
+        "The Monaco Bowl",
+        "The Formula One World Drivers' Championship",
+        "The Silver Arrows Cup"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "f1r-008",
+      "q": "Which tiny principality hosts a famous Formula 1 street race?",
+      "choices": [
+        "Monaco",
+        "Andorra",
+        "Liechtenstein",
+        "San Marino"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "f1r-009",
+      "q": "What color flag means the race is over?",
+      "choices": [
+        "Chequered flag",
+        "Red",
+        "Yellow",
+        "Green"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "f1r-010",
+      "q": "What is a safety car used for?",
+      "choices": [
+        "A parade",
+        "Slowing the field during danger",
+        "A food truck",
+        "A DJ car"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "f1r-011",
+      "q": "What is a slipstream?",
+      "choices": [
+        "A water slide",
+        "A tire brand",
+        "Following closely to reduce air drag",
+        "A helmet sticker"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "f1r-012",
+      "q": "What is the name of the British racing team color commonly known as?",
+      "choices": [
+        "Silver Arrows",
+        "Prancing Horse",
+        "Papaya",
+        "British Racing Green"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "f1r-013",
+      "q": "What is the nickname for Ferrari?",
+      "choices": [
+        "The Prancing Horse",
+        "The Silver Arrows",
+        "The Red Bulls",
+        "The Papaya"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "f1r-014",
+      "q": "What is Mercedes' nickname?",
+      "choices": [
+        "The Prancing Horse",
+        "The Silver Arrows",
+        "The Red Lions",
+        "The Papaya"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "f1r-015",
+      "q": "What is a podium finish?",
+      "choices": [
+        "Last place",
+        "Qualifying only",
+        "Top three drivers",
+        "A practice trophy"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "f1r-016",
+      "q": "What is the point system used for?",
+      "choices": [
+        "Cooking points",
+        "Style points",
+        "Music points",
+        "Championship points across races"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "f1r-017",
+      "q": "What is a qualifying session used for?",
+      "choices": [
+        "Setting the starting grid",
+        "Choosing lunch",
+        "Painting helmets",
+        "Meeting fans"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "f1r-018",
+      "q": "What is a chicane?",
+      "choices": [
+        "A long straight",
+        "A tight sequence of turns",
+        "A pit garage",
+        "A radio call"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "f1r-019",
+      "q": "What is an undercut in F1 strategy?",
+      "choices": [
+        "A dance move",
+        "A haircut",
+        "Pitting earlier to gain track position",
+        "A sandwich"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "f1r-020",
+      "q": "What is the Halo device?",
+      "choices": [
+        "A halo light",
+        "A trophy",
+        "A radio",
+        "Driver head protection bar"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "f1r-021",
+      "q": "What is a Grand Prix?",
+      "choices": [
+        "A Formula 1 race weekend",
+        "A cooking show",
+        "A fashion week",
+        "A parade"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "f1r-022",
+      "q": "What is the role of the race engineer?",
+      "choices": [
+        "Sells tickets",
+        "Talks to the driver and manages strategy",
+        "Drives the truck",
+        "Cooks food"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "f1r-023",
+      "q": "What is a blue flag?",
+      "choices": [
+        "A restart",
+        "A crash",
+        "A slower car must let faster traffic by",
+        "A tire change"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "f1r-024",
+      "q": "What is the fastest lap point?",
+      "choices": [
+        "A bonus sandwich",
+        "A free ticket",
+        "A new car",
+        "Extra championship point for the fastest lap"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "f1r-025",
+      "q": "What is the F1 season made of?",
+      "choices": [
+        "A series of Grand Prix races",
+        "One race",
+        "Only practice",
+        "Only testing"
+      ],
+      "correct": 0
+    }
+  ]
+}

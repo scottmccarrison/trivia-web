@@ -1,0 +1,281 @@
+{
+  "id": "premier-league",
+  "name": "Premier League",
+  "questions": [
+    {
+      "id": "prl-001",
+      "q": "What country's top football league is the Premier League?",
+      "choices": [
+        "England",
+        "Spain",
+        "Italy",
+        "Germany"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "prl-002",
+      "q": "How many teams are in the Premier League?",
+      "choices": [
+        "18",
+        "20",
+        "22",
+        "24"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "prl-003",
+      "q": "What is the name of the famous Manchester stadium?",
+      "choices": [
+        "Anfield",
+        "Stamford Bridge",
+        "Old Trafford",
+        "Emirates"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "prl-004",
+      "q": "Which club is known as the Red Devils?",
+      "choices": [
+        "Liverpool",
+        "Arsenal",
+        "Chelsea",
+        "Manchester United"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "prl-005",
+      "q": "Which club plays at Anfield?",
+      "choices": [
+        "Liverpool",
+        "Manchester United",
+        "Everton",
+        "Leeds United"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "prl-006",
+      "q": "Which London club plays at Stamford Bridge?",
+      "choices": [
+        "Arsenal",
+        "Chelsea",
+        "Tottenham",
+        "West Ham"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "prl-007",
+      "q": "Which London club plays at the Emirates?",
+      "choices": [
+        "Chelsea",
+        "Tottenham",
+        "Arsenal",
+        "Crystal Palace"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "prl-008",
+      "q": "What color are Liverpool's home shirts?",
+      "choices": [
+        "Blue",
+        "White",
+        "Green",
+        "Red"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "prl-009",
+      "q": "What do Premier League champions lift at the end of the season?",
+      "choices": [
+        "The Premier League trophy",
+        "The FA Cup",
+        "The Champions League",
+        "The Carabao Cup"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "prl-010",
+      "q": "What does VAR stand for?",
+      "choices": [
+        "Very Active Referee",
+        "Video Assistant Referee",
+        "Video Active Replay",
+        "Verified Action Review"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "prl-011",
+      "q": "How many points is a win worth?",
+      "choices": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "prl-012",
+      "q": "How many points is a draw worth?",
+      "choices": [
+        "2",
+        "3",
+        "0",
+        "1"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "prl-013",
+      "q": "What is the relegation zone?",
+      "choices": [
+        "Bottom teams that drop to a lower league",
+        "Top teams",
+        "Cup winners",
+        "Referees"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "prl-014",
+      "q": "What is a hat-trick in football?",
+      "choices": [
+        "Three saves",
+        "Three goals by one player",
+        "Three yellows",
+        "Three corners"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "prl-015",
+      "q": "What is the offside rule about?",
+      "choices": [
+        "Handballs",
+        "Throw-ins",
+        "Attacking player position vs defenders",
+        "Goal kicks"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "prl-016",
+      "q": "What is a derby match?",
+      "choices": [
+        "A cup final",
+        "A friendly",
+        "A charity match",
+        "A local rivalry match"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "prl-017",
+      "q": "Which club is nicknamed the Gunners?",
+      "choices": [
+        "Arsenal",
+        "Chelsea",
+        "Tottenham",
+        "Liverpool"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "prl-018",
+      "q": "Which club is nicknamed the Blues?",
+      "choices": [
+        "Arsenal",
+        "Chelsea",
+        "Liverpool",
+        "Everton"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "prl-019",
+      "q": "Which club is nicknamed the Citizens?",
+      "choices": [
+        "Manchester United",
+        "Newcastle",
+        "Manchester City",
+        "Aston Villa"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "prl-020",
+      "q": "What is a clean sheet?",
+      "choices": [
+        "A white shirt",
+        "A paper form",
+        "A scoreless draw only",
+        "A game with no goals conceded"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "prl-021",
+      "q": "What is the name of England's national stadium?",
+      "choices": [
+        "Wembley",
+        "Old Trafford",
+        "Anfield",
+        "Emirates"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "prl-022",
+      "q": "What is added time?",
+      "choices": [
+        "Halftime snack",
+        "Extra minutes at the end of a half",
+        "A new league",
+        "A cup draw"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "prl-023",
+      "q": "What is a penalty kick?",
+      "choices": [
+        "A throw-in",
+        "A corner",
+        "A free shot from the penalty spot",
+        "A goal kick"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "prl-024",
+      "q": "What is a brace in football?",
+      "choices": [
+        "One goal",
+        "Three goals",
+        "Four goals",
+        "Two goals by one player"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "prl-025",
+      "q": "What is the Premier League season format?",
+      "choices": [
+        "Home and away matches vs each club",
+        "Only cup games",
+        "Only friendlies",
+        "Only playoffs"
+      ],
+      "correct": 0
+    }
+  ]
+}
