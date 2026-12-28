@@ -1,0 +1,281 @@
+{
+  "id": "henry-danger",
+  "name": "Henry Danger",
+  "questions": [
+    {
+      "id": "hdy-001",
+      "q": "Who is the boy who becomes a superhero sidekick?",
+      "choices": [
+        "Henry Hart",
+        "Ray Manchester",
+        "Charlotte Page",
+        "Jasper Dunlop"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hdy-002",
+      "q": "What is Henry's superhero name?",
+      "choices": [
+        "Captain Man",
+        "Kid Danger",
+        "Boy Wonder",
+        "Sidekick Kid"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hdy-003",
+      "q": "Who is the superhero Henry works for?",
+      "choices": [
+        "Kid Danger",
+        "The Toddler",
+        "Captain Man",
+        "Dr. Minyak"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hdy-004",
+      "q": "What is Captain Man's real name?",
+      "choices": [
+        "Henry Hart",
+        "Jasper Dunlop",
+        "Schwoz",
+        "Ray Manchester"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hdy-005",
+      "q": "Who is Henry's smart best friend?",
+      "choices": [
+        "Charlotte Page",
+        "Jasper Dunlop",
+        "Piper Hart",
+        "Schwoz"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hdy-006",
+      "q": "Who is Henry's goofy best friend?",
+      "choices": [
+        "Charlotte Page",
+        "Jasper Dunlop",
+        "Piper Hart",
+        "Schwoz"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hdy-007",
+      "q": "Who is Henry's little sister?",
+      "choices": [
+        "Charlotte Page",
+        "Jasper Dunlop",
+        "Piper Hart",
+        "Schwoz"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hdy-008",
+      "q": "What is the name of the inventor in the lair?",
+      "choices": [
+        "Ray",
+        "Jasper",
+        "Henry",
+        "Schwoz"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hdy-009",
+      "q": "What city does Henry live in?",
+      "choices": [
+        "Swellview",
+        "Los Angeles",
+        "Chicago",
+        "New York"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hdy-010",
+      "q": "What is the name of Henry's job at the junk store?",
+      "choices": [
+        "The Mutt House",
+        "Junk 'N' Stuff",
+        "The Man Cave",
+        "The Berg"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hdy-011",
+      "q": "What is the name of the hero's lair?",
+      "choices": [
+        "The Batcave",
+        "The Berg",
+        "The Man Cave",
+        "The Fortress"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hdy-012",
+      "q": "What is Henry's main superpower in the show?",
+      "choices": [
+        "Flying",
+        "Invisibility",
+        "Telepathy",
+        "Durability / energy blasts later"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hdy-013",
+      "q": "What is Captain Man's main power?",
+      "choices": [
+        "Indestructible",
+        "Flying",
+        "Invisibility",
+        "Super speed"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hdy-014",
+      "q": "What is the show's network?",
+      "choices": [
+        "Disney Channel",
+        "Nickelodeon",
+        "Cartoon Network",
+        "PBS"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hdy-015",
+      "q": "Who plays Henry?",
+      "choices": [
+        "Cooper Barnes",
+        "Sean Ryan Fox",
+        "Jace Norman",
+        "Riele Downs"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hdy-016",
+      "q": "Who plays Captain Man?",
+      "choices": [
+        "Jace Norman",
+        "Sean Ryan Fox",
+        "Riele Downs",
+        "Cooper Barnes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hdy-017",
+      "q": "What is the name of the villain with a tiny weapon?",
+      "choices": [
+        "Dr. Minyak",
+        "The Toddler",
+        "Rick Twitler",
+        "Frankini"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hdy-018",
+      "q": "What is the name of the show's tone?",
+      "choices": [
+        "Horror",
+        "Action comedy",
+        "War drama",
+        "Silent film"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hdy-019",
+      "q": "What is Henry's home life like?",
+      "choices": [
+        "Royal family",
+        "Space family",
+        "Normal family with a secret",
+        "Farm family"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hdy-020",
+      "q": "What is the name of Henry's tech friend again?",
+      "choices": [
+        "Ray",
+        "Jasper",
+        "Charlotte",
+        "Schwoz"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hdy-021",
+      "q": "Who are the villains Henry fights in Swellview?",
+      "choices": [
+        "Swellview villains",
+        "Space pirates",
+        "Farm villains",
+        "Bank robbers"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hdy-022",
+      "q": "What is the name of Henry's school life?",
+      "choices": [
+        "Only school",
+        "Balance school and hero work",
+        "Only hero work",
+        "Only cooking"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hdy-023",
+      "q": "What is the name of the spinoff?",
+      "choices": [
+        "Kid Force",
+        "Hero Force",
+        "Danger Force",
+        "Man Force"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hdy-024",
+      "q": "What is the name of the hero's color theme?",
+      "choices": [
+        "A chef coat",
+        "A spacesuit",
+        "A wizard robe",
+        "Henry's Kid Danger suit"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hdy-025",
+      "q": "What is the show's message?",
+      "choices": [
+        "Responsibility and friendship",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    }
+  ]
+}

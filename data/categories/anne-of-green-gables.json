@@ -1,0 +1,281 @@
+{
+  "id": "anne-of-green-gables",
+  "name": "Anne of Green Gables",
+  "questions": [
+    {
+      "id": "aog-001",
+      "q": "Who is the talkative orphan girl?",
+      "choices": [
+        "Anne Shirley",
+        "Diana Barry",
+        "Marilla Cuthbert",
+        "Matthew Cuthbert"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "aog-002",
+      "q": "What is the name of the farm?",
+      "choices": [
+        "White Way",
+        "Green Gables",
+        "The Lake of Shining Waters",
+        "Avonlea"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "aog-003",
+      "q": "Who are the older siblings who adopt Anne?",
+      "choices": [
+        "The Barrys",
+        "The Allans",
+        "Marilla and Matthew Cuthbert",
+        "The Sloanes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "aog-004",
+      "q": "Who is Anne's best friend?",
+      "choices": [
+        "Rachel Lynde",
+        "Josie Pye",
+        "Ruby Gillis",
+        "Diana Barry"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "aog-005",
+      "q": "What is the name of Anne's imagined lake?",
+      "choices": [
+        "The Lake of Shining Waters",
+        "The Silver Pool",
+        "The Blue Water",
+        "The Green Lake"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "aog-006",
+      "q": "What is the name of Anne's hair color she hates?",
+      "choices": [
+        "Blonde",
+        "Red",
+        "Brown",
+        "Black"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "aog-007",
+      "q": "What is the name of the village?",
+      "choices": [
+        "Bright River",
+        "Carmody",
+        "Avonlea",
+        "Charlottetown"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "aog-008",
+      "q": "What is the name of Anne's school?",
+      "choices": [
+        "Queens",
+        "Redmond",
+        "Kingsport",
+        "Avonlea school"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "aog-009",
+      "q": "What is the name of the tall handsome classmate?",
+      "choices": [
+        "Gilbert Blythe",
+        "Billy Andrews",
+        "Charlie Sloane",
+        "Fred Wright"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "aog-010",
+      "q": "What is the name of the strict neighbor?",
+      "choices": [
+        "Marilla",
+        "Rachel Lynde",
+        "Diana",
+        "Josie"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "aog-011",
+      "q": "What is the name of the author?",
+      "choices": [
+        "Louisa May Alcott",
+        "Frances Hodgson Burnett",
+        "L.M. Montgomery",
+        "Lucy Maud Montgomery only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "aog-012",
+      "q": "What is the name of Anne's dramatic nature?",
+      "choices": [
+        "Quiet and shy",
+        "Angry and mean",
+        "Sleepy",
+        "Imaginative and dramatic"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "aog-013",
+      "q": "What is the name of the house Matthew builds a path to?",
+      "choices": [
+        "The White Way of Delight",
+        "The Red Path",
+        "The Green Road",
+        "The Blue Trail"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "aog-014",
+      "q": "What is the name of Anne's college?",
+      "choices": [
+        "Avonlea",
+        "Queens / Redmond",
+        "Carmody",
+        "Charlottetown"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "aog-015",
+      "q": "What is the name of Anne's adopted family?",
+      "choices": [
+        "The Barrys",
+        "The Lyndes",
+        "The Cuthberts",
+        "The Pyes"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "aog-016",
+      "q": "What is the name of Anne's love of reading?",
+      "choices": [
+        "She hates books",
+        "She only cooks",
+        "She only farms",
+        "She loves books and stories"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "aog-017",
+      "q": "What is the name of the famous pig?",
+      "choices": [
+        "Diana's stories / no famous pig",
+        "Wilbur",
+        "Babe",
+        "Porky"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "aog-018",
+      "q": "What is the name of Anne's competition with Gilbert?",
+      "choices": [
+        "A cooking contest",
+        "Academic rivalry",
+        "A dance-off",
+        "A race"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "aog-019",
+      "q": "What is the name of the setting?",
+      "choices": [
+        "Nova Scotia",
+        "Ontario",
+        "Prince Edward Island",
+        "Quebec"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "aog-020",
+      "q": "What is the name of the famous lake near Green Gables?",
+      "choices": [
+        "The Silver Pool",
+        "The Blue Water",
+        "The Green Lake",
+        "The Lake of Shining Waters"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "aog-021",
+      "q": "What is the name of Anne's quote-y joy?",
+      "choices": [
+        "Kindred spirits",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "aog-022",
+      "q": "What is the name of the house with green gables?",
+      "choices": [
+        "White Way",
+        "Green Gables",
+        "Avonlea",
+        "Carmody"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "aog-023",
+      "q": "What is the name of Matthew's shy kindness?",
+      "choices": [
+        "Loud anger",
+        "Silent mean",
+        "Quiet love",
+        "Sleepy boring"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "aog-024",
+      "q": "What is the name of Marilla's strictness?",
+      "choices": [
+        "Mean only",
+        "Sleepy",
+        "Absent",
+        "Firm but caring"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "aog-025",
+      "q": "What is the name of the book's genre?",
+      "choices": [
+        "Classic coming-of-age",
+        "Cooking",
+        "Banking",
+        "Fashion"
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "id": "a-wrinkle-in-time",
+  "name": "A Wrinkle in Time",
+  "questions": [
+    {
+      "id": "awt-001",
+      "q": "Who is the young girl who travels through space and time?",
+      "choices": [
+        "Meg Murry",
+        "Calvin O'Keefe",
+        "Charles Wallace",
+        "Mrs. Whatsit"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "awt-002",
+      "q": "Who is Meg's gifted little brother?",
+      "choices": [
+        "Calvin",
+        "Charles Wallace",
+        "Sandy",
+        "Dennys"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "awt-003",
+      "q": "Who is Meg's friend who joins the journey?",
+      "choices": [
+        "Charles Wallace",
+        "Sandy",
+        "Calvin O'Keefe",
+        "Dennys"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "awt-004",
+      "q": "Who are the three mysterious guides?",
+      "choices": [
+        "Mrs. Whatsit only",
+        "The Misses only",
+        "The Witches only",
+        "Mrs. Whatsit, Mrs. Who, and Mrs. Which"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "awt-005",
+      "q": "Who is Meg's father who is missing?",
+      "choices": [
+        "Dr. Alex Murry",
+        "Dr. Calvin",
+        "Dr. Jenkins",
+        "Dr. Who"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "awt-006",
+      "q": "What is the name of the evil force?",
+      "choices": [
+        "The Dark",
+        "The Black Thing / IT",
+        "The Blob",
+        "The Void"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "awt-007",
+      "q": "What is the name of the planet of perfect order?",
+      "choices": [
+        "Earth",
+        "Uriel",
+        "Camazotz",
+        "Orion"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "awt-008",
+      "q": "What is the name of the joyful planet of creatures?",
+      "choices": [
+        "Camazotz",
+        "Earth",
+        "Orion",
+        "Uriel"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "awt-009",
+      "q": "What is the name of the travel method?",
+      "choices": [
+        "A tesseract / wrinkling time",
+        "A spaceship",
+        "A train",
+        "A bus"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "awt-010",
+      "q": "Who is the author?",
+      "choices": [
+        "Lois Lowry",
+        "Madeleine L'Engle",
+        "C.S. Lewis",
+        "Ursula K. Le Guin"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "awt-011",
+      "q": "What is Meg's main strength?",
+      "choices": [
+        "Super strength",
+        "Flying",
+        "Love and stubbornness",
+        "Invisibility"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "awt-012",
+      "q": "What is Charles Wallace's gift?",
+      "choices": [
+        "Flying",
+        "Super strength",
+        "Invisibility",
+        "Mind reading / intelligence"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "awt-013",
+      "q": "What is Calvin's gift?",
+      "choices": [
+        "Empathy and communication",
+        "Flying",
+        "Super strength",
+        "Invisibility"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "awt-014",
+      "q": "What is the name of the shadowy evil?",
+      "choices": [
+        "The Red Thing",
+        "The Black Thing",
+        "The Green Thing",
+        "The Blue Thing"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "awt-015",
+      "q": "What is the name of the happy medium?",
+      "choices": [
+        "The Happy Large",
+        "The Happy Small",
+        "The Happy Medium",
+        "The Happy High"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "awt-016",
+      "q": "What is the name of the twins?",
+      "choices": [
+        "Calvin and Charles",
+        "Meg and Charles",
+        "Alex and Kate",
+        "Sandy and Dennys"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "awt-017",
+      "q": "What is the name of Meg's mother?",
+      "choices": [
+        "Dr. Kate Murry",
+        "Mrs. Whatsit",
+        "Mrs. Who",
+        "Mrs. Which"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "awt-018",
+      "q": "What is the name of the brain on Camazotz?",
+      "choices": [
+        "The Boss",
+        "IT",
+        "The Core",
+        "The One"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "awt-019",
+      "q": "What is the name of the book's theme?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Love beats evil",
+        "Only sports"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "awt-020",
+      "q": "What is the name of the series?",
+      "choices": [
+        "The Space Trio",
+        "The Love Duo",
+        "The Wind Four",
+        "The Time Quintet"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "awt-021",
+      "q": "What is the name of the first book?",
+      "choices": [
+        "A Wrinkle in Time",
+        "A Wind in the Door",
+        "A Swiftly Tilting Planet",
+        "Many Waters"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "awt-022",
+      "q": "What is the name of the second book?",
+      "choices": [
+        "A Wrinkle in Time",
+        "A Wind in the Door",
+        "A Swiftly Tilting Planet",
+        "Many Waters"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "awt-023",
+      "q": "What is the name of the family's home?",
+      "choices": [
+        "A castle",
+        "A spaceship",
+        "A house with a scientist dad",
+        "A farm"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "awt-024",
+      "q": "What is the name of the travel device idea?",
+      "choices": [
+        "Teleporter",
+        "Time machine",
+        "Portal gun",
+        "Tesseract"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "awt-025",
+      "q": "What is the name of the book's genre?",
+      "choices": [
+        "Science fantasy",
+        "Cooking",
+        "Banking",
+        "Fashion"
+      ],
+      "correct": 0
+    }
+  ]
+}

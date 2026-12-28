@@ -1,0 +1,281 @@
+{
+  "id": "victorious",
+  "name": "Victorious",
+  "questions": [
+    {
+      "id": "vic-001",
+      "q": "Who is the teen who lands a spot at Hollywood Arts?",
+      "choices": [
+        "Tori Vega",
+        "Cat Valentine",
+        "Jade West",
+        "Beck Oliver"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vic-002",
+      "q": "What is the name of the performing arts school?",
+      "choices": [
+        "Burbank High",
+        "Hollywood Arts",
+        "Victorious High",
+        "LA Prep"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vic-003",
+      "q": "Who is Tori's red-haired best friend?",
+      "choices": [
+        "Jade West",
+        "Trina Vega",
+        "Cat Valentine",
+        "Robbie Shapiro"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vic-004",
+      "q": "Who is Tori's dramatic older sister?",
+      "choices": [
+        "Cat Valentine",
+        "Jade West",
+        "Andre Harris",
+        "Trina Vega"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vic-005",
+      "q": "Who is the talented musician friend?",
+      "choices": [
+        "Andre Harris",
+        "Robbie Shapiro",
+        "Beck Oliver",
+        "Sinjin"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vic-006",
+      "q": "Who is the moody girl who dates Beck?",
+      "choices": [
+        "Cat Valentine",
+        "Jade West",
+        "Tori Vega",
+        "Trina Vega"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vic-007",
+      "q": "Who is the handsome actor boyfriend?",
+      "choices": [
+        "Andre Harris",
+        "Robbie Shapiro",
+        "Beck Oliver",
+        "Sinjin"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vic-008",
+      "q": "Who is the ventriloquist friend with a puppet?",
+      "choices": [
+        "Andre Harris",
+        "Beck Oliver",
+        "Sinjin",
+        "Robbie Shapiro"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vic-009",
+      "q": "What is the name of Robbie's puppet?",
+      "choices": [
+        "Rex Powers",
+        "Mr. Wood",
+        "Captain Kid",
+        "Puppet Bob"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vic-010",
+      "q": "Who is the teacher/vice principal at the school?",
+      "choices": [
+        "Mrs. Lee",
+        "Mr. Sikowitz",
+        "Principal Vega",
+        "Ms. Harper"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vic-011",
+      "q": "What city is the show set in?",
+      "choices": [
+        "New York",
+        "Chicago",
+        "Los Angeles",
+        "Miami"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vic-012",
+      "q": "What is Tori's main talent?",
+      "choices": [
+        "Painting",
+        "Cooking",
+        "Basketball",
+        "Singing"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vic-013",
+      "q": "What is Andre's main talent?",
+      "choices": [
+        "Music",
+        "Acting only",
+        "Dancing only",
+        "Painting"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vic-014",
+      "q": "What kind of showcases do students put on?",
+      "choices": [
+        "Talent showcases",
+        "Science fairs",
+        "Cooking contests",
+        "Track meets"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vic-015",
+      "q": "Who plays Tori?",
+      "choices": [
+        "Ariana Grande",
+        "Jennette McCurdy",
+        "Victoria Justice",
+        "Dove Cameron"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vic-016",
+      "q": "Who plays Cat?",
+      "choices": [
+        "Victoria Justice",
+        "Jennette McCurdy",
+        "Elizabeth Gillies",
+        "Ariana Grande"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vic-017",
+      "q": "Who plays Jade?",
+      "choices": [
+        "Elizabeth Gillies",
+        "Ariana Grande",
+        "Victoria Justice",
+        "Jennette McCurdy"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vic-018",
+      "q": "What is the show's sister series?",
+      "choices": [
+        "iCarly",
+        "Sam & Cat",
+        "Drake & Josh",
+        "Henry Danger"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vic-019",
+      "q": "What is the name of the school's big performance energy?",
+      "choices": [
+        "Sports only",
+        "Farming only",
+        "Stage and song",
+        "Banking only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vic-020",
+      "q": "What is Jade's usual mood?",
+      "choices": [
+        "Sleepy",
+        "Silent",
+        "Boring",
+        "Sarcastic and intense"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vic-021",
+      "q": "What is Cat's usual mood?",
+      "choices": [
+        "Bubbly and sweet",
+        "Angry",
+        "Silent",
+        "Mean"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vic-022",
+      "q": "What classes do students take at Hollywood Arts?",
+      "choices": [
+        "Performing arts classes",
+        "Mathletes",
+        "Debate club",
+        "Chess club"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vic-023",
+      "q": "What is the show's network?",
+      "choices": [
+        "Disney Channel",
+        "Cartoon Network",
+        "Nickelodeon",
+        "PBS"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vic-024",
+      "q": "What is the name of Tori's first big song moment?",
+      "choices": [
+        "Thank U Next",
+        "7 Rings",
+        "Problem",
+        "Make It Shine"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vic-025",
+      "q": "What is the show's heart?",
+      "choices": [
+        "Finding your voice",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    }
+  ]
+}
