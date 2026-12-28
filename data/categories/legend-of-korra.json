@@ -1,0 +1,281 @@
+{
+  "id": "legend-of-korra",
+  "name": "Legend of Korra",
+  "questions": [
+    {
+      "id": "lok-001",
+      "q": "Who is the new Avatar after Aang?",
+      "choices": [
+        "Korra",
+        "Asami",
+        "Mako",
+        "Bolin"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lok-002",
+      "q": "What is Korra's native nation?",
+      "choices": [
+        "Earth Kingdom",
+        "Water Tribe",
+        "Fire Nation",
+        "Air Nomads"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "lok-003",
+      "q": "Who is Korra's airbending teacher?",
+      "choices": [
+        "Aang",
+        "Mako",
+        "Tenzin",
+        "Bolin"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "lok-004",
+      "q": "Who are Korra's pro-bender friends?",
+      "choices": [
+        "Asami and Tenzin",
+        "Iroh and Zuko",
+        "Lin and Suyin",
+        "Mako and Bolin"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "lok-005",
+      "q": "Who is Korra's inventor friend?",
+      "choices": [
+        "Asami Sato",
+        "Mako",
+        "Bolin",
+        "Lin Beifong"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lok-006",
+      "q": "What is the name of the city Korra moves to?",
+      "choices": [
+        "Ba Sing Se",
+        "Republic City",
+        "Zaofu",
+        "Omak"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "lok-007",
+      "q": "What is the name of Korra's animal guide?",
+      "choices": [
+        "Appa",
+        "Momo",
+        "Naga the polar bear dog",
+        "Oogi"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "lok-008",
+      "q": "What is the name of the metalbending police chief?",
+      "choices": [
+        "Suyin",
+        "Toph",
+        "Kya",
+        "Lin Beifong"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "lok-009",
+      "q": "Who is Aang and Katara's son?",
+      "choices": [
+        "Tenzin",
+        "Bumi",
+        "Kya",
+        "Rohan"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lok-010",
+      "q": "What show is Legend of Korra a sequel to?",
+      "choices": [
+        "The Dragon Prince",
+        "Avatar: The Last Airbender",
+        "The Owl House",
+        "Amphibia"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "lok-011",
+      "q": "What is Korra's first bending element?",
+      "choices": [
+        "Earth",
+        "Fire",
+        "Water",
+        "Air"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "lok-012",
+      "q": "What is the name of the equalist villain?",
+      "choices": [
+        "Zaheer",
+        "Kuvira",
+        "Unalaq",
+        "Amon"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "lok-013",
+      "q": "What is the name of the anarchist airbender villain?",
+      "choices": [
+        "Zaheer",
+        "Amon",
+        "Kuvira",
+        "Unalaq"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lok-014",
+      "q": "What is the name of the metal empire villain?",
+      "choices": [
+        "Amon",
+        "Kuvira",
+        "Zaheer",
+        "Unalaq"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "lok-015",
+      "q": "What is the name of Korra's pro-bending sport?",
+      "choices": [
+        "Pro-soccer",
+        "Pro-basketball",
+        "Pro-bending",
+        "Pro-hockey"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "lok-016",
+      "q": "What is the name of the spirit world?",
+      "choices": [
+        "The Human World",
+        "The Metal World",
+        "The Air World",
+        "The Spirit World"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "lok-017",
+      "q": "What is the name of the metal city?",
+      "choices": [
+        "Zaofu",
+        "Republic City",
+        "Ba Sing Se",
+        "Omak"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lok-018",
+      "q": "What network aired Legend of Korra?",
+      "choices": [
+        "Disney Channel",
+        "Nickelodeon",
+        "Cartoon Network",
+        "PBS"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "lok-019",
+      "q": "What are the four nations?",
+      "choices": [
+        "North, South, East, West",
+        "Red, Blue, Green, Yellow",
+        "Water, Earth, Fire, Air",
+        "Earth, Wind, Fire, Water"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "lok-020",
+      "q": "What is the Avatar's cycle?",
+      "choices": [
+        "A random draw",
+        "Only air",
+        "Only fire",
+        "The cycle of the four nations"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "lok-021",
+      "q": "Who founded the White Lotus society?",
+      "choices": [
+        "The White Lotus",
+        "The Red Lotus",
+        "The Order",
+        "The Guild"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lok-022",
+      "q": "What is Korra's role as Avatar?",
+      "choices": [
+        "A chef",
+        "Bridge between worlds",
+        "A pilot",
+        "A banker"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "lok-023",
+      "q": "What is Korra's polar bear dog named?",
+      "choices": [
+        "Appa",
+        "Momo",
+        "Naga",
+        "Oogi"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "lok-024",
+      "q": "What is the name of Korra's polar bear dog?",
+      "choices": [
+        "Naga",
+        "Appa",
+        "Momo",
+        "Oogi"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lok-025",
+      "q": "What is the name of the show's bending arts?",
+      "choices": [
+        "The four elements",
+        "The three arts",
+        "The two paths",
+        "The one way"
+      ],
+      "correct": 0
+    }
+  ]
+}

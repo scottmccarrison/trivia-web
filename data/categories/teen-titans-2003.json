@@ -1,0 +1,281 @@
+{
+  "id": "teen-titans-2003",
+  "name": "Teen Titans (2003)",
+  "questions": [
+    {
+      "id": "ttn-001",
+      "q": "Who is the leader of the Teen Titans?",
+      "choices": [
+        "Robin",
+        "Starfire",
+        "Cyborg",
+        "Raven"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ttn-002",
+      "q": "Who is the Tamaranean princess?",
+      "choices": [
+        "Raven",
+        "Starfire",
+        "Terra",
+        "Blackfire"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ttn-003",
+      "q": "Who is the half-demon empath?",
+      "choices": [
+        "Starfire",
+        "Terra",
+        "Raven",
+        "Blackfire"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ttn-004",
+      "q": "Who is the half-robot hero?",
+      "choices": [
+        "Robin",
+        "Beast Boy",
+        "Raven",
+        "Cyborg"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ttn-005",
+      "q": "Who is the green shape-shifter?",
+      "choices": [
+        "Beast Boy",
+        "Cyborg",
+        "Robin",
+        "Raven"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ttn-006",
+      "q": "What is the name of the Titans' home city?",
+      "choices": [
+        "Gotham",
+        "Jump City",
+        "Metropolis",
+        "Star City"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ttn-007",
+      "q": "Who is the main villain with one eye?",
+      "choices": [
+        "Brother Blood",
+        "Trigon",
+        "Slade",
+        "H.I.V.E."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ttn-008",
+      "q": "What is the name of the tower they live in?",
+      "choices": [
+        "Titans Cave",
+        "Titans Base",
+        "Titans HQ",
+        "Titans Tower"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ttn-009",
+      "q": "Who is Robin's secret identity connected to?",
+      "choices": [
+        "Batman's sidekick / Dick Grayson",
+        "Superman",
+        "Flash",
+        "Aquaman"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ttn-010",
+      "q": "What is Beast Boy's favorite color?",
+      "choices": [
+        "Red",
+        "Green",
+        "Blue",
+        "Purple"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ttn-011",
+      "q": "Who is the wild girl who can move earth?",
+      "choices": [
+        "Starfire",
+        "Raven",
+        "Terra",
+        "Blackfire"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ttn-012",
+      "q": "What is the name of the villainous brother of Starfire?",
+      "choices": [
+        "Slade",
+        "Trigon",
+        "Brother Blood",
+        "Blackfire"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ttn-013",
+      "q": "What is the name of Raven's demon father?",
+      "choices": [
+        "Trigon",
+        "Slade",
+        "Blood",
+        "Deathstroke"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ttn-014",
+      "q": "What is the name of the show's anime-style look?",
+      "choices": [
+        "Live action",
+        "Anime-influenced animation",
+        "Stop motion",
+        "Puppetry"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ttn-015",
+      "q": "What is the name of the villain group?",
+      "choices": [
+        "The Foot",
+        "The League",
+        "H.I.V.E.",
+        "The Hand"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ttn-016",
+      "q": "What is Robin's weapon?",
+      "choices": [
+        "A sword",
+        "A bow",
+        "A lasso",
+        "A bo staff / birdarangs"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ttn-017",
+      "q": "What is Starfire's power?",
+      "choices": [
+        "Starbolts / energy blasts",
+        "Water bending",
+        "Earth bending",
+        "Fire bending only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ttn-018",
+      "q": "What is Raven's power?",
+      "choices": [
+        "Super strength",
+        "Dark magic / empathy",
+        "Speed",
+        "Flying only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ttn-019",
+      "q": "What is Cyborg's power?",
+      "choices": [
+        "Magic",
+        "Shape-shifting",
+        "Tech and sonic cannon",
+        "Plant control"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ttn-020",
+      "q": "What is the name of the show's network?",
+      "choices": [
+        "Disney Channel",
+        "Nickelodeon",
+        "PBS",
+        "Cartoon Network"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ttn-021",
+      "q": "What is the name of the chibi spinoff?",
+      "choices": [
+        "Teen Titans Go!",
+        "Teen Titans Now",
+        "Titans Chibi",
+        "Go Titans"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ttn-022",
+      "q": "Who trains the Teen Titans?",
+      "choices": [
+        "They train themselves",
+        "A wizard",
+        "A chef",
+        "A pilot"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ttn-023",
+      "q": "What is the name of the theme song style?",
+      "choices": [
+        "Classical",
+        "Country",
+        "Japanese-inspired rock",
+        "Opera"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ttn-024",
+      "q": "What is the name of the show's heart?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Only sports",
+        "Found family of heroes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ttn-025",
+      "q": "What is the name of the city's protector team?",
+      "choices": [
+        "Teen Titans",
+        "Justice League",
+        "Avengers",
+        "X-Men"
+      ],
+      "correct": 0
+    }
+  ]
+}
