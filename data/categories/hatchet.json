@@ -1,0 +1,281 @@
+{
+  "id": "hatchet",
+  "name": "Hatchet",
+  "questions": [
+    {
+      "id": "hat-001",
+      "q": "Who is the boy who survives alone in the wilderness?",
+      "choices": [
+        "Brian Robeson",
+        "Sam Gribley",
+        "Jack McKinley",
+        "Ralph Macchio"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hat-002",
+      "q": "What is the main tool Brian uses?",
+      "choices": [
+        "A sword",
+        "A hatchet",
+        "A flashlight",
+        "A compass"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hat-003",
+      "q": "Why does the plane Brian is on crash?",
+      "choices": [
+        "The pilot has a heart attack",
+        "A bird strike",
+        "Engine fire",
+        "A hijacking"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hat-004",
+      "q": "What is the name of the wilderness Brian survives in?",
+      "choices": [
+        "The Amazon",
+        "The Sahara",
+        "The Rockies",
+        "The Canadian wilderness"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hat-005",
+      "q": "Who is the author of Hatchet?",
+      "choices": [
+        "Gary Paulsen",
+        "Louis Sachar",
+        "Jerry Spinelli",
+        "Lois Lowry"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hat-006",
+      "q": "What does Brian learn to build?",
+      "choices": [
+        "A house",
+        "A shelter",
+        "A castle",
+        "A boat only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hat-007",
+      "q": "What does Brian learn to make fire with?",
+      "choices": [
+        "Matches only",
+        "A lighter",
+        "His hatchet and sparks",
+        "A torch"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hat-008",
+      "q": "What does Brian learn to eat?",
+      "choices": [
+        "Pizza",
+        "Candy",
+        "Sandwiches",
+        "Berries, fish, and small game"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hat-009",
+      "q": "What is the name of the lake where Brian lives?",
+      "choices": [
+        "L-shaped lake / the lake in the wilderness",
+        "Great Lake",
+        "Silver Lake",
+        "Blue Pond"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hat-010",
+      "q": "What is the name of Brian's biggest enemy?",
+      "choices": [
+        "A villain",
+        "Nature and loneliness",
+        "A teacher",
+        "A bully"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hat-011",
+      "q": "What is the name of the dangerous animal Brian faces?",
+      "choices": [
+        "A dinosaur",
+        "A dragon",
+        "A bear / wildlife",
+        "A shark"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hat-012",
+      "q": "What is the name of the rescue plane?",
+      "choices": [
+        "A helicopter only",
+        "A boat",
+        "A train",
+        "A plane that finally comes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hat-013",
+      "q": "What is the name of Brian's clothing problem?",
+      "choices": [
+        "He has almost no supplies",
+        "Too much luggage",
+        "A full kitchen",
+        "A wardrobe"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hat-014",
+      "q": "What other Hatchet books continue Brian's story?",
+      "choices": [
+        "Brian's Winter and later books",
+        "A cookbook",
+        "A travel guide",
+        "A math book"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hat-015",
+      "q": "What is the name of the survival skill of finding food?",
+      "choices": [
+        "Banking",
+        "Painting",
+        "Foraging and fishing",
+        "Singing"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hat-016",
+      "q": "What is the name of the weather challenge?",
+      "choices": [
+        "Sandstorms only",
+        "Heat only",
+        "Fog only",
+        "Storms and cold"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hat-017",
+      "q": "What is the name of Brian's mental strength?",
+      "choices": [
+        "He keeps trying",
+        "He gives up",
+        "He sleeps",
+        "He cries only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hat-018",
+      "q": "What is the name of the tool's other uses?",
+      "choices": [
+        "Cooking only",
+        "Cutting and sparking fire",
+        "Painting only",
+        "Writing only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hat-019",
+      "q": "What is the name of the fish Brian catches?",
+      "choices": [
+        "Dinosaur",
+        "Dragon",
+        "Fish from the lake",
+        "Unicorn"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hat-020",
+      "q": "What is the name of the plane's radio?",
+      "choices": [
+        "The radio works always",
+        "There is no radio",
+        "The radio is a phone",
+        "The radio is broken at first"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hat-021",
+      "q": "What is the name of the book's theme?",
+      "choices": [
+        "Courage and self-reliance",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hat-022",
+      "q": "What is the name of the shelter type?",
+      "choices": [
+        "Penthouse",
+        "Lean-to / brush shelter",
+        "Igloo",
+        "Castle"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hat-023",
+      "q": "What is the name of the book's setting season?",
+      "choices": [
+        "Winter only",
+        "Spring only",
+        "Summer into fall",
+        "Holiday only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hat-024",
+      "q": "What is the name of the author's outdoor experience?",
+      "choices": [
+        "He was a chef",
+        "He was a banker",
+        "He was a pilot",
+        "Gary Paulsen knew wilderness life"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hat-025",
+      "q": "What is the name of the survival genre?",
+      "choices": [
+        "Outdoor survival fiction",
+        "Cooking fiction",
+        "Banking fiction",
+        "Fashion fiction"
+      ],
+      "correct": 0
+    }
+  ]
+}

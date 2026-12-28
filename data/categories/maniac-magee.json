@@ -1,0 +1,281 @@
+{
+  "id": "maniac-magee",
+  "name": "Maniac Magee",
+  "questions": [
+    {
+      "id": "mmg-001",
+      "q": "What is the name of the legendary kid?",
+      "choices": [
+        "Jeffrey Lionel Magee",
+        "Amanda Beale",
+        "John McNab",
+        "Earl Grayson"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mmg-002",
+      "q": "What is the boy's nickname?",
+      "choices": [
+        "Magee",
+        "Maniac",
+        "Jeff",
+        "Legend"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mmg-003",
+      "q": "What is the town split between?",
+      "choices": [
+        "Two schools",
+        "Two sports",
+        "Two sides of town / East End and West End",
+        "Two shops"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mmg-004",
+      "q": "Who is the girl with the books?",
+      "choices": [
+        "Piper McNab",
+        "Hester",
+        "Mrs. Beale",
+        "Amanda Beale"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mmg-005",
+      "q": "What two things is Maniac famous for doing?",
+      "choices": [
+        "Running fast and untying knots",
+        "Cooking and painting",
+        "Singing and dancing",
+        "Reading and writing"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mmg-006",
+      "q": "Who is the old man Maniac befriends?",
+      "choices": [
+        "John McNab",
+        "Earl Grayson",
+        "Russell McNab",
+        "Amanda Beale"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mmg-007",
+      "q": "What is the name of the baseball rivalry?",
+      "choices": [
+        "Only school",
+        "Only cooking",
+        "Pickwell vs. East End",
+        "Only music"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mmg-008",
+      "q": "Who is the author?",
+      "choices": [
+        "Gary Paulsen",
+        "Louis Sachar",
+        "Lois Lowry",
+        "Jerry Spinelli"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mmg-009",
+      "q": "What is Maniac's big talent beyond running?",
+      "choices": [
+        "He can untie any knot",
+        "Cooking",
+        "Painting",
+        "Singing"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mmg-010",
+      "q": "What is the name of the house where Amanda lives?",
+      "choices": [
+        "The McNab house",
+        "The Beale house",
+        "The Grayson house",
+        "The Pickwell house"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mmg-011",
+      "q": "What is the name of the bully?",
+      "choices": [
+        "Earl Grayson",
+        "Amanda Beale",
+        "John McNab",
+        "Mars Bar"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mmg-012",
+      "q": "What is the name of the kid with the candy bar nickname?",
+      "choices": [
+        "John McNab",
+        "Earl Grayson",
+        "Piper",
+        "Mars Bar Thompson"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mmg-013",
+      "q": "What is the name of the book's theme?",
+      "choices": [
+        "Racism and belonging",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mmg-014",
+      "q": "What is the name of Maniac's running?",
+      "choices": [
+        "He walks slowly",
+        "He runs away and toward",
+        "He sleeps",
+        "He sits"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mmg-015",
+      "q": "What is the name of the book's town?",
+      "choices": [
+        "Oneville",
+        "Two Cities",
+        "Two Mills",
+        "Three Rivers"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mmg-016",
+      "q": "What is the name of the famous spaghetti?",
+      "choices": [
+        "Pasta",
+        "Pizza",
+        "Soup",
+        "No spaghetti"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mmg-017",
+      "q": "What is the name of the famous lake?",
+      "choices": [
+        "The lake he loves",
+        "The pool",
+        "The pond",
+        "The river"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mmg-018",
+      "q": "What is the name of Amanda's books?",
+      "choices": [
+        "Toys",
+        "Books she carries",
+        "Games",
+        "Tools"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mmg-019",
+      "q": "What is the name of Grayson's baseball past?",
+      "choices": [
+        "A chef",
+        "A banker",
+        "A minor league pitcher",
+        "A pilot"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mmg-020",
+      "q": "What is the name of the McNab house?",
+      "choices": [
+        "A quiet house",
+        "A castle",
+        "A spaceship",
+        "A wild house"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mmg-021",
+      "q": "What is the name of the book's genre?",
+      "choices": [
+        "Realistic fiction",
+        "Fantasy",
+        "Cooking",
+        "Banking"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mmg-022",
+      "q": "What is the name of Maniac's shoes?",
+      "choices": [
+        "Boots",
+        "His famous sneakers",
+        "Sandals",
+        "Bare feet only"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mmg-023",
+      "q": "What is the name of the end of the book?",
+      "choices": [
+        "He leaves forever",
+        "He becomes a chef",
+        "Maniac helps unite people",
+        "He becomes a pilot"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mmg-024",
+      "q": "What is the name of the author's other book?",
+      "choices": [
+        "Hatchet",
+        "Holes",
+        "The Giver",
+        "Wringer / Stargirl"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mmg-025",
+      "q": "What is the name of the book's heart?",
+      "choices": [
+        "Finding family and home",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    }
+  ]
+}
