@@ -29,9 +29,9 @@
       "q": "On which continent is Saint Kitts and Nevis located?",
       "choices": [
         "North America",
-        "Insular Oceania",
+        "Australia",
         "Europe",
-        "Eurasia"
+        "Antarctica"
       ],
       "correct": 0
     },
@@ -59,12 +59,12 @@
     },
     {
       "id": "cge-006",
-      "q": "Which of these countries is NOT a part of the Asian continent?",
+      "q": "Which of these countries is NOT in Asia?",
       "choices": [
-        "Georgia",
-        "Russia",
         "Singapore",
-        "Suriname"
+        "Malaysia",
+        "Suriname",
+        "Thailand"
       ],
       "correct": 2
     },
@@ -74,32 +74,32 @@
       "choices": [
         "Asia",
         "North America",
-        "Eurasia",
+        "Europe",
         "South America"
       ],
       "correct": 1
     },
     {
       "id": "cge-008",
-      "q": "In which ocean is the Runion island?",
+      "q": "In which ocean is the island of Reunion?",
       "choices": [
         "Atlantic Ocean",
-        "South Pacific Ocean",
-        "North Pacific Ocean",
+        "Arctic Ocean",
+        "Pacific Ocean",
         "Indian Ocean"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "cge-009",
       "q": "On which continent is Guatemala located?",
       "choices": [
-        "Asia",
-        "Eurasia",
-        "Insular Oceania",
+        "South America",
+        "Europe",
+        "Africa",
         "North America"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "cge-010",
@@ -139,22 +139,22 @@
       "q": "On which continent is Antigua and Barbuda located?",
       "choices": [
         "North America",
-        "Eurasia",
-        "Insular Oceania",
+        "Europe",
+        "Australia",
         "Africa"
       ],
       "correct": 0
     },
     {
       "id": "cge-014",
-      "q": "Which is the world's longest river?",
+      "q": "Which is traditionally called the world's longest river?",
       "choices": [
-        "Missouri",
         "Amazon",
         "Yangtze",
+        "Mississippi",
         "Nile"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "cge-015",
@@ -162,7 +162,7 @@
       "choices": [
         "North America",
         "Asia",
-        "Insular Oceania",
+        "Australia",
         "Europe"
       ],
       "correct": 0
@@ -183,7 +183,7 @@
       "q": "On which continent is Dominica located?",
       "choices": [
         "North America",
-        "Insular Oceania",
+        "Australia",
         "Europe",
         "Oceania"
       ],
@@ -228,8 +228,8 @@
       "choices": [
         "Asia",
         "North America",
-        "Eurasia",
-        "Insular Oceania"
+        "Europe",
+        "Australia"
       ],
       "correct": 1
     },
@@ -251,7 +251,7 @@
         "Europe",
         "North America",
         "Oceania",
-        "Eurasia"
+        "Antarctica"
       ],
       "correct": 1
     },
@@ -262,7 +262,7 @@
         "Asia",
         "South America",
         "Europe",
-        "Eurasia"
+        "Antarctica"
       ],
       "correct": 0
     },
@@ -272,7 +272,7 @@
       "choices": [
         "Asia",
         "North America",
-        "Insular Oceania",
+        "Australia",
         "Europe"
       ],
       "correct": 0
@@ -281,7 +281,7 @@
       "id": "cge-026",
       "q": "On which continent is Costa Rica located?",
       "choices": [
-        "Insular Oceania",
+        "Australia",
         "Oceania",
         "Europe",
         "North America"
@@ -294,7 +294,7 @@
       "choices": [
         "South America",
         "North America",
-        "Insular Oceania",
+        "Australia",
         "Asia"
       ],
       "correct": 3
@@ -303,7 +303,7 @@
       "id": "cge-028",
       "q": "On which continent is Panama located?",
       "choices": [
-        "Insular Oceania",
+        "Australia",
         "Asia",
         "North America",
         "Oceania"
@@ -315,7 +315,7 @@
       "q": "On which continent is Yemen located?",
       "choices": [
         "Oceania",
-        "Insular Oceania",
+        "Australia",
         "Africa",
         "Asia"
       ],
@@ -328,7 +328,7 @@
         "Oceania",
         "North America",
         "Asia",
-        "Insular Oceania"
+        "Australia"
       ],
       "correct": 2
     },
@@ -338,7 +338,7 @@
       "choices": [
         "Africa",
         "North America",
-        "Eurasia",
+        "Europe",
         "Asia"
       ],
       "correct": 1
@@ -348,9 +348,9 @@
       "q": "On which continent is Kyrgyzstan located?",
       "choices": [
         "Asia",
-        "Insular Oceania",
+        "Australia",
         "Africa",
-        "Eurasia"
+        "Europe"
       ],
       "correct": 0
     },
@@ -370,9 +370,9 @@
       "q": "On which continent is Laos located?",
       "choices": [
         "Asia",
-        "Insular Oceania",
+        "Australia",
         "North America",
-        "Eurasia"
+        "Europe"
       ],
       "correct": 0
     },
@@ -403,7 +403,7 @@
       "q": "On which continent is Malaysia located?",
       "choices": [
         "South America",
-        "Insular Oceania",
+        "Australia",
         "North America",
         "Asia"
       ],
@@ -415,7 +415,7 @@
       "choices": [
         "Oceania",
         "North America",
-        "Eurasia",
+        "Europe",
         "Asia"
       ],
       "correct": 3
@@ -455,223 +455,223 @@
     },
     {
       "id": "cge-042",
-      "q": "On which continent is Qatar located?",
+      "q": "Which desert is the largest hot desert in the world?",
       "choices": [
-        "North America",
-        "Insular Oceania",
-        "Eurasia",
-        "Asia"
+        "Gobi",
+        "Sahara",
+        "Kalahari",
+        "Arabian"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "cge-043",
-      "q": "On which continent is Saudi Arabia located?",
+      "q": "What is the tallest mountain on Earth above sea level?",
       "choices": [
-        "North America",
-        "Africa",
-        "Asia",
-        "Eurasia"
+        "Mount Everest",
+        "K2",
+        "Kangchenjunga",
+        "Mount Fuji"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "cge-044",
-      "q": "On which continent is Sri Lanka located?",
+      "q": "Which river flows through the city of Cairo?",
       "choices": [
-        "Oceania",
-        "Africa",
-        "Asia",
-        "South America"
+        "The Congo",
+        "The Niger",
+        "The Nile",
+        "The Zambezi"
       ],
       "correct": 2
     },
     {
       "id": "cge-045",
-      "q": "On which continent is Syria located?",
+      "q": "What is the name of the sea between Europe and Africa?",
       "choices": [
-        "South America",
-        "Asia",
-        "Europe",
-        "Eurasia"
+        "The Mediterranean Sea",
+        "The Baltic Sea",
+        "The Red Sea",
+        "The North Sea"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "cge-046",
-      "q": "On which continent is Tajikistan located?",
+      "q": "Which country is shaped like a boot?",
       "choices": [
-        "Insular Oceania",
-        "North America",
-        "Asia",
-        "Africa"
+        "Greece",
+        "Portugal",
+        "Chile",
+        "Italy"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "cge-047",
-      "q": "On which continent is Taiwan located?",
+      "q": "What is the largest island in the world?",
       "choices": [
-        "Asia",
-        "North America",
-        "Europe",
-        "Africa"
+        "Greenland",
+        "Madagascar",
+        "Borneo",
+        "New Guinea"
       ],
       "correct": 0
     },
     {
       "id": "cge-048",
-      "q": "On which continent is Thailand located?",
+      "q": "Which U.S. state is the largest by area?",
       "choices": [
-        "Africa",
-        "North America",
-        "Europe",
-        "Asia"
+        "Texas",
+        "Alaska",
+        "California",
+        "Montana"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "cge-049",
-      "q": "On which continent is Turkmenistan located?",
+      "q": "What is the capital city of Australia?",
       "choices": [
-        "Asia",
-        "North America",
-        "South America",
-        "Eurasia"
+        "Canberra",
+        "Sydney",
+        "Melbourne",
+        "Perth"
       ],
       "correct": 0
     },
     {
       "id": "cge-050",
-      "q": "On which continent is United Arab Emirates located?",
+      "q": "Which mountain range runs along the border of France and Spain?",
       "choices": [
-        "Africa",
-        "Asia",
-        "Insular Oceania",
-        "South America"
+        "The Alps",
+        "The Carpathians",
+        "The Pyrenees",
+        "The Apennines"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "cge-051",
-      "q": "On which continent is Vietnam located?",
+      "q": "Which region includes countries such as Guatemala, Honduras, and Costa Rica?",
       "choices": [
-        "South America",
-        "Asia",
-        "Oceania",
-        "Africa"
+        "The Caribbean",
+        "Central America",
+        "The West Indies",
+        "Patagonia"
       ],
       "correct": 1
     },
     {
       "id": "cge-052",
-      "q": "On which continent is South Korea located?",
+      "q": "Which continent has no permanent human residents?",
       "choices": [
+        "Australia",
+        "Europe",
         "South America",
-        "Oceania",
-        "North America",
-        "Asia"
+        "Antarctica"
       ],
       "correct": 3
     },
     {
       "id": "cge-053",
-      "q": "On which continent is Afghanistan located?",
+      "q": "What is the longest mountain range in the world?",
       "choices": [
-        "Asia",
-        "South America",
-        "Europe",
-        "Eurasia"
+        "The Andes",
+        "The Rockies",
+        "The Himalayas",
+        "The Alps"
       ],
       "correct": 0
     },
     {
       "id": "cge-054",
-      "q": "On which continent is Bangladesh located?",
+      "q": "Which sea is the saltiest large body of water on Earth?",
       "choices": [
-        "North America",
-        "Eurasia",
-        "Asia",
-        "Insular Oceania"
+        "The Red Sea",
+        "The Dead Sea",
+        "The Black Sea",
+        "The Caspian Sea"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "cge-055",
-      "q": "On which continent is Mali located?",
+      "q": "What is the smallest country in the world by area?",
       "choices": [
-        "Africa",
-        "South America",
-        "North America",
-        "Asia"
+        "Vatican City",
+        "Monaco",
+        "San Marino",
+        "Liechtenstein"
       ],
       "correct": 0
     },
     {
       "id": "cge-056",
-      "q": "On which continent is Angola located?",
+      "q": "Which river is the longest in South America?",
       "choices": [
-        "Africa",
-        "Insular Oceania",
-        "Europe",
-        "North America"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "cge-057",
-      "q": "On which continent is Bhutan located?",
-      "choices": [
-        "Insular Oceania",
-        "Europe",
-        "Asia",
-        "North America"
+        "The Orinoco",
+        "The Parana",
+        "The Amazon",
+        "The Magdalena"
       ],
       "correct": 2
     },
     {
-      "id": "cge-058",
-      "q": "On which continent is Brunei located?",
+      "id": "cge-057",
+      "q": "What is the name of the imaginary line that divides Earth into Northern and Southern hemispheres?",
       "choices": [
-        "Insular Oceania",
-        "Asia",
-        "Eurasia",
-        "North America"
+        "The Equator",
+        "The Prime Meridian",
+        "The Tropic of Cancer",
+        "The International Date Line"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cge-058",
+      "q": "Which country has the most people in the world?",
+      "choices": [
+        "China",
+        "United States",
+        "Indonesia",
+        "India"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "cge-059",
+      "q": "What is the name of the large island country southeast of Africa?",
+      "choices": [
+        "Madagascar",
+        "Sri Lanka",
+        "Japan",
+        "Cuba"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cge-060",
+      "q": "Which ocean lies between the United States and Europe?",
+      "choices": [
+        "The Pacific Ocean",
+        "The Atlantic Ocean",
+        "The Indian Ocean",
+        "The Arctic Ocean"
       ],
       "correct": 1
     },
     {
-      "id": "cge-059",
-      "q": "On which continent is Tanzania located?",
+      "id": "cge-061",
+      "q": "What is the driest continent on Earth?",
       "choices": [
-        "Eurasia",
-        "North America",
-        "Europe",
-        "Africa"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "cge-060",
-      "q": "On which continent is Philippines located?",
-      "choices": [
-        "Oceania",
-        "South America",
-        "Europe",
+        "Antarctica",
+        "Africa",
+        "Australia",
         "Asia"
       ],
-      "correct": 3
-    },
-    {
-      "id": "cge-061",
-      "q": "On which continent is Central African Republic located?",
-      "choices": [
-        "Asia",
-        "Europe",
-        "Insular Oceania",
-        "Africa"
-      ],
-      "correct": 3
+      "correct": 0
     }
   ]
 }

@@ -70,14 +70,14 @@
     },
     {
       "id": "b99-007",
-      "q": "Who is Jake's food-loving best friend?",
+      "q": "What is the name of the 99th precinct's captain at the start of the series?",
       "choices": [
-        "Holt",
-        "Terry Jeffords",
-        "Charles Boyle",
-        "Scully"
+        "Captain Holt",
+        "Captain Dozerman",
+        "Captain Wuntch",
+        "Captain Pembroke"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "b99-008",
@@ -114,7 +114,7 @@
     },
     {
       "id": "b99-011",
-      "q": "What is the name of the bar the squad often visits in Brooklyn Nine-Nine?",
+      "q": "What is the name of the bar the 99th precinct squad often hangs out at?",
       "choices": [
         "The Brass Lantern",
         "Shaw's Bar",

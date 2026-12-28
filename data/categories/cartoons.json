@@ -70,14 +70,14 @@
     },
     {
       "id": "car-007",
-      "q": "What is Scooby-Doo's full name?",
+      "q": "Which Hanna-Barbera cartoon features a talking Great Dane who solves mysteries?",
       "choices": [
-        "Scooter Doo",
-        "Scoobert Doo",
-        "Scooby Dooby Doo",
-        "Scoobity Doo"
+        "Scooby-Doo",
+        "The Jetsons",
+        "Top Cat",
+        "Wacky Races"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "car-008",
@@ -840,14 +840,14 @@
     },
     {
       "id": "car-077",
-      "q": "Which character lives in a pineapple under the sea in \"SpongeBob SquarePants\"?",
+      "q": "Which cartoon character lives in a pineapple under the sea?",
       "choices": [
+        "SpongeBob SquarePants",
         "Patrick Star",
         "Squidward Tentacles",
-        "SpongeBob SquarePants",
-        "Mr. Krabs"
+        "Sandy Cheeks"
       ],
-      "correct": 2
+      "correct": 0
     }
   ]
 }
