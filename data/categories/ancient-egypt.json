@@ -1,0 +1,281 @@
+{
+  "id": "ancient-egypt",
+  "name": "Ancient Egypt",
+  "questions": [
+    {
+      "id": "aeg-001",
+      "q": "What river was central to ancient Egyptian life?",
+      "choices": [
+        "The Nile",
+        "The Amazon",
+        "The Tigris",
+        "The Yangtze"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "aeg-002",
+      "q": "What is the name of the writing system with picture-like symbols?",
+      "choices": [
+        "Cuneiform",
+        "Hieroglyphics",
+        "Latin",
+        "Alphabet"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "aeg-003",
+      "q": "What were Egyptian kings called?",
+      "choices": [
+        "Caesars",
+        "Sultans",
+        "Pharaohs",
+        "Tsars"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "aeg-004",
+      "q": "What are the famous tombs built for pharaohs?",
+      "choices": [
+        "Coliseums",
+        "Castles",
+        "Aqueducts",
+        "Pyramids"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "aeg-005",
+      "q": "What is the name of the process of preserving bodies?",
+      "choices": [
+        "Mummification",
+        "Fossilization",
+        "Cremation",
+        "Embalming only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "aeg-006",
+      "q": "What is the name of the writing material from a plant?",
+      "choices": [
+        "Parchment",
+        "Papyrus",
+        "Clay",
+        "Bamboo"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "aeg-007",
+      "q": "What animal-headed god of the dead is famous from Egypt?",
+      "choices": [
+        "Zeus",
+        "Odin",
+        "Anubis",
+        "Thor"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "aeg-008",
+      "q": "What is the name of the river flood that helped farming?",
+      "choices": [
+        "A drought",
+        "A tsunami",
+        "A blizzard",
+        "The Nile inundation / yearly flood"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "aeg-009",
+      "q": "What is the name of the sun god of ancient Egypt?",
+      "choices": [
+        "Ra",
+        "Anubis",
+        "Set",
+        "Horus"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "aeg-010",
+      "q": "What is the name of the stone that helped decode hieroglyphics?",
+      "choices": [
+        "The Black Stone",
+        "The Rosetta Stone",
+        "The Sphinx Stone",
+        "The Nile Tablet"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "aeg-011",
+      "q": "What were the pyramids of Giza built as?",
+      "choices": [
+        "Schools",
+        "Marketplaces",
+        "Royal tombs",
+        "Temples only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "aeg-012",
+      "q": "What is the name of the half-human, half-lion statue?",
+      "choices": [
+        "The Colossus",
+        "The Obelisk",
+        "The Lotus",
+        "The Sphinx"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "aeg-013",
+      "q": "What is the name of the Egyptian queens?",
+      "choices": [
+        "Pharaohs / queens and queens like Nefertiti",
+        "Emperors",
+        "Sultans",
+        "Czars"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "aeg-014",
+      "q": "What is the name of the reed plant used for boats and paper?",
+      "choices": [
+        "Wheat",
+        "Papyrus",
+        "Barley",
+        "Flax"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "aeg-015",
+      "q": "What is the name of the Egyptian goddess often with wings?",
+      "choices": [
+        "Hera",
+        "Athena",
+        "Isis",
+        "Freya"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "aeg-016",
+      "q": "What is the name of the last famous Egyptian queen?",
+      "choices": [
+        "Nefertiti",
+        "Hatshepsut",
+        "Nefertari",
+        "Cleopatra"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "aeg-017",
+      "q": "What did Egyptians believe about the afterlife?",
+      "choices": [
+        "Life continued after death",
+        "Nothing happened",
+        "People became animals",
+        "People slept forever"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "aeg-018",
+      "q": "What is the name of the book of spells for the afterlife?",
+      "choices": [
+        "Book of Life",
+        "Book of the Dead",
+        "Book of Kings",
+        "Book of Nile"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "aeg-019",
+      "q": "What is the name of the king's fancy head cloth?",
+      "choices": [
+        "Toga",
+        "Crown of thorns",
+        "Nemes",
+        "Hijab"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "aeg-020",
+      "q": "What is the name of the half-lion, half-human creature in Egyptian myth?",
+      "choices": [
+        "Griffin",
+        "Minotaur",
+        "Phoenix",
+        "Sphinx"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "aeg-021",
+      "q": "What is the name of the river that made farming possible?",
+      "choices": [
+        "Nile",
+        "Euphrates",
+        "Yellow River",
+        "Indus"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "aeg-022",
+      "q": "What is the name of the Egyptian god of the sun?",
+      "choices": [
+        "Set",
+        "Ra",
+        "Anubis",
+        "Horus"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "aeg-023",
+      "q": "What is the name of the tall stone pillar?",
+      "choices": [
+        "Pyramid",
+        "Ziggurat",
+        "Obelisk",
+        "Sphinx"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "aeg-024",
+      "q": "What is the name of the famous burial mask of a young pharaoh?",
+      "choices": [
+        "Cleopatra's crown",
+        "Ra's sun disk",
+        "Isis' wings",
+        "Tutankhamun's mask"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "aeg-025",
+      "q": "What is the name of the ancient Egyptian home for the dead?",
+      "choices": [
+        "Tomb",
+        "Farm",
+        "Market",
+        "School"
+      ],
+      "correct": 0
+    }
+  ]
+}

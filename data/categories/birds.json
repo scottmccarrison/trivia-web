@@ -1,0 +1,281 @@
+{
+  "id": "birds",
+  "name": "Birds",
+  "questions": [
+    {
+      "id": "brd-001",
+      "q": "What do all birds have that help them fly?",
+      "choices": [
+        "Feathers",
+        "Scales",
+        "Fur",
+        "Shells"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "brd-002",
+      "q": "What is the fastest bird in a dive?",
+      "choices": [
+        "Ostrich",
+        "Peregrine falcon",
+        "Eagle",
+        "Penguin"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "brd-003",
+      "q": "What is the largest living bird?",
+      "choices": [
+        "Emu",
+        "Albatross",
+        "Ostrich",
+        "Condor"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "brd-004",
+      "q": "What is a baby bird called?",
+      "choices": [
+        "Cub",
+        "Foal",
+        "Pup",
+        "Chick"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "brd-005",
+      "q": "What is a group of birds called?",
+      "choices": [
+        "A flock",
+        "A school",
+        "A pack",
+        "A pride"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "brd-006",
+      "q": "What do birds use to build nests?",
+      "choices": [
+        "Rocks only",
+        "Twigs and soft materials",
+        "Metal",
+        "Ice"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "brd-007",
+      "q": "What is the name for birds that fly south in winter?",
+      "choices": [
+        "Nocturnal birds",
+        "Flightless birds",
+        "Migratory birds",
+        "Songbirds"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "brd-008",
+      "q": "What is a bird's beak made of?",
+      "choices": [
+        "Bone",
+        "Cartilage",
+        "Tooth enamel",
+        "Keratin"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "brd-009",
+      "q": "What is the name for birds that cannot fly?",
+      "choices": [
+        "Flightless birds",
+        "Nocturnal birds",
+        "Songbirds",
+        "Raptors"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "brd-010",
+      "q": "What is the name of the sound a rooster makes?",
+      "choices": [
+        "Mooing",
+        "Crowing",
+        "Barking",
+        "Neighing"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "brd-011",
+      "q": "What do hummingbirds eat?",
+      "choices": [
+        "Carrion",
+        "Fish",
+        "Nectar",
+        "Rocks"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "brd-012",
+      "q": "What is the name of the world's largest flying bird?",
+      "choices": [
+        "Bald eagle",
+        "Pigeon",
+        "Robin",
+        "Wandering albatross"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "brd-013",
+      "q": "What do owls use to fly silently?",
+      "choices": [
+        "Soft feathers",
+        "Metal wings",
+        "Rubber feet",
+        "Glass eyes"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "brd-014",
+      "q": "What is the name for a baby owl?",
+      "choices": [
+        "Eaglet",
+        "Owlet",
+        "Duckling",
+        "Chick"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "brd-015",
+      "q": "What is the name of the hard scale on a bird's leg?",
+      "choices": [
+        "Scales and scutes",
+        "Fur",
+        "Scutes",
+        "Skin"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "brd-016",
+      "q": "What do penguins eat?",
+      "choices": [
+        "Seeds",
+        "Nuts",
+        "Grass",
+        "Fish and krill"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "brd-017",
+      "q": "What is the name of the flight feathers on a bird's wing?",
+      "choices": [
+        "Remiges",
+        "Coverts",
+        "Down",
+        "Filoplumes"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "brd-018",
+      "q": "What is a bird's chest bone called that helps with flight?",
+      "choices": [
+        "Femur",
+        "Keel / sternum",
+        "Tibia",
+        "Skull"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "brd-019",
+      "q": "What is the name for birds that hunt other animals?",
+      "choices": [
+        "Songbirds",
+        "Waterfowl",
+        "Raptors / birds of prey",
+        "Game birds"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "brd-020",
+      "q": "What is a group of crows called?",
+      "choices": [
+        "A school",
+        "A parade",
+        "A team",
+        "A murder"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "brd-021",
+      "q": "What is the name for the yearly process of replacing feathers?",
+      "choices": [
+        "Molting",
+        "Hibernating",
+        "Migrating",
+        "Nesting"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "brd-022",
+      "q": "What is the name for birds that live near water?",
+      "choices": [
+        "Desert birds",
+        "Waterfowl / aquatic birds",
+        "Forest birds",
+        "Cave birds"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "brd-023",
+      "q": "What do parrots use to crack nuts?",
+      "choices": [
+        "Paws",
+        "Hooves",
+        "Strong beaks",
+        "Claws only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "brd-024",
+      "q": "What is the name for a bird's home?",
+      "choices": [
+        "Den",
+        "Burrow",
+        "Cave",
+        "Nest"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "brd-025",
+      "q": "What do birds use to find food in mud?",
+      "choices": [
+        "Beaks",
+        "Paws",
+        "Hooves",
+        "Tails"
+      ],
+      "correct": 0
+    }
+  ]
+}

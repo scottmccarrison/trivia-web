@@ -1,0 +1,281 @@
+{
+  "id": "ocean-marine-biology",
+  "name": "Ocean & Marine Biology",
+  "questions": [
+    {
+      "id": "ocn-001",
+      "q": "What is the largest animal ever known to live on Earth?",
+      "choices": [
+        "Blue whale",
+        "African elephant",
+        "Whale shark",
+        "Colossal squid"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ocn-002",
+      "q": "What do we call warm-blooded ocean mammals that nurse their young?",
+      "choices": [
+        "Cartilaginous fish",
+        "Marine mammals",
+        "Crustaceans",
+        "Cephalopods"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ocn-003",
+      "q": "What do sharks have instead of bones?",
+      "choices": [
+        "Wood",
+        "Shell",
+        "Cartilage",
+        "Chitin"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ocn-004",
+      "q": "What is the name for a group of fish swimming together?",
+      "choices": [
+        "A flock",
+        "A pack",
+        "A swarm",
+        "A school"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ocn-005",
+      "q": "What animal is known as the gardener of the reef?",
+      "choices": [
+        "Parrotfish",
+        "Jellyfish",
+        "Stingray",
+        "Manatee"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ocn-006",
+      "q": "What do coral polyps build over time?",
+      "choices": [
+        "Sand castles",
+        "Coral reefs",
+        "Kelp forests",
+        "Ice shelves"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ocn-007",
+      "q": "What is the largest living structure built by living organisms?",
+      "choices": [
+        "The Amazon rainforest",
+        "The Grand Canyon",
+        "The Great Barrier Reef",
+        "The Himalayas"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ocn-008",
+      "q": "What is the name for animals that live near the seafloor?",
+      "choices": [
+        "Pelagic animals",
+        "Avian animals",
+        "Arboreal animals",
+        "Benthic animals"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ocn-009",
+      "q": "What gas do ocean plants and plankton produce that helps Earth?",
+      "choices": [
+        "Oxygen",
+        "Methane",
+        "Neon",
+        "Ozone"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ocn-010",
+      "q": "What is the name of the ocean zone with no sunlight?",
+      "choices": [
+        "The sunlit zone",
+        "The midnight zone / bathypelagic",
+        "The intertidal",
+        "The beach zone"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ocn-011",
+      "q": "What animal has three hearts?",
+      "choices": [
+        "Dolphin",
+        "Sea turtle",
+        "Octopus",
+        "Crab"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ocn-012",
+      "q": "What is the fastest fish in the ocean?",
+      "choices": [
+        "Goldfish",
+        "Seahorse",
+        "Clownfish",
+        "Sailfish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ocn-013",
+      "q": "What is the name for the hard outer covering of a crab?",
+      "choices": [
+        "Exoskeleton",
+        "Endoskeleton",
+        "Shell bone",
+        "Cartilage"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ocn-014",
+      "q": "What do sea turtles use to find beaches to lay eggs?",
+      "choices": [
+        "A map",
+        "Earth's magnetic field",
+        "A phone",
+        "A star chart"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ocn-015",
+      "q": "What is the name for baby fish?",
+      "choices": [
+        "Pups",
+        "Cubs",
+        "Fry",
+        "Calves"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ocn-016",
+      "q": "What is the name of the migration of whales between feeding and breeding?",
+      "choices": [
+        "Hibernation",
+        "Metamorphosis",
+        "Camouflage",
+        "Seasonal migration"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ocn-017",
+      "q": "What animal can change color to communicate and hide?",
+      "choices": [
+        "Cephalopods like octopus and cuttlefish",
+        "Blue whale",
+        "Hammerhead",
+        "Clownfish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ocn-018",
+      "q": "What is the name for the top predator of the ocean?",
+      "choices": [
+        "Sardine",
+        "Orca / killer whale",
+        "Sea urchin",
+        "Coral polyp"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ocn-019",
+      "q": "What do filter feeders like baleen whales eat?",
+      "choices": [
+        "Seaweed only",
+        "Rocks",
+        "Krill and small creatures",
+        "Sand"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ocn-020",
+      "q": "What is the name of the narrow strip of ocean near the shore?",
+      "choices": [
+        "Open ocean",
+        "Abyssal plain",
+        "Trench",
+        "Coastal zone"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ocn-021",
+      "q": "What is the deepest known ocean trench?",
+      "choices": [
+        "Mariana Trench",
+        "Java Trench",
+        "Puerto Rico Trench",
+        "Tonga Trench"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ocn-022",
+      "q": "What is the name for animals that live their whole lives in the open sea?",
+      "choices": [
+        "Benthic",
+        "Pelagic",
+        "Arboreal",
+        "Fossorial"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ocn-023",
+      "q": "What do scientists use to track ocean animals?",
+      "choices": [
+        "Guessing",
+        "Dreams",
+        "Tags and tracking devices",
+        "Dice rolls"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ocn-024",
+      "q": "What is the name of the process where coral loses its color?",
+      "choices": [
+        "Coral blooming",
+        "Coral baking",
+        "Coral melting",
+        "Coral bleaching"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ocn-025",
+      "q": "What is the name of the layer of ocean where most marine life is found?",
+      "choices": [
+        "Photic / sunlit zone",
+        "Hadopelagic",
+        "Abyssal",
+        "Bathyal"
+      ],
+      "correct": 0
+    }
+  ]
+}

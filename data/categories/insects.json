@@ -1,0 +1,281 @@
+{
+  "id": "insects",
+  "name": "Insects",
+  "questions": [
+    {
+      "id": "ins-001",
+      "q": "How many legs does an insect have?",
+      "choices": [
+        "Six",
+        "Four",
+        "Eight",
+        "Ten"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ins-002",
+      "q": "What is the hard outer covering of an insect called?",
+      "choices": [
+        "Endoskeleton",
+        "Exoskeleton",
+        "Shell",
+        "Spine"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ins-003",
+      "q": "What insect produces honey?",
+      "choices": [
+        "Ant",
+        "Beetle",
+        "Bee",
+        "Fly"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ins-004",
+      "q": "What insect is known for making silk?",
+      "choices": [
+        "Ladybug",
+        "Grasshopper",
+        "Dragonfly",
+        "Silkworm moth"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ins-005",
+      "q": "What is the name for young insects that look like adults but without wings?",
+      "choices": [
+        "Nymph",
+        "Larva",
+        "Pupa",
+        "Egg"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ins-006",
+      "q": "What stage comes after larva in complete metamorphosis?",
+      "choices": [
+        "Nymph",
+        "Pupa",
+        "Egg",
+        "Adult"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ins-007",
+      "q": "What insect is famous for its long migration and orange wings?",
+      "choices": [
+        "Luna moth",
+        "Firefly",
+        "Monarch butterfly",
+        "Stag beetle"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ins-008",
+      "q": "What do caterpillars turn into?",
+      "choices": [
+        "Beetles",
+        "Bees",
+        "Dragonflies",
+        "Butterflies or moths"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ins-009",
+      "q": "What is the name of the social insects that live in colonies?",
+      "choices": [
+        "Ants and bees",
+        "Butterflies",
+        "Dragonflies",
+        "Grasshoppers"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ins-010",
+      "q": "What do ants use to find their way?",
+      "choices": [
+        "Text messages",
+        "Pheromone trails",
+        "Maps",
+        "Radio"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ins-011",
+      "q": "What insect glows in the dark?",
+      "choices": [
+        "Housefly",
+        "Mosquito",
+        "Firefly",
+        "Moth"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ins-012",
+      "q": "What do bees make besides honey?",
+      "choices": [
+        "Silk",
+        "Maple syrup",
+        "Jelly",
+        "Wax"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ins-013",
+      "q": "What is the name for insects that eat plants?",
+      "choices": [
+        "Herbivores",
+        "Carnivores",
+        "Omnivores",
+        "Detritivores"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ins-014",
+      "q": "What is the study of insects called?",
+      "choices": [
+        "Ornithology",
+        "Entomology",
+        "Herpetology",
+        "Ichthyology"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ins-015",
+      "q": "What is the name for the body parts of an insect?",
+      "choices": [
+        "Head, chest, tail",
+        "Crown, body, legs",
+        "Head, thorax, abdomen",
+        "Shell, body, legs"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ins-016",
+      "q": "What do mosquitoes need to breed?",
+      "choices": [
+        "Desert sand",
+        "Snow",
+        "Lava",
+        "Stale water"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ins-017",
+      "q": "What insect is known for its loud buzz at night in summer?",
+      "choices": [
+        "Cicada",
+        "Ladybug",
+        "Butterfly",
+        "Bee"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ins-018",
+      "q": "What do dung beetles do?",
+      "choices": [
+        "Spin webs",
+        "Roll dung balls",
+        "Make honey",
+        "Migrate south"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ins-019",
+      "q": "What is a ladybug's favorite food?",
+      "choices": [
+        "Leaves",
+        "Wood",
+        "Aphids",
+        "Sand"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ins-020",
+      "q": "What is the name for insects that walk at night?",
+      "choices": [
+        "Diurnal",
+        "Arboreal",
+        "Aquatic",
+        "Nocturnal insects"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ins-021",
+      "q": "What do dragonflies eat?",
+      "choices": [
+        "Mosquitoes and small flies",
+        "Flowers",
+        "Wood",
+        "Rocks"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ins-022",
+      "q": "What is the name for a group of bees that swarm around a queen?",
+      "choices": [
+        "A flock",
+        "A colony",
+        "A school",
+        "A pride"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ins-023",
+      "q": "What is the name of the tube butterflies use to drink nectar?",
+      "choices": [
+        "Antenna",
+        "Thorax",
+        "Proboscis",
+        "Tarsus"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ins-024",
+      "q": "What insect is known for jumping high?",
+      "choices": [
+        "Beetle",
+        "Butterfly",
+        "Bee",
+        "Grasshopper"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ins-025",
+      "q": "What is the name of insects that live in water as larvae?",
+      "choices": [
+        "Aquatic insects / mosquito larvae",
+        "Desert beetles only",
+        "Cave crickets",
+        "Tree bark beetles"
+      ],
+      "correct": 0
+    }
+  ]
+}

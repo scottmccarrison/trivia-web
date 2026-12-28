@@ -1,0 +1,281 @@
+{
+  "id": "vikings",
+  "name": "Vikings",
+  "questions": [
+    {
+      "id": "vik-001",
+      "q": "What is the name of the Viking ships' style?",
+      "choices": [
+        "Longships",
+        "Galleons",
+        "Caravels",
+        "Junks"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vik-002",
+      "q": "What is the name of the Viking homeland region?",
+      "choices": [
+        "Iberia",
+        "Scandinavia",
+        "Anatolia",
+        "Mesopotamia"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vik-003",
+      "q": "What is the name of the Viking warriors' famous weapon?",
+      "choices": [
+        "Bows only",
+        "Spears only",
+        "Axes and swords",
+        "Shields only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vik-004",
+      "q": "What is the name of the Viking writing system?",
+      "choices": [
+        "Latin",
+        "Hieroglyphics",
+        "Cuneiform",
+        "Runes / Futhark"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vik-005",
+      "q": "What is the name of the Viking explorers who reached North America?",
+      "choices": [
+        "Norse / Leif Erikson's voyage",
+        "Phoenicians",
+        "Romans",
+        "Greeks"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vik-006",
+      "q": "What is the name of the Viking home after death for warriors?",
+      "choices": [
+        "Elysium",
+        "Valhalla",
+        "Nirvana",
+        "Heaven"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vik-007",
+      "q": "What is the name of the Viking god of thunder?",
+      "choices": [
+        "Odin",
+        "Loki",
+        "Thor",
+        "Tyr"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vik-008",
+      "q": "What is the name of the Viking all-father god?",
+      "choices": [
+        "Thor",
+        "Loki",
+        "Freyr",
+        "Odin"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vik-009",
+      "q": "What is the name of the Viking chief's home?",
+      "choices": [
+        "Longhouse",
+        "Igloo",
+        "Castle",
+        "Pyramid"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vik-010",
+      "q": "What is the name of the Viking traders who went east?",
+      "choices": [
+        "Vikings of Vinland only",
+        "Varangians / Norse traders",
+        "Phoenicians",
+        "Carthaginians"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vik-011",
+      "q": "What is the name of the Viking trickster god?",
+      "choices": [
+        "Thor",
+        "Odin",
+        "Loki",
+        "Tyr"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vik-012",
+      "q": "What is the name of the Viking burial ships?",
+      "choices": [
+        "Pyramids",
+        "Mounds only",
+        "Catacombs",
+        "Ship burials"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vik-013",
+      "q": "What is the name of the Viking navigators' tool?",
+      "choices": [
+        "Sunstones and stars",
+        "GPS",
+        "Compass only",
+        "Maps only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vik-014",
+      "q": "What is the name of the Viking settlers' colony in Greenland?",
+      "choices": [
+        "New Norway",
+        "Norse Greenland",
+        "Saga Land",
+        "Vinland"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vik-015",
+      "q": "What is the name of the Viking story-telling in verse?",
+      "choices": [
+        "Sonnets",
+        "Haiku",
+        "Sagas",
+        "Limericks"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vik-016",
+      "q": "What is the name of the Viking warriors who went raiding?",
+      "choices": [
+        "Knights",
+        "Samurai",
+        "Legionaries",
+        "Vikings / raiders"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vik-017",
+      "q": "What is the name of the Viking home region of Norway and Sweden?",
+      "choices": [
+        "Scandinavia",
+        "Iberia",
+        "Balkans",
+        "Levant"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vik-018",
+      "q": "What is the name of the Viking drinking hall?",
+      "choices": [
+        "Tea house",
+        "Mead hall",
+        "Tavern",
+        "Café"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vik-019",
+      "q": "What is the name of the Viking axe style?",
+      "choices": [
+        "Tomahawks",
+        "Battle axes only",
+        "Broad axes",
+        "Hatchets only"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "vik-020",
+      "q": "What is the name of the Viking language family?",
+      "choices": [
+        "Latin",
+        "Greek",
+        "Arabic",
+        "Old Norse"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vik-021",
+      "q": "What is the name of the Viking explorer credited with North America?",
+      "choices": [
+        "Leif Erikson",
+        "Columbus",
+        "Magellan",
+        "Marco Polo"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vik-022",
+      "q": "What is the name of the Viking goddess of love?",
+      "choices": [
+        "Athena",
+        "Freyja",
+        "Venus",
+        "Isis"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "vik-023",
+      "q": "What battle formation did Vikings use with overlapping shields?",
+      "choices": [
+        "Shield wall",
+        "Phalanx",
+        "Tortoise",
+        "Wedge"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vik-024",
+      "q": "What is the name of the Viking animal figureheads on ships?",
+      "choices": [
+        "Eagle only",
+        "Fish only",
+        "Lion only",
+        "Dragon or animal prow"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "vik-025",
+      "q": "What is the name of the Viking calendar-style year?",
+      "choices": [
+        "Seasons and moons",
+        "Months numbered",
+        "Roman calendar",
+        "Lunar zodiac"
+      ],
+      "correct": 0
+    }
+  ]
+}
