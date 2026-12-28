@@ -22,7 +22,7 @@
         "Black and white only",
         "Blue, yellow, black, green, and red"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "oly-003",
@@ -40,11 +40,11 @@
       "q": "How often are the Winter Olympics held?",
       "choices": [
         "Only once",
-        "Every four years (offset from Summer)",
+        "Every four years, offset from the Summer Games",
         "Every year",
         "Every ten years"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "oly-005",
@@ -61,12 +61,12 @@
       "id": "oly-006",
       "q": "What is the Olympic motto?",
       "choices": [
-        "Just do it",
-        "To infinity",
-        "Win forever",
+        "Just Do It",
+        "To Infinity and Beyond",
+        "Win Forever",
         "Citius, Altius, Fortius (Faster, Higher, Stronger)"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "oly-007",
@@ -74,7 +74,7 @@
       "choices": [
         "A lighthouse",
         "A campfire",
-        "The Olympic cauldron / flame",
+        "The Olympic cauldron and flame",
         "A candle"
       ],
       "correct": 2
@@ -83,12 +83,12 @@
       "id": "oly-008",
       "q": "What city hosted the 2012 Summer Olympics?",
       "choices": [
-        "Rio",
+        "Rio de Janeiro",
         "London",
         "Paris",
         "Tokyo"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "oly-009",
@@ -110,7 +110,7 @@
         "Sydney",
         "Rio de Janeiro"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "oly-011",
@@ -128,11 +128,11 @@
       "q": "What sport is NOT typically a Summer Olympic sport?",
       "choices": [
         "Gymnastics",
-        "Ice hockey (Winter)",
+        "Ice hockey",
         "Athletics",
         "Swimming"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "oly-013",
@@ -154,16 +154,16 @@
         "Bobsled",
         "Curling"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "oly-015",
       "q": "What is the marathon distance at the Olympics?",
       "choices": [
-        "100 m",
+        "100 meters",
         "1 mile",
-        "About 26.2 miles / 42.195 km",
-        "10 km"
+        "About 26.2 miles (42.195 km)",
+        "10 kilometers"
       ],
       "correct": 2
     },
@@ -176,7 +176,7 @@
         "A marathon",
         "A relay"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "oly-017",
@@ -198,15 +198,15 @@
         "Rowing",
         "Gymnastics"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "oly-019",
       "q": "What Olympic sport races on water in boats?",
       "choices": [
         "Cricket",
-        "Baseball (not always)",
-        "Rowing / canoe / kayak events",
+        "Baseball",
+        "Rowing, canoe, and kayak events",
         "Golf"
       ],
       "correct": 2
@@ -220,7 +220,7 @@
         "A stadium",
         "A museum"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "oly-021",
@@ -242,7 +242,7 @@
         "Boxing",
         "Sprint running"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "oly-023",
@@ -264,7 +264,7 @@
         "Paris",
         "Tokyo"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "oly-025",
@@ -272,8 +272,8 @@
       "choices": [
         "Greece",
         "France",
-        "USA",
-        "UK"
+        "The United States",
+        "The United Kingdom"
       ],
       "correct": 0
     }

@@ -8,7 +8,7 @@
       "choices": [
         "Roald Dahl",
         "Dr. Seuss",
-        "Roald Unicorn",
+        "J.K. Rowling",
         "C.S. Lewis"
       ],
       "correct": 0
@@ -22,7 +22,7 @@
         "Augustus Gloop",
         "Willy Wonka"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "won-003",
@@ -42,9 +42,9 @@
         "A boat",
         "A tour of the chocolate factory",
         "A school dance",
-        "A car"
+        "A bicycle"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "won-005",
@@ -66,7 +66,7 @@
         "Lazy",
         "Humble and good-hearted"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "won-007",
@@ -85,24 +85,13 @@
       "choices": [
         "Boring",
         "Mysterious and imaginative",
-        "Mean only",
-        "Sleepy only"
+        "Mean",
+        "Sleepy"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "won-009",
-      "q": "What is the name of the chocolate factory owner?",
-      "choices": [
-        "Willy Wonka",
-        "Walter Wonka",
-        "William Wonka",
-        "Willy Wanka"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "won-010",
       "q": "What is the name of Charlie's poor family home?",
       "choices": [
         "A mansion",
@@ -110,21 +99,10 @@
         "A hotel",
         "A tiny house near the factory"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "won-011",
-      "q": "What do the golden tickets get you?",
-      "choices": [
-        "Money",
-        "A house",
-        "A tour of the chocolate factory",
-        "A lifetime of chocolate only"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "won-012",
+      "id": "won-010",
       "q": "How many golden tickets are hidden?",
       "choices": [
         "One",
@@ -132,10 +110,10 @@
         "Three",
         "Ten"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "won-013",
+      "id": "won-011",
       "q": "What is the name of the girl who is a brat about gum?",
       "choices": [
         "Violet Beauregarde",
@@ -146,7 +124,7 @@
       "correct": 0
     },
     {
-      "id": "won-014",
+      "id": "won-012",
       "q": "What is the name of the boy who falls into the chocolate river?",
       "choices": [
         "Mike Teavee",
@@ -154,10 +132,10 @@
         "Veruca Salt",
         "Augustus Gloop"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "won-015",
+      "id": "won-013",
       "q": "What is the name of the girl who wants everything now?",
       "choices": [
         "Charlie Bucket",
@@ -168,7 +146,7 @@
       "correct": 2
     },
     {
-      "id": "won-016",
+      "id": "won-014",
       "q": "What is the name of the boy who loves TV?",
       "choices": [
         "Grandpa Joe",
@@ -176,10 +154,10 @@
         "Charlie Bucket",
         "Augustus Gloop"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "won-017",
+      "id": "won-015",
       "q": "Who goes to the factory with Charlie?",
       "choices": [
         "Grandpa Joe",
@@ -190,7 +168,7 @@
       "correct": 0
     },
     {
-      "id": "won-018",
+      "id": "won-016",
       "q": "What happens to Violet after chewing the gum?",
       "choices": [
         "She turns into a candy",
@@ -198,10 +176,10 @@
         "She shrinks",
         "She turns blue / becomes a blueberry"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "won-019",
+      "id": "won-017",
       "q": "What happens to Augustus in the chocolate river?",
       "choices": [
         "He wins chocolate",
@@ -212,7 +190,7 @@
       "correct": 2
     },
     {
-      "id": "won-020",
+      "id": "won-018",
       "q": "What happens to Veruca Salt?",
       "choices": [
         "She leaves early happy",
@@ -220,10 +198,10 @@
         "She wins a prize",
         "She turns into candy"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "won-021",
+      "id": "won-019",
       "q": "What happens to Mike Teavee?",
       "choices": [
         "He is shrunk by the TV machine",
@@ -234,7 +212,7 @@
       "correct": 0
     },
     {
-      "id": "won-022",
+      "id": "won-020",
       "q": "What does Charlie win at the end?",
       "choices": [
         "A chocolate bar",
@@ -242,10 +220,10 @@
         "A trip to space",
         "The chocolate factory"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "won-023",
+      "id": "won-021",
       "q": "What is the name of the Oompa-Loompas' song style?",
       "choices": [
         "They only dance",
@@ -256,18 +234,18 @@
       "correct": 2
     },
     {
-      "id": "won-024",
-      "q": "What is the name of the factory's most famous room besides the river?",
+      "id": "won-022",
+      "q": "What is the name of the room where Wonka invents new candies?",
       "choices": [
-        "The Fizzy Lifting Drink room",
         "The Inventing Room",
-        "The TV Room",
-        "The Candy Garden"
+        "The Nut Room",
+        "The Television Room",
+        "The Chocolate Room"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
-      "id": "won-025",
+      "id": "won-023",
       "q": "What drink makes you float?",
       "choices": [
         "Fizzy Lifting Drinks",
@@ -278,18 +256,18 @@
       "correct": 0
     },
     {
-      "id": "won-026",
-      "q": "What is the name of the squirrel room?",
+      "id": "won-024",
+      "q": "What do the squirrels do in the nut room?",
       "choices": [
-        "The Forest Room",
-        "The Squirrel School",
-        "The Nut Sorting Room",
-        "The Acorn Room"
+        "They sort good nuts from bad nuts",
+        "They crack coconuts",
+        "They climb trees",
+        "They make candy"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
-      "id": "won-027",
+      "id": "won-025",
       "q": "What happens to Veruca in the nut room?",
       "choices": [
         "She becomes a squirrel",
@@ -297,10 +275,10 @@
         "She gets nuts",
         "She wins a squirrel"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "won-028",
+      "id": "won-026",
       "q": "What is the name of the famous chocolate bar Charlie finds?",
       "choices": [
         "A Wonka bar",
@@ -311,40 +289,40 @@
       "correct": 0
     },
     {
-      "id": "won-029",
-      "q": "What is the name of Charlie's grandparents who share a bed?",
+      "id": "won-027",
+      "q": "How many grandparents live with Charlie's family?",
       "choices": [
-        "Only Grandpa George",
-        "Only Grandma Josephine",
-        "Only Grandma Georgina",
-        "Grandpa Joe and the others"
+        "Four",
+        "Two",
+        "Three",
+        "One"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "won-028",
+      "q": "What does Charlie's family eat most nights?",
+      "choices": [
+        "Cabbage soup",
+        "Chocolate cake",
+        "Bread and cheese",
+        "Pizza"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "won-029",
+      "q": "Who plays Willy Wonka in the 1971 movie?",
+      "choices": [
+        "Willy Wonka actor 3",
+        "Gene Wilder",
+        "Johnny Depp",
+        "Timothée Chalamet"
       ],
       "correct": 1
     },
     {
       "id": "won-030",
-      "q": "What is the name of the city where the factory is?",
-      "choices": [
-        "New York",
-        "Paris",
-        "The city near the Bucket home / unnamed town",
-        "London only"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "won-031",
-      "q": "What is the name of the 1971 movie Wonka actor who is iconic?",
-      "choices": [
-        "Willy Wonka actor 3",
-        "Gene Wilder",
-        "Johnny Depp",
-        "Timoth\u00e9e Chalamet"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "won-032",
       "q": "What is the name of the 2023 movie about young Wonka?",
       "choices": [
         "Wonka",
@@ -355,18 +333,18 @@
       "correct": 0
     },
     {
-      "id": "won-033",
+      "id": "won-031",
       "q": "Who plays young Wonka in the 2023 film?",
       "choices": [
         "Gene Wilder",
         "Johnny Depp",
         "Tom Holland",
-        "Timoth\u00e9e Chalamet"
+        "Timothée Chalamet"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "won-034",
+      "id": "won-032",
       "q": "What is the name of the TV / media machine room?",
       "choices": [
         "The Nut Room",
@@ -377,7 +355,7 @@
       "correct": 2
     },
     {
-      "id": "won-035",
+      "id": "won-033",
       "q": "What is the name of the chewing gum meal invention?",
       "choices": [
         "Magic gum",
@@ -385,10 +363,10 @@
         "Fizzy gum",
         "Blueberry gum"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "won-036",
+      "id": "won-034",
       "q": "What is the name of the famous chocolate river?",
       "choices": [
         "The Chocolate River",
@@ -399,18 +377,18 @@
       "correct": 0
     },
     {
-      "id": "won-037",
-      "q": "What is the name of the boat on the chocolate river?",
+      "id": "won-035",
+      "q": "What colour is the boat on the chocolate river in the 1971 film?",
       "choices": [
         "The chocolate train",
-        "The candy car",
+        "Pink",
         "The fudge ferry",
-        "The pink boat"
+        "Blue"
       ],
       "correct": 1
     },
     {
-      "id": "won-038",
+      "id": "won-036",
       "q": "What is the name of the bad kid who is a big TV fan?",
       "choices": [
         "Veruca Salt",
@@ -421,7 +399,7 @@
       "correct": 2
     },
     {
-      "id": "won-039",
+      "id": "won-037",
       "q": "What is the name of the bad kid who chews gum constantly?",
       "choices": [
         "Mike Teavee",
@@ -429,7 +407,29 @@
         "Veruca Salt",
         "Charlie Bucket"
       ],
-      "correct": 3
+      "correct": 1
+    },
+    {
+      "id": "won-038",
+      "q": "Who plays Willy Wonka in the 2005 movie?",
+      "choices": [
+        "Johnny Depp",
+        "Gene Wilder",
+        "Timothée Chalamet",
+        "Bradley Cooper"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "won-039",
+      "q": "What is the name of the Oompa-Loompas' homeland?",
+      "choices": [
+        "Loompaland",
+        "Chocolate Land",
+        "Candyland",
+        "The Orange Room"
+      ],
+      "correct": 0
     }
   ]
 }

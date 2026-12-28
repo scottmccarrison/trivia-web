@@ -6,21 +6,21 @@
       "id": "elr-001",
       "q": "Who is the main character / sportswriter?",
       "choices": [
-        "Raymond Barone",
         "Robert Barone",
+        "Raymond Barone",
         "Frank Barone",
         "Debra Barone"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "elr-002",
       "q": "Who is Ray's wife?",
       "choices": [
-        "Marie Barone",
         "Amy",
-        "Patricia",
-        "Debra Barone"
+        "Linda",
+        "Debra Barone",
+        "Marie"
       ],
       "correct": 1
     },
@@ -29,11 +29,11 @@
       "q": "Who is Ray's overbearing mother?",
       "choices": [
         "Amy",
-        "Linda",
         "Marie Barone",
+        "Linda",
         "Debra"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "elr-004",
@@ -61,12 +61,12 @@
       "id": "elr-006",
       "q": "What town is the show set in?",
       "choices": [
-        "Scranton",
         "Chicago",
-        "Boston",
-        "Long Island, New York"
+        "Los Angeles",
+        "New York City",
+        "Lynbrook, Long Island (near New York)"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "elr-007",
@@ -105,12 +105,12 @@
       "id": "elr-010",
       "q": "Where do the parents live?",
       "choices": [
-        "In a castle",
         "In a boat",
-        "In space",
-        "Across the street"
+        "Across the country",
+        "In a hotel",
+        "Across the street from Ray and Debra"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "elr-011",
@@ -149,12 +149,12 @@
       "id": "elr-014",
       "q": "What is Marie's cooking reputation?",
       "choices": [
-        "She hates cooking",
         "She only eats out",
-        "She is a chef star",
-        "She believes her cooking is perfect"
+        "She cannot cook",
+        "She is a chef",
+        "She is a famously good cook"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "elr-015",
@@ -185,20 +185,20 @@
         "Peter Boyle",
         "Brad Garrett",
         "Ray Romano",
-        "Patricia Heaton"
+        "Phil Rosenthal"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "elr-018",
       "q": "Who is Ray's lazy brother?",
       "choices": [
-        "Michael",
         "Peter",
-        "Robert Barone",
-        "Frank Barone"
+        "Ray",
+        "Frank",
+        "Robert Barone"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "elr-019",
@@ -227,22 +227,22 @@
       "q": "Where do Ray and Debra live?",
       "choices": [
         "In a city high-rise",
-        "In another state",
-        "Across the street from his parents",
-        "On a farm"
+        "On a farm",
+        "In a hotel",
+        "In a house across the street from Ray's parents"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "elr-022",
       "q": "What sport does Ray cover as a writer?",
       "choices": [
-        "Basketball only",
         "Football only",
-        "Sports / golf often",
-        "Baseball only"
+        "Basketball only",
+        "Hockey only",
+        "Sports writing (often about baseball)"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "elr-023",

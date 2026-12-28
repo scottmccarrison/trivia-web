@@ -37,14 +37,14 @@
     },
     {
       "id": "ngl-004",
-      "q": "Who is Jess' best friend model-ish?",
+      "q": "Who is Jess's model best friend?",
       "choices": [
-        "A coach",
+        "A teacher",
         "Cece",
-        "Jess' sister",
-        "A teacher"
+        "Schmidt",
+        "Winston"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "ngl-005",
@@ -81,14 +81,14 @@
     },
     {
       "id": "ngl-008",
-      "q": "Where do they live?",
+      "q": "Where do Jess and the guys live?",
       "choices": [
-        "A boat",
+        "A farm",
+        "A house",
         "A loft apartment",
-        "A castle",
-        "A farm"
+        "A dorm"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "ngl-009",
@@ -127,12 +127,12 @@
       "id": "ngl-012",
       "q": "What is Cece's world like?",
       "choices": [
-        "Space",
-        "Fashion and friendship",
-        "Farming",
-        "Trucking"
+        "Trucking",
+        "Cooking",
+        "Fashion and modeling",
+        "Teaching"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "ngl-013",
@@ -147,36 +147,36 @@
     },
     {
       "id": "ngl-014",
-      "q": "What does the loft group learn?",
+      "q": "What does the loft group learn over the series?",
       "choices": [
-        "To hide",
         "To quit",
-        "To grow up a little while having fun",
-        "To cheat"
+        "To move out",
+        "To give up",
+        "To grow as friends"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ngl-015",
+      "q": "What is one of Jess's loves?",
+      "choices": [
+        "Only cars",
+        "Music and teaching",
+        "Cooking",
+        "Sports"
       ],
       "correct": 1
     },
     {
-      "id": "ngl-015",
-      "q": "What is one of Jess' loves?",
+      "id": "ngl-016",
+      "q": "Who is the loft's group really to each other?",
       "choices": [
-        "Only sports",
-        "Only taxes",
-        "Only cars",
-        "Music and teaching"
+        "Strangers",
+        "Family",
+        "Roommates who become family",
+        "Coworkers"
       ],
       "correct": 2
-    },
-    {
-      "id": "ngl-016",
-      "q": "Who is the loft's group really?",
-      "choices": [
-        "Enemies",
-        "Coaches",
-        "A found family of friends",
-        "Strangers"
-      ],
-      "correct": 3
     },
     {
       "id": "ngl-017",
@@ -227,44 +227,44 @@
       "q": "What is Winston's hobby / skill?",
       "choices": [
         "Painting",
-        "Farming",
-        "Pranks and being competitive",
-        "Cooking"
+        "Police work",
+        "Cooking",
+        "Farming"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "ngl-022",
-      "q": "Who is Jess's model best friend?",
+      "q": "Who is Nick Miller on New Girl?",
       "choices": [
-        "Elizabeth",
-        "Jess",
-        "Cece Parekh",
-        "Reagan"
+        "Jess Day",
+        "Schmidt",
+        "The grumpy bartender roommate",
+        "Coach"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "ngl-023",
       "q": "What is Schmidt's last name?",
       "choices": [
-        "Winston",
-        "Miller",
         "Schmidt",
-        "Bishop"
+        "Miller",
+        "Bishop",
+        "Day"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "ngl-024",
       "q": "What is Winston's last name?",
       "choices": [
-        "Day",
+        "Schmidt",
         "Bishop",
         "Miller",
-        "Schmidt"
+        "Day"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "ngl-025",

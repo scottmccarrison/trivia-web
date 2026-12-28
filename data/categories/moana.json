@@ -18,9 +18,9 @@
       "q": "What is Moana's island called?",
       "choices": [
         "Agrabah",
-        "Arendelle",
+        "Motunui",
         "Neverland",
-        "Motunui"
+        "Corona"
       ],
       "correct": 1
     },
@@ -44,7 +44,7 @@
         "A hammer",
         "A bow"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "mna-005",
@@ -66,7 +66,7 @@
         "A horse",
         "A pig"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "mna-007",
@@ -83,16 +83,16 @@
       "id": "mna-008",
       "q": "What restores the heart of Te Fiti?",
       "choices": [
-        "A red shoe",
+        "A magic flower",
         "The heart stone returned",
-        "A magic hat",
-        "A golden apple"
+        "A golden apple",
+        "A red shoe"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "mna-009",
-      "q": "What is Te K\u0101's connection to the story?",
+      "q": "What is Te Kā's connection to the story?",
       "choices": [
         "A lava / fiery antagonist tied to Te Fiti",
         "A bakery",
@@ -110,7 +110,7 @@
         "Skiing",
         "Their island life (and not voyaging at first)"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "mna-011",
@@ -132,7 +132,7 @@
         "It is frozen",
         "It is dry"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "mna-013",
@@ -154,7 +154,7 @@
         "Space jumping",
         "Polynesian wayfinding / voyaging"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "mna-015",
@@ -171,12 +171,12 @@
       "id": "mna-016",
       "q": "What does Moana want to do beyond the reef?",
       "choices": [
-        "Build a mall",
-        "Sail / explore to save her home",
+        "Move to another island",
+        "Sail and explore to save her home",
         "Stay inside forever",
-        "Move to ice"
+        "Become a fisherman"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "mna-017",
@@ -198,7 +198,7 @@
         "My bad",
         "You're Welcome"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "mna-019",
@@ -215,12 +215,12 @@
       "id": "mna-020",
       "q": "What does Moana learn about leadership?",
       "choices": [
-        "To quit",
         "To trust herself and her people",
-        "To hide",
-        "To cheat"
+        "To become a demigod",
+        "To rule the ocean",
+        "To never sail again"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "mna-021",
@@ -242,29 +242,29 @@
         "Her fish hook",
         "Her heart"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "mna-023",
-      "q": "What is the name of the ocean that helps Moana?",
+      "q": "What is the name of the song Moana sings about wanting to explore beyond the reef?",
       "choices": [
-        "The Indian Ocean",
-        "The Arctic Ocean",
-        "The Pacific Ocean",
-        "The Atlantic Ocean"
+        "How Far I'll Go",
+        "You're Welcome",
+        "Let It Go",
+        "Just Keep Swimming"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "mna-024",
       "q": "What is Maui's magical hook used for?",
       "choices": [
-        "Flying only",
+        "Flying",
         "Shapeshifting and strength",
         "Cooking",
-        "Fishing only"
+        "Fishing"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "mna-025",

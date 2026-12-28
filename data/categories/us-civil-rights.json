@@ -11,7 +11,7 @@
         "Malcolm X",
         "Rosa Parks"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "crt-002",
@@ -22,7 +22,7 @@
         "Ella Baker",
         "Rosa Parks"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "crt-003",
@@ -44,7 +44,7 @@
         "Emancipation Proclamation",
         "14th Amendment"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "crt-005",
@@ -66,7 +66,7 @@
         "Selma to Montgomery marches",
         "Birmingham campaign"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "crt-007",
@@ -88,7 +88,7 @@
         "John Lewis",
         "A. Philip Randolph"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "crt-009",
@@ -99,7 +99,7 @@
         "Prohibition",
         "Direct election of senators"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "crt-010",
@@ -110,7 +110,7 @@
         "Marcus Garvey",
         "W. E. B. Du Bois"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "crt-011",
@@ -125,14 +125,14 @@
     },
     {
       "id": "crt-012",
-      "q": "Who was the U.S. president who signed the Civil Rights Act of 1964?",
+      "q": "Which U.S. president signed the Civil Rights Act of 1964 into law?",
       "choices": [
         "Richard Nixon",
         "Lyndon B. Johnson",
         "Harry Truman",
         "John F. Kennedy"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "crt-013",
@@ -154,7 +154,7 @@
         "19th Amendment",
         "14th Amendment"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "crt-015",
@@ -169,17 +169,6 @@
     },
     {
       "id": "crt-016",
-      "q": "Who was a famous leader of the US civil rights movement?",
-      "choices": [
-        "Benjamin Franklin",
-        "Martin Luther King Jr.",
-        "George Washington",
-        "Abraham Lincoln"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "crt-017",
       "q": "What speech begins \"I have a dream\"?",
       "choices": [
         "Martin Luther King Jr.'s March on Washington speech",
@@ -190,29 +179,18 @@
       "correct": 0
     },
     {
-      "id": "crt-018",
+      "id": "crt-017",
       "q": "What law ended segregation in public places in 1964?",
       "choices": [
         "The Constitution",
         "The Bill of Rights",
         "The Emancipation Proclamation",
-        "The Civil Rights Act"
+        "The Civil Rights Act of 1964"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "crt-019",
-      "q": "What bus protest helped spark the Montgomery bus boycott?",
-      "choices": [
-        "A sit-in at Woolworth's",
-        "A freedom ride",
-        "Rosa Parks refusing to give up her seat",
-        "A march on Washington"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "crt-020",
+      "id": "crt-018",
       "q": "What was the Montgomery Bus Boycott?",
       "choices": [
         "A war",
@@ -220,32 +198,10 @@
         "A sports strike",
         "A cooking show"
       ],
-      "correct": 3
-    },
-    {
-      "id": "crt-021",
-      "q": "What Supreme Court case said \"separate but equal\" in schools was wrong?",
-      "choices": [
-        "Brown v. Board of Education",
-        "Roe v. Wade",
-        "Plessy v. Ferguson",
-        "Miranda v. Arizona"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "crt-022",
-      "q": "What sit-in movement began at a Woolworth's lunch counter?",
-      "choices": [
-        "The Boston Tea Party",
-        "The March on Washington",
-        "The Freedom Rides",
-        "The Greensboro sit-ins"
-      ],
       "correct": 1
     },
     {
-      "id": "crt-023",
+      "id": "crt-019",
       "q": "What is segregation?",
       "choices": [
         "A war",
@@ -256,7 +212,7 @@
       "correct": 2
     },
     {
-      "id": "crt-024",
+      "id": "crt-020",
       "q": "What is the Emancipation Proclamation?",
       "choices": [
         "A treaty",
@@ -264,10 +220,10 @@
         "A type of amendment",
         "A court case"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "crt-025",
+      "id": "crt-021",
       "q": "What amendment abolished slavery in the US?",
       "choices": [
         "The 13th Amendment",
@@ -276,6 +232,50 @@
         "The 5th Amendment"
       ],
       "correct": 0
+    },
+    {
+      "id": "crt-022",
+      "q": "What 1955 bus protest helped spark the Montgomery Bus Boycott?",
+      "choices": [
+        "Rosa Parks refusing to give up her seat",
+        "A sit-in at Woolworth's",
+        "A freedom ride",
+        "A march on Washington"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "crt-023",
+      "q": "What Supreme Court case said separate schools were inherently unequal?",
+      "choices": [
+        "Brown v. Board of Education",
+        "Roe v. Wade",
+        "Plessy v. Ferguson",
+        "Miranda v. Arizona"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "crt-024",
+      "q": "What does the 14th Amendment guarantee?",
+      "choices": [
+        "Citizenship to all persons born in the U.S.",
+        "The right to vote for women",
+        "Abolition of slavery",
+        "Prohibition of alcohol"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "crt-025",
+      "q": "What 1967 Supreme Court case legalized interracial marriage nationwide?",
+      "choices": [
+        "Miranda v. Arizona",
+        "Roe v. Wade",
+        "Loving v. Virginia",
+        "Brown v. Board of Education"
+      ],
+      "correct": 2
     }
   ]
 }

@@ -39,10 +39,10 @@
       "id": "abe-004",
       "q": "Who is the principal with big confidence?",
       "choices": [
-        "Melissa",
+        "Barbara",
+        "Janine Teagues",
         "Ava Coleman",
-        "Gregory",
-        "Barbara"
+        "Melissa Schemmenti"
       ],
       "correct": 3
     },
@@ -81,36 +81,36 @@
     },
     {
       "id": "abe-008",
-      "q": "What does Janine want?",
+      "q": "What does Janine want for her school?",
       "choices": [
-        "To sleep",
-        "To be a great teacher",
+        "To hide",
         "To quit",
-        "To hide"
+        "To move away",
+        "To make the school better"
       ],
       "correct": 3
     },
     {
       "id": "abe-009",
-      "q": "What kind of show format?",
+      "q": "What kind of show format is Abbott Elementary?",
       "choices": [
         "War drama",
-        "Space opera",
-        "Cooking",
-        "Workplace mockumentary"
+        "Mockumentary-style sitcom",
+        "Cooking show",
+        "Space adventure"
       ],
       "correct": 0
     },
     {
       "id": "abe-010",
-      "q": "What do the teachers face?",
+      "q": "What do the teachers face in the show?",
       "choices": [
-        "Car races",
         "Alien invasions",
-        "Underfunded school challenges with heart",
-        "Farm chores"
+        "Budget cuts, tough classrooms, and school life",
+        "Zombie outbreaks",
+        "Space missions"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "abe-011",
@@ -127,10 +127,10 @@
       "id": "abe-012",
       "q": "What does the show celebrate?",
       "choices": [
-        "Rich people only",
-        "Crime",
-        "Teachers and public schools",
-        "Space only"
+        "Space only",
+        "War",
+        "Cooking",
+        "Dedicated public school teachers and their students"
       ],
       "correct": 3
     },
@@ -149,12 +149,12 @@
       "id": "abe-014",
       "q": "What city flavor does the show have?",
       "choices": [
-        "Miami",
         "LA beach",
-        "NYC subway",
-        "Philly"
+        "New York winter",
+        "Chicago pizza",
+        "Philadelphia"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "abe-015",
@@ -171,10 +171,10 @@
       "id": "abe-016",
       "q": "What kind of school is Abbott Elementary?",
       "choices": [
-        "A private high school",
-        "A daycare only",
-        "A public elementary school",
-        "A college"
+        "A college",
+        "A private school",
+        "A preschool",
+        "A public elementary school"
       ],
       "correct": 3
     },
@@ -193,12 +193,12 @@
       "id": "abe-018",
       "q": "Who is the principal who is often distracted?",
       "choices": [
-        "Barbara Howard",
         "Janine Teagues",
-        "Gregory Eddie",
-        "Ava Coleman"
+        "Barbara Howard",
+        "Ava Coleman",
+        "Jacob Hill"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "abe-019",
@@ -213,12 +213,12 @@
     },
     {
       "id": "abe-020",
-      "q": "Who is the substitute / later teacher who is awkward and kind?",
+      "q": "Who is the substitute and later teacher who is awkward and kind?",
       "choices": [
-        "Jacob Hill",
-        "Ava Coleman",
-        "Gregory Eddie",
-        "Barbara Howard"
+        "Barbara Howard",
+        "Janine Teagues",
+        "Melissa Schemmenti",
+        "Gregory Eddie"
       ],
       "correct": 3
     },
@@ -237,10 +237,10 @@
       "id": "abe-022",
       "q": "What grade does Janine teach?",
       "choices": [
-        "Fourth grade",
         "Fifth grade",
+        "Second grade",
         "Kindergarten",
-        "Second grade"
+        "Fourth grade"
       ],
       "correct": 1
     },

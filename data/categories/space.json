@@ -6,23 +6,23 @@
       "id": "spa-001",
       "q": "Which moon is the only satellite in our solar system to possess a dense atmosphere?",
       "choices": [
-        "Titan",
         "Europa",
+        "Titan",
         "Miranda",
         "Callisto"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "spa-002",
-      "q": "What is the official name of the star located closest to the North Celestial Pole?",
+      "q": "Which star currently sits closest to the North Celestial Pole?",
       "choices": [
-        "Polaris",
         "Iota Cephei",
-        "Eridanus",
-        "Gamma Cephei"
+        "Vega",
+        "Deneb",
+        "Polaris"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "spa-003",
@@ -52,7 +52,7 @@
       "choices": [
         "8",
         "9",
-        "11",
+        "7",
         "10"
       ],
       "correct": 0
@@ -70,14 +70,14 @@
     },
     {
       "id": "spa-007",
-      "q": "How many planets make up our Solar System?",
+      "q": "Which planet is closest to the Sun?",
       "choices": [
-        "6",
-        "7",
-        "8",
-        "9"
+        "Mercury",
+        "Venus",
+        "Earth",
+        "Neptune"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "spa-008",
@@ -103,14 +103,14 @@
     },
     {
       "id": "spa-010",
-      "q": "Which planet did the \"Viking 1\" spacecraft send surface images of, starting in 1976?",
+      "q": "Which planet did the Viking 1 spacecraft land on in 1976?",
       "choices": [
-        "Saturn",
         "Venus",
-        "Mars",
-        "Jupiter"
+        "Jupiter",
+        "Mercury",
+        "Mars"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "spa-011",
@@ -149,12 +149,12 @@
       "id": "spa-014",
       "q": "What planet is known as the Red Planet?",
       "choices": [
-        "Venus",
         "Saturn",
-        "Mars",
-        "Jupiter"
+        "Jupiter",
+        "Venus",
+        "Mars"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "spa-015",
@@ -193,12 +193,12 @@
       "id": "spa-018",
       "q": "What is a comet?",
       "choices": [
-        "A type of star",
         "A moon",
-        "An icy body that grows a tail near the Sun",
-        "A planet"
+        "A planet",
+        "An icy body that orbits the Sun and grows a tail near it",
+        "A type of star"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "spa-019",
@@ -237,12 +237,12 @@
       "id": "spa-022",
       "q": "What is the Moon?",
       "choices": [
-        "A star",
+        "Earth's natural satellite",
         "A planet",
-        "A comet",
-        "Earth's natural satellite"
+        "A star",
+        "An asteroid"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "spa-023",
@@ -259,12 +259,12 @@
       "id": "spa-024",
       "q": "What is a constellation?",
       "choices": [
-        "A rocket",
-        "A pattern of stars in the sky",
+        "A black hole",
+        "A pattern of stars seen from Earth",
         "A type of planet",
-        "A black hole"
+        "A galaxy cluster"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "spa-025",

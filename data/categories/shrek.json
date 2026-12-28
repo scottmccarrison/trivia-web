@@ -22,7 +22,7 @@
         "Gingy",
         "Donkey"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "shk-003",
@@ -44,7 +44,7 @@
         "Prince Charming",
         "Robin Hood"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "shk-005",
@@ -55,7 +55,7 @@
         "A spaceship",
         "A swamp"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "shk-006",
@@ -77,7 +77,7 @@
         "Donkey",
         "Shrek"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "shk-008",
@@ -99,7 +99,7 @@
         "Hide",
         "Talk about feelings / adventures"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "shk-010",
@@ -119,9 +119,9 @@
         "Corona",
         "Duloc",
         "Agrabah",
-        "Arendelle"
+        "Camelot"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "shk-012",
@@ -143,7 +143,7 @@
         "Super speed",
         "Day/night form transformation"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "shk-014",
@@ -154,18 +154,18 @@
         "To be a king",
         "To be a chef"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "shk-015",
-      "q": "What does Shrek like about his swamp?",
+      "q": "What food does Donkey promise to make in the morning?",
       "choices": [
-        "It is a mall",
-        "It is a boat",
-        "It is a fort",
-        "It is his quiet home"
+        "Waffles",
+        "Pizza",
+        "Cake",
+        "Pancakes"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "shk-016",
@@ -187,21 +187,10 @@
         "Prince Charming",
         "King Harold"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "shk-018",
-      "q": "What princess does Shrek rescue from a dragon?",
-      "choices": [
-        "Princess Fiona",
-        "Princess Pea",
-        "Princess Aurora",
-        "Princess Ella"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "shk-019",
       "q": "What is the name of the talking donkey?",
       "choices": [
         "Dronkey",
@@ -209,10 +198,10 @@
         "Burro",
         "Donkey"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "shk-020",
+      "id": "shk-019",
       "q": "What does Donkey love to do?",
       "choices": [
         "Fight",
@@ -223,7 +212,7 @@
       "correct": 2
     },
     {
-      "id": "shk-021",
+      "id": "shk-020",
       "q": "What is the name of the gingerbread man?",
       "choices": [
         "Graham",
@@ -231,10 +220,10 @@
         "Ginger",
         "Cookie"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "shk-022",
+      "id": "shk-021",
       "q": "What does Gingy say about his legs?",
       "choices": [
         "They broke off / not the gumdrop buttons!",
@@ -245,7 +234,7 @@
       "correct": 0
     },
     {
-      "id": "shk-023",
+      "id": "shk-022",
       "q": "What is the name of the smooth cat in boots?",
       "choices": [
         "Kitty Softpaws",
@@ -253,21 +242,21 @@
         "Felix",
         "Puss in Boots"
       ],
-      "correct": 1
-    },
-    {
-      "id": "shk-024",
-      "q": "What is the name of the kingdom Far Far Away?",
-      "choices": [
-        "Foreverland",
-        "Far Far Away",
-        "Duloc",
-        "Happily Ever After"
-      ],
       "correct": 3
     },
     {
-      "id": "shk-025",
+      "id": "shk-023",
+      "q": "What is the name of the kingdom where Fiona's parents rule?",
+      "choices": [
+        "Far Far Away",
+        "Duloc",
+        "Camelot",
+        "Agrabah"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "shk-024",
       "q": "Who are Fiona's parents?",
       "choices": [
         "King Harold and Queen Lillian",
@@ -278,7 +267,7 @@
       "correct": 0
     },
     {
-      "id": "shk-026",
+      "id": "shk-025",
       "q": "What is the name of the fairy godmother villain in Shrek 2?",
       "choices": [
         "Maleficent",
@@ -286,10 +275,10 @@
         "Witch of the West",
         "Fairy Godmother"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "shk-027",
+      "id": "shk-026",
       "q": "What is the name of Fiona's prince boyfriend / rival in Shrek 2?",
       "choices": [
         "Puss",
@@ -300,18 +289,18 @@
       "correct": 2
     },
     {
-      "id": "shk-028",
-      "q": "What is the name of the swamp Shrek lives in?",
+      "id": "shk-027",
+      "q": "What kind of home does Shrek live in?",
       "choices": [
-        "The moat",
-        "The swamp",
-        "The marsh",
-        "The bog"
+        "A castle",
+        "A swamp",
+        "A cave",
+        "A boat"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "shk-029",
+      "id": "shk-028",
       "q": "What is the name of the sequel where Shrek becomes a father?",
       "choices": [
         "Shrek the Third",
@@ -322,7 +311,7 @@
       "correct": 0
     },
     {
-      "id": "shk-030",
+      "id": "shk-029",
       "q": "What is the name of the Shrek film with Rumpelstiltskin deals?",
       "choices": [
         "Shrek 2",
@@ -330,21 +319,10 @@
         "Puss in Boots",
         "Shrek Forever After"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "shk-031",
-      "q": "What is the name of the talking gingerbread cookie?",
-      "choices": [
-        "Cookie Dough",
-        "Biscuit",
-        "Gingy",
-        "Ginger Snap"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "shk-032",
+      "id": "shk-030",
       "q": "What is the name of the tiny man with the magic mirror?",
       "choices": [
         "Magic Mirror",
@@ -355,7 +333,7 @@
       "correct": 3
     },
     {
-      "id": "shk-033",
+      "id": "shk-031",
       "q": "What does the Magic Mirror do?",
       "choices": [
         "Shows / answers questions with shows",
@@ -366,7 +344,7 @@
       "correct": 0
     },
     {
-      "id": "shk-034",
+      "id": "shk-032",
       "q": "What is the name of the dragon who guards the princess?",
       "choices": [
         "Fiona",
@@ -374,7 +352,29 @@
         "Smog",
         "Dragon"
       ],
-      "correct": 1
+      "correct": 3
+    },
+    {
+      "id": "shk-033",
+      "q": "Who provides the voice of Shrek?",
+      "choices": [
+        "Mike Myers",
+        "Eddie Murphy",
+        "Antonio Banderas",
+        "Cameron Diaz"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "shk-034",
+      "q": "Who provides the voice of Donkey?",
+      "choices": [
+        "Eddie Murphy",
+        "Mike Myers",
+        "Antonio Banderas",
+        "John Lithgow"
+      ],
+      "correct": 0
     }
   ]
 }

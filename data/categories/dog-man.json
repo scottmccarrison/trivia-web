@@ -6,20 +6,20 @@
       "id": "dgn-001",
       "q": "Who created Dog Man?",
       "choices": [
-        "Dav Pilkey",
         "Jeff Kinney",
+        "Dav Pilkey",
         "Rick Riordan",
         "Dr. Seuss"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "dgn-002",
       "q": "What series does Dog Man spin off from?",
       "choices": [
         "Diary of a Wimpy Kid",
-        "Percy Jackson",
         "Captain Underpants",
+        "Percy Jackson",
         "Wings of Fire"
       ],
       "correct": 1
@@ -28,10 +28,10 @@
       "id": "dgn-003",
       "q": "Who is Dog Man's friend/ally often?",
       "choices": [
-        "Only robots",
-        "Only villains",
-        "Chief / Li'l Petey and others",
-        "Only sharks"
+        "Robots",
+        "Villains",
+        "Chief, Li'l Petey, and others",
+        "Sharks"
       ],
       "correct": 2
     },
@@ -51,9 +51,9 @@
       "q": "What do the books mix together?",
       "choices": [
         "Comics, drawings, and funny chapters",
-        "Only poems",
-        "Only maps",
-        "Only recipes"
+        "Poems",
+        "Maps",
+        "Recipes"
       ],
       "correct": 0
     },
@@ -62,11 +62,11 @@
       "q": "What is one of Dog Man's jobs?",
       "choices": [
         "Baking",
-        "Flying only",
-        "Fighting crime / being a hero",
+        "Flying",
+        "Fighting crime and being a hero",
         "Farming"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "dgn-007",
@@ -110,7 +110,7 @@
         "Graphic novel / comic style",
         "Diary only"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "dgn-011",
@@ -149,19 +149,19 @@
       "id": "dgn-014",
       "q": "Who writes the stories in the book world sometimes?",
       "choices": [
-        "Only adults",
-        "Only dogs",
-        "Harold and George style kid creators (Captain Underpants tie)",
-        "Only robots"
+        "Adults",
+        "Dogs",
+        "Kid creators like Harold and George",
+        "Robots"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "dgn-015",
       "q": "What kind of jokes do the books have?",
       "choices": [
         "Horror",
-        "Adult only",
+        "Adult comedy",
         "Kid-friendly puns and slapstick",
         "True crime"
       ],
@@ -169,28 +169,17 @@
     },
     {
       "id": "dgn-016",
-      "q": "What sport is NOT a Dog Man focus?",
+      "q": "What is the name of the Dog Man character who is a reporter?",
       "choices": [
-        "Chasing bad guys",
-        "Funny battles",
-        "Hero work",
-        "Ice hockey finals"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "dgn-017",
-      "q": "Who created the Dog Man books?",
-      "choices": [
-        "Dav Pilkey",
-        "Jeff Kinney",
-        "Dav Pilkey also made Captain Underpants",
-        "Mo Willems"
+        "Sarah Hatoff",
+        "Zuzu",
+        "Li'l Petey",
+        "Petey"
       ],
       "correct": 0
     },
     {
-      "id": "dgn-018",
+      "id": "dgn-017",
       "q": "Who is Dog Man's police chief?",
       "choices": [
         "Petey",
@@ -198,10 +187,10 @@
         "Harold",
         "Chief"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "dgn-019",
+      "id": "dgn-018",
       "q": "Who is the evil cat villain?",
       "choices": [
         "Petey the Cat",
@@ -209,10 +198,10 @@
         "Li'l Petey",
         "Zuzu"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
-      "id": "dgn-020",
+      "id": "dgn-019",
       "q": "What is Petey's good clone / son name?",
       "choices": [
         "Petey Jr.",
@@ -220,21 +209,21 @@
         "Mini Petey",
         "Good Petey"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "dgn-021",
-      "q": "What is the name of the robot / evil goldfish villain?",
+      "id": "dgn-020",
+      "q": "What is the name of the first book in the Dog Man series?",
       "choices": [
-        "Goldie",
-        "Robo-Fish",
-        "Bubbles",
-        "Flippy"
+        "Dog Man",
+        "Dog Man: Unleashed",
+        "Dog Man: A Tale of Two Kitties",
+        "Dog Man: Lord of the Fleas"
       ],
       "correct": 0
     },
     {
-      "id": "dgn-022",
+      "id": "dgn-021",
       "q": "What is Dog Man's favorite thing?",
       "choices": [
         "Homework",
@@ -242,21 +231,10 @@
         "Cats",
         "Bones and being a good cop"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "dgn-023",
-      "q": "What is the format of the Dog Man books?",
-      "choices": [
-        "Graphic novels / comics",
-        "Poetry",
-        "Plays",
-        "Newspapers"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "dgn-024",
+      "id": "dgn-022",
       "q": "What other series did Dav Pilkey create?",
       "choices": [
         "Dog Man only",
@@ -264,16 +242,38 @@
         "Diary of a Wimpy Kid",
         "Big Nate"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "dgn-025",
+      "id": "dgn-023",
       "q": "What is the name of the series author's other hero in underwear?",
       "choices": [
         "Captain Underpants",
         "Diary Kid",
         "Big Nate",
         "Dog Boy"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dgn-024",
+      "q": "Who is Li'l Petey's father?",
+      "choices": [
+        "Petey the Cat",
+        "Chief",
+        "Flippy",
+        "Sarah Hatoff"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dgn-025",
+      "q": "What is Dog Man's job?",
+      "choices": [
+        "Police officer",
+        "Firefighter",
+        "Doctor",
+        "Teacher"
       ],
       "correct": 0
     }

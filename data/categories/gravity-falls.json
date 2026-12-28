@@ -22,7 +22,7 @@
         "Sofia and Amber",
         "Dipper and Mabel"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "grv-003",
@@ -44,16 +44,16 @@
         "A school",
         "A hospital"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "grv-005",
-      "q": "What kind of show is Gravity Falls?",
+      "q": "What is the name of the town diner in Gravity Falls?",
       "choices": [
-        "Mystery/comedy adventure",
-        "Cooking",
-        "Sports",
-        "News"
+        "Greasy's Diner",
+        "The Mystery Shack",
+        "Dusk 2 Dawn",
+        "The Tent of Telepathy"
       ],
       "correct": 0
     },
@@ -66,7 +66,7 @@
         "Build cars",
         "Solve the town's mysteries"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "grv-007",
@@ -88,7 +88,7 @@
         "Doctor",
         "Judge"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "grv-009",
@@ -110,7 +110,7 @@
         "A factory",
         "The Mystery Shack"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "grv-011",
@@ -132,7 +132,7 @@
         "In Australia",
         "In Egypt"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "grv-013",
@@ -149,12 +149,12 @@
       "id": "grv-014",
       "q": "What is one mystery type?",
       "choices": [
-        "Math only",
-        "Cooking only",
-        "Sports only",
-        "Hidden secrets in the woods/town"
+        "Math",
+        "Cooking",
+        "Sports",
+        "Hidden secrets in the woods and town"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "grv-015",
@@ -169,14 +169,14 @@
     },
     {
       "id": "grv-016",
-      "q": "What is the tone?",
+      "q": "Who provides the voice of Grunkle Stan?",
       "choices": [
-        "Documentary",
-        "Funny mystery for families",
-        "Scary horror",
-        "True crime"
+        "Alex Hirsch",
+        "Jason Ritter",
+        "Kristen Schaal",
+        "J.K. Simmons"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "grv-017",
@@ -191,14 +191,14 @@
     },
     {
       "id": "grv-018",
-      "q": "What is the name of the journal Dipper finds?",
+      "q": "Which journal number does Dipper find in the woods?",
       "choices": [
         "Journal 1",
-        "Book 3",
-        "The Mystery Book",
-        "Journal 3"
+        "Journal 2",
+        "Journal 3",
+        "Journal 4"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "grv-019",
@@ -220,7 +220,7 @@
         "Gideon",
         "Soos"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "grv-021",
@@ -242,7 +242,7 @@
         "Steven",
         "Stanley"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "grv-023",
@@ -264,7 +264,7 @@
         "Cooking",
         "Football"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "grv-025",

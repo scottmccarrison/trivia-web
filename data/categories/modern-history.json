@@ -11,7 +11,7 @@
         "1985",
         "1991"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "mdh-002",
@@ -22,18 +22,18 @@
         "Tiananmen protests",
         "Fall of the Berlin Wall"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "mdh-003",
       "q": "What 1994 event marked the end of apartheid elections in South Africa?",
       "choices": [
         "Fall of the Berlin Wall",
-        "South African multiracial elections",
+        "South Africa's first multiracial elections",
         "Rwandan genocide",
         "Dayton Accords"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "mdh-004",
@@ -44,7 +44,7 @@
         "Boston Marathon bombing",
         "Pearl Harbor"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "mdh-005",
@@ -66,7 +66,7 @@
         "Dayton Accords",
         "Good Friday Agreement"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "mdh-007",
@@ -88,7 +88,7 @@
         "H1N1 influenza",
         "Ebola outbreak"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "mdh-009",
@@ -110,7 +110,7 @@
         "League of Nations",
         "United Nations"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "mdh-011",
@@ -125,14 +125,14 @@
     },
     {
       "id": "mdh-012",
-      "q": "What 1991 conflict was the first Gulf War?",
+      "q": "What 1991 conflict is also known as the first Gulf War?",
       "choices": [
         "Iran-Iraq War",
         "Persian Gulf War",
         "Yom Kippur War",
         "Six-Day War"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "mdh-013",
@@ -154,7 +154,7 @@
         "Suez Crisis",
         "Cuban Missile Crisis"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "mdh-015",
@@ -176,7 +176,7 @@
         "1918",
         "1939"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "mdh-017",
@@ -198,21 +198,10 @@
         "1985",
         "1969"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "mdh-019",
-      "q": "What year did the Soviet Union dissolve?",
-      "choices": [
-        "1975",
-        "2001",
-        "1991",
-        "1989"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "mdh-020",
       "q": "Who was the first person to walk on the Moon?",
       "choices": [
         "John Glenn",
@@ -220,10 +209,10 @@
         "Buzz Aldrin",
         "Yuri Gagarin"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "mdh-021",
+      "id": "mdh-020",
       "q": "What year did the September 11 attacks happen?",
       "choices": [
         "2001",
@@ -234,7 +223,7 @@
       "correct": 0
     },
     {
-      "id": "mdh-022",
+      "id": "mdh-021",
       "q": "What year did the internet become widely used by the public?",
       "choices": [
         "1950s",
@@ -242,10 +231,10 @@
         "1880s",
         "1990s"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "mdh-023",
+      "id": "mdh-022",
       "q": "What year did the first iPhone launch?",
       "choices": [
         "2012",
@@ -256,7 +245,7 @@
       "correct": 2
     },
     {
-      "id": "mdh-024",
+      "id": "mdh-023",
       "q": "What year did the COVID-19 pandemic begin?",
       "choices": [
         "2022",
@@ -264,10 +253,10 @@
         "2018",
         "2015"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "mdh-025",
+      "id": "mdh-024",
       "q": "What year did World War I start?",
       "choices": [
         "1914",
@@ -276,6 +265,28 @@
         "1900"
       ],
       "correct": 0
+    },
+    {
+      "id": "mdh-025",
+      "q": "What was apartheid?",
+      "choices": [
+        "A system of racial segregation in South Africa",
+        "A peace treaty",
+        "A space program",
+        "A type of government in Europe"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mdh-026",
+      "q": "What international organization, founded in 1945, has its headquarters in New York City?",
+      "choices": [
+        "NATO",
+        "The European Union",
+        "The United Nations",
+        "The League of Nations"
+      ],
+      "correct": 2
     }
   ]
 }

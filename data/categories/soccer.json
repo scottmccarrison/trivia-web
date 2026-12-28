@@ -15,14 +15,14 @@
     },
     {
       "id": "soc-002",
-      "q": "How long is a standard soccer match?",
+      "q": "How long is a standard soccer match, not counting stoppage time?",
       "choices": [
         "60 minutes",
         "45 minutes",
         "120 minutes",
         "90 minutes"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "soc-003",
@@ -44,15 +44,15 @@
         "A brace",
         "A clean sheet"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "soc-005",
       "q": "What is a brace?",
       "choices": [
         "Two goals in one match",
-        "Three goals",
-        "A penalty",
+        "Three goals in one match",
+        "A penalty kick",
         "An assist"
       ],
       "correct": 0
@@ -66,29 +66,29 @@
         "A corner kick",
         "A match with no goals conceded"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "soc-007",
       "q": "What is offside?",
       "choices": [
-        "A foul with hands",
-        "A corner",
-        "Being closer to the goal than the ball and second-last defender when the ball is played",
-        "Kicking the ball out"
+        "A handball foul",
+        "A corner kick",
+        "Being closer to the goal than the ball and the second-last defender when the ball is played",
+        "Kicking the ball out of bounds"
       ],
       "correct": 2
     },
     {
       "id": "soc-008",
-      "q": "What can only the goalkeeper use inside their penalty area?",
+      "q": "What can only the goalkeeper use inside their own penalty area?",
       "choices": [
         "Their knees",
         "Their hands",
         "Their head only",
         "Their chest only"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "soc-009",
@@ -105,18 +105,18 @@
       "id": "soc-010",
       "q": "What is a corner kick?",
       "choices": [
-        "A penalty",
+        "A penalty kick",
         "A throw-in",
         "A free kick",
         "A kick from the corner after the defense puts the ball out over their goal line"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "soc-011",
       "q": "What is a throw-in?",
       "choices": [
-        "A penalty",
+        "A penalty kick",
         "A goal kick",
         "Restarting play by throwing the ball from the sideline",
         "A free kick"
@@ -132,7 +132,7 @@
         "One",
         "Two"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "soc-013",
@@ -154,7 +154,7 @@
         "The Ryder Cup",
         "The FIFA World Cup Trophy"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "soc-015",
@@ -171,21 +171,21 @@
       "id": "soc-016",
       "q": "What is a yellow card?",
       "choices": [
-        "A penalty",
+        "A penalty kick",
         "A caution from the referee",
         "A goal",
         "A substitution"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "soc-017",
       "q": "What happens if a player gets two yellow cards in one match?",
       "choices": [
         "They are sent off with a red card",
-        "They score",
-        "They get a penalty",
-        "Nothing"
+        "They score a goal",
+        "They get a penalty kick",
+        "Nothing happens"
       ],
       "correct": 0
     },
@@ -198,7 +198,7 @@
         "A substitution",
         "Immediate send-off from the match"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "soc-019",
@@ -220,7 +220,7 @@
         "A hat trick",
         "A penalty"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "soc-021",
@@ -242,14 +242,14 @@
         "A save",
         "Striking the ball with the head"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "soc-023",
       "q": "What is added time?",
       "choices": [
         "A penalty shootout",
-        "A replay",
+        "A replay match",
         "Extra minutes at the end for stoppages",
         "Overtime"
       ],
@@ -259,18 +259,18 @@
       "id": "soc-024",
       "q": "What is a penalty shootout used for?",
       "choices": [
-        "A corner",
-        "Breaking a knockout tie",
+        "A corner kick",
+        "Breaking a knockout-stage tie",
         "Starting the match",
         "A substitution"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "soc-025",
       "q": "What color is the traditional soccer ball pattern often?",
       "choices": [
-        "Black and white (classic)",
+        "Black and white (the classic pattern)",
         "All red",
         "All blue",
         "All green"

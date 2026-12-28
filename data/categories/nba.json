@@ -22,7 +22,7 @@
         "4",
         "2"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "nba2-003",
@@ -44,7 +44,7 @@
         "2 halves",
         "3 periods"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "nba2-005",
@@ -64,9 +64,9 @@
         "A three-pointer",
         "A dunk",
         "A jump ball",
-        "Uncontested shot from the line"
+        "An uncontested shot from the free-throw line"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "nba2-007",
@@ -83,12 +83,12 @@
       "id": "nba2-008",
       "q": "What is a triple-double?",
       "choices": [
-        "Three free throws",
+        "Making three free throws",
         "Double digits in three stat categories",
-        "Three dunks",
-        "Three quarters"
+        "Making three dunks",
+        "Playing three quarters"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "nba2-009",
@@ -105,12 +105,12 @@
       "id": "nba2-010",
       "q": "What is a pick and roll?",
       "choices": [
-        "A dance",
+        "A dance move",
         "A kick",
         "A free throw",
-        "Screen then cut to basket"
+        "A screen then a cut to the basket"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "nba2-011",
@@ -118,8 +118,8 @@
       "choices": [
         "A steal",
         "A block",
-        "Shot close to the rim",
-        "A three"
+        "A shot made close to the rim",
+        "A three-pointer"
       ],
       "correct": 2
     },
@@ -132,7 +132,7 @@
         "A dunk",
         "A pass"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "nba2-013",
@@ -154,7 +154,7 @@
         "A free throw",
         "Taking the ball from the offense"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "nba2-015",
@@ -162,7 +162,7 @@
       "choices": [
         "A trade",
         "A draft pick",
-        "Extra period if tied",
+        "An extra period if the game is tied",
         "A foul"
       ],
       "correct": 2
@@ -172,17 +172,17 @@
       "q": "What is a jump ball?",
       "choices": [
         "A free throw",
-        "Toss to start or resolve possession",
+        "A toss to start or resolve possession",
         "A dunk",
-        "A three"
+        "A three-pointer"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "nba2-017",
       "q": "What is the three-second rule area often called?",
       "choices": [
-        "The paint / key",
+        "The paint or key",
         "The logo",
         "The bench",
         "The tunnel"
@@ -195,10 +195,10 @@
       "choices": [
         "A slow walk",
         "A timeout",
-        "A halftime",
-        "Quick offense toward the basket"
+        "Halftime",
+        "Quick offense moving toward the basket"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "nba2-019",
@@ -206,7 +206,7 @@
       "choices": [
         "A free throw",
         "A block",
-        "Illegal dribble (stop and restart)",
+        "An illegal dribble (stopping and restarting)",
         "A dunk"
       ],
       "correct": 2
@@ -220,15 +220,15 @@
         "A dunk",
         "A pass"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "nba2-021",
       "q": "What is a technical foul?",
       "choices": [
-        "Unsportsmanlike / rule violation foul",
+        "An unsportsmanlike or rule-violation foul",
         "A dunk",
-        "A three",
+        "A three-pointer",
         "A rebound"
       ],
       "correct": 0
@@ -237,12 +237,12 @@
       "id": "nba2-022",
       "q": "What is a free-agent / draft idea?",
       "choices": [
-        "Only by trade",
-        "Only by lottery win",
-        "Only by coin flip",
-        "Teams add players by draft or free agency"
+        "Players can only be added by trade",
+        "Players can only be added by lottery win",
+        "Players can only be added by coin flip",
+        "Teams add players through the draft or free agency"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "nba2-023",
@@ -250,7 +250,7 @@
       "choices": [
         "A timeout",
         "A free throw only",
-        "Shot made as time expires",
+        "A shot made as time expires",
         "A foul"
       ],
       "correct": 2
@@ -264,7 +264,7 @@
         "Six",
         "Seven"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "nba2-025",

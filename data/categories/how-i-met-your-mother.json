@@ -15,14 +15,14 @@
     },
     {
       "id": "him-002",
-      "q": "Who is Ted's best friend / lawyer?",
+      "q": "Who is Ted's best friend and lawyer roommate?",
       "choices": [
-        "Barney",
         "Lily",
-        "Robin",
-        "Marshall Eriksen"
+        "Barney Stinson",
+        "Marshall Eriksen",
+        "Robin"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "him-003",
@@ -39,12 +39,12 @@
       "id": "him-004",
       "q": "Who is the Canadian news reporter friend?",
       "choices": [
-        "Nora",
+        "Tracy",
         "Robin Scherbatsky",
-        "Lily",
-        "Tracy"
+        "Lily Aldrin",
+        "Victoria"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "him-005",
@@ -59,14 +59,14 @@
     },
     {
       "id": "him-006",
-      "q": "What is Barney's famous line energy?",
+      "q": "What is one of Barney Stinson's famous catchphrases?",
       "choices": [
-        "How you doin'",
         "Bazinga",
-        "Pivot!",
-        "Legend... wait for it... dary / suits"
+        "How you doin'?",
+        "Yada yada yada",
+        "Suit up! / Legendary!"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "him-007",
@@ -83,10 +83,10 @@
       "id": "him-008",
       "q": "What city is the show set in?",
       "choices": [
-        "Miami",
-        "New York City",
+        "Seattle",
         "Chicago",
-        "Seattle"
+        "Los Angeles",
+        "New York City"
       ],
       "correct": 3
     },
@@ -103,12 +103,12 @@
     },
     {
       "id": "him-010",
-      "q": "What is Lily's passion?",
+      "q": "What is Lily Aldrin's passion?",
       "choices": [
-        "Surgery",
         "Trucking",
-        "Flying",
-        "Art and teaching"
+        "Painting and art",
+        "Cooking",
+        "Teaching"
       ],
       "correct": 1
     },
@@ -125,12 +125,12 @@
     },
     {
       "id": "him-012",
-      "q": "Who is Tracy / the mother?",
+      "q": "Who is 'the Mother' (Tracy) on How I Met Your Mother?",
       "choices": [
-        "Barney",
-        "The woman in the long story's title",
-        "Lily",
-        "Robin"
+        "Robin",
+        "Lily Aldrin",
+        "Victoria",
+        "Tracy McConnell"
       ],
       "correct": 3
     },
@@ -147,14 +147,14 @@
     },
     {
       "id": "him-014",
-      "q": "What is Marshall known for being?",
+      "q": "What is Marshall Eriksen known for being?",
       "choices": [
-        "Mean",
         "Silent",
-        "Cold",
-        "Loyal and goofy"
+        "A lawyer",
+        "Funny and tall",
+        "Tall and a devoted husband"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "him-015",
@@ -169,12 +169,12 @@
     },
     {
       "id": "him-016",
-      "q": "What is Robin's job?",
+      "q": "What is Robin Scherbatsky's job?",
       "choices": [
-        "Coach",
-        "Journalist / news reporter",
-        "Chef",
-        "Judge"
+        "Judge",
+        "Teacher",
+        "Lawyer",
+        "News reporter / journalist"
       ],
       "correct": 3
     },
@@ -191,12 +191,12 @@
     },
     {
       "id": "him-018",
-      "q": "Who is Ranjit?",
+      "q": "Who is Ranjit on How I Met Your Mother?",
       "choices": [
-        "A boss",
         "A judge",
-        "A pilot",
-        "Their favorite driver / friend"
+        "A limo driver the group knows",
+        "Ted's boss",
+        "Barney's brother"
       ],
       "correct": 1
     },
@@ -213,12 +213,12 @@
     },
     {
       "id": "him-020",
-      "q": "What is the narrator of the show?",
+      "q": "Who is the narrator of the show?",
       "choices": [
-        "Robin Scherbatsky",
-        "Ted Mosby",
+        "Marshall Eriksen",
         "Barney Stinson",
-        "Marshall Eriksen"
+        "Ted Mosby",
+        "Robin"
       ],
       "correct": 3
     },
@@ -235,14 +235,14 @@
     },
     {
       "id": "him-022",
-      "q": "Who is the suit-loving legend?",
+      "q": "Who is the suit-loving legend of the group?",
       "choices": [
-        "Ted Mosby",
         "Marshall Eriksen",
+        "Ted Mosby",
         "Robin",
         "Barney Stinson"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "him-023",
@@ -257,14 +257,14 @@
     },
     {
       "id": "him-024",
-      "q": "Who is Ted's best friend and lawyer roommate?",
+      "q": "What field does Ted Mosby work in?",
       "choices": [
-        "Robin",
-        "Marshall Eriksen",
-        "Barney Stinson",
-        "Lily Aldrin"
+        "Building",
+        "Bar",
+        "Architecture firm",
+        "Law office"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "him-025",

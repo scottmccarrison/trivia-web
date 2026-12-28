@@ -22,7 +22,7 @@
         "Manny Heffley",
         "Greg Heffley"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "wim-003",
@@ -44,7 +44,7 @@
         "Rowley",
         "Manny"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "wim-005",
@@ -66,7 +66,7 @@
         "A sports almanac",
         "A journal/diary with drawings"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "wim-007",
@@ -74,7 +74,7 @@
       "choices": [
         "Rod Rock",
         "Diary Band",
-        "L\u00f6ded Diper",
+        "Löded Diper",
         "The Wimpy Kids"
       ],
       "correct": 2
@@ -88,7 +88,7 @@
         "Gary",
         "Bill"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "wim-009",
@@ -110,7 +110,7 @@
         "A farm",
         "A typical suburban house/town"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "wim-011",
@@ -132,7 +132,7 @@
         "Mean",
         "Silent robot"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "wim-013",
@@ -149,12 +149,12 @@
       "id": "wim-014",
       "q": "What format are the books in?",
       "choices": [
-        "Poetry only",
-        "Maps only",
+        "Poetry",
+        "Maps",
         "Recipes",
-        "Diary entries + cartoons/drawings"
+        "Diary entries and cartoons"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "wim-015",
@@ -176,7 +176,7 @@
         "A teacher",
         "A dog"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "wim-017",
@@ -194,11 +194,11 @@
       "q": "What holiday/vacation disasters often happen?",
       "choices": [
         "Space trips",
-        "Safari only",
+        "Safari",
         "None",
         "Family trips and mishaps"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "wim-019",
@@ -220,7 +220,7 @@
         "Space law",
         "Car repair"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "wim-021",
@@ -239,32 +239,32 @@
       "choices": [
         "Pirates",
         "Aliens",
-        "Farmers only",
+        "Farmers",
         "Nice suburban family"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "wim-023",
-      "q": "What does Greg want to be when he grows up (often silly dreams)?",
+      "q": "What does Greg want to be when he grows up?",
       "choices": [
-        "A traffic cone",
-        "A rock",
-        "Rich and famous / not embarrassing",
-        "A lobster"
+        "Rich and famous",
+        "A doctor",
+        "A teacher",
+        "A chef"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "wim-024",
-      "q": "What kind of humor do the books have?",
+      "q": "What is the name of the famous cheese incident at Greg's school?",
       "choices": [
-        "Adult only",
-        "Family-friendly slapstick and kid life",
-        "Horror",
-        "True crime"
+        "The Cheese Touch",
+        "The Milk Curse",
+        "The Bread Bug",
+        "The Apple Blight"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "wim-025",

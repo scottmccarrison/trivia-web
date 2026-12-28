@@ -6,12 +6,12 @@
       "id": "fbl-001",
       "q": "How many players per team are on the field?",
       "choices": [
-        "Eleven",
         "Ten",
+        "Eleven",
         "Twelve",
         "Nine"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "fbl-002",
@@ -22,18 +22,18 @@
         "Six",
         "Three"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "fbl-003",
       "q": "How many points is a field goal worth?",
       "choices": [
         "Six",
-        "One",
         "Three",
+        "One",
         "Two"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "fbl-004",
@@ -50,12 +50,12 @@
       "id": "fbl-005",
       "q": "How many points is an extra point (PAT) worth?",
       "choices": [
-        "One",
         "Two",
+        "One",
         "Three",
         "Six"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "fbl-006",
@@ -66,7 +66,7 @@
         "A try from the 2-yard line worth two points",
         "A kickoff"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "fbl-007",
@@ -81,11 +81,11 @@
     },
     {
       "id": "fbl-008",
-      "q": "What is a touchdown called when scored by the defense? / What is a pick-six?",
+      "q": "What is a pick-six?",
       "choices": [
         "A safety",
-        "A fumble",
-        "A punt",
+        "A fumble returned for a score",
+        "A punt return touchdown",
         "An interception returned for a touchdown"
       ],
       "correct": 3
@@ -110,7 +110,7 @@
         "Four",
         "Five"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "fbl-011",
@@ -154,7 +154,7 @@
         "Tackling the quarterback behind the line of scrimmage",
         "A kickoff"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "fbl-015",
@@ -182,12 +182,12 @@
       "id": "fbl-017",
       "q": "How many quarters are in a football game?",
       "choices": [
-        "Four",
         "Two",
+        "Four",
         "Three",
         "Five"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "fbl-018",
@@ -198,7 +198,7 @@
         "15 minutes",
         "10 minutes"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "fbl-019",
@@ -216,11 +216,11 @@
       "q": "What is a hail mary?",
       "choices": [
         "A field goal",
-        "A punt",
-        "A screen",
-        "A long desperate pass at the end of a game"
+        "A long desperate pass at the end of a game",
+        "A screen pass",
+        "A punt"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "fbl-021",
@@ -242,7 +242,7 @@
         "A receiver who also blocks",
         "A quarterback"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "fbl-023",
@@ -262,7 +262,7 @@
         "About 11",
         "About 30",
         "About 75",
-        "About 48-53"
+        "About 48 to 53"
       ],
       "correct": 3
     },

@@ -17,12 +17,12 @@
       "id": "sei-002",
       "q": "Who is the main character based on a comedian?",
       "choices": [
-        "George Costanza",
         "Cosmo Kramer",
-        "Newman",
-        "Jerry Seinfeld"
+        "George Costanza",
+        "Jerry Seinfeld",
+        "Newman"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "sei-003",
@@ -37,14 +37,14 @@
     },
     {
       "id": "sei-004",
-      "q": "Who is the wild neighbor who bursts in?",
+      "q": "Who is the wild neighbor who bursts into Jerry's apartment?",
       "choices": [
-        "Morty",
-        "Cosmo Kramer",
-        "George",
-        "Newman"
+        "Newman",
+        "Jerry",
+        "George Costanza",
+        "Cosmo Kramer"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "sei-005",
@@ -61,12 +61,12 @@
       "id": "sei-006",
       "q": "What diner do they often visit?",
       "choices": [
-        "Central Perk",
         "Luke's",
-        "The Peach Pit",
-        "Monk's Cafe"
+        "Monk's Cafe",
+        "Reggie's",
+        "Pete's"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "sei-007",
@@ -83,12 +83,12 @@
       "id": "sei-008",
       "q": "What is George's job situation often?",
       "choices": [
-        "Pilot",
-        "Unemployed / schemes / pretend jobs",
+        "Firefighter",
         "Doctor",
-        "Firefighter"
+        "Unemployed / struggling with jobs",
+        "Lawyer"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "sei-009",
@@ -103,14 +103,14 @@
     },
     {
       "id": "sei-010",
-      "q": "Who says No soup for you?",
+      "q": "Who says 'No soup for you'?",
       "choices": [
-        "Kramer",
         "Jerry",
+        "Elaine",
         "George",
         "The Soup Nazi"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "sei-011",
@@ -125,14 +125,14 @@
     },
     {
       "id": "sei-012",
-      "q": "Who are George's parents?",
+      "q": "What is the last name of George's parents?",
       "choices": [
-        "The Kramers",
-        "Estelle and Frank Costanza",
-        "The Soup Nazis",
-        "The Rosses"
+        "The Rosses",
+        "The Costanzas",
+        "The Benes family",
+        "The Newmans"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "sei-013",
@@ -149,12 +149,12 @@
       "id": "sei-014",
       "q": "What is Jerry's job?",
       "choices": [
-        "Baker",
         "Doctor",
-        "Pilot",
+        "Lawyer",
+        "Teacher",
         "Stand-up comedian"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "sei-015",
@@ -169,58 +169,58 @@
     },
     {
       "id": "sei-016",
-      "q": "Who is Puddy?",
+      "q": "Who is David Puddy on Seinfeld?",
       "choices": [
-        "A chef",
-        "Elaine's on-and-off boyfriend",
-        "Jerry's dad",
-        "A teacher"
+        "A teacher",
+        "Elaine's boyfriend",
+        "Jerry's cousin",
+        "A mailman"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "sei-017",
-      "q": "What is the show's city?",
+      "q": "Seinfeld is set in which city?",
       "choices": [
-        "New York City",
-        "Miami",
-        "Dallas",
-        "Denver"
+        "Los Angeles",
+        "Chicago",
+        "San Francisco",
+        "New York City"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "sei-018",
       "q": "What does George often do?",
       "choices": [
-        "Tell the truth always",
         "Sleep all day",
-        "Fly jets",
-        "Make up lies that backfire"
+        "Cook all day",
+        "Lie, scheme, and obsess over small things",
+        "Play sports"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "sei-019",
-      "q": "What city is Seinfeld set in?",
+      "q": "What kind of show is Seinfeld?",
       "choices": [
-        "Chicago",
-        "Boston",
-        "New York City",
-        "Los Angeles"
+        "A cooking show",
+        "A sitcom about everyday life in New York",
+        "A detective drama",
+        "A sports show"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "sei-020",
       "q": "Who is the comedian at the center of the show?",
       "choices": [
-        "Elaine Benes",
-        "Jerry Seinfeld",
+        "Cosmo Kramer",
         "George Costanza",
-        "Cosmo Kramer"
+        "Jerry Seinfeld",
+        "Newman"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "sei-021",
@@ -237,12 +237,12 @@
       "id": "sei-022",
       "q": "Who is the neighbor who slides into Jerry's apartment?",
       "choices": [
-        "Newman",
         "George",
-        "Frank Costanza",
+        "Newman",
+        "Elaine",
         "Cosmo Kramer"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "sei-023",
@@ -259,10 +259,10 @@
       "id": "sei-024",
       "q": "What is the show famously about?",
       "choices": [
-        "Sports",
-        "Nothing / everyday life",
-        "Crime",
-        "Space"
+        "Space",
+        "Cooking",
+        "War",
+        "Everyday life and small annoyances"
       ],
       "correct": 3
     },

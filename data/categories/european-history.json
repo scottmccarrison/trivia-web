@@ -11,7 +11,7 @@
         "Claudius",
         "Nero"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "euh-002",
@@ -22,18 +22,18 @@
         "Battle of Agincourt",
         "Battle of Hastings"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "euh-003",
-      "q": "What English king had six wives?",
+      "q": "Which English king had six wives?",
       "choices": [
         "Henry VIII",
         "Henry V",
         "Richard III",
         "Edward VI"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "euh-004",
@@ -66,7 +66,7 @@
         "Middle Ages",
         "Reformation"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "euh-007",
@@ -74,21 +74,21 @@
       "choices": [
         "Crusades",
         "Protestant Reformation",
-        "Counter-Reformation only",
+        "Counter-Reformation",
         "Great Schism"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "euh-008",
       "q": "What ship defeated the Spanish Armada in 1588?",
       "choices": [
-        "English fleet under Elizabeth I",
-        "French Armada",
-        "Dutch fleet",
-        "Portuguese navy"
+        "The English fleet under Elizabeth I",
+        "The French Armada",
+        "The Dutch fleet",
+        "The Portuguese navy"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "euh-009",
@@ -99,7 +99,7 @@
         "Black Death",
         "Spanish Flu"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "euh-010",
@@ -132,7 +132,7 @@
         "Battle of Austerlitz",
         "Battle of Leipzig"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "euh-013",
@@ -154,7 +154,7 @@
         "Sinking of the Lusitania",
         "Assassination of Archduke Franz Ferdinand"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "euh-015",
@@ -176,7 +176,7 @@
         "Athens",
         "Rome"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "euh-017",
@@ -198,21 +198,10 @@
         "Augustus",
         "Charlemagne"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "euh-019",
-      "q": "What plague killed a large share of Europe in the 1300s?",
-      "choices": [
-        "The Red Fever",
-        "The Great Pox",
-        "The Black Death",
-        "The Spanish Flu"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "euh-020",
       "q": "What ship sank in 1912 after hitting an iceberg?",
       "choices": [
         "The Bismarck",
@@ -220,10 +209,10 @@
         "The Lusitania",
         "The Mayflower"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "euh-021",
+      "id": "euh-020",
       "q": "What revolution began in France in 1789?",
       "choices": [
         "The French Revolution",
@@ -234,7 +223,7 @@
       "correct": 0
     },
     {
-      "id": "euh-022",
+      "id": "euh-021",
       "q": "Who was the British queen with a long reign in the 1800s?",
       "choices": [
         "Queen Elizabeth I",
@@ -242,10 +231,10 @@
         "Queen Mary",
         "Queen Victoria"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "euh-023",
+      "id": "euh-022",
       "q": "What war was fought 1914-1918?",
       "choices": [
         "The Napoleonic Wars",
@@ -256,24 +245,46 @@
       "correct": 2
     },
     {
-      "id": "euh-024",
-      "q": "What war was fought 1939-1945?",
+      "id": "euh-023",
+      "q": "What war was fought from 1939 to 1945?",
       "choices": [
         "The Crimean War",
         "World War II",
         "World War I",
         "The Cold War"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "euh-025",
+      "id": "euh-024",
       "q": "What ancient Greek city-state was known for warriors?",
       "choices": [
         "Sparta",
         "Athens",
         "Corinth",
         "Thebes"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "euh-025",
+      "q": "What Italian explorer reached the Americas in 1492 while sailing for Spain?",
+      "choices": [
+        "Christopher Columbus",
+        "Marco Polo",
+        "Amerigo Vespucci",
+        "Leif Erikson"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "euh-026",
+      "q": "What invention by Johannes Gutenberg helped spread books across Europe in the 1400s?",
+      "choices": [
+        "The printing press",
+        "The compass",
+        "The telescope",
+        "The steam engine"
       ],
       "correct": 0
     }

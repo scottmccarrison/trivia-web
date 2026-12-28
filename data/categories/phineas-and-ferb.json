@@ -22,7 +22,7 @@
         "Vanessa",
         "Candace"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "pnf-003",
@@ -39,12 +39,12 @@
       "id": "pnf-004",
       "q": "What do the boys do on summer days?",
       "choices": [
-        "Homework only",
-        "Build huge inventions / big ideas",
+        "Homework",
+        "Build huge inventions and big ideas",
         "Sleep all day",
         "Farm chores"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "pnf-005",
@@ -66,7 +66,7 @@
         "Judge",
         "Silly villain with -inator inventions"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "pnf-007",
@@ -88,7 +88,7 @@
         "To join them",
         "To sleep"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "pnf-009",
@@ -110,7 +110,7 @@
         "Sleepy",
         "Quiet and brilliant"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "pnf-011",
@@ -132,21 +132,10 @@
         "Bazinga",
         "Pivot"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "pnf-013",
-      "q": "What is Perry's double life?",
-      "choices": [
-        "Pet at home / secret agent",
-        "Chef",
-        "Pilot",
-        "Farmer"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "pnf-014",
       "q": "What is Candace's friend's name?",
       "choices": [
         "Isabella",
@@ -154,21 +143,21 @@
         "Suzy",
         "Stacy"
       ],
-      "correct": 1
+      "correct": 3
+    },
+    {
+      "id": "pnf-014",
+      "q": "What is the name of Doofenshmirtz's daughter?",
+      "choices": [
+        "Vanessa",
+        "Stacy",
+        "Isabella",
+        "Candace"
+      ],
+      "correct": 0
     },
     {
       "id": "pnf-015",
-      "q": "What kind of show is it?",
-      "choices": [
-        "War",
-        "Cooking",
-        "Animated comedy / adventure",
-        "Horror"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "pnf-016",
       "q": "What is Ferb's most famous trait?",
       "choices": [
         "Farming",
@@ -176,10 +165,10 @@
         "Talking nonstop",
         "Sleeping"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "pnf-017",
+      "id": "pnf-016",
       "q": "What is Phineas and Ferb's last name?",
       "choices": [
         "Flynn-Fletcher",
@@ -190,7 +179,7 @@
       "correct": 0
     },
     {
-      "id": "pnf-018",
+      "id": "pnf-017",
       "q": "What is Perry's species?",
       "choices": [
         "A beaver",
@@ -198,10 +187,10 @@
         "A duck",
         "A platypus"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "pnf-019",
+      "id": "pnf-018",
       "q": "What is the name of Doofenshmirtz's company?",
       "choices": [
         "Inator Co.",
@@ -212,18 +201,7 @@
       "correct": 2
     },
     {
-      "id": "pnf-020",
-      "q": "What is Candace's obsession?",
-      "choices": [
-        "Soccer",
-        "Busting her brothers to Mom",
-        "Dancing",
-        "Cooking"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "pnf-021",
+      "id": "pnf-019",
       "q": "What is the name of the boys' mom?",
       "choices": [
         "Linda Flynn-Fletcher",
@@ -234,7 +212,7 @@
       "correct": 0
     },
     {
-      "id": "pnf-022",
+      "id": "pnf-020",
       "q": "What is the name of the boys' dad?",
       "choices": [
         "Frank Flynn",
@@ -242,21 +220,10 @@
         "Ferb Dad",
         "Lawrence Fletcher"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "pnf-023",
-      "q": "What is Isabella's catchphrase?",
-      "choices": [
-        "Howdy!",
-        "Hey guys!",
-        "Whatcha doin'?",
-        "What's up?"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "pnf-024",
+      "id": "pnf-021",
       "q": "What is the name of the fireside girls troop?",
       "choices": [
         "The Summer Club",
@@ -264,16 +231,49 @@
         "Troop 1",
         "The Isabellas"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "pnf-025",
+      "id": "pnf-022",
       "q": "What does Buford often do?",
       "choices": [
         "Tough kid with a soft side",
         "Dance",
         "Paint",
         "Study"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pnf-023",
+      "q": "What is the name of the secret animal agency Perry works for?",
+      "choices": [
+        "The O.W.C.A.",
+        "The Secret Service",
+        "The Agency",
+        "The Animal Patrol"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pnf-024",
+      "q": "What is the name of the Phineas and Ferb movie where they travel to another dimension?",
+      "choices": [
+        "Across the 2nd Dimension",
+        "Candace Against the Universe",
+        "The Movie",
+        "Summer Belongs to Me"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pnf-025",
+      "q": "What is the name of the boys' pet who is a secret agent?",
+      "choices": [
+        "Perry the Platypus",
+        "Perry the Otter",
+        "Perry the Beaver",
+        "Perry the Duck"
       ],
       "correct": 0
     }

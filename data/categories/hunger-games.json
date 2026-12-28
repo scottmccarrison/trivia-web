@@ -180,7 +180,7 @@
     },
     {
       "id": "hgd-017",
-      "q": "Who gives Katniss the gold mockingjay pin?",
+      "q": "In the books, who gives Katniss the gold mockingjay pin?",
       "choices": [
         "Madge Undersee",
         "Cinna",
@@ -392,8 +392,8 @@
       "q": "What nation is the story set in?",
       "choices": [
         "Narnia",
+        "Oceania",
         "Erudite",
-        "Eldin",
         "Panem"
       ],
       "correct": 3
@@ -444,12 +444,12 @@
     },
     {
       "id": "hgd-041",
-      "q": "What is the arena force field / dome called?",
+      "q": "What is the name of the golden horn-shaped structure at the center of the arena?",
       "choices": [
-        "The force field",
-        "The glass wall",
-        "The dome shield",
-        "The barrier spell"
+        "The Cornucopia",
+        "The Stockpile",
+        "The Supply Depot",
+        "The Harvest Horn"
       ],
       "correct": 0
     },
@@ -466,14 +466,14 @@
     },
     {
       "id": "hgd-043",
-      "q": "What are the wolf-like mutts in the first arena?",
+      "q": "What are the Capitol's genetically engineered wolf-like creatures called?",
       "choices": [
+        "Muttations",
         "Tracker jackers",
         "Jabberjays",
-        "Mutts",
-        "Lizards"
+        "Peacekeepers"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "hgd-044",

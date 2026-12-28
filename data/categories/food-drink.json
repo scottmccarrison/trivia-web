@@ -6,10 +6,10 @@
       "id": "fod-001",
       "q": "What is the main ingredient in guacamole?",
       "choices": [
-        "Avocado",
         "Mango",
+        "Avocado",
         "Tomato",
-        "Peas"
+        "Onion"
       ],
       "correct": 1
     },
@@ -17,10 +17,10 @@
       "id": "fod-002",
       "q": "Which Italian baked dish is built in layers of pasta, cheese, and meat sauce?",
       "choices": [
+        "Pizza",
         "Risotto",
-        "Gnocchi",
         "Lasagna",
-        "Polenta"
+        "Gnocchi"
       ],
       "correct": 2
     },
@@ -28,10 +28,10 @@
       "id": "fod-003",
       "q": "Kimchi, a spicy fermented vegetable dish, is a staple of which country's cuisine?",
       "choices": [
-        "Japan",
         "China",
-        "Thailand",
-        "Korea"
+        "South Korea",
+        "Japan",
+        "Thailand"
       ],
       "correct": 1
     },
@@ -39,128 +39,117 @@
       "id": "fod-004",
       "q": "Which Swiss cheese is famous for its large holes?",
       "choices": [
-        "Gouda",
+        "Cheddar",
         "Emmental",
         "Brie",
-        "Cheddar"
+        "Feta"
       ],
       "correct": 1
     },
     {
       "id": "fod-005",
-      "q": "Which spirit is the base of a classic margarita?",
+      "q": "Which spice is harvested from the stigma of the crocus flower?",
       "choices": [
-        "Rum",
-        "Tequila",
-        "Vodka",
-        "Gin"
+        "Turmeric",
+        "Saffron",
+        "Paprika",
+        "Cumin"
       ],
       "correct": 1
     },
     {
       "id": "fod-006",
-      "q": "Which spice is harvested from the stigma of the crocus flower?",
-      "choices": [
-        "Cumin",
-        "Turmeric",
-        "Paprika",
-        "Saffron"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "fod-007",
       "q": "Hummus is traditionally made from which legume?",
       "choices": [
         "Lentils",
-        "Fava beans",
+        "Black beans",
         "Chickpeas",
-        "Black beans"
+        "Peas"
       ],
       "correct": 2
     },
     {
-      "id": "fod-008",
+      "id": "fod-007",
       "q": "What does sous vide cooking involve?",
       "choices": [
         "Cooking vacuum-sealed food in a precisely heated water bath",
-        "Smoking food over hickory wood",
-        "Slow-roasting food in clay",
-        "Deep-frying food in oil"
+        "Deep-frying food",
+        "Grilling over charcoal",
+        "Smoking food"
       ],
       "correct": 0
     },
     {
-      "id": "fod-009",
+      "id": "fod-008",
       "q": "Paella is a rice dish that originated in which country?",
       "choices": [
         "Italy",
         "Mexico",
         "Spain",
-        "Greece"
+        "France"
       ],
       "correct": 2
     },
     {
-      "id": "fod-010",
+      "id": "fod-009",
       "q": "Tofu is made by pressing curds from which plant-based ingredient?",
       "choices": [
         "Wheat",
         "Soybeans",
         "Rice",
-        "Peanuts"
+        "Corn"
       ],
       "correct": 1
     },
     {
-      "id": "fod-011",
+      "id": "fod-010",
       "q": "Sake, the Japanese rice wine, is made from which grain?",
       "choices": [
         "Rice",
         "Barley",
-        "Corn",
-        "Millet"
+        "Wheat",
+        "Corn"
       ],
       "correct": 0
     },
     {
-      "id": "fod-012",
+      "id": "fod-011",
       "q": "Which cooking method involves quickly frying small pieces of food in a hot wok with constant movement?",
       "choices": [
-        "Braising",
-        "Poaching",
         "Steaming",
-        "Stir-frying"
+        "Baking",
+        "Stir-frying",
+        "Boiling"
       ],
       "correct": 2
     },
     {
-      "id": "fod-013",
+      "id": "fod-012",
       "q": "Which Mexican dish is a rolled tortilla filled and covered in chili sauce?",
       "choices": [
-        "Burritos",
-        "Tacos",
-        "Quesadillas",
-        "Enchiladas"
+        "Taco",
+        "Burrito",
+        "Quesadilla",
+        "Enchilada"
       ],
       "correct": 3
     },
     {
-      "id": "fod-014",
+      "id": "fod-013",
       "q": "What is the primary flavor compound in vanilla beans?",
       "choices": [
         "Vanillin",
-        "Eugenol",
-        "Capsaicin",
-        "Piperine"
+        "Cinnamon",
+        "Cocoa",
+        "Almond"
       ],
       "correct": 0
     },
     {
-      "id": "fod-015",
+      "id": "fod-014",
       "q": "What is the Japanese name for a rice ball wrapped in seaweed?",
       "choices": [
-        "Sushi roll",
+        "Sushi",
         "Onigiri",
         "Tempura",
         "Ramen"
@@ -168,40 +157,29 @@
       "correct": 1
     },
     {
-      "id": "fod-016",
+      "id": "fod-015",
       "q": "The Italian dessert tiramisu translates roughly to what phrase?",
       "choices": [
-        "Sweet cream",
-        "Layered cake",
+        "Sweet dream",
         "Pick me up",
-        "Coffee dream"
+        "Cream delight",
+        "Coffee cake"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
-      "id": "fod-017",
-      "q": "Which classic cocktail is made from gin and dry vermouth and garnished with an olive?",
-      "choices": [
-        "Martini",
-        "Negroni",
-        "Manhattan",
-        "Daiquiri"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "fod-018",
+      "id": "fod-016",
       "q": "Cider is most commonly made by fermenting which fruit?",
       "choices": [
-        "Pears",
-        "Grapes",
-        "Cherries",
-        "Apples"
+        "Grape",
+        "Pear",
+        "Orange",
+        "Apple"
       ],
       "correct": 3
     },
     {
-      "id": "fod-019",
+      "id": "fod-017",
       "q": "Which gas gives soft drinks their fizz?",
       "choices": [
         "Oxygen",
@@ -212,62 +190,51 @@
       "correct": 2
     },
     {
-      "id": "fod-020",
+      "id": "fod-018",
       "q": "Which leavened flatbread is traditionally baked in a tandoor oven?",
       "choices": [
-        "Chapati",
+        "Pita",
         "Naan",
-        "Paratha",
-        "Roti"
+        "Tortilla",
+        "Baguette"
       ],
       "correct": 1
     },
     {
-      "id": "fod-021",
+      "id": "fod-019",
       "q": "What does the Italian phrase al dente describe?",
       "choices": [
-        "Overcooked and soft",
+        "Extra cheesy",
         "Cooked firm to the bite",
         "Served cold",
-        "Fried in batter"
+        "Deep-fried"
       ],
       "correct": 1
     },
     {
-      "id": "fod-022",
+      "id": "fod-020",
       "q": "Marzipan is a sweet paste made mainly from which nut?",
       "choices": [
         "Walnut",
-        "Hazelnut",
+        "Peanut",
         "Almond",
-        "Pistachio"
+        "Cashew"
       ],
       "correct": 2
     },
     {
-      "id": "fod-023",
-      "q": "Scotch whisky is made primarily from which grain?",
-      "choices": [
-        "Barley",
-        "Wheat",
-        "Corn",
-        "Rye"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "fod-024",
+      "id": "fod-021",
       "q": "Which cheese is traditionally crumbled on a Greek salad?",
       "choices": [
+        "Cheddar",
         "Mozzarella",
-        "Ricotta",
-        "Halloumi",
+        "Parmesan",
         "Feta"
       ],
       "correct": 3
     },
     {
-      "id": "fod-025",
+      "id": "fod-022",
       "q": "Which living ingredient makes bread dough rise by producing carbon dioxide?",
       "choices": [
         "Yeast",
@@ -278,147 +245,37 @@
       "correct": 0
     },
     {
-      "id": "fod-026",
-      "q": "Who is the Norse All-Father god?",
+      "id": "fod-023",
+      "q": "What country is known for sushi?",
       "choices": [
-        "Freyr",
-        "Loki",
-        "Thor",
-        "Odin"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "fod-027",
-      "q": "Who is the Egyptian sun god?",
-      "choices": [
-        "Horus",
-        "Anubis",
-        "Osiris",
-        "Ra"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "fod-028",
-      "q": "Who is the Greek goddess of love?",
-      "choices": [
-        "Athena",
-        "Hera",
-        "Aphrodite",
-        "Demeter"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "fod-029",
-      "q": "Who is the Roman god of war?",
-      "choices": [
-        "Mars",
-        "Mercury",
-        "Venus",
-        "Jupiter"
+        "Japan",
+        "Italy",
+        "Mexico",
+        "France"
       ],
       "correct": 0
     },
     {
-      "id": "fod-030",
-      "q": "What creature has the head of a man and body of a lion?",
+      "id": "fod-024",
+      "q": "What is the traditional Mexican corn dough used for tortillas?",
       "choices": [
-        "Sphinx",
-        "Griffin",
-        "Minotaur",
-        "Centaur"
+        "Masa",
+        "Wheat flour",
+        "Rice flour",
+        "Potato starch"
       ],
       "correct": 0
     },
     {
-      "id": "fod-031",
-      "q": "What hero completed twelve labors including the Nemean lion?",
+      "id": "fod-025",
+      "q": "What country is known for pizza?",
       "choices": [
-        "Perseus",
-        "Theseus",
-        "Odysseus",
-        "Heracles"
+        "Japan",
+        "India",
+        "Brazil",
+        "Italy"
       ],
       "correct": 3
-    },
-    {
-      "id": "fod-032",
-      "q": "What Greek hero navigated the Odyssey home from Troy?",
-      "choices": [
-        "Achilles",
-        "Odysseus",
-        "Jason",
-        "Hector"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "fod-033",
-      "q": "Who wrote \"The Republic\" and taught Aristotle?",
-      "choices": [
-        "Socrates",
-        "Diogenes",
-        "Aristotle",
-        "Plato"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "fod-034",
-      "q": "Who was the teacher of Plato?",
-      "choices": [
-        "Epicurus",
-        "Aristotle",
-        "Heraclitus",
-        "Socrates"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "fod-035",
-      "q": "Who tutored Alexander the Great?",
-      "choices": [
-        "Plato",
-        "Socrates",
-        "Aristotle",
-        "Xenophon"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "fod-037",
-      "q": "Who wrote \"Meditations\" while Roman emperor?",
-      "choices": [
-        "Marcus Aurelius",
-        "Pliny",
-        "Epictetus",
-        "Seneca"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "fod-038",
-      "q": "Which philosopher is known for \"I think, therefore I am\"?",
-      "choices": [
-        "Baruch Spinoza",
-        "David Hume",
-        "John Locke",
-        "Rene Descartes"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "fod-040",
-      "q": "Which philosopher proposed the categorical imperative?",
-      "choices": [
-        "Aristotle",
-        "Jeremy Bentham",
-        "Immanuel Kant",
-        "John Stuart Mill"
-      ],
-      "correct": 2
     }
   ]
 }

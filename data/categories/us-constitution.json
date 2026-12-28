@@ -18,11 +18,11 @@
       "q": "What is the primary purpose of the Fourth Amendment to the US Constitution?",
       "choices": [
         "Preventing unreasonable searches and seizures",
-        "Protecting against imprisonment without due process of law",
+        "Protecting against imprisonment without due process",
         "Protecting the right to keep and bear arms",
         "Preventing cruel and unusual punishments"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "ucn-003",
@@ -44,7 +44,7 @@
         "Bill of Rights",
         "Articles of Confederation"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "ucn-005",
@@ -53,9 +53,9 @@
         "Judicial",
         "Legislative",
         "Executive",
-        "Federal"
+        "State"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "ucn-006",
@@ -66,7 +66,7 @@
         "Thomas Jefferson",
         "James Madison"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "ucn-007",
@@ -88,7 +88,7 @@
         "11",
         "7"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "ucn-009",
@@ -110,7 +110,7 @@
         "19th Amendment",
         "21st Amendment"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "ucn-011",
@@ -132,7 +132,7 @@
         "Based on population",
         "1"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "ucn-013",
@@ -143,7 +143,7 @@
         "6 years",
         "2 years"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "ucn-014",
@@ -154,7 +154,7 @@
         "2 years",
         "6 years"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "ucn-015",
@@ -176,7 +176,7 @@
         "Three-fourths",
         "Three-fifths"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "ucn-017",
@@ -198,7 +198,7 @@
         "50",
         "435"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "ucn-019",
@@ -220,7 +220,7 @@
         "Donald Jr.",
         "Ivanka"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "ucn-021",
@@ -242,7 +242,7 @@
         "Five",
         "Three"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "ucn-023",
@@ -261,10 +261,10 @@
       "choices": [
         "The Federalist Papers",
         "The Bill of Rights",
-        "The Declaration",
-        "The Constitution itself only"
+        "The Declaration of Independence",
+        "The Constitution itself"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "ucn-025",

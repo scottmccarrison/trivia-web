@@ -39,12 +39,12 @@
       "id": "kot-004",
       "q": "What is the magical elven world called?",
       "choices": [
-        "Hogwarts",
-        "Narnia",
         "Everglen",
-        "The Lost Cities"
+        "Foxfire",
+        "The Lost Cities",
+        "Ravenshollow"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "kot-005",
@@ -63,8 +63,8 @@
       "choices": [
         "Ravenhold",
         "Foxfire",
-        "Hogwarts",
-        "Lost Cities Prep"
+        "Everglen",
+        "The Athenaeum"
       ],
       "correct": 1
     },
@@ -160,10 +160,10 @@
       "id": "kot-015",
       "q": "What is the school's focus?",
       "choices": [
-        "Only driving",
-        "Only cooking",
+        "Driving",
+        "Cooking",
         "Elven powers and culture",
-        "Only sports"
+        "Sports"
       ],
       "correct": 2
     },
@@ -171,7 +171,7 @@
       "id": "kot-016",
       "q": "Where do elves live in fancy homes?",
       "choices": [
-        "Under the sea only",
+        "Under the sea",
         "In human suburbs",
         "On the moon",
         "In the Lost Cities"
@@ -191,36 +191,36 @@
     },
     {
       "id": "kot-018",
-      "q": "What is a big theme of the series?",
+      "q": "What is the name of the elven service that arranges matches?",
       "choices": [
-        "Car repair",
-        "Finding where you belong / friendship",
-        "Space war",
-        "Cooking contests"
+        "The Matchmakers",
+        "The Council",
+        "The Black Swan",
+        "The Registry"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "kot-019",
-      "q": "What is Sophie's elven world again?",
+      "q": "What is the name of the Vacker family's estate?",
       "choices": [
-        "Hogwarts",
-        "Narnia",
-        "The Lost Cities",
-        "Camp Half-Blood"
+        "Everglen",
+        "Havenfield",
+        "Foxfire",
+        "Ravenshollow"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "kot-020",
-      "q": "What is Foxfire?",
+      "q": "How do elves travel long distances?",
       "choices": [
-        "A fort",
-        "A bakery",
-        "A spaceship",
-        "The elven school"
+        "By light leaping",
+        "By boat",
+        "By portal doors",
+        "By flying"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "kot-021",
@@ -246,14 +246,14 @@
     },
     {
       "id": "kot-023",
-      "q": "What is the villain group that kidnaps and schemes?",
+      "q": "Who is the mysterious leader of the Black Swan?",
       "choices": [
-        "The Council",
-        "The Black Swan",
-        "The Neverseen",
-        "The Vackers"
+        "Mr. Forkle",
+        "Lord Cassius",
+        "Alden Vacker",
+        "Councillor Oralie"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "kot-024",
@@ -345,212 +345,212 @@
     },
     {
       "id": "kot-032",
-      "q": "What is the special crystal technology elves use?",
+      "q": "What is the name of Fitz and Biana's older brother?",
       "choices": [
-        "Gold only",
-        "Iron only",
-        "Wood only",
-        "The crystals / elven tech"
+        "Alvar",
+        "Fitz",
+        "Dex",
+        "Keefe"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "kot-033",
-      "q": "What is Sophie's rare teleporting ability?",
+      "q": "What is Keefe Sencen's special ability?",
       "choices": [
-        "Teleporting",
-        "Flying",
-        "Blinking lights",
-        "Swimming"
+        "Empath",
+        "Telepath",
+        "Teleporter",
+        "Vanisher"
       ],
       "correct": 0
     },
     {
       "id": "kot-034",
-      "q": "What is the name of Sophie's human last name again?",
+      "q": "What is Keefe's last name?",
       "choices": [
-        "Vacker",
-        "Foster",
         "Sencen",
-        "Dizznee"
+        "Vacker",
+        "Dizznee",
+        "Song"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "kot-035",
-      "q": "What is the name of the school again?",
+      "q": "What is Dex's last name?",
       "choices": [
-        "Ravenhold",
-        "Hogwarts",
-        "Foxfire",
-        "Lost Cities Prep"
+        "Dizznee",
+        "Sencen",
+        "Vacker",
+        "Ruewen"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "kot-036",
-      "q": "What is the name of the villain group again?",
+      "q": "What is Tam's last name?",
       "choices": [
-        "The Black Swan",
-        "The Council",
-        "The Vackers",
-        "The Neverseen"
+        "Song",
+        "Sencen",
+        "Dizznee",
+        "Vacker"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "kot-037",
-      "q": "What is the name of the good secret group again?",
+      "q": "Who is Keefe's father?",
       "choices": [
-        "The Black Swan",
-        "The Neverseen",
-        "The Council",
-        "The Vackers"
+        "Lord Cassius Sencen",
+        "Alden Vacker",
+        "Grady Ruewen",
+        "Dex Dizznee"
       ],
       "correct": 0
     },
     {
       "id": "kot-038",
-      "q": "What is the name of the funny friend again?",
+      "q": "What is the name of Sophie's human sister?",
       "choices": [
-        "Alden Vacker",
-        "Keefe Sencen",
-        "Dex Dizznee",
-        "Tam Song"
+        "Amy Foster",
+        "Emma Foster",
+        "Katie Foster",
+        "Lucy Foster"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "kot-039",
-      "q": "What is the name of the inventor friend again?",
+      "q": "What is the name of Sophie's adoptive father?",
       "choices": [
-        "Keefe Sencen",
-        "Fitz Vacker",
-        "Dex Dizznee",
-        "Tam Song"
+        "Grady Ruewen",
+        "Alden Vacker",
+        "Cassius Sencen",
+        "Dex Dizznee"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "kot-040",
-      "q": "What is the name of the beautiful sister friend again?",
+      "q": "What is the name of Sophie's adoptive mother?",
       "choices": [
+        "Edaline Ruewen",
+        "Della Vacker",
         "Linh Song",
-        "Marella",
-        "Dex Dizznee",
         "Biana Vacker"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "kot-041",
-      "q": "What is the name of the elven government again?",
+      "q": "What are the names of Fitz's parents?",
       "choices": [
-        "The Council",
-        "The King",
-        "The Senate",
-        "The Order"
+        "Alden and Della Vacker",
+        "Grady and Edaline Ruewen",
+        "Cassius and Gisela Sencen",
+        "Dex and Lex Dizznee"
       ],
       "correct": 0
     },
     {
       "id": "kot-042",
-      "q": "What is the name of the teleport skill again?",
+      "q": "What is the name of the fourth book in the series?",
       "choices": [
-        "Flying",
-        "Teleporting",
-        "Blinking",
-        "Swimming"
+        "Lodestar",
+        "Nightfall",
+        "Flashback",
+        "Legacy"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "kot-043",
-      "q": "What is the name of the twins again?",
+      "q": "What is the name of the fifth book in the series?",
       "choices": [
-        "Fitz and Biana",
-        "Keefe and Dex",
-        "Tam and Linh Song",
-        "Alden and Della"
+        "Nightfall",
+        "Flashback",
+        "Legacy",
+        "Unlocked"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "kot-044",
-      "q": "What is the name of the wind friend again?",
+      "q": "What is the name of the sixth book in the series?",
       "choices": [
-        "Linh",
-        "Keefe",
-        "Fitz",
-        "Tam"
+        "Flashback",
+        "Legacy",
+        "Unlocked",
+        "Stellarlune"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "kot-045",
-      "q": "What is the name of the water friend again?",
+      "q": "What element is Tam associated with?",
       "choices": [
-        "Linh",
-        "Tam",
-        "Biana",
-        "Marella"
+        "Shadow",
+        "Water",
+        "Fire",
+        "Ice"
       ],
       "correct": 0
     },
     {
       "id": "kot-046",
-      "q": "What is the name of the first book again?",
+      "q": "What element is Linh associated with?",
       "choices": [
-        "Exile",
-        "Keeper of the Lost Cities",
-        "Everblaze",
-        "Lodestar"
+        "Water",
+        "Fire",
+        "Shadow",
+        "Earth"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "kot-047",
-      "q": "What is the name of the second book again?",
+      "q": "What is the name of the seventh book in the series?",
       "choices": [
-        "Keeper of the Lost Cities",
-        "Everblaze",
-        "Exile",
+        "Legacy",
+        "Unlocked",
+        "Stellarlune",
         "Nightfall"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "kot-048",
-      "q": "What is the name of the third book again?",
+      "q": "What is the name of Sophie's goblin bodyguard?",
       "choices": [
-        "Exile",
-        "Lodestar",
-        "Nightfall",
-        "Everblaze"
+        "Sandor",
+        "Fintan",
+        "Brant",
+        "Tam"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "kot-049",
-      "q": "What is the name of the elite family again?",
+      "q": "What is the name of the ability to move things with your mind?",
       "choices": [
-        "The Vackers",
-        "The Dizznees",
-        "The Sencens",
-        "The Songs"
+        "Telekinesis",
+        "Telepathy",
+        "Inflicting",
+        "Enhancing"
       ],
       "correct": 0
     },
     {
       "id": "kot-050",
-      "q": "What is the name of the adoptive family again?",
+      "q": "What is the elven term for a skilled telepath?",
       "choices": [
-        "The Dizznees",
-        "The Ruewens (Grady and Edaline)",
-        "The Vackers",
-        "The Sencens"
+        "A cognate",
+        "An empath",
+        "A phaser",
+        "An enhancer"
       ],
-      "correct": 1
+      "correct": 0
     }
   ]
 }

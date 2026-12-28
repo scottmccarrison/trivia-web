@@ -11,7 +11,7 @@
         "Ancient Rome",
         "Mesopotamia"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "acv-002",
@@ -22,7 +22,7 @@
         "Ancient Rome",
         "Phoenicia"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "acv-003",
@@ -44,7 +44,7 @@
         "Carthage",
         "Sparta"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "acv-005",
@@ -66,7 +66,7 @@
         "Maya",
         "Inca"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "acv-007",
@@ -77,7 +77,7 @@
         "Phoenicians",
         "Hittites"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "acv-008",
@@ -88,7 +88,7 @@
         "Thebes",
         "Athens"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "acv-009",
@@ -99,7 +99,7 @@
         "Persian Empire",
         "Macedonian Empire"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "acv-010",
@@ -110,7 +110,7 @@
         "Runes",
         "Hieroglyphics"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "acv-011",
@@ -128,11 +128,11 @@
       "q": "What road connected the Roman Empire and was famous for its durability?",
       "choices": [
         "Silk Road",
-        "Roman roads / Appian Way",
+        "Roman roads such as the Appian Way",
         "Royal Road",
-        "Amber Road only"
+        "Amber Road"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "acv-013",
@@ -154,7 +154,7 @@
         "Sparta",
         "Athens"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "acv-015",
@@ -169,17 +169,6 @@
     },
     {
       "id": "acv-016",
-      "q": "What ancient civilization built the pyramids at Giza?",
-      "choices": [
-        "The Maya",
-        "The Egyptians",
-        "The Romans",
-        "The Greeks"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "acv-017",
       "q": "What river was central to ancient Egyptian life?",
       "choices": [
         "The Nile",
@@ -190,7 +179,7 @@
       "correct": 0
     },
     {
-      "id": "acv-018",
+      "id": "acv-017",
       "q": "What ancient civilization lived in city-states like Athens and Sparta?",
       "choices": [
         "The Romans",
@@ -198,10 +187,10 @@
         "The Aztecs",
         "The Greeks"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "acv-019",
+      "id": "acv-018",
       "q": "What ancient civilization built roads and aqueducts across Europe?",
       "choices": [
         "The Egyptians",
@@ -212,40 +201,18 @@
       "correct": 2
     },
     {
-      "id": "acv-020",
-      "q": "What writing system did ancient Mesopotamia use?",
+      "id": "acv-019",
+      "q": "What was the center of public life in a Roman city?",
       "choices": [
-        "Alphabet",
-        "Cuneiform",
-        "Hieroglyphics",
-        "Latin"
+        "The pyramid",
+        "The coliseum",
+        "The temple",
+        "The forum"
       ],
       "correct": 3
     },
     {
-      "id": "acv-021",
-      "q": "What ancient civilization built Machu Picchu?",
-      "choices": [
-        "The Inca",
-        "The Maya",
-        "The Aztec",
-        "The Roman"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "acv-022",
-      "q": "What was the center of public life in a Roman city?",
-      "choices": [
-        "The pyramid",
-        "The coliseum only",
-        "The temple only",
-        "The forum"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "acv-023",
+      "id": "acv-020",
       "q": "What ancient civilization used a calendar with 365 days?",
       "choices": [
         "The Vikings",
@@ -256,18 +223,7 @@
       "correct": 2
     },
     {
-      "id": "acv-024",
-      "q": "What ancient people built ziggurats?",
-      "choices": [
-        "The Celts",
-        "The Mesopotamians",
-        "The Greeks",
-        "The Vikings"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "acv-025",
+      "id": "acv-021",
       "q": "What is an archaeologist?",
       "choices": [
         "Someone who studies past human cultures through remains",
@@ -276,6 +232,61 @@
         "A chef"
       ],
       "correct": 0
+    },
+    {
+      "id": "acv-022",
+      "q": "What ancient writing system used wedge-shaped marks on clay tablets?",
+      "choices": [
+        "Hieroglyphics",
+        "Cuneiform",
+        "Linear B",
+        "Runes"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "acv-023",
+      "q": "Which civilization built Machu Picchu high in the Andes?",
+      "choices": [
+        "The Maya",
+        "The Aztec",
+        "The Inca",
+        "The Olmec"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "acv-024",
+      "q": "What ancient people were famous seafarers and developed an early alphabet?",
+      "choices": [
+        "Phoenicians",
+        "Minoans",
+        "Etruscans",
+        "Hittites"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "acv-025",
+      "q": "What is the name of the ancient Egyptian writing system that used picture symbols?",
+      "choices": [
+        "Cuneiform",
+        "Hieroglyphics",
+        "Linear B",
+        "Runes"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "acv-026",
+      "q": "What mountain buried the Roman city of Pompeii in 79 AD?",
+      "choices": [
+        "Mount Etna",
+        "Mount Vesuvius",
+        "Mount Olympus",
+        "Mount Fuji"
+      ],
+      "correct": 1
     }
   ]
 }

@@ -125,14 +125,14 @@
     },
     {
       "id": "toy-012",
-      "q": "What company in the story sells toys?",
+      "q": "What is the name of the toy store in Toy Story 2?",
       "choices": [
+        "Al's Toy Barn",
         "Pizza Planet",
-        "Both are places",
-        "Monsters Inc",
-        "Al's Toy Barn (later)"
+        "Sunnyside Daycare",
+        "Toy Kingdom"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "toy-013",
@@ -191,14 +191,14 @@
     },
     {
       "id": "toy-018",
-      "q": "Who says 'You've got a friend in me' is tied to the movies?",
+      "q": "What is the name of the Toy Story theme song?",
       "choices": [
-        "Frozen",
-        "Moana",
-        "The Toy Story theme song",
-        "Cars"
+        "You've Got a Friend in Me",
+        "Let It Go",
+        "You're Welcome",
+        "Just Keep Swimming"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "toy-019",
@@ -226,8 +226,8 @@
       "id": "toy-021",
       "q": "Who helps the toys escape in Toy Story 3?",
       "choices": [
-        "Only Woody",
-        "Only Buzz",
+        "Woody alone",
+        "Buzz alone",
         "The daycare toys and friends",
         "Nobody"
       ],
@@ -235,12 +235,12 @@
     },
     {
       "id": "toy-022",
-      "q": "What is the alien claw cult energy?",
+      "q": "What phrase do the claw-machine aliens repeat about the claw?",
       "choices": [
-        "The claw chooses / ooooo",
-        "The hammer",
-        "The shoe",
-        "The spoon"
+        "The claw chooses",
+        "To infinity and beyond",
+        "You've got a friend in me",
+        "Reach for the sky"
       ],
       "correct": 0
     },

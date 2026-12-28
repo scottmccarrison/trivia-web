@@ -22,7 +22,7 @@
         "One over par",
         "One stroke under par on a hole"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "glf-003",
@@ -31,7 +31,7 @@
         "Even par",
         "One over par",
         "Two strokes under par on a hole",
-        "One under par"
+        "One stroke under par on a hole"
       ],
       "correct": 2
     },
@@ -44,7 +44,7 @@
         "Two over par",
         "Even par"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "glf-005",
@@ -52,7 +52,7 @@
       "choices": [
         "The expected number of strokes for a hole",
         "The hole number",
-        "The score to win",
+        "The score needed to win",
         "The tee"
       ],
       "correct": 0
@@ -66,7 +66,7 @@
         "A bogey",
         "Getting the ball in the hole from the tee shot"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "glf-007",
@@ -88,7 +88,7 @@
         "A water hazard",
         "A tree"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "glf-009",
@@ -110,7 +110,7 @@
         "The bunker",
         "The smooth area around the hole"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "glf-011",
@@ -128,11 +128,11 @@
       "q": "What is a fairway?",
       "choices": [
         "The gallery",
-        "The short grass path from tee to green",
+        "The short grass path from the tee to the green",
         "The bunker",
-        "The water"
+        "The water hazard"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "glf-013",
@@ -141,7 +141,7 @@
         "A club for long tee shots",
         "A putter",
         "A wedge",
-        "An iron only"
+        "An iron"
       ],
       "correct": 0
     },
@@ -154,7 +154,7 @@
         "Hitting from the rough only",
         "Rolling the ball on the green"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "glf-015",
@@ -173,10 +173,10 @@
       "choices": [
         "The PGA Championship",
         "The Masters at Augusta",
-        "The Open",
+        "The Open Championship",
         "The U.S. Open"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "glf-017",
@@ -198,7 +198,7 @@
         "Three",
         "Four"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "glf-019",
@@ -215,12 +215,12 @@
       "id": "glf-020",
       "q": "What is a mulligan?",
       "choices": [
-        "A club",
-        "An informal do-over shot (not official)",
-        "A penalty",
+        "A golf club",
+        "An informal do-over shot that is not official",
+        "A penalty stroke",
         "A trophy"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "glf-021",
@@ -242,7 +242,7 @@
         "An eagle",
         "A shot that curves strongly to the left (for a right-handed player)"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "glf-023",
@@ -264,7 +264,7 @@
         "A penalty",
         "A practice round"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "glf-025",
@@ -272,7 +272,7 @@
       "choices": [
         "Someone who carries clubs and advises the player",
         "A referee",
-        "A coach only",
+        "A coach",
         "A spectator"
       ],
       "correct": 0

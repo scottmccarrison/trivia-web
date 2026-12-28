@@ -180,12 +180,12 @@
     },
     {
       "id": "bbc-017",
-      "q": "What is the club notebook used for job notes called?",
+      "q": "What are the names of the Pike triplets?",
       "choices": [
-        "The Baby-Sitters Club notebook",
-        "The job journal",
-        "The Stoneybrook log",
-        "The club scrapbook"
+        "Adam, Byron, and Jordan",
+        "Vanessa, Margo, and Claire",
+        "Sam, Charlie, and David Michael",
+        "Nick, Aaron, and Paul"
       ],
       "correct": 0
     },
@@ -369,10 +369,10 @@
       "id": "bbc-034",
       "q": "Who has a stepbrother and stepsister after the family changes?",
       "choices": [
-        "Mary Anne",
-        "Kristy (Karen and Andrew Brewer)",
-        "Claudia",
-        "Jessi"
+        "Mary Anne Spier",
+        "Kristy Thomas",
+        "Claudia Kishi",
+        "Jessi Ramsey"
       ],
       "correct": 1
     },
@@ -488,17 +488,6 @@
     },
     {
       "id": "bbc-045",
-      "q": "Who is Karen Brewer?",
-      "choices": [
-        "Watson's daughter / Little Sister star",
-        "Kristy's sister",
-        "Mary Anne's cousin",
-        "Claudia's niece"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "bbc-046",
       "q": "What is the name of the job record besides the notebook?",
       "choices": [
         "The calendar only",
@@ -509,7 +498,7 @@
       "correct": 1
     },
     {
-      "id": "bbc-047",
+      "id": "bbc-046",
       "q": "What is Jessi known for besides babysitting?",
       "choices": [
         "Painting",
@@ -520,37 +509,48 @@
       "correct": 2
     },
     {
-      "id": "bbc-048",
-      "q": "What is the name of the first book's author again - who writes the series?",
+      "id": "bbc-047",
+      "q": "How often does the Baby-Sitters Club hold its meetings?",
       "choices": [
-        "Rachel Ren\u00e9e Russell",
-        "Jeff Kinney",
-        "Tui T. Sutherland",
-        "Ann M. Martin"
+        "Every weekday after school",
+        "Only on weekends",
+        "Only in the summer",
+        "Once a month"
       ],
-      "correct": 3
+      "correct": 0
+    },
+    {
+      "id": "bbc-048",
+      "q": "What is the name of Kristy's mother?",
+      "choices": [
+        "Elizabeth",
+        "Edith",
+        "Eleanor",
+        "Margaret"
+      ],
+      "correct": 0
     },
     {
       "id": "bbc-049",
-      "q": "What is the name of the club meeting time?",
+      "q": "Who is the youngest child in the Pike family?",
       "choices": [
-        "After school club meetings",
-        "Midnight",
-        "Only weekends",
-        "Only summers"
+        "Claire Pike",
+        "Margo Pike",
+        "Nicky Pike",
+        "Vanessa Pike"
       ],
       "correct": 0
     },
     {
       "id": "bbc-050",
-      "q": "What is the name of the younger Little Sister series star?",
+      "q": "What is the name of the spin-off book series starring Karen Brewer?",
       "choices": [
-        "Mallory Pike",
-        "Karen Brewer",
-        "Jessi Ramsey",
-        "Dawn Schafer"
+        "Baby-Sitters Little Sister",
+        "Baby-Sitters Kids",
+        "Karen's Club",
+        "The Little Sitters"
       ],
-      "correct": 1
+      "correct": 0
     }
   ]
 }

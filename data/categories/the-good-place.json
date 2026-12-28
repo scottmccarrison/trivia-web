@@ -6,21 +6,21 @@
       "id": "tgp-001",
       "q": "What is the name of the afterlife neighborhood?",
       "choices": [
-        "The Good Place",
         "The Mall",
+        "The Good Place",
         "The Bad Place",
         "The Medium Place"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "tgp-002",
-      "q": "Who is the main character who ends up there by mistake?",
+      "q": "Who is the main character who ends up in the afterlife by mistake?",
       "choices": [
-        "Chidi Anagonye",
         "Tahani Al-Jamil",
+        "Eleanor Shellstrop",
         "Jason Mendoza",
-        "Eleanor Shellstrop"
+        "Chidi Anagonye"
       ],
       "correct": 1
     },
@@ -29,20 +29,20 @@
       "q": "Who is the ethics professor?",
       "choices": [
         "Shawn",
-        "Derek",
         "Chidi Anagonye",
+        "Derek",
         "Michael"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "tgp-004",
-      "q": "Who is the architect / boss of the neighborhood?",
+      "q": "Who is the architect and boss of the neighborhood?",
       "choices": [
-        "Jeff",
+        "Shawn",
         "Michael",
-        "Trevor",
-        "Shawn"
+        "Janet",
+        "Tahani"
       ],
       "correct": 3
     },
@@ -59,14 +59,14 @@
     },
     {
       "id": "tgp-006",
-      "q": "Who is Tahani known for?",
+      "q": "What is Tahani known for?",
       "choices": [
-        "Farming",
         "Boxing",
-        "Trucking",
-        "Fancy parties and charity galas"
+        "Charity and fame",
+        "Cooking",
+        "Being a wealthy philanthropist and socialite"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "tgp-007",
@@ -83,10 +83,10 @@
       "id": "tgp-008",
       "q": "What food does Eleanor obsess over often?",
       "choices": [
-        "Only ice",
-        "Frozen yogurt / snacks",
-        "Only salad",
-        "Only water"
+        "Only water",
+        "Salad",
+        "Nothing",
+        "Frozen yogurt"
       ],
       "correct": 3
     },
@@ -103,14 +103,14 @@
     },
     {
       "id": "tgp-010",
-      "q": "Who is Janet?",
+      "q": "Who is Janet on The Good Place?",
       "choices": [
-        "A coach",
         "A chef",
-        "A pilot",
-        "A helpful assistant in the neighborhood"
+        "A demon",
+        "A human",
+        "An all-knowing assistant / being"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "tgp-011",
@@ -127,10 +127,10 @@
       "id": "tgp-012",
       "q": "What is Michael's role in the neighborhood?",
       "choices": [
-        "Farmer",
-        "Architect / afterlife boss",
-        "Mailman",
-        "Baker"
+        "Baker",
+        "A human",
+        "A judge",
+        "The neighborhood architect (a demon)"
       ],
       "correct": 3
     },
@@ -149,12 +149,12 @@
       "id": "tgp-014",
       "q": "What is the show's tone?",
       "choices": [
-        "Horror",
         "War",
+        "Horror",
         "Cooking",
-        "Funny and thoughtful fantasy-comedy"
+        "Thoughtful comedy about ethics and being good"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "tgp-015",
@@ -169,12 +169,12 @@
     },
     {
       "id": "tgp-016",
-      "q": "What do they do with big ideas?",
+      "q": "What do they do with big ideas in the show?",
       "choices": [
-        "Talk about laundry",
-        "Talk about right and wrong in fun ways",
-        "Talk about tax law",
-        "Talk about plumbing"
+        "Talk about plumbing",
+        "Play sports",
+        "Cook meals",
+        "Explore ethics and morality"
       ],
       "correct": 3
     },
@@ -193,12 +193,12 @@
       "id": "tgp-018",
       "q": "What is Janet able to do?",
       "choices": [
-        "Fly a jet",
         "Bake cakes only",
-        "Box",
-        "Provide items / helpful magic-like service"
+        "Nothing",
+        "Sleep",
+        "Make and do almost anything as a magical assistant"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "tgp-019",
@@ -215,10 +215,10 @@
       "id": "tgp-020",
       "q": "Who is the main character who wakes up in the afterlife?",
       "choices": [
-        "Jason Mendoza",
-        "Eleanor Shellstrop",
+        "Tahani Al-Jamil",
         "Chidi Anagonye",
-        "Tahani Al-Jamil"
+        "Michael",
+        "Eleanor Shellstrop"
       ],
       "correct": 3
     },
@@ -237,12 +237,12 @@
       "id": "tgp-022",
       "q": "Who is the moral philosophy professor?",
       "choices": [
-        "Michael",
         "Jason",
-        "Shawn",
-        "Chidi Anagonye"
+        "Chidi Anagonye",
+        "Michael",
+        "Shawn"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "tgp-023",
@@ -259,10 +259,10 @@
       "id": "tgp-024",
       "q": "Who is the wealthy philanthropist?",
       "choices": [
-        "Vicky",
-        "Tahani Al-Jamil",
+        "Janet",
+        "Jason",
         "Eleanor",
-        "Janet"
+        "Tahani Al-Jamil"
       ],
       "correct": 3
     },

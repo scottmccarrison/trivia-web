@@ -17,12 +17,12 @@
       "id": "b99-002",
       "q": "Who is the talented detective captain?",
       "choices": [
-        "Jake Peralta",
         "Charles Boyle",
-        "Raymond Holt",
+        "Jake Peralta",
+        "Captain Raymond Holt",
         "Terry Jeffords"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "b99-003",
@@ -59,58 +59,58 @@
     },
     {
       "id": "b99-006",
-      "q": "Who is the sergeant / strong dad figure?",
+      "q": "Who is the sergeant and strong dad figure of the squad?",
       "choices": [
-        "Boyle",
         "Pimento",
-        "Holt",
-        "Terry Jeffords"
+        "Terry Jeffords",
+        "Rosa Diaz",
+        "Captain Holt"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "b99-007",
       "q": "Who is Jake's food-loving best friend?",
       "choices": [
-        "Charles Boyle",
-        "Terry",
         "Holt",
+        "Terry Jeffords",
+        "Charles Boyle",
         "Scully"
       ],
       "correct": 2
     },
     {
       "id": "b99-008",
-      "q": "Who is the sassy admin / friend?",
+      "q": "Who is the sassy admin and friend of the squad?",
       "choices": [
-        "Kevin",
+        "Amy",
+        "Rosa Diaz",
         "Gina Linetti",
-        "Rosa",
-        "Amy"
+        "Hitchcock"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "b99-009",
-      "q": "What is Boyle's role in the squad?",
+      "q": "What is Charles Boyle's role in the squad?",
       "choices": [
         "Mayor",
         "Captain",
-        "Chef only",
-        "Detective / foodie friend"
+        "Detective and Jake's best friend",
+        "Sergeant"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "b99-010",
       "q": "What is Jake and Amy's relationship arc?",
       "choices": [
-        "They are twins",
         "They are rivals only",
-        "They never meet",
-        "They fall in love / get married"
+        "They never date",
+        "They fall in love and get married",
+        "They are siblings"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "b99-011",
@@ -125,23 +125,23 @@
     },
     {
       "id": "b99-012",
-      "q": "Who is Kevin?",
+      "q": "Who is Kevin on Brooklyn Nine-Nine?",
       "choices": [
-        "A mayor",
-        "Holt's husband",
-        "A rookie",
-        "A criminal"
+        "A criminal",
+        "A detective",
+        "The captain",
+        "Captain Holt's husband"
       ],
       "correct": 3
     },
     {
       "id": "b99-013",
-      "q": "What kind of show is it?",
+      "q": "What kind of show is Brooklyn Nine-Nine?",
       "choices": [
         "Documentary",
-        "Horror",
-        "Cooking",
-        "Cop workplace comedy"
+        "Sitcom / workplace comedy",
+        "War drama",
+        "Cooking show"
       ],
       "correct": 0
     },
@@ -149,12 +149,12 @@
       "id": "b99-014",
       "q": "What does Jake love as a hobby?",
       "choices": [
-        "Farming",
         "Fishing only",
-        "Knitting",
-        "Pop culture and fun"
+        "Golf only",
+        "Cooking",
+        "Die Hard and silly hobbies"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "b99-015",
@@ -171,10 +171,10 @@
       "id": "b99-016",
       "q": "What is Jake Peralta's job?",
       "choices": [
-        "Detective",
-        "Doctor",
-        "Captain",
-        "Lawyer"
+        "Lawyer",
+        "Firefighter",
+        "Teacher",
+        "Detective"
       ],
       "correct": 3
     },
@@ -215,12 +215,12 @@
       "id": "b99-020",
       "q": "Who is the smart, rule-following detective Jake loves?",
       "choices": [
+        "Scully",
         "Amy Santiago",
-        "Hitchcock",
         "Rosa Diaz",
-        "Scully"
+        "Gina"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "b99-021",
@@ -259,10 +259,10 @@
       "id": "b99-024",
       "q": "What is Rosa's last name?",
       "choices": [
-        "Peralta",
-        "Diaz",
+        "Linetti",
         "Santiago",
-        "Linetti"
+        "Peralta",
+        "Diaz"
       ],
       "correct": 3
     },

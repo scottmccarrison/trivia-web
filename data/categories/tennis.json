@@ -22,7 +22,7 @@
         "Three",
         "Four"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "ten-003",
@@ -44,7 +44,7 @@
         "One",
         "Fifteen"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "ten-005",
@@ -66,7 +66,7 @@
         "Ten",
         "Six (win by two)"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "ten-007",
@@ -88,7 +88,7 @@
         "Wimbledon",
         "The US Open"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "ten-009",
@@ -107,10 +107,10 @@
       "choices": [
         "Wimbledon",
         "The French Open",
-        "None",
-        "The US Open / Australian Open"
+        "None of them",
+        "The US Open and Australian Open"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "ten-011",
@@ -130,9 +130,9 @@
         "A tiebreak",
         "Two missed serves in a row",
         "An ace",
-        "A break"
+        "A break of serve"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "ten-013",
@@ -154,7 +154,7 @@
         "A foot fault",
         "A high arcing shot over the opponent"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "ten-015",
@@ -174,9 +174,9 @@
         "A foul",
         "A chance for the returner to win the game",
         "A broken racket",
-        "A rest"
+        "A rest break"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "ten-017",
@@ -196,9 +196,9 @@
         "About 10 feet",
         "About 1 foot",
         "About 6 feet",
-        "About 3 feet / 36 inches"
+        "About 3 feet (36 inches)"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "ten-019",
@@ -206,7 +206,7 @@
       "choices": [
         "An ace",
         "A let",
-        "Stepping on the baseline while serving",
+        "Stepping on or over the baseline while serving",
         "A double fault"
       ],
       "correct": 2
@@ -215,19 +215,19 @@
       "id": "ten-020",
       "q": "What is a let?",
       "choices": [
-        "A break",
-        "A serve that clips the net and lands in (replayed)",
+        "A break of serve",
+        "A serve that clips the net and lands in, which is replayed",
         "A fault",
         "An ace"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "ten-021",
       "q": "What is a Grand Slam / calendar Grand Slam?",
       "choices": [
         "Winning all four majors in one year",
-        "One major",
+        "Winning one major",
         "A doubles title",
         "A junior title"
       ],
@@ -237,21 +237,21 @@
       "id": "ten-022",
       "q": "How many sets do men usually play in Grand Slams?",
       "choices": [
-        "Best of three",
+        "Best of three sets",
         "One set",
-        "Best of seven",
-        "Best of five"
+        "Best of seven sets",
+        "Best of five sets"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "ten-023",
       "q": "How many sets do women usually play in Grand Slams?",
       "choices": [
         "One set",
-        "Best of seven",
-        "Best of three",
-        "Best of five"
+        "Best of seven sets",
+        "Best of three sets",
+        "Best of five sets"
       ],
       "correct": 2
     },
@@ -264,7 +264,7 @@
         "A backhand",
         "A serve"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "ten-025",

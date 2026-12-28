@@ -22,7 +22,7 @@
         "Puppies",
         "Minions"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "dgm-003",
@@ -31,7 +31,7 @@
         "The twins",
         "The twins and a cat",
         "Margo, Edith, and Agnes",
-        "Only Agnes"
+        "Just Agnes"
       ],
       "correct": 2
     },
@@ -44,7 +44,7 @@
         "Soccer",
         "Farming"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "dgm-005",
@@ -55,7 +55,7 @@
         "Wild Knuckles",
         "Vector"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "dgm-006",
@@ -77,7 +77,7 @@
         "A coach",
         "A judge"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "dgm-008",
@@ -99,7 +99,7 @@
         "Ew David",
         "It's so fluffy! / unicorn love"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "dgm-010",
@@ -121,7 +121,7 @@
         "Being kind",
         "Being sleepy"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "dgm-012",
@@ -136,28 +136,6 @@
     },
     {
       "id": "dgm-013",
-      "q": "Who is the reformed supervillain dad in Despicable Me?",
-      "choices": [
-        "Dr. Nefario",
-        "Wild Knuckles",
-        "Gru",
-        "Vector"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "dgm-014",
-      "q": "What are Gru's little helpers called?",
-      "choices": [
-        "Helpers",
-        "Minions",
-        "Goblins",
-        "Elves"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "dgm-015",
       "q": "Who is Gru's partner / agent wife?",
       "choices": [
         "Lucy Wilde",
@@ -168,7 +146,7 @@
       "correct": 0
     },
     {
-      "id": "dgm-016",
+      "id": "dgm-014",
       "q": "What is Gru's job after he turns good?",
       "choices": [
         "Baker",
@@ -176,10 +154,10 @@
         "Pilot",
         "Anti-Villain League agent"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "dgm-017",
+      "id": "dgm-015",
       "q": "Who is the rival villain with a vector theme?",
       "choices": [
         "El Macho",
@@ -190,7 +168,7 @@
       "correct": 2
     },
     {
-      "id": "dgm-018",
+      "id": "dgm-016",
       "q": "What is the name of the villain in Despicable Me 2?",
       "choices": [
         "Wild Knuckles",
@@ -198,10 +176,10 @@
         "Vector",
         "Balthazar Bratt"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "dgm-019",
+      "id": "dgm-017",
       "q": "What is the name of the 80s-themed villain in Despicable Me 3?",
       "choices": [
         "Balthazar Bratt",
@@ -212,7 +190,7 @@
       "correct": 0
     },
     {
-      "id": "dgm-020",
+      "id": "dgm-018",
       "q": "What is the name of the Minions' own movie?",
       "choices": [
         "Despicable Me",
@@ -220,10 +198,10 @@
         "Gru and Friends",
         "Minions"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "dgm-021",
+      "id": "dgm-019",
       "q": "What is the name of the Minions' prequel villain?",
       "choices": [
         "El Macho",
@@ -234,7 +212,7 @@
       "correct": 2
     },
     {
-      "id": "dgm-022",
+      "id": "dgm-020",
       "q": "What do Minions love to eat?",
       "choices": [
         "Tacos",
@@ -242,21 +220,21 @@
         "Pizza",
         "Apples"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "dgm-023",
+      "id": "dgm-021",
       "q": "What do Minions speak?",
       "choices": [
         "Minionese / gibberish with some words",
         "Spanish",
         "French",
-        "English only"
+        "English"
       ],
       "correct": 0
     },
     {
-      "id": "dgm-024",
+      "id": "dgm-022",
       "q": "What is Gru's house / lair style?",
       "choices": [
         "A spaceship",
@@ -264,10 +242,10 @@
         "A tent",
         "A suburban house with a lair"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "dgm-025",
+      "id": "dgm-023",
       "q": "What is the name of the shrink ray gadget?",
       "choices": [
         "The Jelly Gun",
@@ -275,10 +253,10 @@
         "The Freeze Ray",
         "The Cookie Robot"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "dgm-026",
+      "id": "dgm-024",
       "q": "What is the name of Gru's scientist / old partner?",
       "choices": [
         "Dr. Nefario",
@@ -289,7 +267,7 @@
       "correct": 0
     },
     {
-      "id": "dgm-027",
+      "id": "dgm-025",
       "q": "What is the name of the girls' unicorn toy obsession?",
       "choices": [
         "Sparkle horse",
@@ -297,10 +275,10 @@
         "Rainbow bear",
         "Fluffy the unicorn toy"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "dgm-028",
+      "id": "dgm-026",
       "q": "What is the name of the Agnes line about fluffy?",
       "choices": [
         "It's so shiny!",
@@ -311,7 +289,7 @@
       "correct": 2
     },
     {
-      "id": "dgm-029",
+      "id": "dgm-027",
       "q": "What is the name of the AVL / secret agent organization?",
       "choices": [
         "The League",
@@ -319,21 +297,10 @@
         "Vector League",
         "Gru League"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "dgm-030",
-      "q": "What is the name of the Minions' overalls?",
-      "choices": [
-        "Blue overalls",
-        "Red suits",
-        "Green pants",
-        "Yellow hats"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "dgm-031",
+      "id": "dgm-028",
       "q": "What is the name of the Minions' goggles?",
       "choices": [
         "Sunglasses",
@@ -341,21 +308,21 @@
         "Hats",
         "Goggles / safety glasses"
       ],
-      "correct": 1
-    },
-    {
-      "id": "dgm-032",
-      "q": "What is the name of the family theme?",
-      "choices": [
-        "Loneliness",
-        "Found family and love",
-        "Revenge",
-        "Money only"
-      ],
       "correct": 3
     },
     {
-      "id": "dgm-033",
+      "id": "dgm-029",
+      "q": "Who voices Gru in the Despicable Me movies?",
+      "choices": [
+        "Steve Carell",
+        "Will Ferrell",
+        "Jack Black",
+        "Jim Carrey"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dgm-030",
       "q": "What is the name of the girls' last name after adoption?",
       "choices": [
         "Gru",
@@ -366,18 +333,18 @@
       "correct": 0
     },
     {
-      "id": "dgm-034",
-      "q": "What is the name of the Minion who is two-eyed and leader-ish?",
+      "id": "dgm-031",
+      "q": "Which Minion is the tall leader of the group?",
       "choices": [
+        "Kevin",
         "Bob",
         "Stuart",
-        "Dave",
-        "Kevin"
+        "Dave"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
-      "id": "dgm-035",
+      "id": "dgm-032",
       "q": "What is the name of the tiny Minion with two eyes / short?",
       "choices": [
         "Stuart",
@@ -388,7 +355,7 @@
       "correct": 2
     },
     {
-      "id": "dgm-036",
+      "id": "dgm-033",
       "q": "What is the name of the one-eyed tall-ish Minion?",
       "choices": [
         "Dave",
@@ -397,6 +364,39 @@
         "Kevin"
       ],
       "correct": 3
+    },
+    {
+      "id": "dgm-034",
+      "q": "What is the name of the orphanage where the three girls live?",
+      "choices": [
+        "Miss Hattie's Home for Girls",
+        "The Girls' Home",
+        "Sunshine Orphanage",
+        "Happy Hills"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dgm-035",
+      "q": "What is the name of the Anti-Villain League's chief?",
+      "choices": [
+        "Silas Ramsbottom",
+        "Wild Knuckles",
+        "Dr. Nefario",
+        "Vector"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dgm-036",
+      "q": "What is the name of Gru's oldest adopted daughter?",
+      "choices": [
+        "Margo",
+        "Edith",
+        "Agnes",
+        "Lucy"
+      ],
+      "correct": 0
     }
   ]
 }

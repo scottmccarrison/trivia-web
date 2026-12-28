@@ -28,23 +28,23 @@
       "id": "med-003",
       "q": "What vaccine did Jonas Salk develop?",
       "choices": [
-        "Polio vaccine",
-        "Smallpox vaccine",
         "MMR",
-        "Flu vaccine"
+        "Smallpox",
+        "Polio",
+        "Influenza"
       ],
       "correct": 2
     },
     {
       "id": "med-004",
-      "q": "What organ is transplanted in a kidney transplant?",
+      "q": "What organ is replaced in a kidney transplant?",
       "choices": [
+        "Heart",
         "Kidney",
-        "Lung",
         "Liver",
-        "Heart"
+        "Lung"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "med-005",
@@ -61,12 +61,12 @@
       "id": "med-006",
       "q": "What condition is characterized by high blood sugar?",
       "choices": [
-        "Asthma",
         "Anemia",
-        "Hypertension",
-        "Diabetes"
+        "Hypotension",
+        "Influenza",
+        "Diabetes (high blood sugar)"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "med-007",
@@ -83,12 +83,12 @@
       "id": "med-008",
       "q": "What infection-fighting proteins does the immune system produce?",
       "choices": [
-        "Antigens only",
+        "Enzymes",
         "Antibodies",
-        "Hormones",
-        "Enzymes"
+        "Antigens",
+        "Hormones"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "med-009",
@@ -105,12 +105,12 @@
       "id": "med-010",
       "q": "What procedure uses sound waves to image the body?",
       "choices": [
-        "X-ray",
         "CT scan",
         "MRI",
+        "X-ray",
         "Ultrasound"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "med-011",
@@ -127,12 +127,12 @@
       "id": "med-012",
       "q": "What type of physician performs surgery?",
       "choices": [
-        "Radiologist",
+        "Pediatrician",
         "Surgeon",
-        "Psychiatrist",
-        "Pediatrician"
+        "Dermatologist",
+        "Radiologist"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "med-013",
@@ -141,20 +141,20 @@
         "Triage",
         "Vaccination",
         "Quarantine",
-        "Antisepsis"
+        "Antibiotics"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "med-014",
       "q": "What vitamin deficiency causes scurvy?",
       "choices": [
-        "Vitamin B12",
         "Vitamin D",
         "Vitamin A",
-        "Vitamin C"
+        "Vitamin C",
+        "Vitamin B12"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "med-015",
@@ -171,10 +171,10 @@
       "id": "med-016",
       "q": "What is a doctor who treats children called?",
       "choices": [
-        "A surgeon",
-        "A pediatrician",
+        "A dermatologist",
         "A cardiologist",
-        "A dermatologist"
+        "A neurologist",
+        "A pediatrician"
       ],
       "correct": 3
     },
@@ -191,12 +191,12 @@
     },
     {
       "id": "med-018",
-      "q": "What organ do transplants often replace?",
+      "q": "What organs are commonly replaced by transplants?",
       "choices": [
-        "Teeth",
         "Hair",
-        "Nails",
-        "Kidneys / heart / liver (organ transplants)"
+        "Heart or kidney",
+        "Skin",
+        "Tooth"
       ],
       "correct": 1
     },
@@ -215,12 +215,12 @@
       "id": "med-020",
       "q": "What do antibiotics treat?",
       "choices": [
-        "Allergies only",
+        "Broken bones only",
         "Bacterial infections",
-        "Viruses only",
-        "Broken bones only"
+        "Cancer only",
+        "Colds only"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "med-021",
@@ -238,9 +238,9 @@
       "q": "What does a blood test often check for?",
       "choices": [
         "Health markers in the blood",
-        "Shoe size",
-        "Favorite color",
-        "Lucky numbers"
+        "Hair growth",
+        "Bone length",
+        "Shoe size"
       ],
       "correct": 0
     },
@@ -259,10 +259,10 @@
       "id": "med-024",
       "q": "What is a specialist for the heart called?",
       "choices": [
-        "A neurologist",
-        "A cardiologist",
+        "A dentist",
         "A pediatrician",
-        "A dentist"
+        "A surgeon",
+        "A cardiologist"
       ],
       "correct": 3
     },

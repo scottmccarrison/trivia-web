@@ -22,7 +22,7 @@
         "Berlin Airlift",
         "Cuban Missile Crisis"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "cld-003",
@@ -33,7 +33,7 @@
         "1960",
         "1945"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "cld-004",
@@ -44,7 +44,7 @@
         "Buzz Aldrin",
         "Yuri Gagarin"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "cld-005",
@@ -55,7 +55,7 @@
         "Containment",
         "Appeasement"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "cld-006",
@@ -88,7 +88,7 @@
         "Gemini program",
         "Mercury program"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "cld-009",
@@ -110,7 +110,7 @@
         "League of Nations",
         "NATO"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "cld-011",
@@ -121,7 +121,7 @@
         "Comintern",
         "NATO"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "cld-012",
@@ -132,7 +132,7 @@
         "Roosevelt Corollary",
         "Marshall Plan"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "cld-013",
@@ -154,7 +154,7 @@
         "Joseph Stalin",
         "Nikita Khrushchev"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "cld-015",
@@ -171,12 +171,12 @@
       "id": "cld-016",
       "q": "What term described the U.S.-Soviet nuclear arms competition?",
       "choices": [
-        "Space race only",
+        "Space race",
         "Arms race",
         "Red scare",
         "Cold front"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "cld-017",
@@ -198,7 +198,7 @@
         "November 25, 2002",
         "November 4, 1952"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "cld-019",
@@ -213,17 +213,6 @@
     },
     {
       "id": "cld-020",
-      "q": "What wall divided Berlin during the Cold War?",
-      "choices": [
-        "The Iron Curtain (as a wall name)",
-        "The Berlin Wall",
-        "The Great Wall",
-        "Hadrian's Wall"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "cld-021",
       "q": "What was the Iron Curtain?",
       "choices": [
         "The divide between Western and Eastern Europe",
@@ -234,46 +223,57 @@
       "correct": 0
     },
     {
-      "id": "cld-022",
-      "q": "What crisis in 1962 brought the US and USSR close to nuclear war?",
+      "id": "cld-021",
+      "q": "What space race achievement did the USSR make first?",
       "choices": [
-        "The Bay of Pigs",
-        "The Berlin Airlift",
-        "The Korean War",
-        "The Cuban Missile Crisis"
+        "First Mars rover",
+        "First satellite (Sputnik) and first human in space",
+        "First moon landing",
+        "First space station"
       ],
       "correct": 1
     },
     {
+      "id": "cld-022",
+      "q": "What was the Cuban Missile Crisis?",
+      "choices": [
+        "A 1962 standoff over Soviet missiles in Cuba",
+        "A Berlin Wall construction event",
+        "A moon landing race",
+        "A Korean War battle"
+      ],
+      "correct": 0
+    },
+    {
       "id": "cld-023",
-      "q": "What policy aimed to stop the spread of communism?",
+      "q": "What policy aimed to stop the spread of communism during the Cold War?",
       "choices": [
         "Appeasement",
-        "Globalism",
+        "Isolationism",
         "Containment",
-        "Isolationism"
+        "Globalism"
       ],
       "correct": 2
     },
     {
       "id": "cld-024",
-      "q": "What space race achievement did the USSR make first?",
-      "choices": [
-        "First Mars rover",
-        "First satellite (Sputnik) / first human in space",
-        "First moon landing",
-        "First space station (US later)"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "cld-025",
-      "q": "What US program landed humans on the moon?",
+      "q": "What U.S. program successfully landed humans on the Moon?",
       "choices": [
         "Apollo",
         "Gemini",
         "Mercury",
         "Soyuz"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "cld-025",
+      "q": "What was the space race?",
+      "choices": [
+        "A competition between the US and USSR in spaceflight",
+        "A car race",
+        "A Cold War spy ring",
+        "A trade agreement"
       ],
       "correct": 0
     }

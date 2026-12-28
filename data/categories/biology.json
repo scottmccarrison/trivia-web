@@ -15,12 +15,12 @@
     },
     {
       "id": "bio-002",
-      "q": "Which color cannot be produced in Roses, even through genetic alteration?",
+      "q": "Which color is very hard to produce in a natural rose?",
       "choices": [
+        "Red",
         "Blue",
-        "Brown",
-        "Black",
-        "Orange"
+        "White",
+        "Yellow"
       ],
       "correct": 1
     },
@@ -39,56 +39,56 @@
       "id": "bio-004",
       "q": "What organelle is known as the powerhouse of the cell?",
       "choices": [
-        "Mitochondrion",
-        "Ribosome",
+        "Golgi apparatus",
+        "Mitochondria",
         "Nucleus",
-        "Golgi apparatus"
+        "Ribosome"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "bio-005",
       "q": "What molecule carries genetic information in most organisms?",
       "choices": [
         "Lipid",
-        "ATP",
-        "Glucose",
-        "DNA"
+        "DNA",
+        "Protein",
+        "Carbohydrate"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "bio-006",
       "q": "What process converts sunlight energy into chemical energy in plants?",
       "choices": [
-        "Fermentation",
         "Respiration",
-        "Photosynthesis",
-        "Transpiration"
+        "Fermentation",
+        "Transpiration",
+        "Photosynthesis"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "bio-007",
       "q": "What term describes animals that eat only plants?",
       "choices": [
-        "Detritivores",
-        "Herbivores",
         "Carnivores",
-        "Omnivores"
+        "Herbivores",
+        "Omnivores",
+        "Detritivores"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "bio-008",
       "q": "What structure contains genetic material in eukaryotic cells?",
       "choices": [
         "Nucleus",
-        "Vacuole",
+        "Cell membrane",
         "Cytoplasm",
-        "Membrane"
+        "Vacuole"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "bio-009",
@@ -105,23 +105,23 @@
       "id": "bio-010",
       "q": "What process do plants use to release water vapor?",
       "choices": [
-        "Evaporation only",
         "Respiration",
+        "Photosynthesis",
         "Transpiration",
-        "Condensation"
+        "Fermentation"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "bio-011",
-      "q": "What term for an organism that makes its own food?",
+      "q": "What term describes an organism that makes its own food?",
       "choices": [
+        "Autotroph",
         "Heterotroph",
         "Decomposer",
-        "Autotroph",
-        "Parasite"
+        "Consumer"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "bio-012",
@@ -139,20 +139,20 @@
       "q": "What theory explains the diversity of species through natural selection?",
       "choices": [
         "Theory of evolution",
+        "Cell theory",
         "Germ theory",
-        "Atomic theory",
-        "Cell theory"
+        "Theory of relativity"
       ],
       "correct": 0
     },
     {
       "id": "bio-014",
-      "q": "What tiny structures in cells produce energy?",
+      "q": "What tiny structures in cells produce most of the cell's energy?",
       "choices": [
-        "Peroxisomes",
         "Ribosomes",
         "Mitochondria",
-        "Lysosomes"
+        "Chloroplasts",
+        "Golgi apparatus"
       ],
       "correct": 1
     },
@@ -184,7 +184,7 @@
       "choices": [
         "Photosynthesis",
         "Respiration",
-        "Digestion",
+        "Transpiration",
         "Fermentation"
       ],
       "correct": 0
@@ -193,12 +193,12 @@
       "id": "bio-018",
       "q": "What gas do plants take in for photosynthesis?",
       "choices": [
-        "Oxygen",
         "Helium",
+        "Oxygen",
         "Carbon dioxide",
         "Nitrogen"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "bio-019",
@@ -226,10 +226,10 @@
       "id": "bio-021",
       "q": "What is the process of cell division called?",
       "choices": [
-        "Mitosis / meiosis",
+        "Mitosis or meiosis",
         "Photosynthesis",
-        "Digestion",
-        "Respiration"
+        "Respiration",
+        "Digestion"
       ],
       "correct": 0
     },
@@ -237,9 +237,9 @@
       "id": "bio-022",
       "q": "What organ pumps blood?",
       "choices": [
-        "The lungs",
         "The brain",
         "The heart",
+        "The lungs",
         "The liver"
       ],
       "correct": 1
@@ -259,12 +259,12 @@
       "id": "bio-024",
       "q": "What molecule carries oxygen in red blood cells?",
       "choices": [
-        "Keratin",
+        "Collagen",
         "Hemoglobin",
-        "Insulin",
-        "Collagen"
+        "Keratin",
+        "Insulin"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "bio-025",

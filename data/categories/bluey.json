@@ -403,9 +403,9 @@
       "q": "What is Bluey's family name?",
       "choices": [
         "Heeler",
-        "Bingo",
-        "Bandit",
-        "Bluey-Blue"
+        "Henderson",
+        "Cooper",
+        "Baxter"
       ],
       "correct": 0
     },
@@ -499,58 +499,58 @@
     },
     {
       "id": "blu-046",
-      "q": "What is the name of the friend who is a Border Collie?",
+      "q": "In what year did Bluey first air on television?",
       "choices": [
-        "Rusty",
-        "Mackenzie",
-        "Jack",
-        "Winton"
+        "2018",
+        "2016",
+        "2019",
+        "2021"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "blu-047",
-      "q": "What is the name of the play where Bingo freezes people?",
+      "q": "What is the name of the episode where Bluey and Mum spend the day at the beach?",
       "choices": [
-        "Shadowlands",
-        "Keepy uppy",
-        "Featherwand",
-        "Shops"
+        "The Beach",
+        "The Creek",
+        "The Pool",
+        "Camping"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "blu-048",
-      "q": "What is the name of the stuffed bilby toy?",
+      "q": "What is the name of the episode where the kids learn to ride bikes?",
       "choices": [
-        "Floppy",
-        "Socks",
-        "Chippy",
-        "Bob Bilby"
+        "Bike",
+        "Handstand",
+        "Baby Race",
+        "Keepy Uppy"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "blu-049",
-      "q": "What is Bandit's brother's name who is Muffin's dad?",
+      "q": "Who voices Bandit Heeler in Bluey?",
       "choices": [
-        "Stripe",
-        "Rad",
-        "Bob",
-        "Mort"
+        "David McCormack",
+        "Dan Brumm",
+        "Joe Brumm",
+        "Anthony Field"
       ],
       "correct": 0
     },
     {
       "id": "blu-050",
-      "q": "What is the name of the hotel game episode?",
+      "q": "What is the name of the game where Bluey and Bingo pretend to be grannies?",
       "choices": [
+        "Grannies",
+        "Horsey Wedding",
         "Shops",
-        "Hotel",
-        "Hospital",
-        "The Creek"
+        "Shadowlands"
       ],
-      "correct": 1
+      "correct": 0
     }
   ]
 }

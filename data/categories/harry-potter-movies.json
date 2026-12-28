@@ -62,7 +62,7 @@
       "q": "What platform at King's Cross is famous for the Hogwarts train?",
       "choices": [
         "Platform 4",
-        "Platform 9\u00be",
+        "Platform 9¾",
         "Platform 7",
         "Platform 11"
       ],
@@ -108,7 +108,7 @@
         "Head of Slytherin",
         "Keeper of Keys and Grounds",
         "Potions master",
-        "Gamekeeper only, not keys"
+        "Herbology teacher"
       ],
       "correct": 1
     },
@@ -140,8 +140,8 @@
       "choices": [
         "The Invisibility Cloak",
         "The Cloak of Shadows",
-        "The Sorting Cloak",
-        "The Death Cloak"
+        "The Disillusionment Cloak",
+        "The Vanishing Cloak"
       ],
       "correct": 0
     },
@@ -228,7 +228,7 @@
       "choices": [
         "Hagrid",
         "Professor Sprout",
-        "Professor Grubbly-Plank only",
+        "Professor Flitwick",
         "Professor Trelawney"
       ],
       "correct": 0
@@ -356,12 +356,12 @@
     },
     {
       "id": "hpm-033",
-      "q": "What is the Potions book with scribbled notes called?",
+      "q": "What nickname is signed in the scribbled notes in Harry's Potions book?",
       "choices": [
-        "The Half-Blood Prince's book",
-        "Snape's First Year Guide",
-        "The Standard Book of Spells",
-        "Advanced Potion-Making clean copy"
+        "The Half-Blood Prince",
+        "The Boy Who Lived",
+        "The Chosen One",
+        "The Dark Lord"
       ],
       "correct": 0
     },
@@ -413,9 +413,9 @@
       "id": "hpm-038",
       "q": "What are Voldemort's followers called?",
       "choices": [
-        "The Order",
+        "The Order of the Phoenix",
         "Death Eaters",
-        "The Knights of Walpurgis only",
+        "The Aurors",
         "The Inquisitorial Squad"
       ],
       "correct": 1
@@ -543,14 +543,14 @@
     },
     {
       "id": "hpm-050",
-      "q": "What game ends when the Golden Snitch is caught?",
+      "q": "What is the name of the wizard prison where Sirius Black is held?",
       "choices": [
-        "Wizard chess",
-        "Quidditch",
-        "Gobstones",
-        "Exploding Snap"
+        "Azkaban",
+        "Nurmengard",
+        "Beauxbatons",
+        "Durmstrang"
       ],
-      "correct": 1
+      "correct": 0
     }
   ]
 }

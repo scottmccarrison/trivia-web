@@ -37,17 +37,6 @@
     },
     {
       "id": "scb-004",
-      "q": "Who is the smart one who says Jinkies?",
-      "choices": [
-        "Daphne",
-        "Fred",
-        "Shaggy",
-        "Velma"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "scb-005",
       "q": "Who is the fashion-forward member of the gang?",
       "choices": [
         "Daphne",
@@ -58,7 +47,7 @@
       "correct": 0
     },
     {
-      "id": "scb-006",
+      "id": "scb-005",
       "q": "What is Scooby's favorite food?",
       "choices": [
         "Pizza",
@@ -69,7 +58,7 @@
       "correct": 1
     },
     {
-      "id": "scb-007",
+      "id": "scb-006",
       "q": "What does the gang often unmask?",
       "choices": [
         "A real ghost",
@@ -80,7 +69,7 @@
       "correct": 2
     },
     {
-      "id": "scb-008",
+      "id": "scb-007",
       "q": "What does Shaggy often say when scared?",
       "choices": [
         "Jinkies!",
@@ -91,7 +80,7 @@
       "correct": 3
     },
     {
-      "id": "scb-009",
+      "id": "scb-008",
       "q": "What does Velma often say?",
       "choices": [
         "Jinkies!",
@@ -102,18 +91,18 @@
       "correct": 0
     },
     {
-      "id": "scb-010",
-      "q": "What is the gang's job in a way?",
+      "id": "scb-009",
+      "q": "What do the members of Mystery Inc. do in each episode?",
       "choices": [
-        "Pilots",
-        "Mystery solvers",
-        "Chefs",
-        "Teachers"
+        "Solve mysteries",
+        "Fly planes",
+        "Run a restaurant",
+        "Teach classes"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
-      "id": "scb-011",
+      "id": "scb-010",
       "q": "What does Scooby say as a catchphrase?",
       "choices": [
         "Ruh-roh!",
@@ -124,7 +113,7 @@
       "correct": 2
     },
     {
-      "id": "scb-012",
+      "id": "scb-011",
       "q": "Who is always hungry alongside Scooby?",
       "choices": [
         "Velma",
@@ -135,7 +124,7 @@
       "correct": 3
     },
     {
-      "id": "scb-013",
+      "id": "scb-012",
       "q": "What does Fred love to build?",
       "choices": [
         "Traps",
@@ -146,29 +135,18 @@
       "correct": 0
     },
     {
+      "id": "scb-013",
+      "q": "What colour is Daphne's signature dress?",
+      "choices": [
+        "Purple",
+        "Green",
+        "Red",
+        "Blue"
+      ],
+      "correct": 0
+    },
+    {
       "id": "scb-014",
-      "q": "What is a typical episode ending?",
-      "choices": [
-        "They win the lottery",
-        "The villain is unmasked in a costume",
-        "They move away",
-        "They become ghosts"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "scb-015",
-      "q": "What is Daphne often known for?",
-      "choices": [
-        "Cooking",
-        "Science",
-        "Bravery and fashion sense",
-        "Sports"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "scb-016",
       "q": "What is Velma's big skill?",
       "choices": [
         "Farming",
@@ -179,7 +157,7 @@
       "correct": 3
     },
     {
-      "id": "scb-017",
+      "id": "scb-015",
       "q": "What is the Mystery Machine mostly?",
       "choices": [
         "A green and orange van with flower power",
@@ -190,29 +168,7 @@
       "correct": 0
     },
     {
-      "id": "scb-018",
-      "q": "Who often says Jinkies!?",
-      "choices": [
-        "Daphne",
-        "Velma",
-        "Shaggy",
-        "Fred"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "scb-019",
-      "q": "What is the name of the dog who solves mysteries?",
-      "choices": [
-        "Scrappy-Doo",
-        "Clifford",
-        "Scooby-Doo",
-        "Blue"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "scb-020",
+      "id": "scb-016",
       "q": "What is the name of the 1969 TV show?",
       "choices": [
         "Scooby-Doo Mysteries",
@@ -223,7 +179,7 @@
       "correct": 3
     },
     {
-      "id": "scb-021",
+      "id": "scb-017",
       "q": "What is the name of Scooby's tiny brave nephew?",
       "choices": [
         "Scrappy-Doo",
@@ -234,7 +190,7 @@
       "correct": 0
     },
     {
-      "id": "scb-022",
+      "id": "scb-018",
       "q": "What is the gang's van called?",
       "choices": [
         "The Scooby Snack",
@@ -245,7 +201,7 @@
       "correct": 1
     },
     {
-      "id": "scb-023",
+      "id": "scb-019",
       "q": "What is Shaggy's real first name?",
       "choices": [
         "Samuel",
@@ -256,7 +212,7 @@
       "correct": 2
     },
     {
-      "id": "scb-024",
+      "id": "scb-020",
       "q": "What is the villain reveal line often?",
       "choices": [
         "Jinkies!",
@@ -267,7 +223,7 @@
       "correct": 3
     },
     {
-      "id": "scb-025",
+      "id": "scb-021",
       "q": "What is Scooby's speech style?",
       "choices": [
         "Ruh-roh / R-starting words",
@@ -278,7 +234,7 @@
       "correct": 0
     },
     {
-      "id": "scb-026",
+      "id": "scb-022",
       "q": "What is the name of the group that solves mysteries?",
       "choices": [
         "The Scooby Gang only",
@@ -289,7 +245,7 @@
       "correct": 1
     },
     {
-      "id": "scb-027",
+      "id": "scb-023",
       "q": "What does Fred wear around his neck?",
       "choices": [
         "A red cape",
@@ -300,7 +256,7 @@
       "correct": 2
     },
     {
-      "id": "scb-028",
+      "id": "scb-024",
       "q": "What is the name of the movie with island zombies?",
       "choices": [
         "Scooby Island",
@@ -311,7 +267,7 @@
       "correct": 3
     },
     {
-      "id": "scb-029",
+      "id": "scb-025",
       "q": "What is Daphne's catchphrase?",
       "choices": [
         "Jeepers!",
@@ -322,7 +278,7 @@
       "correct": 0
     },
     {
-      "id": "scb-030",
+      "id": "scb-026",
       "q": "What is Velma famous for losing?",
       "choices": [
         "Her keys",
@@ -333,18 +289,18 @@
       "correct": 1
     },
     {
-      "id": "scb-031",
-      "q": "What is the name of the live-action film series about the gang?",
+      "id": "scb-027",
+      "q": "Who plays Daphne in the first live-action Scooby-Doo movie?",
       "choices": [
-        "Mystery Movie",
-        "The Ghost Film",
-        "Scooby-Doo (live-action films)",
-        "Scooby Island"
+        "Sarah Michelle Gellar",
+        "Reese Witherspoon",
+        "Drew Barrymore",
+        "Jessica Alba"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
-      "id": "scb-032",
+      "id": "scb-028",
       "q": "What is the name of the spinoff with Scrappy?",
       "choices": [
         "Puppy Tales",
@@ -355,7 +311,7 @@
       "correct": 3
     },
     {
-      "id": "scb-033",
+      "id": "scb-029",
       "q": "What is the name of the studio that made the original show?",
       "choices": [
         "Hanna-Barbera",
@@ -366,7 +322,7 @@
       "correct": 0
     },
     {
-      "id": "scb-034",
+      "id": "scb-030",
       "q": "Who drives the Mystery Machine?",
       "choices": [
         "Shaggy",
@@ -377,52 +333,8 @@
       "correct": 1
     },
     {
-      "id": "scb-035",
-      "q": "What is the name of the gang's favorite treat brand?",
-      "choices": [
-        "Mystery Munchies",
-        "Ghost Crackers",
-        "Scooby Snacks",
-        "Zoinks Bars"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "scb-036",
-      "q": "What is the name of the cartoon chase music style?",
-      "choices": [
-        "Opera",
-        "Classical only",
-        "Rap",
-        "Spooky cartoon chase rock"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "scb-037",
-      "q": "What is the name of the show's formula where the ghost is fake?",
-      "choices": [
-        "A costumed villain / real estate crook",
-        "A real ghost",
-        "A space alien",
-        "A real monster"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "scb-038",
-      "q": "What is the name of Shaggy's hobby besides eating?",
-      "choices": [
-        "Painting",
-        "Eating and running away",
-        "Farming",
-        "Chess"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "scb-039",
-      "q": "What is the name of the first show again - what year?",
+      "id": "scb-031",
+      "q": "In what year did Scooby-Doo, Where Are You! first air?",
       "choices": [
         "1985",
         "2002",
@@ -432,125 +344,213 @@
       "correct": 2
     },
     {
-      "id": "scb-040",
-      "q": "What is the name of the dog breed of Scooby-Doo?",
+      "id": "scb-032",
+      "q": "What is the name of Scooby-Doo's cousin, who is also a talking dog?",
       "choices": [
-        "Beagle",
-        "Poodle",
-        "Bulldog",
-        "Great Dane"
+        "Scooby-Dum",
+        "Scrappy-Doo",
+        "Scooby-Dee",
+        "Scooby-Loo"
       ],
-      "correct": 3
+      "correct": 0
+    },
+    {
+      "id": "scb-033",
+      "q": "What is Scrappy-Doo's battle cry?",
+      "choices": [
+        "Puppy Power!",
+        "Zoinks!",
+        "Jinkies!",
+        "Jeepers!"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "scb-034",
+      "q": "What is Velma's last name?",
+      "choices": [
+        "Dinkley",
+        "Blake",
+        "Jones",
+        "Rogers"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "scb-035",
+      "q": "What is Daphne's last name?",
+      "choices": [
+        "Blake",
+        "Dinkley",
+        "Rogers",
+        "Smith"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "scb-036",
+      "q": "What is Fred's last name?",
+      "choices": [
+        "Jones",
+        "Blake",
+        "Rogers",
+        "Dinkley"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "scb-037",
+      "q": "What is Shaggy's last name?",
+      "choices": [
+        "Rogers",
+        "Jones",
+        "Blake",
+        "Smith"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "scb-038",
+      "q": "Who was the classic voice of Scooby-Doo?",
+      "choices": [
+        "Don Messick",
+        "Casey Kasem",
+        "Frank Welker",
+        "Scott Innes"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "scb-039",
+      "q": "Who was the classic voice of Shaggy?",
+      "choices": [
+        "Casey Kasem",
+        "Don Messick",
+        "Frank Welker",
+        "Matthew Lillard"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "scb-040",
+      "q": "Who has been the voice of Fred since the original series?",
+      "choices": [
+        "Frank Welker",
+        "Casey Kasem",
+        "Don Messick",
+        "Scott Innes"
+      ],
+      "correct": 0
     },
     {
       "id": "scb-041",
-      "q": "What is the name of the gang leader's hobby?",
+      "q": "Who created Scooby-Doo for Hanna-Barbera?",
       "choices": [
-        "Building traps",
-        "Cooking",
-        "Painting",
-        "Farming"
+        "Joe Ruby and Ken Spears",
+        "William Hanna and Joseph Barbera",
+        "Iwao Takamoto and Joe Ruby",
+        "Hanna and Barbera"
       ],
       "correct": 0
     },
     {
       "id": "scb-042",
-      "q": "What is the name of the smart member's glasses habit?",
+      "q": "What is Scooby-Doo's full first name?",
       "choices": [
-        "She loses her hat",
-        "She loses her glasses",
-        "She loses her keys",
-        "She loses her shoes"
+        "Scoobert",
+        "Samuel",
+        "Scott",
+        "Steven"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "scb-043",
-      "q": "What is the name of the fashion member's catchphrase again?",
+      "q": "How many members are in Mystery Inc. counting Scooby-Doo?",
       "choices": [
-        "Jinkies!",
-        "Zoinks!",
-        "Jeepers!",
-        "Ruh-roh!"
+        "Five",
+        "Four",
+        "Six",
+        "Three"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "scb-044",
-      "q": "What is the name of the hungry friend's catchphrase again?",
+      "q": "What is the name of the 2020 animated Scooby-Doo movie?",
       "choices": [
-        "Jinkies!",
-        "Jeepers!",
-        "Ruh-roh!",
-        "Zoinks!"
+        "Scoob!",
+        "Scooby-Doo!",
+        "Scooby-Doo, Where Are You!",
+        "Scooby-Doo on Zombie Island"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "scb-045",
-      "q": "What is the name of the dog's speech catchphrase again?",
+      "q": "Who designed the original character of Scooby-Doo?",
       "choices": [
-        "Scooby-Dooby-Doo!",
-        "Ruh-roh!",
-        "Jinkies!",
-        "Zoinks!"
+        "Iwao Takamoto",
+        "Joe Ruby",
+        "Ken Spears",
+        "Frank Welker"
       ],
       "correct": 0
     },
     {
       "id": "scb-046",
-      "q": "What is the name of the van's paint style again?",
+      "q": "What is the name of the 1970s Scooby-Doo series with celebrity guest stars?",
       "choices": [
-        "All red",
-        "Green and orange flower power",
-        "Black and white",
-        "Yellow and pink"
+        "The New Scooby-Doo Movies",
+        "Scooby-Doo and Scrappy-Doo",
+        "A Pup Named Scooby-Doo",
+        "What's New, Scooby-Doo?"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "scb-047",
-      "q": "What is the name of the team's brand of treat?",
+      "q": "What colour is Velma's turtleneck sweater?",
       "choices": [
-        "Pizza",
-        "Burgers",
-        "Scooby Snacks",
-        "Ice cream"
+        "Orange",
+        "Red",
+        "Purple",
+        "Green"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "scb-048",
-      "q": "What is the name of the nephew who is tiny and brave?",
+      "q": "Who founded the Hanna-Barbera studio?",
       "choices": [
-        "Scooby-Dum",
-        "Scooby-Dee",
-        "Scooby-Loo",
-        "Scrappy-Doo"
+        "William Hanna and Joseph Barbera",
+        "Joe Ruby and Ken Spears",
+        "Iwao Takamoto and Joe Ruby",
+        "Walt Disney and Ub Iwerks"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "scb-049",
-      "q": "What is the name of the original show title?",
+      "q": "In what year was the first live-action Scooby-Doo movie released?",
       "choices": [
-        "Scooby-Doo, Where Are You!",
-        "Scooby-Doo Mysteries",
-        "The Scooby Show",
-        "Mystery Inc."
+        "2002",
+        "1998",
+        "2005",
+        "2010"
       ],
       "correct": 0
     },
     {
       "id": "scb-050",
-      "q": "What is the name of the unmasking tradition?",
+      "q": "Who plays Shaggy in the first live-action Scooby-Doo movie?",
       "choices": [
-        "A real ghost",
-        "The villain is a person in a costume",
-        "An alien",
-        "A real monster"
+        "Matthew Lillard",
+        "Freddie Prinze Jr.",
+        "James Marsden",
+        "Seth Green"
       ],
-      "correct": 1
+      "correct": 0
     }
   ]
 }

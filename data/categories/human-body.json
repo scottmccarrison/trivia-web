@@ -6,23 +6,23 @@
       "id": "hum-001",
       "q": "What organ pumps blood through the human body?",
       "choices": [
-        "Heart",
+        "Kidneys",
         "Lungs",
         "Liver",
-        "Kidneys"
+        "Heart"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "hum-002",
-      "q": "What genetic disease is caused by having an extra Y chromosome (XYY)?",
+      "q": "What genetic condition is caused by an extra Y chromosome (XYY)?",
       "choices": [
-        "Jacob's Syndrome",
-        "Turner's Syndrome",
-        "Down Syndrome",
-        "Klinefelter's Syndrome"
+        "Turner's syndrome",
+        "Down syndrome",
+        "XYY syndrome (Jacobs syndrome)",
+        "Cystic fibrosis"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "hum-003",
@@ -37,14 +37,14 @@
     },
     {
       "id": "hum-004",
-      "q": "What are human nails made of?",
+      "q": "What are human nails mainly made of?",
       "choices": [
-        "Calcium",
+        "Chitin",
         "Keratin",
-        "Bone",
-        "Chitin"
+        "Collagen",
+        "Calcium"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "hum-005",
@@ -52,10 +52,10 @@
       "choices": [
         "Liver",
         "Heart",
-        "Stomach",
+        "Kidneys",
         "Lungs"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "hum-006",
@@ -81,14 +81,14 @@
     },
     {
       "id": "hum-008",
-      "q": "What is the \"powerhouse\" of the Eukaryotic animal cell?",
+      "q": "What is the powerhouse of the eukaryotic animal cell?",
       "choices": [
-        "Chloroplast",
-        "Endoplasmic Reticulum",
+        "Golgi apparatus",
         "Nucleus",
-        "Mitochondria"
+        "Mitochondria",
+        "Ribosomes"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "hum-009",
@@ -105,12 +105,12 @@
       "id": "hum-010",
       "q": "What is the medical term for low blood sugar?",
       "choices": [
-        "Hypothyroidism",
         "Hypothermia",
-        "Hypoxia",
+        "Hyperglycemia",
+        "Anemia",
         "Hypoglycemia"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "hum-011",
@@ -125,22 +125,22 @@
     },
     {
       "id": "hum-012",
-      "q": "The human right lung has how many lobes?",
+      "q": "How many lobes does the human right lung have?",
       "choices": [
-        "1",
+        "2",
         "3",
-        "4",
-        "2"
+        "1",
+        "4"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "hum-013",
       "q": "How many bones are in the average adult human body?",
       "choices": [
         "206",
+        "300",
         "250",
-        "226",
         "186"
       ],
       "correct": 0
@@ -149,12 +149,12 @@
       "id": "hum-014",
       "q": "What blood cells primarily fight infection?",
       "choices": [
-        "Plasma",
         "Platelets",
         "Red blood cells",
-        "White blood cells"
+        "White blood cells",
+        "Plasma"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "hum-015",
@@ -169,14 +169,14 @@
     },
     {
       "id": "hum-016",
-      "q": "What is the colour of unoxidized blood?",
+      "q": "What is the color of deoxygenated blood?",
       "choices": [
-        "Green",
-        "Red",
-        "Blue",
-        "Purple"
+        "Purple",
+        "Dark red",
+        "Bright blue",
+        "Green"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "hum-017",
@@ -193,34 +193,34 @@
       "id": "hum-018",
       "q": "What is the hardest substance in the human body?",
       "choices": [
-        "Keratin of hair",
         "Bone",
+        "Tooth enamel",
         "Cartilage",
-        "Tooth enamel"
+        "Nail"
       ],
       "correct": 1
     },
     {
       "id": "hum-019",
-      "q": "What cell organelle is known as \"the powerhouse of the cell?\"",
+      "q": "Which bone protects the brain?",
       "choices": [
-        "Golgi apparatus",
-        "Endoplasmic reticulum",
-        "Mitochondria",
-        "Nucleus"
+        "The femur",
+        "The skull",
+        "The spine",
+        "The rib cage"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "hum-020",
       "q": "What part of the eye focuses light onto the retina?",
       "choices": [
-        "Cornea only",
-        "Lens",
-        "Pupil",
-        "Iris"
+        "Iris",
+        "Cornea and lens",
+        "Retina",
+        "Pupil"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "hum-021",
@@ -237,10 +237,10 @@
       "id": "hum-022",
       "q": "Which of these is NOT a bone found in the human arm?",
       "choices": [
-        "Humerus",
         "Ulna",
+        "Femur",
         "Radius",
-        "Tibia"
+        "Humerus"
       ],
       "correct": 1
     },
@@ -259,34 +259,34 @@
       "id": "hum-024",
       "q": "What is the largest bone in the human body?",
       "choices": [
-        "Tibia",
+        "Humerus",
         "Femur",
-        "Skull",
-        "Humerus"
+        "Tibia",
+        "Fibula"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "hum-025",
-      "q": "In human biology, a circadium rhythm relates to a period of roughly how many hours?",
+      "q": "A circadian rhythm relates to a period of roughly how many hours?",
       "choices": [
         "24",
-        "8",
-        "16",
-        "32"
+        "12",
+        "6",
+        "48"
       ],
       "correct": 0
     },
     {
       "id": "hum-026",
-      "q": "How many bones are in the adult human body?",
+      "q": "What is the largest internal organ in the human body?",
       "choices": [
-        "106",
-        "300",
-        "50",
-        "206"
+        "Small intestine",
+        "Large intestine",
+        "The liver",
+        "The stomach"
       ],
-      "correct": 1
+      "correct": 2
     }
   ]
 }

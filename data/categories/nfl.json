@@ -70,12 +70,12 @@
     },
     {
       "id": "nfl-007",
-      "q": "How many yards is a typical field goal attempt from close range?",
+      "q": "How long is a typical short field goal attempt?",
       "choices": [
-        "Always 100",
-        "Always 50",
-        "Often 20-40 yards",
-        "Always 5"
+        "Always 100 yards",
+        "Always 50 yards",
+        "Often 20 to 40 yards",
+        "Always 5 yards"
       ],
       "correct": 2
     },
@@ -92,10 +92,10 @@
     },
     {
       "id": "nfl-009",
-      "q": "What is a touchdown celebration dance area often called?",
+      "q": "What is the scoring area at each end of a football field called?",
       "choices": [
         "End zone",
-        "Red zone only",
+        "Red zone",
         "Huddle",
         "Pocket"
       ],
@@ -106,7 +106,7 @@
       "q": "What is the red zone?",
       "choices": [
         "The end zone only",
-        "Area inside the 20-yard line",
+        "The area inside the opponent's 20-yard line",
         "The bench",
         "The tunnel"
       ],
@@ -130,7 +130,7 @@
         "A pass",
         "A kick",
         "A tackle",
-        "Dropping the ball live"
+        "Dropping a live ball after having possession"
       ],
       "correct": 3
     },
@@ -138,7 +138,7 @@
       "id": "nfl-013",
       "q": "What is an interception?",
       "choices": [
-        "Defense catches a pass",
+        "The defense catches a pass meant for the offense",
         "A touchdown",
         "A punt",
         "A kickoff"
@@ -147,12 +147,12 @@
     },
     {
       "id": "nfl-014",
-      "q": "How many challenges do teams often get (coach's challenge era, simplified)?",
+      "q": "How many coach's challenges does a team typically get in an NFL game?",
       "choices": [
         "Unlimited",
-        "Limited challenges / replays",
+        "A limited number of coach's challenges",
         "Zero",
-        "One per quarter unlimited"
+        "One per quarter, unlimited"
       ],
       "correct": 1
     },
@@ -162,7 +162,7 @@
       "choices": [
         "A pass",
         "A run",
-        "A kick on fourth down",
+        "A kick on fourth down to give the ball to the other team",
         "A timeout"
       ],
       "correct": 2
@@ -182,10 +182,10 @@
       "id": "nfl-017",
       "q": "What is a sack?",
       "choices": [
-        "Tackling the QB behind the line",
+        "Tackling the quarterback behind the line of scrimmage",
         "A touchdown",
         "A field goal",
-        "A fumble score"
+        "A fumble returned for a score"
       ],
       "correct": 0
     },
@@ -194,9 +194,9 @@
       "q": "What is a blitz?",
       "choices": [
         "A punt",
-        "Extra rushers after the QB",
+        "Extra defenders rushing the quarterback",
         "A pass",
-        "A penalty only"
+        "Always a penalty"
       ],
       "correct": 1
     },
@@ -218,7 +218,7 @@
         "A touchdown",
         "A field goal",
         "A safety",
-        "10 yards gained / new set of downs"
+        "Gaining 10 yards for a new set of downs"
       ],
       "correct": 3
     },
@@ -238,7 +238,7 @@
       "q": "What is a kneel-down?",
       "choices": [
         "A pass",
-        "QB takes a knee to run clock",
+        "The quarterback takes a knee to run out the clock",
         "A kickoff",
         "A sack"
       ],
@@ -248,21 +248,21 @@
       "id": "nfl-023",
       "q": "What is a timeout used for?",
       "choices": [
-        "Score 3 points",
-        "Gain 10 yards",
-        "Stop the clock / talk strategy",
-        "Change quarters"
+        "To score 3 points",
+        "To gain 10 yards",
+        "To stop the clock and talk strategy",
+        "To change quarters"
       ],
       "correct": 2
     },
     {
       "id": "nfl-024",
-      "q": "What is the NFC/AFC story?",
+      "q": "What are the NFC and AFC in the NFL?",
       "choices": [
         "Two teams",
         "Two cities",
-        "Two balls",
-        "Two conferences that meet in the Super Bowl"
+        "Two footballs",
+        "Two conferences whose champions meet in the Super Bowl"
       ],
       "correct": 3
     },
@@ -270,10 +270,10 @@
       "id": "nfl-025",
       "q": "What is a pick-six?",
       "choices": [
-        "Interception returned for a touchdown",
+        "An interception returned for a touchdown",
         "A field goal",
         "A punt return",
-        "A kickoff only"
+        "A kickoff return"
       ],
       "correct": 0
     }

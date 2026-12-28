@@ -22,7 +22,7 @@
         "The Everdeens",
         "The Pevensie children"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "narn-003",
@@ -39,12 +39,12 @@
       "id": "narn-004",
       "q": "Who is the false queen with Turkish delight temptation?",
       "choices": [
-        "Gothel",
         "The White Witch",
+        "Gothel",
         "Maleficent",
         "Ursula"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "narn-005",
@@ -66,7 +66,7 @@
         "Always night",
         "Always winter, never Christmas"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "narn-007",
@@ -88,7 +88,7 @@
         "A villain",
         "A chef"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "narn-009",
@@ -110,18 +110,18 @@
         "A shark",
         "A faun friend of Lucy"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "narn-011",
-      "q": "Who is Edmund's early mistake arc?",
+      "q": "What is Edmund's story arc in the first book?",
       "choices": [
-        "He is a plant",
-        "Temptation and redemption",
-        "He is a robot",
-        "He is a coach"
+        "Temptation and betrayal, then redemption",
+        "He finds a new home",
+        "He becomes a sailor",
+        "He writes a book"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "narn-012",
@@ -143,7 +143,7 @@
         "The Magician's Nephew",
         "The Horse and His Boy"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "narn-014",
@@ -165,7 +165,7 @@
         "The Cair Paravel",
         "The Dawn Treader"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "narn-016",
@@ -180,14 +180,14 @@
     },
     {
       "id": "narn-017",
-      "q": "What is the name of the White Witch's secret weapon / wand user?",
+      "q": "What is the White Witch's weapon that turns people to stone?",
       "choices": [
+        "Her wand",
         "Her sleigh bell",
-        "The White Witch's wand turns people to stone",
         "Her ice crown",
         "Her Turkish delight box"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "narn-018",
@@ -209,7 +209,7 @@
         "Reepicheep",
         "Mr. Tumnus"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "narn-020",
@@ -231,11 +231,11 @@
         "Professor Snape",
         "Uncle Andrew"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "narn-022",
-      "q": "What is the name of the older Pevensie sister who is gentle and kind?",
+      "q": "What is the name of the older Pevensie sister?",
       "choices": [
         "Susan",
         "Lucy",
@@ -253,7 +253,7 @@
         "Polly",
         "Lucy"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "narn-024",
@@ -268,14 +268,14 @@
     },
     {
       "id": "narn-025",
-      "q": "What happens to someone who tells a lie in Narnia and is forgiven?",
+      "q": "What do the Pevensie children become in Narnia?",
       "choices": [
-        "They must leave forever",
-        "They can be forgiven and redeemed",
-        "They turn to stone always",
-        "They lose their voice"
+        "Kings and Queens",
+        "Farmers",
+        "Soldiers",
+        "Teachers"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "narn-026",
@@ -290,14 +290,14 @@
     },
     {
       "id": "narn-027",
-      "q": "What season does the White Witch keep Narnia in for years?",
+      "q": "What are the names of the four Pevensie children?",
       "choices": [
-        "Always summer",
-        "Endless autumn",
-        "Endless night",
-        "Always winter"
+        "Peter, Susan, Edmund, and Lucy",
+        "Peter, Susan, Edmund, and Jill",
+        "Peter, Mary, Edmund, and Lucy",
+        "Peter, Susan, Caspian, and Lucy"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "narn-028",
@@ -319,7 +319,7 @@
         "Calormen",
         "Archenland"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "narn-030",
@@ -341,18 +341,18 @@
         "A golden orange",
         "An apple from the garden"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "narn-032",
-      "q": "What is the name of the great lion?",
+      "q": "What is the name of the castle where the Pevensies rule?",
       "choices": [
-        "Leo",
-        "Simba",
-        "Aslan",
-        "Mufasa"
+        "Cair Paravel",
+        "Camelot",
+        "Avalon",
+        "Telmar"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "narn-033",
@@ -363,7 +363,7 @@
         "Archenland",
         "Underland"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "narn-034",
@@ -385,7 +385,7 @@
         "The Witch's Fury",
         "The Dawn Treader"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "narn-036",

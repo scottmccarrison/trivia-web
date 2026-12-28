@@ -6,20 +6,20 @@
       "id": "gld-001",
       "q": "Which industrialist dominated the U.S. steel industry in the Gilded Age?",
       "choices": [
-        "Andrew Carnegie",
         "J.P. Morgan",
+        "Andrew Carnegie",
         "John D. Rockefeller",
         "Cornelius Vanderbilt"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "gld-002",
       "q": "Which industrialist led Standard Oil in the Gilded Age?",
       "choices": [
-        "Thomas Edison",
         "Andrew Carnegie",
         "Henry Ford",
+        "J.P. Morgan",
         "John D. Rockefeller"
       ],
       "correct": 1
@@ -28,65 +28,65 @@
       "id": "gld-003",
       "q": "What transcontinental railroad was completed at Promontory Summit in 1869?",
       "choices": [
-        "Union Pacific only",
-        "First Transcontinental Railroad",
         "Santa Fe Railroad",
-        "Northern Pacific"
+        "Baltimore and Ohio",
+        "Pennsylvania Railroad",
+        "First Transcontinental Railroad"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "gld-004",
-      "q": "What major immigrant processing center opened in New York Bay in 1892?",
+      "q": "What major immigrant processing center opened in New York in 1892?",
       "choices": [
+        "Castle Garden",
         "Ellis Island",
-        "Liberty Island",
-        "Angel Island",
-        "Castle Garden"
+        "Plymouth Rock",
+        "Liberty Island"
       ],
       "correct": 3
     },
     {
       "id": "gld-005",
-      "q": "Who invented the practical incandescent light bulb in the Gilded Age?",
+      "q": "Who invented the practical incandescent light bulb?",
       "choices": [
         "Alexander Graham Bell",
-        "Nikola Tesla",
         "Samuel Morse",
+        "Nikola Tesla",
         "Thomas Edison"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "gld-006",
-      "q": "Which 1893 Chicago exposition showcased American industrial might?",
+      "q": "Which 1893 Chicago exposition showcased American industry?",
       "choices": [
-        "Louisiana Purchase Exposition",
         "Centennial Exposition",
+        "World's Columbian Exposition",
         "Pan-American Exposition",
-        "World's Columbian Exposition"
+        "Louisiana Purchase Exposition"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "gld-007",
-      "q": "What labor holiday grew out of the U.S. labor movement of the late 1800s?",
+      "q": "What labor holiday grew out of the U.S. labor movement in the 1880s?",
       "choices": [
-        "Thanksgiving",
-        "Veterans Day",
         "Memorial Day",
-        "Labor Day"
+        "Labor Day",
+        "Independence Day",
+        "Thanksgiving"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "gld-008",
-      "q": "Who was the steel magnate who wrote \"The Gospel of Wealth\"?",
+      "q": "Who was the steel magnate who wrote 'The Gospel of Wealth'?",
       "choices": [
-        "Andrew Carnegie",
+        "Henry Clay Frick",
         "John D. Rockefeller",
-        "Andrew Mellon",
-        "Henry Clay Frick"
+        "J.P. Morgan",
+        "Andrew Carnegie"
       ],
       "correct": 3
     },
@@ -95,22 +95,22 @@
       "q": "What 1869 event linked the Central Pacific and Union Pacific railroads?",
       "choices": [
         "Homestead Strike",
-        "Pullman Strike",
-        "Haymarket Affair",
-        "Golden Spike ceremony"
+        "Completion of the transcontinental railroad",
+        "Panic of 1893",
+        "Haymarket affair"
       ],
-      "correct": 0
+      "correct": 3
     },
     {
       "id": "gld-010",
       "q": "Which inventor is associated with the phonograph and Menlo Park?",
       "choices": [
-        "George Westinghouse",
         "Samuel Morse",
+        "Alexander Graham Bell",
         "Nikola Tesla",
         "Thomas Edison"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "gld-011",
@@ -127,10 +127,10 @@
       "id": "gld-012",
       "q": "What financial panic in 1893 led to a severe economic depression?",
       "choices": [
+        "Panic of 1907",
         "Panic of 1873",
         "Panic of 1893",
-        "Great Depression",
-        "Panic of 1907"
+        "Great Depression"
       ],
       "correct": 3
     },
@@ -149,12 +149,12 @@
       "id": "gld-014",
       "q": "What 1886 labor rally in Chicago is commemorated by May Day?",
       "choices": [
-        "Triangle Shirtwaist fire",
         "Homestead Strike",
+        "Haymarket affair",
         "Pullman Strike",
-        "Haymarket Affair"
+        "Triangle Shirtwaist fire"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "gld-015",
@@ -171,10 +171,10 @@
       "id": "gld-016",
       "q": "What era is called the Gilded Age in US history?",
       "choices": [
-        "The 1960s",
-        "Late 1800s industrial boom",
-        "The 1920s",
-        "The Civil War"
+        "The Civil War",
+        "World War I",
+        "The Great Depression",
+        "A late-1800s boom of industry and wealth"
       ],
       "correct": 3
     },
@@ -193,12 +193,12 @@
       "id": "gld-018",
       "q": "What city became a major railroad hub in the Gilded Age?",
       "choices": [
-        "Los Angeles only",
         "Miami",
-        "Anchorage",
-        "Chicago / New York (major hubs)"
+        "New Orleans",
+        "Chicago",
+        "Philadelphia"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "gld-019",
@@ -215,10 +215,10 @@
       "id": "gld-020",
       "q": "What labor movement grew in the Gilded Age?",
       "choices": [
-        "The Boston Tea Party",
-        "Unions fighting for workers' rights",
-        "The space race",
-        "The civil rights march"
+        "The civil rights march",
+        "The women's suffrage parade only",
+        "The labor movement",
+        "The temperance crusade only"
       ],
       "correct": 3
     },
@@ -235,14 +235,14 @@
     },
     {
       "id": "gld-022",
-      "q": "What does \"robber baron\" refer to?",
+      "q": "What does 'robber baron' refer to?",
       "choices": [
-        "Pirates",
         "Train robbers only",
+        "Wealthy industrialists who used ruthless tactics",
         "Cowboys",
-        "Powerful industrialists criticized for unfair practices"
+        "Pirates"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "gld-023",

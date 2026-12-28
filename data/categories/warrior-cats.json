@@ -39,7 +39,7 @@
       "id": "wrc-004",
       "q": "What is the name of the forest territory where many early books take place?",
       "choices": [
-        "The mountains only",
+        "The mountains",
         "The desert",
         "The city",
         "The forest territories"
@@ -51,7 +51,7 @@
       "q": "What is a young cat before becoming an apprentice called?",
       "choices": [
         "A kit",
-        "A kitten only",
+        "A kitten",
         "A cub",
         "A pup"
       ],
@@ -70,22 +70,22 @@
     },
     {
       "id": "wrc-007",
-      "q": "What is the leader of a Clan called?",
+      "q": "Who succeeds a Clan leader when they lose their nine lives?",
       "choices": [
-        "A deputy",
-        "A medicine cat",
-        "A leader",
-        "A warrior"
+        "The deputy",
+        "The medicine cat",
+        "The oldest warrior",
+        "The leader's kit"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "wrc-008",
       "q": "What is the medicine cat's job?",
       "choices": [
-        "Fighting only",
-        "Hunting only",
-        "Patrolling only",
+        "Battles",
+        "Hunting",
+        "Patrolling",
         "Healing and speaking with ancestors"
       ],
       "correct": 3
@@ -193,8 +193,8 @@
       "id": "wrc-018",
       "q": "What is ShadowClan often associated with?",
       "choices": [
-        "Snow camps only",
-        "Pine forest / darker reputation",
+        "Snow camps",
+        "Pine forest and a darker reputation",
         "Beach life",
         "Farmland"
       ],
@@ -207,7 +207,7 @@
         "A hunt",
         "A battle",
         "A truce meeting at Fourtrees",
-        "A nap"
+        "A feast"
       ],
       "correct": 2
     },
@@ -235,14 +235,14 @@
     },
     {
       "id": "wrc-022",
-      "q": "What is Graystripe?",
+      "q": "What is Graystripe's relationship to Fireheart?",
       "choices": [
-        "A fox",
-        "A cat (gray warrior)",
-        "A dog",
-        "A bird"
+        "His best friend",
+        "His brother",
+        "His mentor",
+        "His enemy"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "wrc-023",
@@ -334,14 +334,14 @@
     },
     {
       "id": "wrc-031",
-      "q": "What do cats call dogs?",
+      "q": "What do Clan cats call the big roads that monsters travel on?",
       "choices": [
-        "Foxes",
-        "Wolves",
-        "Dogs",
-        "Badgers"
+        "Thunderpaths",
+        "Twoleg trails",
+        "Monster paths",
+        "Grey rivers"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "wrc-032",
@@ -356,36 +356,36 @@
     },
     {
       "id": "wrc-033",
-      "q": "What is the nursery where kits stay?",
+      "q": "Who looks after kits in the nursery?",
       "choices": [
-        "The nursery",
-        "The leader's den",
-        "The medicine den",
-        "The apprentices' den"
+        "The queens",
+        "The warriors",
+        "The medicine cats",
+        "The apprentices"
       ],
       "correct": 0
     },
     {
       "id": "wrc-034",
-      "q": "What is the apprentices' den?",
+      "q": "What suffix is added to a cat's name when they become an apprentice?",
       "choices": [
-        "The nursery",
-        "Where apprentices sleep",
-        "The leaders' den",
-        "The medicine den"
+        "-paw",
+        "-kit",
+        "-heart",
+        "-star"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "wrc-035",
-      "q": "What is the leader's den / Highrock?",
+      "q": "What suffix does a Clan leader take in their name?",
       "choices": [
-        "The nursery",
-        "The barn",
-        "Where the leader sleeps / Highrock",
-        "The Twoleg nest"
+        "-star",
+        "-heart",
+        "-paw",
+        "-claw"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "wrc-036",
@@ -400,17 +400,6 @@
     },
     {
       "id": "wrc-037",
-      "q": "What is the name of the first book again?",
-      "choices": [
-        "Into the Wild",
-        "Fire and Ice",
-        "Forest of Secrets",
-        "Rising Storm"
-      ],
-      "correct": 0
-    },
-    {
-      "id": "wrc-038",
       "q": "What is the name of the Clan Fireheart joins?",
       "choices": [
         "RiverClan",
@@ -421,30 +410,8 @@
       "correct": 1
     },
     {
-      "id": "wrc-039",
-      "q": "What is the name of the afterlife again?",
-      "choices": [
-        "The Dark Forest",
-        "The Tribe",
-        "StarClan",
-        "The Pack"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "wrc-040",
-      "q": "What is the name of the medicine cat role again?",
-      "choices": [
-        "Deputy",
-        "Leader",
-        "Apprentice",
-        "Medicine cat"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "wrc-041",
-      "q": "What is the name of the Clan leader's lives again?",
+      "id": "wrc-038",
+      "q": "How many lives does a Clan leader have?",
       "choices": [
         "Nine lives",
         "One life",
@@ -454,103 +421,136 @@
       "correct": 0
     },
     {
-      "id": "wrc-042",
-      "q": "What is the name of the warrior code again?",
+      "id": "wrc-039",
+      "q": "What is the code of rules that all Clan cats must follow called?",
       "choices": [
+        "The warrior code",
         "The Cat Bible",
-        "The rules that guide Clan life",
         "The Forest Law",
         "The Pack Rules"
       ],
-      "correct": 1
+      "correct": 0
+    },
+    {
+      "id": "wrc-040",
+      "q": "What do Clan cats call the Milky Way?",
+      "choices": [
+        "Silverpelt",
+        "StarClan's trail",
+        "The Moonpath",
+        "The Night River"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wrc-041",
+      "q": "What is the name of the ThunderClan deputy who becomes a dangerous villain?",
+      "choices": [
+        "Tigerclaw",
+        "Graystripe",
+        "Longtail",
+        "Darkstripe"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wrc-042",
+      "q": "Who is the leader of ThunderClan when the first book begins?",
+      "choices": [
+        "Bluestar",
+        "Tigerclaw",
+        "Redtail",
+        "Pinestar"
+      ],
+      "correct": 0
     },
     {
       "id": "wrc-043",
-      "q": "What is the name of the forest home again?",
+      "q": "How many books are in the first Warriors series?",
       "choices": [
-        "The mountains only",
-        "The desert",
-        "The forest territories",
-        "The city"
+        "Six",
+        "Five",
+        "Four",
+        "Seven"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "wrc-044",
-      "q": "What is the name of the meeting place again?",
+      "q": "What name does Fireheart take when he becomes Clan leader?",
       "choices": [
-        "The barn",
-        "The Twolegplace",
-        "The nursery",
-        "Fourtrees / the Gathering"
+        "Firestar",
+        "Fireheart",
+        "Rusty",
+        "Fireclaw"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "wrc-045",
-      "q": "What is the name of the first series again?",
+      "q": "What is the first book in The New Prophecy series?",
       "choices": [
-        "The Prophecies Begin",
-        "The New Prophecy",
-        "Power of Three",
-        "Omen of the Stars"
+        "Midnight",
+        "Moonrise",
+        "Dawn",
+        "Starlight"
       ],
       "correct": 0
     },
     {
       "id": "wrc-046",
-      "q": "What is the name of the second series again?",
+      "q": "Which four Clans live in the forest?",
       "choices": [
-        "The Prophecies Begin",
-        "The New Prophecy",
-        "Power of Three",
-        "Dawn of the Clans"
+        "ThunderClan, RiverClan, WindClan, and ShadowClan",
+        "ThunderClan, RiverClan, WindClan, and SkyClan",
+        "ThunderClan, NightClan, WindClan, and ShadowClan",
+        "ThunderClan, RiverClan, IceClan, and ShadowClan"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "wrc-047",
-      "q": "What is the name of the three siblings arc again?",
+      "q": "What do Clan cats call a human town?",
       "choices": [
-        "The New Prophecy",
-        "Omen of the Stars",
-        "Power of Three",
-        "The Broken Code"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "wrc-048",
-      "q": "What is the name of the fourth series again?",
-      "choices": [
-        "Power of Three",
-        "The New Prophecy",
-        "A Vision of Shadows",
-        "Omen of the Stars"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "wrc-049",
-      "q": "What is the name of the place medicine cats visit again?",
-      "choices": [
-        "The Moonstone / Moonpool",
-        "The Twoleg nest",
-        "The barn",
+        "The Twolegplace",
+        "The Thunderpath",
+        "The monster nest",
         "The dirtplace"
       ],
       "correct": 0
     },
     {
-      "id": "wrc-050",
-      "q": "What is the name of the author pen name?",
+      "id": "wrc-048",
+      "q": "What is the name of the large rock where the Clan leader sits in camp?",
       "choices": [
-        "Tui T. Sutherland",
-        "Erin Hunter",
-        "Rick Riordan",
-        "Suzanne Collins"
+        "Highrock",
+        "The Great Rock",
+        "Fourtrees",
+        "Moonrock"
       ],
-      "correct": 1
+      "correct": 0
+    },
+    {
+      "id": "wrc-049",
+      "q": "What do Clan cats call a car or truck?",
+      "choices": [
+        "A monster",
+        "A Twoleg beast",
+        "A Thunderdog",
+        "A metal fox"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wrc-050",
+      "q": "What is the last book in the first Warriors series?",
+      "choices": [
+        "The Darkest Hour",
+        "A Dangerous Path",
+        "Rising Storm",
+        "The Sight"
+      ],
+      "correct": 0
     }
   ]
 }

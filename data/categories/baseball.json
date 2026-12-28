@@ -22,7 +22,7 @@
         "One",
         "Three"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "bsb-003",
@@ -39,12 +39,12 @@
       "id": "bsb-004",
       "q": "What is it called when a batter hits the ball over the outfield fence in fair territory?",
       "choices": [
-        "A foul",
+        "A foul ball",
         "A home run",
-        "A grand slam only",
+        "A grand slam",
         "A triple"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "bsb-005",
@@ -53,7 +53,7 @@
         "A home run with the bases loaded",
         "A perfect game",
         "A no-hitter",
-        "Four strikeouts in a row"
+        "A home run with two runners on"
       ],
       "correct": 0
     },
@@ -66,7 +66,7 @@
         "The NBA Finals",
         "The World Series"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "bsb-007",
@@ -84,11 +84,11 @@
       "q": "What is the pitcher's mound made of?",
       "choices": [
         "Sand",
-        "Dirt / clay",
+        "Dirt or clay",
         "Grass",
         "Concrete"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "bsb-009",
@@ -110,7 +110,7 @@
         "A balk",
         "A strikeout"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "bsb-011",
@@ -128,11 +128,11 @@
       "q": "What is a double play?",
       "choices": [
         "Two strikes",
-        "Two outs on one play",
-        "Two home runs",
-        "Two walks"
+        "Two outs recorded on one play",
+        "Two home runs in an inning",
+        "Two walks in a row"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "bsb-013",
@@ -154,29 +154,29 @@
         "Two",
         "Four"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "bsb-015",
-      "q": "What is it called when a runner reaches base safely on a hit?",
+      "q": "What is it called when a batter reaches base because of a batted ball?",
       "choices": [
         "A strike",
         "A foul",
-        "A hit / getting on base",
+        "A hit",
         "An out"
       ],
       "correct": 2
     },
     {
       "id": "bsb-016",
-      "q": "Who is the only player who can catch a ball for an out in foul territory after two strikes?",
+      "q": "Who must catch a foul tip for it to count as strike three?",
       "choices": [
-        "Nobody",
-        "Any fielder can catch a foul fly for an out",
-        "Only the pitcher",
-        "Only the catcher"
+        "The catcher",
+        "Any outfielder",
+        "The first baseman",
+        "The umpire"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "bsb-017",
@@ -198,16 +198,16 @@
         "Yellow",
         "White"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "bsb-019",
       "q": "What is a perfect game?",
       "choices": [
-        "Winning by 10",
-        "Striking out 20",
-        "No opposing batter reaches base",
-        "A no-hitter only"
+        "Winning by 10 or more runs",
+        "Striking out 20 batters",
+        "No opposing batter reaches base at all",
+        "Allowing no hits but walking batters"
       ],
       "correct": 2
     },
@@ -216,11 +216,11 @@
       "q": "What is a no-hitter?",
       "choices": [
         "A home run derby",
-        "The opposing team gets no hits",
-        "A perfect game",
-        "A shutout only"
+        "The opposing team records no hits",
+        "A perfect game with no walks",
+        "Allowing no runs (a shutout)"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "bsb-021",
@@ -242,7 +242,7 @@
         "7",
         "42"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "bsb-023",
@@ -264,7 +264,7 @@
         "The Mets",
         "The Giants"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "bsb-025",

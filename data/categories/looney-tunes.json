@@ -22,7 +22,7 @@
         "Sylvester",
         "Bugs Bunny"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "ltn-003",
@@ -44,7 +44,7 @@
         "Bugs",
         "Porky"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "ltn-005",
@@ -66,7 +66,7 @@
         "Wile E.",
         "Sylvester"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "ltn-007",
@@ -88,7 +88,7 @@
         "Yosemite Sam",
         "Bugs"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "ltn-009",
@@ -110,7 +110,7 @@
         "Roar!",
         "Beep beep!"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "ltn-011",
@@ -132,7 +132,7 @@
         "Bugs",
         "Daffy"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "ltn-013",
@@ -154,16 +154,16 @@
         "Cooking",
         "Outsmarting hunters and rivals"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "ltn-015",
       "q": "What is one classic gadget joke?",
       "choices": [
-        "Only cars",
-        "Only cakes",
+        "Cars",
+        "Cakes",
         "ACME products backfire",
-        "Only phones"
+        "Phones"
       ],
       "correct": 2
     },
@@ -176,7 +176,7 @@
         "Bugs",
         "Daffy"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "ltn-017",
@@ -198,7 +198,7 @@
         "Howdy, Doc!",
         "What's up, Doc?"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "ltn-019",
@@ -220,7 +220,7 @@
         "Yosemite Sam",
         "Marvin"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "ltn-021",
@@ -238,11 +238,11 @@
       "q": "Who is the stuttering pig?",
       "choices": [
         "Petunia Pig",
-        "Pep\u00e9 Le Pew",
+        "Pepé Le Pew",
         "Foghorn",
         "Porky Pig"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "ltn-023",
@@ -260,11 +260,11 @@
       "q": "Who is the singing skunk?",
       "choices": [
         "Foghorn",
-        "Pep\u00e9 Le Pew",
+        "Pepé Le Pew",
         "Sylvester",
         "Tweety"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "ltn-025",

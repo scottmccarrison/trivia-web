@@ -61,10 +61,10 @@
       "id": "msb-006",
       "q": "What is one trip topic?",
       "choices": [
-        "Only cakes",
+        "Cakes",
         "Space, body, ocean, weather, and more",
-        "Only socks",
-        "Only shoes"
+        "Socks",
+        "Shoes"
       ],
       "correct": 1
     },
@@ -88,32 +88,21 @@
         "Quit",
         "Hide"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "msb-009",
-      "q": "What is the bus often called?",
+      "q": "What is the name of the Magic School Bus student who is bold and brave?",
       "choices": [
-        "The Magic School Bus",
-        "The Bat Bus",
-        "The Ghost Bus",
-        "The Fun Truck"
+        "Wanda",
+        "Keesha",
+        "Carlos",
+        "Ralphie"
       ],
       "correct": 0
     },
     {
       "id": "msb-010",
-      "q": "What kind of show is it?",
-      "choices": [
-        "Cooking",
-        "Horror",
-        "War",
-        "Educational animated adventure"
-      ],
-      "correct": 1
-    },
-    {
-      "id": "msb-011",
       "q": "What does Ms. Frizzle say about mistakes?",
       "choices": [
         "Hide",
@@ -124,29 +113,29 @@
       "correct": 2
     },
     {
-      "id": "msb-012",
-      "q": "What is Ms. Frizzle's first name?",
+      "id": "msb-011",
+      "q": "What is the name of the Magic School Bus student who plays guitar?",
       "choices": [
-        "Victoria",
-        "Valerie",
-        "Violet",
-        "Vanessa"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "msb-013",
-      "q": "What is the class pet lizard's name?",
-      "choices": [
-        "Liz is a chameleon",
-        "Lizzy",
-        "Liz",
-        "Leo"
+        "Carlos",
+        "Tim",
+        "Arnold",
+        "Ralphie"
       ],
       "correct": 0
     },
     {
-      "id": "msb-014",
+      "id": "msb-012",
+      "q": "What is the name of Ms. Frizzle's pet lizard?",
+      "choices": [
+        "Liz",
+        "Leo",
+        "Lizzy",
+        "Lucy"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "msb-013",
       "q": "What does Ms. Frizzle say before a trip?",
       "choices": [
         "To the moon!",
@@ -154,21 +143,21 @@
         "Class dismissed!",
         "To the bus! / Seatbelts, everyone!"
       ],
+      "correct": 3
+    },
+    {
+      "id": "msb-014",
+      "q": "What subject is the show famous for exploring?",
+      "choices": [
+        "Art",
+        "Science",
+        "History",
+        "Math"
+      ],
       "correct": 1
     },
     {
       "id": "msb-015",
-      "q": "What subject is the show famous for exploring?",
-      "choices": [
-        "Art only",
-        "Science",
-        "History only",
-        "Math only"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "msb-016",
       "q": "What is Arnold known for being nervous about?",
       "choices": [
         "The homework",
@@ -176,43 +165,43 @@
         "The lunch",
         "The bus"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "msb-017",
-      "q": "What is the name of the shy student who loves animals?",
+      "id": "msb-016",
+      "q": "What is the name of the student who is bookish and loves research?",
       "choices": [
+        "Dorothy Ann (D.A.)",
         "Keesha",
         "Carlos",
-        "Dorothy Ann (D.A.) is bookish; Wanda is bold",
         "Ralphie"
       ],
       "correct": 0
     },
     {
-      "id": "msb-018",
+      "id": "msb-017",
       "q": "What is Ralphie known for?",
       "choices": [
+        "Being quiet",
         "Being a teacher",
-        "Being quiet only",
         "Being the bus",
         "Jokes and imagination"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "msb-018",
+      "q": "What is the magic bus able to do?",
+      "choices": [
+        "Cook dinner",
+        "Shrink and travel anywhere for science",
+        "Turn into a boat",
+        "Fly to space"
       ],
       "correct": 1
     },
     {
       "id": "msb-019",
-      "q": "What is the magic bus able to do?",
-      "choices": [
-        "Cook dinner",
-        "Shrink and travel anywhere for science",
-        "Turn into a boat only",
-        "Fly to space only"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "msb-020",
       "q": "What is the name of the book series by Joanna Cole?",
       "choices": [
         "The Magic Bus",
@@ -220,10 +209,10 @@
         "School Trips",
         "Ms. Frizzle"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
-      "id": "msb-021",
+      "id": "msb-020",
       "q": "What does the bus look like on the outside?",
       "choices": [
         "A blue van",
@@ -231,10 +220,10 @@
         "A yellow school bus",
         "A red car"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
-      "id": "msb-022",
+      "id": "msb-021",
       "q": "Who illustrates / co-created the original books with Joanna Cole?",
       "choices": [
         "Dr. Seuss",
@@ -242,10 +231,10 @@
         "Dav Pilkey",
         "Bruce Degen"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
-      "id": "msb-023",
+      "id": "msb-022",
       "q": "What is Keesha's role in the class?",
       "choices": [
         "The bus",
@@ -256,7 +245,7 @@
       "correct": 2
     },
     {
-      "id": "msb-024",
+      "id": "msb-023",
       "q": "What does the class do on every adventure?",
       "choices": [
         "Paint",
@@ -264,16 +253,27 @@
         "Cook",
         "Play sports"
       ],
-      "correct": 3
+      "correct": 1
+    },
+    {
+      "id": "msb-024",
+      "q": "What is the name of the Magic School Bus student who is always cautious?",
+      "choices": [
+        "Arnold",
+        "Ralphie",
+        "Carlos",
+        "Tim"
+      ],
+      "correct": 0
     },
     {
       "id": "msb-025",
-      "q": "What is the name of the producer / show based on books?",
+      "q": "What is the name of the Magic School Bus student named Tim?",
       "choices": [
-        "The Magic School Bus",
-        "Magic Bus Adventures",
-        "Frizzle Field Trips",
-        "School Bus Science"
+        "Tim",
+        "Arnold",
+        "Carlos",
+        "Ralphie"
       ],
       "correct": 0
     }

@@ -8,10 +8,10 @@
       "choices": [
         "1815",
         "1812",
-        "1810",
-        "1809"
+        "1800",
+        "1810"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "w12-002",
@@ -26,23 +26,23 @@
     },
     {
       "id": "w12-003",
-      "q": "Who wrote \"The Star-Spangled Banner\" after the attack on Fort McHenry?",
+      "q": "Who wrote 'The Star-Spangled Banner' after the attack on Baltimore?",
       "choices": [
-        "Francis Scott Key",
-        "Oliver Hazard Perry",
         "Dolley Madison",
-        "John Adams"
+        "Thomas Jefferson",
+        "James Madison",
+        "Francis Scott Key"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
       "id": "w12-004",
-      "q": "What British force did to Washington, D.C. in 1814?",
+      "q": "What did the British force do to Washington, D.C. in 1814?",
       "choices": [
-        "Sacked New York",
-        "Burned public buildings",
-        "Destroyed Fort McHenry",
-        "Blocked the Mississippi"
+        "Blocked the Mississippi",
+        "Sank the Constitution",
+        "Won at New Orleans",
+        "Burned Washington, D.C."
       ],
       "correct": 3
     },
@@ -61,12 +61,12 @@
       "id": "w12-006",
       "q": "Which president was in office when the War of 1812 began?",
       "choices": [
-        "James Monroe",
         "John Adams",
         "Thomas Jefferson",
+        "George Washington",
         "James Madison"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "w12-007",
@@ -83,10 +83,10 @@
       "id": "w12-008",
       "q": "Which Great Lakes naval victory gave the U.S. control of Lake Erie?",
       "choices": [
-        "Battle of York",
-        "Battle of Lake Erie",
+        "Battle of Plattsburgh",
         "Battle of New Orleans",
-        "Battle of Plattsburgh"
+        "Battle of Lake Erie",
+        "Battle of Baltimore"
       ],
       "correct": 3
     },
@@ -125,12 +125,12 @@
     },
     {
       "id": "w12-012",
-      "q": "Who was the U.S. naval hero known for \"We have met the enemy and they are ours\"?",
+      "q": "Who was the U.S. naval hero known for 'We have met the enemy and they are ours'?",
       "choices": [
-        "John Paul Jones",
+        "Stephen Decatur",
         "Oliver Hazard Perry",
-        "David Farragut",
-        "Stephen Decatur"
+        "John Paul Jones",
+        "Thomas Macdonough"
       ],
       "correct": 3
     },
@@ -149,12 +149,12 @@
       "id": "w12-014",
       "q": "Which city successfully defended Fort McHenry in September 1814?",
       "choices": [
-        "Boston",
         "New Orleans",
+        "Washington, D.C.",
         "Philadelphia",
         "Baltimore"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "w12-015",
@@ -169,12 +169,12 @@
     },
     {
       "id": "w12-016",
-      "q": "What war was fought between the US and Britain from 1812-1815?",
+      "q": "What war was fought between the US and Britain from 1812 to 1815?",
       "choices": [
-        "WWI",
-        "The War of 1812",
+        "The Civil War",
         "The Revolutionary War",
-        "The Civil War"
+        "The War of 1812",
+        "World War I"
       ],
       "correct": 3
     },
@@ -193,12 +193,12 @@
       "id": "w12-018",
       "q": "What national anthem was written during the War of 1812?",
       "choices": [
-        "America the Beautiful",
         "God Bless America",
-        "Yankee Doodle",
-        "The Star-Spangled Banner"
+        "America the Beautiful",
+        "The Star-Spangled Banner",
+        "My Country 'Tis of Thee"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "w12-019",
@@ -215,10 +215,10 @@
       "id": "w12-020",
       "q": "What sea battle did Oliver Hazard Perry win?",
       "choices": [
-        "The Battle of Hastings",
-        "The Battle of Lake Erie",
+        "The Battle of Midway",
         "The Battle of Gettysburg",
-        "The Battle of Midway"
+        "The Battle of Lake Erie",
+        "The Battle of the Bulge"
       ],
       "correct": 3
     },
@@ -237,12 +237,12 @@
       "id": "w12-022",
       "q": "What treaty ended the War of 1812?",
       "choices": [
-        "The Treaty of Paris",
         "The Treaty of Versailles",
-        "The Treaty of Guadalupe Hidalgo",
-        "The Treaty of Ghent"
+        "The Treaty of Ghent",
+        "The Treaty of Paris",
+        "The Treaty of Ghent and Paris"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "w12-023",
@@ -257,12 +257,12 @@
     },
     {
       "id": "w12-024",
-      "q": "What city did the British try to capture in 1814 and were defeated near?",
+      "q": "What city did the British try to capture in 1814 and where Fort McHenry held?",
       "choices": [
-        "Seattle",
-        "Baltimore / New Orleans (1815)",
-        "Los Angeles",
-        "Denver"
+        "Denver",
+        "New York",
+        "Philadelphia",
+        "Baltimore"
       ],
       "correct": 3
     },

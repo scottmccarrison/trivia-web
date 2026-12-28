@@ -22,7 +22,7 @@
         "Four",
         "Three"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "bkb-003",
@@ -44,7 +44,7 @@
         "Three",
         "One"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "bkb-005",
@@ -66,7 +66,7 @@
         "A block",
         "A shot that misses the rim and backboard"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "bkb-007",
@@ -88,7 +88,7 @@
         "Two",
         "Three"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "bkb-009",
@@ -108,9 +108,9 @@
         "Two free throws",
         "Two fouls",
         "Two points",
-        "Dribbling with two hands or stopping and starting again"
+        "Dribbling with two hands or restarting a dribble"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "bkb-011",
@@ -128,11 +128,11 @@
       "q": "What is a layup?",
       "choices": [
         "A block",
-        "A close shot off the backboard",
-        "A long three",
+        "A close shot made near the basket",
+        "A long three-pointer",
         "A free throw"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "bkb-013",
@@ -154,7 +154,7 @@
         "A foul",
         "Deflecting a shot before it reaches the hoop"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "bkb-015",
@@ -176,7 +176,7 @@
         "A block",
         "A rebound"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "bkb-017",
@@ -193,12 +193,12 @@
       "id": "bkb-018",
       "q": "What is a triple-double?",
       "choices": [
-        "Three three-pointers",
-        "Three fouls",
-        "Three timeouts",
+        "Making three three-pointers",
+        "Getting three fouls",
+        "Calling three timeouts",
         "Double digits in three statistical categories"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "bkb-019",
@@ -220,7 +220,7 @@
         "The Lakers",
         "The Celtics"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "bkb-021",
@@ -229,7 +229,7 @@
         "The Slam Dunk Contest",
         "The Three-Point Contest",
         "The Skills Challenge",
-        "The Rising Stars"
+        "The Rising Stars Game"
       ],
       "correct": 0
     },
@@ -242,7 +242,7 @@
         "About 10",
         "About 15"
       ],
-      "correct": 1
+      "correct": 3
     },
     {
       "id": "bkb-023",
@@ -259,12 +259,12 @@
       "id": "bkb-024",
       "q": "What happens if the game is tied at the end of regulation?",
       "choices": [
-        "Both teams win",
-        "Overtime",
+        "Both teams get a win",
+        "Overtime is played",
         "The game is cancelled",
-        "A coin flip"
+        "A coin flip decides the winner"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "bkb-025",
