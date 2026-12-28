@@ -216,6 +216,25 @@ export const CATEGORY_IDS = [
 /** Index-only pseudo category that samples across every real pack. */
 export const MIXED_ID = 'mixed';
 
+/** Prefix for per-section mixed picks: `mixed:tv-movies` samples that topic. */
+export const MIXED_TOPIC_PREFIX = 'mixed:';
+
+/** @param {string} topicId @returns {string} */
+export function mixedTopicId(topicId) {
+  return MIXED_TOPIC_PREFIX + String(topicId);
+}
+
+/** @param {string} id @returns {boolean} */
+export function isMixedTopicId(id) {
+  return typeof id === 'string' && id.startsWith(MIXED_TOPIC_PREFIX);
+}
+
+/** @param {string} id @returns {string|null} topic id or null */
+export function topicIdFromMixed(id) {
+  if (!isMixedTopicId(id)) return null;
+  return id.slice(MIXED_TOPIC_PREFIX.length) || null;
+}
+
 /**
  * Load the live category allowlist from static assets.
  * Falls back to the static `CATEGORY_IDS` export when assets are missing.
@@ -237,7 +256,26 @@ export async function loadCategoryIds(env) {
           .map((e) => (e && typeof e.id === 'string' ? e.id : null))
           .filter(Boolean);
         if (ids.length) {
-          return ids.includes(MIXED_ID) ? ids : [...ids, MIXED_ID];
+          const out = ids.includes(MIXED_ID) ? ids.slice() : [...ids, MIXED_ID];
+          // Per-section mixed picks (mixed:tv-movies, etc.) are always legal.
+          try {
+            const tres = await assets.fetch(
+              new Request('https://assets.trivia/data/taxonomy.json')
+            );
+            if (tres.ok) {
+              const tbody = await tres.json();
+              const topics = Array.isArray(tbody?.topics) ? tbody.topics : [];
+              for (const top of topics) {
+                const tid = top && typeof top.id === 'string' ? top.id : '';
+                if (!tid) continue;
+                const mid = MIXED_TOPIC_PREFIX + tid;
+                if (!out.includes(mid)) out.push(mid);
+              }
+            }
+          } catch {
+            /* taxonomy optional */
+          }
+          return out;
         }
       }
     }

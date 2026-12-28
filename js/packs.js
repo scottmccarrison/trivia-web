@@ -97,6 +97,7 @@ export const FALLBACK_CATEGORIES = [
 
 /** @type {{id: string, name: string, questionCount: number}[] | null} */
 let cache = null;
+let topicsCache = null;
 
 /**
  * Path prefix when served under a subpath (e.g. /trivia).
@@ -151,9 +152,10 @@ export async function loadTopics() {
     if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
     const body = await resp.json();
     const topics = Array.isArray(body?.topics) ? body.topics : [];
-    return topics
+    topicsCache = topics
       .filter((t) => t && typeof t.id === 'string' && Array.isArray(t.packs))
       .map((t) => ({ id: t.id, name: t.name || t.id, packs: t.packs }));
+    return topicsCache;
   } catch {
     return [];
   }
@@ -167,5 +169,13 @@ export async function loadTopics() {
 export function categoryName(id, list) {
   const src = list || cache || FALLBACK_CATEGORIES;
   const hit = src.find((c) => c.id === id);
-  return hit ? hit.name : id;
+  if (hit) return hit.name;
+  if (typeof id === 'string' && id.startsWith('mixed:')) {
+    const topicId = id.slice('mixed:'.length);
+    const topics = topicsCache || [];
+    const th = topics.find((x) => x && x.id === topicId);
+    return th ? `Mixed ${th.name}` : 'Mixed';
+  }
+  if (id === 'mixed') return 'Mixed';
+  return id;
 }
