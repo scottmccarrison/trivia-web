@@ -1,0 +1,446 @@
+{
+  "id": "epic-the-musical",
+  "name": "EPIC: The Musical",
+  "questions": [
+    {
+      "id": "epc-001",
+      "q": "Who created the musical EPIC?",
+      "choices": [
+        "Jorge Rivera-Herrans",
+        "Lin-Manuel Miranda",
+        "Toby Marlow",
+        "Rick Riordan"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "epc-002",
+      "q": "EPIC: The Musical is based on which ancient epic poem?",
+      "choices": [
+        "The Iliad",
+        "The Odyssey",
+        "The Aeneid",
+        "Beowulf"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "epc-003",
+      "q": "What is the name of the hero trying to get home to his family?",
+      "choices": [
+        "Achilles",
+        "Hector",
+        "Odysseus",
+        "Perseus"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "epc-004",
+      "q": "Who is Odysseus's wife, waiting for him in Ithaca?",
+      "choices": [
+        "Athena",
+        "Helen",
+        "Andromache",
+        "Penelope"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "epc-005",
+      "q": "Who is Odysseus's young son?",
+      "choices": [
+        "Telemachus",
+        "Orestes",
+        "Astyanax",
+        "Icarus"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "epc-006",
+      "q": "What is the name of Odysseus's kingdom and home?",
+      "choices": [
+        "Troy",
+        "Ithaca",
+        "Sparta",
+        "Mycenae"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "epc-007",
+      "q": "How many men sail from Troy with Odysseus?",
+      "choices": [
+        "100",
+        "12",
+        "600",
+        "1,000"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "epc-008",
+      "q": "Which goddess of wisdom guides Odysseus throughout the story?",
+      "choices": [
+        "Hera",
+        "Artemis",
+        "Aphrodite",
+        "Athena"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "epc-009",
+      "q": "Which crew member is Odysseus's best friend and champions the idea of open arms?",
+      "choices": [
+        "Polites",
+        "Eurylochus",
+        "Antinous",
+        "Eurymachus"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "epc-010",
+      "q": "Which sea god believes ruthlessness is mercy upon ourselves?",
+      "choices": [
+        "Zeus",
+        "Poseidon",
+        "Apollo",
+        "Hephaestus"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "epc-011",
+      "q": "What is Poseidon's realm?",
+      "choices": [
+        "The sky",
+        "The underworld",
+        "The sea",
+        "War"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "epc-012",
+      "q": "What is Zeus's classic symbol / weapon?",
+      "choices": [
+        "A trident",
+        "A bow",
+        "A hammer",
+        "Lightning"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "epc-013",
+      "q": "Who gives Odysseus a bag containing the trapped winds?",
+      "choices": [
+        "Aeolus",
+        "Hermes",
+        "Poseidon",
+        "Tiresias"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "epc-014",
+      "q": "Which crew member opens the bag of winds and ruins the trip home?",
+      "choices": [
+        "Polites",
+        "Eurylochus",
+        "Elpenor",
+        "Antinous"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "epc-015",
+      "q": "What one-eyed creature traps Odysseus and his men in a cave?",
+      "choices": [
+        "A minotaur",
+        "A hydra",
+        "A cyclops",
+        "A griffin"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "epc-016",
+      "q": "What fake name does Odysseus give the cyclops?",
+      "choices": [
+        "Nobody",
+        "Somebody",
+        "A Ghost",
+        "Captain"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "epc-017",
+      "q": "Who is the cyclops's father, who later punishes the crew?",
+      "choices": [
+        "Poseidon",
+        "Zeus",
+        "Ares",
+        "Hades"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "epc-018",
+      "q": "Which sorceress turns some of the crew into pigs?",
+      "choices": [
+        "Calypso",
+        "Circe",
+        "Medusa",
+        "Cassandra"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "epc-019",
+      "q": "What island is Circe's home?",
+      "choices": [
+        "Ogygia",
+        "Ithaca",
+        "Aeaea",
+        "Crete"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "epc-020",
+      "q": "Which blind prophet speaks to Odysseus in the Underworld?",
+      "choices": [
+        "Orpheus",
+        "Odin",
+        "Nestor",
+        "Tiresias"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "epc-021",
+      "q": "In which saga does Odysseus sing the song Monster?",
+      "choices": [
+        "The Underworld Saga",
+        "The Troy Saga",
+        "The Ithaca Saga",
+        "The Cyclops Saga"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "epc-022",
+      "q": "What does Odysseus visit in the song The Underworld?",
+      "choices": [
+        "A new island",
+        "The land of the dead",
+        "Mount Olympus",
+        "Troy again"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "epc-023",
+      "q": "What kind of creature is Scylla?",
+      "choices": [
+        "A multi-headed sea monster",
+        "A one-eyed giant",
+        "A winged horse",
+        "A fire-breathing dragon"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "epc-024",
+      "q": "What is the giant whirlpool monster that hunts ships?",
+      "choices": [
+        "Scylla",
+        "Siren",
+        "Kraken",
+        "Charybdis"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "epc-025",
+      "q": "How many of Scylla's heads / how many men does Scylla claim?",
+      "choices": [
+        "Six",
+        "Three",
+        "Twelve",
+        "One"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "epc-026",
+      "q": "Which singing creatures try to lure sailors with their voices?",
+      "choices": [
+        "Harpies",
+        "Sirens",
+        "Nymphs",
+        "Furies"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "epc-027",
+      "q": "Who has been holding off the suitors in Ithaca while Odysseus is gone?",
+      "choices": [
+        "Antinous",
+        "Athena",
+        "Telemachus",
+        "Polites"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "epc-028",
+      "q": "Who leads the suitors trying to marry Penelope?",
+      "choices": [
+        "Telemachus",
+        "Eurymachus alone",
+        "Athena",
+        "Antinous"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "epc-029",
+      "q": "What contest does Penelope set for the suitors with a famous bow?",
+      "choices": [
+        "Stringing Odysseus's bow",
+        "A chariot race",
+        "A riddle contest",
+        "A foot race"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "epc-030",
+      "q": "What does Penelope weave by day and unravel by night?",
+      "choices": [
+        "A sail",
+        "A shroud",
+        "A flag",
+        "A tapestry of Troy"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "epc-031",
+      "q": "Which early song features Odysseus thinking about his infant son and the cost of war?",
+      "choices": [
+        "Thunder Bringer",
+        "Ruthlessness",
+        "Just a Man",
+        "Open Arms"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "epc-032",
+      "q": "What is the song called where Polites sings about meeting the world with open arms?",
+      "choices": [
+        "My Goodbye",
+        "Survive",
+        "Keep Your Friends Close",
+        "Open Arms"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "epc-033",
+      "q": "Which song is Athena's goodbye to Odysseus?",
+      "choices": [
+        "My Goodbye",
+        "Legendary",
+        "God Games",
+        "Little Wolf"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "epc-034",
+      "q": "Which epic number has Zeus judging the crew as the Thunder Bringer?",
+      "choices": [
+        "Ruthlessness",
+        "Thunder Bringer",
+        "Monster",
+        "Six Hundred Strike"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "epc-035",
+      "q": "In the Vengeance Saga, what does Odysseus unleash on Poseidon?",
+      "choices": [
+        "Open Arms",
+        "The Horse",
+        "Six Hundred Strike",
+        "God Games"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "epc-036",
+      "q": "Which song has Telemachus finding his courage as a young warrior?",
+      "choices": [
+        "Monster",
+        "Puppeteer",
+        "Storm",
+        "Little Wolf"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "epc-037",
+      "q": "What song has Athena pleading Odysseus's case before the other gods?",
+      "choices": [
+        "God Games",
+        "Love in Paradise",
+        "Legendary",
+        "My Goodbye"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "epc-038",
+      "q": "Which song has Penelope asking if he would fall in love with her again?",
+      "choices": [
+        "Ithaca",
+        "Would You Fall in Love with Me Again",
+        "The Challenge",
+        "Not Sorry for Loving You"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "epc-039",
+      "q": "What is the final saga that brings the story home to the palace?",
+      "choices": [
+        "The Troy Saga",
+        "The Ocean Saga",
+        "The Ithaca Saga",
+        "The Circe Saga"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "epc-040",
+      "q": "Which god is famous for playing tricks and delivering messages?",
+      "choices": [
+        "Ares",
+        "Hephaestus",
+        "Apollo",
+        "Hermes"
+      ],
+      "correct": 3
+    }
+  ]
+}
