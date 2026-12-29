@@ -1,0 +1,281 @@
+{
+  "id": "narnia-lion-witch-wardrobe",
+  "name": "The Lion, the Witch and the Wardrobe",
+  "questions": [
+    {
+      "id": "nln-001",
+      "q": "Who are the four siblings who find Narnia?",
+      "choices": [
+        "Peter, Susan, Edmund, and Lucy Pevensie",
+        "The Ingalls",
+        "The Weasleys",
+        "The Duncans"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nln-002",
+      "q": "What is the name of the youngest sibling who finds Narnia first?",
+      "choices": [
+        "Susan",
+        "Lucy",
+        "Edmund",
+        "Peter"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nln-003",
+      "q": "What is the name of the land they enter?",
+      "choices": [
+        "Middle-earth",
+        "Neverland",
+        "Narnia",
+        "Hogwarts"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nln-004",
+      "q": "What is the piece of furniture they enter through?",
+      "choices": [
+        "A bookshelf",
+        "A mirror",
+        "A door",
+        "A wardrobe"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nln-005",
+      "q": "Who is the great lion?",
+      "choices": [
+        "Aslan",
+        "The White Witch",
+        "Mr. Tumnus",
+        "Father Christmas"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nln-006",
+      "q": "Who is the villain with the power of winter?",
+      "choices": [
+        "Aslan",
+        "The White Witch",
+        "Mr. Tumnus",
+        "Father Christmas"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nln-007",
+      "q": "Who is the faun who befriends Lucy?",
+      "choices": [
+        "Aslan",
+        "The White Witch",
+        "Mr. Tumnus",
+        "Father Christmas"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nln-008",
+      "q": "What is the season in Narnia under the White Witch?",
+      "choices": [
+        "Always summer",
+        "Always spring",
+        "Always fall",
+        "Always winter, never Christmas"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nln-009",
+      "q": "What is the name of the author?",
+      "choices": [
+        "C.S. Lewis",
+        "J.R.R. Tolkien",
+        "Madeleine L'Engle",
+        "E. Nesbit"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nln-010",
+      "q": "What is the name of the traitorous sibling?",
+      "choices": [
+        "Peter",
+        "Edmund",
+        "Susan",
+        "Lucy"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nln-011",
+      "q": "What does the White Witch give Edmund?",
+      "choices": [
+        "A golden ring",
+        "A magic cloak",
+        "Turkish Delight",
+        "A sword"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nln-012",
+      "q": "What is the name of the beavers?",
+      "choices": [
+        "Mr. and Mrs. Tumnus",
+        "Mr. and Mrs. Fox",
+        "Mr. and Mrs. Wolf",
+        "Mr. and Mrs. Beaver"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nln-013",
+      "q": "What is the name of the stone table?",
+      "choices": [
+        "The Stone Table",
+        "The Stone Circle",
+        "The Stone Bridge",
+        "The Stone Door"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nln-014",
+      "q": "What does Aslan do at the Stone Table?",
+      "choices": [
+        "He cooks dinner",
+        "He sacrifices himself for Edmund",
+        "He flies a plane",
+        "He opens a bank"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nln-015",
+      "q": "What happens after the sacrifice?",
+      "choices": [
+        "He stays gone",
+        "He moves away",
+        "Aslan comes back to life",
+        "He becomes a chef"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nln-016",
+      "q": "What is the name of the battle at the end?",
+      "choices": [
+        "A cooking contest",
+        "A dance-off",
+        "A sports game",
+        "The Battle of Narnia"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nln-017",
+      "q": "What is the name of the children's crowns?",
+      "choices": [
+        "They become kings and queens",
+        "They become chefs",
+        "They become pilots",
+        "They become bankers"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nln-018",
+      "q": "What is the name of the treasure Lucy finds?",
+      "choices": [
+        "A gold coin",
+        "A cordial that heals",
+        "A silver bell",
+        "A bronze key"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nln-019",
+      "q": "What is the name of the school they are sent away from?",
+      "choices": [
+        "A castle",
+        "A spaceship",
+        "A countryside house during the war",
+        "A farm"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nln-020",
+      "q": "What is the name of the Professor's house?",
+      "choices": [
+        "The school",
+        "The mall",
+        "The bank",
+        "The Professor's house with the wardrobe"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nln-021",
+      "q": "What is the name of the faun's umbrella?",
+      "choices": [
+        "Mr. Tumnus carries an umbrella",
+        "A sword",
+        "A staff",
+        "A lantern"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nln-022",
+      "q": "What is the name of the book's theme?",
+      "choices": [
+        "Only money",
+        "Courage and forgiveness",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "nln-023",
+      "q": "What is the name of the series?",
+      "choices": [
+        "The Lord of the Rings",
+        "Harry Potter",
+        "The Chronicles of Narnia",
+        "Percy Jackson"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "nln-024",
+      "q": "What is the name of the White Witch's crown?",
+      "choices": [
+        "A chef hat",
+        "A pilot cap",
+        "A banker hat",
+        "The White Witch's crown"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "nln-025",
+      "q": "What is the name of the ending?",
+      "choices": [
+        "Narnia is free and the children rule",
+        "A cooking contest",
+        "A dance-off",
+        "A sports game"
+      ],
+      "correct": 0
+    }
+  ]
+}
