@@ -512,7 +512,7 @@
   {
     "id": "harry-potter",
     "name": "Harry Potter",
-    "questionCount": 30,
+    "questionCount": 50,
     "topic": "entertainment",
     "difficulty": "medium",
     "audience": "family"
@@ -1522,7 +1522,7 @@
   {
     "id": "hp-sorcerers-stone",
     "name": "Harry Potter and the Sorcerer's Stone",
-    "questionCount": 25,
+    "questionCount": 50,
     "topic": "book-worlds",
     "difficulty": "medium",
     "audience": "family"
@@ -1530,7 +1530,7 @@
   {
     "id": "hp-chamber-of-secrets",
     "name": "Harry Potter and the Chamber of Secrets",
-    "questionCount": 25,
+    "questionCount": 50,
     "topic": "book-worlds",
     "difficulty": "medium",
     "audience": "family"
@@ -1538,7 +1538,7 @@
   {
     "id": "hp-prisoner-of-azkaban",
     "name": "Harry Potter and the Prisoner of Azkaban",
-    "questionCount": 25,
+    "questionCount": 50,
     "topic": "book-worlds",
     "difficulty": "medium",
     "audience": "family"
@@ -1546,7 +1546,7 @@
   {
     "id": "percy-lightning-thief",
     "name": "Percy Jackson: The Lightning Thief",
-    "questionCount": 25,
+    "questionCount": 50,
     "topic": "book-worlds",
     "difficulty": "medium",
     "audience": "family"
@@ -1756,10 +1756,18 @@
   {
     "id": "phineas-and-ferb",
     "name": "Phineas and Ferb",
-    "questionCount": 25,
+    "questionCount": 50,
     "topic": "tv-movies",
     "difficulty": "medium",
     "audience": "kids"
+  },
+  {
+    "id": "the-amazing-world-of-gumball",
+    "name": "The Amazing World of Gumball",
+    "questionCount": 50,
+    "topic": "tv-movies",
+    "difficulty": "easy",
+    "audience": "family"
   },
   {
     "id": "scooby-doo",
@@ -2040,7 +2048,7 @@
   {
     "id": "epic-the-musical",
     "name": "EPIC: The Musical",
-    "questionCount": 40,
+    "questionCount": 50,
     "topic": "music",
     "difficulty": "medium",
     "audience": "family"

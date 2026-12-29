@@ -1,0 +1,556 @@
+{
+  "id": "the-amazing-world-of-gumball",
+  "name": "The Amazing World of Gumball",
+  "questions": [
+    {
+      "id": "tawg-001",
+      "q": "Who is the main character of the show?",
+      "choices": [
+        "Gumball Watterson",
+        "Darwin Watterson",
+        "Anais Watterson",
+        "Richard Watterson"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tawg-002",
+      "q": "What kind of animal is Gumball?",
+      "choices": [
+        "A goldfish",
+        "A blue cat",
+        "A rabbit",
+        "A dog"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tawg-003",
+      "q": "Who is Gumball's best friend and brother?",
+      "choices": [
+        "Anais",
+        "Richard",
+        "Darwin",
+        "Nicole"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tawg-004",
+      "q": "What kind of animal is Darwin?",
+      "choices": [
+        "A cat",
+        "A rabbit",
+        "A dog",
+        "A goldfish with legs"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tawg-005",
+      "q": "Who is Gumball's little sister genius?",
+      "choices": [
+        "Anais",
+        "Darwin",
+        "Nicole",
+        "Richard"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tawg-006",
+      "q": "What kind of animal is Anais?",
+      "choices": [
+        "A cat",
+        "A rabbit",
+        "A goldfish",
+        "A dog"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tawg-007",
+      "q": "Who is Gumball's mom?",
+      "choices": [
+        "Richard Watterson",
+        "Anais",
+        "Nicole Watterson",
+        "Darwin"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tawg-008",
+      "q": "Who is Gumball's dad?",
+      "choices": [
+        "Nicole Watterson",
+        "Gumball",
+        "Darwin",
+        "Richard Watterson"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tawg-009",
+      "q": "What kind of animal is Nicole?",
+      "choices": [
+        "A blue cat",
+        "A rabbit",
+        "A goldfish",
+        "A dog"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tawg-010",
+      "q": "What kind of animal is Richard?",
+      "choices": [
+        "A cat",
+        "A rabbit",
+        "A goldfish",
+        "A dog"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tawg-011",
+      "q": "What is the name of their town?",
+      "choices": [
+        "Danville",
+        "Hiddenville",
+        "Elmore",
+        "Saffron Falls"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tawg-012",
+      "q": "What is the name of the school they attend?",
+      "choices": [
+        "P.S. 38",
+        "Beecher Prep",
+        "Medford High",
+        "Elmore Junior High"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tawg-013",
+      "q": "Who is Gumball's crush?",
+      "choices": [
+        "Penny Fitzgerald",
+        "Carrie Krueger",
+        "Masami",
+        "Teri"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tawg-014",
+      "q": "What is Penny?",
+      "choices": [
+        "A cat",
+        "A peanut-shaped girl",
+        "A rabbit",
+        "A goldfish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tawg-015",
+      "q": "Who is the ghost friend?",
+      "choices": [
+        "Penny",
+        "Masami",
+        "Carrie Krueger",
+        "Teri"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tawg-016",
+      "q": "Who is the cloud girl?",
+      "choices": [
+        "Carrie",
+        "Penny",
+        "Teri",
+        "Masami"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tawg-017",
+      "q": "Who is the paper bear?",
+      "choices": [
+        "Teri",
+        "Carrie",
+        "Penny",
+        "Masami"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tawg-018",
+      "q": "What is the name of the banana who goes to school?",
+      "choices": [
+        "Tobias",
+        "Banana Joe",
+        "Bobert",
+        "Alan"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tawg-019",
+      "q": "What is the name of the bully?",
+      "choices": [
+        "Jamie",
+        "Hot Dog Guy",
+        "Tina Rex",
+        "Banana Joe"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tawg-020",
+      "q": "What is the name of the dinosaur bully?",
+      "choices": [
+        "Carrie",
+        "Penny",
+        "Masami",
+        "Tina Rex"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tawg-021",
+      "q": "What is the name of the show's network?",
+      "choices": [
+        "Cartoon Network",
+        "Disney Channel",
+        "Nickelodeon",
+        "PBS"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tawg-022",
+      "q": "What is the name of the show's creator?",
+      "choices": [
+        "Dan Povenmire",
+        "Ben Bocquelet",
+        "Seth MacFarlane",
+        "Butch Hartman"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tawg-023",
+      "q": "What is the name of the show's style?",
+      "choices": [
+        "Silent film",
+        "War drama",
+        "Mixed animation comedy",
+        "Nature doc"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tawg-024",
+      "q": "What is the name of the house?",
+      "choices": [
+        "A castle",
+        "A spaceship",
+        "A farm",
+        "The Watterson house"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tawg-025",
+      "q": "What is the name of the show's tone?",
+      "choices": [
+        "Surreal kid comedy",
+        "Horror",
+        "War",
+        "Silent film"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tawg-026",
+      "q": "Who is the balloon boy?",
+      "choices": [
+        "Banana Joe",
+        "Alan",
+        "Tobias",
+        "Bobert"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tawg-027",
+      "q": "Who is the rainbow factory kid?",
+      "choices": [
+        "Alan",
+        "Banana Joe",
+        "Tobias",
+        "Bobert"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tawg-028",
+      "q": "Who is the robot kid?",
+      "choices": [
+        "Alan",
+        "Tobias",
+        "Banana Joe",
+        "Bobert"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tawg-029",
+      "q": "Who is the hot dog guy?",
+      "choices": [
+        "Hot Dog Guy",
+        "Banana Joe",
+        "Alan",
+        "Tobias"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tawg-030",
+      "q": "Who is the mom's job energy?",
+      "choices": [
+        "She is silent",
+        "She works hard and is strong",
+        "She is angry",
+        "She is sleepy"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tawg-031",
+      "q": "Who is the dad's job energy?",
+      "choices": [
+        "He is strict",
+        "He is silent",
+        "He is lazy and fun",
+        "He is mean"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tawg-032",
+      "q": "What is the name of the principal?",
+      "choices": [
+        "Principal Skinner",
+        "Principal Nichols",
+        "Principal Krupp",
+        "Principal Brown"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tawg-033",
+      "q": "What is the name of the librarian?",
+      "choices": [
+        "Miss Simian",
+        "Miss Franny",
+        "Mrs. Godfrey",
+        "Mrs. Dabney"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tawg-034",
+      "q": "What is the name of the grumpy teacher?",
+      "choices": [
+        "Mrs. Godfrey",
+        "Miss Simian",
+        "Miss Franny",
+        "Principal Brown"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tawg-035",
+      "q": "What is the name of the show's heart?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Family chaos and love",
+        "Only sports"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tawg-036",
+      "q": "What is the name of the show's message?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Only sports",
+        "Be weird and be kind"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tawg-037",
+      "q": "What is the name of the neighborhood?",
+      "choices": [
+        "Elmore",
+        "Danville",
+        "Hiddenville",
+        "Saffron Falls"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tawg-038",
+      "q": "What is the name of the show's format?",
+      "choices": [
+        "2-hour movies",
+        "Short funny episodes",
+        "30-minute dramas",
+        "Silent films"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tawg-039",
+      "q": "What is the name of the Watterson car?",
+      "choices": [
+        "A spaceship",
+        "A boat",
+        "The family car",
+        "A train"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tawg-040",
+      "q": "What is the name of the school bus?",
+      "choices": [
+        "A spaceship",
+        "A boat",
+        "A train",
+        "The school bus"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tawg-041",
+      "q": "What is the name of the show's genre?",
+      "choices": [
+        "Animated sitcom",
+        "Horror",
+        "War",
+        "Silent film"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tawg-042",
+      "q": "What is the name of the title?",
+      "choices": [
+        "Phineas and Ferb",
+        "The Amazing World of Gumball",
+        "Adventure Time",
+        "Regular Show"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tawg-043",
+      "q": "What is the name of the show's humor?",
+      "choices": [
+        "Horror",
+        "War",
+        "Surreal and silly",
+        "Silent film"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tawg-044",
+      "q": "What is the name of the sibling dynamic?",
+      "choices": [
+        "Silent",
+        "Angry",
+        "Sleepy",
+        "Siblings who drive each other crazy"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tawg-045",
+      "q": "What is the name of the mom's temper?",
+      "choices": [
+        "Strong and fierce",
+        "Silent",
+        "Sleepy",
+        "Absent"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tawg-046",
+      "q": "What is the name of the dad's appetite?",
+      "choices": [
+        "He hates food",
+        "He loves food",
+        "He is silent",
+        "He is mean"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tawg-047",
+      "q": "What is the name of Darwin's origin?",
+      "choices": [
+        "He was always a dog",
+        "He was a chef",
+        "He grew legs and became family",
+        "He was a pilot"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tawg-048",
+      "q": "What is the name of Anais' school energy?",
+      "choices": [
+        "She is the funny one",
+        "She is the loud one",
+        "She is the silent one",
+        "She is the smart one"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tawg-049",
+      "q": "What is the name of Gumball's schemes?",
+      "choices": [
+        "Big silly plans",
+        "Only cooking",
+        "Only flying",
+        "Only banking"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tawg-050",
+      "q": "What is the name of the show's ending energy?",
+      "choices": [
+        "A cooking contest",
+        "More Watterson chaos",
+        "A dance-off",
+        "A sports game"
+      ],
+      "correct": 1
+    }
+  ]
+}

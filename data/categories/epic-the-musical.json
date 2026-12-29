@@ -441,6 +441,116 @@
         "Hermes"
       ],
       "correct": 3
+    },
+    {
+      "id": "epc-041",
+      "q": "What is the name of the cyclops's island?",
+      "choices": [
+        "The cyclops island",
+        "Ithaca",
+        "Troy",
+        "Olympus"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "epc-042",
+      "q": "Who is the prophet's name in the Underworld?",
+      "choices": [
+        "Orpheus",
+        "Tiresias",
+        "Nestor",
+        "Odin"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "epc-043",
+      "q": "What is the name of the sirens' island?",
+      "choices": [
+        "Ithaca",
+        "Troy",
+        "The sirens' waters",
+        "Olympus"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "epc-044",
+      "q": "What does the crew do on the island of the sun?",
+      "choices": [
+        "They cook fish",
+        "They fly away",
+        "They open a bank",
+        "They eat the sacred cattle"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "epc-045",
+      "q": "What is the name of the sun god?",
+      "choices": [
+        "Helios",
+        "Zeus",
+        "Poseidon",
+        "Apollo"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "epc-046",
+      "q": "What happens when the cattle are eaten?",
+      "choices": [
+        "They get richer",
+        "Zeus punishes the crew",
+        "They get famous",
+        "They get a trophy"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "epc-047",
+      "q": "What is the name of Odysseus's home town?",
+      "choices": [
+        "Troy",
+        "Olympus",
+        "Ithaca",
+        "Sparta"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "epc-048",
+      "q": "What is the name of Penelope's challenge?",
+      "choices": [
+        "A cooking contest",
+        "A dance-off",
+        "A sports game",
+        "The bow challenge"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "epc-049",
+      "q": "What is the name of the suitors' leader?",
+      "choices": [
+        "Antinous",
+        "Telemachus",
+        "Athena",
+        "Polites"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "epc-050",
+      "q": "What is the name of the musical's main love story?",
+      "choices": [
+        "A chef and a pilot",
+        "Odysseus and Penelope",
+        "A banker and a baker",
+        "A farmer and a fisher"
+      ],
+      "correct": 1
     }
   ]
 }

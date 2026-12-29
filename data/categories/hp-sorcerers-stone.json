@@ -276,6 +276,281 @@
         "Fly a plane"
       ],
       "correct": 0
+    },
+    {
+      "id": "hp1-026",
+      "q": "Who gives Harry his first cake on his birthday?",
+      "choices": [
+        "Dumbledore",
+        "Hagrid",
+        "Snape",
+        "McGonagall"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp1-027",
+      "q": "What is the name of the platform to Hogwarts?",
+      "choices": [
+        "Platform Ten",
+        "Platform One",
+        "Platform Nine and Three-Quarters",
+        "Platform Twelve"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp1-028",
+      "q": "What train goes to Hogwarts?",
+      "choices": [
+        "The Night Bus",
+        "The Express Owl",
+        "The School Bus",
+        "The Hogwarts Express"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp1-029",
+      "q": "What is the name of the village near Hogwarts?",
+      "choices": [
+        "Hogsmeade",
+        "Diagon Alley",
+        "Godric's Hollow",
+        "Little Whinging"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp1-030",
+      "q": "What is the name of the mirror that shows desires?",
+      "choices": [
+        "The Elder Wand",
+        "The Mirror of Erised",
+        "The Cloak",
+        "The Stone"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp1-031",
+      "q": "What does Harry's cloak do?",
+      "choices": [
+        "Makes him fly",
+        "Makes him strong",
+        "Makes him invisible",
+        "Makes him fast"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp1-032",
+      "q": "What is the name of the potions classroom?",
+      "choices": [
+        "A kitchen",
+        "A cockpit",
+        "A bank",
+        "Snape's dungeon classroom"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp1-033",
+      "q": "What is the name of the first-years' feast?",
+      "choices": [
+        "The Sorting Feast",
+        "A cooking contest",
+        "A dance-off",
+        "A sports game"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp1-034",
+      "q": "What is the name of the house that is loyal and kind?",
+      "choices": [
+        "Gryffindor",
+        "Hufflepuff",
+        "Slytherin",
+        "Ravenclaw"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp1-035",
+      "q": "What is the name of the house that is brave?",
+      "choices": [
+        "Slytherin",
+        "Ravenclaw",
+        "Gryffindor",
+        "Hufflepuff"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp1-036",
+      "q": "What is the name of the house that is ambitious?",
+      "choices": [
+        "Gryffindor",
+        "Ravenclaw",
+        "Hufflepuff",
+        "Slytherin"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp1-037",
+      "q": "What is the name of the house that values wit?",
+      "choices": [
+        "Ravenclaw",
+        "Gryffindor",
+        "Slytherin",
+        "Hufflepuff"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp1-038",
+      "q": "What is the name of the ghost who is nearly headless?",
+      "choices": [
+        "Moaning Myrtle",
+        "Nearly Headless Nick",
+        "The Grey Lady",
+        "The Bloody Baron"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp1-039",
+      "q": "What is the name of the troll in the dungeon?",
+      "choices": [
+        "A giant",
+        "A dragon",
+        "The mountain troll",
+        "A spider"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp1-040",
+      "q": "What do the three friends do to the troll?",
+      "choices": [
+        "They cook it",
+        "They fly it",
+        "They bank it",
+        "They defeat it"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp1-041",
+      "q": "What is the name of the dog who is Hagrid's?",
+      "choices": [
+        "Fang",
+        "Fluffy",
+        "Hedwig",
+        "Scabbers"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp1-042",
+      "q": "What is the name of the potion that changes appearance?",
+      "choices": [
+        "Felix Felicis",
+        "Polyjuice Potion",
+        "Draught of Peace",
+        "Veritaserum"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp1-043",
+      "q": "What is the name of the dragon Hagrid hatches?",
+      "choices": [
+        "Norberta",
+        "Fluffy",
+        "Norbert",
+        "Buckbeak"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp1-044",
+      "q": "What is the name of the invisibility cloak's origin?",
+      "choices": [
+        "It was Snape's",
+        "It was Dumbledore's",
+        "It was Hagrid's",
+        "It was Harry's father's"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp1-045",
+      "q": "What is the name of the first book's message?",
+      "choices": [
+        "Love and friendship win",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp1-046",
+      "q": "What is the name of the Quidditch ball Harry catches?",
+      "choices": [
+        "The Quaffle",
+        "The Golden Snitch",
+        "The Bludger",
+        "The Gobstone"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp1-047",
+      "q": "What is the name of the team Harry plays for?",
+      "choices": [
+        "Slytherin",
+        "Ravenclaw",
+        "Gryffindor",
+        "Hufflepuff"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp1-048",
+      "q": "What is the name of the flying lesson teacher?",
+      "choices": [
+        "Snape",
+        "McGonagall",
+        "Flitwick",
+        "Madam Hooch"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp1-049",
+      "q": "What is the name of the broom Harry learns on?",
+      "choices": [
+        "A school broom",
+        "Nimbus 2000",
+        "Firebolt",
+        "Cleansweep"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp1-050",
+      "q": "What is the name of the ending?",
+      "choices": [
+        "A cooking contest",
+        "Gryffindor wins the house cup",
+        "A dance-off",
+        "A sports game"
+      ],
+      "correct": 1
     }
   ]
 }
