@@ -1,0 +1,281 @@
+{
+  "id": "hp-goblet-of-fire",
+  "name": "Harry Potter and the Goblet of Fire",
+  "questions": [
+    {
+      "id": "hp4-001",
+      "q": "What dangerous tournament is held at Hogwarts?",
+      "choices": [
+        "The Triwizard Tournament",
+        "The House Cup",
+        "The Quidditch Cup",
+        "The Wizard Cup"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp4-002",
+      "q": "What is the magical object that chooses champions?",
+      "choices": [
+        "The Elder Wand",
+        "The Goblet of Fire",
+        "The Sorting Hat",
+        "The Resurrection Stone"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp4-003",
+      "q": "Who is the fourth champion from a foreign school?",
+      "choices": [
+        "Viktor Krum",
+        "Fleur Delacour",
+        "Cedric Diggory",
+        "Draco Malfoy"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp4-004",
+      "q": "Which school does Viktor Krum attend?",
+      "choices": [
+        "Beauxbatons",
+        "Hogwarts",
+        "Ilvermorny",
+        "Durmstrang"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp4-005",
+      "q": "Which school does Fleur Delacour attend?",
+      "choices": [
+        "Beauxbatons",
+        "Durmstrang",
+        "Hogwarts",
+        "Ilvermorny"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp4-006",
+      "q": "Who is the defense teacher who is actually a villain in disguise?",
+      "choices": [
+        "Snape",
+        "Mad-Eye Moody / Barty Crouch Jr.",
+        "Lupin",
+        "Lockhart"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp4-007",
+      "q": "What is the name of the first task?",
+      "choices": [
+        "A cooking contest",
+        "A dance-off",
+        "The dragon task",
+        "A sports game"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp4-008",
+      "q": "What does each champion face in the first task?",
+      "choices": [
+        "A basilisk",
+        "A werewolf",
+        "A dementor",
+        "A dragon"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp4-009",
+      "q": "What is the second task under the lake?",
+      "choices": [
+        "Save someone you care about",
+        "Cook dinner",
+        "Fly a plane",
+        "Open a bank"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp4-010",
+      "q": "What is the third task in the maze?",
+      "choices": [
+        "The House Cup",
+        "The Triwizard Cup",
+        "The Quidditch Cup",
+        "The Wizard Cup"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp4-011",
+      "q": "What signal does Voldemort's followers cast into the sky?",
+      "choices": [
+        "The Red Mark",
+        "The Green Mark",
+        "The Dark Mark",
+        "The Blue Mark"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp4-012",
+      "q": "What happens at the end of the third task?",
+      "choices": [
+        "A cooking contest",
+        "A dance-off",
+        "A sports game",
+        "Voldemort returns"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp4-013",
+      "q": "What is the name of Voldemort's follower who helps him return?",
+      "choices": [
+        "Peter Pettigrew",
+        "Severus Snape",
+        "Rubeus Hagrid",
+        "Albus Dumbledore"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp4-014",
+      "q": "What is the name of the father in the forest?",
+      "choices": [
+        "A kitchen",
+        "The Riddle house",
+        "A cockpit",
+        "A bank"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp4-015",
+      "q": "What sporting event opens the book before school starts?",
+      "choices": [
+        "The Cooking World Cup",
+        "The Dance World Cup",
+        "The Quidditch World Cup",
+        "The Bank World Cup"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp4-016",
+      "q": "What is the name of the house-elf who is freed and works at Hogwarts?",
+      "choices": [
+        "Kreacher",
+        "Winky",
+        "Griphook",
+        "Dobby"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp4-017",
+      "q": "What is the name of the Dumbledore's Army start?",
+      "choices": [
+        "They practice in secret",
+        "They cook together",
+        "They fly together",
+        "They bank together"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp4-018",
+      "q": "What is the name of the maze's creatures?",
+      "choices": [
+        "Chef obstacles",
+        "Magical obstacles",
+        "Pilot obstacles",
+        "Banker obstacles"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp4-019",
+      "q": "What is the name of the school champion from Hogwarts?",
+      "choices": [
+        "Viktor Krum",
+        "Fleur Delacour",
+        "Cedric Diggory",
+        "Harry Potter"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp4-020",
+      "q": "What is the name of the boy who is killed at the end?",
+      "choices": [
+        "Viktor Krum",
+        "Fleur Delacour",
+        "Draco Malfoy",
+        "Cedric Diggory"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp4-021",
+      "q": "What is the name of the cup that is a portkey?",
+      "choices": [
+        "The Triwizard Cup",
+        "The House Cup",
+        "The Quidditch Cup",
+        "The Wizard Cup"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp4-022",
+      "q": "What is the name of the graveyard scene?",
+      "choices": [
+        "A cooking contest",
+        "Voldemort's return",
+        "A dance-off",
+        "A sports game"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp4-023",
+      "q": "Where are school awards displayed?",
+      "choices": [
+        "A kitchen",
+        "A cockpit",
+        "The trophy room",
+        "A bank"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp4-024",
+      "q": "What is the name of the book's theme?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Only sports",
+        "Courage and loss"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp4-025",
+      "q": "What is the name of the ending?",
+      "choices": [
+        "Harry escapes with Cedric's body",
+        "A cooking contest",
+        "A dance-off",
+        "A sports game"
+      ],
+      "correct": 0
+    }
+  ]
+}

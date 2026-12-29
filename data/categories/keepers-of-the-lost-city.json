@@ -551,6 +551,281 @@
         "Conjurers"
       ],
       "correct": 1
+    },
+    {
+      "id": "kotlc-001",
+      "q": "Who is the elf girl who reads minds?",
+      "choices": [
+        "Biana Vacker",
+        "Fitz Vacker",
+        "Sophie Foster",
+        "Dex Dizznee"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kotlc-002",
+      "q": "What is the name of the elf city?",
+      "choices": [
+        "Atlantis",
+        "Camelot",
+        "Avalon",
+        "Lost Cities"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "kotlc-003",
+      "q": "What is Sophie's special ability?",
+      "choices": [
+        "Telepathy",
+        "Cooking",
+        "Flying",
+        "Banking"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kotlc-004",
+      "q": "Who is Sophie's best friend who is a tech genius?",
+      "choices": [
+        "Fitz Vacker",
+        "Dex Dizznee",
+        "Biana Vacker",
+        "Keefe Sencen"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kotlc-005",
+      "q": "Who is the boy who is Sophie's crush?",
+      "choices": [
+        "Dex Dizznee",
+        "Keefe Sencen",
+        "Fitz Vacker",
+        "Tam"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kotlc-006",
+      "q": "Who is the prankster elf with a temper?",
+      "choices": [
+        "Fitz Vacker",
+        "Dex Dizznee",
+        "Tam",
+        "Keefe Sencen"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "kotlc-007",
+      "q": "What is the name of the evil group?",
+      "choices": [
+        "The Neverseen",
+        "The cooking club",
+        "The flight club",
+        "The bank club"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kotlc-008",
+      "q": "What is the name of the elf school?",
+      "choices": [
+        "Hogwarts",
+        "Foxfire",
+        "Camp Half-Blood",
+        "Avonlea"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kotlc-009",
+      "q": "What is the name of the principal?",
+      "choices": [
+        "Principal Skinner",
+        "Principal Krupp",
+        "Dame Alina",
+        "Principal Brown"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kotlc-010",
+      "q": "What is the name of the talent Sophie trains?",
+      "choices": [
+        "Cooking",
+        "Flying",
+        "Banking",
+        "Telepathy and healing"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "kotlc-011",
+      "q": "What is the name of the elf species?",
+      "choices": [
+        "Elves",
+        "Fairies",
+        "Dwarves",
+        "Giants"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kotlc-012",
+      "q": "What kind of people are Sophie and her friends?",
+      "choices": [
+        "Elves",
+        "Fairies",
+        "Dwarves",
+        "Giants"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kotlc-013",
+      "q": "What is the name of Sophie's adoptive family?",
+      "choices": [
+        "The Vackers",
+        "The Dizznees",
+        "The Fosters",
+        "The Sencens"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kotlc-014",
+      "q": "Where do the young elves study?",
+      "choices": [
+        "Foxfire",
+        "Hogwarts",
+        "Camp Half-Blood",
+        "Avonlea"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kotlc-015",
+      "q": "What is the name of the ability to enhance others?",
+      "choices": [
+        "Enhancing",
+        "Cooking",
+        "Flying",
+        "Banking"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kotlc-016",
+      "q": "What is the name of the ability to disappear?",
+      "choices": [
+        "Cooking",
+        "Vanishing",
+        "Flying",
+        "Banking"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kotlc-017",
+      "q": "What is the name of the ability to control animals?",
+      "choices": [
+        "Cooking",
+        "Flying",
+        "Animal communication",
+        "Banking"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "kotlc-018",
+      "q": "What is the name of the ability to leap?",
+      "choices": [
+        "Cooking",
+        "Flying",
+        "Banking",
+        "Levitating"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "kotlc-019",
+      "q": "What is the name of the ability to sense emotions?",
+      "choices": [
+        "Empathy",
+        "Cooking",
+        "Flying",
+        "Banking"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kotlc-020",
+      "q": "What is the name of the ability to transform?",
+      "choices": [
+        "Cooking",
+        "Shapeshifting",
+        "Flying",
+        "Banking"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kotlc-021",
+      "q": "What do elves call pairing compatible abilities?",
+      "choices": [
+        "A talent match",
+        "A cooking match",
+        "A flight match",
+        "A bank match"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kotlc-022",
+      "q": "What is the name of the elf city's protectors?",
+      "choices": [
+        "Chefs",
+        "Pilots",
+        "Bankers",
+        "The Council"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "kotlc-023",
+      "q": "What is the name of the human boy who knows Sophie?",
+      "choices": [
+        "A human friend",
+        "A chef",
+        "A pilot",
+        "A banker"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kotlc-024",
+      "q": "What is the name of the book's theme?",
+      "choices": [
+        "Only money",
+        "Belonging and identity",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "kotlc-025",
+      "q": "What is the name of the series?",
+      "choices": [
+        "Harry Potter",
+        "Percy Jackson",
+        "Keeper of the Lost Cities",
+        "Narnia"
+      ],
+      "correct": 2
     }
   ]
 }

@@ -1,0 +1,281 @@
+{
+  "id": "hp-half-blood-prince",
+  "name": "Harry Potter and the Half-Blood Prince",
+  "questions": [
+    {
+      "id": "hp6-001",
+      "q": "Who is the new potions teacher?",
+      "choices": [
+        "Horace Slughorn",
+        "Severus Snape",
+        "Remus Lupin",
+        "Gilderoy Lockhart"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp6-002",
+      "q": "What is the nickname of the mysterious old potions book?",
+      "choices": [
+        "The Elder Wand",
+        "The Half-Blood Prince's book",
+        "The Cloak",
+        "The Stone"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp6-003",
+      "q": "Who is the Half-Blood Prince?",
+      "choices": [
+        "Albus Dumbledore",
+        "Horace Slughorn",
+        "Severus Snape",
+        "Draco Malfoy"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp6-004",
+      "q": "What object is Voldemort split his soul into?",
+      "choices": [
+        "The Elder Wand",
+        "The Cloak",
+        "The Stone",
+        "Horcruxes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp6-005",
+      "q": "Who teaches Dumbledore about Voldemort's past?",
+      "choices": [
+        "Memories in the Pensieve",
+        "A cooking show",
+        "A flight show",
+        "A bank show"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp6-006",
+      "q": "What is the name of the potion that gives luck?",
+      "choices": [
+        "Polyjuice Potion",
+        "Felix Felicis",
+        "Draught of Peace",
+        "Veritaserum"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp6-007",
+      "q": "What is the name of the memory storage bowl?",
+      "choices": [
+        "The Sorting Hat",
+        "The Elder Wand",
+        "The Pensieve",
+        "The Cloak"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp6-008",
+      "q": "Who is the student Draco is tasked to kill?",
+      "choices": [
+        "Severus Snape",
+        "Rubeus Hagrid",
+        "Harry Potter",
+        "Albus Dumbledore"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp6-009",
+      "q": "What is the name of the cave Dumbledore and Harry visit?",
+      "choices": [
+        "The sea cave",
+        "A kitchen",
+        "A cockpit",
+        "A bank"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp6-010",
+      "q": "What is the name of the potion in the basin?",
+      "choices": [
+        "A cooking pot",
+        "The Emerald Potion",
+        "A flying machine",
+        "A bank ledger"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp6-011",
+      "q": "Who kills Dumbledore at the tower?",
+      "choices": [
+        "Draco Malfoy",
+        "Rubeus Hagrid",
+        "Severus Snape",
+        "Minerva McGonagall"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp6-012",
+      "q": "What is the name of the tower?",
+      "choices": [
+        "The kitchen",
+        "The cockpit",
+        "The bank",
+        "The Astronomy Tower"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp6-013",
+      "q": "What do Snape and Narcissa swear together?",
+      "choices": [
+        "The Unbreakable Vow",
+        "A cooking vow",
+        "A flight vow",
+        "A bank vow"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp6-014",
+      "q": "Who makes the unbreakable vow?",
+      "choices": [
+        "Harry and Ron",
+        "Snape and Narcissa Malfoy",
+        "Hermione and Ginny",
+        "Hagrid and Fang"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp6-015",
+      "q": "What is the name of the Weasley brother who is attacked?",
+      "choices": [
+        "Fred Weasley",
+        "George Weasley",
+        "Ron Weasley",
+        "Percy Weasley"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp6-016",
+      "q": "What is the name of the love potion?",
+      "choices": [
+        "A cooking pot",
+        "A flying machine",
+        "A bank ledger",
+        "A love potion from Weasleys' Wizard Wheezes"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp6-017",
+      "q": "What is the name of the Horcrux in the cave?",
+      "choices": [
+        "Slytherin's locket",
+        "The Elder Wand",
+        "The Cloak",
+        "The Stone"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp6-018",
+      "q": "What is the name of the fake locket?",
+      "choices": [
+        "A cooking pot",
+        "A fake Horcrux",
+        "A flying machine",
+        "A bank ledger"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp6-019",
+      "q": "Who is R.A.B.?",
+      "choices": [
+        "Sirius Black",
+        "Albus Dumbledore",
+        "Regulus Black",
+        "Severus Snape"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp6-020",
+      "q": "What is the name of the book's theme?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Only sports",
+        "Love, memory, and sacrifice"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp6-021",
+      "q": "What is the name of the ending?",
+      "choices": [
+        "Dumbledore dies and Harry vows to find Horcruxes",
+        "A cooking contest",
+        "A dance-off",
+        "A sports game"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp6-022",
+      "q": "What is the name of the memory of young Tom Riddle?",
+      "choices": [
+        "Cooking memories",
+        "Orphanage memories",
+        "Flight memories",
+        "Bank memories"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp6-023",
+      "q": "What is the name of the curse on the hand?",
+      "choices": [
+        "A cooking curse",
+        "A flight curse",
+        "A curse from a Horcrux",
+        "A bank curse"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp6-024",
+      "q": "What is the name of the Felix Felicis hour?",
+      "choices": [
+        "A cooking hour",
+        "A flight hour",
+        "A bank hour",
+        "A lucky hour"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp6-025",
+      "q": "What is the name of the Slug Club?",
+      "choices": [
+        "Slughorn's favorite students club",
+        "A cooking club",
+        "A flight club",
+        "A bank club"
+      ],
+      "correct": 0
+    }
+  ]
+}

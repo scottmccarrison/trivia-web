@@ -1544,6 +1544,54 @@
     "audience": "family"
   },
   {
+    "id": "percy-titans-curse",
+    "name": "Percy Jackson: The Titan's Curse",
+    "questionCount": 25,
+    "topic": "book-worlds",
+    "difficulty": "medium",
+    "audience": "family"
+  },
+  {
+    "id": "percy-sea-of-monsters",
+    "name": "Percy Jackson: The Sea of Monsters",
+    "questionCount": 25,
+    "topic": "book-worlds",
+    "difficulty": "medium",
+    "audience": "family"
+  },
+  {
+    "id": "hp-deathly-hallows",
+    "name": "Harry Potter and the Deathly Hallows",
+    "questionCount": 25,
+    "topic": "book-worlds",
+    "difficulty": "medium",
+    "audience": "family"
+  },
+  {
+    "id": "hp-half-blood-prince",
+    "name": "Harry Potter and the Half-Blood Prince",
+    "questionCount": 25,
+    "topic": "book-worlds",
+    "difficulty": "medium",
+    "audience": "family"
+  },
+  {
+    "id": "hp-order-of-the-phoenix",
+    "name": "Harry Potter and the Order of the Phoenix",
+    "questionCount": 25,
+    "topic": "book-worlds",
+    "difficulty": "medium",
+    "audience": "family"
+  },
+  {
+    "id": "hp-goblet-of-fire",
+    "name": "Harry Potter and the Goblet of Fire",
+    "questionCount": 25,
+    "topic": "book-worlds",
+    "difficulty": "medium",
+    "audience": "family"
+  },
+  {
     "id": "percy-lightning-thief",
     "name": "Percy Jackson: The Lightning Thief",
     "questionCount": 50,
@@ -1586,7 +1634,7 @@
   {
     "id": "percy-jackson",
     "name": "Percy Jackson",
-    "questionCount": 50,
+    "questionCount": 75,
     "topic": "book-worlds",
     "difficulty": "medium",
     "audience": "teens"
@@ -1602,7 +1650,7 @@
   {
     "id": "keepers-of-the-lost-city",
     "name": "Keepers of the Lost City",
-    "questionCount": 50,
+    "questionCount": 75,
     "topic": "book-worlds",
     "difficulty": "medium",
     "audience": "teens"
@@ -1976,7 +2024,7 @@
   {
     "id": "harry-potter-movies",
     "name": "Harry Potter (Movies)",
-    "questionCount": 50,
+    "questionCount": 75,
     "topic": "tv-movies",
     "difficulty": "medium",
     "audience": "family"
@@ -2048,7 +2096,7 @@
   {
     "id": "epic-the-musical",
     "name": "EPIC: The Musical",
-    "questionCount": 50,
+    "questionCount": 75,
     "topic": "music",
     "difficulty": "medium",
     "audience": "family"
