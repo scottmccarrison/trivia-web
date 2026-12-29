@@ -1,0 +1,281 @@
+{
+  "id": "i-survived-2",
+  "name": "I Survived: More Disasters",
+  "questions": [
+    {
+      "id": "isv2-001",
+      "q": "What volcano destroyed a Roman city in AD 79?",
+      "choices": [
+        "Mount Vesuvius",
+        "Mount Etna",
+        "Mount St. Helens",
+        "Mount Fuji"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "isv2-002",
+      "q": "What Roman city did Vesuvius bury?",
+      "choices": [
+        "Rome",
+        "Pompeii",
+        "Athens",
+        "Alexandria"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "isv2-003",
+      "q": "What US city was destroyed by fire in 1871?",
+      "choices": [
+        "Boston",
+        "New York",
+        "Chicago",
+        "San Francisco"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "isv2-004",
+      "q": "What is the name of the 1871 Chicago event?",
+      "choices": [
+        "The Great Chicago Flood",
+        "The Great Chicago Storm",
+        "The Great Chicago Quake",
+        "The Great Chicago Fire"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "isv2-005",
+      "q": "What 2004 event created huge ocean waves?",
+      "choices": [
+        "The Indian Ocean tsunami",
+        "A hurricane",
+        "A tornado",
+        "A blizzard"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "isv2-006",
+      "q": "What 2005 hurricane flooded New Orleans?",
+      "choices": [
+        "Hurricane Andrew",
+        "Hurricane Katrina",
+        "Hurricane Sandy",
+        "Hurricane Harvey"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "isv2-007",
+      "q": "What 1906 event shook San Francisco?",
+      "choices": [
+        "The Chicago fire",
+        "The Galveston storm",
+        "The San Francisco earthquake",
+        "The Dust Bowl"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "isv2-008",
+      "q": "What 1912 ship sank in the North Atlantic?",
+      "choices": [
+        "The Lusitania",
+        "The Mayflower",
+        "The Santa Maria",
+        "The Titanic"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "isv2-009",
+      "q": "What 1941 event brought the US into WWII?",
+      "choices": [
+        "Pearl Harbor",
+        "D-Day",
+        "V-E Day",
+        "V-J Day"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "isv2-010",
+      "q": "What 2001 event is set in New York and Washington?",
+      "choices": [
+        "Pearl Harbor",
+        "September 11 attacks",
+        "D-Day",
+        "The Moon landing"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "isv2-011",
+      "q": "What 1980 volcano is in Washington state?",
+      "choices": [
+        "Mount Rainier",
+        "Mount Vesuvius",
+        "Mount St. Helens",
+        "Mount Etna"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "isv2-012",
+      "q": "What 1916 shark attacks are in New Jersey?",
+      "choices": [
+        "The 1916 shark attacks of Florida",
+        "The 1916 shark attacks of Hawaii",
+        "The 1916 shark attacks of Maine",
+        "The 1916 shark attacks"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "isv2-013",
+      "q": "What 1863 battle is in Pennsylvania?",
+      "choices": [
+        "Gettysburg",
+        "Antietam",
+        "Bull Run",
+        "Shiloh"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "isv2-014",
+      "q": "What 1930s drought is in the Great Plains?",
+      "choices": [
+        "The Ice Age",
+        "The Dust Bowl",
+        "The Flood Year",
+        "The Fire Year"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "isv2-015",
+      "q": "What 2010 earthquake is in Haiti?",
+      "choices": [
+        "The Chile quake",
+        "The Japan quake",
+        "The Haiti earthquake",
+        "The Turkey quake"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "isv2-016",
+      "q": "What 2011 earthquake and tsunami are in Japan?",
+      "choices": [
+        "The Haiti quake",
+        "The Chile quake",
+        "The Turkey quake",
+        "The Tōhoku earthquake and tsunami"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "isv2-017",
+      "q": "What 2012 hurricane hit New York and New Jersey?",
+      "choices": [
+        "Hurricane Sandy",
+        "Hurricane Katrina",
+        "Hurricane Andrew",
+        "Hurricane Harvey"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "isv2-018",
+      "q": "What 2017 hurricane hit Texas and Puerto Rico?",
+      "choices": [
+        "Hurricane Sandy",
+        "Hurricane Harvey and Maria",
+        "Hurricane Andrew",
+        "Hurricane Katrina"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "isv2-019",
+      "q": "What 2020 event changed school and work?",
+      "choices": [
+        "The flu pandemic",
+        "The cold pandemic",
+        "The COVID-19 pandemic",
+        "The allergy pandemic"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "isv2-020",
+      "q": "What 1804 expedition crossed the American West?",
+      "choices": [
+        "The Wright brothers",
+        "The Moon landing",
+        "The Pony Express",
+        "Lewis and Clark"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "isv2-021",
+      "q": "What 1848 event brought gold seekers west?",
+      "choices": [
+        "The California Gold Rush",
+        "The Silver Rush",
+        "The Oil Rush",
+        "The Diamond Rush"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "isv2-022",
+      "q": "What 1969 event put a human on the Moon?",
+      "choices": [
+        "Apollo 13",
+        "Apollo 11",
+        "Sputnik",
+        "Gemini"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "isv2-023",
+      "q": "What 1912 arctic expedition sank an ocean liner?",
+      "choices": [
+        "The Lusitania",
+        "The Mayflower",
+        "The Titanic disaster",
+        "The Santa Maria"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "isv2-024",
+      "q": "What 1970 event brought astronauts home safely?",
+      "choices": [
+        "Apollo 11",
+        "Apollo 8",
+        "Apollo 7",
+        "Apollo 13"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "isv2-025",
+      "q": "What 1991 Gulf War event is a modern I Survived theme?",
+      "choices": [
+        "The Gulf War",
+        "The Cold War",
+        "The Civil War",
+        "The Revolutionary War"
+      ],
+      "correct": 0
+    }
+  ]
+}
