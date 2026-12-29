@@ -1,0 +1,281 @@
+{
+  "id": "bridge-to-terabithia",
+  "name": "Bridge to Terabithia",
+  "questions": [
+    {
+      "id": "btt-001",
+      "q": "Who are the two friends who invent a secret land?",
+      "choices": [
+        "Jess Aarons and Leslie Burke",
+        "Jess and May Belle",
+        "Leslie and Janice",
+        "Jess and Gary"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "btt-002",
+      "q": "What is the name of their invented land?",
+      "choices": [
+        "Narnia",
+        "Terabithia",
+        "Hogwarts",
+        "Neverland"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "btt-003",
+      "q": "What do Jess and Leslie use to swing into Terabithia?",
+      "choices": [
+        "A rope swing",
+        "A bridge only",
+        "A boat",
+        "A ladder"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "btt-004",
+      "q": "Who is the author?",
+      "choices": [
+        "Lois Lowry",
+        "R.J. Palacio",
+        "Gary Paulsen",
+        "Katherine Paterson"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "btt-005",
+      "q": "What is Jess's dream at the start?",
+      "choices": [
+        "To be the fastest runner",
+        "To be a chef",
+        "To be a pilot",
+        "To be a banker"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "btt-006",
+      "q": "What is Leslie's special trait?",
+      "choices": [
+        "Shy and quiet",
+        "Imaginative and brave",
+        "Angry and mean",
+        "Sleepy"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "btt-007",
+      "q": "Who is Jess's little sister?",
+      "choices": [
+        "Leslie",
+        "Janice",
+        "May Belle",
+        "Joyce"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "btt-008",
+      "q": "What is the name of the bully?",
+      "choices": [
+        "May Belle",
+        "Leslie",
+        "Joyce",
+        "Janice Avery"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "btt-009",
+      "q": "What is the name of the river they cross?",
+      "choices": [
+        "The creek / river",
+        "The ocean",
+        "The lake",
+        "The pond"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "btt-010",
+      "q": "What is the name of the book's tragedy?",
+      "choices": [
+        "Jess moves",
+        "Leslie dies",
+        "The school closes",
+        "The tree falls"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "btt-011",
+      "q": "What is the name of the teacher who inspires Jess?",
+      "choices": [
+        "Mrs. Myers",
+        "Mr. Johnson",
+        "Ms. Edmunds",
+        "Mrs. Smith"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "btt-012",
+      "q": "What is the name of Jess's art talent?",
+      "choices": [
+        "He loves to cook",
+        "He loves to fly",
+        "He loves to bank",
+        "He loves to draw"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "btt-013",
+      "q": "What is the name of the secret castle?",
+      "choices": [
+        "The castle in the woods",
+        "The school gym",
+        "The library",
+        "The mall"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "btt-014",
+      "q": "What is the name of the book's theme?",
+      "choices": [
+        "Only money",
+        "Friendship and loss",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "btt-015",
+      "q": "What is the name of the family situation?",
+      "choices": [
+        "A royal family",
+        "A space family",
+        "A poor rural family",
+        "A farm family"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "btt-016",
+      "q": "What is the name of the farm animals?",
+      "choices": [
+        "Unicorns",
+        "Dragons",
+        "Griffins",
+        "Cows and pigs"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "btt-017",
+      "q": "What is the name of the book's heart?",
+      "choices": [
+        "Imagination saves us",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "btt-018",
+      "q": "What is the name of Jess's fear?",
+      "choices": [
+        "He fears flying",
+        "He fears losing Leslie",
+        "He fears cooking",
+        "He fears banking"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "btt-019",
+      "q": "What is the name of the rope swing danger?",
+      "choices": [
+        "The bridge breaks",
+        "The car breaks",
+        "The rope breaks",
+        "The boat breaks"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "btt-020",
+      "q": "What is the name of the kingdom's defenders?",
+      "choices": [
+        "A chef",
+        "A pilot",
+        "A banker",
+        "Jess and Leslie"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "btt-021",
+      "q": "What is the name of the book's ending?",
+      "choices": [
+        "Jess builds a real bridge",
+        "He becomes a chef",
+        "He becomes a pilot",
+        "He becomes a banker"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "btt-022",
+      "q": "What is the name of the author's other book?",
+      "choices": [
+        "Holes",
+        "Jacob Have I Loved",
+        "Hatchet",
+        "The Giver"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "btt-023",
+      "q": "What is the name of the book's genre?",
+      "choices": [
+        "Fantasy only",
+        "Cooking",
+        "Children's realistic fiction",
+        "Banking"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "btt-024",
+      "q": "What is the name of the crayon castle?",
+      "choices": [
+        "A real castle",
+        "A spaceship",
+        "A farm",
+        "A make-believe castle"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "btt-025",
+      "q": "What is the name of the book's title object?",
+      "choices": [
+        "The bridge to their land",
+        "The road",
+        "The path",
+        "The trail"
+      ],
+      "correct": 0
+    }
+  ]
+}

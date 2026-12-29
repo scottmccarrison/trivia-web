@@ -1,0 +1,281 @@
+{
+  "id": "hoot",
+  "name": "Hoot",
+  "questions": [
+    {
+      "id": "hoo-001",
+      "q": "Who is the new kid who discovers the owls?",
+      "choices": [
+        "Roy Eberhardt",
+        "Mullet Fingers",
+        "Beatrice Leep",
+        "Curly"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hoo-002",
+      "q": "What is the nickname of the barefoot boy?",
+      "choices": [
+        "Roy",
+        "Mullet Fingers",
+        "Curly",
+        "Beatrice"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hoo-003",
+      "q": "What is the name of the girl who helps?",
+      "choices": [
+        "Roy Eberhardt",
+        "Mullet Fingers",
+        "Beatrice Leep",
+        "Curly"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hoo-004",
+      "q": "What animal are they protecting?",
+      "choices": [
+        "Bald eagles",
+        "Penguins",
+        "Peacocks",
+        "Burrowing owls"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hoo-005",
+      "q": "What is the building project that threatens the owls?",
+      "choices": [
+        "A pancake house",
+        "A school",
+        "A library",
+        "A hospital"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hoo-006",
+      "q": "Who is the author?",
+      "choices": [
+        "Gary Paulsen",
+        "Carl Hiaasen",
+        "Louis Sachar",
+        "Jerry Spinelli"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hoo-007",
+      "q": "What is the state?",
+      "choices": [
+        "Texas",
+        "California",
+        "Florida",
+        "New York"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hoo-008",
+      "q": "What is the name of the school bully?",
+      "choices": [
+        "Dana",
+        "Beatrice",
+        "Roy",
+        "Curly"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hoo-009",
+      "q": "What is the name of the construction site?",
+      "choices": [
+        "The construction site",
+        "The school",
+        "The library",
+        "The mall"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hoo-010",
+      "q": "What is the name of the book's theme?",
+      "choices": [
+        "Only money",
+        "Standing up for nature",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hoo-011",
+      "q": "What is the name of the owls' home?",
+      "choices": [
+        "Nests in trees",
+        "Caves",
+        "Burrows in the ground",
+        "Nests in towers"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hoo-012",
+      "q": "What is the name of the boy's running?",
+      "choices": [
+        "He is a chef",
+        "He is a pilot",
+        "He is a banker",
+        "Roy is a runner"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hoo-013",
+      "q": "What is the name of the pancakes?",
+      "choices": [
+        "The pancake house",
+        "The pizza place",
+        "The sushi bar",
+        "The burger joint"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hoo-014",
+      "q": "What is the name of the mother?",
+      "choices": [
+        "Beatrice's mom",
+        "Roy's mom",
+        "Mullet's mom",
+        "Curly's mom"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hoo-015",
+      "q": "What is the name of the sheriff?",
+      "choices": [
+        "The mayor",
+        "The judge",
+        "The local sheriff",
+        "The coach"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hoo-016",
+      "q": "What is the name of the school?",
+      "choices": [
+        "P.S. 38",
+        "Beecher Prep",
+        "Medford High",
+        "Trace Middle School"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hoo-017",
+      "q": "What is the name of the owl chicks?",
+      "choices": [
+        "Owlets",
+        "Eaglets",
+        "Ducklings",
+        "Chicks"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hoo-018",
+      "q": "What is the name of the book's genre?",
+      "choices": [
+        "Cooking",
+        "Environmental mystery",
+        "Banking",
+        "Fashion"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hoo-019",
+      "q": "What is the name of the plot device?",
+      "choices": [
+        "Kids cook",
+        "Kids fly",
+        "Kids save the owls",
+        "Kids bank"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hoo-020",
+      "q": "What is the name of the family who moved?",
+      "choices": [
+        "Beatrice's family",
+        "Curly's family",
+        "Mullet's family",
+        "Roy's family"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hoo-021",
+      "q": "What is the name of the digging?",
+      "choices": [
+        "Digging to find owls",
+        "Digging for gold",
+        "Digging for oil",
+        "Digging for diamonds"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hoo-022",
+      "q": "What is the name of the book's heart?",
+      "choices": [
+        "Only money",
+        "Protecting the vulnerable",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hoo-023",
+      "q": "What is the name of the detective energy?",
+      "choices": [
+        "Kids cook",
+        "Kids fly",
+        "Kids investigate",
+        "Kids bank"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hoo-024",
+      "q": "What is the name of the ending?",
+      "choices": [
+        "The owls move",
+        "The owls hide",
+        "The owls fly away",
+        "The owls are saved"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hoo-025",
+      "q": "What is the name of the title?",
+      "choices": [
+        "Hoot",
+        "Owl",
+        "Bird",
+        "Paw"
+      ],
+      "correct": 0
+    }
+  ]
+}

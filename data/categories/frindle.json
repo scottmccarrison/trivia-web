@@ -1,0 +1,281 @@
+{
+  "id": "frindle",
+  "name": "Frindle",
+  "questions": [
+    {
+      "id": "fri-001",
+      "q": "Who is the boy who invents a new word?",
+      "choices": [
+        "Nick Allen",
+        "Mrs. Granger",
+        "Judy",
+        "Tommy"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fri-002",
+      "q": "What is the invented word?",
+      "choices": [
+        "Pencil",
+        "Frindle",
+        "Pen",
+        "Dictionary"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fri-003",
+      "q": "What object does the invented word frindle name?",
+      "choices": [
+        "A pen",
+        "A pencil",
+        "A desk",
+        "A ruler"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fri-004",
+      "q": "Who is the teacher who loves words?",
+      "choices": [
+        "Mrs. Smith",
+        "Mrs. Jones",
+        "Mrs. Brown",
+        "Mrs. Granger"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fri-005",
+      "q": "Who is the author?",
+      "choices": [
+        "Andrew Clements",
+        "Jerry Spinelli",
+        "Louis Sachar",
+        "Gary Paulsen"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fri-006",
+      "q": "What is the name of the school?",
+      "choices": [
+        "P.S. 38",
+        "Lincoln Elementary",
+        "Beecher Prep",
+        "Medford High"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fri-007",
+      "q": "What is Nick's big talent?",
+      "choices": [
+        "Cooking",
+        "Flying",
+        "Creative thinking",
+        "Banking"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fri-008",
+      "q": "What is the name of the game with words?",
+      "choices": [
+        "Sports",
+        "Cooking",
+        "Flying",
+        "Word play"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fri-009",
+      "q": "What is the name of the spread of the word?",
+      "choices": [
+        "It spreads around town",
+        "It stays in class",
+        "It dies",
+        "It becomes a secret"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fri-010",
+      "q": "What is the name of the dictionary?",
+      "choices": [
+        "A cookbook",
+        "A dictionary is central",
+        "An atlas",
+        "A diary"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fri-011",
+      "q": "What is the name of the class prank?",
+      "choices": [
+        "Sports pranks",
+        "Cooking pranks",
+        "Nick's clever plans",
+        "Flying pranks"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fri-012",
+      "q": "What is the name of the friendship?",
+      "choices": [
+        "A chef",
+        "A pilot",
+        "A banker",
+        "Nick and his friends"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fri-013",
+      "q": "What is the name of the rule about names?",
+      "choices": [
+        "Words are made up",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fri-014",
+      "q": "What is the name of the book's theme?",
+      "choices": [
+        "Only money",
+        "Language is alive",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fri-015",
+      "q": "What is the name of the teacher's love?",
+      "choices": [
+        "She loves cooking",
+        "She loves flying",
+        "She loves the dictionary",
+        "She loves banking"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fri-016",
+      "q": "What is the name of the newspaper?",
+      "choices": [
+        "Sports news",
+        "Cooking news",
+        "Flying news",
+        "Local news covers frindle"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fri-017",
+      "q": "What is the name of the business?",
+      "choices": [
+        "A word becomes a brand",
+        "A cooking brand",
+        "A flying brand",
+        "A banking brand"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fri-018",
+      "q": "What is the name of the kids' energy?",
+      "choices": [
+        "Kids cook",
+        "Kids create culture",
+        "Kids fly",
+        "Kids bank"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fri-019",
+      "q": "What is the name of the book's heart?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Creativity matters",
+        "Only sports"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fri-020",
+      "q": "What is the name of the classroom?",
+      "choices": [
+        "A kitchen",
+        "A cockpit",
+        "A bank",
+        "A regular classroom"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fri-021",
+      "q": "What is the name of the adult reaction?",
+      "choices": [
+        "Surprise and pride",
+        "Anger only",
+        "Silence only",
+        "Sleepiness"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fri-022",
+      "q": "What is the name of the word's future?",
+      "choices": [
+        "It is forgotten",
+        "It is in the dictionary",
+        "It is a secret",
+        "It is a song"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "fri-023",
+      "q": "What is the name of the book's genre?",
+      "choices": [
+        "Cooking",
+        "Banking",
+        "School comedy",
+        "Fashion"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fri-024",
+      "q": "What is the name of the title?",
+      "choices": [
+        "Pencil",
+        "Pen",
+        "Word",
+        "Frindle"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "fri-025",
+      "q": "What is the name of the lesson?",
+      "choices": [
+        "Words have power",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    }
+  ]
+}

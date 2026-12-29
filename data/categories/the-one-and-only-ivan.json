@@ -1,0 +1,281 @@
+{
+  "id": "the-one-and-only-ivan",
+  "name": "The One and Only Ivan",
+  "questions": [
+    {
+      "id": "oai-001",
+      "q": "Who is the silverback gorilla narrator?",
+      "choices": [
+        "Ivan",
+        "Stella",
+        "Ruby",
+        "Bob"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "oai-002",
+      "q": "What is the name of the baby elephant?",
+      "choices": [
+        "Stella",
+        "Ruby",
+        "Ivan",
+        "Bob"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "oai-003",
+      "q": "What is the name of the old elephant?",
+      "choices": [
+        "Ruby",
+        "Ivan",
+        "Stella",
+        "Bob"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "oai-004",
+      "q": "What is the name of the stray dog?",
+      "choices": [
+        "Ivan",
+        "Stella",
+        "Ruby",
+        "Bob"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "oai-005",
+      "q": "What is the name of their home?",
+      "choices": [
+        "A mall / circus mall",
+        "A jungle",
+        "A zoo",
+        "A farm"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "oai-006",
+      "q": "Who is the author?",
+      "choices": [
+        "Lois Lowry",
+        "Katherine Applegate",
+        "R.J. Palacio",
+        "Gary Paulsen"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "oai-007",
+      "q": "What is Ivan's talent?",
+      "choices": [
+        "Cooking",
+        "Flying",
+        "Drawing",
+        "Banking"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "oai-008",
+      "q": "What is the name of the girl who visits?",
+      "choices": [
+        "Ivan",
+        "Stella",
+        "Ruby",
+        "Julia"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "oai-009",
+      "q": "What is the name of the mall manager?",
+      "choices": [
+        "Mack",
+        "George",
+        "Bob",
+        "Ivan"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "oai-010",
+      "q": "What is the name of the book's theme?",
+      "choices": [
+        "Only money",
+        "Freedom and art",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "oai-011",
+      "q": "What is the name of the gorilla's past?",
+      "choices": [
+        "He was born in space",
+        "He was born at sea",
+        "He was taken from the wild",
+        "He was born in a castle"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "oai-012",
+      "q": "What is the name of the baby's wish?",
+      "choices": [
+        "To go to space",
+        "To go to sea",
+        "To go to a farm",
+        "To go to the zoo"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "oai-013",
+      "q": "What is the name of the art?",
+      "choices": [
+        "Crayon drawings",
+        "Sculptures",
+        "Paintings only",
+        "Music"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "oai-014",
+      "q": "What is the name of the friendship?",
+      "choices": [
+        "They are rivals",
+        "The animals are family",
+        "They are strangers",
+        "They are enemies"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "oai-015",
+      "q": "What is the name of the mall animals?",
+      "choices": [
+        "Wild animals",
+        "Farm animals",
+        "Performing animals",
+        "Space animals"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "oai-016",
+      "q": "What is the name of the ending?",
+      "choices": [
+        "He becomes a chef",
+        "He becomes a pilot",
+        "He becomes a banker",
+        "Ivan helps Ruby find a zoo"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "oai-017",
+      "q": "What is the name of the author's other book?",
+      "choices": [
+        "Crenshaw / Animorphs",
+        "Holes",
+        "Hatchet",
+        "The Giver"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "oai-018",
+      "q": "What is the name of the gorilla's voice?",
+      "choices": [
+        "A chef narrates",
+        "Ivan narrates",
+        "A pilot narrates",
+        "A banker narrates"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "oai-019",
+      "q": "What is the name of the elephant's dream?",
+      "choices": [
+        "A cooking contest",
+        "A dance-off",
+        "A better home",
+        "A sports game"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "oai-020",
+      "q": "What is the name of the dog's jokes?",
+      "choices": [
+        "Bob is silent",
+        "Bob is angry",
+        "Bob is sleepy",
+        "Bob is funny"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "oai-021",
+      "q": "What is the name of the book's heart?",
+      "choices": [
+        "Love and freedom",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "oai-022",
+      "q": "What is the name of the title?",
+      "choices": [
+        "The Chef",
+        "The One and Only Ivan",
+        "The Pilot",
+        "The Banker"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "oai-023",
+      "q": "What is the name of the real story?",
+      "choices": [
+        "A space story",
+        "A sea story",
+        "Based on a real gorilla",
+        "A farm story"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "oai-024",
+      "q": "What is the name of the genre?",
+      "choices": [
+        "Cooking",
+        "Banking",
+        "Fashion",
+        "Animal fiction"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "oai-025",
+      "q": "What is the name of the lesson?",
+      "choices": [
+        "Art can change lives",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    }
+  ]
+}
