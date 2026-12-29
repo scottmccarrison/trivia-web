@@ -1,0 +1,281 @@
+{
+  "id": "hp-prisoner-of-azkaban",
+  "name": "Harry Potter and the Prisoner of Azkaban",
+  "questions": [
+    {
+      "id": "hp3-001",
+      "q": "Who escapes from Azkaban prison?",
+      "choices": [
+        "Sirius Black",
+        "Peter Pettigrew",
+        "Remus Lupin",
+        "Severus Snape"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp3-002",
+      "q": "Who is the new defense against the dark arts teacher?",
+      "choices": [
+        "Gilderoy Lockhart",
+        "Remus Lupin",
+        "Severus Snape",
+        "Mad-Eye Moody"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp3-003",
+      "q": "What creature is Remus Lupin secretly?",
+      "choices": [
+        "A vampire",
+        "A ghost",
+        "A werewolf",
+        "A house-elf"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp3-004",
+      "q": "What magical creature guards the prison?",
+      "choices": [
+        "House-elves",
+        "Goblins",
+        "Giants",
+        "Dementors"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp3-005",
+      "q": "What is the name of the happy spell Harry learns?",
+      "choices": [
+        "The Patronus charm",
+        "The Killing Curse",
+        "The Cruciatus Curse",
+        "The Imperius Curse"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp3-006",
+      "q": "What form does Harry's Patronus take?",
+      "choices": [
+        "A dog",
+        "A stag",
+        "A cat",
+        "A bird"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp3-007",
+      "q": "Who is Harry's godfather?",
+      "choices": [
+        "Remus Lupin",
+        "Albus Dumbledore",
+        "Sirius Black",
+        "Severus Snape"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp3-008",
+      "q": "Who is the real traitor who hid as a rat?",
+      "choices": [
+        "Sirius Black",
+        "Remus Lupin",
+        "Severus Snape",
+        "Peter Pettigrew"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp3-009",
+      "q": "What is the rat's name?",
+      "choices": [
+        "Scabbers",
+        "Crookshanks",
+        "Fang",
+        "Hedwig"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp3-010",
+      "q": "What cat belongs to Hermione?",
+      "choices": [
+        "Scabbers",
+        "Crookshanks",
+        "Fang",
+        "Hedwig"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp3-011",
+      "q": "What is the name of the magical map Harry gets?",
+      "choices": [
+        "The Elder Wand",
+        "The Deathly Hallows",
+        "The Marauder's Map",
+        "The Mirror"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp3-012",
+      "q": "What is the name of the tree that attacks cars?",
+      "choices": [
+        "The Magic Tree",
+        "The Elder Tree",
+        "The Green Tree",
+        "The Whomping Willow"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp3-013",
+      "q": "What magical object lets Harry and Hermione save two lives?",
+      "choices": [
+        "The Time-Turner",
+        "The Elder Wand",
+        "The Resurrection Stone",
+        "The Cloak"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp3-014",
+      "q": "Who teaches divination?",
+      "choices": [
+        "Professor Lupin",
+        "Professor Trelawney",
+        "Professor Snape",
+        "Professor McGonagall"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp3-015",
+      "q": "What does Professor Trelawney teach Harry in class?",
+      "choices": [
+        "Potions",
+        "Herbology",
+        "Divination / tea leaves",
+        "Charms"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp3-016",
+      "q": "Who is the fat lady?",
+      "choices": [
+        "A teacher",
+        "A student",
+        "A house-elf",
+        "The Gryffindor portrait guardian"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp3-017",
+      "q": "What is the name of the village near Hogwarts?",
+      "choices": [
+        "Hogsmeade",
+        "Diagon Alley",
+        "Knockturn Alley",
+        "Godric's Hollow"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp3-018",
+      "q": "What sweet shop is in Hogsmeade?",
+      "choices": [
+        "The Three Broomsticks",
+        "Honeydukes",
+        "Zonko's",
+        "Flourish and Blotts"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp3-019",
+      "q": "What pub is in Hogsmeade?",
+      "choices": [
+        "Honeydukes",
+        "Zonko's",
+        "The Three Broomsticks",
+        "The Leaky Cauldron"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp3-020",
+      "q": "What is the name of the potion Lupin needs?",
+      "choices": [
+        "The Polyjuice Potion",
+        "The Draught of Peace",
+        "The Felix Felicis",
+        "The Wolfsbane potion"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp3-021",
+      "q": "What does a Boggart turn into?",
+      "choices": [
+        "Your worst fear",
+        "Your favorite food",
+        "Your best friend",
+        "Your pet"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp3-022",
+      "q": "What is Snape's worst fear?",
+      "choices": [
+        "A spider",
+        "Voldemort in a way / his fears",
+        "A snake",
+        "A dog"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp3-023",
+      "q": "What is Harry's worst fear at first?",
+      "choices": [
+        "Spiders",
+        "Snakes",
+        "Dementors",
+        "Flying"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp3-024",
+      "q": "What is the Marauders' nicknames?",
+      "choices": [
+        "Moon, Worm, Pad, Prong",
+        "Wolf, Rat, Dog, Stag",
+        "Lupin, Pettigrew, Black, Potter",
+        "Moony, Wormtail, Padfoot, and Prongs"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp3-025",
+      "q": "What does Harry learn about his father?",
+      "choices": [
+        "His dad and his friends were the Marauders",
+        "His dad was a chef",
+        "His dad was a pilot",
+        "His dad was a banker"
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "id": "hp-sorcerers-stone",
+  "name": "Harry Potter and the Sorcerer's Stone",
+  "questions": [
+    {
+      "id": "hp1-001",
+      "q": "Who is the young wizard hero?",
+      "choices": [
+        "Harry Potter",
+        "Ron Weasley",
+        "Hermione Granger",
+        "Neville Longbottom"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp1-002",
+      "q": "What is the name of the school?",
+      "choices": [
+        "Beauxbatons",
+        "Hogwarts",
+        "Durmstrang",
+        "Ilvermorny"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp1-003",
+      "q": "What house is Harry sorted into?",
+      "choices": [
+        "Slytherin",
+        "Ravenclaw",
+        "Gryffindor",
+        "Hufflepuff"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp1-004",
+      "q": "Who is Harry's best friend who is loyal and fun?",
+      "choices": [
+        "Draco Malfoy",
+        "Neville Longbottom",
+        "Seamus Finnigan",
+        "Ron Weasley"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp1-005",
+      "q": "Who is Harry's brilliant best friend?",
+      "choices": [
+        "Hermione Granger",
+        "Ginny Weasley",
+        "Luna Lovegood",
+        "Lavender Brown"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp1-006",
+      "q": "Who is the headmaster?",
+      "choices": [
+        "Severus Snape",
+        "Albus Dumbledore",
+        "Minerva McGonagall",
+        "Rubeus Hagrid"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp1-007",
+      "q": "Who is the gamekeeper who tells Harry he is a wizard?",
+      "choices": [
+        "Albus Dumbledore",
+        "Severus Snape",
+        "Rubeus Hagrid",
+        "Minerva McGonagall"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp1-008",
+      "q": "What is the name of the school's evil teacher?",
+      "choices": [
+        "Albus Dumbledore",
+        "Minerva McGonagall",
+        "Rubeus Hagrid",
+        "Severus Snape"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp1-009",
+      "q": "What object is hidden in the school?",
+      "choices": [
+        "The Sorcerer's Stone",
+        "The Elder Wand",
+        "The Resurrection Stone",
+        "The Cloak of Invisibility"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp1-010",
+      "q": "Who is the main villain seeking the stone?",
+      "choices": [
+        "Albus Dumbledore",
+        "Lord Voldemort",
+        "Severus Snape",
+        "Rubeus Hagrid"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp1-011",
+      "q": "What is the name of the dog with three heads?",
+      "choices": [
+        "Fang",
+        "Buckbeak",
+        "Fluffy",
+        "Crookshanks"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp1-012",
+      "q": "What is the name of the giant wizard chess game?",
+      "choices": [
+        "Quidditch",
+        "Exploding Snap",
+        "Gobstones",
+        "Wizard chess"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp1-013",
+      "q": "What sport does Harry play?",
+      "choices": [
+        "Quidditch",
+        "Football",
+        "Soccer",
+        "Tennis"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp1-014",
+      "q": "What position does Harry play?",
+      "choices": [
+        "Chaser",
+        "Seeker",
+        "Beater",
+        "Keeper"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp1-015",
+      "q": "What broom does Harry get?",
+      "choices": [
+        "The Firebolt",
+        "The Cleansweep",
+        "The Nimbus 2000",
+        "The Comet"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp1-016",
+      "q": "Who is Harry's broom-sport rival in school?",
+      "choices": [
+        "Ron Weasley",
+        "Neville Longbottom",
+        "Seamus Finnigan",
+        "Draco Malfoy"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp1-017",
+      "q": "What is the name of Harry's owl?",
+      "choices": [
+        "Hedwig",
+        "Scabbers",
+        "Crookshanks",
+        "Fang"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp1-018",
+      "q": "What is the name of the flying car?",
+      "choices": [
+        "The DeLorean",
+        "The Ford Anglia",
+        "The Batmobile",
+        "The Flying Carpet"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp1-019",
+      "q": "Who is the potions teacher?",
+      "choices": [
+        "Albus Dumbledore",
+        "Minerva McGonagall",
+        "Severus Snape",
+        "Rubeus Hagrid"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp1-020",
+      "q": "Who teaches transfiguration?",
+      "choices": [
+        "Severus Snape",
+        "Albus Dumbledore",
+        "Rubeus Hagrid",
+        "Minerva McGonagall"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp1-021",
+      "q": "What is the name of the castle's founder who wanted only pure-bloods?",
+      "choices": [
+        "Salazar Slytherin",
+        "Godric Gryffindor",
+        "Rowena Ravenclaw",
+        "Helga Hufflepuff"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp1-022",
+      "q": "What does Harry see in the Mirror of Erised?",
+      "choices": [
+        "Gold",
+        "His family",
+        "Power",
+        "A new broom"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp1-023",
+      "q": "What is the name of the philosopher in the UK title?",
+      "choices": [
+        "The Sorcerer's Stone",
+        "The Elder Wand",
+        "The Philosopher's Stone",
+        "The Deathly Hallows"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp1-024",
+      "q": "What house is the kind house?",
+      "choices": [
+        "Slytherin",
+        "Gryffindor",
+        "Ravenclaw",
+        "Hufflepuff"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp1-025",
+      "q": "What is the name of the villain's first book goal?",
+      "choices": [
+        "Get the Sorcerer's Stone",
+        "Open a bank",
+        "Cook dinner",
+        "Fly a plane"
+      ],
+      "correct": 0
+    }
+  ]
+}

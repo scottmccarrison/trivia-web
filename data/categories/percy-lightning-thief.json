@@ -1,0 +1,281 @@
+{
+  "id": "percy-lightning-thief",
+  "name": "Percy Jackson: The Lightning Thief",
+  "questions": [
+    {
+      "id": "pj1-001",
+      "q": "Who is the hero of the first Percy Jackson book?",
+      "choices": [
+        "Percy Jackson",
+        "Grover Underwood",
+        "Annabeth Chase",
+        "Luke Castellan"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pj1-002",
+      "q": "Who is the author?",
+      "choices": [
+        "J.K. Rowling",
+        "Rick Riordan",
+        "Suzanne Collins",
+        "Tui T. Sutherland"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pj1-003",
+      "q": "Who is Percy's best friend who is a satyr?",
+      "choices": [
+        "Annabeth Chase",
+        "Luke Castellan",
+        "Grover Underwood",
+        "Tyson"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pj1-004",
+      "q": "Who is the girl Percy meets at camp?",
+      "choices": [
+        "Thalia Grace",
+        "Clarisse La Rue",
+        "Rachel Elizabeth Dare",
+        "Annabeth Chase"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pj1-005",
+      "q": "What is the name of the summer camp for demigods?",
+      "choices": [
+        "Camp Half-Blood",
+        "Camp Jupiter",
+        "Camp Blood",
+        "Camp Half"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pj1-006",
+      "q": "Who is Percy's father?",
+      "choices": [
+        "Zeus",
+        "Poseidon",
+        "Hades",
+        "Apollo"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pj1-007",
+      "q": "Who is the king of the gods Percy is accused of stealing from?",
+      "choices": [
+        "Poseidon",
+        "Hades",
+        "Zeus",
+        "Apollo"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pj1-008",
+      "q": "What is stolen that starts the quest?",
+      "choices": [
+        "A golden fleece",
+        "A lightning thief",
+        "A silver bow",
+        "Zeus's master bolt"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pj1-009",
+      "q": "Who is the god of the underworld?",
+      "choices": [
+        "Hades",
+        "Zeus",
+        "Poseidon",
+        "Ares"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pj1-010",
+      "q": "What is the name of Percy's mother?",
+      "choices": [
+        "Annabeth Chase",
+        "Sally Jackson",
+        "Thalia Grace",
+        "Clarisse La Rue"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pj1-011",
+      "q": "What is the name of Percy's school?",
+      "choices": [
+        "Camp Half-Blood",
+        "Meridian High",
+        "Yancy Academy",
+        "Goode High"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pj1-012",
+      "q": "What is the name of the Minotaur fight?",
+      "choices": [
+        "Percy cooks dinner",
+        "Percy flies a plane",
+        "Percy opens a bank",
+        "Percy fights the Minotaur"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pj1-013",
+      "q": "What is the name of the camp director?",
+      "choices": [
+        "Chiron",
+        "Mr. D",
+        "Luke",
+        "Grover"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pj1-014",
+      "q": "Who is the god who runs the camp in the book?",
+      "choices": [
+        "Chiron",
+        "Mr. D / Dionysus",
+        "Zeus",
+        "Poseidon"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pj1-015",
+      "q": "What is the name of the weapon Percy gets?",
+      "choices": [
+        "Anaklusmos",
+        "Master Bolt",
+        "Riptide",
+        "Helm of Darkness"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pj1-016",
+      "q": "What is the name of the weapon's real name?",
+      "choices": [
+        "Riptide",
+        "Master Bolt",
+        "Helm of Darkness",
+        "Anaklusmos"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pj1-017",
+      "q": "What is the name of Percy's stepfather?",
+      "choices": [
+        "Gabe Ugliano",
+        "Mr. D",
+        "Chiron",
+        "Grover"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pj1-018",
+      "q": "What is the name of the camp's activity?",
+      "choices": [
+        "Cooking contests",
+        "Training for heroes",
+        "Flight school",
+        "Banking"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pj1-019",
+      "q": "What is the name of the Oracle?",
+      "choices": [
+        "The Oracle of Troy",
+        "The Oracle of Rome",
+        "The Oracle of Delphi",
+        "The Oracle of Egypt"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pj1-020",
+      "q": "What is the name of the first quest?",
+      "choices": [
+        "Cook dinner",
+        "Fly a plane",
+        "Open a bank",
+        "Find Zeus's master bolt"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pj1-021",
+      "q": "What is the name of the theme?",
+      "choices": [
+        "Being a hero and a good friend",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pj1-022",
+      "q": "What is the name of the camp's training ground?",
+      "choices": [
+        "Camp Jupiter",
+        "Camp Half-Blood",
+        "Camp Blood",
+        "Camp Half"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pj1-023",
+      "q": "What is the name of the goddess Annabeth's mother?",
+      "choices": [
+        "Hera",
+        "Aphrodite",
+        "Athena",
+        "Artemis"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pj1-024",
+      "q": "What is the name of the book's series?",
+      "choices": [
+        "Heroes of Olympus",
+        "The Kane Chronicles",
+        "Magnus Chase",
+        "Percy Jackson and the Olympians"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pj1-025",
+      "q": "What is the name of Percy's fatal flaw?",
+      "choices": [
+        "Loyalty to his friends",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    }
+  ]
+}
