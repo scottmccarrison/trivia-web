@@ -1,0 +1,281 @@
+{
+  "id": "just-add-magic",
+  "name": "Just Add Magic",
+  "questions": [
+    {
+      "id": "jam-001",
+      "q": "Who are the three friends who find a magic cookbook?",
+      "choices": [
+        "Kelly, Hannah, and Darbie",
+        "Zuri, Emma, Ravi",
+        "Sam, Cat, Freddie",
+        "Liv, Maddie, Joey"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "jam-002",
+      "q": "What is the name of the magic book?",
+      "choices": [
+        "The diary",
+        "The cookbook",
+        "The atlas",
+        "The journal"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "jam-003",
+      "q": "What is the name of the town?",
+      "choices": [
+        "Hiddenville",
+        "Stevens Point",
+        "Saffron Falls",
+        "Naomi"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "jam-004",
+      "q": "What is the show's network?",
+      "choices": [
+        "Disney Channel",
+        "Nickelodeon",
+        "PBS",
+        "Amazon Prime Video"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "jam-005",
+      "q": "What is the name of the magic?",
+      "choices": [
+        "Food magic",
+        "Spell books",
+        "Wand magic",
+        "Ring magic"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "jam-006",
+      "q": "What is the name of the secret?",
+      "choices": [
+        "The diary",
+        "The cookbook is magic",
+        "The atlas",
+        "The journal"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "jam-007",
+      "q": "What is the name of the girls' mission?",
+      "choices": [
+        "Cook for money",
+        "Fly planes",
+        "Solve magical mysteries",
+        "Open a bank"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "jam-008",
+      "q": "What is the name of the antagonist?",
+      "choices": [
+        "A chef",
+        "A pilot",
+        "A banker",
+        "The mysterious villain"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "jam-009",
+      "q": "What is the name of the family kitchen?",
+      "choices": [
+        "The kitchen where they cook",
+        "A cockpit",
+        "A bank",
+        "A spaceship"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "jam-010",
+      "q": "What is the name of the show's tone?",
+      "choices": [
+        "Horror",
+        "Mystery and magic",
+        "War",
+        "Silent film"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "jam-011",
+      "q": "What is the name of the friendship?",
+      "choices": [
+        "A chef",
+        "A pilot",
+        "Three best friends",
+        "A banker"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "jam-012",
+      "q": "What is the name of the spells?",
+      "choices": [
+        "Spells with wands",
+        "Spells with rings",
+        "Spells with hats",
+        "Recipes with magic"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "jam-013",
+      "q": "What is the name of the show's heart?",
+      "choices": [
+        "Friendship and courage",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "jam-014",
+      "q": "What is the name of the title?",
+      "choices": [
+        "Just Add Water",
+        "Just Add Magic",
+        "Just Add Fire",
+        "Just Add Air"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "jam-015",
+      "q": "What is the name of the school?",
+      "choices": [
+        "A cooking school",
+        "A flight school",
+        "The girls' school",
+        "A bank"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "jam-016",
+      "q": "What is the name of the parent energy?",
+      "choices": [
+        "No parents",
+        "Royal parents",
+        "Space parents",
+        "Parents nearby"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "jam-017",
+      "q": "What is the name of the food's power?",
+      "choices": [
+        "Food has magic",
+        "Food is silent",
+        "Food is gone",
+        "Food is asleep"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "jam-018",
+      "q": "What is the name of the mystery?",
+      "choices": [
+        "Who cooked",
+        "Who wrote the book?",
+        "Who flew",
+        "Who banked"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "jam-019",
+      "q": "What is the name of the network again?",
+      "choices": [
+        "Disney Channel",
+        "Nickelodeon",
+        "Amazon Prime Video",
+        "PBS"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "jam-020",
+      "q": "What is the name of the girls' power?",
+      "choices": [
+        "Flying",
+        "Banking",
+        "Painting",
+        "Cooking spells"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "jam-021",
+      "q": "What is the name of the show's message?",
+      "choices": [
+        "Bravery and friendship",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "jam-022",
+      "q": "What is the name of the villain's goal?",
+      "choices": [
+        "Cook dinner",
+        "Steal the book",
+        "Fly away",
+        "Open a bank"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "jam-023",
+      "q": "What is the name of the ending?",
+      "choices": [
+        "A cooking contest",
+        "A dance-off",
+        "Good magic wins",
+        "A sports game"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "jam-024",
+      "q": "What is the name of the genre?",
+      "choices": [
+        "Cooking",
+        "Banking",
+        "Fashion",
+        "Fantasy mystery"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "jam-025",
+      "q": "What is the name of the book's cover?",
+      "choices": [
+        "A cookbook with secrets",
+        "A diary",
+        "An atlas",
+        "A journal"
+      ],
+      "correct": 0
+    }
+  ]
+}

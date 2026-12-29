@@ -1,0 +1,281 @@
+{
+  "id": "magic-tree-house-2",
+  "name": "Magic Tree House: Deep Cuts",
+  "questions": [
+    {
+      "id": "mth2-001",
+      "q": "Who are the time-traveling siblings?",
+      "choices": [
+        "Jack and Annie",
+        "Diana and Matthew",
+        "Sam and Cat",
+        "Liv and Maddie"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mth2-002",
+      "q": "What is the name of the magical place?",
+      "choices": [
+        "The Magic Castle",
+        "The Magic Tree House",
+        "The Magic Ship",
+        "The Magic Car"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mth2-003",
+      "q": "Who is the author?",
+      "choices": [
+        "Jeff Kinney",
+        "Dav Pilkey",
+        "Mary Pope Osborne",
+        "R.J. Palacio"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mth2-004",
+      "q": "What is the name of the tree house's owner?",
+      "choices": [
+        "Jack",
+        "Annie",
+        "Teddy",
+        "Morgan le Fay"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mth2-005",
+      "q": "What is the name of the wizard they help?",
+      "choices": [
+        "Merlin",
+        "Gandalf",
+        "Dumbledore",
+        "Yoda"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mth2-006",
+      "q": "What is the name of the dog?",
+      "choices": [
+        "Fido",
+        "Teddy as a dog in some books",
+        "Rex",
+        "Buddy"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mth2-007",
+      "q": "What is the name of the missions?",
+      "choices": [
+        "Cooking contests",
+        "Flight plans",
+        "Time-travel missions",
+        "Bank ledgers"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mth2-008",
+      "q": "What is the name of the settings?",
+      "choices": [
+        "Only the present",
+        "Only the future",
+        "Only space",
+        "History and fantasy places"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mth2-009",
+      "q": "What is the name of Jack's trait?",
+      "choices": [
+        "He loves books and facts",
+        "He loves cooking",
+        "He loves flying",
+        "He loves banking"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mth2-010",
+      "q": "What is the name of Annie's trait?",
+      "choices": [
+        "She is silent",
+        "She is brave and impulsive",
+        "She is angry",
+        "She is sleepy"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mth2-011",
+      "q": "What is the name of the dinosaurs book?",
+      "choices": [
+        "Knights at Dawn",
+        "Mummies in the Morning",
+        "Dinosaurs Before Dark",
+        "Pirates Past Noon"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mth2-012",
+      "q": "What is the name of the knights book?",
+      "choices": [
+        "Dinosaurs Before Dark",
+        "Mummies in the Morning",
+        "Pirates Past Noon",
+        "Knights at Dawn"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mth2-013",
+      "q": "What is the name of the mummies book?",
+      "choices": [
+        "Mummies in the Morning",
+        "Dinosaurs Before Dark",
+        "Knights at Dawn",
+        "Pirates Past Noon"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mth2-014",
+      "q": "What is the name of the pirates book?",
+      "choices": [
+        "Dinosaurs Before Dark",
+        "Pirates Past Noon",
+        "Knights at Dawn",
+        "Mummies in the Morning"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mth2-015",
+      "q": "What is the name of the tree house's magic?",
+      "choices": [
+        "It cooks",
+        "It flies only",
+        "It travels through time and space",
+        "It banks"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mth2-016",
+      "q": "What is the name of the book's theme?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Only sports",
+        "Adventure and learning"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mth2-017",
+      "q": "What is the name of the series length?",
+      "choices": [
+        "Many books in the series",
+        "One book",
+        "Two books",
+        "Three books"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mth2-018",
+      "q": "What is the name of the magic medallions?",
+      "choices": [
+        "Coins",
+        "Medallions in later books",
+        "Gems",
+        "Rings"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mth2-019",
+      "q": "What is the name of the sister's courage?",
+      "choices": [
+        "Annie is silent",
+        "Annie is angry",
+        "Annie is brave",
+        "Annie is sleepy"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mth2-020",
+      "q": "What is the name of the brother's caution?",
+      "choices": [
+        "Jack is reckless",
+        "Jack is silent",
+        "Jack is sleepy",
+        "Jack is careful"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mth2-021",
+      "q": "What is the name of the title?",
+      "choices": [
+        "Magic Tree House",
+        "Magic Castle",
+        "Magic Ship",
+        "Magic Car"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mth2-022",
+      "q": "What is the name of the genre?",
+      "choices": [
+        "Cooking",
+        "Adventure chapter books",
+        "Banking",
+        "Fashion"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mth2-023",
+      "q": "What is the name of the lesson?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Knowledge is power",
+        "Only sports"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "mth2-024",
+      "q": "What is the name of the reading level?",
+      "choices": [
+        "Picture books only",
+        "College",
+        "Seniors",
+        "Early chapter books"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mth2-025",
+      "q": "What is the name of the heart?",
+      "choices": [
+        "Sibling teamwork",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    }
+  ]
+}
