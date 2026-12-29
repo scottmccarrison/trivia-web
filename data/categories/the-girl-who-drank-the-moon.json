@@ -1,0 +1,281 @@
+{
+  "id": "the-girl-who-drank-the-moon",
+  "name": "The Girl Who Drank the Moon",
+  "questions": [
+    {
+      "id": "gwd-001",
+      "q": "Who is the girl raised by a witch?",
+      "choices": [
+        "Luna",
+        "Xan",
+        "Glerk",
+        "Fyrian"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gwd-002",
+      "q": "What is the name of the witch?",
+      "choices": [
+        "Luna",
+        "Xan",
+        "Glerk",
+        "Fyrian"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gwd-003",
+      "q": "What is the name of the swamp monster?",
+      "choices": [
+        "Xan",
+        "Luna",
+        "Glerk",
+        "Fyrian"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gwd-004",
+      "q": "What is the name of the tiny dragon?",
+      "choices": [
+        "Xan",
+        "Luna",
+        "Glerk",
+        "Fyrian"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gwd-005",
+      "q": "What is the magic the girl drank accidentally?",
+      "choices": [
+        "Moonlight / the magic of the moon",
+        "Soup",
+        "Juice",
+        "Milk"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gwd-006",
+      "q": "Who is the author?",
+      "choices": [
+        "Lois Lowry",
+        "Kelly Barnhill",
+        "R.J. Palacio",
+        "Gary Paulsen"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gwd-007",
+      "q": "What is the name of the town?",
+      "choices": [
+        "The Kingdom",
+        "The City",
+        "The Protectorate",
+        "The Farm"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gwd-008",
+      "q": "What is the name of the yearly sorrow?",
+      "choices": [
+        "A cooking contest",
+        "A dance-off",
+        "A sports game",
+        "A baby is left each year"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gwd-009",
+      "q": "What is the name of the girl's power?",
+      "choices": [
+        "Magic",
+        "Cooking",
+        "Flying",
+        "Banking"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gwd-010",
+      "q": "What is the name of the grandmother figure?",
+      "choices": [
+        "A chef",
+        "Xan raises Luna",
+        "A pilot",
+        "A banker"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gwd-011",
+      "q": "What is the name of the forest?",
+      "choices": [
+        "The mall",
+        "The school",
+        "The dangerous forest",
+        "The bank"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gwd-012",
+      "q": "What is the name of the paper birds?",
+      "choices": [
+        "Real birds",
+        "Plastic birds",
+        "Metal birds",
+        "Paper birds"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gwd-013",
+      "q": "What is the name of the boy in town?",
+      "choices": [
+        "Antain",
+        "Xan",
+        "Glerk",
+        "Fyrian"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gwd-014",
+      "q": "What is the name of the magic's cost?",
+      "choices": [
+        "Magic is free",
+        "Magic has a cost",
+        "Magic is silent",
+        "Magic is asleep"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gwd-015",
+      "q": "What is the name of the book's theme?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Love and sacrifice",
+        "Only sports"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gwd-016",
+      "q": "What is the name of the girl's growth?",
+      "choices": [
+        "She becomes a chef",
+        "She becomes a pilot",
+        "She becomes a banker",
+        "Luna grows into her power"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gwd-017",
+      "q": "What is the name of the ending?",
+      "choices": [
+        "The town is freed",
+        "A cooking contest",
+        "A dance-off",
+        "A sports game"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gwd-018",
+      "q": "What is the name of the genre?",
+      "choices": [
+        "Cooking",
+        "Fantasy",
+        "Banking",
+        "Fashion"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gwd-019",
+      "q": "What is the name of the title?",
+      "choices": [
+        "The Chef",
+        "The Pilot",
+        "The Girl Who Drank the Moon",
+        "The Banker"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gwd-020",
+      "q": "What is the name of the magic's source?",
+      "choices": [
+        "A kitchen",
+        "A cockpit",
+        "A bank",
+        "The moon and the wild"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gwd-021",
+      "q": "What is the name of the heart?",
+      "choices": [
+        "Found family",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gwd-022",
+      "q": "What is the name of the lesson?",
+      "choices": [
+        "Only money",
+        "Love is the strongest magic",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gwd-023",
+      "q": "What is the name of the monster's kindness?",
+      "choices": [
+        "Glerk is mean",
+        "Glerk is silent",
+        "Glerk is kind",
+        "Glerk is sleepy"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gwd-024",
+      "q": "What is the name of the dragon's size?",
+      "choices": [
+        "Giant",
+        "Medium",
+        "Invisible",
+        "Tiny"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gwd-025",
+      "q": "What is the name of the book's award?",
+      "choices": [
+        "Newbery Medal",
+        "Caldecott",
+        "Printz",
+        "Sibert"
+      ],
+      "correct": 0
+    }
+  ]
+}

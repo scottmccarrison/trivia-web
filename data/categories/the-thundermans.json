@@ -1,0 +1,281 @@
+{
+  "id": "the-thundermans",
+  "name": "The Thundermans",
+  "questions": [
+    {
+      "id": "thm-001",
+      "q": "What is the family's secret?",
+      "choices": [
+        "They are a superhero family",
+        "They are a wizard family",
+        "They are an alien family",
+        "They are a pirate family"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "thm-002",
+      "q": "Who is the twin who wants to be a villain?",
+      "choices": [
+        "Max Thunderman",
+        "Phoebe Thunderman",
+        "Chloe Thunderman",
+        "Hank Thunderman"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "thm-003",
+      "q": "Who is the twin who wants to be a hero?",
+      "choices": [
+        "Phoebe Thunderman",
+        "Chloe Thunderman",
+        "Max Thunderman",
+        "Hank Thunderman"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "thm-004",
+      "q": "Who is the dad?",
+      "choices": [
+        "Billy Thunderman",
+        "Max Thunderman",
+        "Phoebe Thunderman",
+        "Hank Thunderman"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "thm-005",
+      "q": "Who is the mom?",
+      "choices": [
+        "Barb Thunderman",
+        "Hank Thunderman",
+        "Phoebe Thunderman",
+        "Max Thunderman"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "thm-006",
+      "q": "Who is the youngest sister?",
+      "choices": [
+        "Phoebe Thunderman",
+        "Chloe Thunderman",
+        "Max Thunderman",
+        "Billy Thunderman"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "thm-007",
+      "q": "Who is the little brother?",
+      "choices": [
+        "Phoebe Thunderman",
+        "Max Thunderman",
+        "Billy Thunderman",
+        "Chloe Thunderman"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "thm-008",
+      "q": "What city is the show set in?",
+      "choices": [
+        "Los Angeles",
+        "Chicago",
+        "New York",
+        "Hiddenville"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "thm-009",
+      "q": "What is the name of the dad's catchphrase energy?",
+      "choices": [
+        "Dad jokes and hero talk",
+        "Only cooking",
+        "Only banking",
+        "Only flying"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "thm-010",
+      "q": "What is the show's network?",
+      "choices": [
+        "Disney Channel",
+        "Nickelodeon",
+        "Cartoon Network",
+        "PBS"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "thm-011",
+      "q": "What is the name of the twins' competition?",
+      "choices": [
+        "Cooking",
+        "Banking",
+        "Hero vs villain",
+        "Flying"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "thm-012",
+      "q": "What is the name of the pet?",
+      "choices": [
+        "A dragon",
+        "A unicorn",
+        "A griffin",
+        "A dog / pet"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "thm-013",
+      "q": "What is the name of the school?",
+      "choices": [
+        "Hiddenville High",
+        "P.S. 38",
+        "Beecher Prep",
+        "Medford High"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "thm-014",
+      "q": "What is the name of the neighbor?",
+      "choices": [
+        "The neighbors know",
+        "The neighbors don't know",
+        "The neighbors are aliens",
+        "The neighbors are robots"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "thm-015",
+      "q": "What is the name of the hero suit?",
+      "choices": [
+        "Chef coats",
+        "Pilot uniforms",
+        "Superhero suits",
+        "Banker suits"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "thm-016",
+      "q": "What is the name of the powers?",
+      "choices": [
+        "Only cooking",
+        "Only banking",
+        "Only flying",
+        "Various superpowers"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "thm-017",
+      "q": "What is the name of the show's tone?",
+      "choices": [
+        "Family superhero comedy",
+        "Horror",
+        "War",
+        "Silent film"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "thm-018",
+      "q": "How do the twins feel about each other?",
+      "choices": [
+        "Rivalry and love",
+        "Anger",
+        "Sleep",
+        "Boredom"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "thm-019",
+      "q": "What is the name of the villain group?",
+      "choices": [
+        "Space pirates",
+        "Farm villains",
+        "Villains of Hiddenville",
+        "Bank robbers"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "thm-020",
+      "q": "What is the name of the hero group?",
+      "choices": [
+        "The Avengers",
+        "The Justice League",
+        "The X-Men",
+        "The Thundermans"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "thm-021",
+      "q": "What is the name of the show's heart?",
+      "choices": [
+        "Family and identity",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "thm-022",
+      "q": "What is the name of the powers at home?",
+      "choices": [
+        "Powers are neat",
+        "Powers at home are messy",
+        "Powers are gone",
+        "Powers are silent"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "thm-023",
+      "q": "What is the name of the show's network again?",
+      "choices": [
+        "Disney Channel",
+        "Cartoon Network",
+        "Nickelodeon",
+        "PBS"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "thm-024",
+      "q": "What is the name of the title?",
+      "choices": [
+        "Henry Danger",
+        "iCarly",
+        "Victorious",
+        "The Thundermans"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "thm-025",
+      "q": "What is the name of the show's message?",
+      "choices": [
+        "Be yourself",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    }
+  ]
+}
