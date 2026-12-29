@@ -103,7 +103,7 @@
     },
     {
       "id": "bkb-010",
-      "q": "What is the inner diameter of a basketball rim, in inches?",
+      "q": "How wide is a basketball rim from the inside?",
       "choices": [
         "15 inches",
         "18 inches",
@@ -169,7 +169,7 @@
     },
     {
       "id": "bkb-016",
-      "q": "What is the distance from the baseline to the free-throw line on an NBA court, in feet?",
+      "q": "How far is the free-throw line from the baseline?",
       "choices": [
         "12 feet",
         "15 feet",

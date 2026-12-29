@@ -70,7 +70,7 @@
     },
     {
       "id": "acg-007",
-      "q": "What is the name of the seasonal bug-catching?",
+      "q": "What do you do with a net in the seasons?",
       "choices": [
         "Fishing only",
         "Mining only",
@@ -81,7 +81,7 @@
     },
     {
       "id": "acg-008",
-      "q": "What is the name of the fishing mechanic?",
+      "q": "What do you do with a rod in the water?",
       "choices": [
         "Bug catching only",
         "Mining only",
@@ -92,7 +92,7 @@
     },
     {
       "id": "acg-009",
-      "q": "What is the name of the fossil hunting?",
+      "q": "What do you dig up in the ground and donate?",
       "choices": [
         "Fossil hunting",
         "Bug catching",
@@ -213,7 +213,7 @@
     },
     {
       "id": "acg-020",
-      "q": "What is the name of the island designer tool?",
+      "q": "What is the creative tool for changing the map called?",
       "choices": [
         "Town Designer",
         "Home Designer",
@@ -257,7 +257,7 @@
     },
     {
       "id": "acg-024",
-      "q": "What is the name of the island's fruit?",
+      "q": "What does each island grow that is unique to it?",
       "choices": [
         "Native grain",
         "Native vegetable",

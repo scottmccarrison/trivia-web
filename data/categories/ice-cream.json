@@ -4,7 +4,7 @@
   "questions": [
     {
       "id": "icr-001",
-      "q": "What is the classic frozen dessert made with cream and sugar?",
+      "q": "What is the classic frozen dairy dessert?",
       "choices": [
         "Ice cream",
         "Sorbet",
@@ -37,7 +37,7 @@
     },
     {
       "id": "icr-004",
-      "q": "What is the name of the ice cream served in a cone?",
+      "q": "What is the pointed wafer that holds a scoop?",
       "choices": [
         "Sundae",
         "Split",
@@ -191,7 +191,7 @@
     },
     {
       "id": "icr-018",
-      "q": "What is the name of the soft-serve ice cream?",
+      "q": "What is the creamy treat pulled from a machine?",
       "choices": [
         "Gelato",
         "Soft serve",
@@ -257,7 +257,7 @@
     },
     {
       "id": "icr-024",
-      "q": "What is the name of the ice cream in a dish?",
+      "q": "How is ice cream served in a small bowl?",
       "choices": [
         "Cone",
         "Sandwich",
