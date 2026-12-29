@@ -331,6 +331,226 @@
         "Ravenclaw"
       ],
       "correct": 1
+    },
+    {
+      "id": "hp-031",
+      "q": "What is the name of the wizarding bank?",
+      "choices": [
+        "Diagon Alley",
+        "Hogsmeade",
+        "Gringotts",
+        "Hogwarts"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp-032",
+      "q": "What is the name of the shopping street for wizards?",
+      "choices": [
+        "Hogsmeade",
+        "Knockturn Alley",
+        "Privet Drive",
+        "Diagon Alley"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp-033",
+      "q": "What is the name of the school newspaper?",
+      "choices": [
+        "The Daily Prophet",
+        "The Quibbler",
+        "The Owl Post",
+        "The Daily Owl"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp-034",
+      "q": "Who is the mean teacher who turns into a cat?",
+      "choices": [
+        "Professor Snape",
+        "Professor McGonagall",
+        "Professor Sprout",
+        "Professor Flitwick"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp-035",
+      "q": "What is the name of the dark arts teacher in the first book?",
+      "choices": [
+        "Lockhart",
+        "Lupin",
+        "Quirrell",
+        "Moody"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp-036",
+      "q": "What is hidden under the trapdoor?",
+      "choices": [
+        "The Elder Wand",
+        "The Resurrection Stone",
+        "The Cloak",
+        "The Sorcerer's Stone"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp-037",
+      "q": "What is the name of the dog with three heads?",
+      "choices": [
+        "Fluffy",
+        "Fang",
+        "Buckbeak",
+        "Crookshanks"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp-038",
+      "q": "What is the name of the sport played on broomsticks?",
+      "choices": [
+        "Football",
+        "Quidditch",
+        "Soccer",
+        "Tennis"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp-039",
+      "q": "What is the name of the ball Harry catches?",
+      "choices": [
+        "The Quaffle",
+        "The Bludger",
+        "The Golden Snitch",
+        "The Gobstone"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp-040",
+      "q": "What house is the clever house?",
+      "choices": [
+        "Gryffindor",
+        "Slytherin",
+        "Hufflepuff",
+        "Ravenclaw"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp-041",
+      "q": "What is the name of the school's forest?",
+      "choices": [
+        "The Forbidden Forest",
+        "The Dark Forest",
+        "The Green Forest",
+        "The Big Forest"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp-042",
+      "q": "What is the name of the wizard prison?",
+      "choices": [
+        "Gringotts",
+        "Azkaban",
+        "Hogwarts",
+        "Hogsmeade"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp-043",
+      "q": "What is the name of the boy who is Harry's rival?",
+      "choices": [
+        "Ron Weasley",
+        "Neville Longbottom",
+        "Draco Malfoy",
+        "Seamus Finnigan"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp-044",
+      "q": "What is the name of the girl who is a bookworm?",
+      "choices": [
+        "Ginny Weasley",
+        "Luna Lovegood",
+        "Lavender Brown",
+        "Hermione Granger"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp-045",
+      "q": "What is the name of the Weasley twin pranksters?",
+      "choices": [
+        "Fred and George",
+        "Ron and Ginny",
+        "Percy and Molly",
+        "Arthur and Molly"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp-046",
+      "q": "What is the name of the ghost of the bathroom?",
+      "choices": [
+        "Nearly Headless Nick",
+        "Moaning Myrtle",
+        "The Grey Lady",
+        "The Bloody Baron"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp-047",
+      "q": "What is the name of the moving staircase?",
+      "choices": [
+        "The elevator",
+        "The escalator",
+        "The moving staircases",
+        "The ladder"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp-048",
+      "q": "What is the name of the sorting hat?",
+      "choices": [
+        "The Wizard Hat",
+        "The Big Hat",
+        "The Magic Hat",
+        "The Sorting Hat"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp-049",
+      "q": "What is the name of Harry's uncle?",
+      "choices": [
+        "Vernon Dursley",
+        "Severus Snape",
+        "Rubeus Hagrid",
+        "Albus Dumbledore"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp-050",
+      "q": "What is the name of Harry's aunt?",
+      "choices": [
+        "Molly Weasley",
+        "Petunia Dursley",
+        "Minerva McGonagall",
+        "Dolores Umbridge"
+      ],
+      "correct": 1
     }
   ]
 }
