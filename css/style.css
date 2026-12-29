@@ -44,28 +44,24 @@ input {
   --chrome-h: 60px;
 }
 
+/* Replaced by the per-overlay .overlay-strip; never shown. */
 #chrome {
-  position: sticky;
-  top: 0;
-  z-index: 40;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  min-height: var(--chrome-h);
-  padding: 10px 12px calc(10px + env(safe-area-inset-top, 0)) 12px;
-  padding-top: calc(10px + env(safe-area-inset-top, 0));
-  background: rgba(11, 11, 15, 0.92);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-  backdrop-filter: blur(8px);
-}
-
-#chrome.hidden {
   display: none;
 }
 
 #chrome-left,
 #chrome-right {
   flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+/* Shrinkable (not clipped) so the strip can reflow before anything overflows. */
+#chrome-right {
+  flex: 0 1 auto;
+  justify-content: flex-end;
 }
 
 #chrome-center {
@@ -136,20 +132,26 @@ input {
 
 /* ---------- overlays ---------- */
 
+/* Every overlay is a flex column: an optional fixed-size strip, then a
+   scroll area. `--overlay-pad` is the gap between the card and whatever sits
+   above and below it. */
 .overlay {
+  --overlay-pad: 16px;
+  --overlay-pad-top: var(--overlay-pad);
   position: fixed;
   inset: 0;
   z-index: 20;
   display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: center;
-  padding: 16px;
-  /* Keep content clear of sticky #chrome (z-index 40). */
-  padding-top: calc(var(--chrome-h) + 12px + env(safe-area-inset-top, 0));
-  padding-bottom: calc(16px + env(safe-area-inset-bottom, 0));
   background: rgba(11, 11, 15, 0.72);
-  overflow-y: auto;
-  -webkit-overflow-scrolling: touch;
+  overflow: hidden;
+}
+
+/* Dialog screens get their room/Live/Leave strip inside the scroll area.
+   This fallback is for any dialog screen without a strip of its own. */
+.overlay:not(.overlay-game, .overlay-top) {
+  --overlay-pad-top: var(--overlay-pad);
 }
 
 .overlay[hidden],
@@ -163,10 +165,104 @@ input {
 }
 
 .overlay-game {
-  align-items: flex-start;
   background: rgba(11, 11, 15, 0.55);
   /* Explicit top offset so Q n/m + dots sit below chrome at 390x844. */
-  padding-top: calc(var(--chrome-h) + 12px + env(safe-area-inset-top, 0));
+  --overlay-pad-top: calc(var(--chrome-h) + 12px + env(safe-area-inset-top, 0));
+}
+
+/* Room code, Live badge and Leave. A normal flex item rather than a sticky
+   header, so whatever is below it can never be hidden underneath it. */
+.overlay-strip {
+  flex: 0 0 auto;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: var(--chrome-h);
+  padding: calc(10px + env(safe-area-inset-top, 0)) 12px 10px;
+}
+
+/* Strip on a dialog screen sits inside the card's scroll area. */
+.overlay-body > .overlay-strip {
+  align-self: stretch;
+  margin: calc(0px - var(--overlay-pad-top)) calc(0px - var(--overlay-pad)) 10px;
+  padding-inline: var(--overlay-pad);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(11, 11, 15, 0.72);
+}
+
+/* Narrow phones (320-430px): keep the whole strip on screen. Live drops its
+   dot, the code pill tightens, Leave gets a shorter tap label, and the Next
+   label may wrap to two lines instead of pushing mute off the edge. */
+@media (max-width: 440px) {
+  .overlay-strip {
+    gap: 6px;
+    padding-inline: 8px;
+  }
+
+  #chrome-left,
+  #chrome-right {
+    gap: 6px;
+  }
+
+  .overlay-strip-spacer {
+    flex: 0 0 0;
+  }
+
+  .room-pill {
+    padding: 4px 8px;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+  }
+
+  .conn-badge {
+    padding: 3px 6px;
+  }
+
+  .conn-badge::before {
+    display: none;
+  }
+
+  .overlay-strip .btn-sm {
+    padding: 6px 10px;
+  }
+
+  #btn-next-question-chrome {
+    min-height: 32px;
+    white-space: normal;
+    text-align: center;
+    line-height: 1.15;
+  }
+}
+
+.overlay-strip-spacer {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+/* Scroll area around a screen's card. */
+.overlay-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  padding: var(--overlay-pad-top) var(--overlay-pad) calc(var(--overlay-pad) + env(safe-area-inset-bottom, 0));
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Centre a dialog card while it fits; when it doesn't, it starts at the top
+   of the scroll area and scrolls from there. `auto` margins (not
+   align-items: center) keep the top of a tall card reachable on short
+   screens such as a phone in landscape. */
+.overlay-body > .card {
+  margin-block: auto;
+}
+
+.overlay-game > .overlay-body > .card,
+.overlay-game > .overlay-body > .game-panel {
+  margin-block: 0 auto;
 }
 
 .card,
@@ -326,12 +422,13 @@ input#join-code {
   margin-top: 4px;
 }
 
-/* Request-a-category icon on the home card. `.card.home-card` (not
-   `.home-card`) so this beats the later `.card` padding. */
+/* Request-a-category icon on the home card. The card's bottom padding makes
+   room for the icon so it never crowds the Join / Watch row. `.card.home-card`
+   (not `.home-card`) so this beats the later `.card` padding. */
 .card.home-card {
   position: relative;
-  /* Bottom strip so the request icon never crowds the Join / Watch row. */
-  padding-bottom: 72px;
+  --home-pad-bottom: 72px;
+  padding-bottom: var(--home-pad-bottom);
 }
 
 #reqcat-input {
@@ -1715,6 +1812,263 @@ input#join-code {
 
   .funnel-progress {
     gap: 5px;
+  }
+}
+
+@media (min-width: 720px) {
+  .answer-tiles {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ---------- game length + reactions + wager ---------- */
+
+.qcount-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+  flex-wrap: wrap;
+}
+
+.qcount-label {
+  font-size: 13px;
+  opacity: 0.75;
+}
+
+.qcount-options {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.qcount-btn {
+  min-width: 40px;
+  min-height: 36px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: #1a1a24;
+  color: #c8c8d4;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.qcount-btn.is-on {
+  background: #3b6dff;
+  border-color: transparent;
+  color: #fff;
+}
+
+.qcount-note {
+  font-size: 13px;
+  opacity: 0.7;
+  margin-left: auto;
+}
+
+.react-bar {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin: 10px 0 4px;
+  flex-wrap: wrap;
+}
+
+.react-bar.is-scroll {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  justify-content: flex-start;
+  padding-bottom: 4px;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+
+.react-btn {
+  min-width: 42px;
+  min-height: 40px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: #1a1a24;
+  cursor: pointer;
+  font-size: 18px;
+  line-height: 1;
+  flex: 0 0 auto;
+}
+
+.react-btn:active,
+.react-btn.is-pressed {
+  transform: scale(0.92);
+  background: #2a2a3a;
+}
+
+.react-float {
+  position: absolute;
+  font-size: 28px;
+  pointer-events: none;
+  z-index: 30;
+  animation: react-float 2.6s ease-out forwards;
+}
+
+@keyframes react-float {
+  0% {
+    opacity: 0;
+    transform: translateY(12px) scale(0.8);
+  }
+  12% {
+    opacity: 1;
+    transform: translateY(0) scale(1.05);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-110px) scale(1);
+  }
+}
+
+.wager-input {
+  width: 100%;
+  max-width: 220px;
+  margin: 12px auto;
+  display: block;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: #1a1a24;
+  color: #f0f0f5;
+  font-size: 22px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.wager-presets {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+/* Same box as funnel Next: only color flips when enabled. */
+.btn-primary:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Same look as the 🐞 report button, but a real 44px target for a thumb. */
+.q-report-btn.req-cat-btn {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  width: 44px;
+  height: 44px;
+  font-size: 19px;
+  opacity: 0.9;
+}
+
+/* Short screens (phones in landscape): tighten the vertical rhythm so the
+   whole home card, request button included, fits without scrolling, and cap
+   the tall scrolling lists so the lobby and funnel stay usable. */
+@media (max-height: 460px) {
+  .overlay {
+    --overlay-pad: 8px;
+  }
+
+  .overlay:not(.overlay-game, .overlay-top) {
+    --overlay-pad-top: var(--overlay-pad);
+  }
+
+  .overlay-game {
+    --overlay-pad-top: calc(var(--chrome-h) + 8px + env(safe-area-inset-top, 0));
+  }
+
+  .overlay-strip {
+    min-height: 48px;
+    padding-top: calc(6px + env(safe-area-inset-top, 0));
+    padding-bottom: 6px;
+  }
+
+  .card {
+    padding-top: 14px;
+    padding-bottom: 14px;
+  }
+
+  .card.home-card {
+    --home-pad-bottom: 60px;
+  }
+
+  .title {
+    font-size: 22px;
+    margin-bottom: 2px;
+  }
+
+  .subtitle {
+    margin-bottom: 8px;
+  }
+
+  .status {
+    margin-top: 6px;
+    min-height: 1.2em;
+  }
+
+  .btn {
+    min-height: 44px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+
+  input[type='text'] {
+    min-height: 44px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+
+  .divider {
+    margin: 8px 0;
+  }
+
+  .join-row .btn {
+    min-width: 84px;
+  }
+
+  .actions {
+    margin-top: 10px;
+  }
+
+  .roster {
+    max-height: 24vh;
+  }
+
+  .funnel-grid {
+    max-height: min(26vh, 420px);
+  }
+
+  .funnel-topic {
+    margin: 8px 0 4px;
+  }
+
+  .cat-card {
+    min-height: 56px;
+  }
+
+  .funnel-topic-tools .btn-sm {
+    min-height: 40px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+  }
+
+  .funnel-search {
+    margin-bottom: 6px;
+  }
+
+  .qcount-row {
+    margin: 6px 0;
+  }
+
+  .react-bar {
+    margin: 6px 0 4px;
+  }
+
+  .podium {
+    min-height: 84px;
+    margin: 4px 0 8px;
   }
 }
 

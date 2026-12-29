@@ -298,10 +298,7 @@ const app = {
         el.classList.add('hidden');
       }
     }
-    const chrome = document.getElementById('chrome');
-    if (chrome) {
-      chrome.classList.toggle('hidden', name === 'home' || name === 'nickname');
-    }
+    mountOverlayStrip(name);
     const roomPill = document.getElementById('chrome-room');
     if (roomPill) {
       if (app.state.roomCode) {
@@ -311,6 +308,7 @@ const app = {
         roomPill.hidden = true;
       }
     }
+    updateStripNext(name);
   },
 
   /** @returns {string} */
@@ -367,6 +365,84 @@ const lobby = initLobby(app);
 // OVERLAYS so it stacks over the home screen instead of replacing it.
 let reqCatLastFocus = null;
 let reqCatOpen = false;
+
+// Screens that show the room code / Live badge / Leave strip above their card
+// (all except home, the nickname prompt and the stacked request dialog).
+const STRIP_OVERLAYS = new Set([
+  'lobby', 'funnel', 'category', 'vote',
+  'question', 'reveal', 'wager', 'scoreboard', 'final',
+]);
+
+/**
+ * Room code, Live badge, Next, Leave and mute live in one strip that is shown
+ * at the top of the active in-game screen (so nothing can scroll underneath
+ * it). The elements have fixed ids, so move the same nodes into the active
+ * screen's strip. A strip is never cloned twice: the first mount moves the
+ * one that lives in index.html (inside the template) onto the page, and every
+ * later screen reuses that single node.
+ * @param {string} name overlay name
+ */
+function mountOverlayStrip(name) {
+  if (!STRIP_OVERLAYS.has(name)) return;
+  const body = document.querySelector(`#overlay-${name} > .overlay-body`);
+  const tpl = /** @type {HTMLTemplateElement|null} */ (
+    document.getElementById('tpl-overlay-strip')
+  );
+  if (!body || !tpl) return;
+  let strip = /** @type {HTMLElement|null} */ (body.querySelector(':scope > .overlay-strip'));
+  if (!strip) {
+    strip = /** @type {HTMLElement} */ (
+      document.querySelector('.overlay > .overlay-body > .overlay-strip') ||
+      tpl.content.querySelector('.overlay-strip')
+    );
+    body.insertBefore(strip, body.firstChild);
+  }
+  const left = strip.querySelector('#chrome-left');
+  const right = strip.querySelector('#chrome-right');
+  for (const id of ['chrome-room', 'conn-badge']) {
+    const el = strip.querySelector(`#${id}`) || document.getElementById(id);
+    if (el && left && el.parentNode !== left) left.appendChild(el);
+  }
+  // "Leave" on wide screens, "Exit" on phones, without depending on CSS order.
+  const leave = strip.querySelector('#btn-leave');
+  if (leave) {
+    const full = leave.querySelector('.leave-label-full');
+    const short = leave.querySelector('.leave-label-short');
+    const narrow = window.matchMedia('(max-width: 440px)').matches;
+    if (full) full.hidden = narrow;
+    if (short) short.hidden = !narrow;
+  }
+  // Keep the strip's fixed order: mute, Leave, Next (Next outermost, so it
+  // never shifts sideways when it appears).
+  ['mute-btn', 'btn-leave', 'btn-next-question-chrome'].forEach((id, i) => {
+    const el = strip.querySelector(`#${id}`) || document.getElementById(id);
+    const at = right ? right.children[i] : null;
+    if (el && right && el !== at) right.insertBefore(el, at || null);
+  });
+}
+
+/**
+ * The strip's Next button: on a question it skips to the results, on the
+ * results it goes to the scoreboard. On the scoreboard scoreboard.js labels it
+ * ("Next question" / "Final standings") and owns the click.
+ * @param {string} name overlay name
+ */
+function updateStripNext(name) {
+  const btn = /** @type {HTMLButtonElement|null} */ (
+    document.getElementById('btn-next-question-chrome')
+  );
+  if (!btn) return;
+  if (name === 'scoreboard') return;
+  const host = app.isSelfHost();
+  const show = host && (name === 'question' || name === 'reveal');
+  btn.classList.toggle('hidden', !show);
+  if (!show) return;
+  btn.textContent = name === 'question' ? 'Show results' : 'Scoreboard';
+  btn.onclick = () => {
+    if (app.net) app.net.sendHostSkipQuestion();
+  };
+}
+
 /**
  * Normalize a funnel snapshot. Picks are private: keep only `myPicks`
  * for this client. Drop any full playerId → picks map if present.
@@ -600,6 +676,8 @@ function handleMessage(data) {
         if (nextBtn) nextBtn.classList.toggle('hidden', !host);
         if (chromeNext) chromeNext.classList.toggle('hidden', !host);
         if (waitEl) waitEl.classList.toggle('hidden', host);
+      } else if (app.activeOverlay() === 'question' || app.activeOverlay() === 'reveal') {
+        updateStripNext(app.activeOverlay());
       }
       break;
     }
@@ -1329,8 +1407,11 @@ function wireCategoryRequest() {
     send();
   });
   input.addEventListener('input', () => setStatus(''));
+  // Backdrop tap closes the dialog. The tap lands on the scroll area that
+  // wraps the card, not on the overlay element itself, so test for both.
   dialog.addEventListener('click', (e) => {
-    if (e.target === dialog) close();
+    const t = /** @type {HTMLElement} */ (e.target);
+    if (t === dialog || t.classList.contains('overlay-body')) close();
   });
   document.addEventListener('keydown', (e) => {
     if (!reqCatOpen) return;
@@ -1427,6 +1508,9 @@ function boot() {
   initConfetti(/** @type {HTMLCanvasElement} */ (document.getElementById('confetti')));
   wireHome();
   wireCategoryRequest();
+  window.matchMedia('(max-width: 440px)').addEventListener('change', () => {
+    mountOverlayStrip(app.activeOverlay());
+  });
   wireNickname();
   wireChrome();
   wireReactionBars();
