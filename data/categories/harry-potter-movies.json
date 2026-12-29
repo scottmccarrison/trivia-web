@@ -551,6 +551,281 @@
         "Durmstrang"
       ],
       "correct": 0
+    },
+    {
+      "id": "hpm-051",
+      "q": "Who plays Harry Potter in the films?",
+      "choices": [
+        "Rupert Grint",
+        "Emma Watson",
+        "Daniel Radcliffe",
+        "Tom Felton"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hpm-052",
+      "q": "Who plays Ron Weasley in the films?",
+      "choices": [
+        "Daniel Radcliffe",
+        "Emma Watson",
+        "Tom Felton",
+        "Rupert Grint"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hpm-053",
+      "q": "Who plays Hermione Granger in the films?",
+      "choices": [
+        "Emma Watson",
+        "Daniel Radcliffe",
+        "Rupert Grint",
+        "Bonnie Wright"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hpm-054",
+      "q": "Who plays Draco Malfoy in the films?",
+      "choices": [
+        "Daniel Radcliffe",
+        "Tom Felton",
+        "Rupert Grint",
+        "Matthew Lewis"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hpm-055",
+      "q": "Who plays Hagrid in the films?",
+      "choices": [
+        "Alan Rickman",
+        "Maggie Smith",
+        "Robbie Coltrane",
+        "Michael Gambon"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hpm-056",
+      "q": "Who plays Snape in the films?",
+      "choices": [
+        "Robbie Coltrane",
+        "Maggie Smith",
+        "Michael Gambon",
+        "Alan Rickman"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hpm-057",
+      "q": "Who plays McGonagall in the films?",
+      "choices": [
+        "Maggie Smith",
+        "Alan Rickman",
+        "Robbie Coltrane",
+        "Emma Thompson"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hpm-058",
+      "q": "Who plays Dumbledore in the later films?",
+      "choices": [
+        "Richard Harris",
+        "Michael Gambon",
+        "Alan Rickman",
+        "Robbie Coltrane"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hpm-059",
+      "q": "Who plays Voldemort in the films?",
+      "choices": [
+        "Alan Rickman",
+        "Jason Isaacs",
+        "Ralph Fiennes",
+        "Brendan Gleeson"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hpm-060",
+      "q": "Who plays Sirius Black in the films?",
+      "choices": [
+        "David Thewlis",
+        "Timothy Spall",
+        "Brendan Gleeson",
+        "Gary Oldman"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hpm-061",
+      "q": "Who plays Lupin in the films?",
+      "choices": [
+        "David Thewlis",
+        "Gary Oldman",
+        "Timothy Spall",
+        "Alan Rickman"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hpm-062",
+      "q": "Who plays Umbridge in the films?",
+      "choices": [
+        "Emma Thompson",
+        "Imelda Staunton",
+        "Maggie Smith",
+        "Julie Walters"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hpm-063",
+      "q": "Who plays Bellatrix in the films?",
+      "choices": [
+        "Imelda Staunton",
+        "Emma Thompson",
+        "Helena Bonham Carter",
+        "Maggie Smith"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hpm-064",
+      "q": "What is the name of the first film?",
+      "choices": [
+        "The Chamber of Secrets",
+        "The Prisoner of Azkaban",
+        "The Goblet of Fire",
+        "The Sorcerer's Stone"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hpm-065",
+      "q": "What is the name of the second film?",
+      "choices": [
+        "The Chamber of Secrets",
+        "The Sorcerer's Stone",
+        "The Prisoner of Azkaban",
+        "The Goblet of Fire"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hpm-066",
+      "q": "What is the name of the third film?",
+      "choices": [
+        "The Sorcerer's Stone",
+        "The Prisoner of Azkaban",
+        "The Chamber of Secrets",
+        "The Goblet of Fire"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hpm-067",
+      "q": "What is the name of the fourth film?",
+      "choices": [
+        "The Order of the Phoenix",
+        "The Half-Blood Prince",
+        "The Goblet of Fire",
+        "The Deathly Hallows"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hpm-068",
+      "q": "What is the name of the fifth film?",
+      "choices": [
+        "The Goblet of Fire",
+        "The Half-Blood Prince",
+        "The Deathly Hallows",
+        "The Order of the Phoenix"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hpm-069",
+      "q": "What is the name of the sixth film?",
+      "choices": [
+        "The Half-Blood Prince",
+        "The Order of the Phoenix",
+        "The Deathly Hallows",
+        "The Goblet of Fire"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hpm-070",
+      "q": "What is the name of the seventh film?",
+      "choices": [
+        "The Half-Blood Prince",
+        "The Deathly Hallows",
+        "The Order of the Phoenix",
+        "The Goblet of Fire"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hpm-071",
+      "q": "What is the name of the film series' composer?",
+      "choices": [
+        "Hans Zimmer",
+        "John Williams",
+        "John Williams then others",
+        "Danny Elfman"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hpm-072",
+      "q": "What is the name of the film series' theme?",
+      "choices": [
+        "A cooking theme",
+        "A flight theme",
+        "A bank theme",
+        "Hedwig's Theme"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hpm-073",
+      "q": "What is the name of the film series' studio?",
+      "choices": [
+        "Warner Bros.",
+        "Disney",
+        "Universal",
+        "Paramount"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hpm-074",
+      "q": "What draws viewers to the film series?",
+      "choices": [
+        "Magical adventure",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hpm-075",
+      "q": "What is the name of the film series' heart?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Friendship and courage",
+        "Only sports"
+      ],
+      "correct": 2
     }
   ]
 }

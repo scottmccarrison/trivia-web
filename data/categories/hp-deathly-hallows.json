@@ -1,0 +1,281 @@
+{
+  "id": "hp-deathly-hallows",
+  "name": "Harry Potter and the Deathly Hallows",
+  "questions": [
+    {
+      "id": "hp7-001",
+      "q": "What are the three Deathly Hallows?",
+      "choices": [
+        "The Elder Wand, the Resurrection Stone, and the Cloak of Invisibility",
+        "The Elder Wand only",
+        "The Cloak only",
+        "The Stone only"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp7-002",
+      "q": "What are the objects that hold Voldemort's soul pieces?",
+      "choices": [
+        "The Hallows",
+        "Horcruxes",
+        "The Wands",
+        "The Stones"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp7-003",
+      "q": "What is the name of the camping journey?",
+      "choices": [
+        "A cooking trip",
+        "A flight trip",
+        "The hunt for Horcruxes",
+        "A bank trip"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp7-004",
+      "q": "What is the name of the locket Horcrux?",
+      "choices": [
+        "Hufflepuff's cup",
+        "Ravenclaw's diadem",
+        "Nagini",
+        "Slytherin's locket"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp7-005",
+      "q": "What is the name of the cup Horcrux?",
+      "choices": [
+        "Hufflepuff's cup",
+        "Slytherin's locket",
+        "Ravenclaw's diadem",
+        "Nagini"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp7-006",
+      "q": "What is the name of the diadem Horcrux?",
+      "choices": [
+        "Slytherin's locket",
+        "Ravenclaw's diadem",
+        "Hufflepuff's cup",
+        "Nagini"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp7-007",
+      "q": "What is the name of the snake Horcrux?",
+      "choices": [
+        "Norbert",
+        "Fluffy",
+        "Nagini",
+        "Fang"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp7-008",
+      "q": "What is the name of the snitch Harry inherits?",
+      "choices": [
+        "The Quaffle",
+        "The Bludger",
+        "The Gobstone",
+        "The Golden Snitch"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp7-009",
+      "q": "What does the snitch say when Harry catches it?",
+      "choices": [
+        "I open at the close",
+        "Open sesame",
+        "Hello there",
+        "Good morning"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp7-010",
+      "q": "What is the name of the village they visit?",
+      "choices": [
+        "Hogsmeade",
+        "Godric's Hollow",
+        "Diagon Alley",
+        "Little Whinging"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp7-011",
+      "q": "What is the name of the Deathly Hallows symbol?",
+      "choices": [
+        "A cooking pot",
+        "A flying machine",
+        "A triangle with a circle and line",
+        "A bank ledger"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp7-012",
+      "q": "What is the name of the Gringotts break-in?",
+      "choices": [
+        "A cooking contest",
+        "A dance-off",
+        "A sports game",
+        "The Gringotts heist"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp7-013",
+      "q": "What dragon do they escape Gringotts on?",
+      "choices": [
+        "A blind dragon",
+        "A phoenix",
+        "A hippogriff",
+        "A thestral"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp7-014",
+      "q": "What is the fight at the school called?",
+      "choices": [
+        "A cooking contest",
+        "The Battle of Hogwarts",
+        "A dance-off",
+        "A sports game"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp7-015",
+      "q": "Who kills Snape?",
+      "choices": [
+        "Harry Potter",
+        "Ron Weasley",
+        "Nagini / Voldemort",
+        "Hermione Granger"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp7-016",
+      "q": "What does Harry learn from Snape's memories?",
+      "choices": [
+        "Snape loved cooking",
+        "Snape loved flying",
+        "Snape loved banking",
+        "Snape loved Lily"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp7-017",
+      "q": "What is the name of the stone Harry uses in the forest?",
+      "choices": [
+        "The Resurrection Stone",
+        "The Elder Wand",
+        "The Cloak",
+        "The Snitch"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp7-018",
+      "q": "Who walks with Harry in the forest?",
+      "choices": [
+        "Chefs",
+        "His parents and loved ones",
+        "Pilots",
+        "Bankers"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp7-019",
+      "q": "What does Voldemort use against Harry?",
+      "choices": [
+        "A cooking pot",
+        "A flying machine",
+        "The Killing Curse",
+        "A bank ledger"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp7-020",
+      "q": "What is the name of the elder wand's true master?",
+      "choices": [
+        "Voldemort",
+        "Snape",
+        "Dumbledore",
+        "Harry Potter"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp7-021",
+      "q": "Who kills Voldemort in the end?",
+      "choices": [
+        "Voldemort's own curse rebounds",
+        "Harry cooks",
+        "Harry flies",
+        "Harry banks"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hp7-022",
+      "q": "What is the name of the epilogue?",
+      "choices": [
+        "A cooking contest",
+        "Nineteen years later",
+        "A dance-off",
+        "A sports game"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hp7-023",
+      "q": "What is the name of the book's theme?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Love and sacrifice",
+        "Only sports"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "hp7-024",
+      "q": "What is the name of the ending?",
+      "choices": [
+        "A cooking contest",
+        "A dance-off",
+        "A sports game",
+        "The wizarding world is free"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "hp7-025",
+      "q": "What is the name of the Deathly Hallows tale?",
+      "choices": [
+        "The Tale of the Three Brothers",
+        "A cooking tale",
+        "A flight tale",
+        "A bank tale"
+      ],
+      "correct": 0
+    }
+  ]
+}

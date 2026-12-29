@@ -1,0 +1,281 @@
+{
+  "id": "percy-sea-of-monsters",
+  "name": "Percy Jackson: The Sea of Monsters",
+  "questions": [
+    {
+      "id": "pj2-001",
+      "q": "Who is Percy's half-brother in this book?",
+      "choices": [
+        "Tyson",
+        "Grover",
+        "Annabeth",
+        "Luke"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pj2-002",
+      "q": "What kind of creature is Tyson?",
+      "choices": [
+        "A satyr",
+        "A Cyclops",
+        "A centaur",
+        "A harpy"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pj2-003",
+      "q": "What is the name of the magical item that heals the camp?",
+      "choices": [
+        "The Elder Wand",
+        "The Cloak",
+        "The Golden Fleece",
+        "The Stone"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pj2-004",
+      "q": "Where is Grover being held?",
+      "choices": [
+        "A kitchen",
+        "A cockpit",
+        "A bank",
+        "Polyphemus's island"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pj2-005",
+      "q": "Who is the cyclops who captures Grover?",
+      "choices": [
+        "Polyphemus",
+        "Tyson",
+        "Luke",
+        "Chiron"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pj2-006",
+      "q": "Who is the new villain at camp?",
+      "choices": [
+        "Grover",
+        "Luke Castellan",
+        "Annabeth",
+        "Tyson"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pj2-007",
+      "q": "What is the name of the camp's protective tree?",
+      "choices": [
+        "A kitchen tree",
+        "A flight tree",
+        "Thalia's tree",
+        "A bank tree"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pj2-008",
+      "q": "Who is Thalia?",
+      "choices": [
+        "A chef",
+        "A pilot",
+        "A banker",
+        "Zeus's daughter who became the tree"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pj2-009",
+      "q": "What is the name of the ship they travel on?",
+      "choices": [
+        "The Queen Anne's Revenge / cruise ship",
+        "A spaceship",
+        "A boat only",
+        "A train"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pj2-010",
+      "q": "What is the name of the sea they sail?",
+      "choices": [
+        "The Atlantic",
+        "The Sea of Monsters",
+        "The Pacific",
+        "The Indian Ocean"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pj2-011",
+      "q": "What is the name of the island with the cyclops?",
+      "choices": [
+        "Ithaca",
+        "Troy",
+        "Polyphemus's island",
+        "Olympus"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pj2-012",
+      "q": "What is the name of the prophecy about the camp?",
+      "choices": [
+        "A cooking prophecy",
+        "A flight prophecy",
+        "A bank prophecy",
+        "The Great Prophecy"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pj2-013",
+      "q": "Who is the activity director who is not a god?",
+      "choices": [
+        "Chiron",
+        "Mr. D",
+        "Luke",
+        "Grover"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pj2-014",
+      "q": "What is the name of the store they visit?",
+      "choices": [
+        "A kitchen",
+        "A water park / Auntie Em's",
+        "A cockpit",
+        "A bank"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pj2-015",
+      "q": "What is the name of the book's theme?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Family and loyalty",
+        "Only sports"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pj2-016",
+      "q": "What is the name of the ending?",
+      "choices": [
+        "A cooking contest",
+        "A dance-off",
+        "A sports game",
+        "The camp is saved with the fleece"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pj2-017",
+      "q": "Where does Poseidon rule?",
+      "choices": [
+        "The sea",
+        "The sky",
+        "The underworld",
+        "The forest"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pj2-018",
+      "q": "What is the name of the camp's training?",
+      "choices": [
+        "Cooking class",
+        "Hero training",
+        "Flight school",
+        "Bank class"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pj2-019",
+      "q": "What is the name of the magical item from the sea?",
+      "choices": [
+        "The Elder Wand",
+        "The Cloak",
+        "The Golden Fleece",
+        "The Stone"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pj2-020",
+      "q": "What is the name of the book's series?",
+      "choices": [
+        "Harry Potter",
+        "Narnia",
+        "Holes",
+        "Percy Jackson and the Olympians"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pj2-021",
+      "q": "What is the name of the theme of monsters?",
+      "choices": [
+        "Monsters can be family",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pj2-022",
+      "q": "What is the name of the camp's heart?",
+      "choices": [
+        "Camp Jupiter",
+        "Camp Half-Blood",
+        "Camp Blood",
+        "Camp Half"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pj2-023",
+      "q": "What is the name of the ending ride?",
+      "choices": [
+        "A cooking contest",
+        "A dance-off",
+        "A ride home",
+        "A sports game"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pj2-024",
+      "q": "What is the name of the friendship?",
+      "choices": [
+        "A chef and a pilot",
+        "A banker and a baker",
+        "A farmer and a fisher",
+        "Percy and Tyson"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pj2-025",
+      "q": "What is the name of the book's message?",
+      "choices": [
+        "Family is who you choose",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    }
+  ]
+}

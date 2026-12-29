@@ -551,6 +551,281 @@
         "Medusa"
       ],
       "correct": 1
+    },
+    {
+      "id": "pjo-051",
+      "q": "What is the name of the big prophecy?",
+      "choices": [
+        "A cooking prophecy",
+        "A flight prophecy",
+        "The Great Prophecy",
+        "A bank prophecy"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pjo-052",
+      "q": "Who is the lord of the Titans?",
+      "choices": [
+        "Zeus",
+        "Poseidon",
+        "Hades",
+        "Kronos"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pjo-053",
+      "q": "What is the name of the camp's sword-fighting teacher?",
+      "choices": [
+        "Luke then others",
+        "A chef",
+        "A pilot",
+        "A banker"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pjo-054",
+      "q": "What is the name of the flying chariot?",
+      "choices": [
+        "A cooking pot",
+        "The sun chariot",
+        "A flying machine",
+        "A bank ledger"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pjo-055",
+      "q": "What is the name of the oracle's attic?",
+      "choices": [
+        "A kitchen",
+        "A cockpit",
+        "The attic of the big house",
+        "A bank"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pjo-056",
+      "q": "What is the name of the pegasi stable?",
+      "choices": [
+        "A kitchen",
+        "A cockpit",
+        "A bank",
+        "The pegasi stables"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pjo-057",
+      "q": "What dangerous fiery training structure do campers face?",
+      "choices": [
+        "The lava wall",
+        "The climbing wall",
+        "The canoe lake",
+        "The dining pavilion"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pjo-058",
+      "q": "What structure do campers scale for exercise?",
+      "choices": [
+        "The climbing wall",
+        "The lava wall",
+        "The camp store",
+        "The camp beach"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pjo-059",
+      "q": "Where do campers buy snacks and gear?",
+      "choices": [
+        "The camp store",
+        "The lava wall",
+        "The climbing wall",
+        "The amphitheater"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pjo-060",
+      "q": "Where do campers swim and relax?",
+      "choices": [
+        "The camp beach",
+        "The camp store",
+        "The climbing wall",
+        "The amphitheater"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pjo-061",
+      "q": "What is the name of the boat?",
+      "choices": [
+        "The camp boat",
+        "A kitchen",
+        "A cockpit",
+        "A bank"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pjo-062",
+      "q": "What body of water do campers paddle across?",
+      "choices": [
+        "The canoe lake",
+        "The lava wall",
+        "The climbing wall",
+        "The camp store"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pjo-063",
+      "q": "What game do campers play for fun?",
+      "choices": [
+        "Volleyball",
+        "Cooking",
+        "Flying",
+        "Banking"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pjo-064",
+      "q": "Where do campers put on shows?",
+      "choices": [
+        "The amphitheater",
+        "The kitchen",
+        "The cockpit",
+        "The bank"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pjo-065",
+      "q": "Where do campers share meals?",
+      "choices": [
+        "The dining pavilion",
+        "The kitchen",
+        "The cockpit",
+        "The bank"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pjo-066",
+      "q": "What do campers gather around at night?",
+      "choices": [
+        "The campfire",
+        "The kitchen",
+        "The cockpit",
+        "The bank"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pjo-067",
+      "q": "Where do the different god groups sleep?",
+      "choices": [
+        "The cabins",
+        "The kitchen",
+        "The cockpit",
+        "The bank"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pjo-068",
+      "q": "What is the main camp building?",
+      "choices": [
+        "The big house",
+        "The kitchen",
+        "The cockpit",
+        "The bank"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pjo-069",
+      "q": "Where do the camp's berries grow?",
+      "choices": [
+        "The strawberry fields",
+        "The kitchen",
+        "The cockpit",
+        "The bank"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pjo-070",
+      "q": "What marks the camp's magical boundary?",
+      "choices": [
+        "Thalia's tree",
+        "The kitchen",
+        "The cockpit",
+        "The bank"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pjo-071",
+      "q": "What is the name of the series' final battle?",
+      "choices": [
+        "A cooking contest",
+        "A dance-off",
+        "The Battle of Manhattan",
+        "A sports game"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "pjo-072",
+      "q": "What is the name of the hero's choice?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Only sports",
+        "Heroes choose the right"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "pjo-073",
+      "q": "What is the name of the camp's heart?",
+      "choices": [
+        "Camp Half-Blood",
+        "Camp Jupiter",
+        "Camp Blood",
+        "Camp Half"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pjo-074",
+      "q": "What is the name of the series' message?",
+      "choices": [
+        "Only money",
+        "Friendship and courage",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "pjo-075",
+      "q": "What is the name of the ending?",
+      "choices": [
+        "A cooking contest",
+        "A dance-off",
+        "The heroes win and go home",
+        "A sports game"
+      ],
+      "correct": 2
     }
   ]
 }
