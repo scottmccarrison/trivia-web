@@ -157,6 +157,11 @@ input {
   display: none !important;
 }
 
+/* Stacked dialog opened from another screen (above the home overlay). */
+.overlay-top {
+  z-index: 50;
+}
+
 .overlay-game {
   align-items: flex-start;
   background: rgba(11, 11, 15, 0.55);
@@ -319,6 +324,19 @@ input#join-code {
   display: flex;
   gap: 8px;
   margin-top: 4px;
+}
+
+/* Request-a-category icon on the home card. `.card.home-card` (not
+   `.home-card`) so this beats the later `.card` padding. */
+.card.home-card {
+  position: relative;
+  /* Bottom strip so the request icon never crowds the Join / Watch row. */
+  padding-bottom: 72px;
+}
+
+#reqcat-input {
+  text-transform: none;
+  letter-spacing: normal;
 }
 
 .join-row input {
@@ -1835,4 +1853,21 @@ input#join-code {
 .btn-primary:disabled {
   opacity: 0.45;
   cursor: not-allowed;
+}
+
+/* Same look as the 🐞 report button, but a real 44px target for a thumb. */
+.q-report-btn.req-cat-btn {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  width: 44px;
+  height: 44px;
+  font-size: 19px;
+  opacity: 0.9;
+}
+
+.req-cat-btn:hover,
+.req-cat-btn:focus-visible {
+  opacity: 1;
+  border-color: rgba(255, 200, 90, 0.5);
 }

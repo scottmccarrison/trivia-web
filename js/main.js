@@ -21,6 +21,11 @@ import {
 import { FALLBACK_CATEGORIES } from './packs.js';
 import { urlPrefix as sharedUrlPrefix, sameId } from '../shared/util.js';
 import { REACTION_EMOJI } from '../shared/protocol.js';
+import {
+  CATEGORY_REQUEST_MAX,
+  cleanCategoryRequest,
+  isValidCategoryRequest,
+} from '../shared/category-request.js';
 
 // ---------------------------------------------------------------------------
 // Overlay ids in DOM order
@@ -343,10 +348,25 @@ const app = {
       el.hidden = true;
     }, 2200);
   },
+  showToast(msg, ms = 2200) {
+    const el = document.getElementById('toast');
+    if (!el) return;
+    el.textContent = msg;
+    el.hidden = false;
+    clearTimeout(app._toastTimer);
+    app._toastTimer = setTimeout(() => {
+      el.hidden = true;
+    }, ms);
+  },
 };
 
 // Screen modules (wired after DOM ready)
 const lobby = initLobby(app);
+
+// Request-a-category dialog (opened from the home screen). Kept out of
+// OVERLAYS so it stacks over the home screen instead of replacing it.
+let reqCatLastFocus = null;
+let reqCatOpen = false;
 /**
  * Normalize a funnel snapshot. Picks are private: keep only `myPicks`
  * for this client. Drop any full playerId → picks map if present.
@@ -1216,6 +1236,118 @@ function wireHome() {
   }
 }
 
+/**
+ * Home-screen "request a category" dialog. Same shape as the in-game 🐞
+ * report: POST to the worker, which files a GitHub issue. Enter is ignored
+ * while the iOS keyboard is composing so it never sends half-typed text.
+ */
+function wireCategoryRequest() {
+  const openBtn = /** @type {HTMLButtonElement|null} */ (document.getElementById('btn-request-category'));
+  const dialog = document.getElementById('overlay-category-request');
+  const input = /** @type {HTMLInputElement|null} */ (document.getElementById('reqcat-input'));
+  const sendBtn = /** @type {HTMLButtonElement|null} */ (document.getElementById('btn-reqcat-send'));
+  const cancelBtn = /** @type {HTMLButtonElement|null} */ (document.getElementById('btn-reqcat-cancel'));
+  const status = document.getElementById('reqcat-status');
+  const homeCard = document.querySelector('#overlay-home .card');
+  if (!openBtn || !dialog || !input || !sendBtn) return;
+  if (input.maxLength !== CATEGORY_REQUEST_MAX) input.maxLength = CATEGORY_REQUEST_MAX;
+
+  const setStatus = (text) => {
+    if (status) status.textContent = text;
+  };
+  const setHomeInert = (on) => {
+    // Keep the screen reader and keyboard tab order inside the dialog.
+    for (const el of homeCard ? Array.from(homeCard.children) : []) {
+      if (el === openBtn) continue;
+      el.inert = on;
+    }
+  };
+
+  function open() {
+    reqCatLastFocus = document.activeElement;
+    input.value = '';
+    setStatus('');
+    sendBtn.disabled = false;
+    sendBtn.textContent = 'Send request';
+    dialog.hidden = false;
+    dialog.classList.remove('hidden');
+    openBtn.setAttribute('aria-expanded', 'true');
+    setHomeInert(true);
+    reqCatOpen = true;
+    input.focus();
+  }
+
+  function close() {
+    dialog.hidden = true;
+    dialog.classList.add('hidden');
+    openBtn.setAttribute('aria-expanded', 'false');
+    setHomeInert(false);
+    reqCatOpen = false;
+    if (reqCatLastFocus && typeof (/** @type {HTMLElement} */ (reqCatLastFocus).focus) === 'function') {
+      /** @type {HTMLElement} */ (reqCatLastFocus).focus();
+    }
+  }
+
+  async function send() {
+    if (sendBtn.disabled) return;
+    const category = cleanCategoryRequest(input.value);
+    if (!isValidCategoryRequest(category)) {
+      setStatus('Type a category name first');
+      input.focus();
+      return;
+    }
+    sendBtn.disabled = true;
+    sendBtn.textContent = 'Sending…';
+    setStatus('');
+    try {
+      const res = await fetch(`${sharedUrlPrefix()}/api/request-category`, {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ category }),
+      });
+      const body = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(String(body && body.error) || `HTTP ${res.status}`);
+      close();
+      if (body && body.existing) {
+        app.showToast(`${body.existing} is already in the game. Look for it in the category list.`, 3600);
+      } else {
+        app.showToast('Request sent', 2600);
+      }
+    } catch {
+      sendBtn.disabled = false;
+      sendBtn.textContent = 'Send request';
+      setStatus('Could not send. Try again.');
+    }
+  }
+
+  openBtn.addEventListener('click', open);
+  sendBtn.addEventListener('click', send);
+  if (cancelBtn) cancelBtn.addEventListener('click', close);
+  input.addEventListener('keydown', (e) => {
+    if (e.key !== 'Enter' || e.isComposing) return;
+    e.preventDefault();
+    send();
+  });
+  input.addEventListener('input', () => setStatus(''));
+  dialog.addEventListener('click', (e) => {
+    if (e.target === dialog) close();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (!reqCatOpen) return;
+    if (e.key === 'Escape') {
+      e.preventDefault();
+      close();
+    } else if (e.key === 'Tab') {
+      // Simple focus trap between the text box and the two buttons.
+      const stops = [input, sendBtn, cancelBtn].filter(Boolean);
+      const i = stops.indexOf(document.activeElement);
+      const next = e.shiftKey ? (i <= 0 ? stops.length - 1 : i - 1) : (i + 1) % stops.length;
+      e.preventDefault();
+      /** @type {HTMLElement} */ (stops[next]).focus();
+    }
+  });
+}
+
 function wireChrome() {
   const muteBtn = document.getElementById('mute-btn');
   const applyMuteUi = () => {
@@ -1281,6 +1413,9 @@ function leaveRoom() {
   app.state.answeredQuestionId = null;
   app.state.myChoiceIndex = null;
   app.showOverlay('home');
+  const reqDialog = document.getElementById('overlay-category-request');
+  if (reqDialog && !reqDialog.hidden) reqDialog.hidden = true;
+  reqCatOpen = false;
 }
 
 // ---------------------------------------------------------------------------
@@ -1291,6 +1426,7 @@ function boot() {
   startBackground();
   initConfetti(/** @type {HTMLCanvasElement} */ (document.getElementById('confetti')));
   wireHome();
+  wireCategoryRequest();
   wireNickname();
   wireChrome();
   wireReactionBars();
