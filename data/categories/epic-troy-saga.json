@@ -1,0 +1,281 @@
+{
+  "id": "epic-troy-saga",
+  "name": "EPIC: The Troy Saga",
+  "questions": [
+    {
+      "id": "ep1-001",
+      "q": "What is the name of the first saga?",
+      "choices": [
+        "The Troy Saga",
+        "The Cyclops Saga",
+        "The Ocean Saga",
+        "The Ithaca Saga"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ep1-002",
+      "q": "Who is the hero of the saga?",
+      "choices": [
+        "Achilles",
+        "Odysseus",
+        "Hector",
+        "Paris"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ep1-003",
+      "q": "What war is ending?",
+      "choices": [
+        "The cooking contest",
+        "The flight race",
+        "The Trojan War",
+        "The bank war"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ep1-004",
+      "q": "What is the name of the song about the horse?",
+      "choices": [
+        "Open Arms",
+        "Ruthlessness",
+        "Thunder Bringer",
+        "The Horse and the Infant"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ep1-005",
+      "q": "Who is the infant in the song?",
+      "choices": [
+        "Astyanax",
+        "Telemachus",
+        "Polites",
+        "Eurylochus"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ep1-006",
+      "q": "What is the name of the song about the man?",
+      "choices": [
+        "Open Arms",
+        "Just a Man",
+        "Ruthlessness",
+        "Thunder Bringer"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ep1-007",
+      "q": "What is the name of Odysseus's captain role?",
+      "choices": [
+        "Chef",
+        "Pilot",
+        "Leader of the crew",
+        "Banker"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ep1-008",
+      "q": "What is the name of the song about the crew?",
+      "choices": [
+        "Open Arms",
+        "Ruthlessness",
+        "Thunder Bringer",
+        "Full Speed Ahead"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ep1-009",
+      "q": "What is the name of the song about welcoming?",
+      "choices": [
+        "Open Arms",
+        "Just a Man",
+        "Ruthlessness",
+        "Thunder Bringer"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ep1-010",
+      "q": "Who sings about open arms?",
+      "choices": [
+        "Odysseus",
+        "Polites",
+        "Eurylochus",
+        "Athena"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ep1-011",
+      "q": "What is the farewell song of Athena called?",
+      "choices": [
+        "Open Arms",
+        "Just a Man",
+        "My Goodbye",
+        "Thunder Bringer"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ep1-012",
+      "q": "Who sings the goodbye?",
+      "choices": [
+        "Odysseus",
+        "Penelope",
+        "Polites",
+        "Athena"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ep1-013",
+      "q": "What is the song about rough seas called?",
+      "choices": [
+        "Storm",
+        "Open Arms",
+        "Just a Man",
+        "Thunder Bringer"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ep1-014",
+      "q": "What is the name of the song about luck?",
+      "choices": [
+        "Open Arms",
+        "Luck Runs Out",
+        "Just a Man",
+        "Thunder Bringer"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ep1-015",
+      "q": "What is the name of the song about friends?",
+      "choices": [
+        "Open Arms",
+        "Just a Man",
+        "Keep Your Friends Close",
+        "Thunder Bringer"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ep1-016",
+      "q": "What is the name of the sea they sail?",
+      "choices": [
+        "The Atlantic",
+        "The Pacific",
+        "The Indian Ocean",
+        "The Aegean Sea"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ep1-017",
+      "q": "What is the name of the home they seek?",
+      "choices": [
+        "Ithaca",
+        "Troy",
+        "Olympus",
+        "Sparta"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ep1-018",
+      "q": "What is the name of the wife who waits?",
+      "choices": [
+        "Athena",
+        "Penelope",
+        "Helen",
+        "Andromache"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ep1-019",
+      "q": "What is the name of the son who waits?",
+      "choices": [
+        "Orestes",
+        "Astyanax",
+        "Telemachus",
+        "Icarus"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ep1-020",
+      "q": "What is the name of the crew's number?",
+      "choices": [
+        "100",
+        "12",
+        "1,000",
+        "600"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ep1-021",
+      "q": "What is the name of the saga's theme?",
+      "choices": [
+        "Coming home from war",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ep1-022",
+      "q": "What is the name of the saga's message?",
+      "choices": [
+        "Only money",
+        "Open arms and hope",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ep1-023",
+      "q": "What is the name of the saga's heart?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Home and family",
+        "Only sports"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ep1-024",
+      "q": "What is the name of the saga's end?",
+      "choices": [
+        "A cooking contest",
+        "A dance-off",
+        "A sports game",
+        "The journey begins"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ep1-025",
+      "q": "What is the name of the saga's series?",
+      "choices": [
+        "EPIC: The Musical",
+        "Hamilton",
+        "Hadestown",
+        "Six"
+      ],
+      "correct": 0
+    }
+  ]
+}

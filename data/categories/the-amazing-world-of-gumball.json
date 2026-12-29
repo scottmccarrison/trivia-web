@@ -551,6 +551,281 @@
         "A sports game"
       ],
       "correct": 1
+    },
+    {
+      "id": "tawg-051",
+      "q": "Who runs the school?",
+      "choices": [
+        "Principal Skinner",
+        "Principal Nichols",
+        "Principal Brown",
+        "Principal Krupp"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tawg-052",
+      "q": "Who is the oldest teacher at the school?",
+      "choices": [
+        "Mrs. Godfrey",
+        "Miss Franny",
+        "Principal Brown",
+        "Miss Simian"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tawg-053",
+      "q": "What fruit-named kid is in class?",
+      "choices": [
+        "Banana Joe",
+        "Tobias",
+        "Bobert",
+        "Alan"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tawg-054",
+      "q": "What balloon-shaped kid is in class?",
+      "choices": [
+        "Banana Joe",
+        "Alan",
+        "Tobias",
+        "Bobert"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tawg-055",
+      "q": "What robot kid is in class?",
+      "choices": [
+        "Alan",
+        "Tobias",
+        "Bobert",
+        "Banana Joe"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tawg-056",
+      "q": "What food-shaped kid is in class?",
+      "choices": [
+        "Banana Joe",
+        "Alan",
+        "Tobias",
+        "Hot Dog Guy"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tawg-057",
+      "q": "What colorful kid is in class?",
+      "choices": [
+        "Tobias",
+        "Alan",
+        "Banana Joe",
+        "Bobert"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tawg-058",
+      "q": "What ghost kid is in class?",
+      "choices": [
+        "Penny",
+        "Carrie Krueger",
+        "Masami",
+        "Teri"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tawg-059",
+      "q": "What cloud kid is in class?",
+      "choices": [
+        "Carrie",
+        "Penny",
+        "Masami",
+        "Teri"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tawg-060",
+      "q": "What paper bear kid is in class?",
+      "choices": [
+        "Carrie",
+        "Penny",
+        "Masami",
+        "Teri"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tawg-061",
+      "q": "Who is the dinosaur who bullies?",
+      "choices": [
+        "Tina Rex",
+        "Jamie",
+        "Hot Dog Guy",
+        "Banana Joe"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tawg-062",
+      "q": "Where does the family live?",
+      "choices": [
+        "A castle",
+        "The Watterson house",
+        "A spaceship",
+        "A farm"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tawg-063",
+      "q": "What does the family drive?",
+      "choices": [
+        "A spaceship",
+        "A boat",
+        "The family car",
+        "A train"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tawg-064",
+      "q": "How do the kids ride to school each morning?",
+      "choices": [
+        "A spaceship",
+        "A boat",
+        "A train",
+        "The school bus"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tawg-065",
+      "q": "Where do the kids play outside?",
+      "choices": [
+        "The town park",
+        "A kitchen",
+        "A cockpit",
+        "A bank"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tawg-066",
+      "q": "Where do the kids shop?",
+      "choices": [
+        "A kitchen",
+        "The town mall",
+        "A cockpit",
+        "A bank"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tawg-067",
+      "q": "Where do the kids buy snacks?",
+      "choices": [
+        "A kitchen",
+        "A cockpit",
+        "The town store",
+        "A bank"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tawg-068",
+      "q": "Who teaches the kids and is grumpy?",
+      "choices": [
+        "Mrs. Godfrey",
+        "Miss Franny",
+        "Principal Brown",
+        "Miss Simian"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tawg-069",
+      "q": "Who helps sick kids at school?",
+      "choices": [
+        "The school nurse",
+        "A chef",
+        "A pilot",
+        "A banker"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tawg-070",
+      "q": "Who cleans the school?",
+      "choices": [
+        "A chef",
+        "The school janitor",
+        "A pilot",
+        "A banker"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tawg-071",
+      "q": "What is the opening music of the show?",
+      "choices": [
+        "A cooking song",
+        "A flight song",
+        "The theme song",
+        "A bank song"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tawg-072",
+      "q": "What is the core of the show?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Only sports",
+        "Family chaos and love"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tawg-073",
+      "q": "What does the show teach?",
+      "choices": [
+        "Be weird and be kind",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tawg-074",
+      "q": "How does the show usually end?",
+      "choices": [
+        "A cooking contest",
+        "More Watterson chaos",
+        "A dance-off",
+        "A sports game"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tawg-075",
+      "q": "Who made the show?",
+      "choices": [
+        "Dan Povenmire",
+        "Seth MacFarlane",
+        "Ben Bocquelet",
+        "Butch Hartman"
+      ],
+      "correct": 2
     }
   ]
 }

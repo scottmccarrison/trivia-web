@@ -842,7 +842,7 @@
   {
     "id": "taylor-swift",
     "name": "Taylor Swift",
-    "questionCount": 25,
+    "questionCount": 50,
     "topic": "music",
     "difficulty": "medium",
     "audience": "family"
@@ -850,7 +850,7 @@
   {
     "id": "disney-songs",
     "name": "Disney Songs",
-    "questionCount": 25,
+    "questionCount": 50,
     "topic": "music",
     "difficulty": "medium",
     "audience": "family"
@@ -1552,6 +1552,150 @@
     "audience": "family"
   },
   {
+    "id": "keepers-neverseen",
+    "name": "Keeper of the Lost Cities: Neverseen",
+    "questionCount": 25,
+    "topic": "book-worlds",
+    "difficulty": "medium",
+    "audience": "family"
+  },
+  {
+    "id": "gumball-family",
+    "name": "Gumball: The Watterson Family",
+    "questionCount": 25,
+    "topic": "tv-movies",
+    "difficulty": "easy",
+    "audience": "family"
+  },
+  {
+    "id": "epic-ithaca-saga",
+    "name": "EPIC: The Ithaca Saga",
+    "questionCount": 25,
+    "topic": "music",
+    "difficulty": "medium",
+    "audience": "family"
+  },
+  {
+    "id": "epic-underworld-saga",
+    "name": "EPIC: The Underworld Saga",
+    "questionCount": 25,
+    "topic": "music",
+    "difficulty": "medium",
+    "audience": "family"
+  },
+  {
+    "id": "epic-ocean-saga",
+    "name": "EPIC: The Ocean Saga",
+    "questionCount": 25,
+    "topic": "music",
+    "difficulty": "medium",
+    "audience": "family"
+  },
+  {
+    "id": "epic-cyclops-saga",
+    "name": "EPIC: The Cyclops Saga",
+    "questionCount": 25,
+    "topic": "music",
+    "difficulty": "medium",
+    "audience": "family"
+  },
+  {
+    "id": "epic-troy-saga",
+    "name": "EPIC: The Troy Saga",
+    "questionCount": 25,
+    "topic": "music",
+    "difficulty": "medium",
+    "audience": "family"
+  },
+  {
+    "id": "gumball-anais",
+    "name": "Gumball: Anais",
+    "questionCount": 25,
+    "topic": "tv-movies",
+    "difficulty": "easy",
+    "audience": "family"
+  },
+  {
+    "id": "gumball-darwin",
+    "name": "Gumball: Darwin",
+    "questionCount": 25,
+    "topic": "tv-movies",
+    "difficulty": "easy",
+    "audience": "family"
+  },
+  {
+    "id": "gumball-gumball",
+    "name": "Gumball: The Watterson Kid",
+    "questionCount": 25,
+    "topic": "tv-movies",
+    "difficulty": "easy",
+    "audience": "family"
+  },
+  {
+    "id": "phineas-and-ferb-perry",
+    "name": "Phineas and Ferb: Perry",
+    "questionCount": 25,
+    "topic": "tv-movies",
+    "difficulty": "easy",
+    "audience": "family"
+  },
+  {
+    "id": "phineas-and-ferb-ferb",
+    "name": "Phineas and Ferb: Ferb",
+    "questionCount": 25,
+    "topic": "tv-movies",
+    "difficulty": "easy",
+    "audience": "family"
+  },
+  {
+    "id": "phineas-and-ferb-phineas",
+    "name": "Phineas and Ferb: Phineas",
+    "questionCount": 25,
+    "topic": "tv-movies",
+    "difficulty": "easy",
+    "audience": "family"
+  },
+  {
+    "id": "keepers-everblaze",
+    "name": "Keeper of the Lost Cities: Everblaze",
+    "questionCount": 25,
+    "topic": "book-worlds",
+    "difficulty": "medium",
+    "audience": "family"
+  },
+  {
+    "id": "keepers-exile",
+    "name": "Keeper of the Lost Cities: Exile",
+    "questionCount": 25,
+    "topic": "book-worlds",
+    "difficulty": "medium",
+    "audience": "family"
+  },
+  {
+    "id": "keepers-book-1",
+    "name": "Keeper of the Lost Cities (Book 1)",
+    "questionCount": 25,
+    "topic": "book-worlds",
+    "difficulty": "medium",
+    "audience": "family"
+  },
+  {
+    "id": "percy-last-olympian",
+    "name": "Percy Jackson: The Last Olympian",
+    "questionCount": 25,
+    "topic": "book-worlds",
+    "difficulty": "medium",
+    "audience": "family"
+  },
+  {
+    "id": "percy-battle-of-the-labyrinth",
+    "name": "Percy Jackson: The Battle of the Labyrinth",
+    "questionCount": 25,
+    "topic": "book-worlds",
+    "difficulty": "medium",
+    "audience": "family"
+  },
+  {
     "id": "percy-sea-of-monsters",
     "name": "Percy Jackson: The Sea of Monsters",
     "questionCount": 25,
@@ -1642,7 +1786,7 @@
   {
     "id": "warrior-cats",
     "name": "Warrior Cats",
-    "questionCount": 50,
+    "questionCount": 75,
     "topic": "book-worlds",
     "difficulty": "medium",
     "audience": "teens"
@@ -1804,7 +1948,7 @@
   {
     "id": "phineas-and-ferb",
     "name": "Phineas and Ferb",
-    "questionCount": 50,
+    "questionCount": 75,
     "topic": "tv-movies",
     "difficulty": "medium",
     "audience": "kids"
@@ -1812,7 +1956,7 @@
   {
     "id": "the-amazing-world-of-gumball",
     "name": "The Amazing World of Gumball",
-    "questionCount": 50,
+    "questionCount": 75,
     "topic": "tv-movies",
     "difficulty": "easy",
     "audience": "family"

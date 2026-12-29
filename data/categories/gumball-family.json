@@ -1,0 +1,281 @@
+{
+  "id": "gumball-family",
+  "name": "Gumball: The Watterson Family",
+  "questions": [
+    {
+      "id": "gmb4-001",
+      "q": "Who are the parents?",
+      "choices": [
+        "Nicole and Richard Watterson",
+        "Gumball and Darwin",
+        "Anais and Gumball",
+        "Penny and Carrie"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gmb4-002",
+      "q": "What kind of animal is Nicole?",
+      "choices": [
+        "A rabbit",
+        "A blue cat",
+        "A goldfish",
+        "A dog"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gmb4-003",
+      "q": "What kind of animal is Richard?",
+      "choices": [
+        "A cat",
+        "A goldfish",
+        "A rabbit",
+        "A dog"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gmb4-004",
+      "q": "What kind of animal is Gumball?",
+      "choices": [
+        "A rabbit",
+        "A goldfish",
+        "A dog",
+        "A blue cat"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gmb4-005",
+      "q": "What kind of animal is Darwin?",
+      "choices": [
+        "A goldfish with legs",
+        "A cat",
+        "A rabbit",
+        "A dog"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gmb4-006",
+      "q": "What kind of animal is Anais?",
+      "choices": [
+        "A cat",
+        "A rabbit",
+        "A goldfish",
+        "A dog"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gmb4-007",
+      "q": "What is the family's city?",
+      "choices": [
+        "Danville",
+        "Hiddenville",
+        "Elmore",
+        "Saffron Falls"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gmb4-008",
+      "q": "What is the family's house?",
+      "choices": [
+        "A castle",
+        "A spaceship",
+        "A farm",
+        "The Watterson house"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gmb4-009",
+      "q": "What is the family's car?",
+      "choices": [
+        "The family car",
+        "A spaceship",
+        "A boat",
+        "A train"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gmb4-010",
+      "q": "What is the family's school?",
+      "choices": [
+        "P.S. 38",
+        "Elmore Junior High",
+        "Beecher Prep",
+        "Medford High"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gmb4-011",
+      "q": "What is the family's show's network?",
+      "choices": [
+        "Disney Channel",
+        "Nickelodeon",
+        "Cartoon Network",
+        "PBS"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gmb4-012",
+      "q": "What is the family's tone?",
+      "choices": [
+        "Horror",
+        "War",
+        "Silent film",
+        "Surreal family comedy"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gmb4-013",
+      "q": "What is the family's heart?",
+      "choices": [
+        "Chaos and love",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gmb4-014",
+      "q": "What is the family's title?",
+      "choices": [
+        "Phineas and Ferb",
+        "The Amazing World of Gumball",
+        "Adventure Time",
+        "Regular Show"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gmb4-015",
+      "q": "What is the family's lesson?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Family sticks together",
+        "Only sports"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gmb4-016",
+      "q": "What is the family's humor?",
+      "choices": [
+        "Horror",
+        "War",
+        "Silent film",
+        "Surreal and silly"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gmb4-017",
+      "q": "What is Nicole's temper?",
+      "choices": [
+        "Strong and fierce",
+        "Silent",
+        "Sleepy",
+        "Absent"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gmb4-018",
+      "q": "What is Richard's appetite?",
+      "choices": [
+        "He hates food",
+        "He loves food",
+        "He is silent",
+        "He is mean"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gmb4-019",
+      "q": "What is the family's schemes?",
+      "choices": [
+        "Only cooking",
+        "Only flying",
+        "Big silly plans",
+        "Only banking"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gmb4-020",
+      "q": "What is the family's creator?",
+      "choices": [
+        "Dan Povenmire",
+        "Seth MacFarlane",
+        "Butch Hartman",
+        "Ben Bocquelet"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gmb4-021",
+      "q": "What is the family's oldest kid?",
+      "choices": [
+        "Gumball",
+        "Darwin",
+        "Anais",
+        "Nicole"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gmb4-022",
+      "q": "What is the family's middle kid?",
+      "choices": [
+        "Gumball",
+        "Darwin",
+        "Anais",
+        "Nicole"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gmb4-023",
+      "q": "What is the family's youngest kid?",
+      "choices": [
+        "Gumball",
+        "Darwin",
+        "Anais",
+        "Nicole"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gmb4-024",
+      "q": "What is the family's love?",
+      "choices": [
+        "They fight only",
+        "They are strangers",
+        "They are silent",
+        "They love each other"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gmb4-025",
+      "q": "What is the family's ending energy?",
+      "choices": [
+        "More Watterson chaos",
+        "A cooking contest",
+        "A dance-off",
+        "A sports game"
+      ],
+      "correct": 0
+    }
+  ]
+}
