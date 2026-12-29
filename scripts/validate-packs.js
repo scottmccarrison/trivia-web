@@ -67,6 +67,34 @@ const BAD_DISTRACTOR_SET = new Set([
 const BAD_DISTRACTOR_RE =
   /^(Only (chores|homework|laundry|video games|chess|cards|knitting|strangers|bosses|coaches)|Learning tax codes|How to (cheat|quit|hide|drive|invest|build rockets))$/i;
 
+
+const STOPWORDS = new Set('the a an of and or to in on for is are was were do does did what who whom which that this with from by as at it its his her their my your our be been being have has had can could will would should may might must not no yes all any some one two three four five six seven eight nine ten name called again famous usual main big first last'.split(' '));
+
+function contentWords(s) {
+  return (String(s).toLowerCase().match(/[a-zA-Z']+/g) || []).filter((w) => w.length > 2 && !STOPWORDS.has(w));
+}
+
+function answerInStem(stem, ok, choices) {
+  const s = String(stem || '');
+  const a = String(ok || '');
+  if (!a || a.length < 3) return false;
+  const sw = new Set(contentWords(s));
+  const aw = contentWords(a);
+  // Words shared by every choice are category labels (Amendment, District, Lake).
+  let shared = new Set();
+  if (Array.isArray(choices) && choices.length) {
+    shared = new Set(contentWords(choices[0]));
+    for (const c of choices.slice(1)) {
+      const cw = new Set(contentWords(c));
+      shared = new Set([...shared].filter((w) => cw.has(w)));
+    }
+  }
+  const uniqueAw = aw.filter((w) => !shared.has(w));
+  if (a.length > 3 && s.toLowerCase().includes(a.toLowerCase())) return true;
+  if (uniqueAw.length && uniqueAw.every((w) => sw.has(w))) return true;
+  return false;
+}
+
 function validateQuestion(q, idx, label, seenIds, seenQ) {
   const where = `${label} question[${idx}]${q && q.id ? ` (${q.id})` : ''}`;
   if (!q || typeof q !== 'object' || Array.isArray(q)) {
@@ -96,6 +124,9 @@ function validateQuestion(q, idx, label, seenIds, seenQ) {
     }
     if (META_ANSWER_RE.test(q.q.trim())) {
       err(`${where}: question asks about the show/pack itself, not story facts`);
+    }
+    if (Array.isArray(q.choices) && Number.isInteger(q.correct) && q.choices[q.correct] && answerInStem(q.q, q.choices[q.correct], q.choices)) {
+      err(`${where}: answer appears in the question stem`);
     }
   }
 
