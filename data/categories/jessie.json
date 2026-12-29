@@ -1,0 +1,281 @@
+{
+  "id": "jessie",
+  "name": "Jessie",
+  "questions": [
+    {
+      "id": "jes-001",
+      "q": "Who is the nanny from Texas?",
+      "choices": [
+        "Jessie Prescott",
+        "Emma Ross",
+        "Ravi Ross",
+        "Zuri Ross"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "jes-002",
+      "q": "What city is the show set in?",
+      "choices": [
+        "Los Angeles",
+        "New York City",
+        "Chicago",
+        "Dallas"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "jes-003",
+      "q": "Who are the kids she watches?",
+      "choices": [
+        "The Duncan kids",
+        "The Hart kids",
+        "The Ross kids",
+        "The Thunderman kids"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "jes-004",
+      "q": "Who is the eldest Ross kid?",
+      "choices": [
+        "Ravi",
+        "Zuri",
+        "Bertram",
+        "Emma"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "jes-005",
+      "q": "Who is the youngest Ross kid?",
+      "choices": [
+        "Zuri",
+        "Emma",
+        "Ravi",
+        "Bertram"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "jes-006",
+      "q": "Who is the kid with the lizard?",
+      "choices": [
+        "Emma",
+        "Ravi",
+        "Zuri",
+        "Bertram"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "jes-007",
+      "q": "What is the name of Ravi's lizard?",
+      "choices": [
+        "Mr. Kipling",
+        "Mrs. Parker",
+        "Mrs. Kipling",
+        "Mr. Snake"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "jes-008",
+      "q": "Who is the butler?",
+      "choices": [
+        "Jessie Prescott",
+        "Morgan Ross",
+        "Christina Ross",
+        "Bertram Winkle"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "jes-009",
+      "q": "Who are the parents?",
+      "choices": [
+        "Morgan and Christina Ross",
+        "Bob and Amy",
+        "Pete and Karen",
+        "Hank and Barb"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "jes-010",
+      "q": "What is the show's network?",
+      "choices": [
+        "Nickelodeon",
+        "Disney Channel",
+        "Cartoon Network",
+        "PBS"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "jes-011",
+      "q": "What is Jessie's dream?",
+      "choices": [
+        "To be a chef",
+        "To be a pilot",
+        "To be an actress",
+        "To be a banker"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "jes-012",
+      "q": "What is the name of the building?",
+      "choices": [
+        "A castle",
+        "A farm",
+        "A spaceship",
+        "The Ross family penthouse"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "jes-013",
+      "q": "What is the name of the doorman?",
+      "choices": [
+        "Tony Chiccolini",
+        "Bertram",
+        "Morgan",
+        "Ravi"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "jes-014",
+      "q": "What is the name of the friend who is a model?",
+      "choices": [
+        "A chef",
+        "Emma's friends",
+        "A pilot",
+        "A banker"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "jes-015",
+      "q": "What is the name of the show's tone?",
+      "choices": [
+        "Horror",
+        "War",
+        "Family comedy",
+        "Silent film"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "jes-016",
+      "q": "What is the name of Jessie's hometown?",
+      "choices": [
+        "New York",
+        "Los Angeles",
+        "Chicago",
+        "Texas"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "jes-017",
+      "q": "What is the name of the kids' chaos?",
+      "choices": [
+        "Wild city kid messes",
+        "Quiet naps",
+        "Cooking",
+        "Banking"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "jes-018",
+      "q": "What is the name of the lizard's home?",
+      "choices": [
+        "A spaceship",
+        "The penthouse",
+        "A farm",
+        "A castle"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "jes-019",
+      "q": "What is the name of the show's heart?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Found family",
+        "Only sports"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "jes-020",
+      "q": "What is the name of the title character?",
+      "choices": [
+        "Emma",
+        "Ravi",
+        "Zuri",
+        "Jessie"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "jes-021",
+      "q": "What is the name of the network again?",
+      "choices": [
+        "Disney Channel",
+        "Nickelodeon",
+        "Cartoon Network",
+        "PBS"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "jes-022",
+      "q": "What is the name of the butler's mood?",
+      "choices": [
+        "Happy and loud",
+        "Grumpy but kind",
+        "Silent",
+        "Sleepy"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "jes-023",
+      "q": "What is the name of the building's city view?",
+      "choices": [
+        "A farm",
+        "A desert",
+        "Manhattan skyline",
+        "A mountain"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "jes-024",
+      "q": "What is the name of the show's message?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Only sports",
+        "Love and responsibility"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "jes-025",
+      "q": "What is the name of the spinoff energy?",
+      "choices": [
+        "Bunk'd continues the world",
+        "A cooking show",
+        "A pilot show",
+        "A banker show"
+      ],
+      "correct": 0
+    }
+  ]
+}

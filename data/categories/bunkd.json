@@ -1,0 +1,281 @@
+{
+  "id": "bunkd",
+  "name": "Bunk'd",
+  "questions": [
+    {
+      "id": "bnk-001",
+      "q": "Who are the main characters from Jessie?",
+      "choices": [
+        "Emma, Ravi, and Zuri",
+        "Jessie and Bertram",
+        "Phoebe and Max",
+        "Liv and Maddie"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bnk-002",
+      "q": "What is the name of the summer camp?",
+      "choices": [
+        "Camp Star",
+        "Camp Kikiwaka",
+        "Camp Lake",
+        "Camp Pine"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bnk-003",
+      "q": "What state is the camp in?",
+      "choices": [
+        "Texas",
+        "California",
+        "Maine",
+        "Florida"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bnk-004",
+      "q": "Who runs the camp?",
+      "choices": [
+        "Jessie",
+        "Bertram",
+        "Morgan",
+        "Gladys"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bnk-005",
+      "q": "What is the name of the camp counselor leader?",
+      "choices": [
+        "Lou",
+        "Xander",
+        "Tiffany",
+        "Ravi"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bnk-006",
+      "q": "What is the show's network?",
+      "choices": [
+        "Nickelodeon",
+        "Disney Channel",
+        "Cartoon Network",
+        "PBS"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bnk-007",
+      "q": "What is the name of the cabin?",
+      "choices": [
+        "The Bear cabin",
+        "The Eagle cabin",
+        "The Woodchuck cabin",
+        "The Fox cabin"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bnk-008",
+      "q": "What is the name of the lake?",
+      "choices": [
+        "The ocean",
+        "The river",
+        "The pond",
+        "The camp lake"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bnk-009",
+      "q": "What is the name of the camp activities?",
+      "choices": [
+        "Canoeing and campfires",
+        "Banking",
+        "Cooking only",
+        "Flying"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bnk-010",
+      "q": "What is the name of the show's tone?",
+      "choices": [
+        "Horror",
+        "Camp comedy",
+        "War",
+        "Silent film"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bnk-011",
+      "q": "What is the name of the sibling energy?",
+      "choices": [
+        "A chef",
+        "A pilot",
+        "The Ross kids at camp",
+        "A banker"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bnk-012",
+      "q": "What is the name of the rival cabin?",
+      "choices": [
+        "A kitchen",
+        "A cockpit",
+        "A bank",
+        "The other cabins"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bnk-013",
+      "q": "What is the name of the show's heart?",
+      "choices": [
+        "Friendship at camp",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bnk-014",
+      "q": "What is the name of the title?",
+      "choices": [
+        "Jessie",
+        "Bunk'd",
+        "Camp",
+        "Kikiwaka"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bnk-015",
+      "q": "What is the name of the nature?",
+      "choices": [
+        "A mall",
+        "A school",
+        "Woods and wildlife",
+        "A bank"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bnk-016",
+      "q": "What is the name of the camp songs?",
+      "choices": [
+        "Arias",
+        "Symphonies",
+        "Ballets",
+        "Camp songs"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bnk-017",
+      "q": "What is the name of the camp food?",
+      "choices": [
+        "Campfire food",
+        "Fine dining",
+        "Food trucks",
+        "Home cooking"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bnk-018",
+      "q": "What is the name of the camp ghost stories?",
+      "choices": [
+        "Cooking recipes",
+        "Ghost stories",
+        "Bank ledgers",
+        "Flight plans"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bnk-019",
+      "q": "What is the name of the summer?",
+      "choices": [
+        "A winter",
+        "A spring",
+        "A summer of adventure",
+        "A fall"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bnk-020",
+      "q": "What is the name of the network again?",
+      "choices": [
+        "Nickelodeon",
+        "Cartoon Network",
+        "PBS",
+        "Disney Channel"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bnk-021",
+      "q": "What is the name of the counselor's job?",
+      "choices": [
+        "Watch over kids",
+        "Cook",
+        "Fly",
+        "Bank"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bnk-022",
+      "q": "What is the name of the show's message?",
+      "choices": [
+        "Only money",
+        "Growth and friendship",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "bnk-023",
+      "q": "What is the name of the camp mascot?",
+      "choices": [
+        "The Eagle",
+        "The Bear",
+        "The Woodchuck",
+        "The Fox"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "bnk-024",
+      "q": "What is the name of the ending energy?",
+      "choices": [
+        "A cooking contest",
+        "A dance-off",
+        "A sports game",
+        "A great summer"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "bnk-025",
+      "q": "What is the name of the camp's region?",
+      "choices": [
+        "The Maine woods",
+        "The city",
+        "The desert",
+        "The beach"
+      ],
+      "correct": 0
+    }
+  ]
+}
