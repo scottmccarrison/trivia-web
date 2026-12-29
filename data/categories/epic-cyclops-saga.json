@@ -1,0 +1,281 @@
+{
+  "id": "epic-cyclops-saga",
+  "name": "EPIC: The Cyclops Saga",
+  "questions": [
+    {
+      "id": "ep2-001",
+      "q": "What is the name of the second saga?",
+      "choices": [
+        "The Cyclops Saga",
+        "The Troy Saga",
+        "The Ocean Saga",
+        "The Circe Saga"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ep2-002",
+      "q": "Who is the monster in the saga?",
+      "choices": [
+        "Scylla",
+        "Polyphemus",
+        "Charybdis",
+        "Circe"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ep2-003",
+      "q": "What is the name of the one-eyed giant?",
+      "choices": [
+        "Scylla",
+        "Charybdis",
+        "Polyphemus",
+        "Circe"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ep2-004",
+      "q": "What is the name of the trick Odysseus uses?",
+      "choices": [
+        "He cooks",
+        "He flies",
+        "He banks",
+        "He calls himself Nobody"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ep2-005",
+      "q": "What is the name of the song about survival?",
+      "choices": [
+        "Survive",
+        "Open Arms",
+        "Just a Man",
+        "Thunder Bringer"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ep2-006",
+      "q": "What is the name of the cave?",
+      "choices": [
+        "A kitchen",
+        "The cyclops cave",
+        "A cockpit",
+        "A bank"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ep2-007",
+      "q": "What is the name of the sheep?",
+      "choices": [
+        "A chef",
+        "A pilot",
+        "The cyclops's sheep",
+        "A banker"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ep2-008",
+      "q": "What is the name of the wine?",
+      "choices": [
+        "A cooking pot",
+        "A flying machine",
+        "A bank ledger",
+        "The wine from the ship"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ep2-009",
+      "q": "What is the name of the blinding?",
+      "choices": [
+        "Odysseus blinds the cyclops",
+        "A cooking contest",
+        "A dance-off",
+        "A sports game"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ep2-010",
+      "q": "Who is the cyclops's father?",
+      "choices": [
+        "Zeus",
+        "Poseidon",
+        "Hades",
+        "Apollo"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ep2-011",
+      "q": "What is the name of the curse?",
+      "choices": [
+        "A cooking curse",
+        "A flight curse",
+        "Poseidon's curse",
+        "A bank curse"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ep2-012",
+      "q": "What is the name of the ship?",
+      "choices": [
+        "A kitchen",
+        "A cockpit",
+        "A bank",
+        "Odysseus's ship"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ep2-013",
+      "q": "What is the name of the crew's fear?",
+      "choices": [
+        "They fear the monster",
+        "They cook",
+        "They fly",
+        "They bank"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ep2-014",
+      "q": "What is the name of the saga's theme?",
+      "choices": [
+        "Only money",
+        "Cleverness and survival",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ep2-015",
+      "q": "What is the name of the saga's message?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Use your wits",
+        "Only sports"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ep2-016",
+      "q": "What is the name of the saga's heart?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Only sports",
+        "The crew's bond"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ep2-017",
+      "q": "What is the name of the saga's end?",
+      "choices": [
+        "They escape but earn a curse",
+        "A cooking contest",
+        "A dance-off",
+        "A sports game"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ep2-018",
+      "q": "What is the name of the song about the name?",
+      "choices": [
+        "Open Arms",
+        "Nobody",
+        "Just a Man",
+        "Thunder Bringer"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ep2-019",
+      "q": "What is the name of the island?",
+      "choices": [
+        "Ithaca",
+        "Troy",
+        "The cyclops island",
+        "Olympus"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ep2-020",
+      "q": "How many eyes does the giant have?",
+      "choices": [
+        "Two eyes",
+        "Three eyes",
+        "Four eyes",
+        "One eye"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ep2-021",
+      "q": "What is the name of the saga's series?",
+      "choices": [
+        "EPIC: The Musical",
+        "Hamilton",
+        "Hadestown",
+        "Six"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ep2-022",
+      "q": "What is the name of the hero's wit?",
+      "choices": [
+        "He cooks",
+        "He tricks the giant",
+        "He flies",
+        "He banks"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ep2-023",
+      "q": "What is the name of the curse's result?",
+      "choices": [
+        "A cooking contest",
+        "A dance-off",
+        "A hard journey home",
+        "A sports game"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ep2-024",
+      "q": "What is the name of the saga's tone?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Only sports",
+        "Tense and clever"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ep2-025",
+      "q": "What is the name of the saga again?",
+      "choices": [
+        "The Cyclops Saga",
+        "The Troy Saga",
+        "The Ocean Saga",
+        "The Circe Saga"
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -276,6 +276,281 @@
         "Josh Allen"
       ],
       "correct": 0
+    },
+    {
+      "id": "tsw-026",
+      "q": "What is the name of the debut studio album?",
+      "choices": [
+        "Fearless",
+        "Taylor Swift",
+        "Speak Now",
+        "Red"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tsw-027",
+      "q": "Which song retells a Shakespeare romance?",
+      "choices": [
+        "You Belong with Me",
+        "Blank Space",
+        "Love Story",
+        "Style"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tsw-028",
+      "q": "Which song mentions a red keepsake?",
+      "choices": [
+        "Love Story",
+        "Blank Space",
+        "Shake It Off",
+        "All Too Well"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tsw-029",
+      "q": "Which song has a place where a name can be written?",
+      "choices": [
+        "Blank Space",
+        "Love Story",
+        "Style",
+        "Bad Blood"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tsw-030",
+      "q": "Which song says the players will keep playing?",
+      "choices": [
+        "Blank Space",
+        "Shake It Off",
+        "Style",
+        "Bad Blood"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tsw-031",
+      "q": "Which song is about a feud?",
+      "choices": [
+        "Blank Space",
+        "Style",
+        "Bad Blood",
+        "Shake It Off"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tsw-032",
+      "q": "Which song is about being gentle and careful?",
+      "choices": [
+        "Blank Space",
+        "Style",
+        "Bad Blood",
+        "Delicate"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tsw-033",
+      "q": "Which album shares its name with a song about a partner?",
+      "choices": [
+        "Lover",
+        "Blank Space",
+        "Style",
+        "Bad Blood"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tsw-034",
+      "q": "Which song is about a sweater?",
+      "choices": [
+        "Lover",
+        "Cardigan",
+        "Blank Space",
+        "Style"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tsw-035",
+      "q": "Which song is about a tree that bends?",
+      "choices": [
+        "Cardigan",
+        "Lover",
+        "Willow",
+        "Blank Space"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tsw-036",
+      "q": "Which song is about being the problem?",
+      "choices": [
+        "Willow",
+        "Cardigan",
+        "Lover",
+        "Anti-Hero"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tsw-037",
+      "q": "Which song is about purple flowers?",
+      "choices": [
+        "Lavender Haze",
+        "Anti-Hero",
+        "Willow",
+        "Cardigan"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tsw-038",
+      "q": "Which song is about a hard season of love?",
+      "choices": [
+        "Lover",
+        "Cruel Summer",
+        "Blank Space",
+        "Style"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tsw-039",
+      "q": "Which song is about a look?",
+      "choices": [
+        "Blank Space",
+        "Bad Blood",
+        "Style",
+        "Shake It Off"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tsw-040",
+      "q": "Which song is about being twenty-two?",
+      "choices": [
+        "Style",
+        "Blank Space",
+        "Bad Blood",
+        "22"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tsw-041",
+      "q": "Which song says the couple will not reunite?",
+      "choices": [
+        "We Are Never Getting Back Together",
+        "22",
+        "Style",
+        "Blank Space"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tsw-042",
+      "q": "Which song is about a warning sign?",
+      "choices": [
+        "22",
+        "I Knew You Were Trouble",
+        "Style",
+        "Blank Space"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tsw-043",
+      "q": "Which song is about being someone's home?",
+      "choices": [
+        "22",
+        "Style",
+        "Mine",
+        "Blank Space"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tsw-044",
+      "q": "Which song is about being cruel?",
+      "choices": [
+        "Mine",
+        "22",
+        "Style",
+        "Mean"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tsw-045",
+      "q": "Which song is about belonging together?",
+      "choices": [
+        "Ours",
+        "Mine",
+        "22",
+        "Style"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tsw-046",
+      "q": "Which song is about a winter month of regret?",
+      "choices": [
+        "Ours",
+        "Back to December",
+        "Mine",
+        "22"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tsw-047",
+      "q": "Which song is about being under a spell?",
+      "choices": [
+        "Back to December",
+        "Ours",
+        "Enchanted",
+        "Mine"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "tsw-048",
+      "q": "Which song is about a story worth telling?",
+      "choices": [
+        "Enchanted",
+        "Back to December",
+        "Ours",
+        "Long Live"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "tsw-049",
+      "q": "Which song is about family?",
+      "choices": [
+        "The Best Day",
+        "Long Live",
+        "Enchanted",
+        "Back to December"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tsw-050",
+      "q": "Which song is about growing and shifting?",
+      "choices": [
+        "The Best Day",
+        "Change",
+        "Long Live",
+        "Enchanted"
+      ],
+      "correct": 1
     }
   ]
 }

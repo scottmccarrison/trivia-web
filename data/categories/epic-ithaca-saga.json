@@ -1,0 +1,281 @@
+{
+  "id": "epic-ithaca-saga",
+  "name": "EPIC: The Ithaca Saga",
+  "questions": [
+    {
+      "id": "ep5-001",
+      "q": "What is the name of the final saga?",
+      "choices": [
+        "The Ithaca Saga",
+        "The Troy Saga",
+        "The Ocean Saga",
+        "The Underworld Saga"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ep5-002",
+      "q": "What is the name of the home they reach?",
+      "choices": [
+        "Troy",
+        "Ithaca",
+        "Olympus",
+        "Sparta"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ep5-003",
+      "q": "Who is the wife who waits?",
+      "choices": [
+        "Athena",
+        "Helen",
+        "Penelope",
+        "Andromache"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ep5-004",
+      "q": "Who is the son who waits?",
+      "choices": [
+        "Orestes",
+        "Astyanax",
+        "Icarus",
+        "Telemachus"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ep5-005",
+      "q": "Who is the suitors' leader?",
+      "choices": [
+        "Antinous",
+        "Telemachus",
+        "Polites",
+        "Eurylochus"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ep5-006",
+      "q": "What is the name of the song about love again?",
+      "choices": [
+        "Open Arms",
+        "Would You Fall in Love with Me Again",
+        "Just a Man",
+        "Thunder Bringer"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ep5-007",
+      "q": "What is the contest Penelope sets for the men who want her hand?",
+      "choices": [
+        "Open Arms",
+        "Just a Man",
+        "The Challenge",
+        "Thunder Bringer"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ep5-008",
+      "q": "What is the name of the song about the suitors?",
+      "choices": [
+        "Open Arms",
+        "Just a Man",
+        "Thunder Bringer",
+        "Hold Them Down"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ep5-009",
+      "q": "What is the name of the song about the hero?",
+      "choices": [
+        "Odysseus",
+        "Open Arms",
+        "Just a Man",
+        "Thunder Bringer"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ep5-010",
+      "q": "What is the name of the bow contest?",
+      "choices": [
+        "A cooking contest",
+        "The bow challenge",
+        "A dance-off",
+        "A sports game"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ep5-011",
+      "q": "What is the name of the hero's return?",
+      "choices": [
+        "He cooks",
+        "He flies",
+        "He comes home",
+        "He banks"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ep5-012",
+      "q": "What is the name of the reunion?",
+      "choices": [
+        "A chef and a pilot",
+        "A banker and a baker",
+        "A farmer and a fisher",
+        "Odysseus and Penelope"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ep5-013",
+      "q": "What is the name of the saga's theme?",
+      "choices": [
+        "Homecoming and love",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ep5-014",
+      "q": "What is the name of the saga's message?",
+      "choices": [
+        "Only money",
+        "Home is worth the journey",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ep5-015",
+      "q": "What is the name of the saga's heart?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Family reunited",
+        "Only sports"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ep5-016",
+      "q": "What is the name of the saga's end?",
+      "choices": [
+        "A cooking contest",
+        "A dance-off",
+        "A sports game",
+        "The family is together"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ep5-017",
+      "q": "What is the name of the song about the wife again?",
+      "choices": [
+        "Would You Fall in Love with Me Again",
+        "Open Arms",
+        "Just a Man",
+        "Thunder Bringer"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ep5-018",
+      "q": "What is the name of the palace?",
+      "choices": [
+        "A kitchen",
+        "The palace of Ithaca",
+        "A cockpit",
+        "A bank"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ep5-019",
+      "q": "What is the name of the throne?",
+      "choices": [
+        "A cooking pot",
+        "A flying machine",
+        "The throne of Ithaca",
+        "A bank ledger"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ep5-020",
+      "q": "What is the name of the bed trick?",
+      "choices": [
+        "A cooking pot",
+        "A flying machine",
+        "A bank ledger",
+        "The rooted bed"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ep5-021",
+      "q": "What is the name of the saga's series?",
+      "choices": [
+        "EPIC: The Musical",
+        "Hamilton",
+        "Hadestown",
+        "Six"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ep5-022",
+      "q": "What is the name of the hero's vow?",
+      "choices": [
+        "To cook",
+        "To stay home",
+        "To fly",
+        "To bank"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ep5-023",
+      "q": "What is the name of the saga's tone?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Joyful and moving",
+        "Only sports"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ep5-024",
+      "q": "What is the name of the saga's promise?",
+      "choices": [
+        "A cooking contest",
+        "A dance-off",
+        "A sports game",
+        "Home at last"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "ep5-025",
+      "q": "What is the name of the saga again?",
+      "choices": [
+        "The Ithaca Saga",
+        "The Troy Saga",
+        "The Ocean Saga",
+        "The Underworld Saga"
+      ],
+      "correct": 0
+    }
+  ]
+}

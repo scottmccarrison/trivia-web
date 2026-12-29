@@ -551,6 +551,281 @@
         "The Sight"
       ],
       "correct": 2
+    },
+    {
+      "id": "wct-001",
+      "q": "Where do the cats live and hunt?",
+      "choices": [
+        "The cooking forest",
+        "The flight forest",
+        "The forest territories",
+        "The bank forest"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wct-002",
+      "q": "What are the four forest groups called?",
+      "choices": [
+        "Red, Blue, Green, Yellow",
+        "North, South, East, West",
+        "Fire, Water, Earth, Air",
+        "Thunder, Shadow, River, Wind"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wct-003",
+      "q": "Who are the ancestor spirits of the cats?",
+      "choices": [
+        "StarClan",
+        "A cooking club",
+        "A flight club",
+        "A bank club"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wct-004",
+      "q": "What rules do the warriors follow?",
+      "choices": [
+        "A cooking code",
+        "The warrior code",
+        "A flight code",
+        "A bank code"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wct-005",
+      "q": "Where do the leaders speak to StarClan?",
+      "choices": [
+        "The Elder Wand",
+        "The Cloak",
+        "The Moonstone",
+        "The Stone"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wct-006",
+      "q": "Where do the clans meet each month?",
+      "choices": [
+        "A kitchen",
+        "A cockpit",
+        "A bank",
+        "Fourtrees"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wct-007",
+      "q": "What is the full-moon meeting called?",
+      "choices": [
+        "The gathering",
+        "A cooking contest",
+        "A dance-off",
+        "A sports game"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wct-008",
+      "q": "What are young warriors in training called?",
+      "choices": [
+        "Chefs",
+        "Apprentices",
+        "Pilots",
+        "Bankers"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wct-009",
+      "q": "Where does the healer work?",
+      "choices": [
+        "A kitchen",
+        "A cockpit",
+        "The medicine den",
+        "A bank"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wct-010",
+      "q": "Where do the kits sleep?",
+      "choices": [
+        "A kitchen",
+        "A cockpit",
+        "A bank",
+        "The nursery"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wct-011",
+      "q": "Who are the retired cats?",
+      "choices": [
+        "The elders",
+        "Chefs",
+        "Pilots",
+        "Bankers"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wct-012",
+      "q": "Where do the warriors eat?",
+      "choices": [
+        "A kitchen",
+        "The fresh-kill pile",
+        "A cockpit",
+        "A bank"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wct-013",
+      "q": "What marks the edge of the territory?",
+      "choices": [
+        "A kitchen",
+        "A cockpit",
+        "The border",
+        "A bank"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wct-014",
+      "q": "What is the human road called?",
+      "choices": [
+        "A kitchen",
+        "A cockpit",
+        "A bank",
+        "The thunderpath"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wct-015",
+      "q": "Where do the humans live?",
+      "choices": [
+        "Twolegplace",
+        "A kitchen",
+        "A cockpit",
+        "A bank"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wct-016",
+      "q": "What is a house cat called?",
+      "choices": [
+        "A chef",
+        "A kittypet",
+        "A pilot",
+        "A banker"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wct-017",
+      "q": "What is a cat with no clan called?",
+      "choices": [
+        "A chef",
+        "A pilot",
+        "A loner",
+        "A banker"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wct-018",
+      "q": "What is a hostile cat called?",
+      "choices": [
+        "A chef",
+        "A pilot",
+        "A banker",
+        "A rogue"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wct-019",
+      "q": "What guides the clans from StarClan?",
+      "choices": [
+        "A prophecy",
+        "A cooking prophecy",
+        "A flight prophecy",
+        "A bank prophecy"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wct-020",
+      "q": "What happens when clans fight?",
+      "choices": [
+        "A cooking contest",
+        "A clan battle",
+        "A dance-off",
+        "A sports game"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wct-021",
+      "q": "Who heals the clan?",
+      "choices": [
+        "A chef",
+        "A pilot",
+        "A medicine cat",
+        "A banker"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "wct-022",
+      "q": "Who leads the clan?",
+      "choices": [
+        "A chef",
+        "A pilot",
+        "A banker",
+        "The clan leader"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "wct-023",
+      "q": "Who is second in command?",
+      "choices": [
+        "The clan deputy",
+        "A chef",
+        "A pilot",
+        "A banker"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wct-024",
+      "q": "What is the heart of the series?",
+      "choices": [
+        "Only money",
+        "Clan and loyalty",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wct-025",
+      "q": "What is the lesson of the series?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Stand by your clan",
+        "Only sports"
+      ],
+      "correct": 2
     }
   ]
 }

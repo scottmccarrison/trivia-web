@@ -1,0 +1,281 @@
+{
+  "id": "gumball-darwin",
+  "name": "Gumball: Darwin",
+  "questions": [
+    {
+      "id": "gmb2-001",
+      "q": "Who is the goldfish brother?",
+      "choices": [
+        "Darwin Watterson",
+        "Gumball Watterson",
+        "Anais Watterson",
+        "Richard Watterson"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gmb2-002",
+      "q": "What kind of animal is Darwin?",
+      "choices": [
+        "A cat",
+        "A goldfish with legs",
+        "A rabbit",
+        "A dog"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gmb2-003",
+      "q": "How did Darwin get legs?",
+      "choices": [
+        "He was always a dog",
+        "He was a chef",
+        "He grew up and grew legs",
+        "He was a pilot"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gmb2-004",
+      "q": "Who is Darwin's best friend?",
+      "choices": [
+        "Anais",
+        "Richard",
+        "Nicole",
+        "Gumball"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gmb2-005",
+      "q": "Who is Darwin's girlfriend?",
+      "choices": [
+        "Carrie Krueger",
+        "Penny",
+        "Masami",
+        "Teri"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gmb2-006",
+      "q": "Who is Darwin's little sister?",
+      "choices": [
+        "Gumball",
+        "Anais",
+        "Nicole",
+        "Richard"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gmb2-007",
+      "q": "Who is Darwin's mom?",
+      "choices": [
+        "Richard Watterson",
+        "Anais",
+        "Nicole Watterson",
+        "Gumball"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gmb2-008",
+      "q": "Who is Darwin's dad?",
+      "choices": [
+        "Nicole Watterson",
+        "Gumball",
+        "Anais",
+        "Richard Watterson"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gmb2-009",
+      "q": "What is Darwin's city?",
+      "choices": [
+        "Elmore",
+        "Danville",
+        "Hiddenville",
+        "Saffron Falls"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gmb2-010",
+      "q": "What is Darwin's school?",
+      "choices": [
+        "P.S. 38",
+        "Elmore Junior High",
+        "Beecher Prep",
+        "Medford High"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gmb2-011",
+      "q": "What is Darwin's show's network?",
+      "choices": [
+        "Disney Channel",
+        "Nickelodeon",
+        "Cartoon Network",
+        "PBS"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gmb2-012",
+      "q": "What is Darwin's tone?",
+      "choices": [
+        "Horror",
+        "War",
+        "Silent film",
+        "Surreal kid comedy"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gmb2-013",
+      "q": "What is Darwin's heart?",
+      "choices": [
+        "Kindness and loyalty",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gmb2-014",
+      "q": "What is Darwin's title?",
+      "choices": [
+        "Phineas and Ferb",
+        "The Amazing World of Gumball",
+        "Adventure Time",
+        "Regular Show"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gmb2-015",
+      "q": "What is Darwin's lesson?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Be kind",
+        "Only sports"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gmb2-016",
+      "q": "What is Darwin's humor?",
+      "choices": [
+        "Horror",
+        "War",
+        "Silent film",
+        "Sweet and funny"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gmb2-017",
+      "q": "What is Darwin's loyalty?",
+      "choices": [
+        "He is a loyal brother",
+        "Silent",
+        "Angry",
+        "Sleepy"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gmb2-018",
+      "q": "What is Darwin's creator?",
+      "choices": [
+        "Dan Povenmire",
+        "Ben Bocquelet",
+        "Seth MacFarlane",
+        "Butch Hartman"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gmb2-019",
+      "q": "What is Darwin's friend who is a blue cat?",
+      "choices": [
+        "Anais",
+        "Richard",
+        "Gumball",
+        "Nicole"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gmb2-020",
+      "q": "What is Darwin's friend who is a peanut?",
+      "choices": [
+        "Carrie",
+        "Masami",
+        "Teri",
+        "Penny"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gmb2-021",
+      "q": "What is Darwin's friend who is a ghost?",
+      "choices": [
+        "Carrie",
+        "Penny",
+        "Masami",
+        "Teri"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gmb2-022",
+      "q": "What is Darwin's friend who is a cloud?",
+      "choices": [
+        "Carrie",
+        "Masami",
+        "Penny",
+        "Teri"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gmb2-023",
+      "q": "What is Darwin's friend who is a paper bear?",
+      "choices": [
+        "Carrie",
+        "Penny",
+        "Teri",
+        "Masami"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gmb2-024",
+      "q": "What is Darwin's bully?",
+      "choices": [
+        "Jamie",
+        "Hot Dog Guy",
+        "Banana Joe",
+        "Tina Rex"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gmb2-025",
+      "q": "What is Darwin's ending energy?",
+      "choices": [
+        "More Watterson chaos",
+        "A cooking contest",
+        "A dance-off",
+        "A sports game"
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "id": "gumball-gumball",
+  "name": "Gumball: The Watterson Kid",
+  "questions": [
+    {
+      "id": "gmb1-001",
+      "q": "Who is the blue cat hero?",
+      "choices": [
+        "Gumball Watterson",
+        "Darwin Watterson",
+        "Anais Watterson",
+        "Richard Watterson"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gmb1-002",
+      "q": "What is Gumball's main trait?",
+      "choices": [
+        "Silent",
+        "Big silly schemes",
+        "Angry",
+        "Sleepy"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gmb1-003",
+      "q": "Who is Gumball's best friend and brother?",
+      "choices": [
+        "Anais",
+        "Richard",
+        "Darwin",
+        "Nicole"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gmb1-004",
+      "q": "Who is Gumball's little sister genius?",
+      "choices": [
+        "Darwin",
+        "Nicole",
+        "Richard",
+        "Anais"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gmb1-005",
+      "q": "Who is Gumball's mom?",
+      "choices": [
+        "Nicole Watterson",
+        "Richard Watterson",
+        "Anais",
+        "Darwin"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gmb1-006",
+      "q": "Who is Gumball's dad?",
+      "choices": [
+        "Nicole Watterson",
+        "Richard Watterson",
+        "Gumball",
+        "Darwin"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gmb1-007",
+      "q": "What is Gumball's city?",
+      "choices": [
+        "Danville",
+        "Hiddenville",
+        "Elmore",
+        "Saffron Falls"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gmb1-008",
+      "q": "What is Gumball's school?",
+      "choices": [
+        "P.S. 38",
+        "Beecher Prep",
+        "Medford High",
+        "Elmore Junior High"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gmb1-009",
+      "q": "Who is Gumball's crush?",
+      "choices": [
+        "Penny Fitzgerald",
+        "Carrie Krueger",
+        "Masami",
+        "Teri"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gmb1-010",
+      "q": "What is Gumball's show's network?",
+      "choices": [
+        "Disney Channel",
+        "Cartoon Network",
+        "Nickelodeon",
+        "PBS"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gmb1-011",
+      "q": "What is Gumball's tone?",
+      "choices": [
+        "Horror",
+        "War",
+        "Surreal kid comedy",
+        "Silent film"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gmb1-012",
+      "q": "What is Gumball's heart?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Only sports",
+        "Family chaos and love"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gmb1-013",
+      "q": "What is Gumball's title?",
+      "choices": [
+        "The Amazing World of Gumball",
+        "Phineas and Ferb",
+        "Adventure Time",
+        "Regular Show"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gmb1-014",
+      "q": "What is Gumball's lesson?",
+      "choices": [
+        "Only money",
+        "Be weird and be kind",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gmb1-015",
+      "q": "What is Gumball's humor?",
+      "choices": [
+        "Horror",
+        "War",
+        "Surreal and silly",
+        "Silent film"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gmb1-016",
+      "q": "What is Gumball's family dynamic?",
+      "choices": [
+        "Silent",
+        "Angry",
+        "Sleepy",
+        "Siblings who drive each other crazy"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gmb1-017",
+      "q": "What is Gumball's schemes?",
+      "choices": [
+        "Big silly plans",
+        "Only cooking",
+        "Only flying",
+        "Only banking"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gmb1-018",
+      "q": "What is Gumball's creator?",
+      "choices": [
+        "Dan Povenmire",
+        "Ben Bocquelet",
+        "Seth MacFarlane",
+        "Butch Hartman"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gmb1-019",
+      "q": "What is Gumball's friend who is a goldfish?",
+      "choices": [
+        "Anais",
+        "Richard",
+        "Darwin",
+        "Nicole"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gmb1-020",
+      "q": "What is Gumball's friend who is a peanut?",
+      "choices": [
+        "Carrie",
+        "Masami",
+        "Teri",
+        "Penny"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gmb1-021",
+      "q": "What is Gumball's friend who is a ghost?",
+      "choices": [
+        "Carrie",
+        "Penny",
+        "Masami",
+        "Teri"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gmb1-022",
+      "q": "What is Gumball's friend who is a cloud?",
+      "choices": [
+        "Carrie",
+        "Masami",
+        "Penny",
+        "Teri"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "gmb1-023",
+      "q": "What is Gumball's friend who is a paper bear?",
+      "choices": [
+        "Carrie",
+        "Penny",
+        "Teri",
+        "Masami"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "gmb1-024",
+      "q": "What is Gumball's bully?",
+      "choices": [
+        "Jamie",
+        "Hot Dog Guy",
+        "Banana Joe",
+        "Tina Rex"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "gmb1-025",
+      "q": "What is Gumball's ending energy?",
+      "choices": [
+        "More Watterson chaos",
+        "A cooking contest",
+        "A dance-off",
+        "A sports game"
+      ],
+      "correct": 0
+    }
+  ]
+}
