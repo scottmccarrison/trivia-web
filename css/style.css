@@ -1779,35 +1779,10 @@ input#join-code {
   flex: 0 0 auto;
 }
 
-.react-btn:active {
-  transform: translateY(1px);
-}
-
-.reaction-feed {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  min-height: 28px;
-  margin: 8px 0 2px;
-  align-items: center;
-  justify-content: center;
-}
-
-.reaction-feed-item {
-  font-size: 18px;
-  line-height: 1;
-  animation: react-pop 0.25s ease both;
-}
-
-@keyframes react-pop {
-  from {
-    opacity: 0;
-    transform: scale(0.6);
-  }
-  to {
-    opacity: 1;
-    transform: scale(1);
-  }
+.react-btn:active,
+.react-btn.is-pressed {
+  transform: scale(0.92);
+  background: #2a2a3a;
 }
 
 .react-float {
@@ -1816,11 +1791,6 @@ input#join-code {
   pointer-events: none;
   z-index: 30;
   animation: react-float 2.6s ease-out forwards;
-}
-
-.react-float-decor {
-  font-size: 34px;
-  animation-duration: 3s;
 }
 
 @keyframes react-float {

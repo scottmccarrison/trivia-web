@@ -672,13 +672,11 @@ function handleMessage(data) {
 
     case 'scoreboard': {
       scoreboard.showScoreboard(data);
-      burstScorecardEmoji();
       break;
     }
 
     case 'game_over': {
       scoreboard.showFinal(data);
-      burstScorecardEmoji();
       // Confetti for anyone in top 3.
       const standings = data.finalStandings || [];
       const me = standings.find((e) => e.playerId === app.state.playerId);
@@ -887,13 +885,14 @@ function showWager(msg) {
 }
 
 /**
- * Float-up reaction bubble + sticky feed on the active overlay.
- * Reactions stay visible while answering (question feed) and on the scorecard.
- * @param {{name?: string, emoji: string}} msg
+ * Float-up bubble on the active overlay for a reaction a real player sent.
+ * Only called from the server's `reaction` broadcast, so nothing decorative
+ * ever appears here.
+ * @param {{emoji: string}} msg
  */
 function spawnReaction(msg) {
   const emoji = String(msg?.emoji || '');
-  if (!emoji) return;
+  if (!REACTION_EMOJI.includes(emoji)) return;
   const overlay = document.querySelector(
     '.overlay:not([hidden]) .card, .overlay:not([hidden]) .game-panel',
   );
@@ -903,65 +902,14 @@ function spawnReaction(msg) {
 
   const span = document.createElement('span');
   span.className = 'react-float';
+  span.setAttribute('aria-hidden', 'true');
   span.textContent = emoji;
-  if (msg?.name) span.title = msg.name;
   span.style.left = `${16 + Math.random() * 68}%`;
   span.style.bottom = `${18 + Math.random() * 22}%`;
   host.appendChild(span);
   const live = host.querySelectorAll('.react-float');
   if (live.length > 16) live[0].remove();
-  // Longer so people see them mid-question.
   setTimeout(() => span.remove(), 2800);
-
-  appendReactionFeed(emoji, msg?.name);
-}
-
-/** @type {{emoji:string,name?:string}[]} */
-const reactionFeed = [];
-
-/**
- * Keep a short sticky trail so reactions persist during the question.
- * @param {string} emoji
- * @param {string} [name]
- */
-function appendReactionFeed(emoji, name) {
-  reactionFeed.push({ emoji, name });
-  if (reactionFeed.length > 12) reactionFeed.shift();
-  paintReactionFeeds();
-}
-
-function paintReactionFeeds() {
-  document.querySelectorAll('[data-reaction-feed]').forEach((el) => {
-    el.innerHTML = '';
-    for (const r of reactionFeed) {
-      const s = document.createElement('span');
-      s.className = 'reaction-feed-item';
-      s.textContent = r.emoji;
-      if (r.name) s.title = r.name;
-      el.appendChild(s);
-    }
-  });
-}
-
-/** Decorative floaters on the scorecard (no protocol, just vibes). */
-function burstScorecardEmoji() {
-  const overlay = document.querySelector(
-    '#overlay-scoreboard .card, #overlay-final .card',
-  );
-  if (!overlay) return;
-  const host = /** @type {HTMLElement} */ (overlay);
-  if (getComputedStyle(host).position === 'static') host.style.position = 'relative';
-  const pool = REACTION_EMOJI.filter((e) => e !== '💀');
-  const n = 3 + Math.floor(Math.random() * 3);
-  for (let i = 0; i < n; i++) {
-    const span = document.createElement('span');
-    span.className = 'react-float react-float-decor';
-    span.textContent = pool[Math.floor(Math.random() * pool.length)];
-    span.style.left = `${10 + Math.random() * 80}%`;
-    span.style.bottom = `${20 + Math.random() * 50}%`;
-    host.appendChild(span);
-    setTimeout(() => span.remove(), 3200);
-  }
 }
 
 function wireReactionBars() {
@@ -974,6 +922,7 @@ function wireReactionBars() {
         btn.dataset.emoji = emoji;
         btn.textContent = emoji;
         btn.title = `Send ${emoji}`;
+        btn.setAttribute('aria-label', `React with ${emoji}`);
         bar.appendChild(btn);
       }
       bar.classList.add('is-scroll');
@@ -985,6 +934,10 @@ function wireReactionBars() {
       const emoji = btn.getAttribute('data-emoji');
       if (!emoji || !app.net) return;
       app.net.sendReaction(emoji);
+      // Server echoes the float back to everyone (us included); this is just
+      // instant tap feedback in case the rate limit swallows a quick repeat.
+      btn.classList.add('is-pressed');
+      setTimeout(() => btn.classList.remove('is-pressed'), 180);
     });
   });
 }
