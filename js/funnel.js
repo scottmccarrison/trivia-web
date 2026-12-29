@@ -360,6 +360,26 @@ export function initFunnel(app) {
       parent.appendChild(wrap);
     };
 
+    // Selected: a live VIEW of this player's current picks (not a separate
+    // source of truth). Same makeCard + togglePick, so unselecting from here
+    // or from the category's own section unselects it everywhere. Always
+    // expanded so picks stay visible while maxing out choices.
+    const selectedIds = mine.filter((id) => ids.includes(id));
+    if (selectedIds.length) {
+      const sel = document.createElement('div');
+      sel.className = 'funnel-topic-section funnel-selected-section';
+      sel.dataset.topicId = 'selected';
+      const head = document.createElement('div');
+      head.className = 'funnel-topic-head';
+      const h = document.createElement('h3');
+      h.className = 'funnel-topic funnel-topic-selected';
+      h.textContent = `\u2713 Selected (${selectedIds.length})`;
+      head.appendChild(h);
+      sel.appendChild(head);
+      appendCards(sel, selectedIds);
+      gridEl.appendChild(sel);
+    }
+
     // Non-empty search: flat filtered list (no topic headers). Stars stay on cards.
     if (q) {
       const filtered = ids.filter((id) => {
@@ -620,23 +640,16 @@ export function initFunnel(app) {
     });
   }
 
-  // Funnel search: filter cards by name/id. Clear button + clear-on-blur.
+  // Funnel search: filter cards by name/id. Clears only via the clear button
+  // or emptying the field (never on blur / keyboard dismiss).
   if (searchEl) {
     searchEl.addEventListener('input', () => {
       syncSearchClear();
       render();
     });
-    searchEl.addEventListener('blur', (e) => {
-      // Ignore blur into the funnel cards/search (mousedown keepFocus handles
-      // most cases; relatedTarget covers keyboard/tab navigation).
-      const t = e.relatedTarget;
-      if (t && t.closest && t.closest('.funnel-card-wrap, .funnel-search')) return;
-      if (searchEl.value) {
-        searchEl.value = '';
-        syncSearchClear();
-        render();
-      }
-    });
+    // Do NOT clear on blur. Dismissing the iOS keyboard blurs the field with
+    // relatedTarget === null and used to wipe the query. The filter now stays
+    // until the player taps the clear button or empties the field themselves.
   }
   if (searchClearEl && searchEl) {
     searchClearEl.addEventListener('click', () => {

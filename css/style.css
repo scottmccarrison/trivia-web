@@ -1010,6 +1010,25 @@ input#join-code {
   background: rgba(93, 255, 160, 0.1);
 }
 
+/* Selected: live view of current picks, always exposed at the top. */
+.funnel-selected-section {
+  display: block;
+  padding: 8px 10px 10px;
+  margin: 0 0 10px;
+  border: 1px solid rgba(93, 255, 160, 0.4);
+  border-radius: 14px;
+  background: rgba(93, 255, 160, 0.09);
+}
+
+.funnel-selected-section .funnel-topic-head {
+  margin-bottom: 6px;
+}
+
+.funnel-topic-selected {
+  color: #5dffa0;
+  font-weight: 700;
+}
+
 /* ---------- lobby nominees (legacy; unused by funnel) ---------- */
 
 .cat-use {
