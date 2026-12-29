@@ -1,0 +1,281 @@
+{
+  "id": "sam-and-cat",
+  "name": "Sam & Cat",
+  "questions": [
+    {
+      "id": "snc-001",
+      "q": "Who are the two roommates who babysit?",
+      "choices": [
+        "Sam Puckett and Cat Valentine",
+        "Carly Shay and Sam",
+        "Tori and Cat",
+        "Jade and Cat"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "snc-002",
+      "q": "What city is the show set in?",
+      "choices": [
+        "Seattle",
+        "Los Angeles",
+        "New York",
+        "Chicago"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "snc-003",
+      "q": "What is the name of their babysitting business?",
+      "choices": [
+        "The Nuts",
+        "The Fun Bucket",
+        "Sam & Cat's babysitting service",
+        "The Babysitters Club"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "snc-004",
+      "q": "Who is the tough best friend from iCarly?",
+      "choices": [
+        "Cat Valentine",
+        "Tori Vega",
+        "Carly Shay",
+        "Sam Puckett"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "snc-005",
+      "q": "Who is the bubbly best friend from Victorious?",
+      "choices": [
+        "Cat Valentine",
+        "Sam Puckett",
+        "Tori Vega",
+        "Carly Shay"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "snc-006",
+      "q": "Who is their goofy neighbor/friend?",
+      "choices": [
+        "Freddie Benson",
+        "Dice Corleone",
+        "Robbie Shapiro",
+        "Jasper"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "snc-007",
+      "q": "Who do Sam and Cat babysit in their side job?",
+      "choices": [
+        "Neighborhood kids",
+        "Space aliens",
+        "Pirates",
+        "Knights"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "snc-008",
+      "q": "What is the name of the show's network?",
+      "choices": [
+        "Disney Channel",
+        "Cartoon Network",
+        "PBS",
+        "Nickelodeon"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "snc-009",
+      "q": "What is Sam's favorite activity?",
+      "choices": [
+        "Eating meat",
+        "Yoga",
+        "Painting",
+        "Singing"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "snc-010",
+      "q": "What is Cat's usual personality?",
+      "choices": [
+        "Angry",
+        "Bubbly and sweet",
+        "Silent",
+        "Mean"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "snc-011",
+      "q": "What is the name of their apartment?",
+      "choices": [
+        "A castle",
+        "A spaceship",
+        "The apartment they share",
+        "A farm"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "snc-012",
+      "q": "What is the name of the rival babysitter?",
+      "choices": [
+        "A chef",
+        "A pilot",
+        "A banker",
+        "Other babysitters"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "snc-013",
+      "q": "What is the name of the show's tone?",
+      "choices": [
+        "Comedy chaos",
+        "Horror",
+        "War",
+        "Silent film"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "snc-014",
+      "q": "Who plays Sam?",
+      "choices": [
+        "Ariana Grande",
+        "Jennette McCurdy",
+        "Victoria Justice",
+        "Miranda Cosgrove"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "snc-015",
+      "q": "Who plays Cat?",
+      "choices": [
+        "Jennette McCurdy",
+        "Victoria Justice",
+        "Ariana Grande",
+        "Miranda Cosgrove"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "snc-016",
+      "q": "What is the name of the favorite catchphrase energy?",
+      "choices": [
+        "Only sports",
+        "Only cooking",
+        "Only banking",
+        "Silly catchphrases"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "snc-017",
+      "q": "What is the name of the babysitting job?",
+      "choices": [
+        "Watching kids",
+        "Flying planes",
+        "Cooking",
+        "Banking"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "snc-018",
+      "q": "What is the name of the show's spinoff from?",
+      "choices": [
+        "Drake & Josh",
+        "iCarly and Victorious",
+        "Henry Danger",
+        "Wizards"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "snc-019",
+      "q": "What is the name of the cat joke?",
+      "choices": [
+        "Dog",
+        "Bird",
+        "Cat's name is Cat",
+        "Fish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "snc-020",
+      "q": "What is the name of the meat joke?",
+      "choices": [
+        "Sam loves salad",
+        "Sam loves soup",
+        "Sam loves bread",
+        "Sam loves meat"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "snc-021",
+      "q": "What is the name of the show's heart?",
+      "choices": [
+        "Friendship and fun",
+        "Only money",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "snc-022",
+      "q": "What is the name of the location?",
+      "choices": [
+        "Farm life",
+        "LA apartment life",
+        "Space life",
+        "Castle life"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "snc-023",
+      "q": "What is the name of the babysitting chaos?",
+      "choices": [
+        "Quiet naps",
+        "Cooking",
+        "Wild kid adventures",
+        "Banking"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "snc-024",
+      "q": "What is the name of the show's network again?",
+      "choices": [
+        "Disney Channel",
+        "Cartoon Network",
+        "PBS",
+        "Nickelodeon"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "snc-025",
+      "q": "What is the name of the title?",
+      "choices": [
+        "Sam & Cat",
+        "iCarly",
+        "Victorious",
+        "Henry Danger"
+      ],
+      "correct": 0
+    }
+  ]
+}
