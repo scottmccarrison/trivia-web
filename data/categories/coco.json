@@ -276,6 +276,281 @@
         "Three days"
       ],
       "correct": 0
+    },
+    {
+      "id": "coc-026",
+      "q": "What is the name of the guitar Miguel finds?",
+      "choices": [
+        "A new guitar",
+        "Ernesto's guitar",
+        "A broken guitar",
+        "A tiny guitar"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "coc-027",
+      "q": "What is the name of the Land of the Dead's entrance?",
+      "choices": [
+        "A door",
+        "A window",
+        "A gate",
+        "The marigold bridge"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "coc-028",
+      "q": "What is the name of the alebrije spirit guides?",
+      "choices": [
+        "Only dogs",
+        "Pepita and Dante",
+        "Only cats",
+        "Only birds"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "coc-029",
+      "q": "What does Miguel do on stage in the Land of the Dead?",
+      "choices": [
+        "He cooks",
+        "He flies",
+        "He banks",
+        "He sings"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "coc-030",
+      "q": "What is the name of the skeleton's celebration?",
+      "choices": [
+        "Christmas",
+        "Día de los Muertos",
+        "Halloween",
+        "Easter"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "coc-031",
+      "q": "What is the name of the photo on the ofrenda?",
+      "choices": [
+        "A cooking photo",
+        "A flight photo",
+        "A bank photo",
+        "The family photo"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "coc-032",
+      "q": "What does the ofrenda hold?",
+      "choices": [
+        "Only food",
+        "Photos and offerings",
+        "Only clothes",
+        "Only toys"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "coc-033",
+      "q": "What is the name of the musician's mansion?",
+      "choices": [
+        "A castle",
+        "A spaceship",
+        "A farm",
+        "Ernesto's mansion"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "coc-034",
+      "q": "What does Miguel play at the talent show?",
+      "choices": [
+        "Drums",
+        "Guitar",
+        "Trumpet",
+        "Violin"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "coc-035",
+      "q": "What is the name of the plaza in the Land of the Dead?",
+      "choices": [
+        "A mall",
+        "A school",
+        "A bank",
+        "The plaza of the dead"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "coc-036",
+      "q": "What is the name of the bridge builder's helper?",
+      "choices": [
+        "Pepita",
+        "Dante",
+        "Hector",
+        "Ernesto"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "coc-037",
+      "q": "What does Hector miss most?",
+      "choices": [
+        "Money",
+        "Fame",
+        "Food",
+        "His daughter"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "coc-038",
+      "q": "What is the name of the song Mama Coco remembers?",
+      "choices": [
+        "Un Poco Loco",
+        "Remember Me",
+        "La Llorona",
+        "Proud Corazón"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "coc-039",
+      "q": "What is the name of the shoemaking tool?",
+      "choices": [
+        "Kitchen tools",
+        "Flight tools",
+        "Bank tools",
+        "Shoe tools"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "coc-040",
+      "q": "What is the name of the Rivera family business sign?",
+      "choices": [
+        "A bakery",
+        "Shoe shop",
+        "A bank",
+        "A garage"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "coc-041",
+      "q": "What does Miguel learn about family?",
+      "choices": [
+        "Money comes first",
+        "Fame comes first",
+        "Sports come first",
+        "Family comes first"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "coc-042",
+      "q": "What is the name of the spirit who forgets?",
+      "choices": [
+        "They stay forever",
+        "Forgotten spirits fade",
+        "They become chefs",
+        "They become pilots"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "coc-043",
+      "q": "What is the name of the name of the mariachi?",
+      "choices": [
+        "Rock",
+        "Jazz",
+        "Opera",
+        "The mariachi music"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "coc-044",
+      "q": "What is the name of the tomb?",
+      "choices": [
+        "A mall",
+        "The family tomb",
+        "A school",
+        "A bank"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "coc-045",
+      "q": "What does Miguel do for Mama Coco?",
+      "choices": [
+        "He cooks for her",
+        "He flies with her",
+        "He banks for her",
+        "He sings to her"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "coc-046",
+      "q": "What is the name of the blessing?",
+      "choices": [
+        "A prize",
+        "A family blessing",
+        "A trophy",
+        "A medal"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "coc-047",
+      "q": "What is the name of the movie's theme?",
+      "choices": [
+        "Only money",
+        "Only fame",
+        "Only sports",
+        "Remember and love your family"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "coc-048",
+      "q": "What is the name of the ending?",
+      "choices": [
+        "A cooking contest",
+        "Music returns to the family",
+        "A dance-off",
+        "A sports game"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "coc-049",
+      "q": "What is the name of the film's setting?",
+      "choices": [
+        "Spain",
+        "Italy",
+        "France",
+        "Mexico"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "coc-050",
+      "q": "What is the name of the celebration food?",
+      "choices": [
+        "Pizza",
+        "Pan de muerto / offerings",
+        "Sushi",
+        "Tacos only"
+      ],
+      "correct": 1
     }
   ]
 }

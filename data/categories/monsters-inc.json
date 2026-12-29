@@ -276,6 +276,281 @@
         "George"
       ],
       "correct": 0
+    },
+    {
+      "id": "mnc-026",
+      "q": "What is the name of the scream canister?",
+      "choices": [
+        "Food cans",
+        "Scream canisters",
+        "Flight cans",
+        "Bank cans"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mnc-027",
+      "q": "What is the name of the laugh canister?",
+      "choices": [
+        "Food cans",
+        "Flight cans",
+        "Bank cans",
+        "Laugh canisters"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mnc-028",
+      "q": "What is the name of the door vault?",
+      "choices": [
+        "A kitchen",
+        "The door vault",
+        "A cockpit",
+        "A bank"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mnc-029",
+      "q": "What does Mike do on the scare floor?",
+      "choices": [
+        "He cooks",
+        "He flies",
+        "He banks",
+        "He coaches Sulley"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mnc-030",
+      "q": "What does Sulley do on the scare floor?",
+      "choices": [
+        "He cooks",
+        "He scares kids",
+        "He flies",
+        "He banks"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mnc-031",
+      "q": "What is the name of the day care at Monsters Inc?",
+      "choices": [
+        "A kitchen",
+        "A cockpit",
+        "A bank",
+        "The day care"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mnc-032",
+      "q": "What is the name of the newspaper?",
+      "choices": [
+        "The kitchen paper",
+        "The Monstropolis newspaper",
+        "The flight paper",
+        "The bank paper"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mnc-033",
+      "q": "What is the name of the sushi restaurant?",
+      "choices": [
+        "The kitchen",
+        "The cockpit",
+        "The bank",
+        "Harryhausen's"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mnc-034",
+      "q": "What does Boo call Mike?",
+      "choices": [
+        "Mike",
+        "Googly bear",
+        "Sulley",
+        "Kitty"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mnc-035",
+      "q": "What does Sulley call Boo?",
+      "choices": [
+        "Kitty",
+        "Kid",
+        "Googly bear",
+        "Boo"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mnc-036",
+      "q": "What is the name of the CDA agents?",
+      "choices": [
+        "Chefs",
+        "CDA agents",
+        "Pilots",
+        "Bankers"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mnc-037",
+      "q": "What is the name of the scare simulator?",
+      "choices": [
+        "A kitchen",
+        "A cockpit",
+        "A bank",
+        "The scare simulator"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mnc-038",
+      "q": "What is the name of the company's goal?",
+      "choices": [
+        "Collect food",
+        "Collect screams then laughs",
+        "Collect flight",
+        "Collect money"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mnc-039",
+      "q": "What is the name of Waternoose's office?",
+      "choices": [
+        "A kitchen",
+        "A cockpit",
+        "A bank",
+        "The CEO office"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mnc-040",
+      "q": "What does Randall do to Sulley?",
+      "choices": [
+        "He cooks for him",
+        "He schemes against him",
+        "He flies with him",
+        "He banks for him"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mnc-041",
+      "q": "What is the name of the door's world?",
+      "choices": [
+        "The monster world",
+        "The food world",
+        "The bank world",
+        "The human world"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mnc-042",
+      "q": "What is the name of the snow yeti's home?",
+      "choices": [
+        "The city",
+        "The Himalayas",
+        "The school",
+        "The bank"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mnc-043",
+      "q": "What does the yeti offer Mike and Sulley?",
+      "choices": [
+        "Pizza",
+        "Sushi",
+        "Soup",
+        "Snow cones"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mnc-044",
+      "q": "What is the name of the laugh power?",
+      "choices": [
+        "Food powers the city",
+        "Laughter powers the city",
+        "Flight powers the city",
+        "Money powers the city"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mnc-045",
+      "q": "What is the name of the company after the change?",
+      "choices": [
+        "A cooking company",
+        "A flight company",
+        "A bank company",
+        "A comedy power company"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mnc-046",
+      "q": "What is the name of the movie's theme?",
+      "choices": [
+        "Only money",
+        "Laughter is power",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mnc-047",
+      "q": "What is the name of the ending?",
+      "choices": [
+        "A cooking contest",
+        "A dance-off",
+        "A sports game",
+        "Sulley and Mike run the company"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mnc-048",
+      "q": "What is the name of the film's setting?",
+      "choices": [
+        "New York",
+        "Monstropolis",
+        "Paris",
+        "Tokyo"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "mnc-049",
+      "q": "What is the name of the scare record?",
+      "choices": [
+        "A cooking record",
+        "A flight record",
+        "A bank record",
+        "A scare record"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "mnc-050",
+      "q": "What is the name of the last laugh?",
+      "choices": [
+        "The last meal",
+        "The last laugh",
+        "The last flight",
+        "The last dollar"
+      ],
+      "correct": 1
     }
   ]
 }

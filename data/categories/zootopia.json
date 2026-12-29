@@ -276,6 +276,281 @@
         "A family photo"
       ],
       "correct": 0
+    },
+    {
+      "id": "zoo-026",
+      "q": "What is the name of the city's train system?",
+      "choices": [
+        "The subway",
+        "The Zootopia trains",
+        "The bus",
+        "The ferry"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "zoo-027",
+      "q": "What does Judy do at the beginning in the city?",
+      "choices": [
+        "Detective work",
+        "Chief",
+        "Mayor",
+        "Parking duty"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "zoo-028",
+      "q": "What is the name of the district with little mice?",
+      "choices": [
+        "Tundratown",
+        "Little Rodentia",
+        "Sahara Square",
+        "Rainforest District"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "zoo-029",
+      "q": "What is the name of the crime boss's daughter?",
+      "choices": [
+        "Gazelle",
+        "Judy",
+        "Nick",
+        "Fru Fru"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "zoo-030",
+      "q": "What is the name of the weasel who sells bootleg movies?",
+      "choices": [
+        "Flash",
+        "Duke Weaselton",
+        "Clawhauser",
+        "Bogo"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "zoo-031",
+      "q": "What does Nick sell before he is a cop?",
+      "choices": [
+        "Cars",
+        "Houses",
+        "Boats",
+        "Pawpsicles and hustles"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "zoo-032",
+      "q": "What is the name of the naturalist club?",
+      "choices": [
+        "The gym",
+        "The Mystic Springs Oasis",
+        "The pool",
+        "The mall"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "zoo-033",
+      "q": "What is the name of the missing otter's family?",
+      "choices": [
+        "Mrs. Hopps",
+        "Mrs. Wilde",
+        "Mrs. Bogo",
+        "Mrs. Otterton"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "zoo-034",
+      "q": "What is the name of the police department?",
+      "choices": [
+        "NYPD",
+        "ZPD",
+        "LSPD",
+        "CPD"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "zoo-035",
+      "q": "What does Judy learn about stereotypes?",
+      "choices": [
+        "They are right",
+        "They are fun",
+        "They are food",
+        "They are wrong"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "zoo-036",
+      "q": "What is the name of the city's motto again?",
+      "choices": [
+        "Only animals matter",
+        "Anyone can be anything",
+        "Only predators matter",
+        "Only prey matters"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "zoo-037",
+      "q": "What is the name of the night howler flowers?",
+      "choices": [
+        "Red roses",
+        "White lilies",
+        "Blue tulips",
+        "Midnicampum holicithias"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "zoo-038",
+      "q": "What does the toxin make predators do?",
+      "choices": [
+        "Sleep",
+        "Go savage",
+        "Sing",
+        "Cook"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "zoo-039",
+      "q": "What is the name of the press conference?",
+      "choices": [
+        "A cooking show",
+        "A flight show",
+        "A bank show",
+        "Judy's press conference"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "zoo-040",
+      "q": "What does Judy do after the press conference?",
+      "choices": [
+        "She quits forever",
+        "She regrets her words and fixes things",
+        "She becomes a chef",
+        "She becomes a pilot"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "zoo-041",
+      "q": "What is the name of the ending?",
+      "choices": [
+        "A cooking contest",
+        "A dance-off",
+        "A sports game",
+        "Judy and Nick are partners"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "zoo-042",
+      "q": "What is the name of Nick's police graduation?",
+      "choices": [
+        "He becomes a chef",
+        "He becomes a cop",
+        "He becomes a pilot",
+        "He becomes a banker"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "zoo-043",
+      "q": "What is the name of the elephant ice cream shop owner?",
+      "choices": [
+        "Mr. Big",
+        "Flash",
+        "Bogo",
+        "Jerry Jumbeaux"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "zoo-044",
+      "q": "What is the name of the sloth's coworker?",
+      "choices": [
+        "Fru Fru",
+        "Priscilla",
+        "Gazelle",
+        "Judy"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "zoo-045",
+      "q": "What is the name of the city's weather in Tundratown?",
+      "choices": [
+        "Sand",
+        "Rainforest",
+        "Desert",
+        "Snow and ice"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "zoo-046",
+      "q": "What is the name of the city's weather in Sahara Square?",
+      "choices": [
+        "Snow",
+        "Hot and sandy",
+        "Rainforest",
+        "Ice"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "zoo-047",
+      "q": "What is the name of the city's weather in Rainforest District?",
+      "choices": [
+        "Snow",
+        "Desert",
+        "Ice",
+        "Rain and trees"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "zoo-048",
+      "q": "What is the name of the rabbit farm?",
+      "choices": [
+        "The Wilde farm",
+        "The Hopps farm",
+        "The Bogo farm",
+        "The Big farm"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "zoo-049",
+      "q": "What is the name of the carrot?",
+      "choices": [
+        "Apples",
+        "Bananas",
+        "Grapes",
+        "Carrots from Bunnyburrow"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "zoo-050",
+      "q": "What is the name of the movie's lesson?",
+      "choices": [
+        "Only money",
+        "Bias can be unlearned",
+        "Only fame",
+        "Only sports"
+      ],
+      "correct": 1
     }
   ]
 }
