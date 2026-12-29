@@ -5,7 +5,13 @@
 export { Room } from './room.js';
 
 import { generateRoomCode, isValidRoomCode } from './codegen.js';
-import { logCaught } from '../../shared/log.js';
+import { log, logCaught } from '../../shared/log.js';
+import { CATEGORY_IDS } from '../../shared/protocol.js';
+import {
+  cleanCategoryRequest,
+  findExistingCategory,
+  isValidCategoryRequest,
+} from '../../shared/category-request.js';
 
 const CREATE_ATTEMPTS = 8;
 
@@ -32,6 +38,11 @@ export default {
     // POST /api/report-question → file a GitHub issue (in-game, no browser nav).
     if (path === '/api/report-question' && request.method === 'POST') {
       return reportQuestion(env, request);
+    }
+
+    // POST /api/request-category → file a GitHub issue for a new pack (home screen).
+    if (path === '/api/request-category' && request.method === 'POST') {
+      return requestCategory(env, request);
     }
 
     // GET /api/history/{CODE}?limit=3 → recent finished games (public, room-scoped)
@@ -159,6 +170,97 @@ async function getHistory(env, code, url) {
     logCaught('history_read_fail', err, { code });
     return json({ games: [] });
   }
+}
+
+/**
+ * File a GitHub issue for a requested category, from the trivia home screen.
+ * Same contract as reportQuestion: public, no auth, needs env.GITHUB_TOKEN.
+ * Expects JSON: {category: string}
+ *
+ * @param {any} env
+ * @param {Request} request
+ */
+async function requestCategory(env, request) {
+  const token = env.GITHUB_TOKEN;
+  if (!token) {
+    return json({ error: 'requests disabled' }, 503);
+  }
+  let body;
+  try {
+    body = await request.json();
+  } catch {
+    return json({ error: 'bad json' }, 400);
+  }
+  // Trimmed, collapsed, capped, and only letters/digits, so the text can't
+  // inject markdown, new issue labels, or an issue number in the title.
+  const category = cleanCategoryRequest(body && body.category);
+  if (!isValidCategoryRequest(category)) {
+    return json({ error: 'empty category' }, 400);
+  }
+
+  // Already in the game? Tell the player instead of filing a ticket.
+  const existing = findExistingCategory(category, await loadCatalog(env));
+  if (existing) {
+    return json({ ok: true, existing });
+  }
+
+  const title = `Category request: ${category}`;
+  const issueBody = [
+    `**Requested category:** ${category}`,
+    '',
+    '_Filed from the request button on the trivia home screen._',
+  ].join('\n');
+
+  try {
+    const res = await fetch('https://api.github.com/repos/scottmccarrison/trivia-web/issues', {
+      method: 'POST',
+      headers: {
+        accept: 'application/vnd.github+json',
+        authorization: `Bearer ${token}`,
+        'user-agent': 'trivia-web-request',
+        'x-github-api-version': '2022-11-28',
+      },
+      body: JSON.stringify({
+        title,
+        body: issueBody,
+        // Enhancement (same as other pack requests) plus its own label so
+        // requests are easy to find.
+        labels: ['enhancement', 'category-request'],
+      }),
+    });
+    if (!res.ok) {
+      logCaught('category_request_fail', `HTTP ${res.status}`, {});
+      return json({ error: 'issue failed' }, 502);
+    }
+    const created = await res.json().catch(() => ({}));
+    log('category_request_ok', { number: created.number ?? null });
+    return json({ ok: true, number: created.number ?? null });
+  } catch (err) {
+    logCaught('category_request_fail', err, {});
+    return json({ error: 'issue failed' }, 502);
+  }
+}
+
+/**
+ * Pack list ({id, name}) for the "already exists" check. Reads the same
+ * catalog the game uses, falls back to the bundled ids. Never throws.
+ * @param {any} env
+ * @returns {Promise<Array<{id: string, name: string}>>}
+ */
+async function loadCatalog(env) {
+  try {
+    const assets = env && env.ASSETS;
+    if (assets && typeof assets.fetch === 'function') {
+      const res = await assets.fetch(new Request('https://assets.trivia/data/categories.json'));
+      if (res.ok) {
+        const body = await res.json();
+        if (Array.isArray(body) && body.length) return body;
+      }
+    }
+  } catch (err) {
+    logCaught('catalog_read_fail', err, {});
+  }
+  return CATEGORY_IDS.map((id) => ({ id, name: id }));
 }
 
 /**

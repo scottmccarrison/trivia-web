@@ -34,7 +34,7 @@
   <!-- ===== Overlay screens (only one visible at a time) ===== -->
 
   <div id="overlay-home" class="overlay" role="dialog" aria-modal="true" aria-labelledby="home-title">
-    <div class="card">
+    <div class="card home-card">
       <h1 id="home-title" class="title">Trivia</h1>
       <p class="subtitle">host a room or jump in with a code</p>
       <button id="btn-host" type="button" class="btn btn-primary">Host game</button>
@@ -47,6 +47,24 @@
         <button id="btn-watch" type="button" class="btn btn-ghost">Watch</button>
       </div>
       <p id="home-status" class="status" aria-live="polite"></p>
+      <button id="btn-request-category" type="button" class="q-report-btn req-cat-btn"
+        title="Request a new category" aria-label="Request a new category"
+        aria-haspopup="dialog" aria-controls="overlay-category-request" aria-expanded="false">💡</button>
+    </div>
+  </div>
+
+  <div id="overlay-category-request" class="overlay overlay-top" role="dialog" aria-modal="true" aria-labelledby="reqcat-title" hidden>
+    <div class="card">
+      <h2 id="reqcat-title" class="title">Request a category</h2>
+      <p class="subtitle">Type the name of a topic, book, show or game you'd like to play.</p>
+      <label class="sr-only" for="reqcat-input">Category name</label>
+      <input id="reqcat-input" type="text" maxlength="60" placeholder="e.g. Zelda"
+        autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="send" />
+      <div class="actions">
+        <button id="btn-reqcat-send" type="button" class="btn btn-primary">Send request</button>
+        <button id="btn-reqcat-cancel" type="button" class="btn btn-ghost">Done</button>
+      </div>
+      <p id="reqcat-status" class="status" aria-live="polite"></p>
     </div>
   </div>
 
