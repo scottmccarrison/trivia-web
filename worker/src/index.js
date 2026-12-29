@@ -181,6 +181,9 @@ async function reportQuestion(env, request) {
   }
   const kind = body && body.kind === 'answer' ? 'answer' : 'question';
   const s = (v, n = 200) => String(v ?? '').slice(0, n);
+  if (!s(body?.questionId, 32).trim() && !s(body?.question, 500).trim()) {
+    return json({ error: 'question details required' }, 400);
+  }
   const choices = Array.isArray(body?.choices)
     ? body.choices.slice(0, 4).map((c) => s(c, 120))
     : [];
